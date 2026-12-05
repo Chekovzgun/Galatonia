@@ -1,0 +1,115 @@
+---
+import atlas from '../data/atlas.json';
+import { articlePath, sitePath } from '../lib/navigation.mjs';
+const { map, markers } = atlas;
+if (map && (![map.width, map.height].every(value => Number.isSafeInteger(value) && value > 0) ||
+  !map.src || !map.alt || !map.caption)) {
+  throw new Error('The atlas map needs an image path, native dimensions, alt text and caption.');
+}
+if (markers.some(marker => !map || !marker.title || !marker.article ||
+  ![marker.x, marker.y].every(value => Number.isFinite(value) && value >= 0 && value <= 1))) {
+  throw new Error('Atlas markers need a map, title, article and image coordinates between zero and one.');
+}
+---
+<section id="atlas">
+  <h2>Interactive atlas</h2>
+  {map ? <div data-atlas>
+    <div class="map-tools" hidden>
+      <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+      <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+      <button type="button" data-zoom="reset">Fit map</button>
+    </div>
+    <p class="muted" id="atlas-instructions" hidden>Drag to pan, or focus the map and use the arrow keys. Use + and − to zoom.</p>
+    <figure>
+      <div class="atlas-viewport" tabindex="0" role="region" aria-label="Fictional map" aria-describedby="atlas-instructions">
+        <div class="atlas-layer" data-width={map.width} data-height={map.height}>
+          <img src={sitePath(map.src)} alt={map.alt} width={map.width} height={map.height} draggable="false" />
+          {markers.map((marker, index) => <a class="marker" href={articlePath(marker.article)}
+            style={{ left: (marker.x * 100) + '%', top: (marker.y * 100) + '%' }}
+            aria-label={marker.title} title={marker.title}>{index + 1}</a>)}
+        </div>
+      </div>
+      <figcaption>{map.caption}</figcaption>
+    </figure>
+    {markers.length > 0 && <section aria-labelledby="map-locations">
+      <h3 id="map-locations">Map locations</h3>
+      <ol>{markers.map(marker => <li><a href={articlePath(marker.article)}>{marker.title}</a></li>)}</ol>
+    </section>}
+  </div> : <p class="notice">Placeholder. The interactive atlas is awaiting the canonical continental map.</p>}
+</section>
+<script>
+  import { fitMap, zoomAt } from '../lib/atlas.mjs';
+  const viewport = document.querySelector<HTMLElement>('.atlas-viewport');
+  const layer = viewport?.querySelector<HTMLElement>('.atlas-layer');
+  if (viewport && layer) {
+    const width = Number(layer.dataset.width);
+    const height = Number(layer.dataset.height);
+    let fit = fitMap(viewport.clientWidth, viewport.clientHeight, width, height);
+    let view = { ...fit };
+    let drag: { id: number; x: number; y: number } | null = null;
+    layer.style.width = width + 'px';
+
+    function paint() {
+      if (!viewport || !layer) return;
+      const minimumVisible = 32;
+      view.x = Math.min(viewport.clientWidth - minimumVisible, Math.max(minimumVisible - width * view.scale, view.x));
+      view.y = Math.min(viewport.clientHeight - minimumVisible, Math.max(minimumVisible - height * view.scale, view.y));
+      layer.style.setProperty('--marker-scale', String(1 / view.scale));
+      layer.style.transform = 'translate(' + view.x + 'px, ' + view.y + 'px) scale(' + view.scale + ')';
+    }
+
+    function reset() {
+      if (!viewport) return;
+      fit = fitMap(viewport.clientWidth, viewport.clientHeight, width, height);
+      view = { ...fit };
+      paint();
+    }
+
+    function zoom(factor: number) {
+      if (!viewport) return;
+      const nextScale = Math.max(fit.scale, Math.min(fit.scale * 8, view.scale * factor));
+      view = zoomAt(view, nextScale, viewport.clientWidth / 2, viewport.clientHeight / 2);
+      paint();
+    }
+
+    viewport.addEventListener('pointerdown', event => {
+      if (!event.isPrimary || event.button !== 0 || (event.target as HTMLElement).closest('a')) return;
+      drag = { id: event.pointerId, x: event.clientX - view.x, y: event.clientY - view.y };
+      viewport.setPointerCapture(event.pointerId);
+    });
+    viewport.addEventListener('pointermove', event => {
+      if (drag?.id !== event.pointerId) return;
+      view.x = event.clientX - drag.x;
+      view.y = event.clientY - drag.y;
+      paint();
+    });
+    viewport.addEventListener('lostpointercapture', () => { drag = null; });
+    viewport.addEventListener('keydown', event => {
+      if (event.target !== viewport) return;
+      const shift = 36;
+      switch (event.key) {
+        case 'ArrowLeft': view.x += shift; break;
+        case 'ArrowRight': view.x -= shift; break;
+        case 'ArrowUp': view.y += shift; break;
+        case 'ArrowDown': view.y -= shift; break;
+        case '+':
+        case '=': zoom(1.25); break;
+        case '-': zoom(0.8); break;
+        case 'Home': reset(); break;
+        default: return;
+      }
+      event.preventDefault();
+      paint();
+    });
+    const atlas = viewport.closest('[data-atlas]');
+    const tools = atlas?.querySelector<HTMLElement>('.map-tools');
+    if (tools) tools.hidden = false;
+    const instructions = atlas?.querySelector<HTMLElement>('#atlas-instructions');
+    if (instructions) instructions.hidden = false;
+    tools?.querySelector('[data-zoom=in]')?.addEventListener('click', () => zoom(1.25));
+    tools?.querySelector('[data-zoom=out]')?.addEventListener('click', () => zoom(0.8));
+    tools?.querySelector('[data-zoom=reset]')?.addEventListener('click', reset);
+    new ResizeObserver(reset).observe(viewport);
+    reset();
+  }
+</script>

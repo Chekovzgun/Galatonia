@@ -1,0 +1,17 @@
+---
+import artwork from '../data/gallery.json';
+import { articlePath, sitePath } from '../lib/navigation.mjs';
+---
+<section id="gallery">
+  <h2>Image gallery</h2>
+  {artwork.length > 0 ? <div class="gallery">
+    {artwork.map(image => <figure>
+      <a href={sitePath(image.src)}><img src={sitePath(image.src)} alt={image.alt} loading="lazy" /></a>
+      <figcaption>
+        {image.caption}
+        {image.credit && <span> · {image.credit}</span>}
+        {image.article && <span> · <a href={articlePath(image.article)}>Related article</a></span>}
+      </figcaption>
+    </figure>)}
+  </div> : <p class="notice">Placeholder. Canonical illustrations and reference images will appear here when supplied.</p>}
+</section>

@@ -1,0 +1,86 @@
+---
+import timeline from '../data/timeline.json';
+import calendar from '../data/calendar.json';
+import { validateTimeline, groupEvents, formatDate } from '../lib/chronology.mjs';
+import { validateCalendar } from '../lib/calendar.mjs';
+import { articlePath, sitePath } from '../lib/navigation.mjs';
+
+validateCalendar(calendar);
+validateTimeline(timeline, calendar);
+const eras = groupEvents(timeline);
+const filters = [
+  { key: 'race', title: 'Race or people', values: timeline.events.flatMap(event => event.races ?? []) },
+  { key: 'civilisation', title: 'Civilisation', values: timeline.events.flatMap(event => event.civilisations ?? []) },
+  { key: 'category', title: 'Event category', values: timeline.events.map(event => event.category) },
+];
+---
+<section id="timeline">
+  <h2>Historical timeline</h2>
+  {timeline.events.length === 0 && <p class="notice">Placeholder. Canonical eras and events are pending.</p>}
+  {eras.length > 0 && <div data-timeline>
+    {timeline.events.length > 0 && <div class="filters" hidden>
+      {filters.map(filter => <label>{filter.title}
+        <select name={filter.key}>
+          <option value="">All</option>
+          {[...new Set(filter.values)].sort((a, b) => a.localeCompare(b)).map(value => <option>{value}</option>)}
+        </select>
+      </label>)}
+      <button type="button" data-reset>Clear filters</button>
+    </div>}
+    <p role="status" hidden data-results></p>
+    {eras.map(era => <details data-era class="panel" open>
+      <summary>{era.title}</summary>
+      {era.description && <p>{era.description}</p>}
+      {era.events.length === 0 && <p class="muted">No events recorded for this era.</p>}
+      <div class="event-list">
+        {era.events.map(event => <details class="event-detail" data-event={JSON.stringify({
+          races: event.races, civilisations: event.civilisations, category: event.category,
+        })}>
+          <summary>{event.title} <span class="muted">({formatDate(event.date, timeline.notation, calendar)})</span></summary>
+          <p>{event.description}</p>
+          {event.figure && <figure>
+            <img src={sitePath(event.figure.src)} alt={event.figure.alt} loading="lazy" />
+            <figcaption>{event.figure.caption}</figcaption>
+          </figure>}
+          {event.article && <p><a href={articlePath(event.article)}>Read the encyclopaedia article</a></p>}
+        </details>)}
+      </div>
+    </details>)}
+  </div>}
+</section>
+<script>
+  import { matchesFilters } from '../lib/chronology.mjs';
+
+  for (const timeline of document.querySelectorAll('[data-timeline]')) {
+    const filters = timeline.querySelector<HTMLElement>('.filters');
+    const results = timeline.querySelector<HTMLElement>('[data-results]');
+    if (!filters || !results) continue;
+    const selects = [...filters.querySelectorAll('select')];
+    filters.hidden = false;
+    results.hidden = false;
+
+    function update() {
+      const selected = Object.fromEntries(selects.map(select => [select.name, select.value]));
+      const filtering = selects.some(select => select.value !== '');
+      let count = 0;
+      for (const era of timeline.querySelectorAll<HTMLDetailsElement>('[data-era]')) {
+        let visible = 0;
+        for (const entry of era.querySelectorAll<HTMLElement>('[data-event]')) {
+          entry.hidden = !matchesFilters(JSON.parse(entry.dataset.event ?? '{}'), selected);
+          if (!entry.hidden) visible++;
+        }
+        era.hidden = filtering && visible === 0;
+        if (filtering && visible > 0) era.open = true;
+        count += visible;
+      }
+      if (results) results.textContent = count ? count + (count === 1 ? ' event' : ' events') : 'No events match these filters.';
+    }
+
+    for (const select of selects) select.addEventListener('change', update);
+    filters.querySelector('[data-reset]')?.addEventListener('click', () => {
+      for (const select of selects) select.value = '';
+      update();
+    });
+    update();
+  }
+</script>

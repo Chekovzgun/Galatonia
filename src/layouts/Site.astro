@@ -1,0 +1,67 @@
+---
+import { sections, sitePath } from '../lib/navigation.mjs';
+import '../styles/site.css';
+const { title, description = 'The Galatonia worldbuilding encyclopaedia.', active = '' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content={description} />
+    <title>{title === 'Galatonia' ? title : title + ' · Galatonia'}</title>
+    <script is:inline>
+      try {
+        const theme = localStorage.getItem('galatonia-theme');
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="top">
+        <a class="brand" href={sitePath()}><span class="brand-mark" aria-hidden="true">G</span><span>Galatonia<small>WORLD ENCYCLOPAEDIA</small></span></a>
+        <div class="tools">
+          <a class="search-link" href={sitePath('search/')}><span class="magnifier" aria-hidden="true"></span> Search</a>
+          <button class="theme" type="button" aria-label="Toggle dark mode" aria-pressed="false"><span aria-hidden="true">◐</span></button>
+        </div>
+      </div>
+    </header>
+    <div class="shell">
+      <aside class="sidebar">
+        <details id="navigation" open>
+          <summary>Browse encyclopaedia</summary>
+          <nav aria-label="Encyclopaedia">
+            <p>CONTENTS</p>
+            <a href={sitePath()} aria-current={active === 'home' ? 'page' : undefined}><span aria-hidden="true">⌂</span>Main Page</a>
+            {sections.map(section => <a href={sitePath(section.slug + '/')} aria-current={active === section.slug ? 'page' : undefined}><span aria-hidden="true">{section.icon}</span>{section.title}</a>)}
+          </nav>
+        </details>
+      </aside>
+      <main id="main" data-pagefind-body>
+        <slot />
+      </main>
+    </div>
+    <footer><div><a href={sitePath()}>Galatonia</a><span>World Encyclopaedia</span></div></footer>
+    <script>
+      const nav = document.querySelector<HTMLDetailsElement>('#navigation');
+      const desktop = matchMedia('(min-width: 900px)');
+      function syncNavigation() { if (nav) nav.open = desktop.matches; }
+      syncNavigation();
+      desktop.addEventListener('change', syncNavigation);
+      const button = document.querySelector<HTMLButtonElement>('.theme');
+      const preferred = matchMedia('(prefers-color-scheme: dark)');
+      const root = document.documentElement;
+      const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : preferred.matches;
+      function syncTheme() { button?.setAttribute('aria-pressed', String(isDark())); }
+      syncTheme();
+      preferred.addEventListener('change', syncTheme);
+      button?.addEventListener('click', () => {
+        root.dataset.theme = isDark() ? 'light' : 'dark';
+        try { localStorage.setItem('galatonia-theme', root.dataset.theme); } catch {}
+        syncTheme();
+      });
+    </script>
+  </body>
+</html>

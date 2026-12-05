@@ -1,0 +1,40 @@
+---
+import { getCollection } from 'astro:content';
+import Site from '../layouts/Site.astro';
+import Timeline from '../components/Timeline.astro';
+import Calendar from '../components/Calendar.astro';
+import Atlas from '../components/Atlas.astro';
+import Gallery from '../components/Gallery.astro';
+import { sections, sitePath, articlePath } from '../lib/navigation.mjs';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  return sections.map(section => ({
+    params: { section: section.slug },
+    props: { section, articles: articles.filter(entry => entry.data.section === section.slug)
+      .sort((a, b) => a.data.title.localeCompare(b.data.title, 'en')) },
+  }));
+}
+
+const { section, articles } = Astro.props;
+const hasTool = ['history', 'geography', 'calendar', 'archives'].includes(section.slug);
+---
+<Site title={section.title} description={section.description} active={section.slug}>
+  <div class="breadcrumb"><a href={sitePath()}>Main Page</a> / {section.title}</div>
+  <header class="article-top">
+    <h1>{section.title}</h1>
+    <p>{section.description}</p>
+  </header>
+  {section.slug === 'history' && <Timeline />}
+  {section.slug === 'geography' && <Atlas />}
+  {section.slug === 'calendar' && <Calendar />}
+  {section.slug === 'archives' && <Gallery />}
+  {(articles.length > 0 || !hasTool) && <section>
+    <h2>Articles</h2>
+    {articles.length ? <ul>
+      {articles.map(entry => <li><a href={articlePath(entry.id)}>{entry.data.title}</a>
+        {entry.data.status === 'placeholder' && <span class="muted"> · Placeholder</span>}
+      </li>)}
+    </ul> : <p class="notice">Placeholder. Canonical articles for this section are pending.</p>}
+  </section>}
+</Site>
