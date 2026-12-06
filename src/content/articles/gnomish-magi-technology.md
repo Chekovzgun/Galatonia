@@ -20,6 +20,7 @@ related:
   - mana-containers
   - gnomish-historical-chronology
   - master-historical-chronology
+  - golems
 ---
 **Gnomish magi-technology** is the engineering tradition of the Gnomes in which magic, machinery, constructs and written technical knowledge are employed in technological development. Its origins precede the Amalgamation, and its subsequent development encompasses Golem technology, magical communications, computation and industrial engineering.
 
@@ -61,7 +62,7 @@ The first Cradle Diplomatic Forum employed messenger Golems between 2300 and 200
 
 The Great Coalition Campaigns of 25–10 B.A. document construction, logistical and military applications. The Great Wall, constructed between 25 and 5 B.A., also received Gnomish machinery, magical constructs and logistical systems.
 
-The precise operation of contemporary Golems, including operator controls and internal power systems, requires dedicated treatment. Earlier project summaries contain provisional details that have not been independently authenticated against the original technical discussion.
+The recovered technology discussion establishes remote operator stations, mana receivers, haptic glove controls, automatic balance and step assistance, and internal mana containers in the documented modern arrangement. See [Golems](/Galatonia/articles/golems/) for the dedicated technical reference and its source limitations.
 
 ## Aux communications and computing
 
@@ -135,4 +136,4 @@ For the broader technological setting, see [Science and Technology of the Known 
 
 Historical dates and developments follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Gnomes, Cradle Parliament, Inked Magic and Mana Containers articles provide the principal supplementary accounts of cultural, institutional and magical principles. The Batch 07 and Batch 08 source inventories record user-attributed summaries concerning Inked Magic, Aux mimicry and the development of computation.
 
-This article retains draft status. Complete original technical transcripts and verbatim codex texts have not been independently recovered. Specific Golem controls, Aux hardware and network protocols are reserved for dedicated articles and further source review. No new invention dates, engineering specifications, industrial institutions or magical mechanisms are introduced.
+This article retains draft status. Complete original technical transcripts and verbatim codex texts have not been independently recovered. Specific Golem controls are addressed in the dedicated Golems article; Aux hardware and network protocols require further source review. No new invention dates, engineering specifications, industrial institutions or magical mechanisms are introduced.

@@ -12,7 +12,7 @@ Dates and historical events follow sources/master-timeline/records.json, the sto
 - 22 November 2026, 16:02 UTC: the Aux Computer evolved through Gnomish forums, with subdivision, search, sorting, information storage, independent retention, verification and ultimately computation.
 - 22 November 2026, 16:06 UTC: the user noted that the origins of Gnomish forums had already been established in the Gnomes discussion.
 
-These are attributed retrieval summaries, not exact quotations. Targeted retrieval did not recover the original detailed passages on Golem controls, Aux Computer hardware, Dwarven propulsion or aviation.
+These are attributed retrieval summaries, not complete transcripts. Initial targeted retrieval did not recover detailed Golem controls, Aux Computer hardware, Dwarven propulsion or aviation. Golem details were subsequently recovered during TEC003 migration.
 
 ## Existing repository articles directly inspected
 
@@ -25,11 +25,16 @@ These are attributed retrieval summaries, not exact quotations. Targeted retriev
 - inked-magic: prepared written words retain precise mana manipulation; supplying mana recreates the effect; Aux mimicry.
 - mana-containers: artificial storage and charging principles; particular device mechanisms are not established by the general article.
 
+## Additional recovered material: TEC003
+
+- Gnomes discussion, 19 November 2026, 09:13 and 09:28 UTC: inherited Golems supported survival and labour, required extensive material, and suffered material-dependent limitations. Wood decayed; rock was strong but difficult to give moving joints. Material and maintenance limitations contributed to the economic appeal of Human labour; unequal exchanges subsequently developed into indentured servitude. The chronological source controls dates.
+- Technology discussion, 23 November 2026, 11:07–11:10 UTC: Golems have mana receivers; controllers sit in a command centre and use haptic gloves, making gestures analogous to sign language rather than using Aux controls. Operators control Golems, with limited automatic balance and step assistance (described as 'dumb' systems). Internal mana containers provide mana. One operator normally controls each Golem, although an operator may attempt multiple with limited complex instructions. The discussion concerns contemporary military Golem arrangements; do not extrapolate all details to early or civilian designs.
+
 ## Earlier project summaries — provisional, targeted recovery still needed
 
 These details are useful for planning the roster, but must be treated as summary-level lore, not as recovered primary passages. Reopen relevant discussions where possible before drafting each technical article.
 
-- Golems: operator stations and haptic glove control, movement and balance assistance, internal mana supply; one operator per Golem in the documented military arrangement. Tactical deployment and weapon configurations belong to Batches 09–10.
+- Golems: previously provisional control and power details are now supported by the recovered user-attributed material above. Tactical deployment and weapon configurations belong to Batches 09–10.
 - Aux Computers: metal table and fixed paper, long inked sentences, micro-inscriptions for memory, addressing analogous to IP, routing and relay stations, data centres and handshakes, unencrypted default network, separately inscribed military networks. The exact mechanisms and terminology remain provisional until verified. Sound transmission through Aux is unreliable due to vibration affecting ink, according to the earlier summary.
 - Dwarven transport: underground trains developed for practical internal transport; steam followed by ink heating and rune-electric rail; robust surface cars developed from train engines. The existing dwarves article corroborates the general progression but not every engineering detail.
 - Aviation: Gnomish limited levitation, Archon Volume Engine hybrid propeller propulsion, luxury passenger aircraft carrying about twenty passengers, potential mana-powered crop dusters and other mixed civilian systems. Earlier summaries distinguish these propulsion approaches; do not assume universal aircraft specifications or assign additional inventor identities.
