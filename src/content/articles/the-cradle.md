@@ -28,6 +28,7 @@ related:
   - archon-territories
   - gnomish-historical-chronology
   - paradisian-pantheon
+  - gnomish-magi-technology
 ---
 The **Cradle** is a mountainous region situated east of the Archon Sphere, constituting the principal geographical homeland of Gnomish civilisation.
 

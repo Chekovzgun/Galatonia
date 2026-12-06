@@ -30,6 +30,7 @@ related:
   - human-historical-chronology
   - gnomish-historical-chronology
   - master-historical-chronology
+  - gnomish-magi-technology
 ---
 The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation.
 

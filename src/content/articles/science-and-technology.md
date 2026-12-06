@@ -18,6 +18,7 @@ related:
   - age-of-gunpowder
   - galatonia-in-1762
   - master-historical-chronology
+  - gnomish-magi-technology
 ---
 **Science and technology in the Known World** encompass conventional mechanical and industrial engineering, magical engineering, extraordinary metallurgy and biological cultivation. By 1762 A.Di., these traditions coexist with railways, automobiles, powered aircraft, firearms, artillery and radio communications.
 
@@ -35,7 +36,7 @@ The construction of the Great Wall in 25–5 B.A. illustrates large-scale cooper
 
 | Field | Established scope |
 | --- | --- |
-| Gnomish Magi-Technology | Integration of magic, machinery and written technical knowledge. |
+| [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) | Integration of magic, machinery and written technical knowledge. |
 | Golems | Magical constructs used in communications, industry and other specialised roles. |
 | Aux Letter Sender | Long-distance written communication through magically linked paper. |
 | Aux Computer | Information storage, processing and computation through magical inscriptions. |
