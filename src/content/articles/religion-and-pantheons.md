@@ -17,6 +17,7 @@ related:
   - mermaids
   - rukia
   - master-historical-chronology
+  - world-tree-worship
 ---
 The **religions and pantheons of the Known World** reflect the diverse ancestral traditions carried through the Amalgamation and the subsequent development of its peoples. Their beliefs, objects of reverence and religious practices differ considerably.
 
@@ -26,7 +27,7 @@ The [definitive master chronology](/Galatonia/articles/master-historical-chronol
 
 | Tradition | Historical association | Principal focus |
 | --- | --- | --- |
-| World Tree | High Elves | Surviving Branches; nature and life |
+| [World Tree Worship](/Galatonia/articles/world-tree-worship/) | High Elves | Surviving Branches; nature and life |
 | Gorgonian faith | Lumos | Gorgos, God of Innovation |
 | Paradisian pantheon | Paradisians | Urdat, Roson and Samithia |
 | Seleminism | Sofogos | Selemina |
