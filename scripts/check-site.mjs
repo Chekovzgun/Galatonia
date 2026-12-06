@@ -14,7 +14,7 @@ const peoples = ['races-and-peoples', 'elves', 'high-elves', 'world-tree', 'huma
 const nations = ["nations-and-civilisations","daelilai","lorelei-conclaves","loretician-empire","arkos-empire","archon-sphere","misan-republic","cradle-parliament","league-of-principalities","algonian-tri-city-kingdom","dwarven-city-states","council-of-city-elders","mesomaic-matriarchy","thalassian-concord"];
 const geography = ["geography-of-the-known-world","atlas-of-the-known-world","the-cradle","misantha-river","the-wall","direwolf-forests","aglecian-mountain-range","archon-territories","rukia","sodono","revitide","mesomaic-coastal-territories"];
 const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week","dating-conventions","historical-eras","elven-historical-chronology","human-historical-chronology","gnomish-historical-chronology","dwarven-historical-chronology","mermaid-historical-chronology","master-historical-chronology"];
-const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith'];
+const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon'];
 routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
@@ -51,7 +51,7 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 // Validate the reciprocal relationship graph for all migrated batches.
 const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion];
-assert.equal(articleIds.length, 67);
+assert.equal(articleIds.length, 68);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');

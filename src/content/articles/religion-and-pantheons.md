@@ -19,6 +19,7 @@ related:
   - master-historical-chronology
   - world-tree-worship
   - gorgonian-faith
+  - paradisian-pantheon
 ---
 The **religions and pantheons of the Known World** reflect the diverse ancestral traditions carried through the Amalgamation and the subsequent development of its peoples. Their beliefs, objects of reverence and religious practices differ considerably.
 
@@ -30,7 +31,7 @@ The [definitive master chronology](/Galatonia/articles/master-historical-chronol
 | --- | --- | --- |
 | [World Tree Worship](/Galatonia/articles/world-tree-worship/) | High Elves | Surviving Branches; nature and life |
 | [Gorgonian faith](/Galatonia/articles/gorgonian-faith/) | Lumos | Gorgos, God of Innovation |
-| Paradisian pantheon | Paradisians | Urdat, Roson and Samithia |
+| [Paradisian Pantheon](/Galatonia/articles/paradisian-pantheon/) | Paradisians | Urdat, Roson and Samithia |
 | Seleminism | Sofogos | Selemina |
 | Tidal Pantheon | Mermaids | Tidal cycles; personal belief and intention |
 | Church of the One-Eyed Serpent | Humans and Mermaids | The One-Eyed Serpent |
