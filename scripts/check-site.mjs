@@ -16,7 +16,8 @@ const geography = ["geography-of-the-known-world","atlas-of-the-known-world","th
 const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week","dating-conventions","historical-eras","elven-historical-chronology","human-historical-chronology","gnomish-historical-chronology","dwarven-historical-chronology","mermaid-historical-chronology","master-historical-chronology"];
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
-routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic].map(id => 'articles/' + id + '/'));
+const technology = ['science-and-technology'];
+routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
@@ -51,8 +52,8 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 
 // Validate the reciprocal relationship graph for all migrated batches.
-const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic];
-assert.equal(articleIds.length, 79);
+const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology];
+assert.equal(articleIds.length, 80);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -224,3 +225,24 @@ assert.match(await sourceArticle('inked-magic'), /Feeding mana into the same pre
 assert.match(await sourceArticle('inked-magic'), /roughly equivalent to that of Incantation Magic/);
 assert.match(await sourceArticle('ley-lines'), /equivalent quantity of mana all at once/);
 console.log('Verified ' + magicReferences + ' canonical event rows across ' + magic.length + ' magic articles, draft status, overview links and key mechanics.');
+
+// Technology migration: canonical citations and editorial status.
+const technologyReferenceCounts = [14];
+let technologyReferences = 0;
+for (const [index, id] of technology.entries()) {
+  const article = await sourceArticle(id);
+  assert.match(article, /^section: magic-technology$/m);
+  assert.match(article, /^status: placeholder$/m);
+  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
+  let count = 0;
+  for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
+    const event = canonical.events.find(e => e.id === eventId);
+    assert.ok(event, id + ': unknown event ' + eventId);
+    assert.equal(date, event.date.label);
+    assert.equal(title, event.title);
+    count++;
+  }
+  assert.equal(count, technologyReferenceCounts[index], id + ': historical reference count');
+  technologyReferences += count;
+}
+console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles and draft status.');
