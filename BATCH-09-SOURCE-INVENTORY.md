@@ -101,10 +101,15 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - The Archon establishment details remain subject to targeted recovery in the dedicated entries; the overview does not resolve the platoon appointment discrepancy or infer national military strengths. Other civilisations receive bounded descriptions consistent with the national articles and canonical record.
 - The index lists the remaining twenty-four proposed article titles without linking to unwritten pages. Links will be added as articles migrate.
 
+## MIL002 — Archon institutional synthesis
+
+- Existing Archon Sphere article and previously recovered Archon Military Lore summaries (24 November 2026) support land, maritime and aerial branches; General Headquarters; the established land formation hierarchy; no brigade echelon; staff-based Field Army Headquarters; lean peacetime administration and wartime personnel reassignment. No new original conversation passage is claimed as recovered for MIL002.
+- The historical rows contextualise political foundation, frontier rivalry, industrial warfare and modernisation; none establishes an armed forces founding date or a specific formation introduction date. Naval and aerial service establishments, constitutional military command authority and national force totals remain unspecified. DSR stays deferred; no tactical or equipment detail is added.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001 migrated. MIL002–MIL025 pending.
+Status: source inventory established; MIL001–MIL002 migrated. MIL003–MIL025 pending.

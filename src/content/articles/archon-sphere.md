@@ -44,6 +44,7 @@ related:
   - powered-aviation
   - volume-engine
   - military-institutions
+  - archon-armed-forces
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
 
@@ -180,7 +181,7 @@ By 1762 A.Di., the Sphere's technological development belongs to the Modern Age,
 
 ## Military institutions
 
-The Archon military constitutes an established national defence institution incorporating land, maritime and aerial service branches.
+The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) constitute an established national defence institution incorporating land, maritime and aerial service branches.
 
 ### General Headquarters
 

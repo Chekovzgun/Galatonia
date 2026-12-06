@@ -20,6 +20,7 @@ related:
   - master-historical-chronology
   - powered-aviation
   - industrial-development-and-technical-exchange
+  - archon-armed-forces
 ---
 **Radio communications** in the Known World employ ordinary radio waves rather than relying upon magical written transmission. Conventional radio constitutes an important component of modern communications technology, particularly within military establishments.
 
