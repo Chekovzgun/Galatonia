@@ -1,0 +1,81 @@
+# Batch 08 — Science and Technology: source inventory and migration plan
+
+## Source hierarchy
+
+Dates and historical events follow sources/master-timeline/records.json, the stored definitive chronology. Original user-attributed excerpts retrieved from Explore World Technology are distinguished from existing repository descriptions and earlier project summaries. None constitutes a complete, independently authenticated original transcript or verbatim codex. Technical articles remain placeholder drafts. Do not silently resolve contradictions between sources.
+
+## Recovered conversation material
+
+- Explore World Technology, 21 November 2026, 18:21 UTC: Gnomes developed Inked Magic. The Aux Letter Sender employs inked connections analogous to wires and Mimicry Magic; writing is repeated at the other end and replies work identically. See Batch 07 source inventory and inked-magic. Do not infer that an analogy to wires necessarily means physically continuous cables.
+- 22 November 2026, 15:57 UTC: ordinary radio waves exist. Mana-powered radio is economically infeasible; conventional radio is the appropriate approach.
+- 22 November 2026, 15:59 UTC: radio primarily serves military purposes; the improved Aux Letter Sender is essentially a computer.
+- 22 November 2026, 16:02 UTC: the Aux Computer evolved through Gnomish forums, with subdivision, search, sorting, information storage, independent retention, verification and ultimately computation.
+- 22 November 2026, 16:06 UTC: the user noted that the origins of Gnomish forums had already been established in the Gnomes discussion.
+
+These are attributed retrieval summaries, not exact quotations. Targeted retrieval did not recover the original detailed passages on Golem controls, Aux Computer hardware, Dwarven propulsion or aviation.
+
+## Existing repository articles directly inspected
+
+- gnomes: early wood and stone Golems; increasingly sophisticated industrial and military platforms; messenger Golems, forums, Aux Letter Sender and Aux Computer; Gnomish engineering distinct from Dwarven manufacturing.
+- dwarves: underground railways; steam, ink-based heating and rune-based electrical rail systems; train engine development contributed to surface automobiles; international adoption. Distinguishes extraordinary smithing from later conventional mechanised manufacturing.
+- ozimanthus: Runic Smithing; precision, material compatibility and qualified Dwarven judgement.
+- forusins: Mana Imbuement during forging; finite and variable material mana capacity, retention and response; qualified smith participation.
+- lekoa: Composite Smithing; intuitive material combination and process; qualified practitioner at relevant stages.
+- mermaids: biological husbandry, specialised organisms including transportation stingrays, and subsequent integration of surface technology.
+- inked-magic: prepared written words retain precise mana manipulation; supplying mana recreates the effect; Aux mimicry.
+- mana-containers: artificial storage and charging principles; particular device mechanisms are not established by the general article.
+
+## Earlier project summaries — provisional, targeted recovery still needed
+
+These details are useful for planning the roster, but must be treated as summary-level lore, not as recovered primary passages. Reopen relevant discussions where possible before drafting each technical article.
+
+- Golems: operator stations and haptic glove control, movement and balance assistance, internal mana supply; one operator per Golem in the documented military arrangement. Tactical deployment and weapon configurations belong to Batches 09–10.
+- Aux Computers: metal table and fixed paper, long inked sentences, micro-inscriptions for memory, addressing analogous to IP, routing and relay stations, data centres and handshakes, unencrypted default network, separately inscribed military networks. The exact mechanisms and terminology remain provisional until verified. Sound transmission through Aux is unreliable due to vibration affecting ink, according to the earlier summary.
+- Dwarven transport: underground trains developed for practical internal transport; steam followed by ink heating and rune-electric rail; robust surface cars developed from train engines. The existing dwarves article corroborates the general progression but not every engineering detail.
+- Aviation: Gnomish limited levitation, Archon Volume Engine hybrid propeller propulsion, luxury passenger aircraft carrying about twenty passengers, potential mana-powered crop dusters and other mixed civilian systems. Earlier summaries distinguish these propulsion approaches; do not assume universal aircraft specifications or assign additional inventor identities.
+- Mermaid biological technology: cultivated organisms and later biological-mechanical integration. The repository supports the general tradition; specific weapons belong to Batch 10.
+- Industrial technology: late 1920s to mid-1930s Earth-equivalent setting in 1762 A.Di. No assumption of exact real-world inventions or uniform technological access across peoples.
+
+## Canonical historical anchors
+
+Select relevant records from the following, preserving exact date labels and titles from records.json. Broader context does not establish precise invention dates for unrecorded mechanisms.
+
+| Topic | Principal event IDs and dates |
+| --- | --- |
+| General technological foundations | event-001 Before 7000 B.A.; event-005 6500–6000 B.A.; event-058 25–5 B.A.; event-128 1041–1080 A.Di.; event-184 1701–1720 A.Di.; event-193 1751–1755 A.Di.; event-200 1762 A.Di. |
+| Golems and communications | event-029 2300–2000 B.A.; event-037 1600–1300 B.A.; event-057 25–10 B.A.; event-074 260–340 A.Di.; event-144 1320–1380 A.Di.; event-155 1477–1500 A.Di. |
+| Dwarven manufacturing | event-001 Before 7000 B.A.; event-072 231–289 A.Di.; event-085 426–481 A.Di.; event-094 592–648 A.Di.; event-102 704 A.Di.; event-194 1754 A.Di. |
+| Railways | event-085 426–481 A.Di.; event-094 592–648 A.Di.; event-111 817 A.Di.; event-118 864–913 A.Di.; event-143 1321–1390 A.Di.; event-191 1742 A.Di. |
+| Automobiles | event-127 1012–1067 A.Di.; event-146 1368 A.Di.; event-147 1391–1435 A.Di.; event-159 1519–1557 A.Di.; event-177 1641–1665 A.Di. |
+| Aviation | event-161 1551–1575 A.Di.; event-163 1576–1600 A.Di.; event-170 1616 A.Di.; event-180 1666–1685 A.Di.; event-193 1751–1755 A.Di. |
+| Radio | event-165 1601–1611 A.Di. (general communications context); event-177 1641–1665 A.Di.; event-186 1721–1740 A.Di.; event-200 1762 A.Di. |
+| Biological technology | event-006 6400–5900 B.A.; event-021 3400–3250 B.A.; event-129 1042 A.Di.; event-142 1290–1340 A.Di.; event-162 1572–1596 A.Di.; event-179 1656 A.Di. |
+
+The Aux Computer's separate invention date, precise radio invention date, individual railway propulsion transition dates and the Volume Engine's invention date are not established by these records.
+
+## Proposed article roster
+
+| ID | Article | Slug |
+| --- | --- | --- |
+| TEC001 | Science and Technology of the Known World | science-and-technology |
+| TEC002 | Gnomish Magi-Technology | gnomish-magi-technology |
+| TEC003 | Golems | golems |
+| TEC004 | Aux Letter Sender | aux-letter-sender |
+| TEC005 | Aux Computer | aux-computer |
+| TEC006 | Aux Communications Networks | aux-communications-networks |
+| TEC007 | Radio Communications | radio-communications |
+| TEC008 | Dwarven Manufacturing and Metallurgy | dwarven-manufacturing-and-metallurgy |
+| TEC009 | Dwarven Railways | dwarven-railways |
+| TEC010 | Automobiles | automobiles |
+| TEC011 | Powered Aviation | powered-aviation |
+| TEC012 | Volume Engine | volume-engine |
+| TEC013 | Mermaid Biological Technology | mermaid-biological-technology |
+| TEC014 | Industrial Development and Technical Exchange | industrial-development-and-technical-exchange |
+
+All articles use magic-technology, placeholder status, reciprocal article links and source-matched historical references. The three Dwarven arts already have cultural articles; TEC008 synthesises and cross-links them rather than duplicating the full entries. Aviation covers the Gnomish approach as well as the Archon approach; TEC012 is a dedicated proposed article whose technical detail depends on available source recovery. Civilian and general technical systems are covered here; military formations, doctrine, specific weapons and tactical equipment are reserved for Batches 09–10. No premature links to unwritten articles.
+
+## Constraints
+
+Do not invent mechanism diagrams, specifications, production quantities, performance numbers, radio frequencies, networking protocols, railway electrification parameters, engine thermodynamics, aircraft capacities beyond sourced examples, or geographic industrial sites. Do not turn the ethnocultural groups Lumos, Paradisians and Sofogos into sovereign states. Distinguish historical dates from contextual evidence; do not silently reconcile the broad Dwarven manufacturing claim with the later chronological record of conventional mechanised industry. If source evidence for a proposed standalone article is insufficient, retain a short clearly provisional reference or defer it rather than pad with invention.
+
+Status: source inventory complete; article migration not begun.
