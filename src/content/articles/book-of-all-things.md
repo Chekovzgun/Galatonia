@@ -11,6 +11,7 @@ related:
   - the-amalgamation
   - racial-interpretations-of-the-amalgamation
   - historical-eras
+  - seleminism
 ---
 The **Book of All Things** is the primordial foundation of existence. It encapsulated everything that could possibly exist, giving rise to infinitely many distinct realities. Its inexplicable Closing precipitated the Amalgamation.
 

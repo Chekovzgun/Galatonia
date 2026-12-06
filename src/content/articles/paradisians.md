@@ -23,6 +23,8 @@ related:
   - archon-territories
   - human-historical-chronology
   - gnomish-historical-chronology
+  - religion-and-pantheons
+  - paradisian-pantheon
 ---
 The **Paradisians** are one of the three principal Human ethnocultural groups of the Known World. Their identity developed from magic-oriented and adaptive Human populations following the Amalgamation. They are widely dispersed and possess diverse political and economic circumstances.
 
@@ -35,6 +37,8 @@ Paradisian populations developed around Elven clans in territories later associa
 Paradisian culture emphasises physical fitness and adaptability. Their versatile magical traditions encompass enhancement and enchanting. Examples of possible capabilities associated with their conditioning and magical practices include acute hearing, night vision and exceptional physical conditioning. These are not universal racial abilities, and their precise biological or magical mechanisms are not established here.
 
 ## Religion
+
+See [Paradisian Pantheon](/Galatonia/articles/paradisian-pantheon/) for the dedicated religious reference.
 
 Paradisian religious traditions include an animal pantheon with three established deities:
 

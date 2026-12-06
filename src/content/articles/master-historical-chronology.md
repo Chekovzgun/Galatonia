@@ -43,6 +43,13 @@ related:
   - council-of-city-elders
   - mesomaic-matriarchy
   - thalassian-concord
+  - religion-and-pantheons
+  - world-tree-worship
+  - gorgonian-faith
+  - paradisian-pantheon
+  - seleminism
+  - tidal-pantheon
+  - church-of-the-one-eyed-serpent
 ---
 Chronological span: c. 7000 B.A.–1762 A.Di. Status: Consolidated historical canon Scope: The complete shared history of the known world, incorporating the Elven, Human, Gnomish, Dwarven and Mermaid civilisations.
 

@@ -28,6 +28,9 @@ related:
   - mesomaic-coastal-territories
   - historical-eras
   - mermaid-historical-chronology
+  - religion-and-pantheons
+  - tidal-pantheon
+  - church-of-the-one-eyed-serpent
 ---
 The **Mermaids** are one of the five principal peoples of the Known World, distinguished by aquatic physiology, predominantly female populations, martial cultures and matriarchal social organisation. Although originating from multiple pre-Amalgamation realities, they constitute a comparatively homogeneous species. Oceanic and River Mermaids are variants of the same species adapted to different aquatic environments.
 
@@ -67,9 +70,13 @@ Traditional Mermaid technology relies upon biological husbandry and specialised 
 
 ### Tidal Pantheon
 
+See [Tidal Pantheon](/Galatonia/articles/tidal-pantheon/) for the dedicated religious reference.
+
 Mermaid religious traditions include a pantheon associated with tidal cycles. Religious practice is deeply personal, with intention and sincerity valued over rigid prescribed rituals. Excellence in combat and the cultivation of coral reefs can both be understood as acts of devotion.
 
 ### One-Eyed Serpent
+
+See [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) for the dedicated religious reference.
 
 The One-Eyed Serpent appeared after the traditional pantheon, around the period of conflict between the Mesomaic Matriarchy and the League of Principalities. Humans and Mermaids converted to the faith, sometimes without apparent previous exposure. The circumstances of its emergence remain unexplained. The Church of the One-Eyed Serpent reflects religious interaction between the two peoples.
 
