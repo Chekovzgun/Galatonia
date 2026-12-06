@@ -86,6 +86,13 @@ These are attributed retrieval summaries, not complete transcripts. Initial targ
 - 09:14:28 UTC: a recovered assistant design proposal describes an internal-combustion engine mechanically driving the propeller, Inked Magic manipulating atmospheric mana to augment airflow and thrust, a dedicated mana container supplying inscriptions, and airframe weight reduction as a separate function. The recovered summary characterises the proposed design as accepted, but the direct approval sequence for each component is not independently available. TEC012 distinguishes this proposal from the directly established hybrid and propeller constraints.
 - No exact thermodynamic cycle, air-volume manipulation procedure, quantitative performance, specific invention date or universal aircraft fit is established. Historical references are contextual aviation milestones. Recovered material is attributed summary evidence, not a complete transcript.
 
+## Additional recovered material: TEC013
+
+- Mermaid discussion, 20 November 2026, 00:03 and 00:47 UTC: Oceanic and River Mermaids are the same species adapted to saltwater and freshwater respectively. Their political institutions differ; the Mesomaic Matriarchy and independent River Matriarchies are not separate species.
+- 00:06:44 UTC: user-attributed recovery describes aquatic cultivation including long flat stingrays bred for transportation (compared functionally to cars), pufferfish bred for a martial application, and cities or housing in caves, coral reefs and underwater ruins. TEC013 preserves civilian husbandry, living transport and settlement uses; specific weapon mechanisms are deferred to Batch 10.
+- 00:32:41 UTC: the user confirms that surface contact permitted incorporation of other technology into Mermaid biological technology over time. The chronology documents pumps, industrial tools, hybrid transportation and uneven adoption. No specific biological or mechanical interfaces, new organism names or quantitative specifications are inferred.
+- The definitive chronology governs dates and distinguishes marine and freshwater developments. The recovered material consists of attributed summaries, not complete authenticated original transcripts. Earlier assistant-proposed dates from the racial chronology are not imported.
+
 ## Earlier project summaries — provisional, targeted recovery still needed
 
 These details are useful for planning the roster, but must be treated as summary-level lore, not as recovered primary passages. Reopen relevant discussions where possible before drafting each technical article.
@@ -94,7 +101,7 @@ These details are useful for planning the roster, but must be treated as summary
 - Aux Computers: metal table and fixed paper, long inked sentences, micro-inscriptions for memory, addressing analogous to IP, routing and relay stations, data centres and handshakes, unencrypted default network, separately inscribed military networks. The exact mechanisms and terminology remain provisional until verified. Sound transmission through Aux is unreliable due to vibration affecting ink, according to the earlier summary.
 - Dwarven transport: the general railway progression and externally supplied, wheel-activated rail inscriptions are now supported by the recovered user-attributed material above. Automobile development, alternative manufacturing approaches and adoption are now addressed by TEC010 with the recovered user-attributed statements above.
 - Aviation: the Gnomish weightlessness inscriptions and mana propulsion, poor scalability, Archon hybrid propeller approach, approximately twenty-passenger luxury aircraft and potential mana-powered crop dusters are now supported by the recovered 24 November material above. TEC012 records the recovered hybrid internal design proposal while retaining provisional status for its individual mechanisms.
-- Mermaid biological technology: cultivated organisms and later biological-mechanical integration. The repository supports the general tradition; specific weapons belong to Batch 10.
+- Mermaid biological technology: TEC013 incorporates recovered user-attributed material on aquatic cultivation, transport stingrays, settlement environments and later integration of surface technology. Specific weapons belong to Batch 10.
 - Industrial technology: late 1920s to mid-1930s Earth-equivalent setting in 1762 A.Di. No assumption of exact real-world inventions or uniform technological access across peoples.
 
 ## Canonical historical anchors
@@ -139,4 +146,4 @@ All articles use magic-technology, placeholder status, reciprocal article links 
 
 Do not invent mechanism diagrams, specifications, production quantities, performance numbers, radio frequencies, networking protocols, railway electrification parameters, engine thermodynamics, aircraft capacities beyond sourced examples, or geographic industrial sites. Do not turn the ethnocultural groups Lumos, Paradisians and Sofogos into sovereign states. Distinguish historical dates from contextual evidence; do not silently reconcile the broad Dwarven manufacturing claim with the later chronological record of conventional mechanised industry; TEC008 records the recovered clarification supporting the coexistence of conventional and extraordinary manufacture. If source evidence for a proposed standalone article is insufficient, retain a short clearly provisional reference or defer it rather than pad with invention.
 
-Status: source inventory complete; TEC001–TEC012 migrated. TEC013–TEC014 pending.
+Status: source inventory complete; TEC001–TEC013 migrated. TEC014 pending.

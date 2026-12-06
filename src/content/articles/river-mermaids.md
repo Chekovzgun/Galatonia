@@ -25,6 +25,7 @@ related:
   - misantha-river
   - mermaid-historical-chronology
   - tidal-pantheon
+  - mermaid-biological-technology
 ---
 The **River Mermaids** are one of the two principal variants of the Mermaid species, distinguished by their adaptation to freshwater environments and comparatively decentralised political organisation. Their independent territorial communities cooperate through the Thalassian Concord.
 
@@ -42,7 +43,7 @@ Riverine territorial leagues facilitate cooperation between communities without 
 
 ## Technology
 
-River Mermaid technological traditions include biological husbandry and the specialised use of aquatic organisms. Freshwater habitats influence the organisms and resources available to their communities. Interaction with surface peoples facilitates technological and cultural exchange.
+River Mermaid technological traditions include biological husbandry and the specialised use of aquatic organisms. See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for the shared tradition and its freshwater applications. Freshwater habitats influence the organisms and resources available to their communities. Interaction with surface peoples facilitates technological and cultural exchange.
 
 ## Age of Catastrophe
 

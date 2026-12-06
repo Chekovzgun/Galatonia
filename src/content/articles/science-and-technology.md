@@ -29,6 +29,7 @@ related:
   - automobiles
   - powered-aviation
   - volume-engine
+  - mermaid-biological-technology
 ---
 **Science and technology in the Known World** encompass conventional mechanical and industrial engineering, magical engineering, extraordinary metallurgy and biological cultivation. By 1762 A.Di., these traditions coexist with railways, automobiles, powered aircraft, firearms, artillery and radio communications.
 
@@ -57,7 +58,7 @@ The construction of the Great Wall in 25–5 B.A. illustrates large-scale cooper
 | [Automobiles](/Galatonia/articles/automobiles/) | Self-propelled vehicles originating in Dwarven surface transport. |
 | [Powered Aviation](/Galatonia/articles/powered-aviation/) | Aircraft developed through aerodynamic experimentation, engine technology and magical propulsion. |
 | [Volume Engine](/Galatonia/articles/volume-engine/) | Archon hybrid propeller propulsion; internal engineering proposal remains provisional. |
-| Mermaid Biological Technology | Cultivated aquatic organisms and integration with mechanical systems. |
+| [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) | Cultivated aquatic organisms and integration with mechanical systems. |
 | Industrial Development and Technical Exchange | Mechanisation, industrial standards, international commerce and technological cooperation. |
 
 ## Magic and technological engineering
