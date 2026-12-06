@@ -14,6 +14,8 @@ related:
   - races-and-peoples
   - racial-interpretations-of-the-amalgamation
   - galatonia-in-1762
+  - paradisians
+  - sofogos
 ---
 The **Lumos** are one of the three principal Human ethnocultural groups. Their identity developed in the northern regions following the Amalgamation and is associated with technological ingenuity, worship of Gorgos and integration into Loretician civilisation.
 
