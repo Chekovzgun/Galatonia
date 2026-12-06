@@ -45,6 +45,12 @@ These are attributed retrieval summaries, not complete transcripts. Initial targ
 - Existing Gnomes and Archon Sphere articles corroborate the use of network infrastructure for written information and the distinction between Archon administrative Aux systems and conventional voice radio. Neither provides a complete network specification.
 - The original detailed passages concerning universal keys, IP-like addressing, routing, relays, data centres, handshakes, unencrypted ordinary networks, separately inscribed military networks and sound interference were not recovered. These mechanisms remain explicitly summary-level, with no extrapolated protocols or numerical specifications. The military separation does not independently establish encryption.
 
+## Additional source review: TEC007
+
+- The previously recovered user-attributed Explore World Technology summaries of 22 November 2026, 15:57–15:59 UTC, establish the existence of ordinary radio waves, the economic infeasibility of mana-powered radio and the principal military application of conventional radio. A new targeted conversation search returned no additional matching passages; these existing attributed summaries are retained without claiming fresh transcript recovery.
+- The Archon Sphere article independently supplies repository-level context for conventional voice radio and written administrative Aux systems. The definitive chronology identifies wider civilian radio adoption in 1641–1665 A.Di. and the growing military importance of radio in 1721–1740 A.Di. The general communications modernisation of 1601–1611 A.Di. is contextual, not an invention date.
+- No radio inventor, equipment design, technical standard, frequency, broadcast institution or precise invention date is established. Military primacy is not interpreted as an exclusive prohibition on civilian use. Economic infeasibility is not interpreted as a physical impossibility of magical radio.
+
 ## Earlier project summaries — provisional, targeted recovery still needed
 
 These details are useful for planning the roster, but must be treated as summary-level lore, not as recovered primary passages. Reopen relevant discussions where possible before drafting each technical article.
@@ -98,4 +104,4 @@ All articles use magic-technology, placeholder status, reciprocal article links 
 
 Do not invent mechanism diagrams, specifications, production quantities, performance numbers, radio frequencies, networking protocols, railway electrification parameters, engine thermodynamics, aircraft capacities beyond sourced examples, or geographic industrial sites. Do not turn the ethnocultural groups Lumos, Paradisians and Sofogos into sovereign states. Distinguish historical dates from contextual evidence; do not silently reconcile the broad Dwarven manufacturing claim with the later chronological record of conventional mechanised industry. If source evidence for a proposed standalone article is insufficient, retain a short clearly provisional reference or defer it rather than pad with invention.
 
-Status: source inventory complete; TEC001–TEC006 migrated. TEC007–TEC014 pending.
+Status: source inventory complete; TEC001–TEC007 migrated. TEC008–TEC014 pending.

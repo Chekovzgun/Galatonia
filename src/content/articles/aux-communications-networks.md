@@ -22,6 +22,7 @@ related:
   - inked-magic
   - archon-sphere
   - master-historical-chronology
+  - radio-communications
 ---
 **Aux communications networks** are the infrastructure associated with the Gnomish development of magical written communication and information processing. They extend the linked-paper principles of the [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) into the communications environment of the [Aux Computer](/Galatonia/articles/aux-computer/).
 
@@ -90,7 +91,7 @@ The principal documented medium of Aux communications is writing. Earlier summar
 
 The original passage explaining this limitation has not been independently recovered. It is retained as a summary-level account rather than a confirmed physical explanation applicable to every inscription or Aux device.
 
-The recovered technology discussion separately identifies ordinary radio waves and describes mana-powered radio as economically infeasible. Conventional radio is principally associated with military communications, although the historical chronology also documents its wider civilian adoption.
+The recovered technology discussion separately identifies ordinary radio waves and describes mana-powered radio as economically infeasible. See [Radio Communications](/Galatonia/articles/radio-communications/) for the dedicated conventional communications reference. Conventional radio is principally associated with military communications, although the historical chronology also documents its wider civilian adoption.
 
 The existing [Archon Sphere](/Galatonia/articles/archon-sphere/) article distinguishes the use of Gnomish-derived Aux systems for written and administrative communications from conventional voice radio. Aux and radio are thus complementary technologies rather than interchangeable transmission systems.
 

@@ -35,6 +35,7 @@ related:
   - gnomish-historical-chronology
   - master-historical-chronology
   - gorgonian-faith
+  - radio-communications
 ---
 The **Loretician Empire** is a major Elven political entity of the Known World, descended from the matriarchal communities of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/).
 

@@ -20,6 +20,7 @@ related:
   - gnomish-historical-chronology
   - master-historical-chronology
   - aux-communications-networks
+  - radio-communications
 ---
 The **Aux Computer** is a Gnomish information-processing device developed through successive improvements to the [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/). Its development extended the capabilities of magical written communications beyond the reproduction of messages, enabling information to be organised, retrieved, retained, verified and ultimately processed through computation.
 
@@ -79,7 +80,7 @@ The Aux Computer belongs to a technological tradition originating in written com
 
 Those details concern the wider [Aux Communications Networks](/Galatonia/articles/aux-communications-networks/) infrastructure. Their precise mechanisms, security properties and network terminology require separate treatment and are not assigned as universal features of every Aux Computer in this article.
 
-The recovered technology discussion separately identifies conventional radio as primarily serving military communications. Aux computing and conventional radio therefore represent distinct technological developments. Their coexistence does not establish that the Aux Computer transmits ordinary radio waves.
+The recovered technology discussion separately identifies [conventional radio](/Galatonia/articles/radio-communications/) as primarily serving military communications. Aux computing and conventional radio therefore represent distinct technological developments. Their coexistence does not establish that the Aux Computer transmits ordinary radio waves.
 
 ## Contemporary significance
 

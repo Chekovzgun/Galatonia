@@ -40,6 +40,7 @@ related:
   - dwarven-historical-chronology
   - master-historical-chronology
   - aux-communications-networks
+  - radio-communications
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
 
@@ -156,7 +157,7 @@ Its technological development encompasses firearms, artillery, automobiles, airc
 
 ### Communications
 
-Conventional radio constitutes an important component of Archon communications technology.
+[Conventional radio](/Galatonia/articles/radio-communications/) constitutes an important component of Archon communications technology.
 
 Gnomish-derived Aux systems are employed for written communications and administrative purposes rather than as substitutes for conventional voice radio.
 
