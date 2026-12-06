@@ -12,6 +12,9 @@ related:
   - galatonia
   - the-amalgamation
   - racial-interpretations-of-the-amalgamation
+  - age-of-catastrophe
+  - aurora
+  - beginning-of-recorded-history
 ---
 **Pre-recorded History** encompasses approximately seven thousand years between the Amalgamation and Aurora's disappearance in 1 A.Di. Surviving peoples recovered from the destruction of their former realities and established the foundations of their civilisations.
 
@@ -67,4 +70,4 @@ Peace treaties followed the defeat of the Demons. Aurora's subsequent disappeara
 
 ## References
 
-Editorial reconstruction from the recovered consolidated master chronology of 20 November 2026, user-established Elven and Human history of 18 November 2026, Dwarven history of 19 November 2026 and project summaries of Gnomish and Mermaid history. The date c. 3000 B.A. is derived from the approximate four-thousand-year interval after the Amalgamation. Other exact pre-recorded dates follow the recovered master chronology and remain subject to verification against its full text. No additional dates have been assigned.
+Editorial reconstruction from the recovered consolidated master chronology of 20 November 2026, user-established Elven and Human history of 18 November 2026, Dwarven history of 19 November 2026 and project summaries of Gnomish and Mermaid history. The date c. 3000 B.A. is derived from the approximate four-thousand-year interval after the Amalgamation. The principal milestones at 650, 30, 2 and 1 B.A. follow the master chronology accepted in the November 20 discussion, as indicated by recovered conversation context. The complete original chronology remains unavailable for direct comparison. No additional dates have been assigned.
