@@ -14,6 +14,7 @@ related:
   - magic-and-mana
   - mana
   - master-historical-chronology
+  - ley-lines
 ---
 **Mana containers** are artificial devices that store mana for subsequent use. Their construction is described as complex, and their existence enables the development of more advanced magical technologies.
 
@@ -57,7 +58,7 @@ The continued presence of ambient mana does not imply that its ordinary density 
 
 Tapping natural ley lines is the most popular method of charging mana containers.
 
-Ley lines are concentrated deposits of mana accumulated through dense mana activity over long periods. Their formation is described by analogy with fossil fuels. These deposits supply a concentration of mana useful for filling artificial containers.
+[Ley lines](/Galatonia/articles/ley-lines/) are concentrated deposits of mana accumulated through dense mana activity over long periods. Their formation is described by analogy with fossil fuels. These deposits supply a concentration of mana useful for filling artificial containers.
 
 Extraction reduces the density of mana available for charging even though ambient mana continues to exist in the surrounding air. Re-seeding a depleted deposit would require releasing an equivalent quantity of mana all at once, making the process financially impractical under the established conditions.
 

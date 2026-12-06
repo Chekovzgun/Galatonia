@@ -23,6 +23,7 @@ related:
   - inked-magic
   - faith-magic
   - mana-containers
+  - ley-lines
 ---
 **Magic and mana** are fundamental elements of the Known World's cultures, natural environment and technological development. The documented magical system distinguishes four disciplines: Incantation Magic, Formulaic Magic, Inked Magic and Faith Magic.
 
@@ -93,7 +94,7 @@ These cultural practices are documented independently of the four-discipline cla
 | Natural mana conversion | Possible, but takes a long time. |
 | Ley-line extraction | The most popular method of charging containers. |
 
-Ley lines are natural deposits formed through dense mana activity over long periods, described by analogy with fossil fuels. Extraction reduces the concentration of mana available for charging even though ambient mana remains present.
+[Ley lines](/Galatonia/articles/ley-lines/) are natural deposits formed through dense mana activity over long periods, described by analogy with fossil fuels. Extraction reduces the concentration of mana available for charging even though ambient mana remains present.
 
 Re-seeding a ley line requires releasing an equivalent quantity of mana all at once. This makes re-seeding financially impractical under the established conditions. Ley lines are therefore not treated as inexhaustible supplies.
 

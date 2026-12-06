@@ -21,6 +21,7 @@ related:
   - inked-magic
   - faith-magic
   - mana-containers
+  - ley-lines
 ---
 **Mana** is a naturally occurring magical resource present within individuals and in the surrounding environment. It is essential to bodily function and is employed in magical practice, magical inscriptions and technological applications.
 
@@ -60,7 +61,7 @@ The sources do not establish a universal ambient mana density, its distribution 
 
 ## Concentrated natural deposits
 
-Ley lines are natural deposits of mana accumulated over long periods through dense mana activity. Their formation over centuries is described by analogy with fossil fuels.
+[Ley lines](/Galatonia/articles/ley-lines/) are natural deposits of mana accumulated over long periods through dense mana activity. Their formation over centuries is described by analogy with fossil fuels.
 
 Extracting mana from these deposits is the most popular method of charging mana containers. Extraction reduces the density of mana available for charging, even though ambient mana remains present in the air.
 
