@@ -19,6 +19,8 @@ related:
   - lorelei-conclaves
   - misan-republic
   - thalassian-concord
+  - misantha-river
+  - the-wall
 ---
 The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history of the Known World. The day of her disappearance established the chronological reference for the new era, beginning in 1 A.Di.
 

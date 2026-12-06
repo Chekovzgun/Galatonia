@@ -32,6 +32,18 @@ related:
   - dwarven-city-states
   - mesomaic-matriarchy
   - thalassian-concord
+  - geography-of-the-known-world
+  - atlas-of-the-known-world
+  - the-cradle
+  - misantha-river
+  - the-wall
+  - direwolf-forests
+  - aglecian-mountain-range
+  - archon-territories
+  - rukia
+  - sodono
+  - revitide
+  - mesomaic-coastal-territories
 ---
 The year **1762 A.Di.** is the contemporary reference point of the Known World and the commencement of the storyline. Approximately nine millennia after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.
 

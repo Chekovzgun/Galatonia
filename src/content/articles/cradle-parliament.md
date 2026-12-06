@@ -23,6 +23,10 @@ related:
   - dwarves
   - council-of-city-elders
   - algonian-tri-city-kingdom
+  - geography-of-the-known-world
+  - atlas-of-the-known-world
+  - the-cradle
+  - the-wall
 ---
 The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation.
 

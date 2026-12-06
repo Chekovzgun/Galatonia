@@ -19,6 +19,8 @@ related:
   - gnomes
   - archon-sphere
   - misan-republic
+  - the-cradle
+  - archon-territories
 ---
 The **Paradisians** are one of the three principal Human ethnocultural groups of the Known World. Their identity developed from magic-oriented and adaptive Human populations following the Amalgamation. They are widely dispersed and possess diverse political and economic circumstances.
 

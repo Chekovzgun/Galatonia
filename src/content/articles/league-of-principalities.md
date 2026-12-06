@@ -20,6 +20,10 @@ related:
   - galatonia-in-1762
   - algonian-tri-city-kingdom
   - mesomaic-matriarchy
+  - rukia
+  - sodono
+  - revitide
+  - mesomaic-coastal-territories
 ---
 The **League of Principalities** was a historical confederation of Human principalities established principally by the Sofogos along the coastal regions of the Known World.
 
@@ -194,9 +198,9 @@ In the working chronology, 719 A.Di. is the proposed year in which Algion establ
 
 | City | Significance |
 | --- | --- |
-| Rukia | Central city and holy city of Selemina |
-| Sodono | Constituent city |
-| Revitide | Constituent city |
+| [Rukia](/Galatonia/articles/rukia/) | Middle hill (working geography); holy city of Selemina |
+| [Sodono](/Galatonia/articles/sodono/) | Constituent city |
+| [Revitide](/Galatonia/articles/revitide/) | Constituent city |
 
 The Kingdom represented the remaining sovereign political expression of the Sofogos following the collapse of the League.
 

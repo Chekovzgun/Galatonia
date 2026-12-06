@@ -22,6 +22,10 @@ related:
   - league-of-principalities
   - algonian-tri-city-kingdom
   - mesomaic-matriarchy
+  - rukia
+  - sodono
+  - revitide
+  - mesomaic-coastal-territories
 ---
 The **Sofogos** are one of the three principal Human ethnocultural groups of the Known World. Their historical development is associated with coastal communities, religious traditions centred on Selemina, relations with Mermaid populations and the emergence of independent Human political institutions.
 

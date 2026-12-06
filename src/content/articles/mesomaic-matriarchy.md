@@ -24,6 +24,10 @@ related:
   - pre-recorded-history
   - galatonia-in-1762
   - thalassian-concord
+  - geography-of-the-known-world
+  - atlas-of-the-known-world
+  - archon-territories
+  - mesomaic-coastal-territories
 ---
 The **Mesomaic Matriarchy** is the principal political entity of the Oceanic Mermaids, exercising authority over extensive maritime territories and conquered coastal regions of the Known World.
 
@@ -225,7 +229,7 @@ The Mesomaic Matriarchy and Thalassian Concord represent distinct traditions of 
 
 While the Matriarchy possesses a centralised maritime hierarchy, the Concord consists of loosely associated River Mermaid communities.
 
-The two powers are rivals but recognise distinct aquatic domains, with Oceanic Mermaids principally associated with maritime environments and River Mermaids with inland waterways.
+Oceanic Mermaids are principally associated with maritime environments and River Mermaids with inland waterways; the precise contemporary diplomatic relationship remains unverified.
 
 ### Algonian Tri-City Kingdom
 

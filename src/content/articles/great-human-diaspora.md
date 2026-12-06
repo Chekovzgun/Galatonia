@@ -26,6 +26,11 @@ related:
   - league-of-principalities
   - algonian-tri-city-kingdom
   - dwarven-city-states
+  - geography-of-the-known-world
+  - archon-territories
+  - rukia
+  - sodono
+  - revitide
 ---
 The **Great Human Diaspora** describes the widespread dispersal of Human populations following the [Amalgamation](/Galatonia/articles/the-amalgamation/). Humans originated from numerous realities and became the most geographically scattered of the five principal peoples. Many survived as minorities among other peoples, while numerous enclaves were destroyed, enslaved or assimilated.
 

@@ -18,6 +18,7 @@ related:
   - galatonia-in-1762
   - races-and-peoples
   - nations-and-civilisations
+  - geography-of-the-known-world
 ---
 The Known World was born from the convergence of countless realities during the Amalgamation. Its geography, inhabitants, natural laws, magical phenomena and religious traditions reflect the disparate worlds from which it was formed.
 
