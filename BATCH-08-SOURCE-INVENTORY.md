@@ -30,6 +30,10 @@ These are attributed retrieval summaries, not complete transcripts. Initial targ
 - Gnomes discussion, 19 November 2026, 09:13 and 09:28 UTC: inherited Golems supported survival and labour, required extensive material, and suffered material-dependent limitations. Wood decayed; rock was strong but difficult to give moving joints. Material and maintenance limitations contributed to the economic appeal of Human labour; unequal exchanges subsequently developed into indentured servitude. The chronological source controls dates.
 - Technology discussion, 23 November 2026, 11:07–11:10 UTC: Golems have mana receivers; controllers sit in a command centre and use haptic gloves, making gestures analogous to sign language rather than using Aux controls. Operators control Golems, with limited automatic balance and step assistance (described as 'dumb' systems). Internal mana containers provide mana. One operator normally controls each Golem, although an operator may attempt multiple with limited complex instructions. The discussion concerns contemporary military Golem arrangements; do not extrapolate all details to early or civilian designs.
 
+## Additional recovered material: TEC004
+
+- Gnomes discussion, 19 November 2026, 11:08 UTC: Aux Letter Sender invented as a magical telegram connecting two pieces of paper by a magical device. Writing on one paper transmits to the other. Improved communications enabled tighter like-minded unions, permanent parties and representative speakers. A targeted retrieval recovered this attributed statement, but did not independently recover the previously inventoried technology discussion about inked connections, mimicry, replies or sound. Retain those earlier summaries with their source limitations, and do not infer a physical cable or an exact invention year; the stored chronology controls the 260–340 A.Di. date range.
+
 ## Earlier project summaries — provisional, targeted recovery still needed
 
 These details are useful for planning the roster, but must be treated as summary-level lore, not as recovered primary passages. Reopen relevant discussions where possible before drafting each technical article.

@@ -20,6 +20,7 @@ related:
   - master-historical-chronology
   - gnomish-magi-technology
   - golems
+  - aux-letter-sender
 ---
 **Science and technology in the Known World** encompass conventional mechanical and industrial engineering, magical engineering, extraordinary metallurgy and biological cultivation. By 1762 A.Di., these traditions coexist with railways, automobiles, powered aircraft, firearms, artillery and radio communications.
 
@@ -39,7 +40,7 @@ The construction of the Great Wall in 25–5 B.A. illustrates large-scale cooper
 | --- | --- |
 | [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) | Integration of magic, machinery and written technical knowledge. |
 | [Golems](/Galatonia/articles/golems/) | Magical constructs used in communications, industry and other specialised roles. |
-| Aux Letter Sender | Long-distance written communication through magically linked paper. |
+| [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) | Long-distance written communication through magically linked paper. |
 | Aux Computer | Information storage, processing and computation through magical inscriptions. |
 | Aux Communications Networks | Infrastructure connecting Aux communications and computing systems. |
 | Radio Communications | Conventional radio waves, particularly important in military communications. |

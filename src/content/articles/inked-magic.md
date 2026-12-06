@@ -20,6 +20,7 @@ related:
   - ozimanthus
   - master-historical-chronology
   - gnomish-magi-technology
+  - aux-letter-sender
 ---
 **Inked Magic** is one of the four documented magical disciplines of the Known World. Developed by the [Gnomes](/Galatonia/articles/gnomes/), it employs written words imbued with mana, allowing the ink to retain the memory or attributes of a spell for subsequent activation.
 
@@ -63,7 +64,7 @@ The Aux Letter Sender is an application of magically linked paper. The recovered
 
 The definitive historical chronology dates the development of the Aux Letter Sender to 260–340 A.Di. This period establishes the development of the communications device, not the invention date of the discipline of Inked Magic.
 
-The detailed operation of linked sheets, the organisation of communications networks and the limitations of transmission belong to the dedicated technological treatment of the Aux Letter Sender.
+See [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) for the documented linked-sheet mechanism and its historical development. Later communications networks require separate treatment.
 
 ### The Aux Computer
 

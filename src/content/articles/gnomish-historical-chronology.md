@@ -43,6 +43,7 @@ related:
   - master-historical-chronology
   - gnomish-magi-technology
   - golems
+  - aux-letter-sender
 ---
 The **Gnomish Historical Chronology** is a thematic reference drawn directly from the [Definitive Historical Timeline of the Amalgamated World](/Galatonia/articles/master-historical-chronology/). It contains 83 selected records from the 200-entry canonical chronology, including shared historical context.
 

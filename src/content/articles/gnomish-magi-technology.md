@@ -21,6 +21,7 @@ related:
   - gnomish-historical-chronology
   - master-historical-chronology
   - golems
+  - aux-letter-sender
 ---
 **Gnomish magi-technology** is the engineering tradition of the Gnomes in which magic, machinery, constructs and written technical knowledge are employed in technological development. Its origins precede the Amalgamation, and its subsequent development encompasses Golem technology, magical communications, computation and industrial engineering.
 
@@ -67,6 +68,8 @@ The recovered technology discussion establishes remote operator stations, mana r
 ## Aux communications and computing
 
 ### Aux Letter Sender
+
+See [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) for the dedicated communications reference.
 
 Gnomish engineers developed the Aux Letter Sender between 260 and 340 A.Di. The device magically links sheets of paper across distance, transforming communications within the Cradle.
 
