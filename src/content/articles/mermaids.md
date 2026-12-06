@@ -31,6 +31,8 @@ related:
   - religion-and-pantheons
   - tidal-pantheon
   - church-of-the-one-eyed-serpent
+  - science-and-technology
+  - mermaid-biological-technology
 ---
 The **Mermaids** are one of the five principal peoples of the Known World, distinguished by aquatic physiology, predominantly female populations, martial cultures and matriarchal social organisation. Although originating from multiple pre-Amalgamation realities, they constitute a comparatively homogeneous species. Oceanic and River Mermaids are variants of the same species adapted to different aquatic environments.
 
@@ -64,7 +66,7 @@ Mermaid settlements employ submerged caves, coral reefs and underwater ruins. La
 
 ## Technology
 
-Traditional Mermaid technology relies upon biological husbandry and specialised uses of aquatic organisms. Established examples include arrow-discharging pufferfish and stingrays used for transportation. Later Mermaid societies incorporated surface mechanical and industrial technologies into their existing biological systems.
+Traditional [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) relies upon biological husbandry and specialised uses of aquatic organisms. Established examples include arrow-discharging pufferfish and stingrays used for transportation. Later Mermaid societies incorporated surface mechanical and industrial technologies into their existing biological systems.
 
 ## Religion
 

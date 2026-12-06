@@ -31,6 +31,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
   - tidal-pantheon
+  - mermaid-biological-technology
 ---
 The **Thalassian Concord** is a loose confederation of River Mermaid communities inhabiting the inland waterways of the Known World.
 
@@ -163,7 +164,7 @@ Specific religious institutions unique to the Concord remain unestablished.
 
 ## Economy and technology
 
-River Mermaid technological traditions encompass the specialised employment and husbandry of aquatic organisms.
+River Mermaid technological traditions encompass the specialised employment and husbandry of aquatic organisms. See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for freshwater husbandry and hybrid infrastructure.
 
 Their freshwater environments influence the biological resources available to their communities.
 

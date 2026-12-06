@@ -38,6 +38,9 @@ related:
   - human-historical-chronology
   - dwarven-historical-chronology
   - master-historical-chronology
+  - dwarven-manufacturing-and-metallurgy
+  - dwarven-railways
+  - automobiles
 ---
 The **Dwarven City-States** are a collection of independent political communities established by the Dwarven peoples following the Amalgamation.
 
@@ -143,9 +146,9 @@ Dwarven industry is founded upon three ancestral manufacturing traditions.
 | [Forusins](/Galatonia/articles/forusins/) | Mana Imbuement |
 | [Lekoa](/Galatonia/articles/lekoa/) | Composite Smithing |
 
-These disciplines constitute the foundations of extraordinary Dwarven manufacturing. The definitive chronology distinguishes qualified smiths' direct participation from the mechanical and conventional industrial production that subsequently developed.
+These disciplines constitute the foundations of ordinary Dwarven manufacturing. The definitive chronology distinguishes specialised stages requiring qualified smiths from the conventional mechanical operations expanded by industrial development.
 
-Industrial machinery may assist Dwarven craftsmen, but specialised craftsmanship remains essential to the application of their respective manufacturing disciplines.
+Industrial machinery may assist Dwarven craftsmen, but specialised craftsmanship remains essential to the application of their respective manufacturing disciplines. See [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) for the technical distinction between extraordinary and conventional production.
 
 The products of Dwarven industry constitute important commodities in their trading relationships with surface civilisations.
 
@@ -161,13 +164,13 @@ Dwarven railway technology progressed through several technological stages, incl
 - Ink-based heating systems.
 - Rune-based electrical rail systems.
 
-Railways constitute an important component of transportation within Dwarven subterranean civilisation.
+[Dwarven Railways](/Galatonia/articles/dwarven-railways/) constitute an important component of transportation within Dwarven subterranean civilisation.
 
 ### Automobiles
 
 Although railways addressed the requirements of underground transportation, surface travel presented different geographical circumstances.
 
-The development of railway engines contributed to the invention of automobiles, which were initially developed for surface transportation.
+The development of railway engines contributed to the invention of [automobiles](/Galatonia/articles/automobiles/), which were initially developed for surface transportation.
 
 Dwarven automotive technology was subsequently adopted by other civilisations through trade and negotiated arrangements.
 

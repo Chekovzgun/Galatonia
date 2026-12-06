@@ -21,6 +21,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
   - church-of-the-one-eyed-serpent
+  - mermaid-biological-technology
 ---
 The **Tidal Pantheon** is the ancestral religious tradition of the [Mermaids](/Galatonia/articles/mermaids/), associated with tidal cycles and a deeply personal understanding of religious devotion. Although Mermaid societies share an understanding of their pantheon and the concept of gods, religious practice is determined principally by an individual's belief and intention.
 

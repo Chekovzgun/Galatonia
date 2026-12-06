@@ -16,7 +16,8 @@ const geography = ["geography-of-the-known-world","atlas-of-the-known-world","th
 const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week","dating-conventions","historical-eras","elven-historical-chronology","human-historical-chronology","gnomish-historical-chronology","dwarven-historical-chronology","mermaid-historical-chronology","master-historical-chronology"];
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
-routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic].map(id => 'articles/' + id + '/'));
+const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
+routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
@@ -51,8 +52,8 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 
 // Validate the reciprocal relationship graph for all migrated batches.
-const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic];
-assert.equal(articleIds.length, 79);
+const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology];
+assert.equal(articleIds.length, 93);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -224,3 +225,38 @@ assert.match(await sourceArticle('inked-magic'), /Feeding mana into the same pre
 assert.match(await sourceArticle('inked-magic'), /roughly equivalent to that of Incantation Magic/);
 assert.match(await sourceArticle('ley-lines'), /equivalent quantity of mana all at once/);
 console.log('Verified ' + magicReferences + ' canonical event rows across ' + magic.length + ' magic articles, draft status, overview links and key mechanics.');
+
+// Technology migration: canonical citations and editorial status.
+const technologyReferenceCounts = [14, 15, 11, 10, 8, 8, 4, 10, 12, 11, 9, 4, 16, 24];
+let technologyReferences = 0;
+for (const [index, id] of technology.entries()) {
+  const article = await sourceArticle(id);
+  assert.match(article, /^section: magic-technology$/m);
+  assert.match(article, /^status: placeholder$/m);
+  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
+  let count = 0;
+  for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
+    const event = canonical.events.find(e => e.id === eventId);
+    assert.ok(event, id + ': unknown event ' + eventId);
+    assert.equal(date, event.date.label);
+    assert.equal(title, event.title);
+    count++;
+  }
+  assert.equal(count, technologyReferenceCounts[index], id + ': historical reference count');
+  technologyReferences += count;
+}
+assert.equal(technology.length, 14);
+assert.equal(technologyReferences, 156);
+// Dwarven manufacturing reconciliation: distinguish mechanical assistance from specialised smithing.
+assert.match(await sourceArticle('dwarven-manufacturing-and-metallurgy'), /three arts are integral to Dwarven manufacturing/);
+assert.match(await sourceArticle('dwarven-manufacturing-and-metallurgy'), /Conventional production in the chronology is read in this stage-level sense/);
+assert.match(await sourceArticle('automobiles'), /machinery can perform supporting stages/);
+assert.match(await sourceArticle('science-and-technology'), /These arts constitute ordinary Dwarven manufacturing practice/);
+const technologyOverview = await sourceArticle('science-and-technology');
+for (const id of technology.slice(1)) assert.ok(technologyOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing technology overview link: ' + id);
+for (const id of technology) {
+  const article = await sourceArticle(id);
+  const refs = [...article.matchAll(/\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)].map(m=>m[1]);
+  assert.equal(refs.length, new Set(refs).size, id + ': duplicate canonical event row');
+}
+console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles, draft status and overview links.');

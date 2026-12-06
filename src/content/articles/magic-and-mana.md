@@ -24,6 +24,7 @@ related:
   - faith-magic
   - mana-containers
   - ley-lines
+  - science-and-technology
 ---
 **Magic and mana** are fundamental elements of the Known World's cultures, natural environment and technological development. The documented magical system distinguishes four disciplines: Incantation Magic, Formulaic Magic, Inked Magic and Faith Magic.
 

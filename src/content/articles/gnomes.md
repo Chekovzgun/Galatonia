@@ -34,6 +34,13 @@ related:
   - magic-and-mana
   - mana
   - inked-magic
+  - science-and-technology
+  - gnomish-magi-technology
+  - golems
+  - aux-letter-sender
+  - aux-computer
+  - aux-communications-networks
+  - powered-aviation
 ---
 The **Gnomes** are one of the five principal peoples of the Known World. They are distinguished by comparatively short lifespans, professional achievement, competitive economic culture and magi-technological expertise. Their principal homeland is the mountainous Cradle.
 
@@ -56,6 +63,8 @@ Their intensely competitive capitalist culture also contributes to economic ineq
 The mountainous Cradle constitutes the principal Gnomish homeland. Its settlements developed distinctive engineering and industrial traditions. Gnomish political organisation is not equivalent to a conventional unified territorial nation-state.
 
 ## Magi-technology
+
+See [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) for the dedicated engineering reference.
 
 Early Gnomish golems were constructed from materials including wood and stone. Subsequent engineering produced more sophisticated industrial and military golem platforms.
 

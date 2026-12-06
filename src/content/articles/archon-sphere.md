@@ -39,6 +39,10 @@ related:
   - human-historical-chronology
   - dwarven-historical-chronology
   - master-historical-chronology
+  - aux-communications-networks
+  - radio-communications
+  - powered-aviation
+  - volume-engine
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
 
@@ -155,13 +159,13 @@ Its technological development encompasses firearms, artillery, automobiles, airc
 
 ### Communications
 
-Conventional radio constitutes an important component of Archon communications technology.
+[Conventional radio](/Galatonia/articles/radio-communications/) constitutes an important component of Archon communications technology.
 
 Gnomish-derived Aux systems are employed for written communications and administrative purposes rather than as substitutes for conventional voice radio.
 
 ### Aviation
 
-Archon aviation employs the Volume Engine, combining magical engineering with propeller-driven aircraft technology.
+Archon aviation employs the [Volume Engine](/Galatonia/articles/volume-engine/), combining magical engineering with propeller-driven aircraft technology. See [Powered Aviation](/Galatonia/articles/powered-aviation/) for the comparison with Gnomish magical flight and wider aviation development.
 
 This approach reflects the broader integration of magical and conventional engineering within Archon industry.
 

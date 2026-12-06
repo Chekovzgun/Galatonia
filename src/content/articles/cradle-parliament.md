@@ -30,6 +30,12 @@ related:
   - human-historical-chronology
   - gnomish-historical-chronology
   - master-historical-chronology
+  - gnomish-magi-technology
+  - golems
+  - aux-letter-sender
+  - aux-computer
+  - aux-communications-networks
+  - industrial-development-and-technical-exchange
 ---
 The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation.
 
@@ -70,6 +76,8 @@ This wartime experience demonstrated the utility of organised professional delib
 ## Development of the Parliament
 
 ### Aux Letter Sender
+
+See [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) for the device's historical and technological development.
 
 The invention of the Aux Letter Sender substantially improved communication between Gnomish communities.
 

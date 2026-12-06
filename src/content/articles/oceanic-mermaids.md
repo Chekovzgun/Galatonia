@@ -25,6 +25,7 @@ related:
   - mesomaic-coastal-territories
   - mermaid-historical-chronology
   - tidal-pantheon
+  - mermaid-biological-technology
 ---
 The **Oceanic Mermaids** are one of the two principal variants of the Mermaid species, distinguished by adaptation to saltwater environments, territorial maritime culture and increasingly centralised political organisation. Their historical development culminated in the Mesomaic Matriarchy.
 
@@ -48,7 +49,7 @@ The Great Oceanic Dominions and wars associated with the Hundred Matriarchs repr
 
 ## Technology
 
-Oceanic Mermaid technological traditions centre on biological husbandry and the specialised employment of marine organisms. Living transportation systems, aquatic organisms employed as weapons and living arsenals illustrate this tradition. Later interaction with surface societies encouraged the integration of mechanical and industrial technologies.
+Oceanic Mermaid technological traditions centre on biological husbandry and the specialised employment of marine organisms. See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for the shared tradition and its marine applications. Living transportation systems, aquatic organisms employed as weapons and living arsenals illustrate this tradition. Later interaction with surface societies encouraged the integration of mechanical and industrial technologies.
 
 ## Religion
 

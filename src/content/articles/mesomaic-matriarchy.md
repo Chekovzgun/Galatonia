@@ -33,6 +33,7 @@ related:
   - master-historical-chronology
   - tidal-pantheon
   - church-of-the-one-eyed-serpent
+  - mermaid-biological-technology
 ---
 The **Mesomaic Matriarchy** is the principal political entity of the Oceanic Mermaids, exercising authority over extensive maritime territories and conquered coastal regions of the Known World.
 
@@ -200,7 +201,7 @@ Mesomaic identity should therefore be distinguished from membership of the Ocean
 
 ## Technology and industry
 
-The Matriarchy's technological traditions are founded upon the specialised employment and husbandry of marine organisms.
+The Matriarchy's technological traditions are founded upon the specialised employment and husbandry of marine organisms. See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for living transportation and hybrid engineering.
 
 Living transportation systems, aquatic weapons and biological equipment constitute important components of Mesomaic technological development.
 

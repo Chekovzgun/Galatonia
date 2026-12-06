@@ -34,6 +34,10 @@ related:
   - historical-eras
   - gnomish-historical-chronology
   - dwarven-historical-chronology
+  - science-and-technology
+  - dwarven-manufacturing-and-metallurgy
+  - dwarven-railways
+  - automobiles
 ---
 The **Dwarves** are one of the five principal peoples of the Known World. Their civilisation is distinguished by subterranean settlements, communal responsibilities, independent city-states and specialised smithing traditions.
 
@@ -51,7 +55,7 @@ Flag-bearers exemplify qualities and values respected by their communities. Elde
 
 ## Smithing traditions
 
-Extraordinary Dwarven manufacturing is founded on three ancestral smithing arts. The definitive chronology distinguishes qualified smiths' direct participation in extraordinary manufacturing from later mechanical and conventional industrial production (704 A.Di. and subsequent periods).
+Dwarven manufacturing is founded on three ancestral smithing arts. The definitive chronology distinguishes specialised stages requiring qualified smiths from conventional mechanical operations, including those expanded by mechanised production in 704 A.Di. and subsequent periods. Machinery assists the manufacturing tradition rather than replacing it.
 
 | Tradition | Principal discipline |
 | --- | --- |
@@ -59,11 +63,11 @@ Extraordinary Dwarven manufacturing is founded on three ancestral smithing arts.
 | Forusins | Mana-imbuing craftsmanship |
 | Lekoa | Composite craftsmanship guided by specialised intuition |
 
-The Ozimanthus employ runes, the Forusins imbue mana into their creations, and the Lekoa rely upon their specialised intuition in composite craftsmanship. Detailed properties and techniques are reserved for dedicated articles.
+The Ozimanthus employ runes, the Forusins imbue mana into their creations, and the Lekoa rely upon their specialised intuition in composite craftsmanship. Detailed properties and techniques are reserved for dedicated articles. See [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) for the relationship between the three arts and conventional production.
 
 ## Transportation
 
-Dwarves developed trains for their underground settlements. Railway technology progressed from steam power through ink-based heating and rune-based electrical rail systems. Development of train engines subsequently contributed to the creation of automobiles for surface travel. Other civilisations adopted Dwarven automotive technology.
+Dwarves developed [trains](/Galatonia/articles/dwarven-railways/) for their underground settlements. Railway technology progressed from steam power through ink-based heating and rune-based electrical rail systems. Development of train engines subsequently contributed to the creation of [automobiles](/Galatonia/articles/automobiles/) for surface travel. Other civilisations adopted Dwarven automotive technology.
 
 ## Surface settlements
 
