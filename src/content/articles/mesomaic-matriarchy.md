@@ -31,6 +31,7 @@ related:
   - human-historical-chronology
   - mermaid-historical-chronology
   - master-historical-chronology
+  - tidal-pantheon
 ---
 The **Mesomaic Matriarchy** is the principal political entity of the Oceanic Mermaids, exercising authority over extensive maritime territories and conquered coastal regions of the Known World.
 

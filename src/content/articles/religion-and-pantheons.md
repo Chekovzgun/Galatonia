@@ -21,6 +21,7 @@ related:
   - gorgonian-faith
   - paradisian-pantheon
   - seleminism
+  - tidal-pantheon
 ---
 The **religions and pantheons of the Known World** reflect the diverse ancestral traditions carried through the Amalgamation and the subsequent development of its peoples. Their beliefs, objects of reverence and religious practices differ considerably.
 
@@ -34,7 +35,7 @@ The [definitive master chronology](/Galatonia/articles/master-historical-chronol
 | [Gorgonian faith](/Galatonia/articles/gorgonian-faith/) | Lumos | Gorgos, God of Innovation |
 | [Paradisian Pantheon](/Galatonia/articles/paradisian-pantheon/) | Paradisians | Urdat, Roson and Samithia |
 | [Seleminism](/Galatonia/articles/seleminism/) | Sofogos | Selemina |
-| Tidal Pantheon | Mermaids | Tidal cycles; personal belief and intention |
+| [Tidal Pantheon](/Galatonia/articles/tidal-pantheon/) | Mermaids | Tidal cycles; personal belief and intention |
 | Church of the One-Eyed Serpent | Humans and Mermaids | The One-Eyed Serpent |
 
 These associations describe historical and cultural relationships rather than the beliefs of every individual. The six entries are the traditions documented in the available sources; the table is not an exhaustive census of all religions.
