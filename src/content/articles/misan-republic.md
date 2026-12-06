@@ -40,6 +40,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
   - mermaid-biological-technology
+  - military-institutions
 ---
 The **Misan Republic** is a riverine political entity of the Known World, established in 761 A.Di. following the successful resistance against the Second Demonic Incursion (751–760 A.Di.) along the Misantha River.
 

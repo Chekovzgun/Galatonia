@@ -95,10 +95,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 | MIL024 | Mesomaic Military Institutions | mesomaic-military-institutions | Maritime and coastal defence; coastal labour legions and political distinctions |
 | MIL025 | Thalassian Military Institutions | thalassian-military-institutions | Independent Matriarchies and riverine defence; no invented central standing army |
 
+## MIL001 — comparative synthesis
+
+- Inspected the eight existing national and communal institution articles, the technology overview and the contemporary setting. The overview synthesises those sources and eighteen canonical historical milestones. No additional original conversation passage is claimed as recovered for MIL001.
+- The Archon establishment details remain subject to targeted recovery in the dedicated entries; the overview does not resolve the platoon appointment discrepancy or infer national military strengths. Other civilisations receive bounded descriptions consistent with the national articles and canonical record.
+- The index lists the remaining twenty-four proposed article titles without linking to unwritten pages. Links will be added as articles migrate.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory and proposed roster established; MIL001–MIL025 pending.
+Status: source inventory established; MIL001 migrated. MIL002–MIL025 pending.

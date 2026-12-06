@@ -43,6 +43,7 @@ related:
   - radio-communications
   - powered-aviation
   - volume-engine
+  - military-institutions
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
 

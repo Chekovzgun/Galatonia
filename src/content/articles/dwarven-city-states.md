@@ -41,6 +41,7 @@ related:
   - dwarven-manufacturing-and-metallurgy
   - dwarven-railways
   - automobiles
+  - military-institutions
 ---
 The **Dwarven City-States** are a collection of independent political communities established by the Dwarven peoples following the Amalgamation.
 

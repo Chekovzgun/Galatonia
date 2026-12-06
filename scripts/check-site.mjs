@@ -17,7 +17,8 @@ const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
-routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology].map(id => 'articles/' + id + '/'));
+const military = ['military-institutions'];
+routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
@@ -52,8 +53,8 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 
 // Validate the reciprocal relationship graph for all migrated batches.
-const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology];
-assert.equal(articleIds.length, 93);
+const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military];
+assert.equal(articleIds.length, 94);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -260,3 +261,26 @@ for (const id of technology) {
   assert.equal(refs.length, new Set(refs).size, id + ': duplicate canonical event row');
 }
 console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles, draft status and overview links.');
+
+// Military migration: source-matched history, editorial status and overview links.
+const militaryReferenceCounts = [18];
+let militaryReferences = 0;
+const militaryOverview = await sourceArticle('military-institutions');
+for (const [index, id] of military.entries()) {
+  const article = await sourceArticle(id);
+  assert.match(article, /^section: military$/m);
+  assert.match(article, /^status: placeholder$/m);
+  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
+  if (index) assert.ok(militaryOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing military overview link: ' + id);
+  const rows = [...article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+  assert.equal(rows.length, militaryReferenceCounts[index], id + ': historical reference count');
+  assert.equal(new Set(rows.map(m=>m[3])).size, rows.length, id + ': duplicate historical row');
+  for (const [, date, title, eventId] of rows) {
+    const event = canonical.events.find(e => e.id === eventId);
+    assert.ok(event, id + ': unknown event ' + eventId);
+    assert.equal(date, event.date.label);
+    assert.equal(title, event.title);
+  }
+  militaryReferences += rows.length;
+}
+console.log('Verified ' + militaryReferences + ' canonical event rows across ' + military.length + ' military articles, draft status and overview links.');

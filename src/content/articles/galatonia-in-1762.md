@@ -59,6 +59,7 @@ related:
   - automobiles
   - powered-aviation
   - industrial-development-and-technical-exchange
+  - military-institutions
 ---
 The year **1762 A.Di.** is the contemporary reference point of the Known World and the commencement of the storyline. Approximately 8,760 years after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.
 
@@ -109,6 +110,8 @@ Historical rivalries include the First Loretician–Archon War (1274–1282 A.Di
 The setting combines industrial capabilities broadly comparable to Earth's late 1920s through mid-1930s with magical disciplines. Dwarven-developed trains and automobiles, propeller-driven aircraft, Gnomish levitation, conventional radio, Aux Letter Senders and Aux Computers coexist. [Civilian flight](/Galatonia/articles/powered-aviation/) is expensive and limited in passenger capacity. Incantation, Formulaic Magic, Inked Magic and Faith Magic support varied technologies according to each civilisation's traditions.
 
 ## Military development
+
+See [Military Institutions of the Known World](/Galatonia/articles/military-institutions/) for the comparative institutional overview.
 
 The Known World is in the Modern Age (1701–1762 A.Di.). Military institutions range from conventional infantry formations and mage corps to golem formations, fortified Dwarven militias and specialised Algonian forces. Military doctrine varies according to geography, industry and magical traditions.
 
