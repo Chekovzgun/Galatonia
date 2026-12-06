@@ -20,6 +20,7 @@ related:
   - formulaic-magic
   - inked-magic
   - faith-magic
+  - mana-containers
 ---
 **Mana** is a naturally occurring magical resource present within individuals and in the surrounding environment. It is essential to bodily function and is employed in magical practice, magical inscriptions and technological applications.
 
@@ -67,7 +68,7 @@ Re-seeding a depleted deposit requires the release of an equivalent quantity of 
 
 ## Artificial storage
 
-Artificial mana containers are complex devices that store mana for technological applications. Three methods of charging are documented:
+[Artificial mana containers](/Galatonia/articles/mana-containers/) are complex devices that store mana for technological applications. Three methods of charging are documented:
 
 | Method | Documented characteristic |
 | --- | --- |

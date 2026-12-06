@@ -22,6 +22,7 @@ related:
   - formulaic-magic
   - inked-magic
   - faith-magic
+  - mana-containers
 ---
 **Magic and mana** are fundamental elements of the Known World's cultures, natural environment and technological development. The documented magical system distinguishes four disciplines: Incantation Magic, Formulaic Magic, Inked Magic and Faith Magic.
 
@@ -84,7 +85,7 @@ These cultural practices are documented independently of the four-discipline cla
 
 ## Mana storage and acquisition
 
-Artificial mana containers are complex devices that permit stored mana to be used in advanced technologies. Three charging methods are documented:
+[Artificial mana containers](/Galatonia/articles/mana-containers/) are complex devices that permit stored mana to be used in advanced technologies. Three charging methods are documented:
 
 | Charging method | Established characteristics |
 | --- | --- |
