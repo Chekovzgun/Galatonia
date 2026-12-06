@@ -8,7 +8,10 @@ const routes = ['', 'history/', 'peoples/', 'nations/', 'geography/', 'military/
 const foundational = ['galatonia', 'book-of-all-things', 'the-amalgamation',
   'racial-interpretations-of-the-amalgamation', 'pre-recorded-history', 'age-of-catastrophe',
   'aurora', 'beginning-of-recorded-history', 'age-of-gunpowder', 'galatonia-in-1762'];
-routes.push(...foundational.map(id => 'articles/' + id + '/'));
+const peoples = ['races-and-peoples', 'elves', 'high-elves', 'world-tree', 'humans',
+  'great-human-diaspora', 'lumos', 'paradisians', 'sofogos', 'gnomes', 'dwarves',
+  'ozimanthus', 'forusins', 'lekoa', 'mermaids', 'oceanic-mermaids', 'river-mermaids'];
+routes.push(...[...foundational, ...peoples].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
