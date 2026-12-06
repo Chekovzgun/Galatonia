@@ -17,6 +17,7 @@ related:
   - human-historical-chronology
   - master-historical-chronology
   - the-cradle
+  - church-of-the-one-eyed-serpent
 ---
 The **Paradisian Pantheon** is an animal pantheon associated with the [Paradisians](/Galatonia/articles/paradisians/), one of the three principal Human ethnocultural groups of the Known World. Three deities are established in the available lore: Urdat, Roson and Samithia.
 

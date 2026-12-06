@@ -20,6 +20,7 @@ related:
   - master-historical-chronology
   - book-of-all-things
   - league-of-principalities
+  - church-of-the-one-eyed-serpent
 ---
 **Seleminism** is the religious tradition centred upon Selemina, historically associated with the [Sofogos](/Galatonia/articles/sofogos/) people. Its followers attribute the creation of the world and the Amalgamation to their deity. Faith Magic associated with Selemina strengthens courage and will among those within an affected area.
 

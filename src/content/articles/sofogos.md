@@ -30,6 +30,7 @@ related:
   - mermaid-historical-chronology
   - religion-and-pantheons
   - seleminism
+  - church-of-the-one-eyed-serpent
 ---
 The **Sofogos** are one of the three principal Human ethnocultural groups of the Known World. Their historical development is associated with coastal communities, religious traditions centred on Selemina, relations with Mermaid populations and the emergence of independent Human political institutions.
 
@@ -50,6 +51,8 @@ Selemina occupies a significant position in Sofogos religious traditions. Follow
 Faith Magic associated with Selemina strengthens courage and will among those within an affected area. The precise range, duration and limitations of this effect are not established here.
 
 ### The Church of the One-Eyed Serpent
+
+See [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) for the dedicated religious reference.
 
 The Church of the One-Eyed Serpent reflects religious interaction between Human and Mermaid populations. The deity appeared after the established Mermaid pantheon, around the period of conflict between the Mesomaic Matriarchy and the League of Principalities.
 

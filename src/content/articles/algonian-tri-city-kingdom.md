@@ -42,6 +42,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
   - seleminism
+  - church-of-the-one-eyed-serpent
 ---
 The **Algonian Tri-City Kingdom**, commonly referred to as Algonia, is the sole exclusively Human kingdom of the contemporary Known World. Established by the Hero Algion following the dissolution of the League of Principalities, the Kingdom comprises the cities of Rukia, Sodono and Revitide.
 
