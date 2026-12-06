@@ -58,7 +58,7 @@ The Dwarven automotive tradition draws upon locomotive engineering and the ances
 
 This comparative characteristic does not establish particular performance statistics, material compositions, vehicle dimensions or a universal manufacturing process.
 
-The user-attributed technology discussion also describes the three ancestral arts as normal Dwarven manufacturing, stating that there is no normal manufacturing without them. The definitive chronology separately distinguishes conventional mechanised production from extraordinary smithing. The relationship between those descriptions, particularly the scope of ancestral craft in otherwise conventional Dwarven vehicle manufacture, remains an editorial question rather than an established universal component requirement.
+The user explicitly stated in the technology discussion of 23 November 2026: “The three smithing arts is normal for Dwarven society. There is no such thing as normal manufacturing without it in their society.” The definitive chronology separately distinguishes conventional mechanised production from extraordinary smithing. The relationship between those descriptions, particularly the scope of ancestral craft in otherwise conventional Dwarven vehicle manufacture, remains an editorial question rather than an established universal component requirement.
 
 See [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) for the wider industrial distinction and its source boundaries.
 

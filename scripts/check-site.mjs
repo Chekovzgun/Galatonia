@@ -245,4 +245,13 @@ for (const [index, id] of technology.entries()) {
   assert.equal(count, technologyReferenceCounts[index], id + ': historical reference count');
   technologyReferences += count;
 }
-console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles and draft status.');
+assert.equal(technology.length, 14);
+assert.equal(technologyReferences, 156);
+const technologyOverview = await sourceArticle('science-and-technology');
+for (const id of technology.slice(1)) assert.ok(technologyOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing technology overview link: ' + id);
+for (const id of technology) {
+  const article = await sourceArticle(id);
+  const refs = [...article.matchAll(/\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)].map(m=>m[1]);
+  assert.equal(refs.length, new Set(refs).size, id + ': duplicate canonical event row');
+}
+console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles, draft status and overview links.');

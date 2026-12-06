@@ -59,7 +59,7 @@ Between 592 and 648 A.Di., Dwarven workshops developed common measurements and m
 
 The first Dwarven mechanised production complexes in 704 A.Di. integrated multiple manufacturing processes within larger facilities. The chronology distinguishes mechanical improvements to conventional production from extraordinary smithing, which continues to require direct qualified craftsmanship.
 
-The precise scope of the three ancestral arts within ordinary Dwarven manufacturing remains an outstanding editorial question, as recorded in [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) and [Automobiles](/Galatonia/articles/automobiles/). Mechanisation is historically established; the exact division between ordinary and extraordinary production is not assumed to be identical in every workshop.
+The precise scope of the three ancestral arts within ordinary Dwarven manufacturing remains an outstanding editorial question, as recorded in [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) and [Automobiles](/Galatonia/articles/automobiles/). The user identifies the arts as normal Dwarven manufacture; the chronology establishes mechanised production and the requirement for qualified participation in extraordinary stages. The existence of ordinary mechanical operations does not independently establish finished products manufactured wholly outside the arts.
 
 ## Expansion of technical exchange
 
@@ -103,7 +103,7 @@ The recovered automotive material identifies purchase, trade, negotiated arrange
 
 The spread of machinery did not require other civilisations to adopt every element of the originating manufacturing tradition. Domestic engineering and magical adaptations contributed to the emergence of distinct industries.
 
-See [Dwarven Railways](/Galatonia/articles/dwarven-railways/) and Automobiles for the development and international adoption of these transportation technologies.
+See [Dwarven Railways](/Galatonia/articles/dwarven-railways/) and [Automobiles](/Galatonia/articles/automobiles/) for the development and international adoption of these transportation technologies.
 
 ## Biological and mechanical integration
 
