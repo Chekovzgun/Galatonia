@@ -11,6 +11,20 @@ related:
   - book-of-all-things
   - racial-interpretations-of-the-amalgamation
   - pre-recorded-history
+  - races-and-peoples
+  - elves
+  - high-elves
+  - world-tree
+  - humans
+  - great-human-diaspora
+  - gnomes
+  - dwarves
+  - ozimanthus
+  - forusins
+  - lekoa
+  - mermaids
+  - oceanic-mermaids
+  - river-mermaids
 ---
 The **Amalgamation** was the primordial cosmological event through which fragments of countless previously independent realities converged into a single existence. It predates recorded history by approximately seven millennia.
 
