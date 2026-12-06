@@ -9,12 +9,14 @@ infobox:
   "Preceding year": "1 B.A."
   "Year zero": "None"
 related:
-  - aurora
-  - age-of-catastrophe
-  - pre-recorded-history
   - galatonia
+  - pre-recorded-history
+  - age-of-catastrophe
+  - aurora
+  - age-of-gunpowder
+  - galatonia-in-1762
 ---
-The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history in Galatonia. The day of her disappearance established the chronological reference for the new era, beginning in 1 A.Di.
+The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history of the Known World. The day of her disappearance established the chronological reference for the new era, beginning in 1 A.Di.
 
 ## Historical background
 
@@ -29,8 +31,9 @@ The A.Di. suffix refers to Aurora's disappearance. Earlier years are designated 
 | c. 7000 B.A. | Approximate period of the Amalgamation |
 | 1 B.A. | Final year of pre-recorded history |
 | 1 A.Di. | Aurora's disappearance |
-| 761 A.Di. | Second Demonic Incursion |
-| 1127 A.Di. | Beginning of the Age of Gunpowder |
+| 676 A.Di. | War of Seas; defeat of the League of Principalities |
+| 761 A.Di. | Foundation of the Misan Republic in connection with the second demonic incursion |
+| c. 1127 A.Di. | Beginning of the Age of Gunpowder |
 | 1762 A.Di. | Storyline reference year |
 
 ## Meaning of recorded history
@@ -43,7 +46,7 @@ Elven societies retained their existing rivalries and institutions. Many Human c
 
 ## Editorial chronology notes
 
-The designation of 1 A.Di., the preceding 1 B.A. and absence of year zero were explicitly accepted by the user on 18 November 2026. The expansion "Anno Discessionis", specific date 1 Aurelis, month names and calendar adoption history appeared in the calendar proposal of 25 November 2026 and are not treated here as confirmed canon. Exact postwar negotiation dates and the proposed Great Peace chronology require verification.
+The designation of 1 A.Di., the preceding 1 B.A. and absence of year zero were explicitly accepted by the user on 18 November 2026. The expansion "Anno Discessionis", specific date 1 Aurelis, month names and calendar adoption history appeared in the calendar proposal of 25 November 2026 and are not treated here as confirmed canon. The Great Peace at 1 B.A. follows the accepted master chronology as indicated by recovered context; precise negotiation dates remain unverified.
 
 ## References
 
