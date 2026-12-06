@@ -17,6 +17,10 @@ related:
   - age-of-catastrophe
   - gnomes
   - galatonia-in-1762
+  - ozimanthus
+  - forusins
+  - lekoa
+  - humans
 ---
 The **Dwarves** are one of the five principal peoples of the Known World. Their civilisation is distinguished by subterranean settlements, communal responsibilities, independent city-states and specialised smithing traditions.
 
