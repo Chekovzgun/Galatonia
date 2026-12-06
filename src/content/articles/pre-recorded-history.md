@@ -15,6 +15,19 @@ related:
   - age-of-catastrophe
   - aurora
   - beginning-of-recorded-history
+  - races-and-peoples
+  - elves
+  - high-elves
+  - humans
+  - great-human-diaspora
+  - gnomes
+  - dwarves
+  - ozimanthus
+  - forusins
+  - lekoa
+  - mermaids
+  - oceanic-mermaids
+  - river-mermaids
 ---
 **Pre-recorded History** encompasses approximately seven thousand years between the Amalgamation and Aurora's disappearance in 1 A.Di. Surviving peoples recovered from the destruction of their former realities and established the foundations of their civilisations.
 
