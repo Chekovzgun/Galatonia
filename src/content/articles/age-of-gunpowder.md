@@ -1,6 +1,6 @@
 ---
 title: "The Age of Gunpowder"
-summary: "The technological era inaugurated by the Gnomish invention of gunpowder 1127 A.Di."
+summary: "The technological era inaugurated by the Gnomish invention of gunpowder in 1127 A.Di."
 section: history
 status: placeholder
 infobox:
@@ -30,7 +30,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The **Age of Gunpowder** began around 1127 A.Di. with the Gnomish invention of gunpowder. Its subsequent diffusion contributed to the transformation of warfare and the development of distinct military-industrial traditions. The era ended in 1282 A.Di. with the conclusion of the First Loretician–Archon War. The Age of Industrialisation followed in 1283 A.Di.
+The **Age of Gunpowder (1127–1282 A.Di.)** began in 1127 A.Di. with the Gnomish invention of gunpowder. Its subsequent diffusion contributed to the transformation of warfare and the development of distinct military-industrial traditions. The era ended in 1282 A.Di. with the conclusion of the First Loretician–Archon War. The Age of Industrialisation followed in 1283 A.Di.
 
 ## Origins and development
 
