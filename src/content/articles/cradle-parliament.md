@@ -34,6 +34,7 @@ related:
   - golems
   - aux-letter-sender
   - aux-computer
+  - aux-communications-networks
 ---
 The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation.
 

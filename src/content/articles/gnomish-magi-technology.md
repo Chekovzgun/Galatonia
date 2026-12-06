@@ -23,6 +23,7 @@ related:
   - golems
   - aux-letter-sender
   - aux-computer
+  - aux-communications-networks
 ---
 **Gnomish magi-technology** is the engineering tradition of the Gnomes in which magic, machinery, constructs and written technical knowledge are employed in technological development. Its origins precede the Amalgamation, and its subsequent development encompasses Golem technology, magical communications, computation and industrial engineering.
 
@@ -84,7 +85,7 @@ The Aux Computer emerged from the development of Gnomish communication and infor
 
 The existing Gnomes article identifies magical inscriptions and network infrastructure as components of the Aux Computer's operation.
 
-The exact hardware, memory mechanisms, addressing procedures and network architecture require separate documentation. The historical chronology dates the Aux Letter Sender, not the separate invention of the Aux Computer.
+See [Aux Computer](/Galatonia/articles/aux-computer/) and [Aux Communications Networks](/Galatonia/articles/aux-communications-networks/) for the documented functions and provisional descriptions of hardware, memory mechanisms, addressing and network architecture. The historical chronology dates the Aux Letter Sender, not the separate invention of the Aux Computer.
 
 ## Professional and industrial organisation
 

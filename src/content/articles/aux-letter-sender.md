@@ -20,6 +20,7 @@ related:
   - gnomish-historical-chronology
   - master-historical-chronology
   - aux-computer
+  - aux-communications-networks
 ---
 The **Aux Letter Sender** is a Gnomish communications device described as a magical telegram. It connects two pieces of paper by magical means, allowing words written upon one sheet to be transmitted to the other.
 
@@ -83,7 +84,7 @@ The invention period of 260–340 A.Di. applies to the Aux Letter Sender. It doe
 
 The original description establishes written communication between linked sheets. It does not establish direct speech transmission, the simultaneous connection of multiple sheets, a standard addressing protocol, encryption, transmission speed or the maximum distance between connected devices.
 
-Earlier project summaries mention difficulties transmitting sound through Aux systems. The underlying detailed passage remains unverified for this article; this limitation is reserved for the dedicated communications treatment rather than assigned as a confirmed property of every Aux Letter Sender.
+Earlier project summaries mention difficulties transmitting sound through Aux systems. The underlying detailed passage remains unverified; see [Aux Communications Networks](/Galatonia/articles/aux-communications-networks/) for its qualified treatment rather than assigning it as a confirmed property of every Aux Letter Sender.
 
 No universal design, physical cable requirement, power supply or manufacturing standard is established by the available material.
 

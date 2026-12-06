@@ -39,6 +39,7 @@ related:
   - human-historical-chronology
   - dwarven-historical-chronology
   - master-historical-chronology
+  - aux-communications-networks
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
 

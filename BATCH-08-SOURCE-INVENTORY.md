@@ -39,6 +39,12 @@ These are attributed retrieval summaries, not complete transcripts. Initial targ
 - Explore World Technology, 22 November 2026, 15:59 UTC: the improved Aux Letter Sender has become the Gnomish equivalent of a computer; radio is primarily military.
 - 22 November 2026, 16:02 UTC: the user described the development from forums through subdivision, search, sorting, holding information, independent retention, verification and computation. Targeted retrieval reconfirmed these attributed statements, but did not independently recover the detailed metal-table, fixed-paper, micro-inscription or network architecture passages. Retain those descriptions as summary-level lore, with no new invention date or engineering specifications.
 
+## Additional recovered material: TEC006
+
+- Targeted retrieval reconfirmed the user-attributed Explore World Technology statements of 21 November 2026, 18:21 UTC (inked connections analogous to wires, Mimicry Magic reproducing writing, replies operating identically), and 22 November 2026, 15:59–16:02 UTC (radio primarily military; evolution of the Aux Letter Sender into a computer through the Gnomish forums).
+- Existing Gnomes and Archon Sphere articles corroborate the use of network infrastructure for written information and the distinction between Archon administrative Aux systems and conventional voice radio. Neither provides a complete network specification.
+- The original detailed passages concerning universal keys, IP-like addressing, routing, relays, data centres, handshakes, unencrypted ordinary networks, separately inscribed military networks and sound interference were not recovered. These mechanisms remain explicitly summary-level, with no extrapolated protocols or numerical specifications. The military separation does not independently establish encryption.
+
 ## Earlier project summaries — provisional, targeted recovery still needed
 
 These details are useful for planning the roster, but must be treated as summary-level lore, not as recovered primary passages. Reopen relevant discussions where possible before drafting each technical article.
@@ -92,4 +98,4 @@ All articles use magic-technology, placeholder status, reciprocal article links 
 
 Do not invent mechanism diagrams, specifications, production quantities, performance numbers, radio frequencies, networking protocols, railway electrification parameters, engine thermodynamics, aircraft capacities beyond sourced examples, or geographic industrial sites. Do not turn the ethnocultural groups Lumos, Paradisians and Sofogos into sovereign states. Distinguish historical dates from contextual evidence; do not silently reconcile the broad Dwarven manufacturing claim with the later chronological record of conventional mechanised industry. If source evidence for a proposed standalone article is insufficient, retain a short clearly provisional reference or defer it rather than pad with invention.
 
-Status: source inventory complete; TEC001–TEC005 migrated. TEC006–TEC014 pending.
+Status: source inventory complete; TEC001–TEC006 migrated. TEC007–TEC014 pending.
