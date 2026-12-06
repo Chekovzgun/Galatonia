@@ -59,7 +59,7 @@ The documented comparison between incantation and formulaic fireball casting ill
 
 ### Inked Magic
 
-Inked Magic was developed by the Gnomes. Written words are imbued with mana, allowing the ink to retain a spell's memory or magical attributes for subsequent activation.
+Inked Magic was developed by the Gnomes. Written words are imbued with mana, allowing the ink to retain a spell's memory, magical attributes and precise mana manipulation. Supplying mana to the prepared word immediately recreates the effect, with roughly equivalent mana expenditure to Incantation Magic.
 
 The discipline has applications in magical engineering. The Gnomish Aux Letter Sender, which uses magically linked sheets of paper, employs related mimicry principles. The historical record dates the development of that device to 260–340 A.Di.; this is not a confirmed invention date for Inked Magic itself.
 

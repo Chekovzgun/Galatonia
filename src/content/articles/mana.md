@@ -82,7 +82,7 @@ The sources do not specify container capacity, charging rates, storage losses, c
 | --- | --- |
 | [Incantation Magic](/Galatonia/articles/incantation-magic/) | Uses the caster's internal mana with the appropriate spoken words. |
 | [Formulaic Magic](/Galatonia/articles/formulaic-magic/) | Uses personal mana to manipulate surrounding mana through equations. |
-| [Inked Magic](/Galatonia/articles/inked-magic/) | Imbues written words with mana so that the ink retains a spell's memory or attributes. |
+| [Inked Magic](/Galatonia/articles/inked-magic/) | Retains a spell's memory or attributes in ink; supplying mana to the prepared word immediately recreates the effect. |
 | Faith Magic | Channels divine power through prayer or ritual; the exact relationship to internal mana expenditure remains unspecified. |
 
 For an overview of the four disciplines, see [Magic and Mana of the Known World](/Galatonia/articles/magic-and-mana/).

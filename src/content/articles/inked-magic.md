@@ -8,7 +8,8 @@ infobox:
   "Development": "Gnomes"
   "Medium": "Mana-imbued written words"
   "Principle": "Retention of a spell's memory or attributes"
-  "Activation": "Subsequent activation of the retained magical effect"
+  "Activation": "Mana supplied to the prepared inked word"
+  "Mana expenditure": "Roughly equivalent to Incantation Magic"
   "Related technology": "Aux Letter Sender"
   "Exact invention date": "Unspecified"
 related:
@@ -35,7 +36,7 @@ The retained memory or attribute is a documented property of the discipline. No 
 
 The written representation of a spell and its imbuement with mana establish the basis of Inked Magic. The resulting inscription retains magical information or attributes for subsequent activation.
 
-The recovered accounts do not specify a universal activation procedure. The conditions that trigger an inscription, the requirements for supplying further mana and the persistence of the retained attributes depend on details not fully established in the source material.
+The ink retains the precise mana manipulation associated with the spell. Feeding mana into the same prepared inked word immediately recreates its effect; the documented example is a fireball. The source describes mana expenditure as roughly equivalent to that of Incantation Magic. The persistence of the retained attributes and any separate preparation costs remain unspecified.
 
 In particular, the retention of magical attributes does not establish that every inscription is indefinitely reusable, continuously active, independent of an energy supply, or capable of activation at arbitrary distances.
 
@@ -45,7 +46,7 @@ No standard numerical limit for the number of activations, inscription lifetime,
 
 [Incantation Magic](/Galatonia/articles/incantation-magic/) produces effects through spoken words and sufficient internal mana. Inked Magic instead employs writing imbued with mana to retain a spell's memory or attributes.
 
-The two disciplines therefore differ in their documented means of applying magical words. The sources do not establish that every spoken incantation can be transcribed into a functional inscription without modification, or that the same requirements govern every written and spoken spell.
+The two disciplines therefore differ in their documented means of applying magical words, while having roughly equivalent mana expenditure in the recovered comparison. The sources do not establish that every spoken incantation can be transcribed into a functional inscription without modification, or that the same requirements govern every written and spoken spell.
 
 For the properties of mana and the limitations of internal reserves, see [Mana](/Galatonia/articles/mana/).
 
@@ -57,7 +58,7 @@ The definitive historical chronology identifies ancestral Gnomish civilisations 
 
 ### The Aux Letter Sender
 
-The Aux Letter Sender is an application of magically linked paper. The recovered source material associates its operation with mimicry related to the principles of Inked Magic.
+The Aux Letter Sender is an application of magically linked paper. The recovered source material associates its operation with mimicry magic. It describes long inked connections analogous to wires rather than fibre or electrical lines: writing at one end is automatically reproduced at the other, and replies work identically. This analogy does not establish a requirement for a physically continuous ink cable.
 
 The definitive historical chronology dates the development of the Aux Letter Sender to 260–340 A.Di. This period establishes the development of the communications device, not the invention date of the discipline of Inked Magic.
 
@@ -101,6 +102,6 @@ The following events provide historical context for magical writing, engineering
 
 ## References and editorial scope
 
-Historical context follows the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The Gnomish origin of Inked Magic, the imbuement of written words with mana, the retention of spell memory or attributes and the related mimicry of the Aux Letter Sender follow the recovered user-attributed material catalogued in the Batch 07 source inventory, based on the Explore World Technology discussion of 21 November 2026 at 18:21 UTC. Existing Gnomes and Ozimanthus articles supply supplementary context.
+Historical context follows the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The Gnomish origin of Inked Magic, the imbuement of written words with mana, the retention of spell memory or attributes the immediate recreation of an effect when mana is supplied, roughly equivalent expenditure to Incantation Magic, and the mimicry of the Aux Letter Sender follow the recovered user-attributed material catalogued in the Batch 07 source inventory, based on the Explore World Technology discussion of 21 November 2026 at 18:21 UTC. Existing Gnomes and Ozimanthus articles supply supplementary context.
 
-The inventory contains recovered summaries rather than complete original transcripts or independently authenticated verbatim codex text. This article retains draft status. No additional ink formulation, activation procedure, numerical mana cost, durability guarantee, discovery date or unconfirmed relationship with Dwarven Runic Smithing is introduced.
+The inventory contains recovered summaries rather than complete original transcripts or independently authenticated verbatim codex text. This article retains draft status. No additional ink formulation, unsupported activation procedure, numerical mana cost, durability guarantee, discovery date or unconfirmed relationship with Dwarven Runic Smithing is introduced.
