@@ -1,7 +1,21 @@
 {
   "configured": false,
-  "months": [null, null, null, null, null, null, null, null, null, null, null, null],
+  "months": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
   "weekdays": [],
   "epoch": null,
-  "leapRule": null
+  "leapRule": null,
+  "yearZero": false
 }

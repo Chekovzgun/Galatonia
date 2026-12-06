@@ -1,5 +1,247 @@
 {
-  "notation": { "label": "A.Di", "position": "suffix" },
-  "eras": [],
-  "events": []
+  "notation": {
+    "label": "A.Di.",
+    "position": "suffix"
+  },
+  "eras": [
+    {
+      "id": "pre-recorded",
+      "title": "Pre-recorded History",
+      "order": 1,
+      "description": "From the Amalgamation to Aurora's disappearance. Dates are retrospective; approximate dates are indicated."
+    },
+    {
+      "id": "recorded",
+      "title": "Recorded History",
+      "order": 2,
+      "description": "From Aurora's disappearance to the beginning of the Age of Gunpowder."
+    },
+    {
+      "id": "gunpowder",
+      "title": "Age of Gunpowder",
+      "order": 3,
+      "description": "The technological era inaugurated by the Gnomish invention of gunpowder around 1127 A.Di."
+    }
+  ],
+  "events": [
+    {
+      "id": "amalgamation",
+      "title": "The Amalgamation",
+      "era": "pre-recorded",
+      "order": 10,
+      "description": "Surviving fragments of previously independent realities converged following the Closing of the Book of All Things.",
+      "category": "Cosmology",
+      "date": {
+        "kind": "pre-recorded",
+        "label": "7000 B.A.",
+        "approximate": true
+      },
+      "races": [
+        "Elves",
+        "Humans",
+        "Gnomes",
+        "Dwarves",
+        "Mermaids"
+      ],
+      "civilisations": [],
+      "article": "the-amalgamation"
+    },
+    {
+      "id": "dwarven-emergence",
+      "title": "Dwarven contact with surface peoples",
+      "era": "pre-recorded",
+      "order": 20,
+      "description": "Approximately four millennia after the Amalgamation, Dwarven communities established contact with surface peoples. The displayed date is a derived approximation.",
+      "category": "Exploration",
+      "date": {
+        "kind": "pre-recorded",
+        "label": "3000 B.A.",
+        "approximate": true
+      },
+      "races": [
+        "Dwarves",
+        "Gnomes",
+        "Elves",
+        "Humans"
+      ],
+      "civilisations": [],
+      "article": "pre-recorded-history"
+    },
+    {
+      "id": "catastrophe",
+      "title": "Beginning of the Age of Catastrophe",
+      "era": "pre-recorded",
+      "order": 30,
+      "description": "The emergence of Demons threatened the peoples of the Known World.",
+      "category": "Conflict",
+      "date": {
+        "kind": "pre-recorded",
+        "label": "650 B.A."
+      },
+      "races": [
+        "Elves",
+        "Humans",
+        "Gnomes",
+        "Dwarves",
+        "Mermaids"
+      ],
+      "civilisations": [],
+      "article": "age-of-catastrophe"
+    },
+    {
+      "id": "auroras-alliance",
+      "title": "Formation of Aurora's Alliance",
+      "era": "pre-recorded",
+      "order": 40,
+      "description": "Aurora united Elves, Humans, Gnomes, Dwarves and River Mermaid communities against the Demons.",
+      "category": "Diplomacy",
+      "date": {
+        "kind": "pre-recorded",
+        "label": "30 B.A."
+      },
+      "races": [
+        "Elves",
+        "Humans",
+        "Gnomes",
+        "Dwarves",
+        "Mermaids"
+      ],
+      "civilisations": [],
+      "article": "aurora"
+    },
+    {
+      "id": "demonic-defeat",
+      "title": "Defeat of the demonic threat",
+      "era": "pre-recorded",
+      "order": 50,
+      "description": "Aurora's alliance drove away the Demons, ending the immediate threat.",
+      "category": "Conflict",
+      "date": {
+        "kind": "pre-recorded",
+        "label": "2 B.A."
+      },
+      "races": [
+        "Elves",
+        "Humans",
+        "Gnomes",
+        "Dwarves",
+        "Mermaids"
+      ],
+      "civilisations": [],
+      "article": "age-of-catastrophe"
+    },
+    {
+      "id": "great-peace",
+      "title": "The Great Peace",
+      "era": "pre-recorded",
+      "order": 60,
+      "description": "Peace accords followed the defeat of the Demons, establishing a precedent for inter-civilisational cooperation.",
+      "category": "Diplomacy",
+      "date": {
+        "kind": "pre-recorded",
+        "label": "1 B.A."
+      },
+      "races": [
+        "Elves",
+        "Humans",
+        "Gnomes",
+        "Dwarves",
+        "Mermaids"
+      ],
+      "civilisations": [],
+      "article": "age-of-catastrophe"
+    },
+    {
+      "id": "auroras-disappearance",
+      "title": "Disappearance of Aurora",
+      "era": "recorded",
+      "order": 70,
+      "description": "Aurora's disappearance established the chronological reference for recorded history.",
+      "category": "Chronology",
+      "date": {
+        "kind": "dated",
+        "year": 1
+      },
+      "races": [
+        "Elves"
+      ],
+      "civilisations": [],
+      "article": "beginning-of-recorded-history"
+    },
+    {
+      "id": "war-of-seas",
+      "title": "War of Seas: defeat of the League of Principalities",
+      "era": "recorded",
+      "order": 80,
+      "description": "The League's defeat preceded its subsequent dissolution and the establishment of the Algonian Tri-City Kingdom. The precise dissolution and founding dates are not assigned here.",
+      "category": "Conflict",
+      "date": {
+        "kind": "dated",
+        "year": 676
+      },
+      "races": [
+        "Humans",
+        "Mermaids"
+      ],
+      "civilisations": [
+        "League of Principalities",
+        "Mesomaic Matriarchy"
+      ],
+      "article": "galatonia-in-1762"
+    },
+    {
+      "id": "misan-republic",
+      "title": "Foundation of the Misan Republic",
+      "era": "recorded",
+      "order": 90,
+      "description": "The Republic's foundation in 761 A.Di. was associated with resistance to the Second Demonic Incursion. The incursion's exact start and end dates remain unassigned.",
+      "category": "Political development",
+      "date": {
+        "kind": "dated",
+        "year": 761
+      },
+      "races": [
+        "Elves",
+        "Humans",
+        "Mermaids"
+      ],
+      "civilisations": [
+        "Misan Republic"
+      ],
+      "article": "beginning-of-recorded-history"
+    },
+    {
+      "id": "gunpowder",
+      "title": "Invention of gunpowder",
+      "era": "gunpowder",
+      "order": 100,
+      "description": "The Gnomish invention of gunpowder inaugurated the Age of Gunpowder.",
+      "category": "Technology",
+      "date": {
+        "kind": "dated",
+        "year": 1127,
+        "approximate": true
+      },
+      "races": [
+        "Gnomes"
+      ],
+      "civilisations": [],
+      "article": "age-of-gunpowder"
+    },
+    {
+      "id": "storyline",
+      "title": "Storyline commencement",
+      "era": "gunpowder",
+      "order": 110,
+      "description": "The contemporary historical reference year of the setting.",
+      "category": "Chronology",
+      "date": {
+        "kind": "dated",
+        "year": 1762
+      },
+      "races": [],
+      "civilisations": [],
+      "article": "galatonia-in-1762"
+    }
+  ]
 }
