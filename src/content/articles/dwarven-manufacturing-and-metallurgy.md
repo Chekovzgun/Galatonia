@@ -24,6 +24,7 @@ related:
   - dwarven-railways
   - automobiles
   - powered-aviation
+  - industrial-development-and-technical-exchange
 ---
 **Dwarven manufacturing and metallurgy** encompass conventional mechanical engineering and three ancestral disciplines of extraordinary craftsmanship. These disciplines are the Runic Smithing of the Ozimanthus, the Mana Imbuement of the Forusins and the Composite Smithing of the Lekoa.
 
@@ -109,7 +110,7 @@ These developments establish the coexistence of industrial scale and specialised
 
 The [Dwarven City-States](/Galatonia/articles/dwarven-city-states/) remain politically independent. Their shared manufacturing traditions and economic cooperation do not constitute a single national industrial authority.
 
-The expansion of technical exchange between 1041 and 1080 A.Di. brought Dwarven metallurgy into closer interaction with Gnomish experimentation and Elven magical engineering. Workshops developed new approaches to machinery, materials and production.
+The [expansion of technical exchange](/Galatonia/articles/industrial-development-and-technical-exchange/) between 1041 and 1080 A.Di. brought Dwarven metallurgy into closer interaction with Gnomish experimentation and Elven magical engineering. Workshops developed new approaches to machinery, materials and production.
 
 Dwarven manufacturing remains distinct from [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/), although cooperation and the exchange of knowledge contribute to technological development.
 

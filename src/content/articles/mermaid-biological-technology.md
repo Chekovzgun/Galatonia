@@ -21,6 +21,7 @@ related:
   - tidal-pantheon
   - misan-republic
   - master-historical-chronology
+  - industrial-development-and-technical-exchange
 ---
 **Mermaid biological technology** encompasses the cultivation and specialised employment of aquatic organisms for practical purposes. Its foundations precede the Amalgamation and remain central to the technological traditions of both Oceanic and River Mermaids.
 
@@ -122,7 +123,7 @@ These developments are relevant to the history of biological engineering. Specif
 
 ## Contemporary significance
 
-By 1762 A.Di., Mermaid civilisation retains its distinctive biological engineering traditions while participating in the wider technological exchange of the Known World.
+By 1762 A.Di., Mermaid civilisation retains its distinctive biological engineering traditions while participating in the wider [technological exchange](/Galatonia/articles/industrial-development-and-technical-exchange/) of the Known World.
 
 Biological husbandry remains important to settlement infrastructure, transportation and subsistence. The incorporation of selected surface technologies expands the available engineering approaches without eliminating the importance of cultivated organisms.
 

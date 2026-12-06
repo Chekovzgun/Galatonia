@@ -21,6 +21,7 @@ related:
   - radio-communications
   - master-historical-chronology
   - volume-engine
+  - industrial-development-and-technical-exchange
 ---
 **Powered aviation** comprises the technologies developed to sustain and propel aircraft within the Known World. Its emergence is dated to 1551–1575 A.Di., when Gnomish aerodynamic experimentation and Dwarven engine technology contributed to the development of powered aircraft.
 

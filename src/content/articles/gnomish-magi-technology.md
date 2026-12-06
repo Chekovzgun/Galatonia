@@ -27,6 +27,7 @@ related:
   - dwarven-manufacturing-and-metallurgy
   - powered-aviation
   - volume-engine
+  - industrial-development-and-technical-exchange
 ---
 **Gnomish magi-technology** is the engineering tradition of the Gnomes in which magic, machinery, constructs and written technical knowledge are employed in technological development. Its origins precede the Amalgamation, and its subsequent development encompasses Golem technology, magical communications, computation and industrial engineering.
 
@@ -104,7 +105,7 @@ The invention of gunpowder in 1127 A.Di. illustrates the significance of indepen
 
 ## Industrial development and technical exchange
 
-Gnomish engineering developed through interaction with other technological traditions. During 1041–1080 A.Di., Gnomish experimentation, Dwarven metallurgy and Elven magical engineering increasingly influenced one another. This exchange contributed to developments in machinery, materials and industrial production.
+Gnomish engineering developed through interaction with other technological traditions. See [Industrial Development and Technical Exchange](/Galatonia/articles/industrial-development-and-technical-exchange/) for the wider historical context. During 1041–1080 A.Di., Gnomish experimentation, Dwarven metallurgy and Elven magical engineering increasingly influenced one another. This exchange contributed to developments in machinery, materials and industrial production.
 
 Between 1320 and 1380 A.Di., the integration of Golems and gunpowder encouraged closer cooperation between specialist blocs. Constructs continued to serve equipment transportation, engineering and industrial functions.
 

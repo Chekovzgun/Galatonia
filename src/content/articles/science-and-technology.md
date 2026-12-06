@@ -30,6 +30,7 @@ related:
   - powered-aviation
   - volume-engine
   - mermaid-biological-technology
+  - industrial-development-and-technical-exchange
 ---
 **Science and technology in the Known World** encompass conventional mechanical and industrial engineering, magical engineering, extraordinary metallurgy and biological cultivation. By 1762 A.Di., these traditions coexist with railways, automobiles, powered aircraft, firearms, artillery and radio communications.
 
@@ -59,7 +60,7 @@ The construction of the Great Wall in 25–5 B.A. illustrates large-scale cooper
 | [Powered Aviation](/Galatonia/articles/powered-aviation/) | Aircraft developed through aerodynamic experimentation, engine technology and magical propulsion. |
 | [Volume Engine](/Galatonia/articles/volume-engine/) | Archon hybrid propeller propulsion; internal engineering proposal remains provisional. |
 | [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) | Cultivated aquatic organisms and integration with mechanical systems. |
-| Industrial Development and Technical Exchange | Mechanisation, industrial standards, international commerce and technological cooperation. |
+| [Industrial Development and Technical Exchange](/Galatonia/articles/industrial-development-and-technical-exchange/) | Mechanisation, industrial standards, international commerce and technological cooperation. |
 
 ## Magic and technological engineering
 
@@ -121,7 +122,7 @@ Recovered user-attributed material identifies Gnomish magical flight using weigh
 
 Gnomish inventors developed gunpowder in 1127 A.Di., inaugurating the [Age of Gunpowder](/Galatonia/articles/age-of-gunpowder/). The chronology identifies applications in mining, construction, excavation and warfare. Detailed weapon systems belong to the dedicated military-equipment references.
 
-Increasing technical exchange among Gnomish, Dwarven and Elven practitioners accelerated developments in machinery, materials and production. Later industrial expansion brought wider use of railways, automobiles, electrical systems, communications networks and increasingly sophisticated manufacturing.
+Increasing technical exchange among Gnomish, Dwarven and Elven practitioners accelerated developments in machinery, materials and production. See [Industrial Development and Technical Exchange](/Galatonia/articles/industrial-development-and-technical-exchange/) for the wider historical synthesis. Later industrial expansion brought wider use of railways, automobiles, electrical systems, communications networks and increasingly sophisticated manufacturing.
 
 The contemporary technological landscape remains uneven. In 1762 A.Di., the different civilisations possess distinct industrial traditions, political arrangements and geographical circumstances. See [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/) for the wider contemporary setting.
 

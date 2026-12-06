@@ -93,6 +93,13 @@ These are attributed retrieval summaries, not complete transcripts. Initial targ
 - 00:32:41 UTC: the user confirms that surface contact permitted incorporation of other technology into Mermaid biological technology over time. The chronology documents pumps, industrial tools, hybrid transportation and uneven adoption. No specific biological or mechanical interfaces, new organism names or quantitative specifications are inferred.
 - The definitive chronology governs dates and distinguishes marine and freshwater developments. The recovered material consists of attributed summaries, not complete authenticated original transcripts. Earlier assistant-proposed dates from the racial chronology are not imported.
 
+## Source synthesis: TEC014
+
+- This final technology article synthesises the definitive master chronology and the existing TEC001–TEC013 articles. The historical reference rows are generated from the canonical records; the discussion of ancestral reconstruction, the Wall, specialist Blocs, Dwarven standardisation and mechanisation, technical exchange, gunpowder, industrial competition, postwar expansion, machinery trade, riverine mechanisation, commercial neutrality and modern engineering follows those records.
+- Existing institutional and technical articles supply supplementary context, including the recovered automotive material on purchase, trade, negotiated arrangements and migrant craftsmen. No additional original conversation passage is claimed as recovered for TEC014.
+- The comparison with Earth remains a broad late-1920s to mid-1930s technological reference, not an exact inventory of Earth inventions or an industrial ranking. Human ethnocultural groups are not treated as sovereign industrial states. Dwarven city-state autonomy and the decentralised character of Gnomish and River Mermaid institutions are preserved.
+- Outstanding audit issue: the scope of the three Dwarven arts in ordinary manufacturing remains unresolved after TEC010's recovered statement. TEC014 preserves the chronology's explicit mechanised-production record and links to the qualified treatment in TEC008 and TEC010. No silent reconciliation or master chronology alteration is made.
+
 ## Earlier project summaries — provisional, targeted recovery still needed
 
 These details are useful for planning the roster, but must be treated as summary-level lore, not as recovered primary passages. Reopen relevant discussions where possible before drafting each technical article.
@@ -146,4 +153,4 @@ All articles use magic-technology, placeholder status, reciprocal article links 
 
 Do not invent mechanism diagrams, specifications, production quantities, performance numbers, radio frequencies, networking protocols, railway electrification parameters, engine thermodynamics, aircraft capacities beyond sourced examples, or geographic industrial sites. Do not turn the ethnocultural groups Lumos, Paradisians and Sofogos into sovereign states. Distinguish historical dates from contextual evidence; do not silently reconcile the broad Dwarven manufacturing claim with the later chronological record of conventional mechanised industry; TEC008 records the recovered clarification supporting the coexistence of conventional and extraordinary manufacture. If source evidence for a proposed standalone article is insufficient, retain a short clearly provisional reference or defer it rather than pad with invention.
 
-Status: source inventory complete; TEC001–TEC013 migrated. TEC014 pending.
+Status: source inventory complete; TEC001–TEC014 migrated. Comprehensive batch audit, CI validation, pull request review and owner approval pending.

@@ -19,6 +19,7 @@ related:
   - galatonia-in-1762
   - master-historical-chronology
   - powered-aviation
+  - industrial-development-and-technical-exchange
 ---
 **Radio communications** in the Known World employ ordinary radio waves rather than relying upon magical written transmission. Conventional radio constitutes an important component of modern communications technology, particularly within military establishments.
 
