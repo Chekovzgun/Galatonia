@@ -91,10 +91,29 @@ assert.deepEqual(weekdays,['Dawneday','Earthday','Forgeday','Tideday','Starday',
 assert.equal(weekdays.length*24,168);
 assert.equal(7000+1762-1,8761);
 assert.equal(1762-1127,635);
-for (const id of chronology) assert.match(await sourceArticle(id), /^status: placeholder$/m);
+const canonicalChronologyArticles = ['master-historical-chronology', 'historical-eras', 'dating-conventions'];
+for (const id of canonicalChronologyArticles) assert.match(await sourceArticle(id), /^status: canon$/m);
+for (const id of ['concordant-calendar','months-of-the-year','days-of-the-week']) assert.match(await sourceArticle(id), /^status: placeholder$/m);
 const timeline = JSON.parse(await readFile(new URL('../src/data/timeline.json', import.meta.url),'utf8'));
 const canonical = JSON.parse(await readFile(new URL('../sources/master-timeline/records.json', import.meta.url),'utf8'));
 assert.deepEqual(timeline, canonical);
 assert.equal(timeline.events.length, 200);
 assert.equal(timeline.eras.length, 15);
 console.log('Verified proposed calendar arithmetic, unchanged unconfigured calendar, all 200 canonical events and 15 eras.');
+
+const sourceText = (await Promise.all(canonical.sourceFiles.map(f => readFile(new URL('../' + f.path, import.meta.url), 'utf8'))))
+  .map(s => s.trimEnd()).join('\n\n') + '\n';
+const expectedMasterBody = sourceText.replace(/^# The Definitive Historical Timeline of the Amalgamated World\n\n/,'').replace(/^### ([IVXLCDM]+\. The .+)$/gm,'## $1');
+const masterArticle = await sourceArticle('master-historical-chronology');
+assert.equal(masterArticle.slice(masterArticle.indexOf('\n---\n',4)+5),expectedMasterBody);
+assert.equal((masterArticle.match(/^### .* — /gm)||[]).length,200);
+assert.equal((masterArticle.match(/^## [IVXLCDM]+\. The /gm)||[]).length,15);
+const eraArticle = await sourceArticle('historical-eras');
+for (const era of canonical.eras) {
+  assert.ok(eraArticle.includes('| ' + era.number + '. ' + era.title + ' | ' + era.period + ' |'));
+}
+assert.match(await sourceArticle('dating-conventions'),/B\.A\. — Before Aurora's Disappearance/);
+assert.match(await sourceArticle('dating-conventions'),/A\.Di\. — Anno Discessionis/);
+assert.match(await sourceArticle('age-of-gunpowder'),/1127–1282 A\.Di\./);
+assert.match(await sourceArticle('age-of-catastrophe'),/650–1 B\.A\./);
+console.log('Verified full master article fidelity, fifteen canonical eras and dating conventions.');

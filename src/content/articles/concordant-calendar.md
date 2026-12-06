@@ -33,18 +33,18 @@ Aurora's disappearance marks the established beginning of recorded history in 1 
 
 ## Chronological basis
 
-The proposed calendar distinguishes two dating conventions:
+The definitive master chronology establishes two canonical dating conventions, independent of the proposed calendar mechanics:
 
-| Notation | Proposed expansion |
+| Notation | Canonical expansion |
 | --- | --- |
-| B.A. | Before Aurora |
-| A.Di. | Anno Discessionis — Year of the Departure |
+| B.A. | Before Aurora's Disappearance |
+| A.Di. | Anno Discessionis |
 
 The calendar proposal assigns Aurora's disappearance to 1 Aurelis, 1 A.Di. The year 1 A.Di. is the established historical reference; the month and day are proposed.
 
 The contemporary storyline reference year is 1762 A.Di.
 
-The proposal does not include a year zero. This also matches the existing website configuration.
+The absence of a year zero is canonical: 1 B.A. is followed by 1 A.Di.
 
 ## Structure of the year
 
@@ -93,7 +93,7 @@ The existing historical chronology begins with the Amalgamation approximately se
 
 Recorded history begins with [Aurora's disappearance](/Galatonia/articles/beginning-of-recorded-history/) in 1 A.Di.
 
-The Age of Gunpowder begins around 1127 A.Di., while 1762 A.Di. constitutes the contemporary storyline reference year.
+The Age of Gunpowder spans 1127–1282 A.Di., while 1762 A.Di. constitutes the contemporary storyline reference year.
 
 The proposed calendar provides a possible framework for recording exact dates within these years. Existing year-only records do not acquire fictional month or day values merely through the adoption of a calendar.
 
@@ -109,4 +109,4 @@ The proposal is preserved in this article for editorial review. The website's ac
 
 ## References and editorial notes
 
-The Batch 05 audit retrieved prior-conversation context from the Propose Calendar System discussion of 25 November 2026 supporting the proposed calendar names, twelve month names, seven weekday names, A.Di. epoch year and storyline year. That source explicitly identifies the conventions as proposals. Month lengths, expansions, specific epoch date and leap-year mechanics are carried forward from this working draft; the audit retrieval did not independently reproduce those details. No explicit user approval was recovered. The original full transcript was not inspected. The current main-branch timeline.json and calendar.json were directly inspected; the existing 12 timeline events and unconfigured calendar are retained unchanged. The title Concordant Calendar uses the first proposed name and is not a newly confirmed canonical designation. No exact dates, regional observances or epoch weekday are newly assigned.
+The year notation, abbreviation meanings and epoch year follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The calendar name, month and weekday names, month lengths, leap-year rule, day length and proposed epoch day are retained from the existing calendar proposal; they have not been separately approved. The definitive timeline does not specify these mechanics. The active calendar remains unconfigured, and no month or day has been assigned to its 200 canonical historical entries.
