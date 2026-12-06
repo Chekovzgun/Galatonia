@@ -7,8 +7,10 @@ infobox:
   "Period": "Pre-recorded history"
   "Cause": "The Closing of the Book of All Things"
 related:
-  - book-of-all-things
   - galatonia
+  - book-of-all-things
+  - racial-interpretations-of-the-amalgamation
+  - pre-recorded-history
 ---
 The **Amalgamation** was the primordial cosmological event through which fragments of countless previously independent realities converged into a single existence. It predates recorded history by approximately seven millennia.
 
@@ -22,7 +24,7 @@ Continents, oceans, biomes and subterranean environments originated from fragmen
 
 ## Biological and cultural consequences
 
-Survival was uneven. Communities experienced displacement, fragmentation and loss of knowledge.
+Survival was uneven and often a matter of chance. Elven and Gnomish populations survived relatively intact, while Dwarven populations suffered particularly severe disruption. Communities experienced displacement, fragmentation and loss of knowledge.
 
 ### Elves
 
