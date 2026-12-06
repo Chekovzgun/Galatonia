@@ -17,6 +17,7 @@ related:
   - gnomes
   - master-historical-chronology
   - incantation-magic
+  - formulaic-magic
 ---
 **Mana** is a naturally occurring magical resource present within individuals and in the surrounding environment. It is essential to bodily function and is employed in magical practice, magical inscriptions and technological applications.
 
@@ -79,7 +80,7 @@ The sources do not specify container capacity, charging rates, storage losses, c
 | Discipline | Relationship to mana |
 | --- | --- |
 | [Incantation Magic](/Galatonia/articles/incantation-magic/) | Uses the caster's internal mana with the appropriate spoken words. |
-| Formulaic Magic | Uses personal mana to manipulate surrounding mana through equations. |
+| [Formulaic Magic](/Galatonia/articles/formulaic-magic/) | Uses personal mana to manipulate surrounding mana through equations. |
 | Inked Magic | Imbues written words with mana so that the ink retains a spell's memory or attributes. |
 | Faith Magic | Channels divine power through prayer or ritual; the exact relationship to internal mana expenditure remains unspecified. |
 

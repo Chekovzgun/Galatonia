@@ -15,7 +15,7 @@ const nations = ["nations-and-civilisations","daelilai","lorelei-conclaves","lor
 const geography = ["geography-of-the-known-world","atlas-of-the-known-world","the-cradle","misantha-river","the-wall","direwolf-forests","aglecian-mountain-range","archon-territories","rukia","sodono","revitide","mesomaic-coastal-territories"];
 const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week","dating-conventions","historical-eras","elven-historical-chronology","human-historical-chronology","gnomish-historical-chronology","dwarven-historical-chronology","mermaid-historical-chronology","master-historical-chronology"];
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
-const magic = ['magic-and-mana', 'mana', 'incantation-magic'];
+const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic'];
 routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
@@ -52,7 +52,7 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 // Validate the reciprocal relationship graph for all migrated batches.
 const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic];
-assert.equal(articleIds.length, 74);
+assert.equal(articleIds.length, 75);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -198,7 +198,7 @@ for (const id of religion.slice(1)) assert.ok(religiousOverview.includes('/Galat
 console.log('Verified ' + religionReferences + ' canonical event rows across ' + religion.length + ' religion articles, draft status and overview links.');
 
 // Magic migration: source fidelity and draft status.
-const magicReferenceCounts = [5, 2, 2];
+const magicReferenceCounts = [5, 2, 2, 2];
 let magicReferences = 0;
 for (const [index, id] of magic.entries()) {
   const article = await sourceArticle(id);

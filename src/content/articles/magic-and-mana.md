@@ -19,6 +19,7 @@ related:
   - master-historical-chronology
   - mana
   - incantation-magic
+  - formulaic-magic
 ---
 **Magic and mana** are fundamental elements of the Known World's cultures, natural environment and technological development. The documented magical system distinguishes four disciplines: Incantation Magic, Formulaic Magic, Inked Magic and Faith Magic.
 
@@ -39,7 +40,7 @@ The available material does not establish a universal unit of mana, a fixed rese
 | Discipline | Established mechanism |
 | --- | --- |
 | [Incantation Magic](/Galatonia/articles/incantation-magic/) | Spoken words produce effects using sufficient internal mana. |
-| Formulaic Magic | Mathematical equations permit manipulation of surrounding mana using the practitioner's own mana. |
+| [Formulaic Magic](/Galatonia/articles/formulaic-magic/) | Mathematical equations permit manipulation of surrounding mana using the practitioner's own mana. |
 | Inked Magic | Writing imbued with mana retains a spell's memory or attributes for later activation. |
 | Faith Magic | Prayer or ritual enables worshippers to act as conduits for divine power. |
 
@@ -51,7 +52,7 @@ The ordinary Elves possessed traditions of incantation magic before the Amalgama
 
 ### Formulaic Magic
 
-Formulaic Magic expresses the world through mathematical equations that practitioners can manipulate. Personal mana is used to influence surrounding mana, enabling an effect without relying entirely upon the practitioner's internal reserves.
+Developed after the Amalgamation, Formulaic Magic expresses the world through mathematical equations that practitioners can manipulate. Personal mana is used to influence surrounding mana, enabling an effect without relying entirely upon the practitioner's internal reserves.
 
 The documented comparison between incantation and formulaic fireball casting illustrates the trade-off: the formulaic method can be less taxing, but is considerably more complex. No universal equation, numerical efficiency ratio or complete mathematical system has been established.
 

@@ -16,6 +16,7 @@ related:
   - elves
   - high-elves
   - master-historical-chronology
+  - formulaic-magic
 ---
 **Incantation Magic** is one of the four documented magical disciplines of the Known World. It produces magical effects through spoken words and the expenditure of the practitioner's internal mana.
 
@@ -56,7 +57,7 @@ Internal mana can replenish, but a universal recovery rate or precise means of a
 
 ## Relationship with Formulaic Magic
 
-Formulaic Magic uses the practitioner's own mana to manipulate surrounding mana through mathematical equations. This distinguishes it from the documented use of internal mana in Incantation Magic.
+[Formulaic Magic](/Galatonia/articles/formulaic-magic/) uses the practitioner's own mana to manipulate surrounding mana through mathematical equations. This distinguishes it from the documented use of internal mana in Incantation Magic.
 
 The recovered comparison of the two disciplines uses the example of a fireball. Producing the effect through Formulaic Magic can be less taxing than using an incantation, but the formulaic method is considerably more complex.
 
