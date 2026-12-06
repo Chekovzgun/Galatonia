@@ -146,7 +146,7 @@ Dwarven industry is founded upon three ancestral manufacturing traditions.
 | [Forusins](/Galatonia/articles/forusins/) | Mana Imbuement |
 | [Lekoa](/Galatonia/articles/lekoa/) | Composite Smithing |
 
-These disciplines constitute the foundations of extraordinary Dwarven manufacturing. The definitive chronology distinguishes qualified smiths' direct participation from the mechanical and conventional industrial production that subsequently developed.
+These disciplines constitute the foundations of ordinary Dwarven manufacturing. The definitive chronology distinguishes specialised stages requiring qualified smiths from the conventional mechanical operations expanded by industrial development.
 
 Industrial machinery may assist Dwarven craftsmen, but specialised craftsmanship remains essential to the application of their respective manufacturing disciplines. See [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) for the technical distinction between extraordinary and conventional production.
 

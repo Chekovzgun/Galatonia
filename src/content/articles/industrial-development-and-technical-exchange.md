@@ -59,7 +59,7 @@ Between 592 and 648 A.Di., Dwarven workshops developed common measurements and m
 
 The first Dwarven mechanised production complexes in 704 A.Di. integrated multiple manufacturing processes within larger facilities. The chronology distinguishes mechanical improvements to conventional production from extraordinary smithing, which continues to require direct qualified craftsmanship.
 
-The precise scope of the three ancestral arts within ordinary Dwarven manufacturing remains an outstanding editorial question, as recorded in [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) and [Automobiles](/Galatonia/articles/automobiles/). The user identifies the arts as normal Dwarven manufacture; the chronology establishes mechanised production and the requirement for qualified participation in extraordinary stages. The existence of ordinary mechanical operations does not independently establish finished products manufactured wholly outside the arts.
+The three ancestral arts constitute normal Dwarven manufacture. The distinction between conventional mechanical operations and specialised smithing is applied at the level of manufacturing stages: machinery may improve supporting operations, but cannot replace the smith's specialised ability. See [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) and [Automobiles](/Galatonia/articles/automobiles/) for the editorial source reconciliation.
 
 ## Expansion of technical exchange
 
@@ -180,6 +180,6 @@ For the broader technological and contemporary setting, see [Science and Technol
 
 Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). This article synthesises its industrial, commercial and technical milestones with the existing cultural and institutional references and the specialised Batch 08 technology articles.
 
-The Batch 08 source inventory distinguishes recovered user-attributed material, repository-level supplementary accounts and provisional engineering proposals. The present synthesis does not constitute independent recovery of additional original conversation passages. The outstanding question concerning the scope of Dwarven extraordinary craftsmanship within conventional manufacturing is retained for the batch audit.
+The Batch 08 source inventory distinguishes recovered user-attributed material, repository-level supplementary accounts and provisional engineering proposals. The present synthesis does not constitute independent recovery of additional original conversation passages. The Batch 08 reconciliation preserves the three ancestral arts as the foundation of Dwarven manufacture while recognising mechanised supporting operations in the definitive chronology.
 
 This article retains draft status. No new historical events, industrial institutions, trade agreements, manufacturing specifications, economic statistics or national industrial rankings are assigned.

@@ -78,9 +78,9 @@ Gnomish enterprises and specialist associations contribute to technological deve
 
 ### Dwarven manufacturing
 
-The [Dwarves](/Galatonia/articles/dwarves/) preserve three ancestral manufacturing arts: Runic Smithing, Mana Imbuement and Composite Smithing. Extraordinary manufacturing requires qualified Dwarven involvement at the relevant specialised stages.
+The [Dwarves](/Galatonia/articles/dwarves/) preserve three ancestral manufacturing arts: Runic Smithing, Mana Imbuement and Composite Smithing. These arts constitute ordinary Dwarven manufacturing practice, and their specialised stages require qualified Dwarven involvement.
 
-The definitive chronology separately records the expansion of conventional mechanical production, including the mechanised production complexes of 704 A.Di. The existence of industrial machinery does not eliminate the specialised requirements of extraordinary smithing.
+The definitive chronology records the expansion of conventional mechanical production, including the mechanised production complexes of 704 A.Di. Machinery can perform supporting operations within the Dwarven manufacturing tradition but cannot replace specialised smithing.
 
 ### Biological technology
 

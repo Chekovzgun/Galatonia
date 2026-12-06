@@ -86,7 +86,7 @@ The recovered discussion establishes the principle of external mana supply and a
 
 Dwarven railway development draws upon the civilisation's wider mechanical and metallurgical expertise.
 
-The standardisation of measurements and manufacturing practices preceded the development of practical powered railways. Mechanical production enabled improvements in conventional machinery while extraordinary smithing continued to require qualified Dwarven participation at the relevant specialised stages.
+The standardisation of measurements and manufacturing practices preceded the development of practical powered railways. Within Dwarven manufacturing, mechanised supporting operations enabled improvements in machinery while the specialised stages of the ancestral arts continued to require qualified Dwarven participation.
 
 See [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) for the distinction between ordinary industrial production and the ancestral manufacturing arts.
 

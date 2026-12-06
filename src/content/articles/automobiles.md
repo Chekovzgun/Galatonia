@@ -58,7 +58,7 @@ The Dwarven automotive tradition draws upon locomotive engineering and the ances
 
 This comparative characteristic does not establish particular performance statistics, material compositions, vehicle dimensions or a universal manufacturing process.
 
-The user explicitly stated in the technology discussion of 23 November 2026: “The three smithing arts is normal for Dwarven society. There is no such thing as normal manufacturing without it in their society.” The definitive chronology separately distinguishes conventional mechanised production from extraordinary smithing. The relationship between those descriptions, particularly the scope of ancestral craft in otherwise conventional Dwarven vehicle manufacture, remains an editorial question rather than an established universal component requirement.
+The user explicitly stated in the technology discussion of 23 November 2026: “The three smithing arts is normal for Dwarven society. There is no such thing as normal manufacturing without it in their society.” The definitive chronology distinguishes mechanical operations from specialised smithing. Dwarven automotive manufacturing draws upon the ancestral arts, while machinery can perform supporting stages. This does not require every component to exhibit extraordinary properties or every vehicle to employ all three arts.
 
 See [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) for the wider industrial distinction and its source boundaries.
 
@@ -138,6 +138,6 @@ Historical dates and titles follow the [definitive master chronology](/Galatonia
 
 The recovered user-attributed Dwarves discussion of 19 November 2026 establishes the underground purpose of trains, the surface purpose of cars and the availability of Dwarven inventions through purchase, trade or negotiation. The Explore World Technology discussion of 23 November 2026 establishes the miniaturisation of locomotive engines, short-distance surface travel, migrant craftsmen, the robustness of Dwarven automobiles, Human manufacture using existing technology, Inked Magic component substitution, mana-container engine alternatives and the existence of other automotive industries.
 
-The same technology discussion contains a broad statement about the three arts constituting normal Dwarven manufacture. This is retained alongside the definitive chronology's distinction between conventional production and extraordinary smithing; the precise scope of the statement requires reconciliation during the batch audit. The recovered material consists of attributed summaries rather than complete authenticated transcripts.
+The same technology discussion contains a broad statement about the three arts constituting normal Dwarven manufacture. The Batch 08 reconciliation treats conventional mechanical operations as supporting stages within the wider Dwarven manufacturing tradition, rather than an independent arts-free industry. This distinction concerns manufacture, not the choice of vehicle propulsion. The recovered material consists of attributed summaries rather than complete authenticated transcripts.
 
 This article retains draft status. No new automotive models, manufacturers, numerical specifications, fuel standards, production statistics or national industrial allocations are assigned.

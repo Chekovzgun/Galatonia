@@ -247,6 +247,11 @@ for (const [index, id] of technology.entries()) {
 }
 assert.equal(technology.length, 14);
 assert.equal(technologyReferences, 156);
+// Dwarven manufacturing reconciliation: distinguish mechanical assistance from specialised smithing.
+assert.match(await sourceArticle('dwarven-manufacturing-and-metallurgy'), /three arts are integral to Dwarven manufacturing/);
+assert.match(await sourceArticle('dwarven-manufacturing-and-metallurgy'), /Conventional production in the chronology is read in this stage-level sense/);
+assert.match(await sourceArticle('automobiles'), /machinery can perform supporting stages/);
+assert.match(await sourceArticle('science-and-technology'), /These arts constitute ordinary Dwarven manufacturing practice/);
 const technologyOverview = await sourceArticle('science-and-technology');
 for (const id of technology.slice(1)) assert.ok(technologyOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing technology overview link: ' + id);
 for (const id of technology) {

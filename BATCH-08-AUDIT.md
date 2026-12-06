@@ -35,7 +35,7 @@ Historical reference counts (TEC001 through TEC014): 14, 15, 11, 10, 8, 8, 4, 10
 - TEC013: biological husbandry and surface technology integration are retained; detailed military equipment remains reserved for Batch 10.
 - TEC014: industrial chronology is a synthesis, not a new set of historical events.
 
-## Outstanding discrepancy: Dwarven manufacturing
+## Reconciled discrepancy: Dwarven manufacturing
 
 Exact user statements recovered during the audit:
 
@@ -49,12 +49,12 @@ Event-102 (704 A.Di.) establishes the first Dwarven mechanised production comple
 
 The previously inventoried 19 November 15:55 statement concerning conventional metallurgy and engineering could not be independently retrieved in this audit. The earlier assistant's conventional/smith-assisted/masterwork categorisation is a descriptive proposal, not established canon.
 
-Recommended reconciliation for owner review: distinguish an ordinary Dwarven manufacturing tradition, founded on the ancestral arts, from conventional mechanical operations undertaken within that tradition. Machinery may carry out supporting stages, but cannot substitute for a smith's specialised ability. The phrase conventional production in event-102 can refer to these mechanical operations without asserting a separate arts-free Dwarven manufacturing industry. This is a proposed interpretation, not a modification of the master chronology or a new assertion that every component requires a magical property.
+Editorial reconciliation applied following the user's instruction to proceed: distinguish an ordinary Dwarven manufacturing tradition, founded on the ancestral arts, from conventional mechanical operations undertaken within that tradition. Machinery may carry out supporting stages, but cannot substitute for a smith's specialised ability. The phrase conventional production in event-102 can refer to these mechanical operations without asserting a separate arts-free Dwarven manufacturing industry. This is a stage-level editorial interpretation, not a modification of the master chronology or a new assertion that every component requires a magical property. Final owner approval of the full batch remains pending.
 
-TEC008, TEC010 and TEC014 have been tightened to avoid claiming that an entire finished Dwarven product can be manufactured wholly independently of the arts. The discrepancy remains explicitly flagged pending reconciliation and owner approval.
+TEC008, TEC010 and TEC014, the technology overview, Dwarves, Dwarven City-States and Dwarven Railways have been aligned with this interpretation. The three dedicated ancestral arts articles already preserve the requirement for qualified smithing and the possibility of mechanical assistance; their descriptions need no change. The discrepancy is editorially reconciled, subject to final batch review.
 
 ## Audit changes and remaining gates
 
 The test definition now checks the total of 156 technology historical references, all thirteen overview links, and absence of duplicate historical reference rows, in addition to its existing source and route checks. This static audit is not a successful execution of the site build or CI.
 
-Remaining: editorial reconciliation, full automated test and site build validation, pull request review and explicit owner approval before merge. No changes to canonical chronology data, master article body, active calendar or previously approved historical dates.
+Remaining: full automated test and site build validation, pull request review and explicit owner approval before merge. No changes to canonical chronology data, master article body, active calendar or previously approved historical dates.

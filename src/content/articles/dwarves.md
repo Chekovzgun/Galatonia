@@ -55,7 +55,7 @@ Flag-bearers exemplify qualities and values respected by their communities. Elde
 
 ## Smithing traditions
 
-Extraordinary Dwarven manufacturing is founded on three ancestral smithing arts. The definitive chronology distinguishes qualified smiths' direct participation in extraordinary manufacturing from later mechanical and conventional industrial production (704 A.Di. and subsequent periods).
+Dwarven manufacturing is founded on three ancestral smithing arts. The definitive chronology distinguishes specialised stages requiring qualified smiths from conventional mechanical operations, including those expanded by mechanised production in 704 A.Di. and subsequent periods. Machinery assists the manufacturing tradition rather than replacing it.
 
 | Tradition | Principal discipline |
 | --- | --- |

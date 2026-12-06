@@ -1,12 +1,12 @@
 ---
 title: "Dwarven Manufacturing and Metallurgy"
-summary: "The Dwarven industrial tradition combining conventional mechanical production with three ancestral arts of extraordinary metallurgy: Runic Smithing, Mana Imbuement and Composite Smithing."
+summary: "The Dwarven industrial tradition founded on Runic Smithing, Mana Imbuement and Composite Smithing, with mechanised assistance at supporting stages."
 section: magic-technology
 status: placeholder
 infobox:
   "Principal people": "Dwarves"
   "Ancestral disciplines": "Runic Smithing; Mana Imbuement; Composite Smithing"
-  "Industrial methods": "Conventional mechanised production and specialised craftsmanship"
+  "Industrial methods": "Three ancestral arts; mechanised supporting operations"
   "Extraordinary manufacturing": "Requires qualified Dwarven participation at specialised stages"
   "First mechanised production complexes": "704 A.Di."
   "Political organisation": "Independent city-states"
@@ -26,11 +26,11 @@ related:
   - powered-aviation
   - industrial-development-and-technical-exchange
 ---
-**Dwarven manufacturing and metallurgy** encompass conventional mechanical engineering and three ancestral disciplines of extraordinary craftsmanship. These disciplines are the Runic Smithing of the Ozimanthus, the Mana Imbuement of the Forusins and the Composite Smithing of the Lekoa.
+**Dwarven manufacturing and metallurgy** are founded upon three ancestral disciplines, collectively constituting ordinary Dwarven manufacturing practice. These disciplines are the Runic Smithing of the Ozimanthus, the Mana Imbuement of the Forusins and the Composite Smithing of the Lekoa.
 
-The three arts distinguish Dwarven extraordinary manufacturing from conventional production. Industrial machinery can perform supporting operations, but the production of extraordinary materials and attributes requires direct involvement by a qualified Dwarven smith at the relevant specialised stage.
+The three arts are integral to Dwarven manufacturing rather than an optional alternative to a separate arts-free manufacturing tradition. Industrial machinery can perform supporting operations, but the production of extraordinary materials and attributes requires direct involvement by a qualified Dwarven smith at the relevant specialised stage.
 
-The definitive chronology distinguishes conventional mechanised production from traditional extraordinary smithing. The later user statement identifies the three arts as normal Dwarven manufacture; the precise scope of their role in finished goods remains subject to the editorial reconciliation below.
+The definitive chronology distinguishes conventional mechanical operations from the specialised stages of extraordinary smithing. These are compatible elements of the same manufacturing tradition.
 
 ## Historical origins
 
@@ -80,19 +80,19 @@ Consequently, ancestry and professional specialisation are related but distinct.
 
 The existence of three complementary disciplines does not establish that every extraordinary product employs all three. The manufacturing process depends upon the intended properties and the specialised abilities required.
 
-## Conventional and extraordinary production
+## Specialised craftsmanship and mechanised production
 
 The definitive chronology distinguishes conventional production from extraordinary smithing in its account of the first mechanised production complexes. The recovered user statements establish that only a Dwarf can exercise the specialised ability of a smithing tradition, and only specific stages require the smith's direct involvement.
 
 | Production category | Role of machinery and craftsmen |
 | --- | --- |
-| Conventional production | Mechanical improvements increase the efficiency of conventional production; this does not establish that an entire Dwarven product is manufactured independently of the ancestral arts. |
-| Extraordinary production | Qualified Dwarven smiths directly participate in the stages where the relevant ancestral discipline is exercised. |
+| Conventional mechanical operations | Machinery increases efficiency at supporting stages within the Dwarven manufacturing tradition. |
+| Specialised smithing | Qualified Dwarven smiths directly participate in the stages where the relevant ancestral discipline is exercised. |
 | Supporting operations | Machinery may perform nonessential stages without replacing the specialised smithing ability. |
 
-The limitation concerns the inability of machinery to independently exercise a Dwarven smith's extraordinary ability. It is not a general prohibition on mechanised supporting operations. Whether ordinary finished products can be manufactured wholly outside the three arts is not established by the historical record.
+The limitation concerns the inability of machinery to independently exercise a Dwarven smith's extraordinary ability. It is not a prohibition on mechanised supporting operations. Conventional production in the chronology is read in this stage-level sense, rather than as evidence of a separate Dwarven industry independent of the three arts.
 
-The sources do not quantify the relative production volumes of conventional and extraordinary goods. Nor do they establish universal manufacturing costs, production times or the precise allocation of labour in individual workshops.
+The sources do not quantify production volumes or the proportion of manufacturing stages undertaken by machinery. Nor do they establish universal manufacturing costs, production times or the precise allocation of labour in individual workshops.
 
 ## Mechanisation and industrial development
 
@@ -145,8 +145,8 @@ For the broader technological context, see [Science and Technology of the Known 
 
 Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Ozimanthus, Forusins, Lekoa, Dwarves and Dwarven City-States articles supply the detailed supplementary descriptions of the three traditions.
 
-Recovered user-attributed statements from the Dwarves discussion of 19 November 2026 establish cross-training, qualified Dwarven participation in extraordinary manufacturing, mechanical assistance at nonessential stages, material variability and the intuitive limitations of Composite Smithing. The earlier inventory also attributed a statement concerning conventional metallurgy and engineering to 19 November 2026 at 15:55 UTC; that passage could not be independently recovered during the batch audit. The distinction between conventional production and extraordinary smithing is directly supported by event-102 rather than by an independently verified claim that finished goods can be produced entirely outside the three arts. The recovery is not a complete original transcript or independently authenticated verbatim codex.
+Recovered user-attributed statements from the Dwarves discussion of 19 November 2026 establish cross-training, qualified Dwarven participation in extraordinary manufacturing, mechanical assistance at nonessential stages, material variability and the intuitive limitations of Composite Smithing. The earlier inventory also attributed a statement concerning conventional metallurgy and engineering to 19 November 2026 at 15:55 UTC; that passage could not be independently recovered during the batch audit. Event-102 establishes mechanised production and qualified participation in extraordinary smithing; it does not independently establish a separate arts-free manufacturing industry. The recovery is not a complete original transcript or independently authenticated verbatim codex.
 
-The exact user statement in Explore World Technology, 23 November 2026 at 08:56:17 UTC, is: “The three smithing arts is normal for Dwarven society. There is no such thing as normal manufacturing without it in their society.” See [Automobiles](/Galatonia/articles/automobiles/) and the TEC010 source inventory. Its precise relationship to the definitive chronology's conventional-production distinction remains open for the batch audit; the distinction is retained here without claiming complete reconciliation.
+The exact user statement in Explore World Technology, 23 November 2026 at 08:56:17 UTC, is: “The three smithing arts is normal for Dwarven society. There is no such thing as normal manufacturing without it in their society.” See [Automobiles](/Galatonia/articles/automobiles/) and the TEC010 source inventory. The Batch 08 reconciliation reads the chronology's conventional-production distinction at the level of manufacturing operations, preserving the three arts as the foundation of ordinary Dwarven manufacture. This editorial interpretation remains subject to final owner review of the batch.
 
 This article retains draft status. No new alloys, runes, material capacities, manufacturing procedures, production statistics, universal industrial standards or engineering specifications are assigned. The dedicated ancestral articles retain their existing scope.
