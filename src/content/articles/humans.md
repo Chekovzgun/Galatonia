@@ -13,6 +13,13 @@ related:
   - pre-recorded-history
   - age-of-catastrophe
   - galatonia-in-1762
+  - great-human-diaspora
+  - lumos
+  - paradisians
+  - sofogos
+  - mermaids
+  - oceanic-mermaids
+  - dwarves
 ---
 **Humans** are one of the five principal peoples of the Known World. Their history is distinguished by widespread displacement following the Amalgamation, the development of separate ethnocultural communities and their varied relationships with other peoples.
 
