@@ -18,6 +18,7 @@ related:
   - daelilai
   - arkos-empire
   - archon-sphere
+  - elven-historical-chronology
 ---
 The **High Elves** are the descendants of the Long-Lived Elves, one of the two ancestral Elven populations brought together by the Amalgamation. Their extended lifespans depend upon their connection to the World Tree, distinguishing them from the naturally century-lived Elves despite their shared physical appearance.
 

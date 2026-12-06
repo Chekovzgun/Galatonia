@@ -44,6 +44,16 @@ related:
   - sodono
   - revitide
   - mesomaic-coastal-territories
+  - concordant-calendar
+  - months-of-the-year
+  - dating-conventions
+  - historical-eras
+  - elven-historical-chronology
+  - human-historical-chronology
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
 The year **1762 A.Di.** is the contemporary reference point of the Known World and the commencement of the storyline. Approximately nine millennia after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.
 

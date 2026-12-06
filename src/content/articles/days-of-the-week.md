@@ -16,6 +16,7 @@ related:
   - months-of-the-year
   - beginning-of-recorded-history
   - aurora
+  - dating-conventions
 ---
 The proposed [Concordant Calendar](/Galatonia/articles/concordant-calendar/) divides the passage of time into seven-day weeks, with each day consisting of twenty-four hours.
 

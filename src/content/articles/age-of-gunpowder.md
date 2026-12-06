@@ -20,8 +20,16 @@ related:
   - cradle-parliament
   - algonian-tri-city-kingdom
   - the-cradle
+  - dating-conventions
+  - historical-eras
+  - elven-historical-chronology
+  - human-historical-chronology
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
-The **Age of Gunpowder** began in 1127 A.Di. with the Gnomish invention of gunpowder. Its subsequent diffusion contributed to the transformation of warfare and the development of distinct military-industrial traditions. By the storyline reference year of 1762 A.Di., approximately 635 years had elapsed since its beginning.
+The **Age of Gunpowder** began around 1127 A.Di. with the Gnomish invention of gunpowder. Its subsequent diffusion contributed to the transformation of warfare and the development of distinct military-industrial traditions. By the storyline reference year of 1762 A.Di., approximately 635 years had elapsed since its beginning.
 
 ## Origins and development
 

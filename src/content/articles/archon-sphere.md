@@ -35,6 +35,10 @@ related:
   - the-wall
   - archon-territories
   - mesomaic-coastal-territories
+  - elven-historical-chronology
+  - human-historical-chronology
+  - dwarven-historical-chronology
+  - master-historical-chronology
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
 

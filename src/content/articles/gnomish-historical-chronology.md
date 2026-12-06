@@ -34,6 +34,8 @@ related:
   - loretician-empire
   - algonian-tri-city-kingdom
   - galatonia-in-1762
+  - dwarven-historical-chronology
+  - master-historical-chronology
 ---
 The **Gnomish Historical Chronology** encompasses the development of Gnomish civilisation from the Amalgamation to the emergence of the Cradle Parliament and the technological achievements of the contemporary era.
 

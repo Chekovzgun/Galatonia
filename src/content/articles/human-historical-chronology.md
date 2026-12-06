@@ -40,6 +40,10 @@ related:
   - revitide
   - age-of-gunpowder
   - galatonia-in-1762
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
 The **Human Historical Chronology** encompasses the development of Human civilisation following the Amalgamation, the Great Human Diaspora, the emergence of distinct ethnocultural identities and the continuing struggle for political self-determination.
 

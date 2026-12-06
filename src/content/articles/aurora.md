@@ -18,6 +18,16 @@ related:
   - thalassian-concord
   - misantha-river
   - the-wall
+  - concordant-calendar
+  - days-of-the-week
+  - dating-conventions
+  - historical-eras
+  - elven-historical-chronology
+  - human-historical-chronology
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
 **Aurora** was an Elven hero who rallied the divided peoples of the Known World against the Demons during the Age of Catastrophe. The alliance drove away the Demons, and unprecedented peace accords followed. Aurora's subsequent disappearance marks the beginning of recorded history in 1 A.Di.
 

@@ -20,6 +20,7 @@ related:
   - pre-recorded-history
   - galatonia-in-1762
   - aglecian-mountain-range
+  - elven-historical-chronology
 ---
 The **Direwolf Forests** are a geographical region of the Known World historically associated with the territorial expansion of the Lorelei Conclaves and the subsequent establishment of the Loretician Empire.
 

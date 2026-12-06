@@ -29,6 +29,12 @@ related:
   - the-wall
   - dating-conventions
   - concordant-calendar
+  - elven-historical-chronology
+  - human-historical-chronology
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
 The **Historical Eras of the Known World** describe the principal periods of cosmological transformation, civilisational development, conflict and technological advancement following the Amalgamation.
 

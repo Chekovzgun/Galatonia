@@ -27,6 +27,10 @@ related:
   - beginning-of-recorded-history
   - galatonia-in-1762
   - archon-territories
+  - historical-eras
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
+  - master-historical-chronology
 ---
 The **Wall** is a monumental defensive structure constructed during the Age of Catastrophe as part of Aurora's alliance against the Demons.
 

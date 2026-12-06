@@ -26,6 +26,10 @@ related:
   - geography-of-the-known-world
   - direwolf-forests
   - aglecian-mountain-range
+  - historical-eras
+  - elven-historical-chronology
+  - dwarven-historical-chronology
+  - master-historical-chronology
 ---
 The **Lorelei Conclaves** were a collection of matriarchal Elven communities that emerged during the pre-recorded Age of Clans.
 

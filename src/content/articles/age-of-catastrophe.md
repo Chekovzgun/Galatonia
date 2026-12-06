@@ -33,6 +33,15 @@ related:
   - misantha-river
   - the-wall
   - mesomaic-coastal-territories
+  - concordant-calendar
+  - dating-conventions
+  - historical-eras
+  - elven-historical-chronology
+  - human-historical-chronology
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
 The **Age of Catastrophe** was the epoch in which mysterious Demons ravaged the Known World. Aurora, an Elven hero, rallied previously divided peoples into an alliance that drove them away.
 

@@ -23,6 +23,7 @@ related:
   - mesomaic-matriarchy
   - thalassian-concord
   - mesomaic-coastal-territories
+  - mermaid-historical-chronology
 ---
 The **Oceanic Mermaids** are one of the two principal variants of the Mermaid species, distinguished by adaptation to saltwater environments, territorial maritime culture and increasingly centralised political organisation. Their historical development culminated in the Mesomaic Matriarchy.
 

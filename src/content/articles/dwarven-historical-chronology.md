@@ -38,6 +38,7 @@ related:
   - beginning-of-recorded-history
   - age-of-gunpowder
   - galatonia-in-1762
+  - master-historical-chronology
 ---
 The **Dwarven Historical Chronology** encompasses the development of Dwarven civilisation from the destruction of its ancestral subterranean metropolises during the Amalgamation to the independent city-states of the contemporary Known World.
 

@@ -27,6 +27,9 @@ related:
   - misantha-river
   - archon-territories
   - mesomaic-coastal-territories
+  - historical-eras
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
 The **Thalassian Concord** is a loose confederation of River Mermaid communities inhabiting the inland waterways of the Known World.
 

@@ -27,6 +27,9 @@ related:
   - atlas-of-the-known-world
   - the-cradle
   - the-wall
+  - human-historical-chronology
+  - gnomish-historical-chronology
+  - master-historical-chronology
 ---
 The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation.
 

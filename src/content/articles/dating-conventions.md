@@ -21,6 +21,13 @@ related:
   - age-of-catastrophe
   - age-of-gunpowder
   - galatonia-in-1762
+  - historical-eras
+  - elven-historical-chronology
+  - human-historical-chronology
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
 The **B.A. and A.Di. dating conventions** constitute the common chronological framework used to document the history of the Known World.
 

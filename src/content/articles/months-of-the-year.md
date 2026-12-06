@@ -16,6 +16,8 @@ related:
   - concordant-calendar
   - beginning-of-recorded-history
   - galatonia-in-1762
+  - days-of-the-week
+  - dating-conventions
 ---
 The proposed **Concordant Calendar** divides the year into twelve months, comprising 365 days in an ordinary year and 366 days in a leap year.
 

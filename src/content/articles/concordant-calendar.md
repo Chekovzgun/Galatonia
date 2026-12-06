@@ -19,6 +19,11 @@ related:
   - pre-recorded-history
   - age-of-catastrophe
   - geography-of-the-known-world
+  - months-of-the-year
+  - days-of-the-week
+  - dating-conventions
+  - historical-eras
+  - master-historical-chronology
 ---
 The **Concordant Calendar**, alternatively termed the **Common Calendar**, is a proposed common system of timekeeping for the Known World.
 
@@ -104,4 +109,4 @@ The proposal is preserved in this article for editorial review. The website's ac
 
 ## References and editorial notes
 
-The original assistant proposal in the Propose Calendar System discussion of 25 November 2026 was recovered through prior-conversation context, including all twelve month names and lengths, seven weekday names, the proposed B.A. and A.Di. expansions, proposed epoch, year length, day length and leap-year rule. No explicit user approval of those detailed mechanics was recovered. The original full transcript was not inspected. The current main-branch timeline.json and calendar.json were directly inspected; the existing 12 timeline events and unconfigured calendar are retained unchanged. The title Concordant Calendar uses the first proposed name and is not a newly confirmed canonical designation. No exact dates, regional observances or epoch weekday are newly assigned.
+The Batch 05 audit retrieved prior-conversation context from the Propose Calendar System discussion of 25 November 2026 supporting the proposed calendar names, twelve month names, seven weekday names, A.Di. epoch year and storyline year. That source explicitly identifies the conventions as proposals. Month lengths, expansions, specific epoch date and leap-year mechanics are carried forward from this working draft; the audit retrieval did not independently reproduce those details. No explicit user approval was recovered. The original full transcript was not inspected. The current main-branch timeline.json and calendar.json were directly inspected; the existing 12 timeline events and unconfigured calendar are retained unchanged. The title Concordant Calendar uses the first proposed name and is not a newly confirmed canonical designation. No exact dates, regional observances or epoch weekday are newly assigned.

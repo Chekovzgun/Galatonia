@@ -33,6 +33,10 @@ related:
   - misantha-river
   - age-of-gunpowder
   - galatonia-in-1762
+  - human-historical-chronology
+  - dwarven-historical-chronology
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
 The **Elven Historical Chronology** encompasses the development of Elven civilisation from its origins in separate ancestral realities through the Amalgamation, the Age of Clans and the emergence of the contemporary political entities of the Known World.
 

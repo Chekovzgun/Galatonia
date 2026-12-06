@@ -35,6 +35,7 @@ related:
   - elven-historical-chronology
   - age-of-gunpowder
   - galatonia-in-1762
+  - master-historical-chronology
 ---
 The **Mermaid Historical Chronology** encompasses the development of Mermaid civilisation from its ancestral aquatic societies through the Amalgamation, the emergence of larger territorial communities and the establishment of the Mesomaic Matriarchy and Thalassian Concord.
 
