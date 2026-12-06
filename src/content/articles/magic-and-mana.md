@@ -17,12 +17,15 @@ related:
   - paradisians
   - religion-and-pantheons
   - master-historical-chronology
+  - mana
 ---
 **Magic and mana** are fundamental elements of the Known World's cultures, natural environment and technological development. The documented magical system distinguishes four disciplines: Incantation Magic, Formulaic Magic, Inked Magic and Faith Magic.
 
 These disciplines differ in the means by which magical effects are produced. They coexist with ancestral cultural practices and the industrial application of magic. The historical chronology describes a world in 1762 A.Di. in which conventional machinery, magical engineering, Golems and extraordinary metallurgy operate alongside one another.
 
 ## Mana
+
+See [Mana](/Galatonia/articles/mana/) for the dedicated reference on internal reserves, depletion and environmental mana.
 
 Mana exists within individuals and in the surrounding environment. Internal mana is finite but renewable and essential to bodily function. Excessive use can cause exhaustion, breathlessness, headaches and difficulty breathing; severe depletion can result in death.
 
