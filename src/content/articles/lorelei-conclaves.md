@@ -132,7 +132,7 @@ The precise boundaries and stages of this expansion remain reserved for dedicate
 
 In 567 A.Di., the Lorelei Conclaves developed into the Loretician Empire.
 
-This transformation marked the emergence of an imperial political entity from the earlier matriarchal communities.
+This transformation marked the emergence of a hereditary imperial government under the Imperial Matriarch. The Lorelei Frontier Campaigns into the Direwolf Forests and Aglecian Mountain Range took place in 491–540 A.Di.
 
 The Empire inherited the historical traditions of the Conclaves while developing its own political, magical, industrial and military institutions.
 

@@ -61,7 +61,7 @@ The year **1762 A.Di.** is the contemporary reference point of the Known World a
 
 ### Loretician Empire
 
-An Elven empire established in 567 A.Di. from the Lorelei Conclaves, distinguished by its magical and military-industrial traditions. The Lumos are an important Human ethnocultural community. The Empire has fought two wars against the Archon Sphere and an armed conflict with Gnomish civilisation.
+A hereditary Elven empire established in 567 A.Di. under the Imperial Matriarch from the Lorelei Conclaves, distinguished by its magical and military-industrial traditions. The Lumos are an important Human ethnocultural community. The Empire has fought two wars against the Archon Sphere and an armed conflict with Gnomish civilisation.
 
 ### Archon Sphere
 
@@ -85,15 +85,15 @@ Independent city-states, predominantly subterranean, with surface settlements fa
 
 ### Mesomaic Matriarchy
 
-The principal Oceanic Mermaid political entity, controlling maritime territories and former League coastal regions. Humans in these conquered territories identify as Mesomaic and have adopted aspects of Mermaid culture, but remain socially subordinate. Human commanders exercise delegated authority while ultimate political sovereignty remains with Mermaid rulers. The Debate of the Worthy Challenger in 947 A.Di. reaffirmed that Humans may theoretically pursue challenges, subject to Mermaid-controlled authorisation.
+Established in 318 A.Di., the principal Oceanic Mermaid political entity controls maritime territories and former League coastal regions. Humans in these conquered territories identify as Mesomaic and have adopted aspects of Mermaid culture, but remain socially subordinate. Human commanders exercise delegated authority while ultimate political sovereignty remains with Mermaid rulers. The Debate of the Worthy Challenger in 947 A.Di. reaffirmed that Humans may theoretically pursue challenges, subject to Mermaid-controlled authorisation.
 
 ### Thalassian Concord
 
-A loose confederation of River Mermaid communities, whose constituent matriarchs retain considerable autonomy. Its geographical interests are closely connected to the waterways of the Misan Republic.
+A loose confederation of River Mermaid communities, formally recognised in 1 B.A., whose constituent Matriarchies retain considerable autonomy. The Confluence Assembly serves as a forum for negotiation rather than a sovereign government. Its geographical interests are closely connected to the waterways of the Misan Republic.
 
 ## Former political entities
 
-The Daelilai, Lorelei Conclaves, Arkos Empire and League of Principalities no longer exist as contemporary independent political entities. Their historical legacies persist. In particular, the League dissolved following its defeat, territorial losses, inland encroachment and internal dysfunction. The League lost the War of the Seas in 676 A.Di.; its subsequent dissolution under Algion preceded the formation of Algonia.
+The Daelilai, Lorelei Conclaves, Arkos Empire and League of Principalities no longer exist as contemporary independent political entities. Their historical legacies persist. In particular, the League dissolved following its defeat, territorial losses, inland encroachment and internal dysfunction. The League lost the War of the Seas in 676 A.Di.; its dissolution in 715–719 A.Di. preceded Algonia's foundation in 719 A.Di.
 
 ## International relations
 

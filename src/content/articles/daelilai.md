@@ -107,7 +107,7 @@ The Daelilai was not institutionally identical to either the Arkos Empire or the
 | Later political development | Formation of the Arkos Empire |
 | Following the Third Arkos Civil War | Establishment of the Archon Sphere |
 
-The precise dates of formation and destruction remain unverified.
+The master chronology dates the federation's formation to 2400–2050 B.A. and its decline and fragmentation to 1500–1250 B.A.; a separate single date for its final dissolution is not specified.
 
 ## Canonical historical reference
 

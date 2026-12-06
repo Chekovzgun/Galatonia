@@ -53,7 +53,7 @@ Oceanic Mermaids, by contrast, fought incursions at sea independently and did no
 
 ## Great Peace and the Thalassian Concord
 
-River Mermaid representatives participated in the postwar negotiations. The Great Peace formally recognised the Thalassian Concord while preserving the autonomy of individual Matriarchs and their communities.
+River Mermaid representatives participated in the postwar negotiations. The Great Peace of 1 B.A. formally recognised the Thalassian River Concord, whose Confluence Assembly serves as a forum for negotiation among autonomous Matriarchies.
 
 The Concord developed a collective political identity as a loose confederation rather than a centralised sovereign authority. Trade, exchange of ideas and cultural intermingling with other peoples increased after the war.
 
@@ -84,11 +84,6 @@ River Mermaids share ancestral Mermaid religious traditions, in which devotion i
 
 
 | --- | --- |
-| Pre-recorded era | Independent freshwater packs and riverine territorial leagues |
-| Age of Catastrophe | Participating River Mermaid communities join Aurora |
-| c. 1 B.A. | Recognition of the Thalassian Concord during the Great Peace (working chronology) |
-| Recorded era | Continued interaction with surface communities |
-| 1762 A.Di. | Contemporary setting |
 
 ## Contemporary civilisation
 

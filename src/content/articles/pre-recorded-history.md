@@ -63,7 +63,7 @@ Around 7000 B.A., the convergence of formerly independent realities devastated e
 
 ### Elves
 
-Two Elven populations developed alongside one another without initially understanding their separate origins. The weakened World Tree survived, and cultivated branches sustained the longevity of the Long-Lived Elves. The Age of Clans was the longest period of pre-recorded Elven history. Distinct societies and institutions eventually emerged, including the Daelilai, Lorelei Conclaves and Misan river settlements.
+Two Elven populations developed alongside one another without initially understanding their separate origins. The weakened World Tree survived, and cultivated branches sustained the longevity of the Long-Lived Elves. The Age of Clans describes early Elven clan-based development; the definitive world chronology divides pre-recorded history into five canonical eras. Distinct societies and institutions eventually emerged, including the Daelilai, Lorelei Conclaves and Misan river settlements.
 
 ### Humans
 

@@ -63,7 +63,7 @@ Following the war, Oceanic political culture became increasingly territorial and
 
 ## Mesomaic Matriarchy
 
-The prolonged conflicts and decline of competing Oceanic powers culminated in the establishment of the Mesomaic Matriarchy. The Pact of Great Depths and Seven Deepwater Thrones appear in the working historical chronology of its political development.
+The Pact of the Great Depths in 238 A.Di. established a precedent for centralised maritime government. The War of the Seven Deepwater Thrones (271–305 A.Di.) prepared the foundation of the Mesomaic Matriarchy in 318 A.Di. The Vote of Pursuance was institutionalised in 342 A.Di.
 
 The Matriarchy is governed by a Quintessa, supported by Hexadoras and Quadridoras. Its centralised political organisation contrasts with the loose confederation of the Thalassian Concord. Detailed offices and jurisdiction are reserved for the dedicated polity article.
 
@@ -75,17 +75,6 @@ The Mesomaic Matriarchy sought coastal territories belonging to the League of Pr
 
 Oceanic and River Mermaid political powers are rivals but recognise separate aquatic domains. Oceanic influence principally concerns maritime environments, while River Mermaid communities are associated with inland waterways. Individual communities need not possess identical allegiances.
 
-
-
-| Date | Development |
-| --- | --- |
-| c. 4000 B.A. | Larger Oceanic multi-pack formations emerge (working chronology) |
-| Pre-recorded era | Great Oceanic Dominions and conflicts of the Hundred Matriarchs |
-| Age of Catastrophe | Independent maritime resistance against the Demons |
-| 318 A.Di. | Establishment of the Mesomaic Matriarchy (provisional) |
-| 342 A.Di. | Vote of Pursuance (provisional) |
-| 676 A.Di. | Defeat of the League of Principalities in the War of the Seas |
-| 1762 A.Di. | Contemporary setting |
 
 ## Contemporary civilisation
 

@@ -72,7 +72,7 @@ In 761 A.Di., resistance against the Second Demonic Incursion (751–760 A.Di.) 
 
 The existing river settlements constituted the foundations of the new political entity.
 
-The precise beginning and ending dates of the incursion, beyond its association with the establishment of the Republic, remain unverified.
+The Second Demonic Incursion occurred in 751–760 A.Di. Paradisian soldiers distinguished themselves in the defence of the region.
 
 ## Political organisation
 

@@ -69,7 +69,7 @@ The transition represented the political transformation of an existing civilisat
 
 ## Political organisation
 
-The Loretician Empire emerged from the matriarchal traditions of the Lorelei Conclaves.
+The Loretician Empire emerged from the matriarchal traditions of the Lorelei Conclaves. Its foundation in 567 A.Di. established a hereditary Imperial Matriarch; powerful noble houses retained considerable territorial and military influence.
 
 Its imperial institutions developed independently from those of other Elven political entities, particularly the Arkos Empire and its successor, the Archon Sphere.
 
@@ -171,7 +171,7 @@ The Loretician Empire and Archon Sphere represent distinct traditions of Elven p
 
 Their historical relationship includes two wars.
 
-The precise causes, dates, campaigns and settlements associated with these conflicts require dedicated historical treatment.
+The First Loretician–Archon War (1274–1282 A.Di.) ended through a negotiated settlement, and the Second Loretician–Archon War (1612–1620 A.Di.) ended through an armistice. The Bushfire War (1471–1476 A.Di.) ended with Loretician withdrawal from contested Gnomish territories. Detailed operational histories remain reserved for dedicated articles.
 
 ### Gnomish civilisation
 

@@ -140,3 +140,33 @@ for (const [id, expectedIds] of Object.entries(racialIndex.articles)) {
 assert.equal(seenSourceEvents.size,200);
 assert.equal(Object.keys(racialIndex.articles).length,5);
 console.log('Verified exact source descriptions and dates for all five racial chronologies and union coverage of 200 canonical events.');
+
+
+// Retrospective article audit: all 53 prior lore articles have a canonical
+// source reference. Every linked event row must preserve the exact source date
+// and title, and no previously unconfirmed date may survive in those tables.
+const auditedArticles = [...foundational, ...peoples, ...nations, ...geography];
+assert.equal(auditedArticles.length,53);
+let auditedReferences = 0;
+for (const id of auditedArticles) {
+  const article = await sourceArticle(id);
+  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//, id);
+  for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
+    const event = canonical.events.find(e => e.id === eventId);
+    assert.ok(event,id + ': unknown event ' + eventId);
+    assert.equal(date,event.date.label,id + ': source date mismatch for ' + eventId);
+    assert.equal(title,event.title,id + ': source title mismatch for ' + eventId);
+    auditedReferences++;
+  }
+}
+assert.ok(auditedReferences > 400);
+assert.match(await sourceArticle('rukia'), /"Capital status": "Capital of the Algonian Tri-City Kingdom"/);
+assert.match(await sourceArticle('the-wall'), /"Construction period": "25–5 B\.A\."/);
+assert.match(await sourceArticle('galatonia-in-1762'), /"Historical era": "The Modern Age \(1701–1762 A\.Di\.\)"/);
+assert.match(await sourceArticle('loretician-empire'), /hereditary Imperial Matriarch/);
+assert.match(await sourceArticle('misan-republic'), /751–760 A\.Di\./);
+assert.match(await sourceArticle('archon-sphere'), /"Established": "852 A\.Di\."/);
+assert.match(await sourceArticle('thalassian-concord'), /Confluence Assembly/);
+assert.match(await sourceArticle('dwarven-city-states'), /3000 B\.A\./);
+assert.match(await sourceArticle('cradle-parliament'), /1476 A\.Di\./);
+console.log('Verified ' + auditedReferences + ' canonical event rows across 53 retrospective lore articles.');
