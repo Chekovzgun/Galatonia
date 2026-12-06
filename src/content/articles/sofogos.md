@@ -16,6 +16,8 @@ related:
   - races-and-peoples
   - racial-interpretations-of-the-amalgamation
   - galatonia-in-1762
+  - mermaids
+  - oceanic-mermaids
 ---
 The **Sofogos** are one of the three principal Human ethnocultural groups of the Known World. Their historical development is associated with coastal communities, religious traditions centred on Selemina, relations with Mermaid populations and the emergence of independent Human political institutions.
 
