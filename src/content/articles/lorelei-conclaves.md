@@ -20,6 +20,9 @@ related:
   - pre-recorded-history
   - age-of-catastrophe
   - beginning-of-recorded-history
+  - loretician-empire
+  - dwarven-city-states
+  - arkos-empire
 ---
 The **Lorelei Conclaves** were a collection of matriarchal Elven communities that emerged during the pre-recorded Age of Clans.
 
@@ -151,4 +154,4 @@ Although the Conclaves ceased to exist as an independent political arrangement, 
 
 ## References and editorial notes
 
-Retrieved summaries of user statements from the Elves discussion of 18 November 2026 support matriarchal organisation, raiding rather than foraging, the destruction of the Daelilai through raids and internal conflict, and the transition into the Loretician Empire around 567 A.Di. after expansion into the Direwolf Forests and Aglecian Range. Lumos, Dwarven and Gnomish relationships follow available project context and previously migrated articles. The complete original codex and master chronology were not directly inspected. Historical framing and comparisons are editorial synthesis. Exact clan hierarchy, boundaries, succession practices and earlier dates are not assigned. The master timeline remains unchanged pending the Batch 03 audit.
+Based on available project context and the existing draft. The matriarchal raiding tradition and transition into the Loretician Empire are supported by project context; a recovered user statement supports the approximate 567 A.Di. founding date. The precise expansion geography, hierarchy and earlier chronology remain subject to original-source verification.

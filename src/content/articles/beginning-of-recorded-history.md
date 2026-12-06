@@ -15,6 +15,10 @@ related:
   - aurora
   - age-of-gunpowder
   - galatonia-in-1762
+  - nations-and-civilisations
+  - lorelei-conclaves
+  - misan-republic
+  - thalassian-concord
 ---
 The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history of the Known World. The day of her disappearance established the chronological reference for the new era, beginning in 1 A.Di.
 
@@ -31,7 +35,7 @@ The A.Di. suffix refers to Aurora's disappearance. Earlier years are designated 
 | c. 7000 B.A. | Approximate period of the Amalgamation |
 | 1 B.A. | Final year of pre-recorded history |
 | 1 A.Di. | Aurora's disappearance |
-| 676 A.Di. | War of Seas; defeat of the League of Principalities |
+| 676 A.Di. | War of the Seas; defeat of the League of Principalities |
 | 761 A.Di. | Foundation of the Misan Republic in connection with the second demonic incursion |
 | c. 1127 A.Di. | Beginning of the Age of Gunpowder |
 | 1762 A.Di. | Storyline reference year |

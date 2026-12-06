@@ -18,6 +18,11 @@ related:
   - gnomes
   - great-human-diaspora
   - dwarves
+  - lorelei-conclaves
+  - loretician-empire
+  - arkos-empire
+  - archon-sphere
+  - dwarven-city-states
 ---
 The **Daelilai** was an ancient Elven political community consisting of loosely affiliated clans governed by a council of High Elves.
 
@@ -101,4 +106,4 @@ The precise dates of formation and destruction remain unverified.
 
 ## References and editorial notes
 
-Based on retrieved summaries of user-established Elven lore from 18 November 2026, specifically the loose Elven-clan community governed by a High Elven council, trade federations with Humans and Gnomes, destruction through Lorelei Conclave raids and encroachment combined with internal conflict, and successor kingdoms, republics, oligarchies and clan communities. Dwarven relationships with successor societies follow previously migrated project lore. The complete original codex and master chronology were not directly inspected. The article's comparative framing is editorial synthesis. No specific council membership counts, appointments, borders, named successors or new dates are established.
+Based on the existing editorial draft and available project context. High Elven council governance and the destruction by internal conflict and Lorelei aggression are supported by project context. Specific successor government types, trade details and dates remain subject to original-source verification.

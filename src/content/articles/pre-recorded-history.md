@@ -28,6 +28,14 @@ related:
   - mermaids
   - oceanic-mermaids
   - river-mermaids
+  - nations-and-civilisations
+  - daelilai
+  - lorelei-conclaves
+  - cradle-parliament
+  - dwarven-city-states
+  - council-of-city-elders
+  - mesomaic-matriarchy
+  - thalassian-concord
 ---
 **Pre-recorded History** encompasses approximately seven thousand years between the Amalgamation and Aurora's disappearance in 1 A.Di. Surviving peoples recovered from the destruction of their former realities and established the foundations of their civilisations.
 

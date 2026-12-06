@@ -13,6 +13,12 @@ related:
   - beginning-of-recorded-history
   - galatonia-in-1762
   - gnomes
+  - nations-and-civilisations
+  - loretician-empire
+  - archon-sphere
+  - misan-republic
+  - cradle-parliament
+  - algonian-tri-city-kingdom
 ---
 The **Age of Gunpowder** began in 1127 A.Di. with the Gnomish invention of gunpowder. Its subsequent diffusion contributed to the transformation of warfare and the development of distinct military-industrial traditions. By the storyline reference year of 1762 A.Di., approximately 635 years had elapsed since its beginning.
 

@@ -16,6 +16,8 @@ related:
   - galatonia-in-1762
   - paradisians
   - sofogos
+  - lorelei-conclaves
+  - loretician-empire
 ---
 The **Lumos** are one of the three principal Human ethnocultural groups. Their identity developed in the northern regions following the Amalgamation and is associated with technological ingenuity, worship of Gorgos and integration into Loretician civilisation.
 

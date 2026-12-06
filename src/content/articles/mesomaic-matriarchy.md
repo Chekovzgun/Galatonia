@@ -23,6 +23,7 @@ related:
   - age-of-catastrophe
   - pre-recorded-history
   - galatonia-in-1762
+  - thalassian-concord
 ---
 The **Mesomaic Matriarchy** is the principal political entity of the Oceanic Mermaids, exercising authority over extensive maritime territories and conquered coastal regions of the Known World.
 
@@ -256,4 +257,4 @@ Its authority over conquered Human populations also represents one of the enduri
 
 ## References and editorial notes
 
-The existing Oceanic Mermaids article was directly reviewed on the Batch 03 branch. Retrieved summaries of the user's Mermaid discussion of 20 November 2026 (00:47, 00:55 and 03:05 UTC) establish the hierarchy of Quintessa, Hexadoras, Quadridoras and subordinate Matriarchs, the equivalent-rank two-thirds Vote of Pursuance and authorised duel to the death, coastal buffer policy, limits of amphibious mobility, enslavement and arena-based recognition of conquered Humans without racial equality. The retrieved integrated chronology (05:00 UTC) supplies proposed dates of 318 and 342 A.Di.; these remain provisional, alongside c. 4000 B.A. The approximate historical consolidation figures do not establish fixed officeholder counts. Intermediate chronology entries concerning coastal occupation, labour legions and Mesomaic identity and the proposed 1712 doctrine are not adopted as confirmed dates or formal institutions. The complete verbatim original discussion and codex remain uninspected. No new offices, fixed ranks' membership numbers, active wars or administrative boundaries are established. The master timeline remains unchanged pending the Batch 03 audit. The spelling War of the Seas follows N009 and awaits reconciliation with earlier articles.
+Recovered user statements of 20 November 2026 support the hierarchy, equivalent-rank two-thirds Vote of Pursuance and duel to the death, coastal buffer zones, subordinate conquered Humans and the Concord's autonomy. Dates 318 and 342 A.Di. and c. 4000 B.A. remain working chronology. Other specifics follow prior drafts. No fixed office counts or new active wars are established.

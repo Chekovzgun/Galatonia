@@ -16,6 +16,19 @@ related:
   - beginning-of-recorded-history
   - age-of-gunpowder
   - great-human-diaspora
+  - daelilai
+  - lorelei-conclaves
+  - loretician-empire
+  - arkos-empire
+  - archon-sphere
+  - misan-republic
+  - cradle-parliament
+  - league-of-principalities
+  - algonian-tri-city-kingdom
+  - dwarven-city-states
+  - council-of-city-elders
+  - mesomaic-matriarchy
+  - thalassian-concord
 ---
 The **Known World** encompasses numerous political entities whose origins lie in the recovery and reorganisation of surviving populations following the Amalgamation. Their approaches to governance, territorial authority, economic organisation and cultural identity differ considerably.
 
@@ -33,7 +46,7 @@ Recorded history witnessed the transformation of the Lorelei Conclaves into the 
 
 ### Loretician Empire
 
-An Elven imperial civilisation descended from the Lorelei Conclaves, with matriarchal historical traditions and established magical and industrial capabilities. The Lumos constitute an important Human ethnocultural community within the Empire. Its historical rivalries include two wars against the Archon Sphere and armed conflict with Gnomish civilisation.
+An Elven imperial civilisation established around 567 A.Di. from the Lorelei Conclaves, with matriarchal historical traditions and established magical and industrial capabilities. The Lumos constitute an important Human ethnocultural community within the Empire. Its historical rivalries include two wars against the Archon Sphere and armed conflict with Gnomish civilisation.
 
 ### Archon Sphere
 
@@ -82,7 +95,7 @@ These classifications describe established political characteristics, without as
 
 ### Daelilai
 
-A High Elven council whose destruction involved internal conflict and attacks by the Lorelei Conclaves. Its successor societies contributed to later Elven political development.
+A loose association of Elven clans governed by a High Elven council whose destruction involved internal conflict and attacks by the Lorelei Conclaves. Its successor societies contributed to later Elven political development.
 
 ### Lorelei Conclaves
 
@@ -94,7 +107,7 @@ An empire organised around High Elven castles and a racial hierarchy privileging
 
 ### League of Principalities
 
-A Human confederation defeated in the War of Seas in 676 A.Di. Territorial losses and internal dysfunction contributed to its later dissolution, preceding the formation of Algonia.
+A Human confederation defeated in the War of the Seas in 676 A.Di. Territorial losses and internal dysfunction contributed to its later dissolution, preceding the formation of Algonia.
 
 ## International relations
 
@@ -108,4 +121,4 @@ The five principal peoples do not correspond directly to political boundaries. L
 
 ## References and editorial notes
 
-Editorial draft synthesising the available Interactive Story project context and previously migrated Batch 01 and Batch 02 articles. The complete original political codices and master chronology have not been directly inspected. The eight contemporary entries include groups of entities and representative institutions rather than eight equivalent sovereign states. The precise founding dates, internal governmental arrangements, jurisdictions and current diplomatic status are reserved for dedicated entries. No new canonical states, borders, dates or ongoing conflicts are established.
+Based on the available project context and previously migrated articles. The eight contemporary entries include groups of entities and representative institutions, not eight equivalent sovereign states. The Loretician founding around 567 A.Di. is supported by recovered user context. The full original political codices and master chronology have not been independently inspected.

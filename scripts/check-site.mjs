@@ -11,7 +11,8 @@ const foundational = ['galatonia', 'book-of-all-things', 'the-amalgamation',
 const peoples = ['races-and-peoples', 'elves', 'high-elves', 'world-tree', 'humans',
   'great-human-diaspora', 'lumos', 'paradisians', 'sofogos', 'gnomes', 'dwarves',
   'ozimanthus', 'forusins', 'lekoa', 'mermaids', 'oceanic-mermaids', 'river-mermaids'];
-routes.push(...[...foundational, ...peoples].map(id => 'articles/' + id + '/'));
+const nations = ["nations-and-civilisations","daelilai","lorelei-conclaves","loretician-empire","arkos-empire","archon-sphere","misan-republic","cradle-parliament","league-of-principalities","algonian-tri-city-kingdom","dwarven-city-states","council-of-city-elders","mesomaic-matriarchy","thalassian-concord"];
+routes.push(...[...foundational, ...peoples, ...nations].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
@@ -26,7 +27,8 @@ const article = await readFile(new URL('articles/history-index/index.html', root
 assert.match(article, /href="#timeline-records"/);
 assert.match(article, /class="infobox article-side"/);
 const history = await readFile(new URL('history/index.html', root), 'utf8');
-assert.equal((history.match(/class="event-detail"/g) || []).length, 11);
+assert.equal((history.match(/class="event-detail"/g) || []).length, 12);
+assert.match(history, /c\. 567 A\.Di\./);
 assert.match(history, /676 A\.Di\./);
 assert.match(history, /c\. 1127 A\.Di\./);
 const search = await readFile(new URL('search/index.html', root), 'utf8');
@@ -35,8 +37,9 @@ await access(new URL('pagefind/pagefind-entry.json', root));
 console.log('Verified ' + routes.length + ' static routes, project-site links, article layout and search assets.');
 
 
-// Validate the reciprocal relationship graph for both migrated batches.
-const articleIds = [...foundational, ...peoples];
+// Validate the reciprocal relationship graph for all three migrated batches.
+const articleIds = [...foundational, ...peoples, ...nations];
+assert.equal(articleIds.length, 41);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');

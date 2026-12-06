@@ -19,6 +19,9 @@ related:
   - age-of-catastrophe
   - aurora
   - galatonia-in-1762
+  - misan-republic
+  - mesomaic-matriarchy
+  - thalassian-concord
 ---
 The **River Mermaids** are one of the two principal variants of the Mermaid species, distinguished by their adaptation to freshwater environments and comparatively decentralised political organisation. Their independent territorial communities cooperate through the Thalassian Concord.
 

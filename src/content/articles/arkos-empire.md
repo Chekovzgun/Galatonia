@@ -20,6 +20,11 @@ related:
   - dwarves
   - gnomes
   - galatonia-in-1762
+  - archon-sphere
+  - league-of-principalities
+  - algonian-tri-city-kingdom
+  - dwarven-city-states
+  - lorelei-conclaves
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -86,7 +91,7 @@ Although High Elves retained an important governing role, the new political arra
 
 ## Working chronology
 
-The following dates and detailed outcomes derive from the previously proposed chronology and remain provisional.
+The following dates and detailed outcomes derive from the previously proposed chronology and remain provisional. A recovered user statement establishes the Sphere's formation after the Third Civil War, but does not confirm these precise dates.
 
 | Date | Event |
 | --- | --- |
@@ -98,4 +103,4 @@ The following dates and detailed outcomes derive from the previously proposed ch
 
 ## References and editorial notes
 
-User-statement summaries retrieved from the Elves and Humans discussions of 18 November 2026 support the castle-based imperial system, the four-tier racial hierarchy, three civil wars concerning racial politics, the widespread Human revolt during the third war, and the multiracial successor polity. The border feud with Sofogos principalities is also supported by retrieved user statements. Algonian support follows available project context. The specific dates, causes and outcomes of the first two wars and the Great Settlement derive from a prior assistant-proposed chronology, not independently confirmed user statements. The complete original codex has not been inspected. No new dates or constitutional arrangements are assigned, and the master timeline remains unchanged.
+The recovered user context supports the Archon Sphere forming after the Third Arkos Civil War. The detailed hierarchy, wars, Great Settlement and dates remain working material from the existing project drafts unless independently verified. No dates are promoted to canon in this audit.

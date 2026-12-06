@@ -19,6 +19,14 @@ related:
   - mermaids
   - oceanic-mermaids
   - river-mermaids
+  - nations-and-civilisations
+  - lorelei-conclaves
+  - loretician-empire
+  - misan-republic
+  - cradle-parliament
+  - dwarven-city-states
+  - mesomaic-matriarchy
+  - thalassian-concord
 ---
 The **Age of Catastrophe** was the epoch in which mysterious Demons ravaged the Known World. Aurora, an Elven hero, rallied previously divided peoples into an alliance that drove them away.
 

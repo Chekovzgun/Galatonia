@@ -18,6 +18,10 @@ related:
   - galatonia-in-1762
   - mermaids
   - oceanic-mermaids
+  - arkos-empire
+  - league-of-principalities
+  - algonian-tri-city-kingdom
+  - mesomaic-matriarchy
 ---
 The **Sofogos** are one of the three principal Human ethnocultural groups of the Known World. Their historical development is associated with coastal communities, religious traditions centred on Selemina, relations with Mermaid populations and the emergence of independent Human political institutions.
 
@@ -49,7 +53,7 @@ The church represents a syncretic religious tradition. Adherence to it does not 
 
 Sofogos history is closely associated with the League of Principalities, a Human confederation whose coastal territories became subject to conflict with the Mesomaic Matriarchy.
 
-The League was defeated in the War of Seas in 676 A.Di., according to the reviewed working chronology. Territorial losses and subsequent dissolution transformed the political circumstances of Human coastal communities.
+The League was defeated in the War of the Seas in 676 A.Di., according to the reviewed working chronology. Territorial losses and subsequent dissolution transformed the political circumstances of Human coastal communities.
 
 Human inhabitants of conquered coastal territories came under Mesomaic authority. Some adopted a Mesomaic identity and aspects of Mermaid culture while remaining subordinate within its social hierarchy.
 

@@ -17,6 +17,7 @@ related:
   - age-of-gunpowder
   - galatonia-in-1762
   - races-and-peoples
+  - nations-and-civilisations
 ---
 The Known World was born from the convergence of countless realities during the Amalgamation. Its geography, inhabitants, natural laws, magical phenomena and religious traditions reflect the disparate worlds from which it was formed.
 
@@ -42,7 +43,7 @@ Approximately seven millennia separate the Amalgamation from the beginning of re
 
 ## Political landscape
 
-The principal contemporary political entities include the Loretician Empire, Archon Sphere, Misan Republic, Cradle Parliament, Algonian Tri-City Kingdom, Mesomaic Matriarchy, Thalassian Concord and Dwarven city-states. The League of Principalities is a former Human confederation that dissolved following its defeat in the War of Seas in 676 A.Di. Political boundaries do not necessarily correspond to racial or ethnocultural boundaries.
+The principal contemporary political entities include the Loretician Empire, Archon Sphere, Misan Republic, Cradle Parliament, Algonian Tri-City Kingdom, Mesomaic Matriarchy, Thalassian Concord and Dwarven city-states. The League of Principalities is a former Human confederation that dissolved following its defeat in the War of the Seas in 676 A.Di. Political boundaries do not necessarily correspond to racial or ethnocultural boundaries.
 
 ## Magic and technology
 

@@ -25,6 +25,9 @@ related:
   - beginning-of-recorded-history
   - age-of-gunpowder
   - galatonia-in-1762
+  - cradle-parliament
+  - dwarven-city-states
+  - thalassian-concord
 ---
 The **Misan Republic** is a riverine political entity of the Known World, established in 761 A.Di. following the successful resistance against the Second Demonic Incursion along the Misantha River.
 
@@ -212,4 +215,4 @@ Its riverine geography remains central to its economic, cultural and military id
 
 ## References and editorial notes
 
-Retrieved summaries of user statements from the Elves discussion of 18 November 2026 establish the founding in 761 A.Di. following resistance against the Second Demonic Incursion along the Misantha, party-based trading democracy, selection of council presiders and Presider by the governing party, capitalist social strata, mercenary reliance, communal childrearing and flexible relationships including polyamory among women. The prior assistant codex summary describes dangerous creatures, occasional Mermaid hunting parties and communal households; these details remain subject to original-source verification. Paradisian distribution follows the retrieved Humans discussion. Contemporary geographical overlap with the Thalassian Concord follows the regional map discussion and existing migrated articles, rather than the original Misan codex summary. Military descriptions follow available technology project context. The complete original codex and transcripts were not directly inspected. The age of the Republic is calculated from the established year references. No new dates, parties, officeholders, constitutional powers or diplomatic treaties are assigned. The master timeline already contains the 761 A.Di. foundation event and remains unchanged.
+Recovered user context supports the foundation in 761 A.Di. Available project context and the existing draft support the riverine and mercenary traditions; the detailed government appointments, family arrangements and Misantha name remain subject to original-source verification. The second incursion's exact dates remain unassigned.

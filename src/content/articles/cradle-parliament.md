@@ -21,6 +21,8 @@ related:
   - archon-sphere
   - loretician-empire
   - dwarves
+  - council-of-city-elders
+  - algonian-tri-city-kingdom
 ---
 The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation.
 
@@ -189,4 +191,4 @@ Although it performs functions commonly associated with national governments, th
 
 ## References and editorial notes
 
-Retrieved summaries of user statements from the Gnomes discussion of 19 November 2026 (10:23, 11:08 and 11:19 UTC) establish messenger-golem consultations, bird-like messengers, voluntary unions, linked-paper Aux Letter Senders, permanent political parties and representative speakers, complementary professional blocs, bloc-specific diplomacy, collective crisis deliberation and community autonomy. The earlier assistant codex summary supports the advisory nature of parliamentary recommendations. Wartime context and all approximate date ranges follow the retrieved prior assistant-proposed chronology, not independently verified dates. The bloc examples are illustrative rather than a closed roster. Comparative framing and the organisational table are editorial synthesis, not a new constitutional hierarchy. The complete original codex and transcript were not directly inspected. No new officeholders, binding parliamentary powers or precise dates are assigned. The master timeline remains unchanged.
+Based on available project context and earlier draft material. Professional parties, complementary blocs and diplomacy are supported by project context. The specific speakers, historical date ranges, example blocs and decision-making details remain working material pending original-source verification; no exact dates enter the master timeline.

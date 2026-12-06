@@ -4,7 +4,7 @@ summary: "The multiracial successor to the Arkos Empire, governed by a Matriarch
 section: nations
 status: placeholder
 infobox:
-  "Established": "852 A.Di."
+  "Established": "852 A.Di. (working chronology)"
   "Predecessor": "Arkos Empire"
   "Government": "Multiracial Matriarch Council"
   "Presiding office": "Archon (female High Elf)"
@@ -24,8 +24,13 @@ related:
   - loretician-empire
   - age-of-gunpowder
   - galatonia-in-1762
+  - misan-republic
+  - cradle-parliament
+  - algonian-tri-city-kingdom
+  - dwarven-city-states
+  - council-of-city-elders
 ---
-The **Archon Sphere** is a major multiracial political entity of the Known World, established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
+The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
 
 Its government consists of a multiracial Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -45,7 +50,7 @@ The inequalities associated with this political order contributed to three succe
 
 ### Third Arkos Civil War
 
-The Third Arkos Civil War, fought between 843 and 851 A.Di., involved a widespread Human uprising against the established imperial order.
+The Third Arkos Civil War (843–851 A.Di. in the working chronology) involved a widespread Human uprising against the established imperial order.
 
 The conflict ultimately resulted in the collapse of the Arkos Empire.
 
@@ -53,11 +58,11 @@ The Algonian Tri-City Kingdom supported Human resistance movements within Arkos.
 
 ### Great Settlement
 
-The Great Settlement of 851 A.Di. established the foundations of the subsequent political transformation.
+In the working chronology, the Great Settlement of 851 A.Di. established the foundations of the subsequent political transformation.
 
 The resulting arrangements provided for multiracial representation while preserving a High Elven presiding office.
 
-In 852 A.Di., the Archon Sphere formally succeeded the Arkos Empire.
+In this working chronology, the Archon Sphere formally succeeded the Arkos Empire.
 
 ## Political organisation
 
@@ -210,7 +215,9 @@ Their geographical proximity and differing political and technological tradition
 
 Specific contemporary diplomatic arrangements remain subject to further elaboration.
 
-## Historical chronology
+## Working historical chronology
+
+The dates of the Third Civil War, Great Settlement and foundation are proposed dates, not independently confirmed canon.
 
 | Date | Development |
 | --- | --- |
@@ -224,7 +231,7 @@ Specific contemporary diplomatic arrangements remain subject to further elaborat
 
 ## Contemporary civilisation
 
-By 1762 A.Di., the Archon Sphere has existed for approximately 910 years.
+The proposed founding year of 852 A.Di. would place the Archon Sphere at approximately 910 years of age in 1762 A.Di.
 
 Its multiracial political institutions, High Elven presiding office, industrial capabilities and established military organisation distinguish it from both its imperial predecessor and neighbouring civilisations.
 
@@ -232,4 +239,4 @@ The Sphere represents one of the most significant political transformations aris
 
 ## References and editorial notes
 
-Retrieved conversation context from 18 November 2026 identifies explicit user statements establishing the four represented peoples, the exclusively female High Elven presiding office, the castle-based Arkos hierarchy and widespread Human uprising. The retrieved context also reports user acceptance of the 843–851 A.Di. Third Civil War, 851 Great Settlement and 852 founding chronology. N005 had provisionally labelled these dates; the next batch audit should reconcile this difference and assess master timeline inclusion. Settlement mechanics beyond this broad description are earlier assistant connective material, not separately established constitutional details. The Human distribution and Algonian relationships follow the Humans discussion and project context; geography, industry and military summaries follow the 29, 22 and 23 November discussions respectively. The 910-year interval is calculated. Full original transcripts and codices have not been inspected directly. No new capital, boundaries, council seats, selection mechanisms or constitutional powers are assigned. The master timeline remains unchanged.
+The recovered user context explicitly supports formation after the Third Arkos Civil War; 843–851, 851 and 852 A.Di. are prior assistant proposals, not independently confirmed user dates. The political, geographic, industrial and military overview follows available project context and existing drafts. No new constitutional powers or active conflicts are established.

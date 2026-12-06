@@ -18,6 +18,14 @@ related:
   - paradisians
   - sofogos
   - dwarves
+  - nations-and-civilisations
+  - daelilai
+  - arkos-empire
+  - archon-sphere
+  - misan-republic
+  - league-of-principalities
+  - algonian-tri-city-kingdom
+  - dwarven-city-states
 ---
 The **Great Human Diaspora** describes the widespread dispersal of Human populations following the [Amalgamation](/Galatonia/articles/the-amalgamation/). Humans originated from numerous realities and became the most geographically scattered of the five principal peoples. Many survived as minorities among other peoples, while numerous enclaves were destroyed, enslaved or assimilated.
 
@@ -61,7 +69,7 @@ Aurora's disappearance was followed by the restoration of earlier political arra
 
 Human political circumstances continued to differ between civilisations. The Arkos Empire maintained a racial hierarchy subordinating Humans. The establishment of the Archon Sphere followed the Empire's third civil war; Algonian assistance contributed to Human enclaves' efforts to improve their position.
 
-The League of Principalities suffered defeat in the War of Seas in 676 A.Di. Its subsequent dissolution and coastal territorial losses left Human communities under Mesomaic authority.
+The League of Principalities suffered defeat in the War of the Seas in 676 A.Di. Its subsequent dissolution and coastal territorial losses left Human communities under Mesomaic authority.
 
 Dwarven city-states offered refuge and asylum to Humans, and some communities adopted Human families into their communal societies.
 

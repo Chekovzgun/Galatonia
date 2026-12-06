@@ -16,6 +16,12 @@ related:
   - aurora
   - high-elves
   - world-tree
+  - daelilai
+  - lorelei-conclaves
+  - loretician-empire
+  - arkos-empire
+  - archon-sphere
+  - misan-republic
 ---
 The **Elves** are one of the five principal peoples of the Known World. They descend from two physically indistinguishable populations brought together by the Amalgamation: Century Elves and Long-Lived Elves. The latter subsequently became known as High Elves.
 

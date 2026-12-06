@@ -8,7 +8,7 @@ infobox:
   "Ethnocultural association": "Sofogos"
   "Government": "Principality of Princes; confederation"
   "Major conflict": "War of the Seas (676 A.Di.)"
-  "Successor": "Algonian Tri-City Kingdom (719 A.Di.)"
+  "Successor": "Algonian Tri-City Kingdom (719 A.Di., working chronology)"
 related:
   - nations-and-civilisations
   - humans
@@ -18,6 +18,8 @@ related:
   - mermaids
   - oceanic-mermaids
   - galatonia-in-1762
+  - algonian-tri-city-kingdom
+  - mesomaic-matriarchy
 ---
 The **League of Principalities** was a historical confederation of Human principalities established principally by the Sofogos along the coastal regions of the Known World.
 
@@ -188,7 +190,7 @@ Under Algion, the League was eventually dissolved.
 
 ## Establishment of the Algonian Tri-City Kingdom
 
-In 719 A.Di., Algion established the Algonian Tri-City Kingdom, centred upon three cities:
+In the working chronology, 719 A.Di. is the proposed year in which Algion established the Algonian Tri-City Kingdom, centred upon three cities:
 
 | City | Significance |
 | --- | --- |
@@ -211,7 +213,7 @@ Its subsequent political and military development is addressed in the dedicated 
 | 676 A.Di. | War of the Seas and decisive Mesomaic victory |
 | After 676 A.Di. | Reparations, coastal territorial cessions and further inland hostilities |
 | Late League period | Rise of Hero Algion and dissolution of the League |
-| 719 A.Di. | Establishment of the Algonian Tri-City Kingdom |
+| 719 A.Di. (provisional) | Establishment of the Algonian Tri-City Kingdom |
 | 1762 A.Di. | Historical legacy preserved through Algonia and dispersed Sofogos communities |
 
 ## Historical legacy
@@ -226,4 +228,4 @@ Although the League ceased to exist, its cultural and political legacy survived 
 
 ## References and editorial notes
 
-Retrieved summaries of user statements from the Humans discussion of 18 November 2026 (15:37, 15:47, 16:14, 16:29 and 16:51 UTC) support the coastal technology-and-faith communities, the League's formation principally against Mermaid aggression, competing territorial claims, siege engines, coastal fortresses, Arkos territorial deadlock, the Principality of Princes and leadership rivalry, the war in 676 A.Di., naval defeat, reparations, coastal cessions, subsequent inland conflict, dissolution under Hero Algion and his victories, and the three cities of Algonia. The 16:51 summary identifies 719 A.Di. as the accepted founding year of Algonia; earlier migrated articles left it unspecified, so this date should be reconciled in the Batch 03 audit. Mermaid discussion summaries from 20 November 2026 support the later Mesomaic buffer-zone policy. The specific intermediate date ranges (677–690, 691–705, 706–714 and 715–718 A.Di.) belong to an assistant-proposed chronology and are deliberately omitted. The causal synthesis of political decline is editorial interpretation based on the retrieved accounts, not a separate newly established sequence of events. The religious material follows existing migrated Sofogos and Mermaid lore. The name War of the Seas follows the retrieved user context; reconcile the older War of Seas spelling during the audit. Full original transcripts and codices have not been directly inspected. No new princes, founding date for the League, exact dissolution date or military specifications are assigned. The master timeline remains unchanged pending audit.
+Recovered user context confirms that the League was formed primarily against Mermaid aggression. Other details follow earlier project drafts, including the existing 676 A.Di. defeat date. The proposed 719 A.Di. Algonian foundation is provisional; exact dissolution date and original war-title spelling could not be independently recovered. War of the Seas is the editorial display spelling; the timeline ID is retained.

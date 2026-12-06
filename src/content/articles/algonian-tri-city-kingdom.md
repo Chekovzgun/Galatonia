@@ -23,6 +23,10 @@ related:
   - gnomes
   - age-of-gunpowder
   - galatonia-in-1762
+  - dwarven-city-states
+  - council-of-city-elders
+  - mesomaic-matriarchy
+  - cradle-parliament
 ---
 The **Algonian Tri-City Kingdom**, commonly referred to as Algonia, is the sole exclusively Human kingdom of the contemporary Known World. Established by the Hero Algion following the dissolution of the League of Principalities, the Kingdom comprises the cities of Rukia, Sodono and Revitide.
 
@@ -135,4 +139,4 @@ By 1762 A.Di., Algonia remains the sole exclusively Human kingdom. Its three-cit
 
 ## References and editorial notes
 
-This draft uses available project context, the retrieved summaries of the Humans discussion (18 November 2026), and the existing N009 League of Principalities article. Retrieved user context supports the exclusively Human kingdom, Sofogos technology and faith traditions, Selemina's magic and the recognised minority Church of the One-Eyed Serpent. The project record also supports Algonia's Archon and Dwarven relationships, opposition to Gnomish culture and specialised military orientation. The city names, Algion's victories, Rukia's holy-city status and the 719 A.Di. founding date are carried forward from N009; the original statements establishing these particulars were not recovered in the current source check. Accordingly 719 A.Di. is treated as a working date pending audit rather than newly verified canon. No capital designation, royal lineage, municipal administration, religious law, active war or new military specifications are introduced. The master timeline remains unchanged.
+Based on available project context and N009. The exclusively Human kingdom, diplomatic relationships, ideological opposition to Gnomish culture and specialised military orientation are supported by project context. The 719 A.Di. date and city details remain working material pending original-source verification. No new capital, royal lineage or active conflict is established.

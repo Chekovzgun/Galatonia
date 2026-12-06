@@ -21,6 +21,9 @@ related:
   - age-of-catastrophe
   - age-of-gunpowder
   - galatonia-in-1762
+  - archon-sphere
+  - cradle-parliament
+  - dwarven-city-states
 ---
 The **Loretician Empire** is a major Elven political entity of the Known World, descended from the matriarchal communities of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/).
 
@@ -200,4 +203,4 @@ The Empire demonstrates how ancestral magical traditions can persist and develop
 
 ## References and editorial notes
 
-Editorial synthesis of available Interactive Story project summaries of Elven and Human history (18 November 2026), Gnomish history (19 November 2026), technology (22 November 2026), and the previously migrated foundational, peoples and Lorelei Conclaves articles. The complete original Loretician codex and master chronology have not been directly inspected. The approximate 567 A.Di. founding date follows the preceding working article and remains subject to the Batch 03 chronology audit. Detailed imperial governance, military organisation and the dates and circumstances of the wars remain deferred; the master timeline is unchanged. No new named offices, capitals, rulers or active conflicts are assigned. 
+Editorial synthesis of available Interactive Story project summaries of Elven and Human history (18 November 2026), Gnomish history (19 November 2026), technology (22 November 2026), and the previously migrated foundational, peoples and Lorelei Conclaves articles. The complete original Loretician codex and master chronology have not been directly inspected. The approximate 567 A.Di. founding date is supported by a recovered user statement dated 18 November 2026 and is included in the master timeline. Detailed imperial governance, military organisation and the dates and circumstances of the wars remain deferred; the master timeline is unchanged. No new named offices, capitals, rulers or active conflicts are assigned. 
