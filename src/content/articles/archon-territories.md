@@ -28,6 +28,8 @@ related:
   - great-human-diaspora
   - paradisians
   - galatonia-in-1762
+  - rukia
+  - mesomaic-coastal-territories
 ---
 The **Archon Territories** encompass the central continental region administered by the Archon Sphere.
 

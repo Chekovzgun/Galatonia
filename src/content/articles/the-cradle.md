@@ -24,6 +24,8 @@ related:
   - dwarven-city-states
   - pre-recorded-history
   - galatonia-in-1762
+  - the-wall
+  - archon-territories
 ---
 The **Cradle** is a mountainous region situated east of the Archon Sphere, constituting the principal geographical homeland of Gnomish civilisation.
 

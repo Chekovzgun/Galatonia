@@ -19,6 +19,7 @@ related:
   - daelilai
   - pre-recorded-history
   - galatonia-in-1762
+  - aglecian-mountain-range
 ---
 The **Direwolf Forests** are a geographical region of the Known World historically associated with the territorial expansion of the Lorelei Conclaves and the subsequent establishment of the Loretician Empire.
 
@@ -106,4 +107,4 @@ Together with the Aglecian Mountain Range, they provide a geographical reference
 
 ## References and editorial notes
 
-Recovered user statement from the Elves discussion of 18 November 2026 at 13:17 UTC explicitly identifies the Direwolf forests and Aglecian Mountain Range as regions of Lorelei Conclave expansion preceding the establishment of the Loretician Empire around 567 A.Di. The earlier user statement at 12:02 UTC supports the Conclaves' matriarchal and raiding traditions. The existing Lorelei Conclaves, Loretician Empire, Elves and Daelilai articles were directly inspected on the Batch 04 branch. The placement of the campaigns within the recorded era and the broad northern association follow the existing working articles; precise campaign dates and geography are not independently established by the recovered user statements. The full original transcript and master map image have not been inspected. No direwolf species, named settlements, battles, territorial boundaries, ecological characteristics or new chronology events are established. The master timeline remains unchanged. Aglecian Mountain Range preserves the recovered user terminology; the shorter Aglecian Range appears in earlier drafts and should be reconciled during the batch audit.
+The Lorelei Conclaves and Loretician Empire drafts associate the Direwolf Forests and Aglecian Mountain Range with territorial expansion preceding the approximate 567 A.Di. imperial foundation. The exact original Elves statement and campaign chronology were not independently recovered in this audit. The full Aglecian Mountain Range name is retained as the current editorial terminology, not asserted as a newly verified quotation. No ecology, inhabitants, battles or boundaries are established.

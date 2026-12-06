@@ -22,6 +22,9 @@ related:
   - arkos-empire
   - archon-sphere
   - misan-republic
+  - misantha-river
+  - direwolf-forests
+  - aglecian-mountain-range
 ---
 The **Elves** are one of the five principal peoples of the Known World. They descend from two physically indistinguishable populations brought together by the Amalgamation: Century Elves and Long-Lived Elves. The latter subsequently became known as High Elves.
 

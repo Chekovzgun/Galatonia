@@ -12,7 +12,8 @@ const peoples = ['races-and-peoples', 'elves', 'high-elves', 'world-tree', 'huma
   'great-human-diaspora', 'lumos', 'paradisians', 'sofogos', 'gnomes', 'dwarves',
   'ozimanthus', 'forusins', 'lekoa', 'mermaids', 'oceanic-mermaids', 'river-mermaids'];
 const nations = ["nations-and-civilisations","daelilai","lorelei-conclaves","loretician-empire","arkos-empire","archon-sphere","misan-republic","cradle-parliament","league-of-principalities","algonian-tri-city-kingdom","dwarven-city-states","council-of-city-elders","mesomaic-matriarchy","thalassian-concord"];
-routes.push(...[...foundational, ...peoples, ...nations].map(id => 'articles/' + id + '/'));
+const geography = ["geography-of-the-known-world","atlas-of-the-known-world","the-cradle","misantha-river","the-wall","direwolf-forests","aglecian-mountain-range","archon-territories","rukia","sodono","revitide","mesomaic-coastal-territories"];
+routes.push(...[...foundational, ...peoples, ...nations, ...geography].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
@@ -37,9 +38,9 @@ await access(new URL('pagefind/pagefind-entry.json', root));
 console.log('Verified ' + routes.length + ' static routes, project-site links, article layout and search assets.');
 
 
-// Validate the reciprocal relationship graph for all three migrated batches.
-const articleIds = [...foundational, ...peoples, ...nations];
-assert.equal(articleIds.length, 41);
+// Validate the reciprocal relationship graph for all four migrated batches.
+const articleIds = [...foundational, ...peoples, ...nations, ...geography];
+assert.equal(articleIds.length, 53);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');

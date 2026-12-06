@@ -5,7 +5,7 @@ section: geography
 status: placeholder
 infobox:
   "Political entity": "Algonian Tri-City Kingdom"
-  "Geographical position": "One of the two remaining hills beside central Rukia"
+  "Geographical position": "One of the two remaining hills (working geography)"
   "Other constituent cities": "Rukia and Revitide"
   "Settlement foundation": "Unassigned"
   "Reference year": "1762 A.Di."
@@ -19,12 +19,15 @@ related:
   - geography-of-the-known-world
   - atlas-of-the-known-world
   - galatonia-in-1762
+  - revitide
 ---
 **Sodono** is one of the three constituent cities of the Algonian Tri-City Kingdom, alongside Rukia and Revitide.
 
 Situated upon one of the three hills occupied by the Kingdom, Sodono forms part of the exclusively Human political entity established by the Hero Algion following the dissolution of the League of Principalities.
 
 ## Geography
+
+The three-hill arrangement below is retained as working geography from G009; the original statement was not independently recovered during the integration audit.
 
 ### The three hills
 
@@ -111,4 +114,4 @@ Its individual administrative, economic and cultural characteristics remain rese
 
 ## References and editorial notes
 
-Relevant passages of Rukia, Algonian Tri-City Kingdom and League of Principalities were fetched and reviewed directly on the Batch 04 branch. The three-hill arrangement carries forward the recovered-context account recorded in G009; the complete original Humans discussion and master map image have not been independently inspected in this turn. The city's individual history, economic function, political responsibilities, religious institutions, population and orientation relative to Revitide remain unassigned. The 719 A.Di. working date concerns the Kingdom and is not a confirmed city foundation date. General cultural and historical context describes the Kingdom rather than separately verified characteristics of Sodono. No new timeline events or map geometry are introduced.
+Earlier Algonian and League drafts identify Rukia, Sodono and Revitide as constituent cities and identify Rukia as a holy city of Selemina. The three-hill arrangement is carried forward from G009, not independently authenticated in this audit. The original transcript and master map remain unavailable. No capital, city foundation date, exact orientation, industries or administrative roles are newly established. The kingdom's 719 A.Di. founding date remains provisional.

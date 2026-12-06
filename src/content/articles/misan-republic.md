@@ -28,6 +28,11 @@ related:
   - cradle-parliament
   - dwarven-city-states
   - thalassian-concord
+  - geography-of-the-known-world
+  - atlas-of-the-known-world
+  - misantha-river
+  - the-wall
+  - archon-territories
 ---
 The **Misan Republic** is a riverine political entity of the Known World, established in 761 A.Di. following the successful resistance against the Second Demonic Incursion along the Misantha River.
 
@@ -43,7 +48,7 @@ The origins of the Misan Republic can be traced to Elven clans that established 
 
 Unlike the raiding societies of the Lorelei Conclaves, these communities developed livelihoods closely associated with fishing and riverine resources.
 
-Their settlements faced threats from dangerous creatures inhabiting the waterways and occasional Mermaid hunting parties.
+Earlier drafts describe threats from dangerous aquatic creatures and occasional Mermaid hunting parties; these details remain subject to original-source verification.
 
 Over successive generations, the settlements developed distinctive social and economic traditions that subsequently formed the cultural foundations of the Republic.
 
@@ -179,7 +184,7 @@ The geographical relationship between the Misan Republic and Thalassian Concord 
 
 River Mermaid communities retain their distinct political identities and traditional leadership under their respective Matriarchs.
 
-Historically, relationships between Misan's ancestral settlements and Mermaid populations included conflict, including occasional hunting parties.
+Earlier drafts describe conflict between ancestral Misan communities and Mermaid populations, including occasional hunting parties; the particulars remain unverified.
 
 However, these historical encounters do not establish that contemporary relations are universally hostile.
 

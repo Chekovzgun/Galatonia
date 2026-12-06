@@ -27,6 +27,14 @@ related:
   - council-of-city-elders
   - mesomaic-matriarchy
   - cradle-parliament
+  - geography-of-the-known-world
+  - atlas-of-the-known-world
+  - the-cradle
+  - archon-territories
+  - rukia
+  - sodono
+  - revitide
+  - mesomaic-coastal-territories
 ---
 The **Algonian Tri-City Kingdom**, commonly referred to as Algonia, is the sole exclusively Human kingdom of the contemporary Known World. Established by the Hero Algion following the dissolution of the League of Principalities, the Kingdom comprises the cities of Rukia, Sodono and Revitide.
 
@@ -50,13 +58,13 @@ The League was eventually dissolved under Algion, and the Algonian Tri-City King
 
 ## Geography and constituent cities
 
-Algonia is located southeast of the Archon Sphere. Unlike the extensive territories of neighbouring civilisations, its political identity centres upon three constituent cities.
+Algonia is located southeast of the Archon Sphere. Unlike the extensive territories of neighbouring civilisations, its political identity centres upon three constituent cities. The working geographical drafts place these on three hills, with Rukia in the middle and Sodono and Revitide on the remaining hills; the original statement remains unverified in the integration audit.
 
 | City | Historical significance |
 | --- | --- |
-| Rukia | Central city; holy city associated with Selemina |
-| Sodono | Constituent city of the Kingdom |
-| Revitide | Constituent city of the Kingdom |
+| [Rukia](/Galatonia/articles/rukia/) | Middle hill (working geography); holy city associated with Selemina |
+| [Sodono](/Galatonia/articles/sodono/) | Constituent city of the Kingdom |
+| [Revitide](/Galatonia/articles/revitide/) | Constituent city of the Kingdom |
 
 The precise boundaries, municipal responsibilities and economic specialisations of the three cities remain reserved for dedicated geographical articles.
 

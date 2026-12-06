@@ -16,6 +16,8 @@ related:
   - elves
   - river-mermaids
   - thalassian-concord
+  - misantha-river
+  - the-wall
 ---
 **Aurora** was an Elven hero who rallied the divided peoples of the Known World against the Demons during the Age of Catastrophe. The alliance drove away the Demons, and unprecedented peace accords followed. Aurora's subsequent disappearance marks the beginning of recorded history in 1 A.Di.
 

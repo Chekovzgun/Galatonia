@@ -64,7 +64,7 @@ Their settlements subsequently formed the historical foundations of the Misan Re
 
 These communities maintained territorial identities under their respective Matriarchs.
 
-Historical interactions between River Mermaids and Elven fishing communities included territorial disputes and occasional Mermaid hunting parties.
+Earlier editorial drafts describe territorial disputes and occasional Mermaid hunting parties; these particular details remain unverified against the original discussion.
 
 However, conflict did not constitute the entirety of their relationship.
 

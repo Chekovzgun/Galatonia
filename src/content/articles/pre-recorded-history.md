@@ -36,6 +36,9 @@ related:
   - council-of-city-elders
   - mesomaic-matriarchy
   - thalassian-concord
+  - the-cradle
+  - direwolf-forests
+  - aglecian-mountain-range
 ---
 **Pre-recorded History** encompasses approximately seven thousand years between the Amalgamation and Aurora's disappearance in 1 A.Di. Surviving peoples recovered from the destruction of their former realities and established the foundations of their civilisations.
 

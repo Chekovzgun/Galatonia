@@ -5,7 +5,7 @@ section: geography
 status: placeholder
 infobox:
   "Political entity": "Algonian Tri-City Kingdom"
-  "Geographical position": "One of the two remaining hills beside central Rukia"
+  "Geographical position": "One of the two remaining hills (working geography)"
   "Other constituent cities": "Rukia and Sodono"
   "Settlement foundation": "Unassigned"
   "Reference year": "1762 A.Di."
@@ -26,6 +26,8 @@ related:
 Occupying one of the three hills upon which the Kingdom is situated, Revitide forms part of the exclusively Human political entity established by the Hero Algion following the dissolution of the League of Principalities.
 
 ## Geography
+
+The three-hill arrangement below is retained as working geography from G009; the original statement was not independently recovered during the integration audit.
 
 ### The three hills
 
@@ -118,4 +120,4 @@ Its individual administrative, economic, cultural and geographical characteristi
 
 ## References and editorial notes
 
-Relevant passages of Rukia, Sodono and Algonian Tri-City Kingdom were directly fetched and reviewed on the Batch 04 branch. The three-hill arrangement carries forward the account recorded in G009, whose original source transcript was not independently inspected in this turn. The master map image remains unavailable for direct inspection. The proposed 719 A.Di. date concerns the kingdom, not the city's founding. General historical, religious and economic context describes Algonia rather than independently documented characteristics of Revitide. No maritime location is inferred from the name; no specific municipal functions, settlements, infrastructure, coordinates, or new events are assigned. Reciprocal references will be addressed in the batch audit. The master timeline remains unchanged.
+Earlier Algonian and League drafts identify Rukia, Sodono and Revitide as constituent cities and identify Rukia as a holy city of Selemina. The three-hill arrangement is carried forward from G009, not independently authenticated in this audit. The original transcript and master map remain unavailable. No capital, city foundation date, exact orientation, industries or administrative roles are newly established. The kingdom's 719 A.Di. founding date remains provisional.

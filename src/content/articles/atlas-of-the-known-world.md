@@ -22,6 +22,16 @@ related:
   - dwarven-city-states
   - mesomaic-matriarchy
   - age-of-catastrophe
+  - the-cradle
+  - misantha-river
+  - the-wall
+  - direwolf-forests
+  - aglecian-mountain-range
+  - archon-territories
+  - rukia
+  - sodono
+  - revitide
+  - mesomaic-coastal-territories
 ---
 The **Atlas of the Known World** documents the principal continental region in which the major civilisations of the contemporary setting are situated.
 
@@ -39,7 +49,7 @@ Alternative cartographical styles may alter the presentation of terrain, politic
 
 ## Political colour legend
 
-The master reference employs distinct colours and symbols to identify political territories and geographical features.
+Recovered user instructions confirm the blue, yellow, orange, grey, red and purple categories below. The gold crosses, black Wall and original white demonic annotation are retained from the earlier atlas draft pending inspection of the image.
 
 | Colour or symbol | Representation |
 | --- | --- |
@@ -177,4 +187,4 @@ All interactive features must preserve the original geographical reference.
 
 ## References and editorial notes
 
-Recovered user statements from the World Map Generation discussion of 29 November 2026 (14:21, 14:29 and 14:32 UTC, and subsequent corrections) support the colour categories, small Algonian territory, dispersed Thalassian waterways, Wall bottleneck, gold cross markers, demonic land extending beyond the Wall, reduced Archon extent, Algonian separation from the Wall and Mesomaic mainland coastal holdings. The original annotated image could not be recovered from the available conversation or file context. The map itself has not been inspected, embedded, reconstructed or replaced. Exact colour values, geometry, borders, scale and coordinates are unverified. The atlas classifications, layer structure and possible digital features are editorial proposals, not implemented functionality or additional setting canon. The Cradle's colour remains unassigned. The master timeline remains unchanged.
+Recovered user-context summaries from 29–30 November 2026 confirm the six political colours, small Algonian territory, dispersed Thalassian waterways, narrow Wall bottleneck, southern Mesomaic coastal holdings and greyed-out demonic wastes. Gold crosses, black Wall, original white demonic annotation and other precise map conventions remain working details from the previous atlas draft, not independently confirmed in this audit. The actual image is unavailable. No map was generated or substituted. Atlas layers and digital features are proposals only; scale, coordinates, geometry and the Cradle's colour remain unassigned.

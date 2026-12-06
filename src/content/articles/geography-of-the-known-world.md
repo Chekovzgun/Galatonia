@@ -24,6 +24,17 @@ related:
   - mesomaic-matriarchy
   - age-of-catastrophe
   - great-human-diaspora
+  - atlas-of-the-known-world
+  - the-cradle
+  - misantha-river
+  - the-wall
+  - direwolf-forests
+  - aglecian-mountain-range
+  - archon-territories
+  - rukia
+  - sodono
+  - revitide
+  - mesomaic-coastal-territories
 ---
 The **Known World**, as documented within the contemporary regional atlas, encompasses a continental region characterised by extensive mountain ranges, deep forests, rolling hills, open plains, interconnected river systems and maritime territories.
 
@@ -91,7 +102,7 @@ Its central location places it between several major civilisations, including th
 
 The [Loretician Empire](/Galatonia/articles/loretician-empire/) occupies the northern portion of the documented continental region.
 
-Its historical development is associated with the Lorelei Conclaves, the Direwolf Forests and the Aglecian Range.
+Its historical development is associated with the Lorelei Conclaves, the Direwolf Forests and the Aglecian Mountain Range.
 
 Its northern territories include environments historically associated with the Lumos Human ethnocultural community.
 
@@ -123,7 +134,7 @@ The Cradle is associated with Gnomish settlements, engineering industries and th
 
 The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) occupies a comparatively small geographical area southeast of the Archon Sphere.
 
-Its political identity centres upon three constituent cities:
+Its political identity centres upon three constituent cities, placed on three hills in the existing working city drafts (the original statement has not been independently recovered):
 
 - Rukia.
 - Sodono.
@@ -192,4 +203,4 @@ Exact political borders, distances, elevations and geographical coordinates rema
 
 ## References and editorial notes
 
-Draft based on the user's regional map instructions recovered from the World Map Generation discussion of 29–30 November 2026, including the Archon Sphere's central position, the eastern Cradle, the small southeastern Algonian kingdom, northern Loretician territories, southeastern Dwarven cluster, southern Mesomaic coast, dispersed Thalassian waterways within Misan and the Wall's narrow mountain bottleneck before the demonic wastes. Terrain and western Misan placement follow available project conversation context. Historical associations, city names and the Misantha name carry forward the existing editorial drafts and remain subject to original-source verification. The actual master reference map image was not recovered; no geometrical boundaries, precise Wall length, coordinates, scale, elevations or new named locations are assigned. General observations on terrain and civilisation are editorial synthesis. No image is substituted for the master map. The master timeline remains unchanged.
+Recovered summaries of the user's World Map Generation instructions (29–30 November 2026) support the regional scope, terrain, central Archon, western Misan, eastern Cradle, small southeastern Algonia, northern Loretician territories, southeastern Dwarven settlement concentration, southern Mesomaic coast, dispersed Thalassian waterways and narrow Wall bottleneck. The actual master image remains inaccessible. The three-hill arrangement, named river and historical associations follow earlier editorial drafts; precise source statements were not independently recovered during this audit. No new geometry or timeline events are introduced.

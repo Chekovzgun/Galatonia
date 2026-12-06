@@ -22,6 +22,11 @@ related:
   - beginning-of-recorded-history
   - pre-recorded-history
   - galatonia-in-1762
+  - geography-of-the-known-world
+  - atlas-of-the-known-world
+  - misantha-river
+  - archon-territories
+  - mesomaic-coastal-territories
 ---
 The **Thalassian Concord** is a loose confederation of River Mermaid communities inhabiting the inland waterways of the Known World.
 
@@ -160,7 +165,7 @@ Their freshwater environments influence the biological resources available to th
 
 Following the Great Peace, trade, technological exchange and cultural intermingling with other peoples increased.
 
-The development of these relationships distinguishes the historical experience of River Mermaid communities from that of the more territorially aggressive Oceanic political powers.
+The development of these relationships distinguishes the historical experience of River Mermaid communities from the historical maritime expansion of Oceanic political powers.
 
 The precise industrial capabilities and commercial arrangements of individual River Mermaid communities remain reserved for dedicated technological and geographical articles.
 
@@ -172,7 +177,7 @@ The Thalassian Concord maintains communities within the waterways of the contemp
 
 The histories of both civilisations are closely associated with the Misantha River, although their political institutions developed independently.
 
-Early relationships between Elven river-fishing communities and Mermaids included territorial conflict and occasional hunting parties.
+Earlier drafts describe territorial conflict and occasional hunting parties among these communities; the particulars remain unverified.
 
 Cooperation during the Age of Catastrophe and subsequent cultural exchange represent other aspects of their shared regional history.
 
@@ -184,7 +189,7 @@ Their precise arrangements concerning territorial jurisdiction, navigation, trad
 
 The Thalassian Concord and Mesomaic Matriarchy represent contrasting forms of Mermaid political organisation.
 
-The two powers are rivals but recognise distinct aquatic domains.
+Their distinct aquatic environments are established; the precise contemporary diplomatic relationship remains unverified.
 
 The Concord is principally associated with freshwater rivers and inland waterways, while the Matriarchy exercises influence over oceans and conquered coastal territories.
 

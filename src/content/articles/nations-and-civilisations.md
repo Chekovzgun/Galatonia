@@ -29,6 +29,8 @@ related:
   - council-of-city-elders
   - mesomaic-matriarchy
   - thalassian-concord
+  - geography-of-the-known-world
+  - atlas-of-the-known-world
 ---
 The **Known World** encompasses numerous political entities whose origins lie in the recovery and reorganisation of surviving populations following the Amalgamation. Their approaches to governance, territorial authority, economic organisation and cultural identity differ considerably.
 

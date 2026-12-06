@@ -24,6 +24,12 @@ related:
   - archon-sphere
   - cradle-parliament
   - dwarven-city-states
+  - geography-of-the-known-world
+  - atlas-of-the-known-world
+  - the-cradle
+  - direwolf-forests
+  - aglecian-mountain-range
+  - archon-territories
 ---
 The **Loretician Empire** is a major Elven political entity of the Known World, descended from the matriarchal communities of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/).
 
@@ -53,7 +59,7 @@ The subsequent defeat of the Demons and establishment of the Great Peace did not
 
 ### Imperial establishment
 
-The continued expansion of the Lorelei Conclaves, including their expansion into the Direwolf Forests and Aglecian Range, eventually culminated in the establishment of the Loretician Empire around 567 A.Di.
+The continued expansion of the Lorelei Conclaves, including their expansion into the Direwolf Forests and Aglecian Mountain Range, eventually culminated in the establishment of the Loretician Empire around 567 A.Di.
 
 The transition represented the political transformation of an existing civilisation rather than the formation of an entirely new cultural identity.
 
@@ -89,7 +95,7 @@ Lumos communities contribute to Loretician technological development without con
 
 ## Geography
 
-The historical territorial development of the Empire is associated with the northern regions of the Known World, including the Direwolf Forests and Aglecian Range.
+The historical territorial development of the Empire is associated with the northern regions of the Known World, including the Direwolf Forests and Aglecian Mountain Range.
 
 Its geographical circumstances have influenced its relationships with neighbouring civilisations and the development of its military institutions.
 

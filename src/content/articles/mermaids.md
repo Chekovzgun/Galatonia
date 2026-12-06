@@ -25,6 +25,7 @@ related:
   - league-of-principalities
   - mesomaic-matriarchy
   - thalassian-concord
+  - mesomaic-coastal-territories
 ---
 The **Mermaids** are one of the five principal peoples of the Known World, distinguished by aquatic physiology, predominantly female populations, martial cultures and matriarchal social organisation. Although originating from multiple pre-Amalgamation realities, they constitute a comparatively homogeneous species. Oceanic and River Mermaids are variants of the same species adapted to different aquatic environments.
 

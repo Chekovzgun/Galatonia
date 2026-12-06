@@ -26,6 +26,7 @@ related:
   - misan-republic
   - beginning-of-recorded-history
   - galatonia-in-1762
+  - archon-territories
 ---
 The **Wall** is a monumental defensive structure constructed during the Age of Catastrophe as part of Aurora's alliance against the Demons.
 

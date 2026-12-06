@@ -23,6 +23,9 @@ related:
   - loretician-empire
   - dwarven-city-states
   - arkos-empire
+  - geography-of-the-known-world
+  - direwolf-forests
+  - aglecian-mountain-range
 ---
 The **Lorelei Conclaves** were a collection of matriarchal Elven communities that emerged during the pre-recorded Age of Clans.
 
@@ -115,7 +118,7 @@ During the recorded era, the Lorelei Conclaves continued to expand their territo
 Their expansion extended into regions including:
 
 - The Direwolf Forests.
-- The Aglecian Range.
+- The Aglecian Mountain Range.
 
 These territorial developments preceded their transformation into a more extensive imperial civilisation.
 
@@ -149,7 +152,7 @@ Although the Conclaves ceased to exist as an independent political arrangement, 
 | Pre-recorded era | Development of raiding and territorial expansion |
 | Pre-recorded era | Destruction of the Daelilai through external pressure and internal conflict |
 | Age of Catastrophe | Participation in the broader resistance against the Demons |
-| Recorded era | Expansion into the Direwolf Forests and Aglecian Range |
+| Recorded era | Expansion into the Direwolf Forests and Aglecian Mountain Range |
 | c. 567 A.Di. | Establishment of the Loretician Empire |
 
 ## References and editorial notes
