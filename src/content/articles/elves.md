@@ -28,6 +28,9 @@ related:
   - historical-eras
   - elven-historical-chronology
   - world-tree-worship
+  - magic-and-mana
+  - mana
+  - incantation-magic
 ---
 The **Elves** are one of the five principal peoples of the Known World. They descend from two physically indistinguishable populations brought together by the Amalgamation: Century Elves and Long-Lived Elves. The latter subsequently became known as High Elves.
 
@@ -57,7 +60,7 @@ The maintenance of these branches is therefore fundamental to the continued exis
 
 ## Magical traditions
 
-Century Elven magic traditionally employs spoken incantations, drawing upon the caster's mana to produce effects such as fireballs, healing and earth manipulation.
+Century Elven magic traditionally employs [spoken incantations](/Galatonia/articles/incantation-magic/), drawing upon the caster's mana to produce effects such as fireballs, healing and earth manipulation.
 
 Long-Lived Elven traditions emphasise ceremonial druidic rites associated with nature and life, including the manipulation of vegetation and the channeling of life energy.
 

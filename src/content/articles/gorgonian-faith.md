@@ -18,6 +18,7 @@ related:
   - religion-and-pantheons
   - master-historical-chronology
   - human-historical-chronology
+  - faith-magic
 ---
 **Gorgos** is the God of Innovation associated with the religious traditions of the [Lumos](/Galatonia/articles/lumos/). Worship of Gorgos recognises machinery and magic as two aspects of Innovation, rather than opposing means of understanding or changing the world.
 
@@ -52,7 +53,7 @@ Faith Magic, as described in the original magic discussion, involves worshippers
 
 The phrase "accelerate Human processes" is retained from the original account. The precise processes affected, eligible recipients, duration, magnitude, restrictions and possible costs of these abilities remain unspecified. No enhancement of particular organs, industrial machinery, physical attributes or other specific targets is inferred from the phrase.
 
-A fuller explanation of the general principles of Faith Magic belongs to the separate treatment of magical disciplines.
+See [Faith Magic](/Galatonia/articles/faith-magic/) for the general principles of divine conduits.
 
 ## The faith within Loretician civilisation
 
