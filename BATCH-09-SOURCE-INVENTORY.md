@@ -1,0 +1,104 @@
+# Batch 09 — Military Institutions: source inventory and migration plan
+
+Base: main at d5f40573fb4ae79af750807462cc9888e38727c7 (merged PR #10). Production workflow run #20 succeeded. Baseline: 93 migrated articles, 106 static routes, 200 canonical events, 15 historical eras, 1,648 reciprocal article references and 898 verified historical reference rows.
+
+## Scope and source hierarchy
+
+Batch 09 covers military institutions, command hierarchy, ranks and uniforms, personnel establishments and organisational doctrine. Batch 10 covers individual weapon and equipment specifications; Batch 12 covers artwork and visual archives. No invented units, establishments, ranks, campaign histories or technical specifications are permitted. The definitive master chronology controls dates and historical events. The original Wiki Part I roadmap established the batch category but explicitly did not establish a final article roster. The 25-entry roster below is an editorial migration plan, not additional lore. Targeted recovery is required before each detailed article; where insufficient evidence exists, use a short provisional entry or defer rather than invent details.
+
+## Recovered source inventory
+
+### Archon Military Lore
+
+Targeted prior-conversation retrieval recovered the following user-attributed statements and accepted establishment summaries. These are retrieved summaries, not complete original transcripts. They must be checked against the original discussion at article level, especially when an assistant proposal or a conflicting summary is involved.
+
+- 23 November 2026, 21:37 UTC: Infantry Company usually contains four to five platoons, an HQ element, an assault element typically of two platoons, a specialist element and reserve elements. At 21:42 UTC the user identified a reinforced 32-person company headquarters platoon within the company strength, with additional communications and casualty-triage personnel.
+- 24 November 2026, 01:12 UTC: 27-person standard platoon, rifle teams of ten and nine personnel and two four-person Heavy Gun Teams. A retrieved summary assigns Captain/XO wording to the HQ Riflemen Team, whereas existing project context associates platoon leadership with a Lieutenant and reserves Captain/XO for company command. Verify the original rank and team appointments before migrating MIL006; do not silently adopt either conflicting attribution. No invented operational, intelligence or administrative NCOs.
+- 24 November 2026, 12:28–13:00 UTC: the accepted standard Infantry Company contains 140 personnel (32 HQ + four 27-person platoons). Battalion has seven companies: four Infantry Companies, Headquarters Company, Combat Support Company and Logistics Company. The user accepted a 1,118-person total, excluding seconded Faith Healers. Do not confuse the standard four-platoon company with the general four-to-five-platoon description.
+- 24 November 2026, 13:00 UTC: accepted 194-person Logistics Company and standard battalion total. Recovered contemporaneous assistant roster identifies HQ Company 133, Infantry Companies 560 combined, Combat Support Company 231 and Logistics Company 194. The arithmetic totals 1,118. Additional source review is required for individual component strengths, Faith Healer allocations and vehicle or equipment quantities. Seconded Faith Healers are outside the military personnel count.
+- 24 November 2026, 14:04 UTC: battalion command is Lieutenant Colonel, Major executive officer, Master Sergeant battalion sergeant major; HQ Company elements 36 Command/Admin, 27 Security, 30 Communications, 40 Medical. Recovered summary gives directorate D-I–D-V personnel 6/6/8/6/4; verify exact designation, allocation and inclusion within the HQ element before publication.
+- 24 November 2026, 12:37 UTC: standard infantry formations; armour and artillery are specialised battalions, not embedded within standard infantry battalions; organic infantry mortar element accepted. No brigade echelon.
+- 24 November 2026, 20:48 UTC: regiments typically consist of three infantry battalions and two specialised battalions, with specialised units augmenting infantry-heavy regiments. Do not invent wholly armoured or artillery regiment structures.
+- 24 November 2026, 21:08 UTC: divisions consist of four regiments, serve broad areas of operations or battlefronts and may perform missions normally associated with higher headquarters.
+- 24 November 2026, 21:17–21:22 UTC: Field Army Headquarters are staff-based institutions usually housed within an existing Corps structure. General Headquarters oversees land, sea and air, defence, administration, doctrine, institutional training, mobilisation, procurement and inter-service coordination. Prior project context describes lean peacetime establishments and wartime reassignment to Field Army appointments; recover direct statements before MIL003/MIL017.
+- 24–25 November 2026: DSR detailed organisation explicitly deferred by the user because specifics were lacking. Do not create a DSR article or infer its establishment.
+- Prior recovered assistant codex roster includes infantry doctrine, standard platoon, company, company headquarters, specialist platoon, Heavy Gun Teams, standard rifleman, infantry communications/military Aux networks and four weapons. The institutional topics inform this roster; individual equipment belongs to Batch 10.
+- Summary-level lore on ranks, uniforms, platoon team appointments, general doctrine, separate HQ/combat support/logistics component establishments and communications should receive targeted original-source recovery before the corresponding article. Rank artwork and uniforms must not be reconstructed from assumptions.
+
+### Other civilisations
+
+Existing national articles and Batch 08 technical articles are supplementary repository-level sources. Further national institutions are less completely developed than the Archon material.
+
+- Loretician Empire: existing article records conventional formations integrating mages, a respected Mage Corps and magical-industrial traditions. Recovered user statement of 24 November 2026, 09:00 UTC, establishes the use of the Mage Corps in lieu of infantry mortars and a historically stable, predominantly magically minded Elven society. Broader military structure was not fully developed; do not import Archon organisation. Specific anti-armour equipment is reserved for Batch 10.
+- Misan Republic: existing article records substantial mercenary reliance and riverine defence. The balance between government and contracted forces, named mercenary organisations and precise establishments remains unestablished.
+- Gnomes: existing Cradle Parliament and Gnomish Magi-Technology/Golems articles record specialist cooperation, War Bloc representation and military constructs. Do not treat the Cradle Parliament as a sovereign central military authority.
+- Dwarven city-states: recovered user-attributed statement, 23 November 2026, 10:51 UTC, identifies local militias and defence orientation rather than standing armies. Existing city-state article corroborates communal militias and fortified surface settlements. Equipment details reserved for Batch 10.
+- Algonian Tri-City Kingdom: existing article establishes specialisation, allied industrial relationships and limited territory. Do not invent classified projects, force establishments or command structures.
+- Mesomaic Matriarchy: existing article records maritime influence, coastal territories, Coastal Labour Legions established 74 A.Di., Human military manpower and exceptional arena-based advancement. Distinguish political rank from military appointment; no inferred command establishments.
+- Thalassian Concord: independent River Matriarchies, martial traditions and riverine defence. Collective representation does not establish a central military organisation or a universal mutual-defence arrangement.
+
+## Canonical historical source anchors
+
+The following are contextual source anchors verified by ID/title/date in the stored canonical records. The article-level migration must inspect the complete event descriptions and only cite rows that support the article. These dates do not independently establish modern formation invention dates.
+
+| Date | Event | ID |
+| --- | --- | --- |
+| 2450 B.A. | The Beginning of Organised League–Mermaid Warfare | event-027 |
+| 30–20 B.A. | The Gnomish Military Forum | event-056 |
+| 376–430 A.Di. | The First Arkos Civil War | event-082 |
+| 686–720 A.Di. | The Second Arkos Civil War | event-100 |
+| 843–851 A.Di. | The Third Arkos Civil War | event-114 |
+| 1254 A.Di. | The Mesomaic Coastal Defence Programme | event-138 |
+| 1274–1282 A.Di. | The First Loretician–Archon War | event-140 |
+| 1283–1320 A.Di. | The Expansion of Military Manufacturing | event-141 |
+| 1471 A.Di. | The Outbreak of the Bushfire War | event-151 |
+| 1476 A.Di. | The Conclusion of the Bushfire War | event-154 |
+| 1482 A.Di. | The Mesomaic Military Review | event-156 |
+| 1501–1530 A.Di. | The Development of Hybrid Coastal Defences | event-157 |
+| 1576–1600 A.Di. | The Mechanisation of Military Transport | event-163 |
+| 1593 A.Di. | The Expansion of Military Industrial Contracts | event-164 |
+| 1601–1611 A.Di. | The Loretician–Archon Arms Race | event-165 |
+| 1612 A.Di. | The Second Loretician–Archon War | event-167 |
+| 1616 A.Di. | The Air War | event-170 |
+| 1618 A.Di. | The Development of Combined-Arms Operations | event-172 |
+| 1686–1700 A.Di. | The Debate over Modern Warfare | event-182 |
+| 1721–1740 A.Di. | The Mechanised Arms Race | event-186 |
+| 1762 A.Di. | The Beginning of the Storyline | event-200 |
+
+## Proposed article roster
+
+| ID | Article | Slug | Scope |
+| --- | --- | --- | --- |
+| MIL001 | Military Institutions of the Known World | military-institutions | Comparative institutional overview |
+| MIL002 | Archon Armed Forces | archon-armed-forces | Service branches and institutional hierarchy |
+| MIL003 | Archon General Headquarters | archon-general-headquarters | National defence, service coordination and mobilisation |
+| MIL004 | Archon Military Ranks and Uniforms | archon-military-ranks-and-uniforms | Rank hierarchy, insignia and uniform distinctions; visuals reserved for Batch 12 |
+| MIL005 | Archon Infantry Doctrine | archon-infantry-doctrine | General organisational and doctrinal principles |
+| MIL006 | Archon Standard Infantry Platoon | archon-standard-infantry-platoon | 27-person establishment and team structure |
+| MIL007 | Archon Heavy Gun Teams | archon-heavy-gun-teams | Institutional team roles; weapon specifications excluded |
+| MIL008 | Archon Infantry Company | archon-infantry-company | Standard 140-person establishment and permitted organisational variation |
+| MIL009 | Archon Company Headquarters Element | archon-company-headquarters-element | 32-person reinforced headquarters platoon |
+| MIL010 | Archon Specialist Platoon | archon-specialist-platoon | 27-person establishment and specialist roles |
+| MIL011 | Archon Infantry Battalion | archon-infantry-battalion | Seven companies; 1,118 military personnel |
+| MIL012 | Archon Battalion Headquarters Company | archon-battalion-headquarters-company | 133-person establishment and staff directorates |
+| MIL013 | Archon Combat Support Company | archon-combat-support-company | 231-person establishment; recover component details |
+| MIL014 | Archon Logistics Company | archon-logistics-company | 194-person establishment; recover component details |
+| MIL015 | Archon Regiment | archon-regiment | Permanent infantry-heavy formation and specialised battalions |
+| MIL016 | Archon Division | archon-division | Four regiments and battlefront responsibility |
+| MIL017 | Archon Corps and Field Army Headquarters | archon-corps-and-field-army-headquarters | Limited known corps structure; staff-based field army HQ |
+| MIL018 | Archon Military Communications | archon-military-communications | Institutional communications roles; cross-link Batch 08 technology |
+| MIL019 | Loretician Military Institutions and Mage Corps | loretician-military-institutions | Documented mage integration; detailed establishments deferred |
+| MIL020 | Misan Military Institutions | misan-military-institutions | Mercenary tradition and riverine defence; no invented organisations |
+| MIL021 | Gnomish Military Institutions | gnomish-military-institutions | Specialist blocs, military coordination and Golem formations |
+| MIL022 | Dwarven Communal Militias | dwarven-communal-militias | City-state defence and local militias |
+| MIL023 | Algonian Military Institutions | algonian-military-institutions | Specialised military orientation and allied relationships |
+| MIL024 | Mesomaic Military Institutions | mesomaic-military-institutions | Maritime and coastal defence; coastal labour legions and political distinctions |
+| MIL025 | Thalassian Military Institutions | thalassian-military-institutions | Independent Matriarchies and riverine defence; no invented central standing army |
+
+## Migration and acceptance
+
+Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
+
+If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
+
+Status: source inventory and proposed roster established; MIL001–MIL025 pending.
