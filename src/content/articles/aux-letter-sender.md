@@ -19,6 +19,7 @@ related:
   - cradle-parliament
   - gnomish-historical-chronology
   - master-historical-chronology
+  - aux-computer
 ---
 The **Aux Letter Sender** is a Gnomish communications device described as a magical telegram. It connects two pieces of paper by magical means, allowing words written upon one sheet to be transmitted to the other.
 
@@ -74,7 +75,7 @@ The device thus contributed to political consultation and institutional developm
 
 Later improvements to Aux technology developed beyond the original transmission of writing. Recovered summaries of the technology discussion describe the evolution of Gnomish forums through the subdivision, search, sorting, storage, independent retention and verification of information, eventually leading to computation.
 
-The resulting Aux Computer represents a more advanced development of the Aux Letter Sender tradition. Its particular hardware, memory and network architecture are distinct subjects requiring dedicated treatment.
+The resulting [Aux Computer](/Galatonia/articles/aux-computer/) represents a more advanced development of the Aux Letter Sender tradition. Its particular hardware, memory and network architecture are distinct subjects requiring dedicated treatment.
 
 The invention period of 260–340 A.Di. applies to the Aux Letter Sender. It does not establish a separate invention date for the Aux Computer or for later network systems.
 

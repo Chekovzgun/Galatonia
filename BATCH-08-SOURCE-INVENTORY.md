@@ -34,6 +34,11 @@ These are attributed retrieval summaries, not complete transcripts. Initial targ
 
 - Gnomes discussion, 19 November 2026, 11:08 UTC: Aux Letter Sender invented as a magical telegram connecting two pieces of paper by a magical device. Writing on one paper transmits to the other. Improved communications enabled tighter like-minded unions, permanent parties and representative speakers. A targeted retrieval recovered this attributed statement, but did not independently recover the previously inventoried technology discussion about inked connections, mimicry, replies or sound. Retain those earlier summaries with their source limitations, and do not infer a physical cable or an exact invention year; the stored chronology controls the 260–340 A.Di. date range.
 
+## Additional recovered material: TEC005
+
+- Explore World Technology, 22 November 2026, 15:59 UTC: the improved Aux Letter Sender has become the Gnomish equivalent of a computer; radio is primarily military.
+- 22 November 2026, 16:02 UTC: the user described the development from forums through subdivision, search, sorting, holding information, independent retention, verification and computation. Targeted retrieval reconfirmed these attributed statements, but did not independently recover the detailed metal-table, fixed-paper, micro-inscription or network architecture passages. Retain those descriptions as summary-level lore, with no new invention date or engineering specifications.
+
 ## Earlier project summaries — provisional, targeted recovery still needed
 
 These details are useful for planning the roster, but must be treated as summary-level lore, not as recovered primary passages. Reopen relevant discussions where possible before drafting each technical article.
@@ -87,4 +92,4 @@ All articles use magic-technology, placeholder status, reciprocal article links 
 
 Do not invent mechanism diagrams, specifications, production quantities, performance numbers, radio frequencies, networking protocols, railway electrification parameters, engine thermodynamics, aircraft capacities beyond sourced examples, or geographic industrial sites. Do not turn the ethnocultural groups Lumos, Paradisians and Sofogos into sovereign states. Distinguish historical dates from contextual evidence; do not silently reconcile the broad Dwarven manufacturing claim with the later chronological record of conventional mechanised industry. If source evidence for a proposed standalone article is insufficient, retain a short clearly provisional reference or defer it rather than pad with invention.
 
-Status: source inventory complete; article migration not begun.
+Status: source inventory complete; TEC001–TEC005 migrated. TEC006–TEC014 pending.

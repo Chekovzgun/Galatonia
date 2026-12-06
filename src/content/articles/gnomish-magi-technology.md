@@ -22,6 +22,7 @@ related:
   - master-historical-chronology
   - golems
   - aux-letter-sender
+  - aux-computer
 ---
 **Gnomish magi-technology** is the engineering tradition of the Gnomes in which magic, machinery, constructs and written technical knowledge are employed in technological development. Its origins precede the Amalgamation, and its subsequent development encompasses Golem technology, magical communications, computation and industrial engineering.
 
