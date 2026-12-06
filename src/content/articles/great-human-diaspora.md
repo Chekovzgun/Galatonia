@@ -14,6 +14,10 @@ related:
   - pre-recorded-history
   - age-of-catastrophe
   - galatonia-in-1762
+  - lumos
+  - paradisians
+  - sofogos
+  - dwarves
 ---
 The **Great Human Diaspora** describes the widespread dispersal of Human populations following the [Amalgamation](/Galatonia/articles/the-amalgamation/). Humans originated from numerous realities and became the most geographically scattered of the five principal peoples. Many survived as minorities among other peoples, while numerous enclaves were destroyed, enslaved or assimilated.
 
