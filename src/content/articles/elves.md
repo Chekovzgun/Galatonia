@@ -14,6 +14,8 @@ related:
   - pre-recorded-history
   - racial-interpretations-of-the-amalgamation
   - aurora
+  - high-elves
+  - world-tree
 ---
 The **Elves** are one of the five principal peoples of the Known World. They descend from two physically indistinguishable populations brought together by the Amalgamation: Century Elves and Long-Lived Elves. The latter subsequently became known as High Elves.
 
