@@ -126,6 +126,15 @@ Industrial advancement has expanded the scale and efficiency of Dwarven producti
 
 The Lekoa tradition represents the continued importance of specialised ancestral craftsmanship within a technologically advancing civilisation.
 
-## References and editorial notes
+## Canonical historical reference
 
-Draft based on retrieved summaries of user statements from the Interactive Story Dwarves discussion of 19 November 2026: ancestral subterranean metropolises, intuitive composite manufacturing, flexible metals and clear glass-metals, material and process variation, and the need for a Dwarven smith at specific manufacturing stages. Prior codex summaries support the broader historical framing and the possibility that reworking composite materials changes their properties; detailed reworking rules are not established here. Cross-training follows the previously migrated Dwarven tradition articles. The complete original transcript and codex have not been inspected directly. No specific material recipes, numerical properties or new magical mechanisms are introduced.
+| Date | Event |
+| --- | --- |
+| Before 7000 B.A. | [The Age of Separate Worlds](/Galatonia/history/#event-001) |
+| 6500–6000 B.A. | [The Reconstruction of Civilisation](/Galatonia/history/#event-005) |
+| 231–289 A.Di. | [The Revival of Dwarven Excavation and Manufacturing](/Galatonia/history/#event-072) |
+| 704 A.Di. | [The First Dwarven Mechanised Production Complexes](/Galatonia/history/#event-102) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural, biological, religious and technical details remain as documented in the previous article version; the supplied chronology does not independently authenticate every such detail. Original provenance remains in repository history. No additional dates or doctrines are assigned.

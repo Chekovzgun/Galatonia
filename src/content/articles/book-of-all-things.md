@@ -34,6 +34,13 @@ Surviving deities were displaced or transformed and lost varying degrees of powe
 
 The cause of the Closing is unknown. The origin and present condition of the Book and the possibility of reopening it have not been established in the recovered source material.
 
-## References
+## Canonical historical reference
 
-Editorial draft based on recovered summaries of the Interactive Story foundational cosmology discussion (18 November 2026) and Faith Magic discussion (21 November 2026). Complete original codex text and editorial verification remain pending.
+| Date | Event |
+| --- | --- |
+| Before 7000 B.A. | [The Age of Separate Worlds](/Galatonia/history/#event-001) |
+| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
+
+## References and editorial scope
+
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.

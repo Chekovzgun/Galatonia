@@ -62,7 +62,7 @@ Revitide became one of the three constituent cities of the [Algonian Tri-City Ki
 
 Its incorporation into the Kingdom formed part of the wider political transformation from a confederation of Human principalities into a unified kingdom centred upon three cities.
 
-The existing working chronology places the establishment of Algonia in 719 A.Di.
+Algonia was established in 719 A.Di., comprising three fortified hilltop cities: Rukia, Sodono and Revitide. Rukia is its capital.
 
 The original foundation date of Revitide and its political circumstances before the Kingdom's establishment remain undocumented.
 
@@ -94,17 +94,6 @@ Revitide's individual participation in these relationships remains unspecified.
 
 No particular industries, commercial institutions, military establishments or transportation infrastructure have been assigned to the city.
 
-## Historical chronology
-
-| Date | Development |
-| --- | --- |
-| 676 A.Di. | Defeat of the League of Principalities in the War of the Seas |
-| Subsequent period | Dissolution of the League under Algion |
-| 719 A.Di. (provisional) | Establishment of the Algonian Tri-City Kingdom |
-| 1762 A.Di. | Revitide remains a constituent city of Algonia |
-
-These historical milestones concern the wider development of Algonia rather than an independently established chronology of Revitide.
-
 ## Cartographical representation
 
 Revitide must be represented upon one of the two remaining hills situated alongside central Rukia.
@@ -119,6 +108,16 @@ By 1762 A.Di., Revitide remains one of the three constituent cities defining the
 
 Its individual administrative, economic, cultural and geographical characteristics remain reserved for further worldbuilding.
 
-## References and editorial notes
+## Canonical historical reference
 
-Earlier Algonian and League drafts identify Rukia, Sodono and Revitide as constituent cities and identify Rukia as a holy city of Selemina. The three-hill arrangement is carried forward from G009, not independently authenticated in this audit. The original transcript and master map remain unavailable. No capital, city foundation date, exact orientation, industries or administrative roles are newly established. The kingdom's 719 A.Di. founding date remains provisional.
+| Date | Event |
+| --- | --- |
+| 676 A.Di. | [The War of the Seas](/Galatonia/history/#event-097) |
+| 677–690 A.Di. | [The Great Coastal Displacement](/Galatonia/history/#event-098) |
+| 706–714 A.Di. | [The Campaigns of Algion](/Galatonia/history/#event-103) |
+| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
+| 720–750 A.Di. | [The Consolidation of Algonia](/Galatonia/history/#event-105) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical descriptions are retained where not contradicted by the source; original provenance remains in repository history. The master source confirms three fortified hilltop cities and Rukia as the capital. The precise relative hill positions are retained as working geography, not independently verified. Individual city foundation dates remain unspecified. The original master map image has not been independently inspected. Exact boundaries and other spatial details remain subject to map verification.

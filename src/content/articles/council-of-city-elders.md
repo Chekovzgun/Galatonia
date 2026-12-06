@@ -29,7 +29,7 @@ Participation is voluntary, but decisions concerning the situation under deliber
 
 The Council developed from assemblies between independent subterranean communities addressing shared excavation corridors, resources and other common concerns. The need to resolve problems extending beyond individual settlements encouraged collective deliberation without abolishing local autonomy.
 
-Its precise establishment date remains unassigned.
+Its expansion into a recognised institution is dated to 4500 B.A.; the date of its earliest inter-city deliberations is not separately specified.
 
 ## Foundations of Dwarven governance
 
@@ -92,6 +92,21 @@ A matter affecting Dwarven civilisation collectively may be brought before a Cou
 
 By 1762 A.Di., the Council of City Elders remains an important expression of Dwarven communal political culture. Its existence demonstrates how independent city-states can accept collective decisions on shared concerns without establishing a unified territorial state.
 
-## References and editorial notes
+## Canonical historical reference
 
-Recovered user context supports Flag-bearer traditions, local Councils and acceptance of inter-city decisions by affected nonparticipating communities. Other procedural details follow the existing draft and remain subject to source verification. No permanent central sovereign authority is inferred.
+| Date | Event |
+| --- | --- |
+| 6300–6000 B.A. | [The First Reconstructed Dwarven Cities](/Galatonia/history/#event-007) |
+| 5400–5000 B.A. | [The Consolidation of Early Political Institutions](/Galatonia/history/#event-011) |
+| 4500 B.A. | [The Expansion of the Council of City Elders](/Galatonia/history/#event-015) |
+| 126–174 A.Di. | [The Expansion of Inter-City Commerce](/Galatonia/history/#event-068) |
+| 592–648 A.Di. | [The Standardisation of Dwarven Engineering](/Galatonia/history/#event-094) |
+| 864–913 A.Di. | [The Expansion of Dwarven Passenger Railways](/Galatonia/history/#event-118) |
+| 1249 A.Di. | [The Council on Explosive Safety](/Galatonia/history/#event-137) |
+| 1593 A.Di. | [The Expansion of Military Industrial Contracts](/Galatonia/history/#event-164) |
+| 1644 A.Di. | [The Council of Commercial Neutrality](/Galatonia/history/#event-178) |
+| 1754 A.Di. | [The Council of Industrial Cooperation](/Galatonia/history/#event-194) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.

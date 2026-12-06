@@ -4,7 +4,7 @@ summary: "The exclusively Human kingdom founded by Algion after the dissolution 
 section: nations
 status: placeholder
 infobox:
-  "Established": "719 A.Di. (working chronology)"
+  "Established": "719 A.Di."
   "Founder": "Hero Algion"
   "Predecessor": "League of Principalities"
   "Constituent cities": "Rukia, Sodono and Revitide"
@@ -60,15 +60,15 @@ The League continued to exist after its defeat, but its deteriorating political 
 
 Algion emerged as a Human military and political figure during the final period of the League. His victories against Gnomish Golem Formations and Elven warriors form part of his historical legacy.
 
-The League was eventually dissolved under Algion, and the Algonian Tri-City Kingdom was established in its place. The working chronology places the establishment of the Kingdom in 719 A.Di.; the exact dissolution date of the League remains unassigned.
+The League was eventually dissolved under Algion, and the Algonian Tri-City Kingdom was established in its place. The League dissolved in 715–719 A.Di., and the Kingdom was established in 719 A.Di.
 
 ## Geography and constituent cities
 
-Algonia is located southeast of the Archon Sphere. Unlike the extensive territories of neighbouring civilisations, its political identity centres upon three constituent cities. The working geographical drafts place these on three hills, with Rukia in the middle and Sodono and Revitide on the remaining hills; the original statement remains unverified in the integration audit.
+Algonia is located southeast of the Archon Sphere. Unlike the extensive territories of neighbouring civilisations, its political identity centres upon three constituent cities. The definitive chronology identifies three fortified hilltop cities, with Rukia as the capital. The earlier geographical draft places Rukia in the middle; this precise relative arrangement is not established by the master chronology.
 
 | City | Historical significance |
 | --- | --- |
-| [Rukia](/Galatonia/articles/rukia/) | Middle hill (working geography); holy city associated with Selemina |
+| [Rukia](/Galatonia/articles/rukia/) | Capital of Algonia; holy city associated with Selemina |
 | [Sodono](/Galatonia/articles/sodono/) | Constituent city of the Kingdom |
 | [Revitide](/Galatonia/articles/revitide/) | Constituent city of the Kingdom |
 
@@ -94,7 +94,7 @@ The Kingdom's historical experience reflects the wider struggles of Humans follo
 
 Selemina occupies an important position within Sofogos religious tradition. Followers attribute the creation of the world and the Amalgamation to their deity.
 
-Rukia is associated with the worship of Selemina as a holy city. Faith Magic associated with Selemina strengthens courage, will and belief among affected allies, requiring continued concentration.
+Rukia is the capital and an important holy centre of Selemina. Faith Magic associated with Selemina strengthens courage, will and belief among affected allies, requiring continued concentration.
 
 The Church of the One-Eyed Serpent represents a recognised minority religious tradition among the wider Sofogos population. Its precise institutional standing within Algonia remains unspecified.
 
@@ -136,21 +136,29 @@ Its technological repertoire encompasses carbines, rifles, shotguns, larger-cali
 
 The Kingdom's military-industrial relationships with its allies complement its own specialised technological development. Detailed force establishments, equipment specifications and classified projects remain reserved for dedicated military articles.
 
-## Historical chronology
-
-| Date | Development |
-| --- | --- |
-| 676 A.Di. | Defeat of the League in the War of the Seas |
-| After 676 A.Di. | Decline of the League and emergence of Algion |
-| 719 A.Di. (working chronology) | Establishment of the Algonian Tri-City Kingdom |
-| Later recorded era | Support for Human resistance within Arkos and improved representation in its successor state |
-| c. 1127 A.Di. | Beginning of the Age of Gunpowder |
-| 1762 A.Di. | Contemporary Algonian civilisation |
-
 ## Contemporary significance
 
 By 1762 A.Di., Algonia remains the sole exclusively Human kingdom. Its three-city political structure, diplomatic relationships, resistance to Gnomish cultural practices and specialised military traditions distinguish it from the other political entities of the Known World.
 
-## References and editorial notes
+## Canonical historical reference
 
-Based on available project context and N009. The exclusively Human kingdom, diplomatic relationships, ideological opposition to Gnomish culture and specialised military orientation are supported by project context. The 719 A.Di. date and city details remain working material pending original-source verification. No new capital, royal lineage or active conflict is established.
+| Date | Event |
+| --- | --- |
+| 3600–2900 B.A. | [The Development of the Sofogos Principalities](/Galatonia/history/#event-019) |
+| 2900–2500 B.A. | [The Formation of the Sofogos League](/Galatonia/history/#event-024) |
+| 676 A.Di. | [The War of the Seas](/Galatonia/history/#event-097) |
+| 677–690 A.Di. | [The Great Coastal Displacement](/Galatonia/history/#event-098) |
+| 691–705 A.Di. | [The Inland Encroachment Wars](/Galatonia/history/#event-101) |
+| 706–714 A.Di. | [The Campaigns of Algion](/Galatonia/history/#event-103) |
+| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
+| 720–750 A.Di. | [The Consolidation of Algonia](/Galatonia/history/#event-105) |
+| 790–842 A.Di. | [The Growth of Resistance in Arkos](/Galatonia/history/#event-110) |
+| 843–851 A.Di. | [The Third Arkos Civil War](/Galatonia/history/#event-114) |
+| 853–900 A.Di. | [The First Archonal Reforms](/Galatonia/history/#event-117) |
+| 890–960 A.Di. | [The Deepening of Algonian–Dwarven Relations](/Galatonia/history/#event-120) |
+| 960–1040 A.Di. | [The Development of Algonian Specialised Forces](/Galatonia/history/#event-124) |
+| 1734 A.Di. | [The Strengthening of Algonian–Dwarven Friendship](/Galatonia/history/#event-188) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.

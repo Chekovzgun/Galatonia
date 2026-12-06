@@ -77,7 +77,7 @@ The Arkos Empire maintained a racial hierarchy in which Humans occupied subordin
 
 ### League of Principalities
 
-The League of Principalities was a Human confederation. Its defeat in the War of the Seas in 676 A.Di. and subsequent loss of coastal territory contributed to its dissolution. Human populations in former League territories came under Mesomaic influence. The exact date of dissolution is not assigned here.
+The League of Principalities was a Human confederation. Its defeat in the War of the Seas in 676 A.Di. and subsequent loss of coastal territory contributed to its dissolution. Human populations in former League territories came under Mesomaic influence. The League dissolved in 715–719 A.Di.; Algonia was founded in 719 A.Di.
 
 ### Algonian Tri-City Kingdom
 
@@ -97,6 +97,31 @@ Human relationships with Mermaids include historical warfare, political subordin
 
 By 1762 A.Di., Humans inhabit numerous civilisations rather than constituting a single nation. The Algonian Tri-City Kingdom represents exclusive Human sovereignty, while Human communities elsewhere possess diverse cultural identities and political circumstances.
 
-## References and editorial notes
+## Canonical historical reference
 
-Draft synthesis of available Interactive Story project context, principally the Humans discussion of 18 November 2026 and subsequent Dwarven and Mermaid discussions. The complete original Human codex has not been directly inspected for this entry. The War of the Seas date follows the Batch 01 reviewed working chronology. No additional dates, biological rules or ethnocultural groups are introduced. Specific histories of the Lumos, Paradisians, Sofogos and diaspora are reserved for dedicated articles.
+| Date | Event |
+| --- | --- |
+| 6950–6700 B.A. | [The Great Dispersal](/Galatonia/history/#event-003) |
+| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
+| 5000–4600 B.A. | [The Arrival of Paradisian Refugees in the Cradle](/Galatonia/history/#event-012) |
+| 4600–4200 B.A. | [The Growth of Human Labour Settlements](/Galatonia/history/#event-014) |
+| 4200–3800 B.A. | [The Institutionalisation of Human Indentured Servitude](/Galatonia/history/#event-016) |
+| 2900–2500 B.A. | [The Formation of the Sofogos League](/Galatonia/history/#event-024) |
+| 47 A.Di. | [The First Great Human Refuge](/Galatonia/history/#event-065) |
+| 175–220 A.Di. | [The Emergence of Mesomaic Human Identity](/Galatonia/history/#event-070) |
+| 676 A.Di. | [The War of the Seas](/Galatonia/history/#event-097) |
+| 677–690 A.Di. | [The Great Coastal Displacement](/Galatonia/history/#event-098) |
+| 691–705 A.Di. | [The Inland Encroachment Wars](/Galatonia/history/#event-101) |
+| 706–714 A.Di. | [The Campaigns of Algion](/Galatonia/history/#event-103) |
+| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
+| 751–760 A.Di. | [The Second Demonic Incursion](/Galatonia/history/#event-106) |
+| 790–842 A.Di. | [The Growth of Resistance in Arkos](/Galatonia/history/#event-110) |
+| 843–851 A.Di. | [The Third Arkos Civil War](/Galatonia/history/#event-114) |
+| 851 A.Di. | [The Great Settlement](/Galatonia/history/#event-115) |
+| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
+| 947 A.Di. | [The Debate of the Worthy Challenger](/Galatonia/history/#event-122) |
+| 1725 A.Di. | [The Growth of Mesomaic Human Communities](/Galatonia/history/#event-187) |
+
+## References and editorial scope
+
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.

@@ -33,15 +33,15 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history of the Known World. The day of her disappearance established the chronological reference for the new era, beginning in 1 A.Di.
+The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history of the Known World. Her disappearance established the chronological reference for the new era, beginning in 1 A.Di. The precise month and day are not specified in the definitive chronology.
 
 ## Historical background
 
-During the Age of Catastrophe, Aurora rallied divided peoples against the Demons. The coalition drove away the Demons, and inter-civilisational peace agreements followed. Aurora's disappearance marked the chronological transition into recorded history, but did not resolve the underlying divisions between peoples.
+During the Age of Catastrophe, Aurora rallied divided peoples against the Demons. The coalition drove away the Demons, and inter-civilisational peace agreements followed. Aurora's disappearance in 1 A.Di. opened the Age of Restoration (1–310 A.Di.), but did not resolve the underlying divisions between peoples.
 
 ## Historical dating
 
-The A.Di. suffix refers to Aurora's disappearance. Earlier years are designated B.A. There is no year zero: 1 B.A. immediately precedes 1 A.Di.
+A.Di. means Anno Discessionis; B.A. means Before Aurora's Disappearance. There is no year zero: 1 B.A. immediately precedes 1 A.Di.
 
 | Date | Event |
 | --- | --- |
@@ -49,8 +49,8 @@ The A.Di. suffix refers to Aurora's disappearance. Earlier years are designated 
 | 1 B.A. | Final year of pre-recorded history |
 | 1 A.Di. | Aurora's disappearance |
 | 676 A.Di. | War of the Seas; defeat of the League of Principalities |
-| 761 A.Di. | Foundation of the Misan Republic in connection with the second demonic incursion |
-| c. 1127 A.Di. | Beginning of the Age of Gunpowder |
+| 761 A.Di. | Foundation of the Misan Republic following the Second Demonic Incursion (751–760 A.Di.) |
+| 1127 A.Di. | Beginning of the Age of Gunpowder |
 | 1762 A.Di. | Storyline reference year |
 
 ## Meaning of recorded history
@@ -59,12 +59,12 @@ Individual peoples retained historical traditions before this chronological epoc
 
 ## Political transition
 
-Elven societies retained their existing rivalries and institutions. Many Human communities were forced back into earlier political arrangements after Aurora's disappearance; their wartime experiences contributed to the later emergence of the Arkos Empire. Gnomish wartime professional unions provided a precedent for institutional development, while postwar negotiations exposed disagreements among Gnomes. Dwarves retained independent city-states and developed relationships with surface peoples. River Mermaid participation contributed to the development of the Thalassian Concord's collective diplomatic identity.
+Elven societies retained their existing rivalries and institutions. Many Human communities were forced back into earlier political arrangements after Aurora's disappearance; the subsequent history of racial inequality and resistance included the formation of Arkos in 311–375 A.Di. Gnomish wartime professional unions provided a precedent for institutional development, while postwar negotiations exposed disagreements among Gnomes. Dwarves retained independent city-states and developed relationships with surface peoples. River Mermaid participation contributed to the development of the Thalassian Concord's collective diplomatic identity.
 
-## Editorial chronology notes
+## Canonical chronology
 
-The designation of 1 A.Di., the preceding 1 B.A. and absence of year zero were explicitly accepted by the user on 18 November 2026. The expansion "Anno Discessionis", specific date 1 Aurelis, month names and calendar adoption history appeared in the calendar proposal of 25 November 2026 and are not treated here as confirmed canon. The Great Peace at 1 B.A. follows the accepted master chronology as indicated by recovered context; precise negotiation dates remain unverified.
+The Great Peace occurred in 1 B.A. Aurora's disappearance followed in 1 A.Di. The chronology uses these dates and the canonical expansions of both abbreviations without establishing a specific epoch day. The proposed 1 Aurelis date and detailed month and weekday mechanics remain separate proposals.
 
-## References
+## References and editorial scope
 
-Recovered user statements from the Interactive Story Elves and Humans discussions (18 November 2026), Gnomes and Dwarves discussions (19 November 2026), and Mermaid history (20 November 2026). Calendar proposal (25 November 2026) consulted to distinguish proposed calendar details from established chronology. Full original transcripts remain unverified.
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.

@@ -7,7 +7,7 @@ infobox:
   "Principal people": "River Mermaids"
   "Political organisation": "Loose confederation of autonomous packs"
   "Leadership": "Individual pack Matriarchs"
-  "Formal recognition": "c. 1 B.A. (working Great Peace chronology)"
+  "Formal recognition": "1 B.A."
   "Principal environment": "Freshwater rivers and inland waterways"
   "Reference year": "1762 A.Di."
 related:
@@ -57,7 +57,7 @@ The development of territorial leagues allowed neighbouring River Mermaid commun
 
 These arrangements formed the historical foundations of the Thalassian Concord.
 
-The precise establishment dates and membership of the earliest riverine leagues remain unassigned.
+Temporary leagues around important waterways and breeding grounds developed in 4800–4200 B.A. Their membership and individual founding dates remain unspecified.
 
 ## Age of Catastrophe
 
@@ -92,7 +92,7 @@ Following the defeat of the Demons, River Mermaid representatives participated i
 
 These negotiations formally recognised the Thalassian Concord while preserving the political autonomy of its constituent communities.
 
-The working historical chronology associates this recognition with approximately 1 B.A., immediately preceding the beginning of recorded history.
+Formal diplomatic recognition occurred at the Great Peace in 1 B.A., immediately preceding the beginning of recorded history.
 
 This date represents formal recognition of the Concord rather than necessarily the first emergence of cooperation between River Mermaid communities.
 
@@ -116,7 +116,7 @@ Their participation in the Concord does not inherently subordinate them to anoth
 
 ### Collective representation
 
-The Concord provides a framework through which River Mermaid communities may participate in collective diplomacy and address matters of shared importance.
+The Confluence Assembly serves as a forum for negotiation among autonomous Matriarchies. It is not a sovereign authority and cannot impose a collective settlement.
 
 The precise procedures for appointing representatives, reaching collective decisions and determining the obligations of individual communities remain unspecified.
 
@@ -180,7 +180,7 @@ The Thalassian Concord maintains communities within the waterways of the contemp
 
 The histories of both civilisations are closely associated with the Misantha River, although their political institutions developed independently.
 
-Earlier drafts describe territorial conflict and occasional hunting parties among these communities; the particulars remain unverified.
+The Republican River Skirmishes (783–816 A.Di.), Confluence Trade Agreements (829 A.Di.), River Wars of Three Currents (981–1014 A.Di.) and Misantha Border Incidents (1757 A.Di.) document shifting local relationships between Misan and individual Matriarchies.
 
 Cooperation during the Age of Catastrophe and subsequent cultural exchange represent other aspects of their shared regional history.
 
@@ -218,20 +218,6 @@ Individual River Mermaid communities may maintain different relationships with s
 | Territorial association | Inland waterways | Oceans and coastal territories |
 | Succession | Traditional pack arrangements | Regulated martial succession |
 
-## Historical chronology
-
-| Date | Development |
-| --- | --- |
-| Pre-recorded era | Establishment of independent freshwater packs |
-| Pre-recorded era | Development of riverine territorial leagues |
-| Age of Catastrophe | Participating River Mermaid communities join Aurora's alliance |
-| c. 1 B.A. | Formal recognition of the Thalassian Concord during the Great Peace |
-| Recorded era | Continued trade and cultural exchange with surface civilisations |
-| 761 A.Di. | Establishment of the Misan Republic |
-| 1762 A.Di. | Contemporary Thalassian Concord |
-
-The establishment of the Misan Republic in 761 A.Di. is included as a significant regional development. It does not establish a specific role for the Concord in the Second Demonic Incursion.
-
 ## Contemporary significance
 
 By 1762 A.Di., the Thalassian Concord remains the principal collective political institution associated with River Mermaid civilisation.
@@ -240,6 +226,32 @@ Its preservation of pack autonomy distinguishes it from the centralised institut
 
 Its geographical relationship with the Misan Republic also demonstrates how aquatic and terrestrial civilisations may occupy overlapping geographical environments while retaining distinct political identities.
 
-## References and editorial notes
+## Canonical historical reference
 
-Recovered user context supports recognition in the Great Peace and preservation of autonomous communities. The existing River Mermaids article and other drafts provide the remaining context. The date c. 1 B.A. refers to recognition, not necessarily formation. No jurisdictional arrangements or Second Demonic Incursion role are inferred.
+| Date | Event |
+| --- | --- |
+| 4800–4200 B.A. | [The Expansion of Regional Communities](/Galatonia/history/#event-013) |
+| 1900 B.A. | [The Riverine Trading Passages](/Galatonia/history/#event-034) |
+| 1750–1550 B.A. | [The First Estuary Disputes](/Galatonia/history/#event-036) |
+| 1100–950 B.A. | [The Misantha Passage Conflicts](/Galatonia/history/#event-043) |
+| 900 B.A. | [The Establishment of Mixed River Markets](/Galatonia/history/#event-044) |
+| 45 B.A. | [The Misantha Crisis](/Galatonia/history/#event-054) |
+| 30 B.A. | [The Formation of Aurora's Alliance](/Galatonia/history/#event-055) |
+| 1 B.A. | [The Great Peace](/Galatonia/history/#event-061) |
+| 405–450 A.Di. | [The Riverine Alliance Period](/Galatonia/history/#event-084) |
+| 503–529 A.Di. | [The Wars of the Broken Confluence](/Galatonia/history/#event-090) |
+| 783–816 A.Di. | [The Republican River Skirmishes](/Galatonia/history/#event-109) |
+| 829 A.Di. | [The Confluence Trade Agreements](/Galatonia/history/#event-112) |
+| 981–1014 A.Di. | [The River Wars of Three Currents](/Galatonia/history/#event-125) |
+| 1290–1340 A.Di. | [The Mechanisation of Riverine Settlements](/Galatonia/history/#event-142) |
+| 1362 A.Di. | [The War of the Five Tributaries](/Galatonia/history/#event-145) |
+| 1547 A.Di. | [The Confluence Industrial Disputes](/Galatonia/history/#event-160) |
+| 1572–1596 A.Di. | [The Riverine Mechanisation Period](/Galatonia/history/#event-162) |
+| 1674 A.Di. | [The Second Confluence Trade Expansion](/Galatonia/history/#event-181) |
+| 1691–1703 A.Di. | [The Northern Tributary Conflicts](/Galatonia/history/#event-183) |
+| 1738 A.Di. | [The Confluence Neutrality Disputes](/Galatonia/history/#event-189) |
+| 1757 A.Di. | [The Misantha Border Incidents](/Galatonia/history/#event-196) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. Recognition in 1 B.A. is not a founding date; no specific Concord role in the Second Demonic Incursion is established. No new boundaries, dates or current conflicts are assigned.

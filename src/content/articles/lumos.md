@@ -68,6 +68,15 @@ The Lumos constitute an ethnocultural group, not an independent state. Their pri
 
 Their historical experience of assimilation differs from the indentured labour arrangements associated with Paradisian communities in Gnomish territories and the historical political struggles associated with the Sofogos.
 
-## References and editorial notes
+## Canonical historical reference
 
-Draft based on recovered user-established statements from the Interactive Story Humans discussion of 18 November 2026, including the Lumos origins, Gorgos worship, intellectual aptitude, assimilation and Gorgonian priestly magic. Additional context derives from established project summaries concerning the Age of Catastrophe and the distinction between ethnocultural groups and nations. The complete original codex has not been directly inspected. No new religious doctrines, magical rules or independent political institutions have been introduced. Comparative framing and article structure are editorial synthesis.
+| Date | Event |
+| --- | --- |
+| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
+| 25–5 B.A. | [The Construction of the Great Wall](/Galatonia/history/#event-058) |
+| 567 A.Di. | [The Foundation of the Loretician Empire](/Galatonia/history/#event-092) |
+| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural, biological, religious and technical details remain as documented in the previous article version; the supplied chronology does not independently authenticate every such detail. Original provenance remains in repository history. No additional dates or doctrines are assigned.

@@ -135,7 +135,7 @@ The Cradle is associated with Gnomish settlements, engineering industries and th
 
 The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) occupies a comparatively small geographical area southeast of the Archon Sphere.
 
-Its political identity centres upon three constituent cities, placed on three hills in the existing working city drafts (the original statement has not been independently recovered):
+Its political identity centres upon three fortified hilltop cities, established as the Algonian Tri-City Kingdom in 719 A.Di., with Rukia as the capital:
 
 - Rukia.
 - Sodono.
@@ -163,7 +163,7 @@ These coastal regions constitute defensive buffers rather than representing the 
 
 ## The Wall
 
-The Wall constitutes a major geographical and historical landmark associated with the Age of Catastrophe.
+The Great Wall, constructed in 25–5 B.A., constitutes a major geographical and historical landmark associated with the Age of Catastrophe.
 
 It occupies a narrow mountainous bottleneck between the Archon Sphere and the Cradle, separating the principal inhabited region from the demonic wastes beyond.
 
@@ -202,6 +202,20 @@ It does not establish the full extent of the planet, the number of continents, g
 
 Exact political borders, distances, elevations and geographical coordinates remain reserved for the master atlas and subsequent regional documentation.
 
-## References and editorial notes
+## Canonical historical reference
 
-Recovered summaries of the user's World Map Generation instructions (29–30 November 2026) support the regional scope, terrain, central Archon, western Misan, eastern Cradle, small southeastern Algonia, northern Loretician territories, southeastern Dwarven settlement concentration, southern Mesomaic coast, dispersed Thalassian waterways and narrow Wall bottleneck. The actual master image remains inaccessible. The three-hill arrangement, named river and historical associations follow earlier editorial drafts; precise source statements were not independently recovered during this audit. No new geometry or timeline events are introduced.
+| Date | Event |
+| --- | --- |
+| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
+| 3000 B.A. | [The Great Dwarven Emergence](/Galatonia/history/#event-023) |
+| 25–5 B.A. | [The Construction of the Great Wall](/Galatonia/history/#event-058) |
+| 491–540 A.Di. | [The Lorelei Frontier Campaigns](/Galatonia/history/#event-089) |
+| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
+| 761 A.Di. | [The Foundation of the Misan Republic](/Galatonia/history/#event-107) |
+| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
+| 1712 A.Di. | [The Mesomaic Doctrine of Established Waters](/Galatonia/history/#event-185) |
+| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.

@@ -29,10 +29,19 @@ const article = await readFile(new URL('articles/history-index/index.html', root
 assert.match(article, /href="#timeline-records"/);
 assert.match(article, /class="infobox article-side"/);
 const history = await readFile(new URL('history/index.html', root), 'utf8');
-assert.equal((history.match(/class="event-detail"/g) || []).length, 12);
-assert.match(history, /c\. 567 A\.Di\./);
-assert.match(history, /676 A\.Di\./);
-assert.match(history, /c\. 1127 A\.Di\./);
+assert.equal((history.match(/class="event-detail"/g) || []).length, 200);
+assert.equal((history.match(/data-era="era-\d{2}"/g) || []).length, 15);
+assert.match(history, /25–5 B\.A\./);
+assert.match(history, /1274–1282 A\.Di\./);
+assert.match(history, /1368 A\.Di\./);
+assert.match(history, /Before 7000 B\.A\./);
+assert.match(history, /1762 A\.Di\./);
+assert.match(history, /The Beginning of the Storyline/);
+assert.match(history, /data-chronological-view/);
+for (let i=1; i<=200; i++) {
+  const id = 'event-' + String(i).padStart(3, '0');
+  assert.match(history, new RegExp('id="' + id + '"'));
+}
 const search = await readFile(new URL('search/index.html', root), 'utf8');
 assert.match(search, /\/Galatonia\/pagefind\/pagefind-ui\.js/);
 await access(new URL('pagefind/pagefind-entry.json', root));
@@ -82,14 +91,82 @@ assert.deepEqual(weekdays,['Dawneday','Earthday','Forgeday','Tideday','Starday',
 assert.equal(weekdays.length*24,168);
 assert.equal(7000+1762-1,8761);
 assert.equal(1762-1127,635);
-for (const id of chronology) assert.match(await sourceArticle(id), /^status: placeholder$/m);
+const canonicalChronologyArticles = ["master-historical-chronology","historical-eras","dating-conventions","elven-historical-chronology","human-historical-chronology","gnomish-historical-chronology","dwarven-historical-chronology","mermaid-historical-chronology"];
+for (const id of canonicalChronologyArticles) assert.match(await sourceArticle(id), /^status: canon$/m);
+for (const id of ['concordant-calendar','months-of-the-year','days-of-the-week']) assert.match(await sourceArticle(id), /^status: placeholder$/m);
 const timeline = JSON.parse(await readFile(new URL('../src/data/timeline.json', import.meta.url),'utf8'));
-assert.equal(timeline.events.length,12);
-assert.deepEqual(timeline.events.map(e=>e.date.kind==='dated'?e.date.year:e.date.label),['7000 B.A.','3000 B.A.','650 B.A.','30 B.A.','2 B.A.','1 B.A.',1,567,676,761,1127,1762]);
-assert.deepEqual(timeline.events.filter(e=>e.date.approximate).map(e=>e.id),['amalgamation','dwarven-emergence','loretician-empire','gunpowder']);
-const master = await sourceArticle('master-historical-chronology');
-assert.match(master, /Additional provisional dated developments": "17"/);
-assert.equal((master.match(/^\| .* \| Provisional \|$/gm)||[]).length,13);
-assert.equal((master.match(/^\| c\. \d+–\d+ B\.A\. \| .* \|$/gm)||[]).length,3);
-assert.match(master,/c\. 4000 B\.A\. — Mermaid multi-pack formations/);
-console.log('Verified proposed calendar arithmetic, unconfigured active calendar, unchanged dated milestones, 17 provisional developments and draft designations.');
+const canonical = JSON.parse(await readFile(new URL('../sources/master-timeline/records.json', import.meta.url),'utf8'));
+assert.deepEqual(timeline, canonical);
+assert.equal(timeline.events.length, 200);
+assert.equal(timeline.eras.length, 15);
+console.log('Verified proposed calendar arithmetic, unchanged unconfigured calendar, all 200 canonical events and 15 eras.');
+
+const sourceText = (await Promise.all(canonical.sourceFiles.map(f => readFile(new URL('../' + f.path, import.meta.url), 'utf8'))))
+  .map(s => s.trimEnd()).join('\n\n') + '\n';
+const expectedMasterBody = sourceText.replace(/^# The Definitive Historical Timeline of the Amalgamated World\n\n/,'').replace(/^### ([IVXLCDM]+\. The .+)$/gm,'## $1');
+const masterArticle = await sourceArticle('master-historical-chronology');
+assert.equal(masterArticle.slice(masterArticle.indexOf('\n---\n',4)+5),expectedMasterBody);
+assert.equal((masterArticle.match(/^### .* — /gm)||[]).length,200);
+assert.equal((masterArticle.match(/^## [IVXLCDM]+\. The /gm)||[]).length,15);
+const eraArticle = await sourceArticle('historical-eras');
+for (const era of canonical.eras) {
+  assert.ok(eraArticle.includes('| ' + era.number + '. ' + era.title + ' | ' + era.period + ' |'));
+}
+assert.match(await sourceArticle('dating-conventions'),/B\.A\. — Before Aurora's Disappearance/);
+assert.match(await sourceArticle('dating-conventions'),/A\.Di\. — Anno Discessionis/);
+assert.match(await sourceArticle('age-of-gunpowder'),/1127–1282 A\.Di\./);
+assert.match(await sourceArticle('age-of-catastrophe'),/650–1 B\.A\./);
+console.log('Verified full master article fidelity, fifteen canonical eras and dating conventions.');
+
+const racialIndex = JSON.parse(await readFile(new URL('../sources/master-timeline/racial-selections.json', import.meta.url), 'utf8'));
+const seenSourceEvents = new Set();
+for (const [id, expectedIds] of Object.entries(racialIndex.articles)) {
+  const article = await sourceArticle(id);
+  const eventLinks = [...article.matchAll(/\[View event in the master timeline\]\(\/Galatonia\/history\/#(event-\d{3})\)/g)].map(m=>m[1]);
+  assert.deepEqual(eventLinks, expectedIds);
+  assert.equal(new Set(eventLinks).size,eventLinks.length);
+  assert.equal((article.match(/^## [IVXLCDM]+\. The /gm)||[]).length,15);
+  assert.equal((article.match(/^### .* — /gm)||[]).length,expectedIds.length);
+  assert.equal((article.match(/^### .*provisional.*$/gim)||[]).length,0);
+  for (const eventId of expectedIds) {
+    const event = canonical.events.find(e=>e.id===eventId);
+    assert.ok(event, 'Unknown racial chronology source event ' + eventId);
+    const expected = '### ' + event.date.label + ' — ' + event.title + '\n\n' + event.description +
+      '\n\n[View event in the master timeline](/Galatonia/history/#' + event.id + ')';
+    assert.ok(article.includes(expected), id + ': source text differs for ' + event.id);
+    seenSourceEvents.add(event.id);
+  }
+}
+assert.equal(seenSourceEvents.size,200);
+assert.equal(Object.keys(racialIndex.articles).length,5);
+console.log('Verified exact source descriptions and dates for all five racial chronologies and union coverage of 200 canonical events.');
+
+
+// Retrospective article audit: all 53 prior lore articles have a canonical
+// source reference. Every linked event row must preserve the exact source date
+// and title, and no previously unconfirmed date may survive in those tables.
+const auditedArticles = [...foundational, ...peoples, ...nations, ...geography];
+assert.equal(auditedArticles.length,53);
+let auditedReferences = 0;
+for (const id of auditedArticles) {
+  const article = await sourceArticle(id);
+  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//, id);
+  for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
+    const event = canonical.events.find(e => e.id === eventId);
+    assert.ok(event,id + ': unknown event ' + eventId);
+    assert.equal(date,event.date.label,id + ': source date mismatch for ' + eventId);
+    assert.equal(title,event.title,id + ': source title mismatch for ' + eventId);
+    auditedReferences++;
+  }
+}
+assert.ok(auditedReferences > 400);
+assert.match(await sourceArticle('rukia'), /"Capital status": "Capital of the Algonian Tri-City Kingdom"/);
+assert.match(await sourceArticle('the-wall'), /"Construction period": "25–5 B\.A\."/);
+assert.match(await sourceArticle('galatonia-in-1762'), /"Historical era": "The Modern Age \(1701–1762 A\.Di\.\)"/);
+assert.match(await sourceArticle('loretician-empire'), /hereditary Imperial Matriarch/);
+assert.match(await sourceArticle('misan-republic'), /751–760 A\.Di\./);
+assert.match(await sourceArticle('archon-sphere'), /"Established": "852 A\.Di\."/);
+assert.match(await sourceArticle('thalassian-concord'), /Confluence Assembly/);
+assert.match(await sourceArticle('dwarven-city-states'), /3000 B\.A\./);
+assert.match(await sourceArticle('cradle-parliament'), /1476 A\.Di\./);
+console.log('Verified ' + auditedReferences + ' canonical event rows across 53 retrospective lore articles.');

@@ -37,9 +37,9 @@ Aurora's precise origins, Elven ancestry, personal affiliations and magical capa
 
 ## The alliance
 
-Aurora united Elves, Humans, Gnomes and Dwarves against the Demons. Human legions included Lumos, Paradisians and Sofogos. River Mermaids near the Misantha and other participating tributaries contributed river control, logistics and aquatic forces. Oceanic Mermaids fought independently.
+In 30 B.A., Aurora united Elves, Humans, Gnomes and Dwarves against the Demons. Human legions included Lumos, Paradisians and Sofogos. River Mermaids near the Misantha and other participating tributaries contributed river control, logistics and aquatic forces. Oceanic Mermaids fought independently.
 
-Gnomish participants formed professional unions and an internal forum through which they communicated feedback, criticism and proposals to Aurora. Dwarven metal supplies and Gnomish engineering, planning and golems contributed to the construction of the Wall.
+Gnomish participants formed professional unions and an internal forum through which they communicated feedback, criticism and proposals to Aurora. The Great Wall was constructed in 25–5 B.A. with contributions from Dwarven metallurgists, Gnomish engineers, Elven magical specialists and Human engineers.
 
 ## Victory and the Great Peace
 
@@ -49,21 +49,28 @@ The alliance drove away the Demons. Peace negotiations followed, but Human aspir
 
 Aurora disappeared following the war and peace settlement. The circumstances of the disappearance are unspecified in the recovered material. Many Human communities returned to the previous political status quo. Aurora's disappearance established 1 A.Di. as the beginning of recorded history.
 
-## Working chronology
-
-| Date | Event |
-| --- | --- |
-| 30 B.A. | Formation of Aurora's Alliance |
-| 2 B.A. | Defeat of the demonic threat |
-| 1 B.A. | Great Peace |
-| 1 A.Di. | Aurora's disappearance |
-
-The principal pre-recorded milestones follow the master chronology accepted in the November 20 discussion, as indicated by recovered conversation context. More granular campaign dates are withheld pending direct source verification.
 
 ## Legacy
 
 Aurora's alliance established a precedent for inter-civilisational cooperation. Its institutional legacy included the Wall and wartime professional organisation among Gnomes. Aurora's disappearance became the chronological dividing point between pre-recorded and recorded history.
 
-## References
+## Canonical historical reference
 
-Recovered user-established lore from 18 November 2026 (Elves and Humans), 19 November 2026 (Gnomes and Dwarves), and 20 November 2026 (Mermaids). Working master chronology of 20 November 2026 and calendar proposal of 25 November 2026. Specific biographical details not established in these recovered sources have been left unresolved.
+| Date | Event |
+| --- | --- |
+| 650 B.A. | [The Beginning of the Age of Catastrophe](/Galatonia/history/#event-047) |
+| 350–150 B.A. | [The First Demonic Incursion](/Galatonia/history/#event-050) |
+| 100–50 B.A. | [The Formation of the Great Coalition](/Galatonia/history/#event-053) |
+| 45 B.A. | [The Misantha Crisis](/Galatonia/history/#event-054) |
+| 30 B.A. | [The Formation of Aurora's Alliance](/Galatonia/history/#event-055) |
+| 30–20 B.A. | [The Gnomish Military Forum](/Galatonia/history/#event-056) |
+| 25–10 B.A. | [The Great Coalition Campaigns](/Galatonia/history/#event-057) |
+| 25–5 B.A. | [The Construction of the Great Wall](/Galatonia/history/#event-058) |
+| 12–5 B.A. | [The Final Oceanic Campaigns](/Galatonia/history/#event-059) |
+| 2 B.A. | [The Defeat of the Demonic Threat](/Galatonia/history/#event-060) |
+| 1 B.A. | [The Great Peace](/Galatonia/history/#event-061) |
+| 1 A.Di. | [Aurora's Disappearance](/Galatonia/history/#event-062) |
+
+## References and editorial scope
+
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.

@@ -65,6 +65,14 @@ Mermaids were not a unified people at the time of the Amalgamation. Historical m
 
 The Closing of the Book of All Things brought previously separate realities into collision. This objective cosmology is distinct from the inhabitants' beliefs and historical assumptions.
 
-## References
+## Canonical historical reference
 
-Draft based on recovered user-established statements from the Interactive Story foundational cosmology, Elven and Human discussions of 18 November 2026 and Gnomish and Dwarven discussions of 19 November 2026. Original complete transcripts were not recovered; specific unestablished beliefs are intentionally left unresolved.
+| Date | Event |
+| --- | --- |
+| Before 7000 B.A. | [The Age of Separate Worlds](/Galatonia/history/#event-001) |
+| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
+| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
+
+## References and editorial scope
+
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.

@@ -1,10 +1,11 @@
 ---
 title: "The Age of Gunpowder"
-summary: "The technological era inaugurated by the Gnomish invention of gunpowder around 1127 A.Di."
+summary: "The technological era inaugurated by the Gnomish invention of gunpowder in 1127 A.Di."
 section: history
 status: placeholder
 infobox:
-  "Beginning": "c. 1127 A.Di."
+  "Beginning": "1127 A.Di."
+  "End": "1282 A.Di."
   "Origin": "Gnomes of the Cradle"
   "Defining event": "Invention of gunpowder"
   "Reference year": "1762 A.Di."
@@ -29,7 +30,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The **Age of Gunpowder** began around 1127 A.Di. with the Gnomish invention of gunpowder. Its subsequent diffusion contributed to the transformation of warfare and the development of distinct military-industrial traditions. By the storyline reference year of 1762 A.Di., approximately 635 years had elapsed since its beginning.
+The **Age of Gunpowder (1127–1282 A.Di.)** began in 1127 A.Di. with the Gnomish invention of gunpowder. Its subsequent diffusion contributed to the transformation of warfare and the development of distinct military-industrial traditions. The era ended in 1282 A.Di. with the conclusion of the First Loretician–Archon War. The Age of Industrialisation followed in 1283 A.Di.
 
 ## Origins and development
 
@@ -37,7 +38,9 @@ The invention of gunpowder is attributed to the Gnomes of the Cradle, whose engi
 
 Firearms and artillery became important components of surface warfare. Magic remained significant, with civilisations integrating magical and conventional technologies according to their own traditions.
 
-## Development by civilisation
+## Later technological legacy by civilisation
+
+The following descriptions concern technology by the Modern Age, not equipment already established during 1127–1282 A.Di.
 
 ### Gnomes
 
@@ -63,19 +66,27 @@ Dwarven military traditions emphasise metallurgy, artillery, explosive weapons a
 
 Algonian military technology reflects its emphasis on specialised operations, domestic research and development, commissioned equipment and relationships with allied civilisations.
 
-## Magic and industrial development
+## Subsequent magic and industrial development
 
 Gunpowder did not displace magic. Magical disciplines support various technological functions, including material preservation and thermal management. By the storyline era, railways, automobiles, aircraft, radio and magical computing coexist with traditional magical disciplines.
 
-## Chronological reference
+## Canonical chronology
 
 | Date | Event |
 | --- | --- |
-| c. 1127 A.Di. | Gnomish invention of gunpowder; beginning of the Age of Gunpowder |
-| 1762 A.Di. | Storyline reference year |
+| 1127 A.Di. | [The Invention of Gunpowder](/Galatonia/history/#event-131) |
+| 1130–1180 A.Di. | [The Development of Early Firearms](/Galatonia/history/#event-132) |
+| 1143–1176 A.Di. | [The Dwarven Gunpowder Mining Revolution](/Galatonia/history/#event-133) |
+| 1158–1230 A.Di. | [The Aquatic Response to Gunpowder](/Galatonia/history/#event-134) |
+| 1180–1220 A.Di. | [The International Spread of Gunpowder](/Galatonia/history/#event-135) |
+| 1208–1250 A.Di. | [The Standardisation of Firearms and Artillery](/Galatonia/history/#event-136) |
+| 1249 A.Di. | [The Council on Explosive Safety](/Galatonia/history/#event-137) |
+| 1254 A.Di. | [The Mesomaic Coastal Defence Programme](/Galatonia/history/#event-138) |
+| 1251–1273 A.Di. | [The Armed Peace](/Galatonia/history/#event-139) |
+| 1274–1282 A.Di. | [The First Loretician–Archon War](/Galatonia/history/#event-140) |
 
-Artillery preceded handheld firearms in the accepted technological sequence; the Gnomes developed the earliest cannons. The dates of individual inventions, conflicts and technological milestones are reserved for their respective historical articles. No additional dates are assigned here.
+The source-era listing retains the original event order, including overlapping periods. The invention of gunpowder in 1127 A.Di. and the conclusion of the First Loretician–Archon War in 1282 A.Di. delimit the canonical Age of Gunpowder. The Modern Age begins in 1701 A.Di.; the storyline starts in 1762 A.Di. The 635-year difference between 1127 and 1762 is not the duration of this historical era.
 
-## References
+## References and editorial scope
 
-Editorial draft based on recovered Interactive Story project context: Gnomish history (19 November 2026), technology and military development discussions (22 November 2026), and Archon military organisation (23 November 2026). The complete source transcripts and master chronology have not been independently checked for this entry. The interval of 635 years is calculated from the two reference dates. The interpretation of the era as a broad technological transition is editorial synthesis; this article does not establish any new canonical events or dates.
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.

@@ -67,7 +67,7 @@ This decentralised political structure became a defining characteristic of Dwarv
 
 ### Contact with the surface
 
-Approximately four thousand years after the Amalgamation, Dwarven communities entered the collective historical awareness of surface peoples.
+The Great Dwarven Emergence in 3000 B.A. brought Dwarven communities into the collective historical awareness of surface peoples, approximately four thousand years after the Amalgamation.
 
 Although the Dwarves subsequently established settlements above ground, most continued to inhabit their subterranean cities.
 
@@ -143,7 +143,7 @@ Dwarven industry is founded upon three ancestral manufacturing traditions.
 | [Forusins](/Galatonia/articles/forusins/) | Mana Imbuement |
 | [Lekoa](/Galatonia/articles/lekoa/) | Composite Smithing |
 
-These disciplines constitute the foundations of Dwarven manufacturing rather than optional additions to a separate conventional manufacturing tradition.
+These disciplines constitute the foundations of extraordinary Dwarven manufacturing. The definitive chronology distinguishes qualified smiths' direct participation from the mechanical and conventional industrial production that subsequently developed.
 
 Industrial machinery may assist Dwarven craftsmen, but specialised craftsmanship remains essential to the application of their respective manufacturing disciplines.
 
@@ -245,17 +245,6 @@ Dwarven manufacturing is founded upon specialised ancestral craftsmanship, while
 
 Despite these differences, both peoples contributed significantly to the allied resistance during the Age of Catastrophe.
 
-## Historical chronology
-
-| Date | Development |
-| --- | --- |
-| c. 7000 B.A. | Amalgamation and destruction of ancestral subterranean civilisations |
-| Pre-recorded era | Subterranean diaspora and establishment of independent city-states |
-| c. 3000 B.A. | Contact with surface peoples |
-| Age of Catastrophe | Participation in Aurora's alliance and construction of the Wall |
-| Recorded era | Continued development of trade, surface settlements and transportation technologies |
-| 1762 A.Di. | Contemporary Dwarven civilisation |
-
 ## Contemporary significance
 
 By 1762 A.Di., the Dwarven city-states remain politically independent and predominantly subterranean.
@@ -264,6 +253,34 @@ Their communal institutions, distinctive manufacturing traditions, transportatio
 
 Their collective identity demonstrates that a civilisation may maintain extensive cultural and economic relationships without establishing a unified sovereign state.
 
-## References and editorial notes
+## Canonical historical reference
 
-The published Dwarves article was directly reread from the Batch 03 branch for this draft. It provides the basis for the historical origins, governance, industry, migration, diplomacy and defensive traditions. Available project context supplements the distinction between local Councils of Elders and the inter-city Council of City Elders; the latter's composition and authority are reserved for N012. The approximate surface-contact date follows the existing master timeline. Statements regarding wartime material contributions and Human self-determination carry forward the earlier editorial draft and are not independently verified against the original worldbuilding conversation. No new city names, central sovereign institutions, legal arrangements, population figures or dates are introduced. The complete original codex remains unverified. The master timeline is unchanged.
+| Date | Event |
+| --- | --- |
+| 6300–6000 B.A. | [The First Reconstructed Dwarven Cities](/Galatonia/history/#event-007) |
+| 4500 B.A. | [The Expansion of the Council of City Elders](/Galatonia/history/#event-015) |
+| 3000 B.A. | [The Great Dwarven Emergence](/Galatonia/history/#event-023) |
+| 2900–2700 B.A. | [The First Dwarven Surface City-States](/Galatonia/history/#event-025) |
+| 650–550 B.A. | [The First Great Displacements](/Galatonia/history/#event-048) |
+| 25–5 B.A. | [The Construction of the Great Wall](/Galatonia/history/#event-058) |
+| 47 A.Di. | [The First Great Human Refuge](/Galatonia/history/#event-065) |
+| 126–174 A.Di. | [The Expansion of Inter-City Commerce](/Galatonia/history/#event-068) |
+| 231–289 A.Di. | [The Revival of Dwarven Excavation and Manufacturing](/Galatonia/history/#event-072) |
+| 426–481 A.Di. | [The Mechanical Workshop Movement](/Galatonia/history/#event-085) |
+| 592–648 A.Di. | [The Standardisation of Dwarven Engineering](/Galatonia/history/#event-094) |
+| 704 A.Di. | [The First Dwarven Mechanised Production Complexes](/Galatonia/history/#event-102) |
+| 817 A.Di. | [The First Powered Underground Railways](/Galatonia/history/#event-111) |
+| 864–913 A.Di. | [The Expansion of Dwarven Passenger Railways](/Galatonia/history/#event-118) |
+| 890–960 A.Di. | [The Deepening of Algonian–Dwarven Relations](/Galatonia/history/#event-120) |
+| 1143–1176 A.Di. | [The Dwarven Gunpowder Mining Revolution](/Galatonia/history/#event-133) |
+| 1249 A.Di. | [The Council on Explosive Safety](/Galatonia/history/#event-137) |
+| 1368 A.Di. | [The First Practical Dwarven Automobile](/Galatonia/history/#event-146) |
+| 1391–1435 A.Di. | [The Automobile Revolution](/Galatonia/history/#event-147) |
+| 1644 A.Di. | [The Council of Commercial Neutrality](/Galatonia/history/#event-178) |
+| 1742 A.Di. | [The Modernisation of the Underground Cities](/Galatonia/history/#event-191) |
+| 1754 A.Di. | [The Council of Industrial Cooperation](/Galatonia/history/#event-194) |
+| 1758 A.Di. | [The Continuing Search](/Galatonia/history/#event-197) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.

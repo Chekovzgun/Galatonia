@@ -1,12 +1,13 @@
 ---
 title: "Historical Eras"
-summary: "The historical periodisation of the Known World, from the Amalgamation and pre-recorded history to the Age of Gunpowder and the contemporary setting."
+summary: "The fifteen canonical historical eras established by the definitive master chronology."
 section: history
-status: placeholder
+status: canon
 infobox:
-  "Earliest reference": "c. 7000 B.A."
-  "Chronological epoch": "1 A.Di."
-  "Current technological era": "Age of Gunpowder"
+  "Canonical eras": "15"
+  "B.A. eras": "I–V"
+  "A.Di. eras": "VI–XV"
+  "Current era": "The Modern Age"
   "Storyline reference year": "1762 A.Di."
 related:
   - the-amalgamation
@@ -36,174 +37,153 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The **Historical Eras of the Known World** describe the principal periods of cosmological transformation, civilisational development, conflict and technological advancement following the Amalgamation.
-
-The common historical chronology is divided into pre-recorded history and recorded history, with Aurora's disappearance in 1 A.Di. constituting the defining chronological transition.
-
-Individual peoples also possess historical periods associated with their respective cultural and political development.
+The **Historical Eras** are the fifteen periods established by the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). They supersede the earlier three-category timeline and any conflicting periodisation in older racial histories.
 
 ## Overview of historical periodisation
 
-| Era or event | Chronological reference |
-| --- | --- |
-| The Amalgamation | c. 7000 B.A. |
-| Pre-recorded History | c. 7000–1 B.A. |
-| Age of Clans | Pre-recorded Elven history; boundaries unassigned |
-| Age of Catastrophe | 650–2 B.A. (working chronology) |
-| Great Peace | 1 B.A. (working chronology) |
-| Recorded History | 1 A.Di. onwards |
-| Age of Gunpowder | c. 1127 A.Di. onwards |
-| Contemporary storyline | 1762 A.Di. |
+| Era | Period | Entries |
+| --- | --- | ---: |
+| I. The Age of Amalgamation | Before 7000–5000 B.A. | 11 |
+| II. The Age of Emerging Civilisations | 4999–3000 B.A. | 12 |
+| III. The Age of Kingdoms and Confederations | 2999–1500 B.A. | 15 |
+| IV. The Age of Fragmentation | 1499–651 B.A. | 9 |
+| V. The Age of Catastrophe | 650 B.A.–1 B.A. | 14 |
+| VI. The Age of Restoration | 1–310 A.Di. | 14 |
+| VII. The Age of Imperial Formation | 311–566 A.Di. | 16 |
+| VIII. The Age of Expanding Empires | 567–761 A.Di. | 16 |
+| IX. The Age of Constitutional Transformation | 762–1126 A.Di. | 23 |
+| X. The Age of Gunpowder | 1127–1282 A.Di. | 10 |
+| XI. The Age of Industrialisation | 1283–1470 A.Di. | 10 |
+| XII. The Age of Industrial Rivalries | 1471–1611 A.Di. | 16 |
+| XIII. The Age of Industrial Warfare | 1612–1620 A.Di. | 8 |
+| XIV. The Age of Reconstruction | 1621–1700 A.Di. | 9 |
+| XV. The Modern Age | 1701–1762 A.Di. | 17 |
+| Total | | 200 |
 
-The dates follow the existing working historical chronology. These periods are not necessarily mutually exclusive: the Age of Clans belongs to Elven pre-recorded history, while the Age of Gunpowder forms part of the recorded era.
+## I. The Age of Amalgamation
 
-## The Amalgamation
+**Before 7000–5000 B.A.**
 
-**Approximate date: 7000 B.A.**
+Separate realities converge during the Amalgamation. Surviving peoples disperse, reconstruct their settlements and recover inherited knowledge. Post-Amalgamation identities, reef cities and early political institutions emerge.
 
-[The Amalgamation](/Galatonia/articles/the-amalgamation/) was the primordial cosmological event through which fragments of countless previously independent realities converged into a single existence.
+[View this era in the interactive timeline](/Galatonia/history/#era-01).
 
-Its occurrence followed the inexplicable Closing of the Book of All Things.
+## II. The Age of Emerging Civilisations
 
-The convergence resulted in widespread destruction, displacement and the fragmentation of previously established civilisations.
+**4999–3000 B.A.**
 
-Surviving populations inherited varying degrees of cultural, technological, magical and historical knowledge from their former realities.
+Paradisian refugees enter the Cradle, and labour dependence develops into indentured servitude. Dwarven inter-city cooperation expands before the Great Dwarven Emergence. Sofogos principalities, Misantha settlements and Oceanic Dominions develop.
 
-The Amalgamation constitutes a defining historical event rather than a prolonged historical era with independently established beginning and ending dates.
+[View this era in the interactive timeline](/Galatonia/history/#era-02).
 
-## Pre-recorded History
+## III. The Age of Kingdoms and Confederations
 
-**Approximate period: 7000–1 B.A.**
+**2999–1500 B.A.**
 
-[Pre-recorded History](/Galatonia/articles/pre-recorded-history/) encompasses approximately seven thousand years of civilisational recovery and development following the Amalgamation.
+The Sofogos League, Daelilai federation and Cradle Diplomatic Forum emerge. Dwarven surface city-states and regional trade networks expand. Lorelei campaigns and rival maritime institutions reshape political relationships.
 
-During this period, the principal peoples established distinctive societies adapted to their geographical circumstances and surviving cultural traditions.
+[View this era in the interactive timeline](/Galatonia/history/#era-03).
 
-### Development of the five peoples
+## IV. The Age of Fragmentation
 
-- **Elves:** Development of clan societies, preservation of the World Tree's surviving branches and emergence of distinct political communities.
-- **Humans:** The Great Human Diaspora and the development of the Lumos, Paradisian and Sofogos ethnocultural groups.
-- **Gnomes:** Settlement of the mountainous Cradle and development of magi-technological and professional institutions.
-- **Dwarves:** Subterranean recovery, establishment of independent city-states and eventual contact with surface peoples.
-- **Mermaids:** Development of Oceanic and River Mermaid societies founded upon territorial packs and matriarchal leadership.
+**1499–651 B.A.**
 
-The designation of this period as pre-recorded history does not imply that its inhabitants lacked written records, oral traditions or established systems of knowledge.
+Daelilai fragments into successor states. Cradle diplomacy gains recognition, Misantha commerce expands, and rival maritime formations alternate between cooperation and conflict. Supernatural instability precedes the Age of Catastrophe.
 
-It instead reflects the absence of the later common chronological reference.
+[View this era in the interactive timeline](/Galatonia/history/#era-04).
 
-## Age of Clans
+## V. The Age of Catastrophe
 
-**Period: Pre-recorded Elven history**
+**650 B.A.–1 B.A.**
 
-The Age of Clans constituted the longest period of pre-recorded Elven history.
+Demonic threats drive regional coalitions toward collective defence. Aurora forms her alliance, while Oceanic powers fight independently. The Great Wall is constructed, the principal Demonic forces are defeated, and the Great Peace concludes the era.
 
-Following the Amalgamation, surviving Elven populations established numerous independent communities.
+[View this era in the interactive timeline](/Galatonia/history/#era-05).
 
-These communities gradually developed distinct cultural, political and economic traditions.
+## VI. The Age of Restoration
 
-Among the societies associated with this period were:
+**1–310 A.Di.**
 
-- The Daelilai, governed by a High Elven council and distinguished by its trading relationships.
-- The Lorelei Conclaves, characterised by matriarchal organisation and raiding practices.
-- The ancestral Misan river-fishing communities.
+Aurora's disappearance establishes the A.Di. epoch. Coastal wars, Human refugee movements, Dwarven manufacturing and Gnomish ideological unions shape reconstruction. Oceanic political consolidation and the Aux Letter Sender develop.
 
-The Age of Clans represents an Elven historical classification rather than a universal description of all five peoples during the same period.
+[View this era in the interactive timeline](/Galatonia/history/#era-06).
 
-Its precise chronological boundaries remain unassigned.
+## VII. The Age of Imperial Formation
 
-## Age of Catastrophe
+**311–566 A.Di.**
 
-**Working chronology: 650–2 B.A.**
+The Arkos Empire and Mesomaic Matriarchy form. Gnomish parties establish the Cradle Parliament and specialist Blocs. Dwarven mechanical workshops, Misantha trading cities and Lorelei frontier campaigns develop.
 
-[The Age of Catastrophe](/Galatonia/articles/age-of-catastrophe/) was characterised by the emergence of the Demons and the threat they posed to the peoples of the Known World.
+[View this era in the interactive timeline](/Galatonia/history/#era-07).
 
-The Elven hero Aurora subsequently united Elves, Humans, Gnomes, Dwarves and participating River Mermaid communities against the Demons.
+## VIII. The Age of Expanding Empires
 
-Oceanic Mermaid communities conducted their own resistance within maritime environments.
+**567–761 A.Di.**
 
-The allied resistance included the construction of the Wall, supported by Gnomish engineering and Dwarven material contributions.
+The Loretician Empire forms. The War of the Seas displaces Sofogos populations, and Algion's campaigns lead to Algonia. A Second Demonic Incursion precedes the establishment of the Misan Republic.
 
-### Principal milestones
+[View this era in the interactive timeline](/Galatonia/history/#era-08).
 
-| Date | Development |
-| --- | --- |
-| 650 B.A. | Beginning of the Age of Catastrophe |
-| 30 B.A. | Formation of Aurora's Alliance |
-| 2 B.A. | Defeat of the demonic threat |
+## IX. The Age of Constitutional Transformation
 
-The precise dates of individual campaigns and construction projects remain unassigned.
+**762–1126 A.Di.**
 
-## Great Peace
+Misan consolidates its representative institutions. The Third Arkos Civil War and Great Settlement lead to the Archon Sphere. Dwarven powered railways, commercial expansion and Algonian specialised forces develop alongside continental rivalry.
 
-**Working chronology: 1 B.A.**
+[View this era in the interactive timeline](/Galatonia/history/#era-09).
 
-Following the defeat of the Demons, the participating peoples established unprecedented peace accords.
+## X. The Age of Gunpowder
 
-These negotiations provided a foundation for subsequent diplomatic relationships and formally recognised the Thalassian Concord.
+**1127–1282 A.Di.**
 
-However, the Great Peace did not eliminate existing racial hierarchies, economic inequalities or competing political interests.
+Gnomish inventors develop gunpowder. Firearms and artillery spread internationally, transforming mining, military industry and fortifications. The First Loretician–Archon War ends without a decisive victory.
 
-Human aspirations for greater autonomy continued to encounter resistance.
+[View this era in the interactive timeline](/Galatonia/history/#era-10).
 
-The Great Peace constitutes a transitional historical milestone preceding Aurora's disappearance rather than an independently established prolonged era.
+## XI. The Age of Industrialisation
 
-## Recorded History
+**1283–1470 A.Di.**
 
-**Period: 1 A.Di. onwards**
+Military manufacturing, railways and Golem technology develop. Dwarven engineers produce practical automobiles, and aquatic societies adopt hybrid transport and machinery. Industrial competition precedes the Bushfire War.
 
-[Aurora's disappearance](/Galatonia/articles/beginning-of-recorded-history/) established the chronological reference for recorded history.
+[View this era in the interactive timeline](/Galatonia/history/#era-11).
 
-The subsequent centuries witnessed the continued development, transformation and conflict of the principal civilisations.
+## XII. The Age of Industrial Rivalries
 
-Significant developments included:
+**1471–1611 A.Di.**
 
-- Establishment of the Loretician Empire around 567 A.Di.
-- Defeat of the League of Principalities in the War of the Seas in 676 A.Di.
-- Establishment of the Algonian Tri-City Kingdom following the League's dissolution.
-- Foundation of the Misan Republic in 761 A.Di., associated with resistance against the Second Demonic Incursion.
-- Collapse of the Arkos Empire and emergence of the Archon Sphere following the Third Arkos Civil War.
-- Continued development of Gnomish, Dwarven and Mermaid political and technological institutions.
+The Bushfire War ends with the Cradle retaining independence. Industrial armaments, aviation and mechanised transport expand. Loretician–Archon competition culminates in a renewed arms race.
 
-Recorded History remains the overarching chronological designation for the contemporary setting.
+[View this era in the interactive timeline](/Galatonia/history/#era-12).
 
-## Age of Gunpowder
+## XIII. The Age of Industrial Warfare
 
-**Beginning: c. 1127 A.Di.**
+**1612–1620 A.Di.**
 
-[The Age of Gunpowder](/Galatonia/articles/age-of-gunpowder/) began with the Gnomish invention of gunpowder.
+The Second Loretician–Archon War introduces extensive trench warfare, aerial operations, tanks and combined-arms operations. Exhaustion leads to the armistice of 1620 A.Di.
 
-Its subsequent adoption transformed the military and technological development of the Known World.
+[View this era in the interactive timeline](/Galatonia/history/#era-13).
 
-Firearms and artillery became important components of warfare, while the principal civilisations developed different approaches to combining conventional technology with magical disciplines.
+## XIV. The Age of Reconstruction
 
-Industrial development also encompassed transportation, aviation, radio communications and magical computing.
+**1621–1700 A.Di.**
 
-The emergence of gunpowder did not eliminate magic or replace the A.Di. dating system.
+Former belligerents reconstruct their industries. Civilian mechanisation, aviation, trade and hybrid maritime systems expand. Military planners reassess the lessons of industrial warfare.
 
-The Age of Gunpowder therefore constitutes a technological era within recorded history.
+[View this era in the interactive timeline](/Galatonia/history/#era-14).
 
-## Contemporary era
+## XV. The Modern Age
 
-**Reference year: 1762 A.Di.**
+**1701–1762 A.Di.**
 
-The contemporary storyline takes place approximately 635 years after the beginning of the Age of Gunpowder.
+Modern industry and mechanised military competition intensify. The major powers preserve their distinct political institutions amid strategic rivalry. The storyline begins in 1762 A.Di., with technology broadly comparable to Earth's late 1920s through mid-1930s.
 
-Its technological environment broadly combines industrial capabilities comparable to the period between the First and Second World Wars with the distinctive magical disciplines and biological technologies of the Known World.
+[View this era in the interactive timeline](/Galatonia/history/#era-15).
 
-The year 1762 A.Di. constitutes the contemporary historical reference rather than the beginning of a separately named historical era.
+## Chronological conventions
 
-## Encyclopaedia periodisation
+B.A. means Before Aurora's Disappearance; A.Di. means Anno Discessionis. The transition is directly from 1 B.A. to 1 A.Di. The five B.A. eras and ten A.Di. eras are distinct canonical periods, not merely display categories. Some source events begin outside or span the boundaries of their assigned era; their original assignments and date ranges remain unchanged. The Age of Gunpowder is specifically 1127–1282 A.Di., not the entire later technological history. The contemporary era is the Modern Age.
 
-The interactive historical timeline employs three principal display categories:
+## Source
 
-- Pre-recorded History.
-- Recorded History before the Age of Gunpowder.
-- Age of Gunpowder.
-
-These categories organise historical events for convenient navigation.
-
-They do not imply that recorded history ended with the invention of gunpowder or that every civilisation experienced identical historical transitions.
-
-## References and editorial notes
-
-The Amalgamation, Pre-recorded History, Age of Catastrophe, Beginning of Recorded History and Age of Gunpowder articles were directly fetched and reviewed on the Batch 05 branch. The existing timeline data, inspected at the beginning of this batch, uses three display categories and twelve historical events. The broad technological comparison and political developments follow available project context and earlier articles. Complete original historical transcripts were not independently recovered in this turn. Dates and descriptions retain their working status; the approximate 1127 A.Di. date follows the existing timeline and the gunpowder article's infobox and chronology table despite the more definite phrasing in its introduction. The 635-year difference is approximate. Treating the Amalgamation and Great Peace as milestones, the Age of Clans as a specifically Elven period, and the Age of Gunpowder as nested within recorded history is editorial periodisation, not a newly established canonical classification. No new era names, dates or timeline events are introduced. The active calendar and timeline remain unchanged.
+The dates and era names above are taken from the [Definitive Historical Timeline of the Amalgamated World](/Galatonia/articles/master-historical-chronology/). The explanatory paragraphs are editorial summaries of the events in each era; the complete descriptions appear in the master chronology and [interactive timeline](/Galatonia/history/#timeline).

@@ -87,6 +87,29 @@ By 1762 A.Di., Human populations remain dispersed across several civilisations. 
 
 The diaspora remains a defining historical experience rather than a single migration with a known end date. Human communities retain diverse cultural identities and political circumstances.
 
-## References and editorial notes
+## Canonical historical reference
 
-Draft based on recovered user statements from the Interactive Story Humans and Elves discussions of 18 November 2026, supplemented by established Dwarven and Mermaid lore and previously migrated foundational articles. The original complete transcripts have not been inspected. The title and thematic organisation follow the migration roster; no specific starting or ending year beyond the relationship to the Amalgamation, population estimates, migration routes or additional ethnocultural groups are introduced.
+| Date | Event |
+| --- | --- |
+| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
+| 6950–6700 B.A. | [The Great Dispersal](/Galatonia/history/#event-003) |
+| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
+| 5000–4600 B.A. | [The Arrival of Paradisian Refugees in the Cradle](/Galatonia/history/#event-012) |
+| 4600–4200 B.A. | [The Growth of Human Labour Settlements](/Galatonia/history/#event-014) |
+| 4200–3800 B.A. | [The Institutionalisation of Human Indentured Servitude](/Galatonia/history/#event-016) |
+| 650–550 B.A. | [The First Great Displacements](/Galatonia/history/#event-048) |
+| 47 A.Di. | [The First Great Human Refuge](/Galatonia/history/#event-065) |
+| 83–130 A.Di. | [The Growth of Mixed Communities](/Galatonia/history/#event-067) |
+| 175–220 A.Di. | [The Emergence of Mesomaic Human Identity](/Galatonia/history/#event-070) |
+| 676 A.Di. | [The War of the Seas](/Galatonia/history/#event-097) |
+| 677–690 A.Di. | [The Great Coastal Displacement](/Galatonia/history/#event-098) |
+| 691–705 A.Di. | [The Inland Encroachment Wars](/Galatonia/history/#event-101) |
+| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
+| 790–842 A.Di. | [The Growth of Resistance in Arkos](/Galatonia/history/#event-110) |
+| 843–851 A.Di. | [The Third Arkos Civil War](/Galatonia/history/#event-114) |
+| 851 A.Di. | [The Great Settlement](/Galatonia/history/#event-115) |
+| 1725 A.Di. | [The Growth of Mesomaic Human Communities](/Galatonia/history/#event-187) |
+
+## References and editorial scope
+
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.

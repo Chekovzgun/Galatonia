@@ -33,7 +33,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The **Amalgamation** was the primordial cosmological event through which fragments of countless previously independent realities converged into a single existence. It predates recorded history by approximately seven millennia.
+The **Amalgamation** was the primordial cosmological event through which fragments of countless previously independent realities converged into a single existence. It occurred c. 7000 B.A., approximately seven millennia before recorded history.
 
 ## Origins
 
@@ -61,7 +61,7 @@ Gnomes survived comparatively intact, many originating from magi-technological r
 
 ### Dwarves
 
-Dwarven populations survived in subterranean environments. Their isolation contributed to the development of communal societies and specialised smithing traditions.
+Dwarven populations survived in subterranean environments. Their isolation began the Great Dwarven Diaspora. The three ancestral smithing traditions were preserved and exchanged as isolated communities reunited.
 
 ### Mermaids
 
@@ -79,6 +79,15 @@ Approximately seven millennia of pre-recorded history followed the Amalgamation.
 
 The objective cosmological origin must be distinguished from the inhabitants' creation myths and religious interpretations. Gnomish accounts of former realities became increasingly subject to scepticism over successive generations.
 
-## References
+## Canonical historical reference
 
-Editorial reconstruction from recovered Interactive Story discussions dated 18–19 November 2026 (creation, Elves, Humans and Gnomes), 29 November 2026 (geography), and project summaries of Dwarven and Mermaid history. Full original codex text and editorial verification remain pending.
+| Date | Event |
+| --- | --- |
+| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
+| 6950–6700 B.A. | [The Great Dispersal](/Galatonia/history/#event-003) |
+| 6500–6000 B.A. | [The Reconstruction of Civilisation](/Galatonia/history/#event-005) |
+| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
+
+## References and editorial scope
+
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.

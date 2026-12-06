@@ -49,7 +49,7 @@ Alternative cartographical styles may alter the presentation of terrain, politic
 
 ## Political colour legend
 
-Recovered user instructions confirm the blue, yellow, orange, grey, red and purple categories below. The gold crosses, black Wall and original white demonic annotation are retained from the earlier atlas draft pending inspection of the image.
+The existing annotated-map draft uses the blue, yellow, orange, grey, red and purple categories below; the original image has not been inspected in this audit. The gold crosses, black Wall and original white demonic annotation are retained from the earlier atlas draft pending inspection of the image.
 
 | Colour or symbol | Representation |
 | --- | --- |
@@ -185,6 +185,15 @@ Potential map layers include:
 
 All interactive features must preserve the original geographical reference.
 
-## References and editorial notes
+## Canonical historical reference
 
-Recovered user-context summaries from 29–30 November 2026 confirm the six political colours, small Algonian territory, dispersed Thalassian waterways, narrow Wall bottleneck, southern Mesomaic coastal holdings and greyed-out demonic wastes. Gold crosses, black Wall, original white demonic annotation and other precise map conventions remain working details from the previous atlas draft, not independently confirmed in this audit. The actual image is unavailable. No map was generated or substituted. Atlas layers and digital features are proposals only; scale, coordinates, geometry and the Cradle's colour remain unassigned.
+| Date | Event |
+| --- | --- |
+| 25–5 B.A. | [The Construction of the Great Wall](/Galatonia/history/#event-058) |
+| 491–540 A.Di. | [The Lorelei Frontier Campaigns](/Galatonia/history/#event-089) |
+| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
+| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.

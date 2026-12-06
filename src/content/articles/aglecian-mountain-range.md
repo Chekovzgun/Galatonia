@@ -7,7 +7,7 @@ infobox:
   "Geographical type": "Mountain range"
   "Historical association": "Lorelei Conclaves and Loretician Empire"
   "Associated expansion region": "Direwolf Forests"
-  "Imperial establishment": "c. 567 A.Di."
+  "Imperial establishment": "567 A.Di."
   "Extent and elevations": "Unassigned"
   "Reference year": "1762 A.Di."
 related:
@@ -23,7 +23,7 @@ related:
 ---
 The **Aglecian Mountain Range** is a geographical region of the Known World historically associated with the expansionist campaigns of the Lorelei Conclaves preceding the establishment of the Loretician Empire.
 
-Together with the [Direwolf Forests](/Galatonia/articles/direwolf-forests/), the mountain range represents an important geographical reference in the historical transition of the Conclaves into an imperial civilisation around 567 A.Di.
+Together with the [Direwolf Forests](/Galatonia/articles/direwolf-forests/), the mountain range represents an important geographical reference in the historical transition of the Conclaves into an imperial civilisation in 567 A.Di.
 
 ## Physical geography
 
@@ -53,11 +53,11 @@ During the recorded era, the Lorelei Conclaves undertook campaigns of territoria
 
 These campaigns contributed to the territorial development of the Conclaves before their transformation into the Loretician Empire.
 
-The precise sequence, duration and circumstances of these campaigns remain unspecified.
+The Lorelei Frontier Campaigns occurred in 491–540 A.Di.; the sequence and circumstances of individual engagements remain unspecified.
 
 ### Establishment of the Loretician Empire
 
-Around 567 A.Di., the Lorelei Conclaves developed into the [Loretician Empire](/Galatonia/articles/loretician-empire/) following their expansionist campaigns.
+In 567 A.Di., the Lorelei Conclaves developed into the [Loretician Empire](/Galatonia/articles/loretician-empire/) following their expansionist campaigns.
 
 This transition marked the emergence of an imperial political entity from the earlier matriarchal communities.
 
@@ -79,17 +79,6 @@ Although mountainous environments may contain valuable natural resources, no spe
 
 Its mountainous character alone does not establish the presence of Dwarven city-states or Gnomish communities.
 
-## Historical chronology
-
-| Period | Development |
-| --- | --- |
-| Pre-recorded era | Development of Elven clan societies |
-| Recorded era, before c. 567 A.Di. | Lorelei expansionist campaigns into the Aglecian Mountain Range and Direwolf Forests |
-| c. 567 A.Di. | Establishment of the Loretician Empire |
-| 1762 A.Di. | Contemporary geographical reference year |
-
-The dates of individual expansionist campaigns remain unassigned.
-
 ## Cartographical representation
 
 The geographical position and extent of the Aglecian Mountain Range must conform to the authoritative regional atlas.
@@ -104,6 +93,14 @@ The Aglecian Mountain Range represents one of the named geographical regions ass
 
 Its historical relationship with the Direwolf Forests provides context for understanding the development of the Lorelei Conclaves into a major political entity of the Known World.
 
-## References and editorial notes
+## Canonical historical reference
 
-The Direwolf Forests, Lorelei Conclaves and Loretician Empire drafts supply the historical associations. The full name Aglecian Mountain Range is standardised editorially; the original naming statement was not independently recovered in this audit. The campaign placement and northern association remain working lore. No geography, ecology, settlements or new dates are assigned.
+| Date | Event |
+| --- | --- |
+| 1850–1500 B.A. | [The Expansion of the Lorelei Conclaves](/Galatonia/history/#event-035) |
+| 491–540 A.Di. | [The Lorelei Frontier Campaigns](/Galatonia/history/#event-089) |
+| 567 A.Di. | [The Foundation of the Loretician Empire](/Galatonia/history/#event-092) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.

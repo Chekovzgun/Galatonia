@@ -39,7 +39,7 @@ Three civil wars centred upon racial politics eventually brought about its colla
 
 The destruction of the [Daelilai](/Galatonia/articles/daelilai/) fragmented its constituent communities into independent political societies. The subsequent development of these societies contributed to the emergence of the Arkos Empire.
 
-The Empire developed around High Elven castles, establishing a political order distinct from the earlier loose association of Elven clans. The exact founding date and stages of imperial consolidation remain unverified.
+The Empire developed around High Elven castles, establishing a political order distinct from the earlier loose association of Elven clans. The Empire formed in 311–375 A.Di. through the consolidation of several Daelilai successor territories.
 
 ## Political organisation
 
@@ -68,15 +68,15 @@ The Empire experienced three civil wars concerning racial politics.
 
 ### First Arkos Civil War
 
-The first conflict arose from tensions within the imperial racial order. In the working historical chronology, disputes over racial privileges, taxation and obligations culminated in rebellion, which was suppressed without fundamental reform of the hierarchy.
+The First Arkos Civil War (376–430 A.Di.) arose from disputes over taxation, racial privilege and political authority. The imperial hierarchy survived, but the grievances remained unresolved.
 
 ### Second Arkos Civil War
 
-The second conflict represented a renewed struggle over racial hierarchy. The working chronology describes limited concessions following the conflict, without the elimination of the underlying divisions.
+The Second Arkos Civil War (686–720 A.Di.) renewed disputes over taxation, political authority and racial privilege. The imperial order survived while Human opposition and broader dissatisfaction increased.
 
 ### Third Arkos Civil War
 
-The third conflict involved a widespread Human revolt and ultimately brought about the collapse of the Empire.
+The Third Arkos Civil War (843–851 A.Di.) involved a widespread Human revolt supported by Gnomish, Dwarven and Elven reformist interests. It destroyed the imperial political order.
 
 Algonian support for resistance movements within Arkos formed part of the wider history of Human self-determination. Algonian advisers also assisted Human enclaves in advocating for an improved political position within the emerging Archon Sphere.
 
@@ -92,11 +92,9 @@ The collapse of Arkos following the Third Civil War culminated in the establishm
 
 The successor polity adopted a multiracial political identity and a council of matriarchs presided over by a female High Elven Archon.
 
-Although High Elves retained an important governing role, the new political arrangement represented a departure from the earlier imperial racial order. The precise constitutional reforms are reserved for the dedicated Archon Sphere article.
+Although High Elves retained an important governing role, the new political arrangement represented a departure from the earlier imperial racial order. The Great Settlement of 851 A.Di. abolished formal racial caste privileges and recognised broader political participation, reserving the highest office for a female High Elf. The Archon Sphere was founded in 852 A.Di.
 
-## Working chronology
 
-The following dates and detailed outcomes derive from the previously proposed chronology and remain provisional. A recovered user statement establishes the Sphere's formation after the Third Civil War, but does not confirm these precise dates.
 
 | Date | Event |
 | --- | --- |
@@ -106,6 +104,22 @@ The following dates and detailed outcomes derive from the previously proposed ch
 | 851 A.Di. | Great Settlement |
 | 852 A.Di. | Establishment of the Archon Sphere |
 
-## References and editorial notes
+## Canonical historical reference
 
-The recovered user context supports the Archon Sphere forming after the Third Arkos Civil War. The detailed hierarchy, wars, Great Settlement and dates remain working material from the existing project drafts unless independently verified. No dates are promoted to canon in this audit.
+| Date | Event |
+| --- | --- |
+| 1500–1250 B.A. | [The Decline of Daelilai](/Galatonia/history/#event-039) |
+| 1250–950 B.A. | [The Consolidation of the Daelilai Successor States](/Galatonia/history/#event-042) |
+| 311–375 A.Di. | [The Formation of the Arkos Empire](/Galatonia/history/#event-076) |
+| 347 A.Di. | [The Expansion of Dwarven Communities Abroad](/Galatonia/history/#event-080) |
+| 376–430 A.Di. | [The First Arkos Civil War](/Galatonia/history/#event-082) |
+| 686–720 A.Di. | [The Second Arkos Civil War](/Galatonia/history/#event-100) |
+| 790–842 A.Di. | [The Growth of Resistance in Arkos](/Galatonia/history/#event-110) |
+| 831–842 A.Di. | [The Breakdown of Arkos](/Galatonia/history/#event-113) |
+| 843–851 A.Di. | [The Third Arkos Civil War](/Galatonia/history/#event-114) |
+| 851 A.Di. | [The Great Settlement](/Galatonia/history/#event-115) |
+| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
+
+## References and editorial scope
+
+Historical dates and periodisation follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier nonchronological lore and original provenance are retained in repository history. This audit reconciles the supplied historical source without independently authenticating every other cultural, institutional or technical detail. No additional dates or political claims are invented.
