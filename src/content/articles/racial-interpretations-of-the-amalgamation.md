@@ -4,9 +4,10 @@ summary: "The surviving historical traditions and divergent cosmological beliefs
 section: history
 status: placeholder
 related:
-  - the-amalgamation
-  - book-of-all-things
   - galatonia
+  - book-of-all-things
+  - the-amalgamation
+  - pre-recorded-history
 ---
 The five principal peoples of the Known World possess different understandings of the Amalgamation. Destruction of records, displacement and the passage of generations fragmented their collective memories. Their accounts encompass oral traditions, written records, religious interpretations and historical scepticism.
 
