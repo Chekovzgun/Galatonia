@@ -13,6 +13,7 @@ related:
   - races-and-peoples
   - the-amalgamation
   - elven-historical-chronology
+  - religion-and-pantheons
 ---
 The **World Tree** is a surviving entity from the ancestral reality of the Long-Lived Elves. Its connection to that population sustains the extended lifespan characteristic of contemporary High Elves.
 

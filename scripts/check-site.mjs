@@ -14,7 +14,8 @@ const peoples = ['races-and-peoples', 'elves', 'high-elves', 'world-tree', 'huma
 const nations = ["nations-and-civilisations","daelilai","lorelei-conclaves","loretician-empire","arkos-empire","archon-sphere","misan-republic","cradle-parliament","league-of-principalities","algonian-tri-city-kingdom","dwarven-city-states","council-of-city-elders","mesomaic-matriarchy","thalassian-concord"];
 const geography = ["geography-of-the-known-world","atlas-of-the-known-world","the-cradle","misantha-river","the-wall","direwolf-forests","aglecian-mountain-range","archon-territories","rukia","sodono","revitide","mesomaic-coastal-territories"];
 const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week","dating-conventions","historical-eras","elven-historical-chronology","human-historical-chronology","gnomish-historical-chronology","dwarven-historical-chronology","mermaid-historical-chronology","master-historical-chronology"];
-routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology].map(id => 'articles/' + id + '/'));
+const religion = ['religion-and-pantheons'];
+routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
@@ -48,9 +49,9 @@ await access(new URL('pagefind/pagefind-entry.json', root));
 console.log('Verified ' + routes.length + ' static routes, project-site links, article layout and search assets.');
 
 
-// Validate the reciprocal relationship graph for all five migrated batches.
-const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology];
-assert.equal(articleIds.length, 64);
+// Validate the reciprocal relationship graph for all migrated batches.
+const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion];
+assert.equal(articleIds.length, 65);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -170,3 +171,16 @@ assert.match(await sourceArticle('thalassian-concord'), /Confluence Assembly/);
 assert.match(await sourceArticle('dwarven-city-states'), /3000 B\.A\./);
 assert.match(await sourceArticle('cradle-parliament'), /1476 A\.Di\./);
 console.log('Verified ' + auditedReferences + ' canonical event rows across 53 retrospective lore articles.');
+
+// Religion migration: preserve draft status and canonical historical citations.
+for (const id of religion) {
+  const article = await sourceArticle(id);
+  assert.match(article, /^section: religion$/m);
+  assert.match(article, /^status: placeholder$/m);
+  for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
+    const event = canonical.events.find(e => e.id === eventId);
+    assert.ok(event, id + ': unknown event ' + eventId);
+    assert.equal(date, event.date.label);
+    assert.equal(title, event.title);
+  }
+}

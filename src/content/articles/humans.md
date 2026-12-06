@@ -36,6 +36,7 @@ related:
   - human-historical-chronology
   - gnomish-historical-chronology
   - mermaid-historical-chronology
+  - religion-and-pantheons
 ---
 **Humans** are one of the five principal peoples of the Known World. Their history is distinguished by widespread displacement following the Amalgamation, the development of separate ethnocultural communities and their varied relationships with other peoples.
 

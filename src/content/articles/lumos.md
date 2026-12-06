@@ -21,6 +21,7 @@ related:
   - the-wall
   - human-historical-chronology
   - gnomish-historical-chronology
+  - religion-and-pantheons
 ---
 The **Lumos** are one of the three principal Human ethnocultural groups. Their identity developed in the northern regions following the Amalgamation and is associated with technological ingenuity, worship of Gorgos and integration into Loretician civilisation.
 
