@@ -9,9 +9,10 @@ infobox:
   "Role": "Leader of the alliance against the Demons"
   "Disappearance": "1 A.Di."
 related:
-  - age-of-catastrophe
-  - pre-recorded-history
   - galatonia
+  - pre-recorded-history
+  - age-of-catastrophe
+  - beginning-of-recorded-history
 ---
 **Aurora** was an Elven hero who rallied the divided peoples of the Known World against the Demons during the Age of Catastrophe. The alliance drove away the Demons, and unprecedented peace accords followed. Aurora's subsequent disappearance marks the beginning of recorded history in 1 A.Di.
 
@@ -23,7 +24,7 @@ Aurora's precise origins, Elven ancestry, personal affiliations and magical capa
 
 Aurora united Elves, Humans, Gnomes and Dwarves against the Demons. Human legions included Lumos, Paradisians and Sofogos. River Mermaids near the Misantha and other participating tributaries contributed river control, logistics and aquatic forces. Oceanic Mermaids fought independently.
 
-Gnomish participants formed professional unions and an internal forum through which they communicated feedback, criticism and proposals to Aurora. Dwarves built the Wall and supplied metals, with Gnomish golems, engineers and planners contributing.
+Gnomish participants formed professional unions and an internal forum through which they communicated feedback, criticism and proposals to Aurora. Dwarven metal supplies and Gnomish engineering, planning and golems contributed to the construction of the Wall.
 
 ## Victory and the Great Peace
 
@@ -38,12 +39,11 @@ Aurora disappeared following the war and peace settlement. The circumstances of 
 | Date | Event |
 | --- | --- |
 | 30 B.A. | Formation of Aurora's Alliance |
-| 25–10 B.A. | Allied campaigns |
 | 2 B.A. | Defeat of the demonic threat |
 | 1 B.A. | Great Peace |
 | 1 A.Di. | Aurora's disappearance |
 
-Pre-recorded dates follow the working master chronology of 20 November 2026 and remain subject to canonical verification.
+The principal pre-recorded milestones follow the master chronology accepted in the November 20 discussion, as indicated by recovered conversation context. More granular campaign dates are withheld pending direct source verification.
 
 ## Legacy
 
