@@ -28,6 +28,7 @@ related:
   - historical-eras
   - elven-historical-chronology
   - world-tree-worship
+  - magic-and-mana
 ---
 The **Elves** are one of the five principal peoples of the Known World. They descend from two physically indistinguishable populations brought together by the Amalgamation: Century Elves and Long-Lived Elves. The latter subsequently became known as High Elves.
 

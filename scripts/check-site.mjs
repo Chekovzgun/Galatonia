@@ -15,7 +15,8 @@ const nations = ["nations-and-civilisations","daelilai","lorelei-conclaves","lor
 const geography = ["geography-of-the-known-world","atlas-of-the-known-world","the-cradle","misantha-river","the-wall","direwolf-forests","aglecian-mountain-range","archon-territories","rukia","sodono","revitide","mesomaic-coastal-territories"];
 const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week","dating-conventions","historical-eras","elven-historical-chronology","human-historical-chronology","gnomish-historical-chronology","dwarven-historical-chronology","mermaid-historical-chronology","master-historical-chronology"];
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
-routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion].map(id => 'articles/' + id + '/'));
+const magic = ['magic-and-mana'];
+routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
@@ -50,8 +51,8 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 
 // Validate the reciprocal relationship graph for all migrated batches.
-const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion];
-assert.equal(articleIds.length, 71);
+const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic];
+assert.equal(articleIds.length, 72);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -195,3 +196,24 @@ assert.equal(religionReferences, 51);
 const religiousOverview = await sourceArticle('religion-and-pantheons');
 for (const id of religion.slice(1)) assert.ok(religiousOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing overview link: ' + id);
 console.log('Verified ' + religionReferences + ' canonical event rows across ' + religion.length + ' religion articles, draft status and overview links.');
+
+// Magic migration: source fidelity and draft status.
+const magicReferenceCounts = [5];
+let magicReferences = 0;
+for (const [index, id] of magic.entries()) {
+  const article = await sourceArticle(id);
+  assert.match(article, /^section: magic-technology$/m);
+  assert.match(article, /^status: placeholder$/m);
+  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
+  let count = 0;
+  for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
+    const event = canonical.events.find(e => e.id === eventId);
+    assert.ok(event, id + ': unknown event ' + eventId);
+    assert.equal(date, event.date.label);
+    assert.equal(title, event.title);
+    count++;
+  }
+  assert.equal(count, magicReferenceCounts[index], id + ': historical reference count');
+  magicReferences += count;
+}
+console.log('Verified ' + magicReferences + ' canonical event rows across ' + magic.length + ' magic articles and draft status.');
