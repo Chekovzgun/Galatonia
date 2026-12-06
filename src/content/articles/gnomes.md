@@ -33,6 +33,7 @@ related:
   - gnomish-historical-chronology
   - magic-and-mana
   - mana
+  - inked-magic
 ---
 The **Gnomes** are one of the five principal peoples of the Known World. They are distinguished by comparatively short lifespans, professional achievement, competitive economic culture and magi-technological expertise. Their principal homeland is the mountainous Cradle.
 

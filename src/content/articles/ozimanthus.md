@@ -17,6 +17,7 @@ related:
   - lekoa
   - dwarven-city-states
   - dwarven-historical-chronology
+  - inked-magic
 ---
 The **Ozimanthus** are one of the three ancestral Dwarven peoples. Their principal manufacturing tradition, Runic Smithing, involves inscribing runes upon objects to impart additional attributes. Alongside Forusin Mana Imbuement and Lekoa Composite Smithing, it constitutes a foundation of Dwarven manufacturing.
 
