@@ -13,6 +13,22 @@ related:
   - racial-interpretations-of-the-amalgamation
   - pre-recorded-history
   - galatonia-in-1762
+  - elves
+  - high-elves
+  - world-tree
+  - humans
+  - great-human-diaspora
+  - lumos
+  - paradisians
+  - sofogos
+  - gnomes
+  - dwarves
+  - ozimanthus
+  - forusins
+  - lekoa
+  - mermaids
+  - oceanic-mermaids
+  - river-mermaids
 ---
 The Known World is inhabited by five principal peoples: **Elves, Humans, Gnomes, Dwarves and Mermaids**. Their populations descend from survivors of the Amalgamation, which brought formerly separate realities together.
 
