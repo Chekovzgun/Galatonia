@@ -62,6 +62,20 @@ In the contemporary Archon Sphere, a council of matriarchs governs under a presi
 
 These historical institutions do not imply that all High Elves share a political allegiance or occupy positions of authority.
 
-## References and editorial notes
+## Canonical historical reference
 
-Draft synthesis of the available Interactive Story project context concerning Elven origins, longevity, the World Tree, magical traditions and political history (Elves discussion, 18 November 2026). The complete original codex has not been directly inspected for this entry. Specific ritual requirements, biological mechanisms of longevity and the precise consequences of losing contact with a branch remain unresolved. No additional lifespans, historical dates or magical rules are introduced.
+| Date | Event |
+| --- | --- |
+| Before 7000 B.A. | [The Age of Separate Worlds](/Galatonia/history/#event-001) |
+| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
+| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
+| 5400–5000 B.A. | [The Consolidation of Early Political Institutions](/Galatonia/history/#event-011) |
+| 2400–2050 B.A. | [The Formation of Daelilai](/Galatonia/history/#event-028) |
+| 311–375 A.Di. | [The Formation of the Arkos Empire](/Galatonia/history/#event-076) |
+| 626–685 A.Di. | [The Loretician Expansion](/Galatonia/history/#event-096) |
+| 851 A.Di. | [The Great Settlement](/Galatonia/history/#event-115) |
+| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
+
+## References and editorial scope
+
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.

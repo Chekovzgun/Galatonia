@@ -187,7 +187,7 @@ However, the locations of its industrial centres, agricultural regions, railway 
 
 [The Wall](/Galatonia/articles/the-wall/) occupies a narrow mountainous bottleneck associated with the Archon Sphere and the Cradle.
 
-Constructed during the Age of Catastrophe, it separates the inhabited continental region from the demonic territories beyond.
+Constructed in 25–5 B.A. during the Age of Catastrophe, it separates the inhabited continental region from the demonic territories beyond.
 
 Its geographical proximity to Archon territory does not establish exclusive Archon ownership or administrative responsibility.
 
@@ -211,18 +211,6 @@ Its geographical representation must preserve the established central position, 
 
 Subsequent atlas representations must not enlarge Archon territory beyond the boundaries established by the master reference map.
 
-## Historical chronology
-
-| Period | Development |
-| --- | --- |
-| Pre-recorded era | Development and subsequent fragmentation of the Daelilai |
-| Subsequent period | Emergence of the Arkos Empire and its castle-based political organisation |
-| Following the Third Arkos Civil War | Establishment of the Archon Sphere |
-| Recorded era | Two wars between the Archon Sphere and Loretician Empire |
-| 1762 A.Di. | Contemporary Archon Territories |
-
-The precise dates of the Arkos Civil Wars and the territorial changes associated with the establishment of the Archon Sphere remain provisional or unassigned.
-
 ## Contemporary significance
 
 By 1762 A.Di., the Archon Territories constitute a major geographical, political and industrial region of the Known World.
@@ -231,6 +219,19 @@ Their central continental position, varied landscape and multiracial population 
 
 Their contemporary identity also reflects the historical transformation of the castle-based Arkos Empire into the political institutions of the Archon Sphere.
 
-## References and editorial notes
+## Canonical historical reference
 
-The Archon Sphere, Arkos Empire, Geography of the Known World and Atlas of the Known World articles were directly inspected on the Batch 04 branch. The central position, forests, rolling hills, open plains and relative positions of Misan, the Cradle and Algonia are also supported by the available user map instructions. Other regional descriptions and atlas colours carry forward existing editorial drafts. The title Archon Territories is an editorial geographical classification, not an independently established official administrative designation. The original master map and complete historical transcripts were not inspected. No precise borders, territorial areas, demographic figures, capital, administrative divisions, historical annexations or settlement locations are established. The exact extent of historical Arkos is not assumed to match contemporary Archon. The dates of the civil wars and Archon establishment remain provisional; the master timeline is unchanged.
+| Date | Event |
+| --- | --- |
+| 311–375 A.Di. | [The Formation of the Arkos Empire](/Galatonia/history/#event-076) |
+| 376–430 A.Di. | [The First Arkos Civil War](/Galatonia/history/#event-082) |
+| 686–720 A.Di. | [The Second Arkos Civil War](/Galatonia/history/#event-100) |
+| 843–851 A.Di. | [The Third Arkos Civil War](/Galatonia/history/#event-114) |
+| 851 A.Di. | [The Great Settlement](/Galatonia/history/#event-115) |
+| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
+| 853–900 A.Di. | [The First Archonal Reforms](/Galatonia/history/#event-117) |
+| 1756–1761 A.Di. | [The Intensification of Strategic Competition](/Galatonia/history/#event-195) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected. Exact boundaries and other spatial details remain subject to map verification.

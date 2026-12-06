@@ -104,6 +104,18 @@ Political entities in the Known World should not be treated as synonymous with t
 
 This article describes broad established patterns rather than characteristics universally shared by every member of a people. The biology, religions, histories and institutions of each population are explored in dedicated articles as the encyclopaedia expands.
 
-## References and editorial notes
+## Canonical historical reference
 
-Draft synthesis of the available Interactive Story project context, including the Elves, Humans, Gnomes, Dwarves and Mermaid discussions of 18–20 November 2026 and subsequent technology and geography discussions. The full original codex texts have not been directly inspected for this entry. No new lifespans, racial subdivisions or historical events are introduced. Specific biological and cultural details are reserved for the individual articles. The comparative organisation is an editorial choice.
+| Date | Event |
+| --- | --- |
+| Before 7000 B.A. | [The Age of Separate Worlds](/Galatonia/history/#event-001) |
+| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
+| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
+| 350–150 B.A. | [The First Demonic Incursion](/Galatonia/history/#event-050) |
+| 30 B.A. | [The Formation of Aurora's Alliance](/Galatonia/history/#event-055) |
+| 1 B.A. | [The Great Peace](/Galatonia/history/#event-061) |
+| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
+
+## References and editorial scope
+
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.

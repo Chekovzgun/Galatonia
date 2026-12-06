@@ -41,7 +41,7 @@ Aging Matriarchs may announce their departure, allowing successors to compete fo
 
 ## Development of maritime civilisation
 
-Larger Oceanic multi-pack formations emerged approximately three thousand years after the Amalgamation, around 4000 B.A. in the working chronology. Reef cities and larger settlements provided foundations for more extensive political organisation.
+The First Great Oceanic Confederations emerged in 4000–3850 B.A.; substantial reef cities were established in 5800 B.A. Reef cities and larger settlements provided foundations for more extensive political organisation.
 
 The Great Oceanic Dominions and wars associated with the Hundred Matriarchs represent stages of competition and consolidation among Oceanic Mermaid societies. Repeated conflicts and the decline of competing powers contributed to the eventual emergence of the Mesomaic Matriarchy.
 
@@ -75,9 +75,7 @@ The Mesomaic Matriarchy sought coastal territories belonging to the League of Pr
 
 Oceanic and River Mermaid political powers are rivals but recognise separate aquatic domains. Oceanic influence principally concerns maritime environments, while River Mermaid communities are associated with inland waterways. Individual communities need not possess identical allegiances.
 
-## Historical chronology
 
-The following chronology retains previously proposed dates as provisional where they have not been incorporated into the reviewed foundational timeline.
 
 | Date | Development |
 | --- | --- |
@@ -93,6 +91,38 @@ The following chronology retains previously proposed dates as provisional where 
 
 By 1762 A.Di., Oceanic Mermaids constitute the principal population associated with the Mesomaic Matriarchy, which exercises maritime influence and authority over conquered coastal territories. Pack traditions, matriarchal leadership, biological technologies and tidal religious practices remain important characteristics.
 
-## References and editorial notes
+## Canonical historical reference
 
-Draft based on retrieved summaries of user-established statements from the Interactive Story Mermaid discussion of 20 November 2026, including Oceanic/River rivalry and separate domains, independent maritime resistance during the Age of Catastrophe, territorial policy, and the Quintessa, Hexadoras and Quadridoras. The Great Oceanic Dominions, Hundred Matriarchs, Pact of Great Depths, Seven Deepwater Thrones and Vote of Pursuance derive from the retrieved integrated working history. Dates 318 and 342 A.Di. remain provisional, as does the approximate date of multi-pack formation. The full original codex and master chronology have not been inspected directly. The timeline data file has not been changed. No new office responsibilities, biological mechanisms or dates are introduced.
+| Date | Event |
+| --- | --- |
+| 6650 B.A. | [The Wars of the Broken Reefs](/Galatonia/history/#event-004) |
+| 6400–5900 B.A. | [The Restoration of Aquatic Husbandry](/Galatonia/history/#event-006) |
+| 5800 B.A. | [The First Great Reef Cities](/Galatonia/history/#event-009) |
+| 5500–4900 B.A. | [The Age of Wandering Matriarchs](/Galatonia/history/#event-010) |
+| 4000–3850 B.A. | [The First Great Oceanic Confederations](/Galatonia/history/#event-017) |
+| 3700–3450 B.A. | [The Wars of the Hundred Matriarchs](/Galatonia/history/#event-018) |
+| 3400–3250 B.A. | [The Development of Living Arsenals](/Galatonia/history/#event-021) |
+| 2150–1950 B.A. | [The Great Reef Consolidations](/Galatonia/history/#event-031) |
+| 1500 B.A. | [The Rise of the Great Deepwater Houses](/Galatonia/history/#event-038) |
+| 825–750 B.A. | [The Wars of the Southern Currents](/Galatonia/history/#event-045) |
+| 550–400 B.A. | [The Disturbance of the Deep](/Galatonia/history/#event-049) |
+| 145 B.A. | [The Battles of the Black Trenches](/Galatonia/history/#event-052) |
+| 12–5 B.A. | [The Final Oceanic Campaigns](/Galatonia/history/#event-059) |
+| 18 A.Di. | [The First Oceanic Coastal Occupations](/Galatonia/history/#event-063) |
+| 37–62 A.Di. | [The First Coastal Wars](/Galatonia/history/#event-064) |
+| 74 A.Di. | [The Establishment of the Coastal Labour Legions](/Galatonia/history/#event-066) |
+| 238 A.Di. | [The Pact of the Great Depths](/Galatonia/history/#event-073) |
+| 271–305 A.Di. | [The War of the Seven Deepwater Thrones](/Galatonia/history/#event-075) |
+| 318 A.Di. | [The Foundation of the Mesomaic Matriarchy](/Galatonia/history/#event-077) |
+| 342 A.Di. | [The Vote of Pursuance](/Galatonia/history/#event-078) |
+| 676 A.Di. | [The War of the Seas](/Galatonia/history/#event-097) |
+| 1042 A.Di. | [The Great Coral Restoration](/Galatonia/history/#event-129) |
+| 1158–1230 A.Di. | [The Aquatic Response to Gunpowder](/Galatonia/history/#event-134) |
+| 1656 A.Di. | [The Modernisation of the Mesomaic Fleet](/Galatonia/history/#event-179) |
+| 1712 A.Di. | [The Mesomaic Doctrine of Established Waters](/Galatonia/history/#event-185) |
+| 1746 A.Di. | [The Mesomaic Succession Settlement](/Galatonia/history/#event-192) |
+| 1760 A.Di. | [The Deepwater Security Assessment](/Galatonia/history/#event-198) |
+
+## References and editorial scope
+
+Historical dates and periodisation follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier nonchronological lore and original provenance are retained in repository history. This audit reconciles the supplied historical source without independently authenticating every other cultural, institutional or technical detail. No additional dates or political claims are invented.

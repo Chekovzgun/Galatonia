@@ -134,7 +134,7 @@ This distinguishes its technological traditions from the ancestral smithing disc
 
 ### Gunpowder
 
-The Gnomish invention of gunpowder around 1127 A.Di. inaugurated the Age of Gunpowder.
+The Gnomish invention of gunpowder in 1127 A.Di. inaugurated the Age of Gunpowder.
 
 Subsequent Gnomish military development emphasised the integration of firearms and artillery into golem platforms.
 
@@ -172,7 +172,7 @@ These wartime institutions contributed to the subsequent development of organise
 
 ### Construction of the Wall
 
-Gnomish engineers contributed significantly to the construction of the Wall alongside material and metallurgical contributions from the Dwarves.
+During the Great Wall's construction in 25–5 B.A., Gnomish engineers contributed alongside Dwarven metallurgists, Elven magical specialists and Human engineers.
 
 The Wall remains an important geographical landmark associated with the mountainous frontier between the Cradle and the Archon Sphere.
 
@@ -208,18 +208,6 @@ Dwarven and Gnomish communities possess distinct manufacturing traditions and so
 
 Despite these differences, both peoples contributed technological expertise and material resources to Aurora's alliance.
 
-## Historical chronology
-
-| Date | Development |
-| --- | --- |
-| c. 7000 B.A. | Amalgamation and survival of ancestral Gnomish populations |
-| Pre-recorded era | Settlement within mountainous environments and development of the Cradle |
-| Pre-recorded era | Early golem engineering and professional consultation |
-| Age of Catastrophe | Participation in Aurora's alliance and construction of the Wall |
-| Recorded era | Development of Aux communications and the Cradle Parliament |
-| c. 1127 A.Di. | Gnomish invention of gunpowder |
-| 1762 A.Di. | Contemporary Gnomish industrial and technological civilisation |
-
 ## Contemporary significance
 
 By 1762 A.Di., the Cradle remains the principal homeland of Gnomish civilisation and an important centre of magi-technological development.
@@ -228,6 +216,31 @@ Its mountainous geography, autonomous communities, professional institutions and
 
 The Cradle's geographical identity remains distinct from the representative authority of the Cradle Parliament.
 
-## References and editorial notes
+## Canonical historical reference
 
-The existing Gnomes, Cradle Parliament and Geography of the Known World articles were directly inspected on the Batch 04 branch. The article consolidates their descriptions with the available project context concerning Gnomish technology, the eastern mountain homeland and Algonian relations. These source articles are editorial drafts, not independently authenticated original codices. General statements linking regional identity, engineering and communications are editorial synthesis; no new settlement names, specific industries' locations, resource deposits, borders, elevations, capital or central government are assigned. The master map has not been directly inspected, and the precise relationship between the Cradle's borders and the Wall remains subject to map verification. No new historical dates are established. The master timeline remains unchanged.
+| Date | Event |
+| --- | --- |
+| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
+| 6950–6700 B.A. | [The Great Dispersal](/Galatonia/history/#event-003) |
+| 6500–6000 B.A. | [The Reconstruction of Civilisation](/Galatonia/history/#event-005) |
+| 5000–4600 B.A. | [The Arrival of Paradisian Refugees in the Cradle](/Galatonia/history/#event-012) |
+| 4600–4200 B.A. | [The Growth of Human Labour Settlements](/Galatonia/history/#event-014) |
+| 4200–3800 B.A. | [The Institutionalisation of Human Indentured Servitude](/Galatonia/history/#event-016) |
+| 2600–2300 B.A. | [The Exploitation of Gnomes Abroad](/Galatonia/history/#event-026) |
+| 2300–2000 B.A. | [The First Cradle Diplomatic Forum](/Galatonia/history/#event-029) |
+| 2000–1600 B.A. | [The Rise of Gnomish Voluntary Unions](/Galatonia/history/#event-033) |
+| 1600–1300 B.A. | [The Expansion of Messenger Networks](/Galatonia/history/#event-037) |
+| 1300–1000 B.A. | [The Cradle's Diplomatic Recognition](/Galatonia/history/#event-041) |
+| 30–20 B.A. | [The Gnomish Military Forum](/Galatonia/history/#event-056) |
+| 25–5 B.A. | [The Construction of the Great Wall](/Galatonia/history/#event-058) |
+| 260–340 A.Di. | [The Invention of the Aux Letter Sender](/Galatonia/history/#event-074) |
+| 400–480 A.Di. | [The Institutionalisation of the Cradle Parliament](/Galatonia/history/#event-083) |
+| 480–560 A.Di. | [The Emergence of Specialist Blocs](/Galatonia/history/#event-088) |
+| 680–760 A.Di. | [The Convention of Expert Deference](/Galatonia/history/#event-099) |
+| 1127 A.Di. | [The Invention of Gunpowder](/Galatonia/history/#event-131) |
+| 1471 A.Di. | [The Outbreak of the Bushfire War](/Galatonia/history/#event-151) |
+| 1476 A.Di. | [The Conclusion of the Bushfire War](/Galatonia/history/#event-154) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.

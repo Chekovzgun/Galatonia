@@ -50,6 +50,16 @@ High Elven ancestral traditions also include druidic rites associated with veget
 
 The number and locations of surviving branches, the precise nature and effective range of the connection, the ability to propagate new branches, and the physiological consequences and timing of losing or restoring the connection remain unspecified here. No additional magical rules or geographical locations are assigned.
 
-## References and editorial notes
+## Canonical historical reference
 
-Draft synthesis from available Interactive Story project context concerning Elven origins, the World Tree, lifespan and druidic traditions, principally the Elves discussion of 18 November 2026. The complete original discussion and codex have not been directly inspected for this entry. The article organisation and description of societal significance are editorial synthesis, not additional canon.
+| Date | Event |
+| --- | --- |
+| Before 7000 B.A. | [The Age of Separate Worlds](/Galatonia/history/#event-001) |
+| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
+| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
+| 5400–5000 B.A. | [The Consolidation of Early Political Institutions](/Galatonia/history/#event-011) |
+| 626–685 A.Di. | [The Loretician Expansion](/Galatonia/history/#event-096) |
+
+## References and editorial scope
+
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.

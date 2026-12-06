@@ -41,7 +41,7 @@ The **Dwarves** are one of the five principal peoples of the Known World. Their 
 
 Dwarven populations originated from three distinct ancestral realities associated with the Ozimanthus, Forusins and Lekoa traditions. The Amalgamation devastated their subterranean civilisations and isolated surviving communities. Many spent years or generations excavating passages to find resources and other survivors.
 
-Their experiences reinforced communal cooperation and contributed to the emergence of independent city-states. Approximately four thousand years after the Amalgamation, Dwarves entered the collective historical awareness of surface peoples.
+Their experiences reinforced communal cooperation and contributed to the emergence of independent city-states. In 3000 B.A., the Great Dwarven Emergence brought Dwarves into the collective historical awareness of surface peoples, approximately four thousand years after the Amalgamation.
 
 ## Communal culture and governance
 
@@ -51,7 +51,7 @@ Flag-bearers exemplify qualities and values respected by their communities. Elde
 
 ## Smithing traditions
 
-Dwarven manufacturing is founded on three ancestral arts rather than a separate conventional manufacturing tradition.
+Extraordinary Dwarven manufacturing is founded on three ancestral smithing arts. The definitive chronology distinguishes qualified smiths' direct participation in extraordinary manufacturing from later mechanical and conventional industrial production (704 A.Di. and subsequent periods).
 
 | Tradition | Principal discipline |
 | --- | --- |
@@ -95,6 +95,34 @@ Dwarven culture includes solemn tomb and funerary practices. Specific ceremonies
 
 By 1762 A.Di., the Dwarves remain politically decentralised and predominantly subterranean. Their communal institutions, three smithing traditions and transportation technologies continue to distinguish their civilisation.
 
-## References and editorial notes
+## Canonical historical reference
 
-Editorial draft based on available Interactive Story project context, principally the Dwarves discussion of 19 November 2026, the Humans discussion of 18 November 2026, and the technology discussion of 22 November 2026. The complete original Dwarven codex and chronology have not been directly inspected. Details of council composition, Flag-bearer appointments, funerary ceremonies, smithing mechanics, demography and exact dates are reserved for further source verification. The organisation and comparative framing are editorial synthesis.
+| Date | Event |
+| --- | --- |
+| 6500–6000 B.A. | [The Reconstruction of Civilisation](/Galatonia/history/#event-005) |
+| 6300–6000 B.A. | [The First Reconstructed Dwarven Cities](/Galatonia/history/#event-007) |
+| 4500 B.A. | [The Expansion of the Council of City Elders](/Galatonia/history/#event-015) |
+| 3100–3000 B.A. | [The Final Dwarven Ascents](/Galatonia/history/#event-022) |
+| 3000 B.A. | [The Great Dwarven Emergence](/Galatonia/history/#event-023) |
+| 2900–2700 B.A. | [The First Dwarven Surface City-States](/Galatonia/history/#event-025) |
+| 650–550 B.A. | [The First Great Displacements](/Galatonia/history/#event-048) |
+| 25–5 B.A. | [The Construction of the Great Wall](/Galatonia/history/#event-058) |
+| 47 A.Di. | [The First Great Human Refuge](/Galatonia/history/#event-065) |
+| 126–174 A.Di. | [The Expansion of Inter-City Commerce](/Galatonia/history/#event-068) |
+| 231–289 A.Di. | [The Revival of Dwarven Excavation and Manufacturing](/Galatonia/history/#event-072) |
+| 347 A.Di. | [The Expansion of Dwarven Communities Abroad](/Galatonia/history/#event-080) |
+| 426–481 A.Di. | [The Mechanical Workshop Movement](/Galatonia/history/#event-085) |
+| 592–648 A.Di. | [The Standardisation of Dwarven Engineering](/Galatonia/history/#event-094) |
+| 704 A.Di. | [The First Dwarven Mechanised Production Complexes](/Galatonia/history/#event-102) |
+| 817 A.Di. | [The First Powered Underground Railways](/Galatonia/history/#event-111) |
+| 864–913 A.Di. | [The Expansion of Dwarven Passenger Railways](/Galatonia/history/#event-118) |
+| 1143–1176 A.Di. | [The Dwarven Gunpowder Mining Revolution](/Galatonia/history/#event-133) |
+| 1368 A.Di. | [The First Practical Dwarven Automobile](/Galatonia/history/#event-146) |
+| 1593 A.Di. | [The Expansion of Military Industrial Contracts](/Galatonia/history/#event-164) |
+| 1644 A.Di. | [The Council of Commercial Neutrality](/Galatonia/history/#event-178) |
+| 1754 A.Di. | [The Council of Industrial Cooperation](/Galatonia/history/#event-194) |
+| 1758 A.Di. | [The Continuing Search](/Galatonia/history/#event-197) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural, biological, religious and technical details remain as documented in the previous article version; the supplied chronology does not independently authenticate every such detail. Original provenance remains in repository history. No additional dates or doctrines are assigned.

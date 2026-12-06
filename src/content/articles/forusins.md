@@ -58,6 +58,15 @@ Dwarves can train in any of the three ancestral disciplines, although their nati
 
 In 1762 A.Di., Mana Imbuement remains an integral part of Dwarven manufacturing. Its coexistence with industrial machinery and the other smithing traditions demonstrates the continued importance of specialised Dwarven craftsmanship.
 
-## References and editorial notes
+## Canonical historical reference
 
-Based on retrieved user statements from the Interactive Story Dwarves discussion of 19 November 2026, particularly the descriptions of precise imbuement intervals during forging, finite mana capacity, variable material response, electrical conductivity and ignition, limitations of machinery and cross-training. The recovered prior codex summary supports the ancestral affinity and distinction between machine-assisted manufacture and direct Dwarven participation. The complete original transcript and codex were not available for direct inspection. No additional mana quantities, forging procedures, material classifications or magical mechanics are introduced. Historical framing and encyclopaedia organisation are editorial synthesis.
+| Date | Event |
+| --- | --- |
+| Before 7000 B.A. | [The Age of Separate Worlds](/Galatonia/history/#event-001) |
+| 6500–6000 B.A. | [The Reconstruction of Civilisation](/Galatonia/history/#event-005) |
+| 231–289 A.Di. | [The Revival of Dwarven Excavation and Manufacturing](/Galatonia/history/#event-072) |
+| 704 A.Di. | [The First Dwarven Mechanised Production Complexes](/Galatonia/history/#event-102) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural, biological, religious and technical details remain as documented in the previous article version; the supplied chronology does not independently authenticate every such detail. Original provenance remains in repository history. No additional dates or doctrines are assigned.

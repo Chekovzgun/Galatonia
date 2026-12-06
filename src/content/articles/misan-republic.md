@@ -40,7 +40,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The **Misan Republic** is a riverine political entity of the Known World, established in 761 A.Di. following the successful resistance against the Second Demonic Incursion along the Misantha River.
+The **Misan Republic** is a riverine political entity of the Known World, established in 761 A.Di. following the successful resistance against the Second Demonic Incursion (751–760 A.Di.) along the Misantha River.
 
 Descended from Elven river-fishing communities, the Republic developed into a commercially oriented democracy characterised by party-based governance, capitalist economic structures, mercenary military traditions and distinctive communal family arrangements.
 
@@ -68,7 +68,7 @@ Following the defeat of the Demons, settlements along the Misantha continued the
 
 ### Second Demonic Incursion
 
-In 761 A.Di., resistance against the Second Demonic Incursion along the Misantha River culminated in the establishment of the Misan Republic.
+In 761 A.Di., resistance against the Second Demonic Incursion (751–760 A.Di.) along the Misantha River culminated in the establishment of the Misan Republic.
 
 The existing river settlements constituted the foundations of the new political entity.
 
@@ -206,16 +206,6 @@ Misan's party-based trading democracy contrasts with the multiracial Matriarch C
 
 Their precise contemporary diplomatic arrangements remain reserved for further elaboration.
 
-## Historical chronology
-
-| Date | Development |
-| --- | --- |
-| Pre-recorded Age of Clans | Establishment of Elven river-fishing communities along the Misantha |
-| Age of Catastrophe | Regional participation in the resistance against the Demons |
-| 761 A.Di. | Establishment of the Misan Republic following resistance against the Second Demonic Incursion |
-| c. 1127 A.Di. | Beginning of the Age of Gunpowder |
-| 1762 A.Di. | Contemporary Misan civilisation |
-
 ## Contemporary civilisation
 
 By 1762 A.Di., the Misan Republic has existed for approximately 1,001 years.
@@ -224,6 +214,24 @@ Its democratic political institutions, commercially oriented society, flexible f
 
 Its riverine geography remains central to its economic, cultural and military identity.
 
-## References and editorial notes
+## Canonical historical reference
 
-Recovered user context supports the foundation in 761 A.Di. Available project context and the existing draft support the riverine and mercenary traditions; the detailed government appointments, family arrangements and Misantha name remain subject to original-source verification. The second incursion's exact dates remain unassigned.
+| Date | Event |
+| --- | --- |
+| 3500–2900 B.A. | [The Growth of the Misantha Settlements](/Galatonia/history/#event-020) |
+| 1250–950 B.A. | [The Consolidation of the Daelilai Successor States](/Galatonia/history/#event-042) |
+| 1100–950 B.A. | [The Misantha Passage Conflicts](/Galatonia/history/#event-043) |
+| 900 B.A. | [The Establishment of Mixed River Markets](/Galatonia/history/#event-044) |
+| 45 B.A. | [The Misantha Crisis](/Galatonia/history/#event-054) |
+| 431–490 A.Di. | [The Expansion of the Misantha Trading Cities](/Galatonia/history/#event-086) |
+| 751–760 A.Di. | [The Second Demonic Incursion](/Galatonia/history/#event-106) |
+| 761 A.Di. | [The Foundation of the Misan Republic](/Galatonia/history/#event-107) |
+| 762–810 A.Di. | [The Consolidation of the Misan Republic](/Galatonia/history/#event-108) |
+| 783–816 A.Di. | [The Republican River Skirmishes](/Galatonia/history/#event-109) |
+| 829 A.Di. | [The Confluence Trade Agreements](/Galatonia/history/#event-112) |
+| 981–1014 A.Di. | [The River Wars of Three Currents](/Galatonia/history/#event-125) |
+| 1757 A.Di. | [The Misantha Border Incidents](/Galatonia/history/#event-196) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.

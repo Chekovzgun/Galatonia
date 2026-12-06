@@ -60,6 +60,18 @@ The Paradisians have been subject to the derogatory characterisation of a “wan
 
 The Paradisians are an ethnocultural group, not a sovereign nation. Their cultural and religious traditions do not determine a single political allegiance. Their geographical dispersal remains a consequence of the Great Human Diaspora.
 
-## References and editorial notes
+## Canonical historical reference
 
-Based on recovered user-established statements from the Interactive Story Humans discussion of 18 November 2026, specifically the descriptions of Paradisian origins, adaptability, physical conditioning, enhancement and enchanting magic, animal pantheon, indentured servitude, geographical distribution and social stigma. The complete original codex has not been directly inspected. Possible sensory capabilities are retained as examples rather than universal biological traits. No additional magical mechanics, religious doctrines, migration dates or political institutions are established. The organisation of the material is editorial synthesis.
+| Date | Event |
+| --- | --- |
+| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
+| 5000–4600 B.A. | [The Arrival of Paradisian Refugees in the Cradle](/Galatonia/history/#event-012) |
+| 4600–4200 B.A. | [The Growth of Human Labour Settlements](/Galatonia/history/#event-014) |
+| 4200–3800 B.A. | [The Institutionalisation of Human Indentured Servitude](/Galatonia/history/#event-016) |
+| 751–760 A.Di. | [The Second Demonic Incursion](/Galatonia/history/#event-106) |
+| 761 A.Di. | [The Foundation of the Misan Republic](/Galatonia/history/#event-107) |
+| 762–810 A.Di. | [The Consolidation of the Misan Republic](/Galatonia/history/#event-108) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural, biological, religious and technical details remain as documented in the previous article version; the supplied chronology does not independently authenticate every such detail. Original provenance remains in repository history. No additional dates or doctrines are assigned.

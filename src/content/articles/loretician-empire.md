@@ -4,7 +4,7 @@ summary: "The Elven empire descended from the Lorelei Conclaves, distinguished b
 section: nations
 status: placeholder
 infobox:
-  "Established": "c. 567 A.Di."
+  "Established": "567 A.Di."
   "Predecessor": "Lorelei Conclaves"
   "Principal people": "Elves"
   "Human ethnocultural community": "Lumos"
@@ -37,7 +37,7 @@ related:
 ---
 The **Loretician Empire** is a major Elven political entity of the Known World, descended from the matriarchal communities of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/).
 
-Established around 567 A.Di., the Empire inherited the territorial and martial traditions of its predecessors while developing sophisticated magical, industrial and military institutions.
+Established in 567 A.Di., the Empire inherited the territorial and martial traditions of its predecessors while developing sophisticated magical, industrial and military institutions.
 
 Its population is predominantly Elven, with the Lumos constituting an important Human ethnocultural community within Loretician civilisation.
 
@@ -63,7 +63,7 @@ The subsequent defeat of the Demons and establishment of the Great Peace did not
 
 ### Imperial establishment
 
-The continued expansion of the Lorelei Conclaves, including their expansion into the Direwolf Forests and Aglecian Mountain Range, eventually culminated in the establishment of the Loretician Empire around 567 A.Di.
+The continued expansion of the Lorelei Conclaves, including their expansion into the Direwolf Forests and Aglecian Mountain Range, eventually culminated in the establishment of the Loretician Empire in 567 A.Di.
 
 The transition represented the political transformation of an existing civilisation rather than the formation of an entirely new cultural identity.
 
@@ -191,15 +191,13 @@ Dwarven communities consequently tended to favour relationships with other Elven
 
 The precise contemporary diplomatic and economic arrangements between the Loretician Empire and individual Dwarven city-states remain unspecified.
 
-## Historical chronology
 
-| Period | Development |
 | --- | --- |
 | Pre-recorded Age of Clans | Emergence of the Lorelei Conclaves |
 | Pre-recorded era | Expansion and conflict with the Daelilai |
 | Age of Catastrophe | Contributions to the resistance against the Demons |
-| c. 567 A.Di. | Establishment of the Loretician Empire |
-| c. 1127 A.Di. | Beginning of the Age of Gunpowder following its Gnomish invention |
+| 567 A.Di. | Establishment of the Loretician Empire |
+| 1127 A.Di. | Beginning of the Age of Gunpowder following its Gnomish invention |
 | Recorded era | Two wars against the Archon Sphere and regional conflict with Gnomish civilisation |
 | 1762 A.Di. | Contemporary Loretician civilisation |
 
@@ -209,8 +207,30 @@ By 1762 A.Di., the Loretician Empire remains a major political and military powe
 
 Its historical Elven identity, integration of Lumos communities, respected magical institutions and distinctive military-industrial capabilities distinguish it from neighbouring civilisations.
 
-The Empire demonstrates how ancestral magical traditions can persist and develop alongside industrial technology during the Age of Gunpowder.
+The Empire demonstrates how ancestral magical traditions can persist and develop alongside industrial technology through the Modern Age.
 
-## References and editorial notes
+## Canonical historical reference
 
-Editorial synthesis of available Interactive Story project summaries of Elven and Human history (18 November 2026), Gnomish history (19 November 2026), technology (22 November 2026), and the previously migrated foundational, peoples and Lorelei Conclaves articles. The complete original Loretician codex and master chronology have not been directly inspected. The approximate 567 A.Di. founding date is supported by a recovered user statement dated 18 November 2026 and is included in the master timeline. Detailed imperial governance, military organisation and the dates and circumstances of the wars remain deferred; the master timeline is unchanged. No new named offices, capitals, rulers or active conflicts are assigned. 
+| Date | Event |
+| --- | --- |
+| 1850–1500 B.A. | [The Expansion of the Lorelei Conclaves](/Galatonia/history/#event-035) |
+| 491–540 A.Di. | [The Lorelei Frontier Campaigns](/Galatonia/history/#event-089) |
+| 537–566 A.Di. | [The Consolidation of Imperial and Industrial Institutions](/Galatonia/history/#event-091) |
+| 567 A.Di. | [The Foundation of the Loretician Empire](/Galatonia/history/#event-092) |
+| 626–685 A.Di. | [The Loretician Expansion](/Galatonia/history/#event-096) |
+| 901–950 A.Di. | [The Age of Three Continental Powers](/Galatonia/history/#event-121) |
+| 1001–1040 A.Di. | [The Loretician–Archon Frontier Disputes](/Galatonia/history/#event-126) |
+| 1251–1273 A.Di. | [The Armed Peace](/Galatonia/history/#event-139) |
+| 1274–1282 A.Di. | [The First Loretician–Archon War](/Galatonia/history/#event-140) |
+| 1400–1470 A.Di. | [The Expansion of Industrial Competition](/Galatonia/history/#event-148) |
+| 1461–1470 A.Di. | [The Approach of the Bushfire War](/Galatonia/history/#event-150) |
+| 1471 A.Di. | [The Outbreak of the Bushfire War](/Galatonia/history/#event-151) |
+| 1476 A.Di. | [The Conclusion of the Bushfire War](/Galatonia/history/#event-154) |
+| 1601–1611 A.Di. | [The Loretician–Archon Arms Race](/Galatonia/history/#event-165) |
+| 1612 A.Di. | [The Second Loretician–Archon War](/Galatonia/history/#event-167) |
+| 1620 A.Di. | [The Armistice](/Galatonia/history/#event-174) |
+| 1756–1761 A.Di. | [The Intensification of Strategic Competition](/Galatonia/history/#event-195) |
+
+## References and editorial scope
+
+Historical dates and periodisation follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier nonchronological lore and original provenance are retained in repository history. This audit reconciles the supplied historical source without independently authenticating every other cultural, institutional or technical detail. No additional dates or political claims are invented.

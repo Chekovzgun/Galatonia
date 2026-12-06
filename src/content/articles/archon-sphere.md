@@ -4,7 +4,7 @@ summary: "The multiracial successor to the Arkos Empire, governed by a Matriarch
 section: nations
 status: placeholder
 infobox:
-  "Established": "852 A.Di. (working chronology)"
+  "Established": "852 A.Di."
   "Predecessor": "Arkos Empire"
   "Government": "Multiracial Matriarch Council"
   "Presiding office": "Archon (female High Elf)"
@@ -60,7 +60,7 @@ The inequalities associated with this political order contributed to three succe
 
 ### Third Arkos Civil War
 
-The Third Arkos Civil War (843–851 A.Di. in the working chronology) involved a widespread Human uprising against the established imperial order.
+The Third Arkos Civil War (843–851 A.Di.) involved a widespread Human uprising against the established imperial order.
 
 The conflict ultimately resulted in the collapse of the Arkos Empire.
 
@@ -68,11 +68,11 @@ The Algonian Tri-City Kingdom supported Human resistance movements within Arkos.
 
 ### Great Settlement
 
-In the working chronology, the Great Settlement of 851 A.Di. established the foundations of the subsequent political transformation.
+The Great Settlement of 851 A.Di. abolished formal racial caste privileges and established broader political participation.
 
 The resulting arrangements provided for multiracial representation while preserving a High Elven presiding office.
 
-In this working chronology, the Archon Sphere formally succeeded the Arkos Empire.
+In 852 A.Di., the Archon Sphere formally succeeded the Arkos Empire.
 
 ## Political organisation
 
@@ -171,7 +171,7 @@ Archon military technology combines conventional mechanical systems with selecte
 
 These magical applications contribute to functions including material preservation, heat management and recoil mitigation.
 
-The Sphere's technological development remains broadly characteristic of the Age of Gunpowder.
+By 1762 A.Di., the Sphere's technological development belongs to the Modern Age, broadly comparable to Earth's late 1920s through mid-1930s.
 
 ## Military institutions
 
@@ -207,9 +207,9 @@ The relationship remains important to Algonian sovereignty.
 
 The Archon Sphere and Loretician Empire represent distinct traditions of Elven political development.
 
-Their historical rivalry has resulted in two wars.
+Their historical rivalry resulted in the First Loretician–Archon War (1274–1282 A.Di.) and Second Loretician–Archon War (1612–1620 A.Di.). Neither ended with a decisive victory.
 
-The precise causes, dates and outcomes of these conflicts are reserved for dedicated historical articles.
+The source identifies frontier disputes, military competition, the negotiated settlement of 1282 A.Di. and the armistice of 1620 A.Di.; detailed operational histories remain reserved for dedicated articles.
 
 ### Dwarven city-states
 
@@ -225,28 +225,43 @@ Their geographical proximity and differing political and technological tradition
 
 Specific contemporary diplomatic arrangements remain subject to further elaboration.
 
-## Working historical chronology
-
-The dates of the Third Civil War, Great Settlement and foundation are proposed dates, not independently confirmed canon.
-
-| Date | Development |
-| --- | --- |
-| Before 843 A.Di. | Arkos imperial rule and earlier civil wars |
-| 843–851 A.Di. | Third Arkos Civil War |
-| 851 A.Di. | Great Settlement |
-| 852 A.Di. | Establishment of the Archon Sphere |
-| c. 1127 A.Di. | Beginning of the Age of Gunpowder |
-| Recorded era | Two wars against the Loretician Empire |
-| 1762 A.Di. | Contemporary Archon civilisation |
-
 ## Contemporary civilisation
 
-The proposed founding year of 852 A.Di. would place the Archon Sphere at approximately 910 years of age in 1762 A.Di.
+The foundation in 852 A.Di. precedes the storyline year of 1762 A.Di. by 910 years.
 
 Its multiracial political institutions, High Elven presiding office, industrial capabilities and established military organisation distinguish it from both its imperial predecessor and neighbouring civilisations.
 
 The Sphere represents one of the most significant political transformations arising from the historical struggles over racial hierarchy and representation within the Known World.
 
-## References and editorial notes
+## Canonical historical reference
 
-The recovered user context explicitly supports formation after the Third Arkos Civil War; 843–851, 851 and 852 A.Di. are prior assistant proposals, not independently confirmed user dates. The political, geographic, industrial and military overview follows available project context and existing drafts. No new constitutional powers or active conflicts are established.
+| Date | Event |
+| --- | --- |
+| 311–375 A.Di. | [The Formation of the Arkos Empire](/Galatonia/history/#event-076) |
+| 376–430 A.Di. | [The First Arkos Civil War](/Galatonia/history/#event-082) |
+| 686–720 A.Di. | [The Second Arkos Civil War](/Galatonia/history/#event-100) |
+| 790–842 A.Di. | [The Growth of Resistance in Arkos](/Galatonia/history/#event-110) |
+| 831–842 A.Di. | [The Breakdown of Arkos](/Galatonia/history/#event-113) |
+| 843–851 A.Di. | [The Third Arkos Civil War](/Galatonia/history/#event-114) |
+| 851 A.Di. | [The Great Settlement](/Galatonia/history/#event-115) |
+| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
+| 853–900 A.Di. | [The First Archonal Reforms](/Galatonia/history/#event-117) |
+| 901–950 A.Di. | [The Age of Three Continental Powers](/Galatonia/history/#event-121) |
+| 1001–1040 A.Di. | [The Loretician–Archon Frontier Disputes](/Galatonia/history/#event-126) |
+| 1251–1273 A.Di. | [The Armed Peace](/Galatonia/history/#event-139) |
+| 1274–1282 A.Di. | [The First Loretician–Archon War](/Galatonia/history/#event-140) |
+| 1601–1611 A.Di. | [The Loretician–Archon Arms Race](/Galatonia/history/#event-165) |
+| 1612 A.Di. | [The Second Loretician–Archon War](/Galatonia/history/#event-167) |
+| 1613–1614 A.Di. | [The Development of Trench Warfare](/Galatonia/history/#event-168) |
+| 1615 A.Di. | [The Expansion of Chemical and Artillery Warfare](/Galatonia/history/#event-169) |
+| 1616 A.Di. | [The Air War](/Galatonia/history/#event-170) |
+| 1617 A.Di. | [The Introduction of Tanks](/Galatonia/history/#event-171) |
+| 1618 A.Di. | [The Development of Combined-Arms Operations](/Galatonia/history/#event-172) |
+| 1619 A.Di. | [The Exhaustion of the Belligerents](/Galatonia/history/#event-173) |
+| 1620 A.Di. | [The Armistice](/Galatonia/history/#event-174) |
+| 1721–1740 A.Di. | [The Mechanised Arms Race](/Galatonia/history/#event-186) |
+| 1756–1761 A.Di. | [The Intensification of Strategic Competition](/Galatonia/history/#event-195) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.

@@ -51,7 +51,7 @@ The Daelilai remained a loosely organised community rather than a highly central
 
 ### Constituent clans
 
-The constituent clans formed the foundations of Daelilai society. Their association established a collective political identity while retaining the decentralised characteristics of Elven clan civilisation.
+The constituent clans formed the foundations of Daelilai society. Its federation formed in 2400–2050 B.A., flourished in 2050–1700 B.A. and declined in 1500–1250 B.A. Their association established a collective political identity while retaining the decentralised characteristics of Elven clan civilisation.
 
 ## Economic development
 
@@ -98,9 +98,7 @@ The Daelilai represents an early example of collective political organisation am
 
 The Daelilai was not institutionally identical to either the Arkos Empire or the Archon Sphere, which emerged through distinct historical developments.
 
-## Historical chronology
 
-| Period | Development |
 | --- | --- |
 | Pre-recorded Age of Clans | Formation and development of the Daelilai |
 | Pre-recorded era | Trade federations involving Humans and Gnomes |
@@ -111,6 +109,17 @@ The Daelilai was not institutionally identical to either the Arkos Empire or the
 
 The precise dates of formation and destruction remain unverified.
 
-## References and editorial notes
+## Canonical historical reference
 
-Based on the existing editorial draft and available project context. High Elven council governance and the destruction by internal conflict and Lorelei aggression are supported by project context. Specific successor government types, trade details and dates remain subject to original-source verification.
+| Date | Event |
+| --- | --- |
+| 2400–2050 B.A. | [The Formation of Daelilai](/Galatonia/history/#event-028) |
+| 2050–1700 B.A. | [The Flourishing of Daelilai](/Galatonia/history/#event-032) |
+| 1850–1500 B.A. | [The Expansion of the Lorelei Conclaves](/Galatonia/history/#event-035) |
+| 1500–1250 B.A. | [The Decline of Daelilai](/Galatonia/history/#event-039) |
+| 1250–950 B.A. | [The Consolidation of the Daelilai Successor States](/Galatonia/history/#event-042) |
+| 311–375 A.Di. | [The Formation of the Arkos Empire](/Galatonia/history/#event-076) |
+
+## References and editorial scope
+
+Historical dates and periodisation follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier nonchronological lore and original provenance are retained in repository history. This audit reconciles the supplied historical source without independently authenticating every other cultural, institutional or technical detail. No additional dates or political claims are invented.

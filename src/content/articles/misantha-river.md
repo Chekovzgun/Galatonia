@@ -106,7 +106,7 @@ The successful resistance culminated in the establishment of the Misan Republic 
 
 The existing Elven river settlements provided the foundations of the new political entity.
 
-The precise beginning and ending dates of the incursion, its geographical extent and the participation of particular River Mermaid communities remain unspecified.
+The Second Demonic Incursion occurred in 751–760 A.Di. Paradisian soldiers distinguished themselves in the defence of the region. Its precise geographical extent and the participation of particular River Mermaid communities remain unspecified.
 
 ## Economic significance
 
@@ -150,17 +150,6 @@ Its military traditions place considerable emphasis upon operations within and a
 
 These characteristics reflect the Republic's wider geographical circumstances rather than establishing the presence of particular military installations along the Misantha.
 
-## Historical chronology
-
-| Date | Development |
-| --- | --- |
-| Pre-recorded era | Establishment of Elven fishing communities and River Mermaid territorial packs |
-| Age of Catastrophe | Participating River Mermaid communities join Aurora's alliance |
-| c. 1 B.A. | Recognition of the Thalassian Concord during the Great Peace |
-| 761 A.Di. | Establishment of the Misan Republic following resistance against the Second Demonic Incursion |
-| Recorded era | Continued commercial and cultural development within the Misan region |
-| 1762 A.Di. | Contemporary riverine civilisation |
-
 ## Cartographical representation
 
 The Misantha River is associated with the western continental region depicted within the regional atlas.
@@ -179,6 +168,25 @@ Its significance reflects the interconnected histories of Elven river settlement
 
 It also represents the distinctive geographical relationship between the Misan Republic and the Thalassian Concord, whose populations occupy overlapping environments while retaining separate political identities.
 
-## References and editorial notes
+## Canonical historical reference
 
-The Misan Republic, Thalassian Concord and Age of Catastrophe articles were directly inspected on the Batch 04 branch. These existing editorial drafts supply the river's name, historical associations, settlement traditions, River Mermaid contributions and the association between the Second Demonic Incursion and the Republic's establishment. The regional placement and cartographical conventions follow G001 and G002. The original worldbuilding statements establishing the river's name and specific historical details have not been independently authenticated; the master map image has not been inspected. General geographical and economic framing is editorial synthesis. No new tributaries, source, river mouth, distances, settlements, infrastructure, jurisdictional agreements or precise military locations are assigned. No specific Concord participation in the Second Demonic Incursion is inferred. The master timeline remains unchanged.
+| Date | Event |
+| --- | --- |
+| 3500–2900 B.A. | [The Growth of the Misantha Settlements](/Galatonia/history/#event-020) |
+| 1250–950 B.A. | [The Consolidation of the Daelilai Successor States](/Galatonia/history/#event-042) |
+| 1100–950 B.A. | [The Misantha Passage Conflicts](/Galatonia/history/#event-043) |
+| 900 B.A. | [The Establishment of Mixed River Markets](/Galatonia/history/#event-044) |
+| 45 B.A. | [The Misantha Crisis](/Galatonia/history/#event-054) |
+| 30 B.A. | [The Formation of Aurora's Alliance](/Galatonia/history/#event-055) |
+| 1 B.A. | [The Great Peace](/Galatonia/history/#event-061) |
+| 431–490 A.Di. | [The Expansion of the Misantha Trading Cities](/Galatonia/history/#event-086) |
+| 751–760 A.Di. | [The Second Demonic Incursion](/Galatonia/history/#event-106) |
+| 761 A.Di. | [The Foundation of the Misan Republic](/Galatonia/history/#event-107) |
+| 783–816 A.Di. | [The Republican River Skirmishes](/Galatonia/history/#event-109) |
+| 829 A.Di. | [The Confluence Trade Agreements](/Galatonia/history/#event-112) |
+| 981–1014 A.Di. | [The River Wars of Three Currents](/Galatonia/history/#event-125) |
+| 1757 A.Di. | [The Misantha Border Incidents](/Galatonia/history/#event-196) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.

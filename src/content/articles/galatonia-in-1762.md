@@ -5,7 +5,7 @@ section: history
 status: placeholder
 infobox:
   "Reference year": "1762 A.Di."
-  "Historical era": "Age of Gunpowder"
+  "Historical era": "The Modern Age (1701–1762 A.Di.)"
 related:
   - galatonia
   - beginning-of-recorded-history
@@ -55,21 +55,21 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The year **1762 A.Di.** is the contemporary reference point of the Known World and the commencement of the storyline. Approximately nine millennia after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.
+The year **1762 A.Di.** is the contemporary reference point of the Known World and the commencement of the storyline. Approximately 8,760 years after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.
 
 ## Geopolitical landscape
 
 ### Loretician Empire
 
-An Elven empire established around 567 A.Di. from the Lorelei Conclaves, distinguished by its magical and military-industrial traditions. The Lumos are an important Human ethnocultural community. The Empire has fought two wars against the Archon Sphere and an armed conflict with Gnomish civilisation.
+An Elven empire established in 567 A.Di. from the Lorelei Conclaves, distinguished by its magical and military-industrial traditions. The Lumos are an important Human ethnocultural community. The Empire has fought two wars against the Archon Sphere and an armed conflict with Gnomish civilisation.
 
 ### Archon Sphere
 
-Successor to the Arkos Empire following its third civil war. A council of matriarchs under a presiding High Elven Archon governs a diverse population. Its military emphasises organised manoeuvre and sustained firepower. It maintains close ties with Algonia.
+Established in 852 A.Di. following the Third Arkos Civil War (843–851 A.Di.) and Great Settlement (851 A.Di.). A council of matriarchs under a presiding High Elven Archon governs a diverse population. Its military emphasises organised manoeuvre and sustained firepower. It maintains close ties with Algonia.
 
 ### Misan Republic
 
-Descended from the Misan river settlements. Its riverine geography and mercenary traditions shape its institutions and military technology. Communities of the Thalassian Concord inhabit waterways within its geographical boundaries.
+Established in 761 A.Di. following the Second Demonic Incursion of 751–760 A.Di. Its riverine geography and mercenary traditions shape its institutions and military technology. Communities of the Thalassian Concord inhabit waterways within its geographical boundaries.
 
 ### Cradle Parliament
 
@@ -77,7 +77,7 @@ The principal Gnomish representative institution, organised through professional
 
 ### Algonian Tri-City Kingdom
 
-Comprising Rukia, Sodono and Revitide, Algonia is the sole exclusively Human kingdom. It emerged following the collapse of the League of Principalities. Its specialised military capabilities and close ties with the Archon Sphere and Dwarves support its sovereignty. Algonia is ideologically opposed to Gnomish culture and supports Human resistance movements within Gnomish territories.
+Founded in 719 A.Di. and comprising the capital Rukia, Sodono and Revitide, Algonia is the sole exclusively Human kingdom. It emerged following the collapse of the League of Principalities. Its specialised military capabilities and close ties with the Archon Sphere and Dwarves support its sovereignty. Algonia is ideologically opposed to Gnomish culture and supports Human resistance movements within Gnomish territories.
 
 ### Dwarven city-states
 
@@ -85,7 +85,7 @@ Independent city-states, predominantly subterranean, with surface settlements fa
 
 ### Mesomaic Matriarchy
 
-The principal Oceanic Mermaid political entity, controlling maritime territories and former League coastal regions. Humans in these conquered territories identify as Mesomaic and have adopted aspects of Mermaid culture, but remain socially subordinate. Human leaders exercise authority over Humans, not equal standing with Mermaids.
+The principal Oceanic Mermaid political entity, controlling maritime territories and former League coastal regions. Humans in these conquered territories identify as Mesomaic and have adopted aspects of Mermaid culture, but remain socially subordinate. Human commanders exercise delegated authority while ultimate political sovereignty remains with Mermaid rulers. The Debate of the Worthy Challenger in 947 A.Di. reaffirmed that Humans may theoretically pursue challenges, subject to Mermaid-controlled authorisation.
 
 ### Thalassian Concord
 
@@ -97,20 +97,39 @@ The Daelilai, Lorelei Conclaves, Arkos Empire and League of Principalities no lo
 
 ## International relations
 
-Historical rivalries include two Loretician–Archon wars, Loretician–Gnomish armed conflict, Algonian ideological opposition to Gnomish civilisation, and maritime and territorial competition involving the Mesomaic Matriarchy. Algonia retains close ties with the Archon Sphere and Dwarves. Misan and the Thalassian Concord have complex overlapping territorial interests. These historical relationships do not establish that any particular war is active in 1762 A.Di.
+Historical rivalries include the First Loretician–Archon War (1274–1282 A.Di.), Second Loretician–Archon War (1612–1620 A.Di.) and Bushfire War (1471–1476 A.Di.), Algonian ideological opposition to Gnomish civilisation, and maritime and territorial competition involving the Mesomaic Matriarchy. Algonia retains close ties with the Archon Sphere and Dwarves. Misan and the Thalassian Concord have complex overlapping territorial interests. These historical relationships do not establish that any particular war is active in 1762 A.Di.
 
 ## Technology
 
-The setting combines industrial capabilities broadly comparable to the interwar period with magical disciplines. Dwarven-developed trains and automobiles, propeller-driven aircraft, Gnomish levitation, conventional radio, Aux Letter Senders and Aux Computers coexist. Civilian flight is expensive and limited in passenger capacity. Incantation, Formulaic Magic, Inked Magic and Faith Magic support varied technologies according to each civilisation's traditions.
+The setting combines industrial capabilities broadly comparable to Earth's late 1920s through mid-1930s with magical disciplines. Dwarven-developed trains and automobiles, propeller-driven aircraft, Gnomish levitation, conventional radio, Aux Letter Senders and Aux Computers coexist. Civilian flight is expensive and limited in passenger capacity. Incantation, Formulaic Magic, Inked Magic and Faith Magic support varied technologies according to each civilisation's traditions.
 
 ## Military development
 
-The Known World remains within the Age of Gunpowder. Military institutions range from conventional infantry formations and mage corps to golem formations, fortified Dwarven militias and specialised Algonian forces. Military doctrine varies according to geography, industry and magical traditions.
+The Known World is in the Modern Age (1701–1762 A.Di.). Military institutions range from conventional infantry formations and mage corps to golem formations, fortified Dwarven militias and specialised Algonian forces. Military doctrine varies according to geography, industry and magical traditions.
 
 ## Peoples and society
 
 Elves, Humans, Gnomes, Dwarves and Mermaids comprise the five principal peoples. Political boundaries do not necessarily correspond to racial or ethnocultural boundaries. Lumos, Paradisians and Sofogos are Human ethnocultural identities, not sovereign states. Elves include century-lived Elves and High Elves; Mermaids include Oceanic and River populations.
 
-## References and editorial notes
+## Canonical historical reference
 
-Reconstructed from recovered user-established statements in the Interactive Story Humans discussion (18 November 2026), Mermaid discussion (20 November 2026), technology discussion (22 November 2026), Archon military discussion (23 November 2026), and accepted contemporary political roster in the world-map discussion (29 November 2026). Complete original transcripts have not been reviewed. The War of the Seas date (676 A.Di.) and city names are supported by recovered user statements. The exact dates of the League's dissolution and Algonia's founding remain unspecified. Galatonia is retained as the encyclopaedia title, not asserted as the confirmed in-world name. This overview does not establish active wars, new political entities or new canonical events.
+| Date | Event |
+| --- | --- |
+| 567 A.Di. | [The Foundation of the Loretician Empire](/Galatonia/history/#event-092) |
+| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
+| 761 A.Di. | [The Foundation of the Misan Republic](/Galatonia/history/#event-107) |
+| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
+| 1274–1282 A.Di. | [The First Loretician–Archon War](/Galatonia/history/#event-140) |
+| 1471 A.Di. | [The Outbreak of the Bushfire War](/Galatonia/history/#event-151) |
+| 1476 A.Di. | [The Conclusion of the Bushfire War](/Galatonia/history/#event-154) |
+| 1612 A.Di. | [The Second Loretician–Archon War](/Galatonia/history/#event-167) |
+| 1620 A.Di. | [The Armistice](/Galatonia/history/#event-174) |
+| 1712 A.Di. | [The Mesomaic Doctrine of Established Waters](/Galatonia/history/#event-185) |
+| 1721–1740 A.Di. | [The Mechanised Arms Race](/Galatonia/history/#event-186) |
+| 1756–1761 A.Di. | [The Intensification of Strategic Competition](/Galatonia/history/#event-195) |
+| 1761 A.Di. | [The Uneasy Peace](/Galatonia/history/#event-199) |
+| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
+
+## References and editorial scope
+
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Galatonia remains the encyclopaedia title, not an established in-world name. Unspecified details remain unresolved.

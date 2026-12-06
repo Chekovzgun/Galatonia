@@ -83,6 +83,6 @@ Aurora's subsequent disappearance marked the beginning of recorded history.
 
 The beginning of the Age of Catastrophe is recorded at the close of the preceding source era. The 14 entries assigned to Era V are retained in their original era, and the Great Peace closes the era in 1 B.A. Aurora's disappearance opens the Age of Restoration in 1 A.Di.
 
-## References
+## References and editorial scope
 
-Dates and the periodisation follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural and military context is retained where not contradicted by that chronology, pending the broader lore audit.
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.

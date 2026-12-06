@@ -82,9 +82,7 @@ These differences reflect geographical adaptation and political history rather t
 
 River Mermaids share ancestral Mermaid religious traditions, in which devotion is personal and the intention behind an individual's actions is important. Specific religious differences between freshwater and maritime communities are not established here.
 
-## Historical chronology
 
-| Date | Development |
 | --- | --- |
 | Pre-recorded era | Independent freshwater packs and riverine territorial leagues |
 | Age of Catastrophe | Participating River Mermaid communities join Aurora |
@@ -94,8 +92,35 @@ River Mermaids share ancestral Mermaid religious traditions, in which devotion i
 
 ## Contemporary civilisation
 
-By 1762 A.Di., River Mermaids retain their freshwater culture and decentralised political organisation. The Thalassian Concord provides a collective political identity while preserving the autonomy of its constituent communities.
+By 1762 A.Di., River Mermaids retain their freshwater culture and decentralised political organisation. The Thalassian River Concord, recognised in 1 B.A., provides a collective political identity while preserving the autonomy of its constituent communities.
 
-## References and editorial notes
+## Canonical historical reference
 
-Editorial draft based on retrieved summaries of user statements from the Interactive Story Mermaid discussion of 20 November 2026. These support shared species identity and freshwater adaptation, participation by Misantha River communities in Aurora's alliance, independent participation decisions elsewhere, logistical and aquatic military contributions, postwar recognition and local autonomy, and increased trade and cultural exchange. General Mermaid physiology and culture follow the previously migrated overview. Contemporary geographical overlap with Misan follows the available project map context. The approximate 1 B.A. date follows the reviewed working Great Peace chronology and is not a newly established founding date. The complete original codex has not been directly inspected. No specific role in the second demonic incursion, new biological mechanisms, jurisdictional arrangements or dates are assigned. The master timeline remains unchanged.
+| Date | Event |
+| --- | --- |
+| 4800–4200 B.A. | [The Expansion of Regional Communities](/Galatonia/history/#event-013) |
+| 3500–2900 B.A. | [The Growth of the Misantha Settlements](/Galatonia/history/#event-020) |
+| 1900 B.A. | [The Riverine Trading Passages](/Galatonia/history/#event-034) |
+| 1750–1550 B.A. | [The First Estuary Disputes](/Galatonia/history/#event-036) |
+| 1100–950 B.A. | [The Misantha Passage Conflicts](/Galatonia/history/#event-043) |
+| 900 B.A. | [The Establishment of Mixed River Markets](/Galatonia/history/#event-044) |
+| 45 B.A. | [The Misantha Crisis](/Galatonia/history/#event-054) |
+| 30 B.A. | [The Formation of Aurora's Alliance](/Galatonia/history/#event-055) |
+| 1 B.A. | [The Great Peace](/Galatonia/history/#event-061) |
+| 405–450 A.Di. | [The Riverine Alliance Period](/Galatonia/history/#event-084) |
+| 503–529 A.Di. | [The Wars of the Broken Confluence](/Galatonia/history/#event-090) |
+| 783–816 A.Di. | [The Republican River Skirmishes](/Galatonia/history/#event-109) |
+| 829 A.Di. | [The Confluence Trade Agreements](/Galatonia/history/#event-112) |
+| 981–1014 A.Di. | [The River Wars of Three Currents](/Galatonia/history/#event-125) |
+| 1290–1340 A.Di. | [The Mechanisation of Riverine Settlements](/Galatonia/history/#event-142) |
+| 1362 A.Di. | [The War of the Five Tributaries](/Galatonia/history/#event-145) |
+| 1547 A.Di. | [The Confluence Industrial Disputes](/Galatonia/history/#event-160) |
+| 1572–1596 A.Di. | [The Riverine Mechanisation Period](/Galatonia/history/#event-162) |
+| 1674 A.Di. | [The Second Confluence Trade Expansion](/Galatonia/history/#event-181) |
+| 1691–1703 A.Di. | [The Northern Tributary Conflicts](/Galatonia/history/#event-183) |
+| 1738 A.Di. | [The Confluence Neutrality Disputes](/Galatonia/history/#event-189) |
+| 1757 A.Di. | [The Misantha Border Incidents](/Galatonia/history/#event-196) |
+
+## References and editorial scope
+
+Historical dates and periodisation follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier nonchronological lore and original provenance are retained in repository history. This audit reconciles the supplied historical source without independently authenticating every other cultural, institutional or technical detail. Recognition of the Concord is not its founding date; the source does not assign its exact founding year or a specific role in the Second Demonic Incursion. No additional dates or political claims are invented.

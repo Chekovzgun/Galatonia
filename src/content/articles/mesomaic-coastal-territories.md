@@ -7,7 +7,7 @@ infobox:
   "Governing polity": "Mesomaic Matriarchy"
   "Geographical type": "Mainland coastal territories"
   "Historical association": "League of Principalities"
-  "Principal territorial acquisition": "Following the War of the Seas, 676 A.Di."
+  "Historical territorial milestones": "18 A.Di. occupations; 676 A.Di. coastal concessions"
   "Territorial purpose": "Defensive coastal buffers"
   "Atlas colour": "Purple"
   "Reference year": "1762 A.Di."
@@ -65,7 +65,7 @@ Their experiences during the demonic conflict contributed to the subsequent deve
 
 ### Defensive buffer policy
 
-Following the Age of Catastrophe, Oceanic political powers increasingly regarded coastal territories as potential defensive buffers.
+Following the Age of Catastrophe, Oceanic political powers increasingly regarded coastal territories as potential defensive buffers. The First Oceanic Coastal Occupations occurred in 18 A.Di., preceding the foundation of the Mesomaic Matriarchy in 318 A.Di.
 
 The [Mesomaic Matriarchy](/Galatonia/articles/mesomaic-matriarchy/) subsequently incorporated this approach into its territorial policies.
 
@@ -191,18 +191,6 @@ The Mesomaic Coastal Territories should not be confused with the inland waterway
 
 The former constitute mainland possessions of an Oceanic Mermaid maritime power, while the latter are associated with autonomous River Mermaid communities.
 
-## Historical chronology
-
-| Period | Development |
-| --- | --- |
-| Pre-recorded era | Development of Human coastal communities and Oceanic Mermaid territorial societies |
-| Age of Catastrophe | Independent Oceanic Mermaid resistance against the Demons |
-| Subsequent period | Development of coastal defensive buffer policies |
-| 676 A.Di. | Mesomaic victory over the League of Principalities in the War of the Seas |
-| Following 676 A.Di. | Coastal territorial cessions and further inland hostilities |
-| Subsequent generations | Continued Human subordination and cultural integration |
-| 1762 A.Di. | Contemporary Mesomaic mainland possessions |
-
 ## Cartographical representation
 
 The Mesomaic Coastal Territories are represented in purple within the regional atlas.
@@ -219,6 +207,35 @@ By 1762 A.Di., the Mesomaic Coastal Territories constitute an enduring geographi
 
 Their defensive function, subordinate Human populations and relationship with the wider maritime Matriarchy distinguish them from the other terrestrial political regions of the Known World.
 
-## References and editorial notes
+## Canonical historical reference
 
-The Mesomaic Matriarchy, League of Principalities and Atlas of the Known World articles were directly fetched and reviewed on the Batch 04 branch. The available project context supports the broad coastal buffer policy, Human subordination, enslavement or arena trials, and biological technology traditions. The existing editorial drafts supply further historical, social and cartographical context, including the 676 A.Di. timeline event, naval defeat, reparations, cultural integration and purple map convention; these details are not independently authenticated against complete original transcripts in this turn. The original master map image has not been inspected. Mesomaic Coastal Territories is an editorial geographical title rather than a verified official administrative designation. No new coastal boundaries, cities, labour organisations, legal codes, military installations, exact dates or ongoing wars are established. The master timeline remains unchanged.
+| Date | Event |
+| --- | --- |
+| 550–400 B.A. | [The Disturbance of the Deep](/Galatonia/history/#event-049) |
+| 12–5 B.A. | [The Final Oceanic Campaigns](/Galatonia/history/#event-059) |
+| 18 A.Di. | [The First Oceanic Coastal Occupations](/Galatonia/history/#event-063) |
+| 37–62 A.Di. | [The First Coastal Wars](/Galatonia/history/#event-064) |
+| 74 A.Di. | [The Establishment of the Coastal Labour Legions](/Galatonia/history/#event-066) |
+| 83–130 A.Di. | [The Growth of Mixed Communities](/Galatonia/history/#event-067) |
+| 148 A.Di. | [The Human Arena Commands](/Galatonia/history/#event-069) |
+| 175–220 A.Di. | [The Emergence of Mesomaic Human Identity](/Galatonia/history/#event-070) |
+| 318 A.Di. | [The Foundation of the Mesomaic Matriarchy](/Galatonia/history/#event-077) |
+| 371 A.Di. | [The First Great Mesomaic Census](/Galatonia/history/#event-081) |
+| 472 A.Di. | [The Second Coastal Consolidation](/Galatonia/history/#event-087) |
+| 603–669 A.Di. | [The Escalation of Maritime Restrictions](/Galatonia/history/#event-095) |
+| 676 A.Di. | [The War of the Seas](/Galatonia/history/#event-097) |
+| 677–690 A.Di. | [The Great Coastal Displacement](/Galatonia/history/#event-098) |
+| 886–921 A.Di. | [The Mesomaic Administrative Reforms](/Galatonia/history/#event-119) |
+| 947 A.Di. | [The Debate of the Worthy Challenger](/Galatonia/history/#event-122) |
+| 1254 A.Di. | [The Mesomaic Coastal Defence Programme](/Galatonia/history/#event-138) |
+| 1438–1460 A.Di. | [The Growth of Hybrid Transport](/Galatonia/history/#event-149) |
+| 1501–1530 A.Di. | [The Development of Hybrid Coastal Defences](/Galatonia/history/#event-157) |
+| 1608 A.Di. | [The Mesomaic Coastal Settlement Reforms](/Galatonia/history/#event-166) |
+| 1631 A.Di. | [The Question of Human Command](/Galatonia/history/#event-176) |
+| 1712 A.Di. | [The Mesomaic Doctrine of Established Waters](/Galatonia/history/#event-185) |
+| 1725 A.Di. | [The Growth of Mesomaic Human Communities](/Galatonia/history/#event-187) |
+| 1760 A.Di. | [The Deepwater Security Assessment](/Galatonia/history/#event-198) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected. Exact boundaries and other spatial details remain subject to map verification.

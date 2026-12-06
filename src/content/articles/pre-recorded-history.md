@@ -91,11 +91,11 @@ Peace treaties followed the defeat of the Demons. Aurora's subsequent disappeara
 
 ## Canonical eras
 
-- **I. The Age of Amalgamation:** Before 7000–5000 B.A..
-- **II. The Age of Emerging Civilisations:** 4999–3000 B.A..
-- **III. The Age of Kingdoms and Confederations:** 2999–1500 B.A..
-- **IV. The Age of Fragmentation:** 1499–651 B.A..
-- **V. The Age of Catastrophe:** 650 B.A.–1 B.A..
+- **I. The Age of Amalgamation:** Before 7000–5000 B.A.
+- **II. The Age of Emerging Civilisations:** 4999–3000 B.A.
+- **III. The Age of Kingdoms and Confederations:** 2999–1500 B.A.
+- **IV. The Age of Fragmentation:** 1499–651 B.A.
+- **V. The Age of Catastrophe:** 650 B.A.–1 B.A.
 
 ## Selected chronological reference
 
@@ -122,6 +122,6 @@ Peace treaties followed the defeat of the Demons. Aurora's subsequent disappeara
 
 The full 61 entries of the pre-recorded source eras, including the open-ended ancestral period, appear in the [definitive master chronology](/Galatonia/articles/master-historical-chronology/).
 
-## References
+## References and editorial scope
 
-Canonical dates, era boundaries and event descriptions follow the definitive master chronology. Other historical context is retained from the existing article pending the broader lore audit.
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.

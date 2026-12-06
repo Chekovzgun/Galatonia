@@ -49,7 +49,7 @@ Recorded history witnessed the transformation of the Lorelei Conclaves into the 
 
 ### Loretician Empire
 
-An Elven imperial civilisation established around 567 A.Di. from the Lorelei Conclaves, with matriarchal historical traditions and established magical and industrial capabilities. The Lumos constitute an important Human ethnocultural community within the Empire. Its historical rivalries include two wars against the Archon Sphere and armed conflict with Gnomish civilisation.
+An Elven imperial civilisation established in 567 A.Di. from the Lorelei Conclaves, with matriarchal historical traditions and established magical and industrial capabilities. The Lumos constitute an important Human ethnocultural community within the Empire. Its historical rivalries include two wars against the Archon Sphere and armed conflict with Gnomish civilisation.
 
 ### Archon Sphere
 
@@ -57,7 +57,7 @@ The successor to the Arkos Empire following its third civil war. A council of ma
 
 ### Misan Republic
 
-Descended from Elven river settlements, the Republic was established in 761 A.Di. in connection with resistance to the second demonic incursion. Its riverine geography shapes its institutions, economy and military traditions. Communities associated with the Thalassian Concord inhabit waterways within its geographical boundaries.
+Descended from Elven river settlements, the Republic was established in 761 A.Di. following the Second Demonic Incursion (751–760 A.Di.). Its riverine geography shapes its institutions, economy and military traditions. Communities associated with the Thalassian Concord inhabit waterways within its geographical boundaries.
 
 ### Cradle Parliament
 
@@ -122,6 +122,31 @@ These historical relationships do not establish that any particular conflict is 
 
 The five principal peoples do not correspond directly to political boundaries. Lumos, Paradisians and Sofogos are Human ethnocultural groups rather than sovereign nations. High Elven identity, Dwarven ancestral smithing traditions and Mermaid variants do not inherently determine political allegiance.
 
-## References and editorial notes
+## Canonical historical reference
 
-Based on the available project context and previously migrated articles. The eight contemporary entries include groups of entities and representative institutions, not eight equivalent sovereign states. The Loretician founding around 567 A.Di. is supported by recovered user context. The full original political codices and master chronology have not been independently inspected.
+| Date | Event |
+| --- | --- |
+| 2900–2500 B.A. | [The Formation of the Sofogos League](/Galatonia/history/#event-024) |
+| 2400–2050 B.A. | [The Formation of Daelilai](/Galatonia/history/#event-028) |
+| 1500–1250 B.A. | [The Decline of Daelilai](/Galatonia/history/#event-039) |
+| 1 B.A. | [The Great Peace](/Galatonia/history/#event-061) |
+| 311–375 A.Di. | [The Formation of the Arkos Empire](/Galatonia/history/#event-076) |
+| 318 A.Di. | [The Foundation of the Mesomaic Matriarchy](/Galatonia/history/#event-077) |
+| 400–480 A.Di. | [The Institutionalisation of the Cradle Parliament](/Galatonia/history/#event-083) |
+| 567 A.Di. | [The Foundation of the Loretician Empire](/Galatonia/history/#event-092) |
+| 676 A.Di. | [The War of the Seas](/Galatonia/history/#event-097) |
+| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
+| 761 A.Di. | [The Foundation of the Misan Republic](/Galatonia/history/#event-107) |
+| 851 A.Di. | [The Great Settlement](/Galatonia/history/#event-115) |
+| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
+| 901–950 A.Di. | [The Age of Three Continental Powers](/Galatonia/history/#event-121) |
+| 1274–1282 A.Di. | [The First Loretician–Archon War](/Galatonia/history/#event-140) |
+| 1471 A.Di. | [The Outbreak of the Bushfire War](/Galatonia/history/#event-151) |
+| 1476 A.Di. | [The Conclusion of the Bushfire War](/Galatonia/history/#event-154) |
+| 1612 A.Di. | [The Second Loretician–Archon War](/Galatonia/history/#event-167) |
+| 1620 A.Di. | [The Armistice](/Galatonia/history/#event-174) |
+| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
+
+## References and editorial scope
+
+Historical dates and periodisation follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier nonchronological lore and original provenance are retained in repository history. This audit reconciles the supplied historical source without independently authenticating every other cultural, institutional or technical detail. No additional dates or political claims are invented.

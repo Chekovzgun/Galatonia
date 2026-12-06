@@ -87,6 +87,6 @@ Gunpowder did not displace magic. Magical disciplines support various technologi
 
 The source-era listing retains the original event order, including overlapping periods. The invention of gunpowder in 1127 A.Di. and the conclusion of the First Loretician–Archon War in 1282 A.Di. delimit the canonical Age of Gunpowder. The Modern Age begins in 1701 A.Di.; the storyline starts in 1762 A.Di. The 635-year difference between 1127 and 1762 is not the duration of this historical era.
 
-## References
+## References and editorial scope
 
-Historical era boundaries and event dates follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The descriptions of subsequent civilisation-specific technologies are retained from the earlier article and will be reviewed during the broader lore audit.
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.

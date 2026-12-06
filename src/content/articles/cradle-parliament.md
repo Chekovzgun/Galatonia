@@ -171,23 +171,6 @@ The existence of political parties within the Cradle Parliament does not make it
 
 Gnomish parties principally represent professional and ideological interests, while Misan political parties compete to determine the governing administration.
 
-## Working historical chronology
-
-The following dates derive from the previously proposed Gnomish historical chronology and remain provisional.
-
-| Date | Development |
-| --- | --- |
-| c. 2300–2000 B.A. | Development of golem-messenger consultations and the Cradle Forum |
-| c. 2000–1600 B.A. | Formation of professional unions |
-| c. 1600–1300 B.A. | Improvement of communication through bird-like messenger golems |
-| Age of Catastrophe | Wartime professional deliberation and cooperation |
-| c. 260–340 A.Di. | Introduction of the Aux Letter Sender |
-| c. 340–400 A.Di. | Development of permanent political parties |
-| c. 400–480 A.Di. | Emergence of the Cradle Parliament |
-| c. 480–560 A.Di. | Formation of specialist blocs |
-| c. 680–760 A.Di. | Consolidation of specialist-bloc consultation and deference |
-| 1762 A.Di. | Contemporary parliamentary institutions |
-
 ## Contemporary significance
 
 By 1762 A.Di., the Cradle Parliament remains the principal framework through which Gnomish civilisation coordinates professional interests, addresses collective concerns and conducts foreign diplomacy.
@@ -196,6 +179,30 @@ Its continued existence reflects the distinctive relationship between individual
 
 Although it performs functions commonly associated with national governments, the Cradle Parliament should not be classified as a conventional sovereign nation-state.
 
-## References and editorial notes
+## Canonical historical reference
 
-Based on available project context and earlier draft material. Professional parties, complementary blocs and diplomacy are supported by project context. The specific speakers, historical date ranges, example blocs and decision-making details remain working material pending original-source verification; no exact dates enter the master timeline.
+| Date | Event |
+| --- | --- |
+| 5000–4600 B.A. | [The Arrival of Paradisian Refugees in the Cradle](/Galatonia/history/#event-012) |
+| 4200–3800 B.A. | [The Institutionalisation of Human Indentured Servitude](/Galatonia/history/#event-016) |
+| 2600–2300 B.A. | [The Exploitation of Gnomes Abroad](/Galatonia/history/#event-026) |
+| 2300–2000 B.A. | [The First Cradle Diplomatic Forum](/Galatonia/history/#event-029) |
+| 2000–1600 B.A. | [The Rise of Gnomish Voluntary Unions](/Galatonia/history/#event-033) |
+| 1600–1300 B.A. | [The Expansion of Messenger Networks](/Galatonia/history/#event-037) |
+| 1300–1000 B.A. | [The Cradle's Diplomatic Recognition](/Galatonia/history/#event-041) |
+| 30–20 B.A. | [The Gnomish Military Forum](/Galatonia/history/#event-056) |
+| 180–260 A.Di. | [The Rise of Gnomish Ideological Unions](/Galatonia/history/#event-071) |
+| 260–340 A.Di. | [The Invention of the Aux Letter Sender](/Galatonia/history/#event-074) |
+| 340–400 A.Di. | [The Emergence of Gnomish Parties](/Galatonia/history/#event-079) |
+| 400–480 A.Di. | [The Institutionalisation of the Cradle Parliament](/Galatonia/history/#event-083) |
+| 480–560 A.Di. | [The Emergence of Specialist Blocs](/Galatonia/history/#event-088) |
+| 580–680 A.Di. | [The Expansion of Specialist Diplomacy](/Galatonia/history/#event-093) |
+| 680–760 A.Di. | [The Convention of Expert Deference](/Galatonia/history/#event-099) |
+| 1461–1470 A.Di. | [The Approach of the Bushfire War](/Galatonia/history/#event-150) |
+| 1471 A.Di. | [The Outbreak of the Bushfire War](/Galatonia/history/#event-151) |
+| 1476 A.Di. | [The Conclusion of the Bushfire War](/Galatonia/history/#event-154) |
+| 1756–1761 A.Di. | [The Intensification of Strategic Competition](/Galatonia/history/#event-195) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.

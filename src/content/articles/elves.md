@@ -82,7 +82,7 @@ Elven societies organised around matriarchal leadership and raiding traditions. 
 
 ### Misan
 
-Elven settlements established around river systems formed the foundations of the later Misan Republic.
+Elven settlements established around river systems formed the foundations of the later Misan Republic. The Growth of the Misantha Settlements occurred in 3500–2900 B.A.
 
 ### Arkos Empire
 
@@ -96,6 +96,25 @@ Aurora, an Elven hero, united Elves and other participating peoples against the 
 
 The Loretician Empire, Misan Republic and Archon Sphere represent distinct political and historical traditions with Elven origins. Their political identities should not be equated with a single racial allegiance. Their populations and institutions differ, and the Archon Sphere in particular encompasses multiple peoples.
 
-## References and editorial notes
+## Canonical historical reference
 
-Draft reconstructed from recovered user-established Elven lore dated 18 November 2026 and available project summaries. Original complete codex text was not retrieved. The distinction between ancestral and contemporary terminology, comparative descriptions and article organisation are editorial synthesis. Exact clan-era dates, additional anatomical characteristics and individual magical aptitude remain unspecified.
+| Date | Event |
+| --- | --- |
+| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
+| 2400–2050 B.A. | [The Formation of Daelilai](/Galatonia/history/#event-028) |
+| 2050–1700 B.A. | [The Flourishing of Daelilai](/Galatonia/history/#event-032) |
+| 1850–1500 B.A. | [The Expansion of the Lorelei Conclaves](/Galatonia/history/#event-035) |
+| 1500–1250 B.A. | [The Decline of Daelilai](/Galatonia/history/#event-039) |
+| 1250–950 B.A. | [The Consolidation of the Daelilai Successor States](/Galatonia/history/#event-042) |
+| 311–375 A.Di. | [The Formation of the Arkos Empire](/Galatonia/history/#event-076) |
+| 491–540 A.Di. | [The Lorelei Frontier Campaigns](/Galatonia/history/#event-089) |
+| 567 A.Di. | [The Foundation of the Loretician Empire](/Galatonia/history/#event-092) |
+| 761 A.Di. | [The Foundation of the Misan Republic](/Galatonia/history/#event-107) |
+| 843–851 A.Di. | [The Third Arkos Civil War](/Galatonia/history/#event-114) |
+| 851 A.Di. | [The Great Settlement](/Galatonia/history/#event-115) |
+| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
+| 901–950 A.Di. | [The Age of Three Continental Powers](/Galatonia/history/#event-121) |
+
+## References and editorial scope
+
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.

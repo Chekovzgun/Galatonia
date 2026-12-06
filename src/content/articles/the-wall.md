@@ -5,7 +5,7 @@ section: geography
 status: placeholder
 infobox:
   "Type": "Defensive structure"
-  "Construction period": "Age of Catastrophe"
+  "Construction period": "25–5 B.A."
   "Location": "Mountainous bottleneck associated with the Archon Sphere and the Cradle"
   "Principal contributors": "Gnomish engineers, planners and golems; Dwarven metal suppliers"
   "Historical association": "Aurora's Alliance"
@@ -32,7 +32,7 @@ related:
   - dwarven-historical-chronology
   - master-historical-chronology
 ---
-The **Wall** is a monumental defensive structure constructed during the Age of Catastrophe as part of Aurora's alliance against the Demons.
+The **Wall**, also called the Great Wall in the master chronology, is a monumental defensive structure constructed in 25–5 B.A. during the Age of Catastrophe as part of Aurora's alliance against the Demons.
 
 Situated within a narrow mountainous bottleneck between the Archon Sphere and the Cradle, the Wall separates the principal inhabited continental region from the demonic territories beyond.
 
@@ -104,7 +104,7 @@ Lumos engineers participated in the broader allied engineering effort during the
 
 Cooperation between Lumos and Gnomish engineers was sometimes strained.
 
-Their precise responsibilities in the construction of the Wall remain undocumented.
+The definitive chronology states that Elven magical specialists and Human engineers participated extensively; the precise distribution of their responsibilities remains unspecified.
 
 ## Defensive significance
 
@@ -130,7 +130,7 @@ Aurora's subsequent disappearance marked the beginning of recorded history in 1 
 
 ### Second Demonic Incursion
 
-The [Misan Republic](/Galatonia/articles/misan-republic/) was established in 761 A.Di. following resistance against the Second Demonic Incursion.
+The [Misan Republic](/Galatonia/articles/misan-republic/) was established in 761 A.Di. following resistance against the Second Demonic Incursion of 751–760 A.Di.
 
 The available historical material does not establish whether this incursion involved a breach of the Wall, an alternative route into inhabited territories or another means of demonic emergence.
 
@@ -143,21 +143,6 @@ By 1762 A.Di., the Wall remains an established geographical and historical landm
 Its contemporary ownership, administrative jurisdiction, maintenance responsibilities and military establishments remain unspecified.
 
 Its proximity to the Archon Sphere and the Cradle does not independently establish exclusive ownership by either civilisation.
-
-## Historical chronology
-
-| Date | Development |
-| --- | --- |
-| 650 B.A. | Beginning of the Age of Catastrophe |
-| 30 B.A. | Formation of Aurora's Alliance |
-| Age of Catastrophe | Construction of the Wall |
-| 2 B.A. | Defeat of the demonic threat |
-| 1 B.A. | Great Peace |
-| 1 A.Di. | Aurora's disappearance and beginning of recorded history |
-| 761 A.Di. | Establishment of the Misan Republic following resistance against the Second Demonic Incursion |
-| 1762 A.Di. | Contemporary setting |
-
-The principal pre-recorded dates follow the existing working master chronology. The precise commencement and completion dates of the Wall's construction remain unassigned.
 
 ## Cartographical representation
 
@@ -183,6 +168,22 @@ Its historical significance derives not only from its defensive purpose but also
 
 It represents an enduring geographical reminder of the circumstances that preceded the establishment of recorded history.
 
-## References and editorial notes
+## Canonical historical reference
 
-The Age of Catastrophe article was directly reread on the Batch 04 branch, together with relevant passages in the Atlas of the Known World and The Cradle. The available project context supports the Gnomish engineering and Dwarven material contributions; geographical conventions and colour descriptions carry forward the earlier atlas draft. The original master map image and complete original discussions were not independently inspected in this turn. The historical milestone dates are retained as working chronology. The precise defensive significance of terrain and the broader cultural interpretation are editorial synthesis. No new construction dates, structural specifications, garrisons, contemporary ownership or demonic routes are established. The second incursion is not treated as proof of a breach of the Wall. The master timeline remains unchanged.
+| Date | Event |
+| --- | --- |
+| 650 B.A. | [The Beginning of the Age of Catastrophe](/Galatonia/history/#event-047) |
+| 350–150 B.A. | [The First Demonic Incursion](/Galatonia/history/#event-050) |
+| 30 B.A. | [The Formation of Aurora's Alliance](/Galatonia/history/#event-055) |
+| 30–20 B.A. | [The Gnomish Military Forum](/Galatonia/history/#event-056) |
+| 25–10 B.A. | [The Great Coalition Campaigns](/Galatonia/history/#event-057) |
+| 25–5 B.A. | [The Construction of the Great Wall](/Galatonia/history/#event-058) |
+| 2 B.A. | [The Defeat of the Demonic Threat](/Galatonia/history/#event-060) |
+| 1 B.A. | [The Great Peace](/Galatonia/history/#event-061) |
+| 1 A.Di. | [Aurora's Disappearance](/Galatonia/history/#event-062) |
+| 751–760 A.Di. | [The Second Demonic Incursion](/Galatonia/history/#event-106) |
+| 761 A.Di. | [The Foundation of the Misan Republic](/Galatonia/history/#event-107) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.

@@ -9,7 +9,7 @@ infobox:
   "Political organisation": "Matriarchal communities"
   "Principal practices": "Raiding and pillaging"
   "Successor": "Loretician Empire"
-  "Imperial transition": "c. 567 A.Di."
+  "Imperial transition": "567 A.Di."
 related:
   - nations-and-civilisations
   - daelilai
@@ -35,7 +35,7 @@ The **Lorelei Conclaves** were a collection of matriarchal Elven communities tha
 
 Distinguished by their martial culture, raiding practices and territorial expansion, the Conclaves represented a fundamentally different tradition of Elven civilisation from the commercially oriented Daelilai.
 
-Their continued expansion eventually culminated in the establishment of the Loretician Empire around 567 A.Di.
+Their continued expansion eventually culminated in the establishment of the Loretician Empire in 567 A.Di.
 
 ## Origins
 
@@ -130,7 +130,7 @@ The precise boundaries and stages of this expansion remain reserved for dedicate
 
 ## Establishment of the Loretician Empire
 
-Around 567 A.Di., the Lorelei Conclaves developed into the Loretician Empire.
+In 567 A.Di., the Lorelei Conclaves developed into the Loretician Empire.
 
 This transformation marked the emergence of an imperial political entity from the earlier matriarchal communities.
 
@@ -148,17 +148,26 @@ Their integration of Human populations, particularly the Lumos, also contributed
 
 Although the Conclaves ceased to exist as an independent political arrangement, their matriarchal and martial traditions remain important to understanding Loretician history.
 
-## Historical chronology
 
-| Period | Development |
 | --- | --- |
 | Pre-recorded Age of Clans | Emergence of the Lorelei Conclaves |
 | Pre-recorded era | Development of raiding and territorial expansion |
 | Pre-recorded era | Destruction of the Daelilai through external pressure and internal conflict |
 | Age of Catastrophe | Participation in the broader resistance against the Demons |
 | Recorded era | Expansion into the Direwolf Forests and Aglecian Mountain Range |
-| c. 567 A.Di. | Establishment of the Loretician Empire |
+| 567 A.Di. | Establishment of the Loretician Empire |
 
-## References and editorial notes
+## Canonical historical reference
 
-Based on available project context and the existing draft. The matriarchal raiding tradition and transition into the Loretician Empire are supported by project context; a recovered user statement supports the approximate 567 A.Di. founding date. The precise expansion geography, hierarchy and earlier chronology remain subject to original-source verification.
+| Date | Event |
+| --- | --- |
+| 2600–2300 B.A. | [The Exploitation of Gnomes Abroad](/Galatonia/history/#event-026) |
+| 1850–1500 B.A. | [The Expansion of the Lorelei Conclaves](/Galatonia/history/#event-035) |
+| 1500–1250 B.A. | [The Decline of Daelilai](/Galatonia/history/#event-039) |
+| 491–540 A.Di. | [The Lorelei Frontier Campaigns](/Galatonia/history/#event-089) |
+| 537–566 A.Di. | [The Consolidation of Imperial and Industrial Institutions](/Galatonia/history/#event-091) |
+| 567 A.Di. | [The Foundation of the Loretician Empire](/Galatonia/history/#event-092) |
+
+## References and editorial scope
+
+Historical dates and periodisation follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier nonchronological lore and original provenance are retained in repository history. This audit reconciles the supplied historical source without independently authenticating every other cultural, institutional or technical detail. No additional dates or political claims are invented.

@@ -8,7 +8,7 @@ infobox:
   "Ethnocultural association": "Sofogos"
   "Government": "Principality of Princes; confederation"
   "Major conflict": "War of the Seas (676 A.Di.)"
-  "Successor": "Algonian Tri-City Kingdom (719 A.Di., working chronology)"
+  "Successor": "Algonian Tri-City Kingdom (719 A.Di.)"
 related:
   - nations-and-civilisations
   - humans
@@ -197,7 +197,7 @@ Under Algion, the League was eventually dissolved.
 
 ## Establishment of the Algonian Tri-City Kingdom
 
-In the working chronology, 719 A.Di. is the proposed year in which Algion established the Algonian Tri-City Kingdom, centred upon three cities:
+The League dissolved in 715–719 A.Di. Algion established the Algonian Tri-City Kingdom in 719 A.Di., centred upon three fortified hilltop cities:
 
 | City | Significance |
 | --- | --- |
@@ -211,18 +211,6 @@ Unlike its predecessor, Algonia constituted a kingdom rather than a confederatio
 
 Its subsequent political and military development is addressed in the dedicated article on the Algonian Tri-City Kingdom.
 
-## Historical chronology
-
-| Date | Development |
-| --- | --- |
-| Pre-recorded era | Development of independent Sofogos coastal communities |
-| Date unassigned | Formation of the League of Principalities |
-| 676 A.Di. | War of the Seas and decisive Mesomaic victory |
-| After 676 A.Di. | Reparations, coastal territorial cessions and further inland hostilities |
-| Late League period | Rise of Hero Algion and dissolution of the League |
-| 719 A.Di. (provisional) | Establishment of the Algonian Tri-City Kingdom |
-| 1762 A.Di. | Historical legacy preserved through Algonia and dispersed Sofogos communities |
-
 ## Historical legacy
 
 The League of Principalities occupies an important position in the history of Human self-determination.
@@ -233,6 +221,24 @@ Its eventual collapse demonstrated the difficulties of maintaining a confederati
 
 Although the League ceased to exist, its cultural and political legacy survived through the Algonian Tri-City Kingdom, the Sofogos ethnocultural community and Human populations inhabiting former League territories.
 
-## References and editorial notes
+## Canonical historical reference
 
-Recovered user context confirms that the League was formed primarily against Mermaid aggression. Other details follow earlier project drafts, including the existing 676 A.Di. defeat date. The proposed 719 A.Di. Algonian foundation is provisional; exact dissolution date and original war-title spelling could not be independently recovered. War of the Seas is the editorial display spelling; the timeline ID is retained.
+| Date | Event |
+| --- | --- |
+| 3600–2900 B.A. | [The Development of the Sofogos Principalities](/Galatonia/history/#event-019) |
+| 2900–2500 B.A. | [The Formation of the Sofogos League](/Galatonia/history/#event-024) |
+| 2450 B.A. | [The Beginning of Organised League–Mermaid Warfare](/Galatonia/history/#event-027) |
+| 2300 B.A. | [The Agreements of the Outer Shoals](/Galatonia/history/#event-030) |
+| 1350–1150 B.A. | [The Era of Maritime Accommodation](/Galatonia/history/#event-040) |
+| 18 A.Di. | [The First Oceanic Coastal Occupations](/Galatonia/history/#event-063) |
+| 37–62 A.Di. | [The First Coastal Wars](/Galatonia/history/#event-064) |
+| 603–669 A.Di. | [The Escalation of Maritime Restrictions](/Galatonia/history/#event-095) |
+| 676 A.Di. | [The War of the Seas](/Galatonia/history/#event-097) |
+| 677–690 A.Di. | [The Great Coastal Displacement](/Galatonia/history/#event-098) |
+| 691–705 A.Di. | [The Inland Encroachment Wars](/Galatonia/history/#event-101) |
+| 706–714 A.Di. | [The Campaigns of Algion](/Galatonia/history/#event-103) |
+| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
+
+## References and editorial scope
+
+Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.
