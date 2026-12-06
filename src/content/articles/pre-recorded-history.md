@@ -39,6 +39,15 @@ related:
   - the-cradle
   - direwolf-forests
   - aglecian-mountain-range
+  - concordant-calendar
+  - dating-conventions
+  - historical-eras
+  - elven-historical-chronology
+  - human-historical-chronology
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
 **Pre-recorded History** encompasses approximately seven thousand years between the Amalgamation and Aurora's disappearance in 1 A.Di. Surviving peoples recovered from the destruction of their former realities and established the foundations of their civilisations.
 

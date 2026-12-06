@@ -19,6 +19,7 @@ related:
   - elves
   - pre-recorded-history
   - galatonia-in-1762
+  - elven-historical-chronology
 ---
 The **Aglecian Mountain Range** is a geographical region of the Known World historically associated with the expansionist campaigns of the Lorelei Conclaves preceding the establishment of the Loretician Empire.
 

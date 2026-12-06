@@ -26,6 +26,8 @@ related:
   - geography-of-the-known-world
   - atlas-of-the-known-world
   - galatonia-in-1762
+  - human-historical-chronology
+  - mermaid-historical-chronology
 ---
 The **Mesomaic Coastal Territories** comprise mainland coastal regions brought under the authority of the Mesomaic Matriarchy through its territorial expansion and historical conflicts with the League of Principalities.
 

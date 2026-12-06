@@ -31,6 +31,9 @@ related:
   - dwarven-city-states
   - council-of-city-elders
   - the-wall
+  - historical-eras
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
 ---
 The **Dwarves** are one of the five principal peoples of the Known World. Their civilisation is distinguished by subterranean settlements, communal responsibilities, independent city-states and specialised smithing traditions.
 

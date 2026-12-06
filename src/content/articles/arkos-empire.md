@@ -26,6 +26,10 @@ related:
   - dwarven-city-states
   - lorelei-conclaves
   - archon-territories
+  - elven-historical-chronology
+  - human-historical-chronology
+  - dwarven-historical-chronology
+  - master-historical-chronology
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 

@@ -21,6 +21,17 @@ related:
   - thalassian-concord
   - misantha-river
   - the-wall
+  - concordant-calendar
+  - months-of-the-year
+  - days-of-the-week
+  - dating-conventions
+  - historical-eras
+  - elven-historical-chronology
+  - human-historical-chronology
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
 The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history of the Known World. The day of her disappearance established the chronological reference for the new era, beginning in 1 A.Di.
 

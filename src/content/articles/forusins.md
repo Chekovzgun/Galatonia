@@ -16,6 +16,7 @@ related:
   - pre-recorded-history
   - lekoa
   - dwarven-city-states
+  - dwarven-historical-chronology
 ---
 The **Forusins** are one of the three ancestral Dwarven peoples. Their defining manufacturing discipline, Mana Imbuement, involves introducing mana into materials during forging. Alongside Ozimanthus Runic Smithing and Lekoa Composite Smithing, it constitutes a foundation of Dwarven manufacturing.
 

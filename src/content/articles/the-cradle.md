@@ -26,6 +26,7 @@ related:
   - galatonia-in-1762
   - the-wall
   - archon-territories
+  - gnomish-historical-chronology
 ---
 The **Cradle** is a mountainous region situated east of the Archon Sphere, constituting the principal geographical homeland of Gnomish civilisation.
 

@@ -13,7 +13,8 @@ const peoples = ['races-and-peoples', 'elves', 'high-elves', 'world-tree', 'huma
   'ozimanthus', 'forusins', 'lekoa', 'mermaids', 'oceanic-mermaids', 'river-mermaids'];
 const nations = ["nations-and-civilisations","daelilai","lorelei-conclaves","loretician-empire","arkos-empire","archon-sphere","misan-republic","cradle-parliament","league-of-principalities","algonian-tri-city-kingdom","dwarven-city-states","council-of-city-elders","mesomaic-matriarchy","thalassian-concord"];
 const geography = ["geography-of-the-known-world","atlas-of-the-known-world","the-cradle","misantha-river","the-wall","direwolf-forests","aglecian-mountain-range","archon-territories","rukia","sodono","revitide","mesomaic-coastal-territories"];
-routes.push(...[...foundational, ...peoples, ...nations, ...geography].map(id => 'articles/' + id + '/'));
+const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week","dating-conventions","historical-eras","elven-historical-chronology","human-historical-chronology","gnomish-historical-chronology","dwarven-historical-chronology","mermaid-historical-chronology","master-historical-chronology"];
+routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
@@ -38,9 +39,9 @@ await access(new URL('pagefind/pagefind-entry.json', root));
 console.log('Verified ' + routes.length + ' static routes, project-site links, article layout and search assets.');
 
 
-// Validate the reciprocal relationship graph for all four migrated batches.
-const articleIds = [...foundational, ...peoples, ...nations, ...geography];
-assert.equal(articleIds.length, 53);
+// Validate the reciprocal relationship graph for all five migrated batches.
+const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology];
+assert.equal(articleIds.length, 64);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -60,3 +61,35 @@ for (const [id, targets] of graph) {
   }
 }
 console.log('Verified ' + [...graph.values()].reduce((n, targets) => n + targets.length, 0) + ' reciprocal related-article references.');
+
+
+// Proposed calendar data must remain documentary, not active.
+const calendar = JSON.parse(await readFile(new URL('../src/data/calendar.json', import.meta.url), 'utf8'));
+assert.deepEqual(calendar, {configured:false, months:Array(12).fill(null), weekdays:[], epoch:null, leapRule:null, yearZero:false});
+const sourceArticle = id => readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
+const monthSource = await sourceArticle('months-of-the-year');
+const months = [...monthSource.matchAll(/^\| (\d+) \| ([A-Za-z]+) \| (\d+) \| (\d+) \|$/gm)]
+  .map(([, n, name, ordinary, leap]) => [Number(n),name,Number(ordinary),Number(leap)]);
+assert.equal(months.length, 12);
+assert.deepEqual(months.map(m=>m[0]), Array.from({length:12}, (_,i)=>i+1));
+assert.deepEqual(months.map(m=>m[1]), ['Aurelis','Vaelis','Thalen','Elaris','Sylven','Lumeris','Solanis','Avaris','Serath','Velaris','Morven','Nivaris']);
+assert.deepEqual(months.map(m=>m[2]), [31,28,31,30,31,30,31,31,30,31,30,31]);
+assert.deepEqual(months.map(m=>m[3]), [31,29,31,30,31,30,31,31,30,31,30,31]);
+assert.equal(months.reduce((n,m)=>n+m[2],0),365);
+assert.equal(months.reduce((n,m)=>n+m[3],0),366);
+const weekdays = [...(await sourceArticle('days-of-the-week')).matchAll(/^\| (?:First|Second|Third|Fourth|Fifth|Sixth|Seventh) \| ([A-Za-z]+) \|$/gm)].map(m=>m[1]);
+assert.deepEqual(weekdays,['Dawneday','Earthday','Forgeday','Tideday','Starday','Hearthday','Restday']);
+assert.equal(weekdays.length*24,168);
+assert.equal(7000+1762-1,8761);
+assert.equal(1762-1127,635);
+for (const id of chronology) assert.match(await sourceArticle(id), /^status: placeholder$/m);
+const timeline = JSON.parse(await readFile(new URL('../src/data/timeline.json', import.meta.url),'utf8'));
+assert.equal(timeline.events.length,12);
+assert.deepEqual(timeline.events.map(e=>e.date.kind==='dated'?e.date.year:e.date.label),['7000 B.A.','3000 B.A.','650 B.A.','30 B.A.','2 B.A.','1 B.A.',1,567,676,761,1127,1762]);
+assert.deepEqual(timeline.events.filter(e=>e.date.approximate).map(e=>e.id),['amalgamation','dwarven-emergence','loretician-empire','gunpowder']);
+const master = await sourceArticle('master-historical-chronology');
+assert.match(master, /Additional provisional dated developments": "17"/);
+assert.equal((master.match(/^\| .* \| Provisional \|$/gm)||[]).length,13);
+assert.equal((master.match(/^\| c\. \d+–\d+ B\.A\. \| .* \|$/gm)||[]).length,3);
+assert.match(master,/c\. 4000 B\.A\. — Mermaid multi-pack formations/);
+console.log('Verified proposed calendar arithmetic, unconfigured active calendar, unchanged dated milestones, 17 provisional developments and draft designations.');

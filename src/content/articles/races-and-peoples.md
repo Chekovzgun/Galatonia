@@ -30,6 +30,7 @@ related:
   - oceanic-mermaids
   - river-mermaids
   - nations-and-civilisations
+  - master-historical-chronology
 ---
 The Known World is inhabited by five principal peoples: **Elves, Humans, Gnomes, Dwarves and Mermaids**. Their populations descend from survivors of the Amalgamation, which brought formerly separate realities together.
 

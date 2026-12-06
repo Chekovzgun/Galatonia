@@ -23,6 +23,7 @@ related:
   - galatonia-in-1762
   - sodono
   - revitide
+  - human-historical-chronology
 ---
 **Rukia** is one of the three constituent cities of the Algonian Tri-City Kingdom, alongside Sodono and Revitide.
 

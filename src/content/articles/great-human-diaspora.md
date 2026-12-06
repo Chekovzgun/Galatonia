@@ -31,6 +31,9 @@ related:
   - rukia
   - sodono
   - revitide
+  - human-historical-chronology
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
 ---
 The **Great Human Diaspora** describes the widespread dispersal of Human populations following the [Amalgamation](/Galatonia/articles/the-amalgamation/). Humans originated from numerous realities and became the most geographically scattered of the five principal peoples. Many survived as minorities among other peoples, while numerous enclaves were destroyed, enslaved or assimilated.
 

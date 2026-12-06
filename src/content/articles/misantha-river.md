@@ -21,6 +21,8 @@ related:
   - age-of-catastrophe
   - beginning-of-recorded-history
   - galatonia-in-1762
+  - elven-historical-chronology
+  - mermaid-historical-chronology
 ---
 The **Misantha River** is a historically significant freshwater river associated with the western continental region of the Known World and the development of the Misan Republic.
 

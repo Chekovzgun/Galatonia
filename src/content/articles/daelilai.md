@@ -25,6 +25,11 @@ related:
   - dwarven-city-states
   - direwolf-forests
   - archon-territories
+  - historical-eras
+  - elven-historical-chronology
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
+  - master-historical-chronology
 ---
 The **Daelilai** was an ancient Elven political community consisting of loosely affiliated clans governed by a council of High Elves.
 

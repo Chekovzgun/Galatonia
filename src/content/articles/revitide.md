@@ -20,6 +20,7 @@ related:
   - geography-of-the-known-world
   - atlas-of-the-known-world
   - galatonia-in-1762
+  - human-historical-chronology
 ---
 **Revitide** is one of the three constituent cities of the Algonian Tri-City Kingdom, alongside Rukia and Sodono.
 

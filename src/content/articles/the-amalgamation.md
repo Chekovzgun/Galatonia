@@ -25,6 +25,13 @@ related:
   - mermaids
   - oceanic-mermaids
   - river-mermaids
+  - historical-eras
+  - elven-historical-chronology
+  - human-historical-chronology
+  - gnomish-historical-chronology
+  - dwarven-historical-chronology
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
 The **Amalgamation** was the primordial cosmological event through which fragments of countless previously independent realities converged into a single existence. It predates recorded history by approximately seven millennia.
 

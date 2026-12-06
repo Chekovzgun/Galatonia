@@ -33,6 +33,12 @@ related:
   - misantha-river
   - the-wall
   - archon-territories
+  - historical-eras
+  - elven-historical-chronology
+  - human-historical-chronology
+  - dwarven-historical-chronology
+  - mermaid-historical-chronology
+  - master-historical-chronology
 ---
 The **Misan Republic** is a riverine political entity of the Known World, established in 761 A.Di. following the successful resistance against the Second Demonic Incursion along the Misantha River.
 
