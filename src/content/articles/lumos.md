@@ -22,6 +22,7 @@ related:
   - human-historical-chronology
   - gnomish-historical-chronology
   - religion-and-pantheons
+  - gorgonian-faith
 ---
 The **Lumos** are one of the three principal Human ethnocultural groups. Their identity developed in the northern regions following the Amalgamation and is associated with technological ingenuity, worship of Gorgos and integration into Loretician civilisation.
 
@@ -40,6 +41,8 @@ Machinery and magic are both regarded as expressions of innovation, rather than 
 ## Religion
 
 ### Gorgos
+
+See [Gorgos and the Gorgonian Faith](/Galatonia/articles/gorgonian-faith/) for the dedicated religious reference.
 
 Gorgos, the God of Innovation, is the principal deity associated with Lumos religious traditions. Both machinery and magic constitute legitimate expressions of Innovation in the Gorgonian faith.
 
