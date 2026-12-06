@@ -19,6 +19,9 @@ related:
   - humans
   - galatonia-in-1762
   - river-mermaids
+  - league-of-principalities
+  - mesomaic-matriarchy
+  - thalassian-concord
 ---
 The **Oceanic Mermaids** are one of the two principal variants of the Mermaid species, distinguished by adaptation to saltwater environments, territorial maritime culture and increasingly centralised political organisation. Their historical development culminated in the Mesomaic Matriarchy.
 
@@ -64,7 +67,7 @@ The Matriarchy is governed by a Quintessa, supported by Hexadoras and Quadridora
 
 ## Relations with surface civilisations
 
-The Mesomaic Matriarchy sought coastal territories belonging to the League of Principalities as maritime buffer zones. The League suffered defeat in the War of Seas in 676 A.Di. Human populations in conquered territories came under Mesomaic authority and experienced cultural integration alongside political subordination.
+The Mesomaic Matriarchy sought coastal territories belonging to the League of Principalities as maritime buffer zones. The League suffered defeat in the War of the Seas in 676 A.Di. Human populations in conquered territories came under Mesomaic authority and experienced cultural integration alongside political subordination.
 
 ## Relations with River Mermaids
 
@@ -81,7 +84,7 @@ The following chronology retains previously proposed dates as provisional where 
 | Age of Catastrophe | Independent maritime resistance against the Demons |
 | 318 A.Di. | Establishment of the Mesomaic Matriarchy (provisional) |
 | 342 A.Di. | Vote of Pursuance (provisional) |
-| 676 A.Di. | Defeat of the League of Principalities in the War of Seas |
+| 676 A.Di. | Defeat of the League of Principalities in the War of the Seas |
 | 1762 A.Di. | Contemporary setting |
 
 ## Contemporary civilisation

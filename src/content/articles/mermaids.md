@@ -21,6 +21,10 @@ related:
   - galatonia-in-1762
   - oceanic-mermaids
   - river-mermaids
+  - misan-republic
+  - league-of-principalities
+  - mesomaic-matriarchy
+  - thalassian-concord
 ---
 The **Mermaids** are one of the five principal peoples of the Known World, distinguished by aquatic physiology, predominantly female populations, martial cultures and matriarchal social organisation. Although originating from multiple pre-Amalgamation realities, they constitute a comparatively homogeneous species. Oceanic and River Mermaids are variants of the same species adapted to different aquatic environments.
 
@@ -79,7 +83,7 @@ River Mermaid communities maintain particularly close geographical associations 
 
 ## Relations with other peoples
 
-River Mermaid communities participated in Aurora's alliance against the Demons, whereas Oceanic Mermaids resisted independently. During recorded history, conflict between the Mesomaic Matriarchy and the League of Principalities culminated in the War of Seas and the conquest of Human coastal territories. Human populations under Mesomaic authority subsequently experienced cultural integration alongside political subordination.
+River Mermaid communities participated in Aurora's alliance against the Demons, whereas Oceanic Mermaids resisted independently. During recorded history, conflict between the Mesomaic Matriarchy and the League of Principalities culminated in the War of the Seas and the conquest of Human coastal territories. Human populations under Mesomaic authority subsequently experienced cultural integration alongside political subordination.
 
 Relations with surface societies also encompass technological exchange and religious interaction.
 

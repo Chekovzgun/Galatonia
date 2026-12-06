@@ -20,6 +20,14 @@ related:
   - mermaids
   - oceanic-mermaids
   - dwarves
+  - daelilai
+  - arkos-empire
+  - archon-sphere
+  - misan-republic
+  - league-of-principalities
+  - algonian-tri-city-kingdom
+  - dwarven-city-states
+  - mesomaic-matriarchy
 ---
 **Humans** are one of the five principal peoples of the Known World. Their history is distinguished by widespread displacement following the Amalgamation, the development of separate ethnocultural communities and their varied relationships with other peoples.
 
@@ -61,7 +69,7 @@ The Arkos Empire maintained a racial hierarchy in which Humans occupied subordin
 
 ### League of Principalities
 
-The League of Principalities was a Human confederation. Its defeat in the War of Seas in 676 A.Di. and subsequent loss of coastal territory contributed to its dissolution. Human populations in former League territories came under Mesomaic influence. The exact date of dissolution is not assigned here.
+The League of Principalities was a Human confederation. Its defeat in the War of the Seas in 676 A.Di. and subsequent loss of coastal territory contributed to its dissolution. Human populations in former League territories came under Mesomaic influence. The exact date of dissolution is not assigned here.
 
 ### Algonian Tri-City Kingdom
 
@@ -83,4 +91,4 @@ By 1762 A.Di., Humans inhabit numerous civilisations rather than constituting a 
 
 ## References and editorial notes
 
-Draft synthesis of available Interactive Story project context, principally the Humans discussion of 18 November 2026 and subsequent Dwarven and Mermaid discussions. The complete original Human codex has not been directly inspected for this entry. The War of Seas date follows the Batch 01 reviewed working chronology. No additional dates, biological rules or ethnocultural groups are introduced. Specific histories of the Lumos, Paradisians, Sofogos and diaspora are reserved for dedicated articles.
+Draft synthesis of available Interactive Story project context, principally the Humans discussion of 18 November 2026 and subsequent Dwarven and Mermaid discussions. The complete original Human codex has not been directly inspected for this entry. The War of the Seas date follows the Batch 01 reviewed working chronology. No additional dates, biological rules or ethnocultural groups are introduced. Specific histories of the Lumos, Paradisians, Sofogos and diaspora are reserved for dedicated articles.

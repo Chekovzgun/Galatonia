@@ -21,6 +21,17 @@ related:
   - mermaids
   - oceanic-mermaids
   - river-mermaids
+  - nations-and-civilisations
+  - loretician-empire
+  - arkos-empire
+  - archon-sphere
+  - misan-republic
+  - cradle-parliament
+  - league-of-principalities
+  - algonian-tri-city-kingdom
+  - dwarven-city-states
+  - mesomaic-matriarchy
+  - thalassian-concord
 ---
 The year **1762 A.Di.** is the contemporary reference point of the Known World and the commencement of the storyline. Approximately nine millennia after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.
 
@@ -28,7 +39,7 @@ The year **1762 A.Di.** is the contemporary reference point of the Known World a
 
 ### Loretician Empire
 
-An Elven empire descended from the Lorelei Conclaves, distinguished by its magical and military-industrial traditions. The Lumos are an important Human ethnocultural community. The Empire has fought two wars against the Archon Sphere and an armed conflict with Gnomish civilisation.
+An Elven empire established around 567 A.Di. from the Lorelei Conclaves, distinguished by its magical and military-industrial traditions. The Lumos are an important Human ethnocultural community. The Empire has fought two wars against the Archon Sphere and an armed conflict with Gnomish civilisation.
 
 ### Archon Sphere
 
@@ -60,7 +71,7 @@ A loose confederation of River Mermaid communities, whose constituent matriarchs
 
 ## Former political entities
 
-The Daelilai, Lorelei Conclaves, Arkos Empire and League of Principalities no longer exist as contemporary independent political entities. Their historical legacies persist. In particular, the League dissolved following its defeat, territorial losses, inland encroachment and internal dysfunction. The League lost the War of Seas in 676 A.Di.; its subsequent dissolution under Algion preceded the formation of Algonia.
+The Daelilai, Lorelei Conclaves, Arkos Empire and League of Principalities no longer exist as contemporary independent political entities. Their historical legacies persist. In particular, the League dissolved following its defeat, territorial losses, inland encroachment and internal dysfunction. The League lost the War of the Seas in 676 A.Di.; its subsequent dissolution under Algion preceded the formation of Algonia.
 
 ## International relations
 
@@ -80,4 +91,4 @@ Elves, Humans, Gnomes, Dwarves and Mermaids comprise the five principal peoples.
 
 ## References and editorial notes
 
-Reconstructed from recovered user-established statements in the Interactive Story Humans discussion (18 November 2026), Mermaid discussion (20 November 2026), technology discussion (22 November 2026), Archon military discussion (23 November 2026), and accepted contemporary political roster in the world-map discussion (29 November 2026). Complete original transcripts have not been reviewed. The War of Seas date (676 A.Di.) and city names are supported by recovered user statements. The exact dates of the League's dissolution and Algonia's founding remain unspecified. Galatonia is retained as the encyclopaedia title, not asserted as the confirmed in-world name. This overview does not establish active wars, new political entities or new canonical events.
+Reconstructed from recovered user-established statements in the Interactive Story Humans discussion (18 November 2026), Mermaid discussion (20 November 2026), technology discussion (22 November 2026), Archon military discussion (23 November 2026), and accepted contemporary political roster in the world-map discussion (29 November 2026). Complete original transcripts have not been reviewed. The War of the Seas date (676 A.Di.) and city names are supported by recovered user statements. The exact dates of the League's dissolution and Algonia's founding remain unspecified. Galatonia is retained as the encyclopaedia title, not asserted as the confirmed in-world name. This overview does not establish active wars, new political entities or new canonical events.

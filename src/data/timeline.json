@@ -171,8 +171,28 @@
       "article": "beginning-of-recorded-history"
     },
     {
+      "id": "loretician-empire",
+      "title": "Establishment of the Loretician Empire",
+      "era": "recorded",
+      "order": 75,
+      "description": "The Lorelei Conclaves developed into the Loretician Empire around 567 A.Di., following their earlier territorial expansion.",
+      "category": "Political development",
+      "date": {
+        "kind": "dated",
+        "year": 567,
+        "approximate": true
+      },
+      "races": [
+        "Elves"
+      ],
+      "civilisations": [
+        "Loretician Empire"
+      ],
+      "article": "loretician-empire"
+    },
+    {
       "id": "war-of-seas",
-      "title": "War of Seas: defeat of the League of Principalities",
+      "title": "War of the Seas: defeat of the League of Principalities",
       "era": "recorded",
       "order": 80,
       "description": "The League's defeat preceded its subsequent dissolution and the establishment of the Algonian Tri-City Kingdom. The precise dissolution and founding dates are not assigned here.",
@@ -189,7 +209,7 @@
         "League of Principalities",
         "Mesomaic Matriarchy"
       ],
-      "article": "galatonia-in-1762"
+      "article": "league-of-principalities"
     },
     {
       "id": "misan-republic",
@@ -210,7 +230,7 @@
       "civilisations": [
         "Misan Republic"
       ],
-      "article": "beginning-of-recorded-history"
+      "article": "misan-republic"
     },
     {
       "id": "gunpowder",
