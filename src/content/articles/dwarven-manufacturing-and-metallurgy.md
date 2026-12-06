@@ -21,6 +21,7 @@ related:
   - dwarven-historical-chronology
   - gnomish-magi-technology
   - master-historical-chronology
+  - dwarven-railways
 ---
 **Dwarven manufacturing and metallurgy** encompass conventional mechanical engineering and three ancestral disciplines of extraordinary craftsmanship. These disciplines are the Runic Smithing of the Ozimanthus, the Mana Imbuement of the Forusins and the Composite Smithing of the Lekoa.
 
@@ -94,7 +95,7 @@ The sources do not quantify the relative production volumes of conventional and 
 
 The revival of Dwarven excavation and manufacturing between 231 and 289 A.Di. brought new mineral deposits into use and expanded workshops employing craftsmen from different traditions.
 
-Between 426 and 481 A.Di., the Mechanical Workshop Movement introduced improvements in pumps, lifting machinery and rail-guided transportation. These developments increased industrial mechanisation and contributed to later railway engineering.
+Between 426 and 481 A.Di., the Mechanical Workshop Movement introduced improvements in pumps, lifting machinery and rail-guided transportation. These developments increased industrial mechanisation and contributed to later [railway engineering](/Galatonia/articles/dwarven-railways/).
 
 Between 592 and 648 A.Di., Dwarven workshops developed common measurements and manufacturing standards. Ozimanthus runesmiths supported standardisation because variations in materials could interfere with reliable inscriptions.
 

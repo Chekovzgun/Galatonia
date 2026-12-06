@@ -39,6 +39,7 @@ related:
   - dwarven-historical-chronology
   - master-historical-chronology
   - dwarven-manufacturing-and-metallurgy
+  - dwarven-railways
 ---
 The **Dwarven City-States** are a collection of independent political communities established by the Dwarven peoples following the Amalgamation.
 
@@ -162,7 +163,7 @@ Dwarven railway technology progressed through several technological stages, incl
 - Ink-based heating systems.
 - Rune-based electrical rail systems.
 
-Railways constitute an important component of transportation within Dwarven subterranean civilisation.
+[Dwarven Railways](/Galatonia/articles/dwarven-railways/) constitute an important component of transportation within Dwarven subterranean civilisation.
 
 ### Automobiles
 

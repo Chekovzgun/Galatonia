@@ -18,6 +18,7 @@ related:
   - science-and-technology
   - gnomish-magi-technology
   - golems
+  - dwarven-railways
 ---
 **Mana containers** are artificial devices that store mana for subsequent use. Their construction is described as complex, and their existence enables the development of more advanced magical technologies.
 

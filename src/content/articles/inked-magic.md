@@ -23,6 +23,7 @@ related:
   - aux-letter-sender
   - aux-computer
   - aux-communications-networks
+  - dwarven-railways
 ---
 **Inked Magic** is one of the four documented magical disciplines of the Known World. Developed by the [Gnomes](/Galatonia/articles/gnomes/), it employs written words imbued with mana, allowing the ink to retain the memory or attributes of a spell for subsequent activation.
 
