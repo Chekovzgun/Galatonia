@@ -216,4 +216,11 @@ for (const [index, id] of magic.entries()) {
   assert.equal(count, magicReferenceCounts[index], id + ': historical reference count');
   magicReferences += count;
 }
-console.log('Verified ' + magicReferences + ' canonical event rows across ' + magic.length + ' magic articles and draft status.');
+assert.equal(magicReferences, 25);
+const magicOverview = await sourceArticle('magic-and-mana');
+for (const id of magic.slice(1)) assert.ok(magicOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing magic overview link: ' + id);
+assert.match(await sourceArticle('formulaic-magic'), /Developed after the Amalgamation/);
+assert.match(await sourceArticle('inked-magic'), /Feeding mana into the same prepared inked word immediately recreates its effect/);
+assert.match(await sourceArticle('inked-magic'), /roughly equivalent to that of Incantation Magic/);
+assert.match(await sourceArticle('ley-lines'), /equivalent quantity of mana all at once/);
+console.log('Verified ' + magicReferences + ' canonical event rows across ' + magic.length + ' magic articles, draft status, overview links and key mechanics.');

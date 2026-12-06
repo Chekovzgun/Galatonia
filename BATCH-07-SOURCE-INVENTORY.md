@@ -26,8 +26,11 @@ The following is a source inventory based on retrieved user-attributed conversat
 
 The stored definitive chronology (sources/master-timeline/records.json) explicitly supports:
 - event-001, Before 7000 B.A.: ordinary Elves developed traditions of incantation magic; ancestral Gnomish civilisations combined magic and technology.
+- event-002, c. 7000 B.A.: the Amalgamation, context for the post-Amalgamation origin of Formulaic Magic and the changed divine order.
+- event-008, 6200–5800 B.A.: the development of post-Amalgamation religious identities, including Gorgos and Seleminism.
 - event-074, 260–340 A.Di.: development of the Aux Letter Sender, linking sheets of paper magically over distance.
 - event-094, 592–648 A.Di.: standardisation of Dwarven engineering and reliability of magical inscriptions.
+- event-104, 715–719 A.Di.: foundation of Algonia and Rukia as an important holy centre of Selemina.
 - event-128, 1041–1080 A.Di.: technical exchange among Gnomish, Dwarven and Elven practitioners.
 - event-200, 1762 A.Di.: coexistence of industrial technology, magical engineering, Golems and extraordinary metallurgy.
 
@@ -52,4 +55,4 @@ All eight articles will use the existing magic-technology section, placeholder s
 
 Do not invent mana units, numeric reserves, universal recovery rates, spell grammars, equations, glyphs, charge capacities or rates, ley-line maps, discovery dates, deity powers, or automatic classification of every cultural tradition. Preserve the distinction between internal mana, ambient mana and concentrated natural deposits, without assuming a physical theory not established by the user. Do not describe ley lines as inexhaustible or re-seeding as economically feasible. Original codex text and full transcripts are not yet retrieved; the summaries and stored source are not a substitute for verbatim source authentication. Historical data and calendar mechanics remain unchanged.
 
-Status: inventory complete; article migration not begun.
+Status: inventory and all eight article migrations complete; editorial audit completed. Automated validation and publication pending. See BATCH-07-REVIEW.md.
