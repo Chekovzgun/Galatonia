@@ -135,7 +135,7 @@
       "title": "The Great Peace",
       "era": "pre-recorded",
       "order": 60,
-      "description": "Peace accords followed the defeat of the Demons, establishing a precedent for inter-civilisational cooperation.",
+      "description": "Peace accords followed the defeat of the Demons, establishing a precedent for inter-civilisational cooperation. River Mermaid representatives gained recognition for the Thalassian Concord as a loose confederation; Human aspirations for greater autonomy met resistance.",
       "category": "Diplomacy",
       "date": {
         "kind": "pre-recorded",
@@ -148,7 +148,9 @@
         "Dwarves",
         "Mermaids"
       ],
-      "civilisations": [],
+      "civilisations": [
+        "Thalassian Concord"
+      ],
       "article": "age-of-catastrophe"
     },
     {

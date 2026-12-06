@@ -12,6 +12,13 @@ related:
   - pre-recorded-history
   - aurora
   - beginning-of-recorded-history
+  - humans
+  - great-human-diaspora
+  - gnomes
+  - dwarves
+  - mermaids
+  - oceanic-mermaids
+  - river-mermaids
 ---
 The **Age of Catastrophe** was the epoch in which mysterious Demons ravaged the Known World. Aurora, an Elven hero, rallied previously divided peoples into an alliance that drove them away.
 
@@ -19,7 +26,7 @@ The **Age of Catastrophe** was the epoch in which mysterious Demons ravaged the 
 
 Elven forces fought alongside Human legions, including Lumos, Paradisians and Sofogos. Gnomish communities aided the resistance even before their Forum reached consensus. Golem formations, engineers and planners contributed, and professional unions formed an internal forum to provide Aurora with feedback and proposals.
 
-Dwarves joined after recognising the threat to the wider community and the plight of Humans. River Mermaids near the Misantha joined the resistance, while other tributary communities decided independently. They provided river control, logistics and aquatic combat forces. Oceanic Mermaids of the Mesomaic Matriarchy fought their own maritime war independently.
+Dwarves joined after recognising the threat to the wider community and the plight of Humans. River Mermaids near the Misantha joined the resistance, while other tributary communities decided independently. They provided river control, logistics and aquatic combat forces. Oceanic Mermaid communities fought their own maritime war independently.
 
 ## The Wall
 
