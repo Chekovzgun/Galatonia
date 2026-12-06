@@ -1,18 +1,19 @@
 ---
 title: "The Age of Gunpowder"
-summary: "The technological era inaugurated by the Gnomish invention of gunpowder in 1127 A.Di."
+summary: "The technological era inaugurated by the Gnomish invention of gunpowder around 1127 A.Di."
 section: history
 status: placeholder
 infobox:
-  "Beginning": "1127 A.Di."
+  "Beginning": "c. 1127 A.Di."
   "Origin": "Gnomes of the Cradle"
   "Defining event": "Invention of gunpowder"
   "Reference year": "1762 A.Di."
 related:
   - galatonia
   - beginning-of-recorded-history
+  - galatonia-in-1762
 ---
-The **Age of Gunpowder** began in 1127 A.Di. with the Gnomish invention of gunpowder. Its subsequent diffusion contributed to the transformation of warfare and the development of distinct military-industrial traditions. By the storyline reference year of 1762 A.Di., 635 years had elapsed since its beginning.
+The **Age of Gunpowder** began in 1127 A.Di. with the Gnomish invention of gunpowder. Its subsequent diffusion contributed to the transformation of warfare and the development of distinct military-industrial traditions. By the storyline reference year of 1762 A.Di., approximately 635 years had elapsed since its beginning.
 
 ## Origins and development
 
@@ -54,10 +55,10 @@ Gunpowder did not displace magic. Magical disciplines support various technologi
 
 | Date | Event |
 | --- | --- |
-| 1127 A.Di. | Gnomish invention of gunpowder; beginning of the Age of Gunpowder |
+| c. 1127 A.Di. | Gnomish invention of gunpowder; beginning of the Age of Gunpowder |
 | 1762 A.Di. | Storyline reference year |
 
-The dates of individual inventions, conflicts and technological milestones are reserved for their respective historical articles. No additional dates are assigned here.
+Artillery preceded handheld firearms in the accepted technological sequence; the Gnomes developed the earliest cannons. The dates of individual inventions, conflicts and technological milestones are reserved for their respective historical articles. No additional dates are assigned here.
 
 ## References
 
