@@ -38,6 +38,7 @@ related:
   - human-historical-chronology
   - dwarven-historical-chronology
   - master-historical-chronology
+  - dwarven-manufacturing-and-metallurgy
 ---
 The **Dwarven City-States** are a collection of independent political communities established by the Dwarven peoples following the Amalgamation.
 
@@ -145,7 +146,7 @@ Dwarven industry is founded upon three ancestral manufacturing traditions.
 
 These disciplines constitute the foundations of extraordinary Dwarven manufacturing. The definitive chronology distinguishes qualified smiths' direct participation from the mechanical and conventional industrial production that subsequently developed.
 
-Industrial machinery may assist Dwarven craftsmen, but specialised craftsmanship remains essential to the application of their respective manufacturing disciplines.
+Industrial machinery may assist Dwarven craftsmen, but specialised craftsmanship remains essential to the application of their respective manufacturing disciplines. See [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) for the technical distinction between extraordinary and conventional production.
 
 The products of Dwarven industry constitute important commodities in their trading relationships with surface civilisations.
 

@@ -35,6 +35,7 @@ related:
   - gnomish-historical-chronology
   - dwarven-historical-chronology
   - science-and-technology
+  - dwarven-manufacturing-and-metallurgy
 ---
 The **Dwarves** are one of the five principal peoples of the Known World. Their civilisation is distinguished by subterranean settlements, communal responsibilities, independent city-states and specialised smithing traditions.
 
@@ -60,7 +61,7 @@ Extraordinary Dwarven manufacturing is founded on three ancestral smithing arts.
 | Forusins | Mana-imbuing craftsmanship |
 | Lekoa | Composite craftsmanship guided by specialised intuition |
 
-The Ozimanthus employ runes, the Forusins imbue mana into their creations, and the Lekoa rely upon their specialised intuition in composite craftsmanship. Detailed properties and techniques are reserved for dedicated articles.
+The Ozimanthus employ runes, the Forusins imbue mana into their creations, and the Lekoa rely upon their specialised intuition in composite craftsmanship. Detailed properties and techniques are reserved for dedicated articles. See [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) for the relationship between the three arts and conventional production.
 
 ## Transportation
 

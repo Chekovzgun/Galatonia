@@ -24,6 +24,7 @@ related:
   - aux-letter-sender
   - aux-computer
   - aux-communications-networks
+  - dwarven-manufacturing-and-metallurgy
 ---
 **Gnomish magi-technology** is the engineering tradition of the Gnomes in which magic, machinery, constructs and written technical knowledge are employed in technological development. Its origins precede the Amalgamation, and its subsequent development encompasses Golem technology, magical communications, computation and industrial engineering.
 
@@ -107,7 +108,7 @@ Between 1320 and 1380 A.Di., the integration of Golems and gunpowder encouraged 
 
 Following the Bushfire War, the postwar industrial expansion of 1477–1500 A.Di. saw Gnomish manufacturers apply wartime engineering developments to commercial technologies.
 
-Gnomish engineering remains distinct from the extraordinary Dwarven smithing traditions. Their cooperation does not establish identical manufacturing principles or interchangeable methods.
+Gnomish engineering remains distinct from the extraordinary smithing traditions described in [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/). Their cooperation does not establish identical manufacturing principles or interchangeable methods.
 
 ## Contemporary magi-technology
 

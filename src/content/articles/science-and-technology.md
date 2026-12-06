@@ -24,6 +24,7 @@ related:
   - aux-computer
   - aux-communications-networks
   - radio-communications
+  - dwarven-manufacturing-and-metallurgy
 ---
 **Science and technology in the Known World** encompass conventional mechanical and industrial engineering, magical engineering, extraordinary metallurgy and biological cultivation. By 1762 A.Di., these traditions coexist with railways, automobiles, powered aircraft, firearms, artillery and radio communications.
 
@@ -47,7 +48,7 @@ The construction of the Great Wall in 25–5 B.A. illustrates large-scale cooper
 | [Aux Computer](/Galatonia/articles/aux-computer/) | Information storage, processing and computation through magical inscriptions. |
 | [Aux Communications Networks](/Galatonia/articles/aux-communications-networks/) | Infrastructure connecting Aux communications and computing systems. |
 | [Radio Communications](/Galatonia/articles/radio-communications/) | Conventional radio waves, particularly important in military communications. |
-| Dwarven Manufacturing and Metallurgy | Runic Smithing, Mana Imbuement, Composite Smithing and conventional mechanised production. |
+| [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) | Runic Smithing, Mana Imbuement, Composite Smithing and conventional mechanised production. |
 | Dwarven Railways | Powered underground freight and passenger transportation. |
 | Automobiles | Self-propelled vehicles originating in Dwarven surface transport. |
 | Powered Aviation | Aircraft developed through aerodynamic experimentation and engine technology. |

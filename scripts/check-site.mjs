@@ -16,7 +16,7 @@ const geography = ["geography-of-the-known-world","atlas-of-the-known-world","th
 const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week","dating-conventions","historical-eras","elven-historical-chronology","human-historical-chronology","gnomish-historical-chronology","dwarven-historical-chronology","mermaid-historical-chronology","master-historical-chronology"];
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
-const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications'];
+const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy'];
 routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
@@ -53,7 +53,7 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 // Validate the reciprocal relationship graph for all migrated batches.
 const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology];
-assert.equal(articleIds.length, 86);
+assert.equal(articleIds.length, 87);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -227,7 +227,7 @@ assert.match(await sourceArticle('ley-lines'), /equivalent quantity of mana all 
 console.log('Verified ' + magicReferences + ' canonical event rows across ' + magic.length + ' magic articles, draft status, overview links and key mechanics.');
 
 // Technology migration: canonical citations and editorial status.
-const technologyReferenceCounts = [14, 15, 11, 10, 8, 8, 4];
+const technologyReferenceCounts = [14, 15, 11, 10, 8, 8, 4, 10];
 let technologyReferences = 0;
 for (const [index, id] of technology.entries()) {
   const article = await sourceArticle(id);
