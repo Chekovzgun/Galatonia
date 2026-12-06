@@ -33,3 +33,26 @@ const search = await readFile(new URL('search/index.html', root), 'utf8');
 assert.match(search, /\/Galatonia\/pagefind\/pagefind-ui\.js/);
 await access(new URL('pagefind/pagefind-entry.json', root));
 console.log('Verified ' + routes.length + ' static routes, project-site links, article layout and search assets.');
+
+
+// Validate the reciprocal relationship graph for both migrated batches.
+const articleIds = [...foundational, ...peoples];
+const graph = new Map();
+for (const id of articleIds) {
+  const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
+  const frontmatter = source.split('---\n')[1];
+  assert.ok(frontmatter, 'Missing frontmatter: ' + id);
+  const related = frontmatter.match(/^related:\n(?:  - [^\n]+\n)+/m);
+  assert.ok(related, 'Missing related articles: ' + id);
+  const targets = related[0].trimEnd().split('\n').slice(1).map(line => line.trim().slice(2));
+  assert.equal(new Set(targets).size, targets.length, 'Duplicate related link: ' + id);
+  graph.set(id, targets);
+}
+for (const [id, targets] of graph) {
+  for (const target of targets) {
+    assert.notEqual(target, id, 'Self-link: ' + id);
+    assert.ok(graph.has(target), 'Unknown related article: ' + target);
+    assert.ok(graph.get(target).includes(id), 'Missing reciprocal link: ' + target + ' -> ' + id);
+  }
+}
+console.log('Verified ' + [...graph.values()].reduce((n, targets) => n + targets.length, 0) + ' reciprocal related-article references.');
