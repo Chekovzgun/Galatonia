@@ -8,6 +8,14 @@ related:
   - book-of-all-things
   - the-amalgamation
   - pre-recorded-history
+  - races-and-peoples
+  - elves
+  - lumos
+  - paradisians
+  - sofogos
+  - gnomes
+  - dwarves
+  - mermaids
 ---
 The five principal peoples of the Known World possess different understandings of the Amalgamation. Destruction of records, displacement and the passage of generations fragmented their collective memories. Their accounts encompass oral traditions, written records, religious interpretations and historical scepticism.
 
