@@ -1,0 +1,24 @@
+---
+import Site from '../layouts/Site.astro';
+import { sitePath } from '../lib/navigation.mjs';
+---
+<Site title="Search">
+  <section data-pagefind-ignore>
+    <div class="breadcrumb"><a href={sitePath()}>Main Page</a> / Search</div>
+    <h1>Search Galatonia</h1>
+    <link href={sitePath('pagefind/pagefind-ui.css')} rel="stylesheet" />
+    <div id="search" data-index={sitePath('pagefind/')}><p role="status">Loading search…</p></div>
+    <noscript>Enable JavaScript to use full-text search.</noscript>
+    <script src={sitePath('pagefind/pagefind-ui.js')} is:inline></script>
+    <script is:inline>
+      const search = document.getElementById('search');
+      if (window.PagefindUI) {
+        search.replaceChildren();
+        new PagefindUI({ element: '#search', bundlePath: search.dataset.index,
+          baseUrl: search.dataset.index.replace(/pagefind\/$/, ''), showImages: false });
+      } else {
+        search.textContent = 'Search is available in the production build. Run npm run build and npm run preview locally.';
+      }
+    </script>
+  </section>
+</Site>

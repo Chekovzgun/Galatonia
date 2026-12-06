@@ -1,0 +1,28 @@
+{
+  "name": "galatonia",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test",
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "test:site": "node scripts/check-site.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chekovzgun/Galatonia.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Chekovzgun/Galatonia/issues"
+  },
+  "homepage": "https://github.com/Chekovzgun/Galatonia#readme",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "astro": "6.4.8",
+    "pagefind": "1.6.0"
+  },
+  "private": true
+}

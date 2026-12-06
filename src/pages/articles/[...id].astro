@@ -1,0 +1,57 @@
+---
+import { getCollection, render } from 'astro:content';
+import Site from '../../layouts/Site.astro';
+import { articlePath, sections, sitePath } from '../../lib/navigation.mjs';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  const titles = Object.fromEntries(articles.map(entry => [entry.id, entry.data.title]));
+  return articles.map(entry => ({
+    params: { id: entry.id },
+    props: { entry, related: entry.data.related.map(id => {
+      const title = titles[id];
+      if (!title) throw new Error('Unknown related article "' + id + '" in ' + entry.id);
+      return { id, title };
+    }) },
+  }));
+}
+
+const { entry, related } = Astro.props;
+const { data } = entry;
+const { Content, headings } = await render(entry);
+const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3);
+const section = sections.find(section => section.slug === data.section)!;
+const facts = Object.entries(data.infobox ?? {});
+const hasSide = Boolean(data.figure || facts.length);
+---
+<Site title={data.title} description={data.summary} active={section.slug}>
+  <div class="breadcrumb"><a href={sitePath()}>Main Page</a> / <a href={sitePath(section.slug + '/')}>{section.title}</a></div>
+  <header class="article-top">
+    <h1 data-pagefind-meta="title">{data.title}</h1>
+    <p>{data.summary}</p>
+  </header>
+  {data.status === 'placeholder' && <p class="notice">Editorial placeholder. Canonical details are pending.</p>}
+  <article class:list={['article-layout', { 'with-side': hasSide }]}>
+    {hasSide && <aside class="infobox article-side" aria-labelledby="article-facts">
+      <h2 id="article-facts">{data.title}</h2>
+      {data.figure && <figure>
+        <img src={sitePath(data.figure.src)} alt={data.figure.alt} />
+        <figcaption>{data.figure.caption}</figcaption>
+      </figure>}
+      {facts.length > 0 && <dl>
+        {facts.map(([key, value]) => <div><dt>{key}</dt><dd>{value}</dd></div>)}
+      </dl>}
+    </aside>}
+    <div class="article-body">
+      {contents.length > 0 && <nav class="toc" aria-labelledby="contents-heading" data-pagefind-ignore>
+        <h2 id="contents-heading">Contents</h2>
+        <ul>{contents.map(heading => <li class:list={[{ nested: heading.depth === 3 }]}><a href={'#' + heading.slug}>{heading.text}</a></li>)}</ul>
+      </nav>}
+      <div class="prose"><Content /></div>
+      {related.length > 0 && <section>
+        <h2>See also</h2>
+        <ul>{related.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul>
+      </section>}
+    </div>
+  </article>
+</Site>
