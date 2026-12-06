@@ -42,13 +42,13 @@ The reviewed sources do not specify a complete Seleminist creation narrative, a 
 
 ## Faith Magic
 
-Selemina's documented Faith Magic concerns the strengthening of courage and will among those within an affected area. The existing Algonian article further describes the strengthening of belief among affected allies and the requirement for continued concentration.
+Selemina's documented Faith Magic concerns the strengthening of courage and will among those within an affected area. Recovered user-authored statements from the Humans discussion of 18 November 2026 further describe priests' prayers producing area-based effects that strengthen courage, will and belief among allies, requiring continued prayer and concentration.
 
 | Aspect | Documented description |
 | --- | --- |
 | Effect | Strengthens courage, will and belief |
 | Application | Individuals within an affected area; allies are described in the Algonian account |
-| Requirement | Continued concentration, as described in the Algonian account |
+| Requirement | Continued prayer and concentration |
 
 These descriptions establish the area-based character of the effect. They do not establish an exact radius, duration, degree of enhancement, number of recipients or a universal immunity to fear. Nor do they establish that every follower of Selemina can perform Faith Magic.
 
@@ -102,6 +102,6 @@ The Sofogos are an ethnocultural community rather than a sovereign nation. Sofog
 
 ## References and editorial scope
 
-Historical dates and developments follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Sofogos, Rukia, Algonian Tri-City Kingdom, League of Principalities and Book of All Things articles support the account of religious beliefs, Faith Magic and cultural context. These articles have been directly reviewed. Their nonhistorical claims are inherited working-source material rather than independently authenticated original transcript excerpts.
+Historical dates and developments follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Sofogos, Rukia, Algonian Tri-City Kingdom, League of Principalities and Book of All Things articles support the account of religious beliefs, Faith Magic and cultural context. These articles have been directly reviewed. The recovered user-authored statements from the Humans discussion of 18 November 2026 corroborate Selemina's creation belief and the priests' area-based prayers strengthening courage, will and belief among allies, requiring continued prayer and concentration. Other nonhistorical claims remain inherited working-source material.
 
-The original dedicated religious discussion and codex text have not been independently recovered. This article retains draft status. No new deity, doctrine, scripture, priestly hierarchy, holy site, ritual, founding date or divine ability is introduced.
+The complete original religious discussion and dedicated codex text have not been independently recovered. This article retains draft status. No new deity, doctrine, scripture, priestly hierarchy, holy site, ritual, founding date or divine ability is introduced.

@@ -173,14 +173,25 @@ assert.match(await sourceArticle('cradle-parliament'), /1476 A\.Di\./);
 console.log('Verified ' + auditedReferences + ' canonical event rows across 53 retrospective lore articles.');
 
 // Religion migration: preserve draft status and canonical historical citations.
-for (const id of religion) {
+const religionReferenceCounts = [8, 7, 5, 6, 9, 7, 9];
+let religionReferences = 0;
+for (const [index, id] of religion.entries()) {
   const article = await sourceArticle(id);
   assert.match(article, /^section: religion$/m);
   assert.match(article, /^status: placeholder$/m);
+  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
+  let count = 0;
   for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
     const event = canonical.events.find(e => e.id === eventId);
     assert.ok(event, id + ': unknown event ' + eventId);
     assert.equal(date, event.date.label);
     assert.equal(title, event.title);
+    count++;
   }
+  assert.equal(count, religionReferenceCounts[index], id + ': historical reference count');
+  religionReferences += count;
 }
+assert.equal(religionReferences, 51);
+const religiousOverview = await sourceArticle('religion-and-pantheons');
+for (const id of religion.slice(1)) assert.ok(religiousOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing overview link: ' + id);
+console.log('Verified ' + religionReferences + ' canonical event rows across ' + religion.length + ' religion articles, draft status and overview links.');
