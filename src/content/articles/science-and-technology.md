@@ -28,6 +28,7 @@ related:
   - dwarven-railways
   - automobiles
   - powered-aviation
+  - volume-engine
 ---
 **Science and technology in the Known World** encompass conventional mechanical and industrial engineering, magical engineering, extraordinary metallurgy and biological cultivation. By 1762 A.Di., these traditions coexist with railways, automobiles, powered aircraft, firearms, artillery and radio communications.
 
@@ -55,7 +56,7 @@ The construction of the Great Wall in 25–5 B.A. illustrates large-scale cooper
 | [Dwarven Railways](/Galatonia/articles/dwarven-railways/) | Powered underground freight and passenger transportation. |
 | [Automobiles](/Galatonia/articles/automobiles/) | Self-propelled vehicles originating in Dwarven surface transport. |
 | [Powered Aviation](/Galatonia/articles/powered-aviation/) | Aircraft developed through aerodynamic experimentation, engine technology and magical propulsion. |
-| Volume Engine | Archon-associated propulsion system identified in earlier project summaries; detailed mechanics require further source review. |
+| [Volume Engine](/Galatonia/articles/volume-engine/) | Archon hybrid propeller propulsion; internal engineering proposal remains provisional. |
 | Mermaid Biological Technology | Cultivated aquatic organisms and integration with mechanical systems. |
 | Industrial Development and Technical Exchange | Mechanisation, industrial standards, international commerce and technological cooperation. |
 
@@ -113,7 +114,7 @@ Their development drew upon earlier engine technology associated with Dwarven tr
 
 The emergence of powered aviation is dated to 1551–1575 A.Di. Gnomish aerodynamic experimentation and Dwarven engine technology contributed to the development of early aircraft.
 
-Recovered user-attributed material identifies Gnomish magical flight using weightlessness inscriptions and mana propulsion, and the Archon hybrid propeller-driven Volume Engine developed for greater thrust and larger operations. Civilian flight remains expensive, with luxury passenger aircraft accommodating approximately twenty passengers. The choice of propulsion depends upon the industry, including possible mana-powered crop dusting. See [Powered Aviation](/Galatonia/articles/powered-aviation/) for the documented approaches and source limits. The Volume Engine's internal engineering and exact invention date remain unestablished.
+Recovered user-attributed material identifies Gnomish magical flight using weightlessness inscriptions and mana propulsion, and the Archon hybrid propeller-driven Volume Engine developed for greater thrust and larger operations. Civilian flight remains expensive, with luxury passenger aircraft accommodating approximately twenty passengers. The choice of propulsion depends upon the industry, including possible mana-powered crop dusting. See [Powered Aviation](/Galatonia/articles/powered-aviation/) for the documented approaches and source limits. See [Volume Engine](/Galatonia/articles/volume-engine/) for the recovered internal design proposal and its provisional status. Its exact invention date remains unestablished.
 
 ## Industrial development
 

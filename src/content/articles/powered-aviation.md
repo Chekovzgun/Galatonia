@@ -20,6 +20,7 @@ related:
   - galatonia-in-1762
   - radio-communications
   - master-historical-chronology
+  - volume-engine
 ---
 **Powered aviation** comprises the technologies developed to sustain and propel aircraft within the Known World. Its emergence is dated to 1551–1575 A.Di., when Gnomish aerodynamic experimentation and Dwarven engine technology contributed to the development of powered aircraft.
 
@@ -53,7 +54,7 @@ The [Archon Sphere](/Galatonia/articles/archon-sphere/) developed the Volume Eng
 
 The recovered user-attributed discussion explicitly establishes that the Volume Engine uses propellers, consistent with the technological period of the setting. It is not a jet engine or a modern turbofan.
 
-The detailed engineering of the Volume Engine is a separate subject. The reviewed aviation sources establish its hybrid character, association with the Archon Sphere, use of propellers and intended advantages, rather than a complete explanation of its internal operation.
+See [Volume Engine](/Galatonia/articles/volume-engine/) for the recovered conventional-combustion and mana-assisted airflow design proposal. The reviewed user-attributed statements establish the engine's hybrid character, Archon origin, propeller configuration and intended advantages; the individual internal engineering details remain provisional.
 
 No specific engine output, fuel requirement, aircraft speed or invention date is assigned here.
 
@@ -135,4 +136,4 @@ Recovered user-attributed statements from the Explore World Technology discussio
 
 These recovered statements are attributed summaries rather than a complete authenticated original transcript. The historical chronology controls dates, while the technology discussion supplies technical and civilian design constraints.
 
-This article retains draft status. No new aircraft models, engine specifications, performance figures, propulsion invention dates, airlines or airfields are assigned. The Volume Engine's internal mechanism requires separate treatment.
+This article retains draft status. No new aircraft models, engine specifications, performance figures, propulsion invention dates, airlines or airfields are assigned. The Volume Engine's recovered internal design proposal is documented separately with its source limitations.
