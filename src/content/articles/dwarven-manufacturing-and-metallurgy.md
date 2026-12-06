@@ -23,6 +23,7 @@ related:
   - master-historical-chronology
   - dwarven-railways
   - automobiles
+  - powered-aviation
 ---
 **Dwarven manufacturing and metallurgy** encompass conventional mechanical engineering and three ancestral disciplines of extraordinary craftsmanship. These disciplines are the Runic Smithing of the Ozimanthus, the Mana Imbuement of the Forusins and the Composite Smithing of the Lekoa.
 
