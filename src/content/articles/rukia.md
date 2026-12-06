@@ -25,6 +25,7 @@ related:
   - revitide
   - human-historical-chronology
   - religion-and-pantheons
+  - seleminism
 ---
 **Rukia** is one of the three constituent cities of the Algonian Tri-City Kingdom, alongside Sodono and Revitide.
 

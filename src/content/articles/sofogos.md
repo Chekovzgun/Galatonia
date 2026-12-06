@@ -29,6 +29,7 @@ related:
   - human-historical-chronology
   - mermaid-historical-chronology
   - religion-and-pantheons
+  - seleminism
 ---
 The **Sofogos** are one of the three principal Human ethnocultural groups of the Known World. Their historical development is associated with coastal communities, religious traditions centred on Selemina, relations with Mermaid populations and the emergence of independent Human political institutions.
 
@@ -41,6 +42,8 @@ Coastal settlement brought Sofogos communities into contact and conflict with Me
 ## Religion
 
 ### Selemina
+
+See [Seleminism](/Galatonia/articles/seleminism/) for the dedicated religious reference.
 
 Selemina occupies a significant position in Sofogos religious traditions. Followers attribute the creation of the world and the Amalgamation to their deity. This religious explanation is distinct from the underlying cosmological account involving the Book of All Things.
 

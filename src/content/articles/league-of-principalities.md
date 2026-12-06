@@ -27,6 +27,7 @@ related:
   - human-historical-chronology
   - mermaid-historical-chronology
   - master-historical-chronology
+  - seleminism
 ---
 The **League of Principalities** was a historical confederation of Human principalities established principally by the Sofogos along the coastal regions of the Known World.
 
