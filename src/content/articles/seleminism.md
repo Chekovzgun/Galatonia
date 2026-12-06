@@ -21,6 +21,7 @@ related:
   - book-of-all-things
   - league-of-principalities
   - church-of-the-one-eyed-serpent
+  - faith-magic
 ---
 **Seleminism** is the religious tradition centred upon Selemina, historically associated with the [Sofogos](/Galatonia/articles/sofogos/) people. Its followers attribute the creation of the world and the Amalgamation to their deity. Faith Magic associated with Selemina strengthens courage and will among those within an affected area.
 
@@ -52,7 +53,7 @@ Selemina's documented Faith Magic concerns the strengthening of courage and will
 
 These descriptions establish the area-based character of the effect. They do not establish an exact radius, duration, degree of enhancement, number of recipients or a universal immunity to fear. Nor do they establish that every follower of Selemina can perform Faith Magic.
 
-A fuller account of divine conduits and the general mechanics of Faith Magic belongs to the separate treatment of magical disciplines.
+See [Faith Magic](/Galatonia/articles/faith-magic/) for the general principles of divine conduits.
 
 ## The League of Principalities
 

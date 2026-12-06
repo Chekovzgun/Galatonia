@@ -24,6 +24,7 @@ related:
   - tidal-pantheon
   - church-of-the-one-eyed-serpent
   - magic-and-mana
+  - faith-magic
 ---
 The **religions and pantheons of the Known World** reflect the diverse ancestral traditions carried through the Amalgamation and the subsequent development of its peoples. Their beliefs, objects of reverence and religious practices differ considerably.
 

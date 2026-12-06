@@ -21,6 +21,7 @@ related:
   - incantation-magic
   - formulaic-magic
   - inked-magic
+  - faith-magic
 ---
 **Magic and mana** are fundamental elements of the Known World's cultures, natural environment and technological development. The documented magical system distinguishes four disciplines: Incantation Magic, Formulaic Magic, Inked Magic and Faith Magic.
 
@@ -43,7 +44,7 @@ The available material does not establish a universal unit of mana, a fixed rese
 | [Incantation Magic](/Galatonia/articles/incantation-magic/) | Spoken words produce effects using sufficient internal mana. |
 | [Formulaic Magic](/Galatonia/articles/formulaic-magic/) | Mathematical equations permit manipulation of surrounding mana using the practitioner's own mana. |
 | [Inked Magic](/Galatonia/articles/inked-magic/) | Writing imbued with mana retains a spell's memory or attributes for later activation. |
-| Faith Magic | Prayer or ritual enables worshippers to act as conduits for divine power. |
+| [Faith Magic](/Galatonia/articles/faith-magic/) | Prayer or ritual enables worshippers to act as conduits for divine power. |
 
 ### Incantation Magic
 
