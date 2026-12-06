@@ -91,7 +91,7 @@ assert.deepEqual(weekdays,['Dawneday','Earthday','Forgeday','Tideday','Starday',
 assert.equal(weekdays.length*24,168);
 assert.equal(7000+1762-1,8761);
 assert.equal(1762-1127,635);
-const canonicalChronologyArticles = ['master-historical-chronology', 'historical-eras', 'dating-conventions'];
+const canonicalChronologyArticles = ["master-historical-chronology","historical-eras","dating-conventions","elven-historical-chronology","human-historical-chronology","gnomish-historical-chronology","dwarven-historical-chronology","mermaid-historical-chronology"];
 for (const id of canonicalChronologyArticles) assert.match(await sourceArticle(id), /^status: canon$/m);
 for (const id of ['concordant-calendar','months-of-the-year','days-of-the-week']) assert.match(await sourceArticle(id), /^status: placeholder$/m);
 const timeline = JSON.parse(await readFile(new URL('../src/data/timeline.json', import.meta.url),'utf8'));
@@ -117,3 +117,26 @@ assert.match(await sourceArticle('dating-conventions'),/A\.Di\. — Anno Discess
 assert.match(await sourceArticle('age-of-gunpowder'),/1127–1282 A\.Di\./);
 assert.match(await sourceArticle('age-of-catastrophe'),/650–1 B\.A\./);
 console.log('Verified full master article fidelity, fifteen canonical eras and dating conventions.');
+
+const racialIndex = JSON.parse(await readFile(new URL('../sources/master-timeline/racial-selections.json', import.meta.url), 'utf8'));
+const seenSourceEvents = new Set();
+for (const [id, expectedIds] of Object.entries(racialIndex.articles)) {
+  const article = await sourceArticle(id);
+  const eventLinks = [...article.matchAll(/\[View event in the master timeline\]\(\/Galatonia\/history\/#(event-\d{3})\)/g)].map(m=>m[1]);
+  assert.deepEqual(eventLinks, expectedIds);
+  assert.equal(new Set(eventLinks).size,eventLinks.length);
+  assert.equal((article.match(/^## [IVXLCDM]+\. The /gm)||[]).length,15);
+  assert.equal((article.match(/^### .* — /gm)||[]).length,expectedIds.length);
+  assert.equal((article.match(/^### .*provisional.*$/gim)||[]).length,0);
+  for (const eventId of expectedIds) {
+    const event = canonical.events.find(e=>e.id===eventId);
+    assert.ok(event, 'Unknown racial chronology source event ' + eventId);
+    const expected = '### ' + event.date.label + ' — ' + event.title + '\n\n' + event.description +
+      '\n\n[View event in the master timeline](/Galatonia/history/#' + event.id + ')';
+    assert.ok(article.includes(expected), id + ': source text differs for ' + event.id);
+    seenSourceEvents.add(event.id);
+  }
+}
+assert.equal(seenSourceEvents.size,200);
+assert.equal(Object.keys(racialIndex.articles).length,5);
+console.log('Verified exact source descriptions and dates for all five racial chronologies and union coverage of 200 canonical events.');
