@@ -1,269 +1,3335 @@
 {
+  "title": "The Definitive Historical Timeline of the Amalgamated World",
+  "status": "consolidated historical canon",
+  "sourceFiles": [
+    {
+      "path": "sources/master-timeline/01-pre-recorded.md",
+      "blobSha": "b954d5aacb24baeec281df73c052f1f3248ac0f2"
+    },
+    {
+      "path": "sources/master-timeline/02-restoration-to-gunpowder.md",
+      "blobSha": "44bccbb976c069fa266b72915ddda0df8b0b7a6e"
+    },
+    {
+      "path": "sources/master-timeline/03-industrial-to-modern.md",
+      "blobSha": "ce90bda579170f041ccc3c5dd14caa37be2d92db"
+    }
+  ],
   "notation": {
-    "label": "A.Di.",
-    "position": "suffix"
+    "before": "B.A.",
+    "beforeMeaning": "Before Aurora's Disappearance",
+    "after": "A.Di.",
+    "afterMeaning": "Anno Discessionis",
+    "yearZero": false
   },
   "eras": [
     {
-      "id": "pre-recorded",
-      "title": "Pre-recorded History",
-      "order": 1,
-      "description": "From the Amalgamation to Aurora's disappearance. Dates are retrospective; approximate dates are indicated."
+      "id": "era-01",
+      "number": "I",
+      "title": "The Age of Amalgamation",
+      "period": "Before 7000–5000 B.A.",
+      "sourceOrder": 1
     },
     {
-      "id": "recorded",
-      "title": "Recorded History",
-      "order": 2,
-      "description": "From Aurora's disappearance to the beginning of the Age of Gunpowder."
+      "id": "era-02",
+      "number": "II",
+      "title": "The Age of Emerging Civilisations",
+      "period": "4999–3000 B.A.",
+      "sourceOrder": 2
     },
     {
-      "id": "gunpowder",
-      "title": "Age of Gunpowder",
-      "order": 3,
-      "description": "The technological era inaugurated by the Gnomish invention of gunpowder around 1127 A.Di."
+      "id": "era-03",
+      "number": "III",
+      "title": "The Age of Kingdoms and Confederations",
+      "period": "2999–1500 B.A.",
+      "sourceOrder": 3
+    },
+    {
+      "id": "era-04",
+      "number": "IV",
+      "title": "The Age of Fragmentation",
+      "period": "1499–651 B.A.",
+      "sourceOrder": 4
+    },
+    {
+      "id": "era-05",
+      "number": "V",
+      "title": "The Age of Catastrophe",
+      "period": "650 B.A.–1 B.A.",
+      "sourceOrder": 5
+    },
+    {
+      "id": "era-06",
+      "number": "VI",
+      "title": "The Age of Restoration",
+      "period": "1–310 A.Di.",
+      "sourceOrder": 6
+    },
+    {
+      "id": "era-07",
+      "number": "VII",
+      "title": "The Age of Imperial Formation",
+      "period": "311–566 A.Di.",
+      "sourceOrder": 7
+    },
+    {
+      "id": "era-08",
+      "number": "VIII",
+      "title": "The Age of Expanding Empires",
+      "period": "567–761 A.Di.",
+      "sourceOrder": 8
+    },
+    {
+      "id": "era-09",
+      "number": "IX",
+      "title": "The Age of Constitutional Transformation",
+      "period": "762–1126 A.Di.",
+      "sourceOrder": 9
+    },
+    {
+      "id": "era-10",
+      "number": "X",
+      "title": "The Age of Gunpowder",
+      "period": "1127–1282 A.Di.",
+      "sourceOrder": 10
+    },
+    {
+      "id": "era-11",
+      "number": "XI",
+      "title": "The Age of Industrialisation",
+      "period": "1283–1470 A.Di.",
+      "sourceOrder": 11
+    },
+    {
+      "id": "era-12",
+      "number": "XII",
+      "title": "The Age of Industrial Rivalries",
+      "period": "1471–1611 A.Di.",
+      "sourceOrder": 12
+    },
+    {
+      "id": "era-13",
+      "number": "XIII",
+      "title": "The Age of Industrial Warfare",
+      "period": "1612–1620 A.Di.",
+      "sourceOrder": 13
+    },
+    {
+      "id": "era-14",
+      "number": "XIV",
+      "title": "The Age of Reconstruction",
+      "period": "1621–1700 A.Di.",
+      "sourceOrder": 14
+    },
+    {
+      "id": "era-15",
+      "number": "XV",
+      "title": "The Modern Age",
+      "period": "1701–1762 A.Di.",
+      "sourceOrder": 15
     }
   ],
   "events": [
     {
-      "id": "amalgamation",
+      "id": "event-001",
+      "sourceOrder": 1,
+      "era": "era-01",
+      "title": "The Age of Separate Worlds",
+      "date": {
+        "kind": "before",
+        "label": "Before 7000 B.A.",
+        "notation": "B.A.",
+        "beforeYear": 7000,
+        "approximate": false
+      },
+      "description": "Before the Amalgamation, the peoples of the known world inhabited different realities.\n\nThe ancestors of the Elves possessed distinct civilisations, including the High Elves, whose extraordinary longevity depended upon the World Tree, and ordinary Elves, who developed traditions of incantation magic and comparatively shorter lifespans.\n\nHumanity existed across several realities, possessing different technological, magical and religious traditions. These populations would eventually develop into the Lumos, Paradisians and Sofogos.\n\nGnomish civilisations combined magic and technology through advanced constructs, machinery and written technical knowledge.\n\nThree distinct Dwarven peoples practised different forms of extraordinary metallurgy: the Ozimanthus developed Runic Smithing, the Forusins practised Mana Imbuement, and the Lekoa specialised in Composite Smithing.\n\nMermaid populations inhabited separate aquatic realities, developing martial pack societies, Matriarchal authority, biological husbandry and religious traditions associated with tidal cycles."
+    },
+    {
+      "id": "event-002",
+      "sourceOrder": 2,
+      "era": "era-01",
       "title": "The Amalgamation",
-      "era": "pre-recorded",
-      "order": 10,
-      "description": "Surviving fragments of previously independent realities converged following the Closing of the Book of All Things.",
-      "category": "Cosmology",
       "date": {
-        "kind": "pre-recorded",
-        "label": "7000 B.A.",
+        "kind": "year",
+        "label": "c. 7000 B.A.",
+        "notation": "B.A.",
+        "startYear": 7000,
+        "endYear": 7000,
         "approximate": true
       },
-      "races": [
-        "Elves",
-        "Humans",
-        "Gnomes",
-        "Dwarves",
-        "Mermaids"
-      ],
-      "civilisations": [],
-      "article": "the-amalgamation"
+      "description": "Multiple realities collide and merge into a single world.\n\nEntire geographical formations are displaced, destroyed or combined. Civilisations collapse as their populations find themselves surrounded by unfamiliar environments.\n\nThe World Tree fractures into surviving Branches, which become essential to High Elven longevity and eventually serve as centres of political and religious authority.\n\nDwarven subterranean cities suffer catastrophic destruction. Surviving communities become trapped beneath unfamiliar geological formations, beginning the Great Dwarven Diaspora.\n\nGnomish survivors establish settlements in the mountainous region that will become the Cradle.\n\nHuman populations are scattered across the continents, while Mermaid communities are dispersed throughout newly formed oceans and freshwater systems.\n\nThe Amalgamation becomes the common beginning of the world's historical chronology."
     },
     {
-      "id": "dwarven-emergence",
-      "title": "Dwarven contact with surface peoples",
-      "era": "pre-recorded",
-      "order": 20,
-      "description": "Approximately four millennia after the Amalgamation, Dwarven communities established contact with surface peoples. The displayed date is a derived approximation.",
-      "category": "Exploration",
+      "id": "event-003",
+      "sourceOrder": 3,
+      "era": "era-01",
+      "title": "The Great Dispersal",
       "date": {
-        "kind": "pre-recorded",
+        "kind": "range",
+        "label": "6950–6700 B.A.",
+        "notation": "B.A.",
+        "startYear": 6950,
+        "endYear": 6700,
+        "approximate": false
+      },
+      "description": "Surviving populations migrate in search of food, shelter and defensible territory.\n\nElven settlements develop around surviving World Tree Branches. Human communities spread across the continents, encountering both cooperative and hostile societies.\n\nGnomish settlements expand throughout the Cradle, preserving surviving magical and mechanical technologies.\n\nOceanic Mermaid packs compete for reefs and underwater shelters, while River Mermaids establish territories within freshwater systems.\n\nBeneath the surface, Dwarven survivors begin excavating through collapsed settlements in search of other communities."
+    },
+    {
+      "id": "event-004",
+      "sourceOrder": 4,
+      "era": "era-01",
+      "title": "The Wars of the Broken Reefs",
+      "date": {
+        "kind": "year",
+        "label": "6650 B.A.",
+        "notation": "B.A.",
+        "startYear": 6650,
+        "endYear": 6650,
+        "approximate": false
+      },
+      "description": "Oceanic Mermaid packs fight over surviving underwater settlements, breeding territories and food sources.\n\nPowerful Matriarchs temporarily unite subordinate packs, but their alliances frequently collapse following succession disputes.\n\nThe conflicts establish martial supremacy as a central foundation of political authority."
+    },
+    {
+      "id": "event-005",
+      "sourceOrder": 5,
+      "era": "era-01",
+      "title": "The Reconstruction of Civilisation",
+      "date": {
+        "kind": "range",
+        "label": "6500–6000 B.A.",
+        "notation": "B.A.",
+        "startYear": 6500,
+        "endYear": 6000,
+        "approximate": false
+      },
+      "description": "Surviving populations begin recovering and adapting their ancestral knowledge.\n\nGnomish engineers preserve technical records but struggle to reproduce technologies requiring unavailable materials or infrastructure.\n\nDwarven excavation parties reunite isolated communities. The Ozimanthus, Forusins and Lekoa begin exchanging metallurgical knowledge, establishing the foundations of their later shared civilisation.\n\nElven communities develop more permanent settlements and political institutions.\n\nHuman populations adapt their inherited technological, religious and magical traditions to their new environments."
+    },
+    {
+      "id": "event-006",
+      "sourceOrder": 6,
+      "era": "era-01",
+      "title": "The Restoration of Aquatic Husbandry",
+      "date": {
+        "kind": "range",
+        "label": "6400–5900 B.A.",
+        "notation": "B.A.",
+        "startYear": 6400,
+        "endYear": 5900,
+        "approximate": false
+      },
+      "description": "Mermaid communities recover sophisticated biological cultivation.\n\nOrganisms are bred for food, construction, transport and defence.\n\nThe restoration of biological infrastructure permits increasingly permanent underwater settlements and creates the foundations of later Mermaid military technology."
+    },
+    {
+      "id": "event-007",
+      "sourceOrder": 7,
+      "era": "era-01",
+      "title": "The First Reconstructed Dwarven Cities",
+      "date": {
+        "kind": "range",
+        "label": "6300–6000 B.A.",
+        "notation": "B.A.",
+        "startYear": 6300,
+        "endYear": 6000,
+        "approximate": false
+      },
+      "description": "Temporary subterranean shelters develop into permanent city-states.\n\nCouncils of accomplished Elders emerge to administer communal affairs and resolve disputes.\n\nDwarven society develops institutions protecting the right of community members to speak, be heard and raise matters for consideration.\n\nAbandoned settlements discovered during excavation are preserved as communal tombs. These Silent Settlements become enduring memorials to the victims of the Amalgamation."
+    },
+    {
+      "id": "event-008",
+      "sourceOrder": 8,
+      "era": "era-01",
+      "title": "The Emergence of Post-Amalgamation Identities",
+      "date": {
+        "kind": "range",
+        "label": "6200–5800 B.A.",
+        "notation": "B.A.",
+        "startYear": 6200,
+        "endYear": 5800,
+        "approximate": false
+      },
+      "description": "Generations born in the new world increasingly develop cultural identities distinct from those of their ancestral realities.\n\nHumanity consolidates into three broad ethnocultural populations: the Lumos, Paradisians and Sofogos.\n\nLumos religious traditions centre upon Gorgos, the God of Innovation. Paradisian communities preserve traditions associated with Urdat, Roson and Samithia. The Sofogos develop Seleminism as an important religious and cultural institution.\n\nHigh Elven hereditary custodianship of World Tree Branches becomes increasingly established.\n\nGnomish society develops a strong emphasis upon individual achievement, voluntary exchange and personal autonomy."
+    },
+    {
+      "id": "event-009",
+      "sourceOrder": 9,
+      "era": "era-01",
+      "title": "The First Great Reef Cities",
+      "date": {
+        "kind": "year",
+        "label": "5800 B.A.",
+        "notation": "B.A.",
+        "startYear": 5800,
+        "endYear": 5800,
+        "approximate": false
+      },
+      "description": "Permanent Mermaid settlements expand into substantial underwater cities.\n\nCoral cultivation, biological construction and specialised husbandry support growing populations.\n\nArtistic accomplishment becomes an important expression of prestige alongside martial ability."
+    },
+    {
+      "id": "event-010",
+      "sourceOrder": 10,
+      "era": "era-01",
+      "title": "The Age of Wandering Matriarchs",
+      "date": {
+        "kind": "range",
+        "label": "5500–4900 B.A.",
+        "notation": "B.A.",
+        "startYear": 5500,
+        "endYear": 4900,
+        "approximate": false
+      },
+      "description": "Powerful Oceanic Mermaid formations travel across extensive maritime territories.\n\nSome raid established settlements, while others engage in trade and exchange biological knowledge.\n\nTheir movements spread cultural traditions and encourage the development of a broader Oceanic Mermaid identity."
+    },
+    {
+      "id": "event-011",
+      "sourceOrder": 11,
+      "era": "era-01",
+      "title": "The Consolidation of Early Political Institutions",
+      "date": {
+        "kind": "range",
+        "label": "5400–5000 B.A.",
+        "notation": "B.A.",
+        "startYear": 5400,
+        "endYear": 5000,
+        "approximate": false
+      },
+      "description": "High Elven custodians develop increasingly hereditary political authority.\n\nDwarven city-states strengthen their communal councils and systems of inter-city cooperation.\n\nThe Cradle's settlements remain independent but become more closely connected through commerce and technical exchange.\n\nAmong the Mermaids, increasingly extensive political hierarchies emerge from the consolidation of powerful packs."
+    },
+    {
+      "id": "event-012",
+      "sourceOrder": 12,
+      "era": "era-02",
+      "title": "The Arrival of Paradisian Refugees in the Cradle",
+      "date": {
+        "kind": "range",
+        "label": "5000–4600 B.A.",
+        "notation": "B.A.",
+        "startYear": 5000,
+        "endYear": 4600,
+        "approximate": false
+      },
+      "description": "Human populations fleeing displacement and persecution seek refuge in Gnomish territories.\n\nMany are Paradisians whose communities have suffered under expanding Elven political formations.\n\nGnomish settlements offer protection and subsistence in exchange for labour.\n\nThe arrangements initially appear mutually beneficial, but the dependence of refugees upon their employers creates substantial inequalities."
+    },
+    {
+      "id": "event-013",
+      "sourceOrder": 13,
+      "era": "era-02",
+      "title": "The Expansion of Regional Communities",
+      "date": {
+        "kind": "range",
+        "label": "4800–4200 B.A.",
+        "notation": "B.A.",
+        "startYear": 4800,
+        "endYear": 4200,
+        "approximate": false
+      },
+      "description": "Elven clans establish increasingly permanent territorial associations.\n\nRiver Mermaid packs form temporary leagues around important waterways and breeding grounds.\n\nDwarven excavation networks expand, connecting additional city-states and facilitating the exchange of materials and expertise.\n\nThe first substantial inter-city commercial networks develop beneath the surface."
+    },
+    {
+      "id": "event-014",
+      "sourceOrder": 14,
+      "era": "era-02",
+      "title": "The Growth of Human Labour Settlements",
+      "date": {
+        "kind": "range",
+        "label": "4600–4200 B.A.",
+        "notation": "B.A.",
+        "startYear": 4600,
+        "endYear": 4200,
+        "approximate": false
+      },
+      "description": "Human communities expand around Gnomish workshops, agricultural settlements and mining facilities.\n\nSome families establish stable livelihoods, while others become subject to increasingly restrictive obligations.\n\nThe distinction between voluntary employment and dependence becomes progressively less clear."
+    },
+    {
+      "id": "event-015",
+      "sourceOrder": 15,
+      "era": "era-02",
+      "title": "The Expansion of the Council of City Elders",
+      "date": {
+        "kind": "year",
+        "label": "4500 B.A.",
+        "notation": "B.A.",
+        "startYear": 4500,
+        "endYear": 4500,
+        "approximate": false
+      },
+      "description": "Dwarven communities increasingly convene representatives to resolve disputes affecting multiple city-states.\n\nThe Council of City Elders develops into a recognised institution for inter-city deliberation.\n\nIts decisions depend upon the participation and acceptance of the communities involved rather than a permanent central government."
+    },
+    {
+      "id": "event-016",
+      "sourceOrder": 16,
+      "era": "era-02",
+      "title": "The Institutionalisation of Human Indentured Servitude",
+      "date": {
+        "kind": "range",
+        "label": "4200–3800 B.A.",
+        "notation": "B.A.",
+        "startYear": 4200,
+        "endYear": 3800,
+        "approximate": false
+      },
+      "description": "Unequal labour arrangements become established systems of indentured servitude within numerous Gnomish communities.\n\nGnomish employers justify these arrangements through their philosophy of reciprocal exchange.\n\nDependent Human populations, however, frequently lack the practical freedom to refuse or terminate their obligations.\n\nThe contradiction between Gnomish individual liberty and Human subordination becomes a lasting source of political grievance."
+    },
+    {
+      "id": "event-017",
+      "sourceOrder": 17,
+      "era": "era-02",
+      "title": "The First Great Oceanic Confederations",
+      "date": {
+        "kind": "range",
+        "label": "4000–3850 B.A.",
+        "notation": "B.A.",
+        "startYear": 4000,
+        "endYear": 3850,
+        "approximate": false
+      },
+      "description": "Powerful Mermaid Matriarchs consolidate multiple packs into extensive territorial formations.\n\nThe first major Oceanic Dominions emerge.\n\nSubordinate Matriarchs retain authority over their communities while acknowledging more powerful rulers.\n\nThese formations establish precedents for later centralised maritime government."
+    },
+    {
+      "id": "event-018",
+      "sourceOrder": 18,
+      "era": "era-02",
+      "title": "The Wars of the Hundred Matriarchs",
+      "date": {
+        "kind": "range",
+        "label": "3700–3450 B.A.",
+        "notation": "B.A.",
+        "startYear": 3700,
+        "endYear": 3450,
+        "approximate": false
+      },
+      "description": "Rival Oceanic Dominions fight for control of reefs, breeding territories and underwater settlements.\n\nVictorious rulers incorporate defeated packs into larger political hierarchies.\n\nThe conflicts reinforce martial legitimacy while encouraging more durable territorial administration."
+    },
+    {
+      "id": "event-019",
+      "sourceOrder": 19,
+      "era": "era-02",
+      "title": "The Development of the Sofogos Principalities",
+      "date": {
+        "kind": "range",
+        "label": "3600–2900 B.A.",
+        "notation": "B.A.",
+        "startYear": 3600,
+        "endYear": 2900,
+        "approximate": false
+      },
+      "description": "Sofogos coastal settlements expand into fortified principalities.\n\nTheir inhabitants develop maritime commerce, defensive engineering and increasingly sophisticated naval traditions.\n\nRepeated conflicts with Oceanic Mermaid powers encourage cooperation between neighbouring principalities."
+    },
+    {
+      "id": "event-020",
+      "sourceOrder": 20,
+      "era": "era-02",
+      "title": "The Growth of the Misantha Settlements",
+      "date": {
+        "kind": "range",
+        "label": "3500–2900 B.A.",
+        "notation": "B.A.",
+        "startYear": 3500,
+        "endYear": 2900,
+        "approximate": false
+      },
+      "description": "Elven communities expand along the Misantha River.\n\nAgriculture, fishing and commerce support the development of increasingly prosperous settlements.\n\nRaids by River Mermaid packs and dangerous aquatic creatures encourage communal defensive arrangements and collective childrearing traditions."
+    },
+    {
+      "id": "event-021",
+      "sourceOrder": 21,
+      "era": "era-02",
+      "title": "The Development of Living Arsenals",
+      "date": {
+        "kind": "range",
+        "label": "3400–3250 B.A.",
+        "notation": "B.A.",
+        "startYear": 3400,
+        "endYear": 3250,
+        "approximate": false
+      },
+      "description": "Mermaid biological husbandry produces increasingly specialised military organisms.\n\nLiving artillery, defensive creatures and large transport organisms become important elements of aquatic warfare.\n\nProsperous underwater settlements also develop elaborate coral architecture and sculpture."
+    },
+    {
+      "id": "event-022",
+      "sourceOrder": 22,
+      "era": "era-02",
+      "title": "The Final Dwarven Ascents",
+      "date": {
+        "kind": "range",
+        "label": "3100–3000 B.A.",
+        "notation": "B.A.",
+        "startYear": 3100,
+        "endYear": 3000,
+        "approximate": false
+      },
+      "description": "Dwarven excavation parties discover increasingly convincing evidence of an inhabited surface world.\n\nIndependent city-states sponsor major excavation expeditions.\n\nThe prospect of discovering surviving Dwarven communities encourages continued exploration."
+    },
+    {
+      "id": "event-023",
+      "sourceOrder": 23,
+      "era": "era-02",
+      "title": "The Great Dwarven Emergence",
+      "date": {
+        "kind": "year",
         "label": "3000 B.A.",
-        "approximate": true
+        "notation": "B.A.",
+        "startYear": 3000,
+        "endYear": 3000,
+        "approximate": false
       },
-      "races": [
-        "Dwarves",
-        "Gnomes",
-        "Elves",
-        "Humans"
-      ],
-      "civilisations": [],
-      "article": "pre-recorded-history"
+      "description": "After approximately four thousand years underground, multiple Dwarven excavation parties reach the surface.\n\nThe discovery marks the end of the Great Dwarven Diaspora.\n\nInitial contact with Gnomish populations is largely peaceful, although significant cultural differences prevent particularly close relations.\n\nSubsequent encounters with Humans and Elves establish new opportunities for trade, diplomacy and technological exchange.\n\nSeveral Dwarven communities establish surface settlements, some of which eventually become independent city-states.\n\nMost Dwarves nevertheless remain within their subterranean homelands.\n\nThe event introduces a technologically sophisticated civilisation to the wider continental world."
     },
     {
-      "id": "catastrophe",
-      "title": "Beginning of the Age of Catastrophe",
-      "era": "pre-recorded",
-      "order": 30,
-      "description": "The emergence of Demons threatened the peoples of the Known World.",
-      "category": "Conflict",
+      "id": "event-024",
+      "sourceOrder": 24,
+      "era": "era-03",
+      "title": "The Formation of the Sofogos League",
       "date": {
-        "kind": "pre-recorded",
-        "label": "650 B.A."
+        "kind": "range",
+        "label": "2900–2500 B.A.",
+        "notation": "B.A.",
+        "startYear": 2900,
+        "endYear": 2500,
+        "approximate": false
       },
-      "races": [
-        "Elves",
-        "Humans",
-        "Gnomes",
-        "Dwarves",
-        "Mermaids"
-      ],
-      "civilisations": [],
-      "article": "age-of-catastrophe"
+      "description": "The Sofogos principalities establish the League of Principalities.\n\nIts governing assembly, the Principality of Princes, coordinates common political and military interests.\n\nThe League emerges primarily in response to repeated maritime conflicts with Oceanic Mermaid powers.\n\nIt becomes the principal Human maritime political formation along its region of the coast."
     },
     {
-      "id": "auroras-alliance",
-      "title": "Formation of Aurora's Alliance",
-      "era": "pre-recorded",
-      "order": 40,
-      "description": "Aurora united Elves, Humans, Gnomes, Dwarves and River Mermaid communities against the Demons.",
-      "category": "Diplomacy",
+      "id": "event-025",
+      "sourceOrder": 25,
+      "era": "era-03",
+      "title": "The First Dwarven Surface City-States",
       "date": {
-        "kind": "pre-recorded",
-        "label": "30 B.A."
+        "kind": "range",
+        "label": "2900–2700 B.A.",
+        "notation": "B.A.",
+        "startYear": 2900,
+        "endYear": 2700,
+        "approximate": false
       },
-      "races": [
-        "Elves",
-        "Humans",
-        "Gnomes",
-        "Dwarves",
-        "Mermaids"
-      ],
-      "civilisations": [],
-      "article": "aurora"
+      "description": "Dwarven trading outposts develop into permanent surface settlements.\n\nTheir inhabitants establish commercial relationships with neighbouring Humans and Elves.\n\nAlthough some settlements acquire political independence, they retain close cultural and economic connections with the underground cities."
     },
     {
-      "id": "demonic-defeat",
-      "title": "Defeat of the demonic threat",
-      "era": "pre-recorded",
-      "order": 50,
-      "description": "Aurora's alliance drove away the Demons, ending the immediate threat.",
-      "category": "Conflict",
+      "id": "event-026",
+      "sourceOrder": 26,
+      "era": "era-03",
+      "title": "The Exploitation of Gnomes Abroad",
       "date": {
-        "kind": "pre-recorded",
-        "label": "2 B.A."
+        "kind": "range",
+        "label": "2600–2300 B.A.",
+        "notation": "B.A.",
+        "startYear": 2600,
+        "endYear": 2300,
+        "approximate": false
       },
-      "races": [
-        "Elves",
-        "Humans",
-        "Gnomes",
-        "Dwarves",
-        "Mermaids"
-      ],
-      "civilisations": [],
-      "article": "age-of-catastrophe"
+      "description": "Gnomish merchants, scholars and engineers increasingly travel beyond the Cradle.\n\nSome experience political subordination and exploitation within foreign societies, particularly under the expanding Lorelei Conclaves.\n\nReturning travellers advocate collective diplomatic responses.\n\nTheir experiences contribute to the development of Cradle-wide political consultation."
     },
     {
-      "id": "great-peace",
+      "id": "event-027",
+      "sourceOrder": 27,
+      "era": "era-03",
+      "title": "The Beginning of Organised League–Mermaid Warfare",
+      "date": {
+        "kind": "year",
+        "label": "2450 B.A.",
+        "notation": "B.A.",
+        "startYear": 2450,
+        "endYear": 2450,
+        "approximate": false
+      },
+      "description": "The Sofogos League and neighbouring Oceanic Mermaid powers enter a prolonged period of maritime rivalry.\n\nConflicts centre upon navigation, fisheries, harbours and coastal territories.\n\nHuman fortifications and surface fleets confront Mermaid underwater superiority.\n\nNeither side achieves lasting supremacy."
+    },
+    {
+      "id": "event-028",
+      "sourceOrder": 28,
+      "era": "era-03",
+      "title": "The Formation of Daelilai",
+      "date": {
+        "kind": "range",
+        "label": "2400–2050 B.A.",
+        "notation": "B.A.",
+        "startYear": 2400,
+        "endYear": 2050,
+        "approximate": false
+      },
+      "description": "Elven clans establish the Daelilai federation under High Elven elders.\n\nThe federation develops more durable political institutions than the clan confederations that preceded it.\n\nCommercial relationships expand with neighbouring Humans, Gnomes and Dwarves.\n\nDaelilai becomes an important centre of Elven political and cultural development."
+    },
+    {
+      "id": "event-029",
+      "sourceOrder": 29,
+      "era": "era-03",
+      "title": "The First Cradle Diplomatic Forum",
+      "date": {
+        "kind": "range",
+        "label": "2300–2000 B.A.",
+        "notation": "B.A.",
+        "startYear": 2300,
+        "endYear": 2000,
+        "approximate": false
+      },
+      "description": "Gnomish communities establish voluntary consultations to address foreign exploitation.\n\nProposals are circulated between settlements through messenger Golems.\n\nParticipants provide written responses, which are compiled into collective diplomatic positions.\n\nThe system becomes the institutional ancestor of the Cradle Parliament."
+    },
+    {
+      "id": "event-030",
+      "sourceOrder": 30,
+      "era": "era-03",
+      "title": "The Agreements of the Outer Shoals",
+      "date": {
+        "kind": "year",
+        "label": "2300 B.A.",
+        "notation": "B.A.",
+        "startYear": 2300,
+        "endYear": 2300,
+        "approximate": false
+      },
+      "description": "Several Sofogos principalities negotiate maritime arrangements with neighbouring Mermaid Matriarchs.\n\nThe agreements concern fishing rights, navigation and territorial boundaries.\n\nTheir effectiveness depends upon the willingness of individual rulers to uphold them."
+    },
+    {
+      "id": "event-031",
+      "sourceOrder": 31,
+      "era": "era-03",
+      "title": "The Great Reef Consolidations",
+      "date": {
+        "kind": "range",
+        "label": "2150–1950 B.A.",
+        "notation": "B.A.",
+        "startYear": 2150,
+        "endYear": 1950,
+        "approximate": false
+      },
+      "description": "Oceanic Mermaid confederations develop increasingly permanent systems of territorial administration and military obligation.\n\nSubordinate Matriarchs retain considerable authority while recognising more powerful rulers.\n\nThe political structures of later maritime states begin taking recognisable form."
+    },
+    {
+      "id": "event-032",
+      "sourceOrder": 32,
+      "era": "era-03",
+      "title": "The Flourishing of Daelilai",
+      "date": {
+        "kind": "range",
+        "label": "2050–1700 B.A.",
+        "notation": "B.A.",
+        "startYear": 2050,
+        "endYear": 1700,
+        "approximate": false
+      },
+      "description": "Daelilai experiences sustained commercial and political prosperity.\n\nIts trade networks connect Elven settlements with Human communities, Gnomish enterprises and Dwarven surface cities.\n\nHigh Elven elders retain considerable political influence.\n\nNevertheless, internal rivalries and external pressures gradually weaken the federation."
+    },
+    {
+      "id": "event-033",
+      "sourceOrder": 33,
+      "era": "era-03",
+      "title": "The Rise of Gnomish Voluntary Unions",
+      "date": {
+        "kind": "range",
+        "label": "2000–1600 B.A.",
+        "notation": "B.A.",
+        "startYear": 2000,
+        "endYear": 1600,
+        "approximate": false
+      },
+      "description": "Gnomes with shared commercial, scholarly and political interests establish enduring associations.\n\nThese unions coordinate common objectives without necessarily appointing permanent leaders.\n\nTheir development strengthens the Cradle's ability to undertake collective action while preserving individual autonomy."
+    },
+    {
+      "id": "event-034",
+      "sourceOrder": 34,
+      "era": "era-03",
+      "title": "The Riverine Trading Passages",
+      "date": {
+        "kind": "year",
+        "label": "1900 B.A.",
+        "notation": "B.A.",
+        "startYear": 1900,
+        "endYear": 1900,
+        "approximate": false
+      },
+      "description": "River Mermaid communities establish regular commercial exchanges with inland settlements.\n\nAquatic biological products and specialised craftsmanship are traded for terrestrial manufactured goods.\n\nAgreements remain dependent upon individual Matriarchs rather than a central riverine authority."
+    },
+    {
+      "id": "event-035",
+      "sourceOrder": 35,
+      "era": "era-03",
+      "title": "The Expansion of the Lorelei Conclaves",
+      "date": {
+        "kind": "range",
+        "label": "1850–1500 B.A.",
+        "notation": "B.A.",
+        "startYear": 1850,
+        "endYear": 1500,
+        "approximate": false
+      },
+      "description": "The Lorelei Conclaves expand through military campaigns and territorial consolidation.\n\nTheir growing influence contributes to the decline of Daelilai.\n\nDwarven communities generally avoid close involvement with the Lorelei because of substantial cultural and political differences."
+    },
+    {
+      "id": "event-036",
+      "sourceOrder": 36,
+      "era": "era-03",
+      "title": "The First Estuary Disputes",
+      "date": {
+        "kind": "range",
+        "label": "1750–1550 B.A.",
+        "notation": "B.A.",
+        "startYear": 1750,
+        "endYear": 1550,
+        "approximate": false
+      },
+      "description": "Oceanic and River Mermaid Matriarchies compete over waterways connecting freshwater systems with the sea.\n\nA customary distinction gradually develops between oceanic and riverine spheres of influence.\n\nThe arrangement reduces some territorial disputes without eliminating local conflict."
+    },
+    {
+      "id": "event-037",
+      "sourceOrder": 37,
+      "era": "era-03",
+      "title": "The Expansion of Messenger Networks",
+      "date": {
+        "kind": "range",
+        "label": "1600–1300 B.A.",
+        "notation": "B.A.",
+        "startYear": 1600,
+        "endYear": 1300,
+        "approximate": false
+      },
+      "description": "Gnomish engineers improve bird-like messenger Golems.\n\nThe resulting communication networks permit more frequent political consultation between distant communities.\n\nDwarven city-states simultaneously expand their interconnected excavation and transport systems."
+    },
+    {
+      "id": "event-038",
+      "sourceOrder": 38,
+      "era": "era-03",
+      "title": "The Rise of the Great Deepwater Houses",
+      "date": {
+        "kind": "year",
+        "label": "1500 B.A.",
+        "notation": "B.A.",
+        "startYear": 1500,
+        "endYear": 1500,
+        "approximate": false
+      },
+      "description": "Powerful Oceanic Mermaid ruling lineages establish enduring political influence.\n\nTheir authority remains dependent upon martial legitimacy rather than unconditional hereditary succession.\n\nThese houses provide greater continuity to the developing maritime political order."
+    },
+    {
+      "id": "event-039",
+      "sourceOrder": 39,
+      "era": "era-04",
+      "title": "The Decline of Daelilai",
+      "date": {
+        "kind": "range",
+        "label": "1500–1250 B.A.",
+        "notation": "B.A.",
+        "startYear": 1500,
+        "endYear": 1250,
+        "approximate": false
+      },
+      "description": "Internal rivalries and external military pressures weaken the Daelilai federation.\n\nHigh Elven elders struggle to reconcile the competing interests of constituent clans. The expansion of the Lorelei Conclaves further undermines the federation's authority.\n\nDaelilai fragments into regional successor states, independent communities and trading cities.\n\nIts political institutions survive in altered forms. The territories that will eventually become Arkos preserve important elements of High Elven aristocratic authority, while the Misantha settlements develop more commercially oriented institutions."
+    },
+    {
+      "id": "event-040",
+      "sourceOrder": 40,
+      "era": "era-04",
+      "title": "The Era of Maritime Accommodation",
+      "date": {
+        "kind": "range",
+        "label": "1350–1150 B.A.",
+        "notation": "B.A.",
+        "startYear": 1350,
+        "endYear": 1150,
+        "approximate": false
+      },
+      "description": "The Sofogos League and neighbouring Oceanic Mermaid powers alternate between warfare and negotiated coexistence.\n\nCommercial exchanges become increasingly valuable to both sides. The League supplies manufactured goods and terrestrial resources, while Mermaid communities provide specialised biological products.\n\nNeither side relinquishes its territorial claims.\n\nThe resulting relationship is characterised by local agreements, intermittent raids and continued military preparedness."
+    },
+    {
+      "id": "event-041",
+      "sourceOrder": 41,
+      "era": "era-04",
+      "title": "The Cradle's Diplomatic Recognition",
+      "date": {
+        "kind": "range",
+        "label": "1300–1000 B.A.",
+        "notation": "B.A.",
+        "startYear": 1300,
+        "endYear": 1000,
+        "approximate": false
+      },
+      "description": "Foreign powers increasingly recognise the Cradle as a collective political association.\n\nIts representatives negotiate on behalf of participating communities, but agreements do not automatically bind all Gnomes.\n\nThe absence of a permanent central authority creates difficulties for foreign diplomats accustomed to dealing with kings, councils or hereditary rulers.\n\nThe Gnomes nevertheless regard their arrangements as preferable to surrendering individual autonomy."
+    },
+    {
+      "id": "event-042",
+      "sourceOrder": 42,
+      "era": "era-04",
+      "title": "The Consolidation of the Daelilai Successor States",
+      "date": {
+        "kind": "range",
+        "label": "1250–950 B.A.",
+        "notation": "B.A.",
+        "startYear": 1250,
+        "endYear": 950,
+        "approximate": false
+      },
+      "description": "Regional political formations establish increasingly distinct identities.\n\nHigh Elven dynasties consolidate influence in the territories that will later form the Arkos Empire.\n\nThe Misantha trading communities develop their own civic traditions, shaped by river commerce, communal childrearing and the need to defend against aquatic threats.\n\nElsewhere, independent Elven settlements maintain varying degrees of autonomy."
+    },
+    {
+      "id": "event-043",
+      "sourceOrder": 43,
+      "era": "era-04",
+      "title": "The Misantha Passage Conflicts",
+      "date": {
+        "kind": "range",
+        "label": "1100–950 B.A.",
+        "notation": "B.A.",
+        "startYear": 1100,
+        "endYear": 950,
+        "approximate": false
+      },
+      "description": "The expansion of Misantha commerce brings terrestrial settlements into conflict with River Mermaid Matriarchies.\n\nDisputes concern navigation, fishing rights and control of strategic river passages.\n\nSome Matriarchs negotiate commercial arrangements, while others raid foreign vessels.\n\nThe conflicts reinforce the defensive and communal traditions of the Misantha settlements."
+    },
+    {
+      "id": "event-044",
+      "sourceOrder": 44,
+      "era": "era-04",
+      "title": "The Establishment of Mixed River Markets",
+      "date": {
+        "kind": "year",
+        "label": "900 B.A.",
+        "notation": "B.A.",
+        "startYear": 900,
+        "endYear": 900,
+        "approximate": false
+      },
+      "description": "Permanent trading arrangements develop between selected River Mermaid communities and terrestrial settlements.\n\nMarkets are established at locations accessible to both aquatic and terrestrial traders.\n\nTheir success demonstrates the commercial benefits of cooperation, although participation remains voluntary and subject to local political conditions."
+    },
+    {
+      "id": "event-045",
+      "sourceOrder": 45,
+      "era": "era-04",
+      "title": "The Wars of the Southern Currents",
+      "date": {
+        "kind": "range",
+        "label": "825–750 B.A.",
+        "notation": "B.A.",
+        "startYear": 825,
+        "endYear": 750,
+        "approximate": false
+      },
+      "description": "Rival Oceanic Mermaid confederations fight for control of strategically important waters.\n\nThe wars strengthen several dominant Matriarchal houses and accelerate the consolidation of maritime territories.\n\nDefeated packs are incorporated into larger political hierarchies."
+    },
+    {
+      "id": "event-046",
+      "sourceOrder": 46,
+      "era": "era-04",
+      "title": "The Gathering Instability",
+      "date": {
+        "kind": "range",
+        "label": "800–700 B.A.",
+        "notation": "B.A.",
+        "startYear": 800,
+        "endYear": 700,
+        "approximate": false
+      },
+      "description": "Increasing supernatural disturbances disrupt trade, migration and settlement.\n\nContinental powers strengthen fortifications and military institutions.\n\nDwarven communities expand their assistance to vulnerable surface populations, while Gnomish engineers develop improved defensive constructs.\n\nMermaid Matriarchies reinforce important underwater settlements."
+    },
+    {
+      "id": "event-047",
+      "sourceOrder": 47,
+      "era": "era-04",
+      "title": "The Beginning of the Age of Catastrophe",
+      "date": {
+        "kind": "year",
+        "label": "650 B.A.",
+        "notation": "B.A.",
+        "startYear": 650,
+        "endYear": 650,
+        "approximate": false
+      },
+      "description": "The known world enters a prolonged period of escalating supernatural danger.\n\nDemonic incursions initially affect different regions at different times, preventing a coordinated response.\n\nThe resulting destruction eventually forces previously hostile civilisations to reconsider their relationships."
+    },
+    {
+      "id": "event-048",
+      "sourceOrder": 48,
+      "era": "era-05",
+      "title": "The First Great Displacements",
+      "date": {
+        "kind": "range",
+        "label": "650–550 B.A.",
+        "notation": "B.A.",
+        "startYear": 650,
+        "endYear": 550,
+        "approximate": false
+      },
+      "description": "Demonic disturbances and the destruction of settlements produce large-scale population movements.\n\nHuman refugees seek protection in surviving communities, including Dwarven surface settlements.\n\nDwarven city-states begin organising defensive militias and supplying weapons to threatened populations.\n\nThe Cradle strengthens its approaches through Golem formations and engineering works.\n\nAquatic communities respond independently according to the threats affecting their territories."
+    },
+    {
+      "id": "event-049",
+      "sourceOrder": 49,
+      "era": "era-05",
+      "title": "The Disturbance of the Deep",
+      "date": {
+        "kind": "range",
+        "label": "550–400 B.A.",
+        "notation": "B.A.",
+        "startYear": 550,
+        "endYear": 400,
+        "approximate": false
+      },
+      "description": "Hostile supernatural creatures and ecological disruptions threaten underwater settlements.\n\nOceanic Mermaid Matriarchs organise campaigns to protect reefs, breeding grounds and deepwater habitats.\n\nThe experience strengthens arguments for controlling coastal buffer territories against threats originating from the continent."
+    },
+    {
+      "id": "event-050",
+      "sourceOrder": 50,
+      "era": "era-05",
+      "title": "The First Demonic Incursion",
+      "date": {
+        "kind": "range",
+        "label": "350–150 B.A.",
+        "notation": "B.A.",
+        "startYear": 350,
+        "endYear": 150,
+        "approximate": false
+      },
+      "description": "Demonic forces devastate extensive portions of the known world.\n\nElven armies, Human communities, Gnomish Golems and Dwarven militias conduct defensive campaigns.\n\nThe Dwarves supply extraordinary metallurgy, weapons, armour and engineering expertise. Their established communal martial training permits large numbers of capable fighters to be mobilised.\n\nRiver Mermaid Matriarchies defend important waterways, while Oceanic Mermaid powers fight largely independent maritime campaigns.\n\nThe scale of the devastation encourages unprecedented cooperation between previously separate societies."
+    },
+    {
+      "id": "event-051",
+      "sourceOrder": 51,
+      "era": "era-05",
+      "title": "The Wars of Survival",
+      "date": {
+        "kind": "range",
+        "label": "150–100 B.A.",
+        "notation": "B.A.",
+        "startYear": 150,
+        "endYear": 100,
+        "approximate": false
+      },
+      "description": "Regional coalitions emerge to coordinate defence.\n\nGnomish engineers contribute specialised constructs, fortifications and logistical equipment.\n\nDwarven craftsmen establish organised stockpiles of weapons and armour.\n\nHuman soldiers increasingly serve alongside Elven forces, acquiring experience within multiracial military organisations.\n\nThe prolonged struggle creates expectations that wartime contributions will eventually be recognised through political reform."
+    },
+    {
+      "id": "event-052",
+      "sourceOrder": 52,
+      "era": "era-05",
+      "title": "The Battles of the Black Trenches",
+      "date": {
+        "kind": "year",
+        "label": "145 B.A.",
+        "notation": "B.A.",
+        "startYear": 145,
+        "endYear": 145,
+        "approximate": false
+      },
+      "description": "Oceanic Mermaid confederations defeat Demonic forces threatening major deepwater settlements.\n\nThe victories strengthen maritime cooperation and reinforce the belief that controlling strategic waters is essential to the survival of aquatic civilisation."
+    },
+    {
+      "id": "event-053",
+      "sourceOrder": 53,
+      "era": "era-05",
+      "title": "The Formation of the Great Coalition",
+      "date": {
+        "kind": "range",
+        "label": "100–50 B.A.",
+        "notation": "B.A.",
+        "startYear": 100,
+        "endYear": 50,
+        "approximate": false
+      },
+      "description": "Military cooperation expands across the continent.\n\nDwarven representatives advocate collective defence and assistance to threatened populations.\n\nHuman communities contribute soldiers and specialists despite their unequal political standing.\n\nGnomish unions organise participation according to technical expertise and practical objectives.\n\nRiver Mermaid communities increasingly cooperate with terrestrial defenders."
+    },
+    {
+      "id": "event-054",
+      "sourceOrder": 54,
+      "era": "era-05",
+      "title": "The Misantha Crisis",
+      "date": {
+        "kind": "year",
+        "label": "45 B.A.",
+        "notation": "B.A.",
+        "startYear": 45,
+        "endYear": 45,
+        "approximate": false
+      },
+      "description": "Demonic forces threaten the Misantha River and its surrounding settlements.\n\nTerrestrial defenders cooperate with River Mermaid Matriarchies to secure the waterways.\n\nThe crisis demonstrates the military importance of riverine forces and helps prepare the foundations of Aurora's later alliance."
+    },
+    {
+      "id": "event-055",
+      "sourceOrder": 55,
+      "era": "era-05",
+      "title": "The Formation of Aurora's Alliance",
+      "date": {
+        "kind": "year",
+        "label": "30 B.A.",
+        "notation": "B.A.",
+        "startYear": 30,
+        "endYear": 30,
+        "approximate": false
+      },
+      "description": "Aurora unites Elven, Human, Gnomish and Dwarven forces against the Demonic threat.\n\nNumerous River Mermaid Matriarchies join the alliance.\n\nOceanic Mermaid powers continue fighting independently rather than submitting to Aurora's command.\n\nThe coalition permits its members to retain many of their own military traditions while coordinating common operations."
+    },
+    {
+      "id": "event-056",
+      "sourceOrder": 56,
+      "era": "era-05",
+      "title": "The Gnomish Military Forum",
+      "date": {
+        "kind": "range",
+        "label": "30–20 B.A.",
+        "notation": "B.A.",
+        "startYear": 30,
+        "endYear": 20,
+        "approximate": false
+      },
+      "description": "Gnomish participants in Aurora's army organise into specialist unions.\n\nEngineers, combatants, logistical specialists and other groups establish a military forum through which operational problems are debated.\n\nThe arrangement permits Aurora to obtain technical assessments from competing associations.\n\nIt becomes an important precedent for the later organisation of specialist Blocs within the Cradle Parliament."
+    },
+    {
+      "id": "event-057",
+      "sourceOrder": 57,
+      "era": "era-05",
+      "title": "The Great Coalition Campaigns",
+      "date": {
+        "kind": "range",
+        "label": "25–10 B.A.",
+        "notation": "B.A.",
+        "startYear": 25,
+        "endYear": 10,
+        "approximate": false
+      },
+      "description": "Aurora's alliance undertakes coordinated operations against Demonic forces.\n\nRiver Mermaid contingents secure crossings and waterways.\n\nDwarven militias provide disciplined infantry, extraordinary weapons and engineering support.\n\nGnomish Golems perform construction, logistical and military functions.\n\nHuman and Elven formations contribute substantial conventional and magical strength.\n\nThe shared struggle encourages cooperation without eliminating longstanding political grievances."
+    },
+    {
+      "id": "event-058",
+      "sourceOrder": 58,
+      "era": "era-05",
+      "title": "The Construction of the Great Wall",
+      "date": {
+        "kind": "range",
+        "label": "25–5 B.A.",
+        "notation": "B.A.",
+        "startYear": 25,
+        "endYear": 5,
+        "approximate": false
+      },
+      "description": "The coalition undertakes the construction of the Great Wall.\n\nDwarven metallurgists provide structural materials and specialised components.\n\nGnomish engineers contribute machinery, magical constructs and logistical systems.\n\nElven magical specialists and Human engineers participate extensively.\n\nDisputes arise between Gnomish and Lumos specialists, particularly concerning technical approaches and proposed labour arrangements.\n\nNevertheless, the Wall is completed through sustained multiracial cooperation and becomes one of the defining monuments of the Age of Catastrophe."
+    },
+    {
+      "id": "event-059",
+      "sourceOrder": 59,
+      "era": "era-05",
+      "title": "The Final Oceanic Campaigns",
+      "date": {
+        "kind": "range",
+        "label": "12–5 B.A.",
+        "notation": "B.A.",
+        "startYear": 12,
+        "endYear": 5,
+        "approximate": false
+      },
+      "description": "Oceanic Mermaid powers continue independent operations against Demonic forces.\n\nThe prolonged struggle strengthens several major Matriarchal formations.\n\nTheir wartime hierarchies provide important precedents for the later consolidation of the Mesomaic Matriarchy."
+    },
+    {
+      "id": "event-060",
+      "sourceOrder": 60,
+      "era": "era-05",
+      "title": "The Defeat of the Demonic Threat",
+      "date": {
+        "kind": "year",
+        "label": "2 B.A.",
+        "notation": "B.A.",
+        "startYear": 2,
+        "endYear": 2,
+        "approximate": false
+      },
+      "description": "Aurora's coalition defeats the principal Demonic forces threatening the continent.\n\nThe victory establishes Aurora as the central figure of the world's shared historical memory.\n\nHuman veterans expect greater political recognition.\n\nDwarven representatives support Human self-determination, drawing upon their own history of displacement.\n\nGnomish participants gain prestige for their engineering contributions.\n\nRiver Mermaid communities acquire recognition for their participation, while Oceanic powers commemorate their independent victories."
+    },
+    {
+      "id": "event-061",
+      "sourceOrder": 61,
+      "era": "era-05",
       "title": "The Great Peace",
-      "era": "pre-recorded",
-      "order": 60,
-      "description": "Peace accords followed the defeat of the Demons, establishing a precedent for inter-civilisational cooperation. River Mermaid representatives gained recognition for the Thalassian Concord as a loose confederation; Human aspirations for greater autonomy met resistance.",
-      "category": "Diplomacy",
       "date": {
-        "kind": "pre-recorded",
-        "label": "1 B.A."
+        "kind": "year",
+        "label": "1 B.A.",
+        "notation": "B.A.",
+        "startYear": 1,
+        "endYear": 1,
+        "approximate": false
       },
-      "races": [
-        "Elves",
-        "Humans",
-        "Gnomes",
-        "Dwarves",
-        "Mermaids"
-      ],
-      "civilisations": [
-        "Thalassian Concord"
-      ],
-      "article": "age-of-catastrophe"
+      "description": "Representatives of the victorious powers negotiate the postwar settlement.\n\nHuman demands for equality remain incompletely addressed.\n\nDwarven advocacy fails to overcome the resistance of established political interests.\n\nGnomish indentured labour arrangements survive.\n\nThe Thalassian River Concord receives formal diplomatic recognition, with its Confluence Assembly serving as a forum for negotiation among autonomous Matriarchies.\n\nThe settlement ends the immediate military struggle but leaves substantial political grievances unresolved."
     },
     {
-      "id": "auroras-disappearance",
-      "title": "Disappearance of Aurora",
-      "era": "recorded",
-      "order": 70,
-      "description": "Aurora's disappearance established the chronological reference for recorded history.",
-      "category": "Chronology",
+      "id": "event-062",
+      "sourceOrder": 62,
+      "era": "era-06",
+      "title": "Aurora's Disappearance",
       "date": {
-        "kind": "dated",
-        "year": 1
+        "kind": "year",
+        "label": "1 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1,
+        "endYear": 1,
+        "approximate": false
       },
-      "races": [
-        "Elves"
-      ],
-      "civilisations": [],
-      "article": "beginning-of-recorded-history"
+      "description": "Aurora disappears, marking the beginning of the Anno Discessionis calendar.\n\nThe coalition's participating peoples return to their territories and begin reconstruction.\n\nThe absence of Aurora's unifying authority exposes the limitations of the Great Peace."
     },
     {
-      "id": "loretician-empire",
-      "title": "Establishment of the Loretician Empire",
-      "era": "recorded",
-      "order": 75,
-      "description": "The Lorelei Conclaves developed into the Loretician Empire around 567 A.Di., following their earlier territorial expansion.",
-      "category": "Political development",
+      "id": "event-063",
+      "sourceOrder": 63,
+      "era": "era-06",
+      "title": "The First Oceanic Coastal Occupations",
       "date": {
-        "kind": "dated",
-        "year": 567,
-        "approximate": true
+        "kind": "year",
+        "label": "18 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 18,
+        "endYear": 18,
+        "approximate": false
       },
-      "races": [
-        "Elves"
-      ],
-      "civilisations": [
-        "Loretician Empire"
-      ],
-      "article": "loretician-empire"
+      "description": "Oceanic Mermaid forces occupy strategically important coastal territories controlled by the Sofogos principalities.\n\nThe occupations are justified as necessary to prevent future threats originating from the continent.\n\nThe Sofogos resist, beginning a prolonged period of coastal warfare."
     },
     {
-      "id": "war-of-seas",
-      "title": "War of the Seas: defeat of the League of Principalities",
-      "era": "recorded",
-      "order": 80,
-      "description": "The League's defeat preceded its subsequent dissolution and the establishment of the Algonian Tri-City Kingdom. The precise dissolution and founding dates are not assigned here.",
-      "category": "Conflict",
+      "id": "event-064",
+      "sourceOrder": 64,
+      "era": "era-06",
+      "title": "The First Coastal Wars",
       "date": {
-        "kind": "dated",
-        "year": 676
+        "kind": "range",
+        "label": "37–62 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 37,
+        "endYear": 62,
+        "approximate": false
       },
-      "races": [
-        "Humans",
-        "Mermaids"
-      ],
-      "civilisations": [
-        "League of Principalities",
-        "Mesomaic Matriarchy"
-      ],
-      "article": "league-of-principalities"
+      "description": "The Sofogos League fights against expanding Mermaid territorial control.\n\nMermaid forces exploit underwater superiority and specialised amphibious organisms.\n\nThe League defends fortified terrestrial settlements but struggles to challenge Mermaid control of surrounding waters.\n\nNeither side achieves a permanent resolution."
     },
     {
-      "id": "misan-republic",
-      "title": "Foundation of the Misan Republic",
-      "era": "recorded",
-      "order": 90,
-      "description": "The Republic's foundation in 761 A.Di. was associated with resistance to the Second Demonic Incursion. The incursion's exact start and end dates remain unassigned.",
-      "category": "Political development",
+      "id": "event-065",
+      "sourceOrder": 65,
+      "era": "era-06",
+      "title": "The First Great Human Refuge",
       "date": {
-        "kind": "dated",
-        "year": 761
+        "kind": "year",
+        "label": "47 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 47,
+        "endYear": 47,
+        "approximate": false
       },
-      "races": [
-        "Elves",
-        "Humans",
-        "Mermaids"
-      ],
-      "civilisations": [
-        "Misan Republic"
-      ],
-      "article": "misan-republic"
+      "description": "Several Dwarven surface city-states accept substantial numbers of displaced Human families.\n\nThe refugees establish permanent communities and gradually adopt Dwarven expectations of communal responsibility.\n\nIndividual city-states develop different rules concerning Human participation in political institutions.\n\nThe movement strengthens the historical relationship between Dwarves and Humans."
     },
     {
-      "id": "gunpowder",
-      "title": "Invention of gunpowder",
-      "era": "gunpowder",
-      "order": 100,
-      "description": "The Gnomish invention of gunpowder inaugurated the Age of Gunpowder.",
-      "category": "Technology",
+      "id": "event-066",
+      "sourceOrder": 66,
+      "era": "era-06",
+      "title": "The Establishment of the Coastal Labour Legions",
       "date": {
-        "kind": "dated",
-        "year": 1127,
-        "approximate": true
+        "kind": "year",
+        "label": "74 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 74,
+        "endYear": 74,
+        "approximate": false
       },
-      "races": [
-        "Gnomes"
-      ],
-      "civilisations": [],
-      "article": "age-of-gunpowder"
+      "description": "Oceanic Mermaid rulers organise conquered Humans into formal labour and military formations.\n\nThe Legions administer terrestrial possessions and provide manpower for coastal operations.\n\nTheir creation reduces the need for large numbers of Mermaids to remain permanently ashore."
     },
     {
-      "id": "storyline",
-      "title": "Storyline commencement",
-      "era": "gunpowder",
-      "order": 110,
-      "description": "The contemporary historical reference year of the setting.",
-      "category": "Chronology",
+      "id": "event-067",
+      "sourceOrder": 67,
+      "era": "era-06",
+      "title": "The Growth of Mixed Communities",
       "date": {
-        "kind": "dated",
-        "year": 1762
+        "kind": "range",
+        "label": "83–130 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 83,
+        "endYear": 130,
+        "approximate": false
       },
-      "races": [],
-      "civilisations": [],
-      "article": "galatonia-in-1762"
+      "description": "Human populations expand within Dwarven surface settlements and Mermaid-controlled coastal territories.\n\nTheir experiences differ substantially.\n\nDwarven communities generally emphasise communal obligations and social integration.\n\nMermaid territories maintain political subordination while recognising exceptional martial ability as a means of advancement."
+    },
+    {
+      "id": "event-068",
+      "sourceOrder": 68,
+      "era": "era-06",
+      "title": "The Expansion of Inter-City Commerce",
+      "date": {
+        "kind": "range",
+        "label": "126–174 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 126,
+        "endYear": 174,
+        "approximate": false
+      },
+      "description": "Dwarven city-states establish increasingly regular trade with neighbouring surface societies.\n\nThe Council of Common Commerce develops as a forum for discussing shared commercial interests.\n\nDwarven manufacturing becomes increasingly important to regional trade."
+    },
+    {
+      "id": "event-069",
+      "sourceOrder": 69,
+      "era": "era-06",
+      "title": "The Human Arena Commands",
+      "date": {
+        "kind": "year",
+        "label": "148 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 148,
+        "endYear": 148,
+        "approximate": false
+      },
+      "description": "Accomplished Human captives begin receiving significant command responsibilities within Mermaid-controlled territories.\n\nTheir advancement is based upon demonstrated military ability.\n\nThey remain subordinate to Mermaid political authorities."
+    },
+    {
+      "id": "event-070",
+      "sourceOrder": 70,
+      "era": "era-06",
+      "title": "The Emergence of Mesomaic Human Identity",
+      "date": {
+        "kind": "range",
+        "label": "175–220 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 175,
+        "endYear": 220,
+        "approximate": false
+      },
+      "description": "Generations of Humans born under Mermaid rule develop a distinctive cultural identity.\n\nThey adopt elements of Mermaid martial philosophy and social expectations.\n\nMany remain resentful of their subordinate political status, but their traditions increasingly diverge from those of the surviving Sofogos League."
+    },
+    {
+      "id": "event-071",
+      "sourceOrder": 71,
+      "era": "era-06",
+      "title": "The Rise of Gnomish Ideological Unions",
+      "date": {
+        "kind": "range",
+        "label": "180–260 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 180,
+        "endYear": 260,
+        "approximate": false
+      },
+      "description": "Gnomish associations increasingly organise around enduring political philosophies rather than temporary practical objectives.\n\nSome develop permanent institutional identities.\n\nThe growth of these unions prepares the foundations for political parties."
+    },
+    {
+      "id": "event-072",
+      "sourceOrder": 72,
+      "era": "era-06",
+      "title": "The Revival of Dwarven Excavation and Manufacturing",
+      "date": {
+        "kind": "range",
+        "label": "231–289 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 231,
+        "endYear": 289,
+        "approximate": false
+      },
+      "description": "Dwarven city-states sponsor expeditions into previously unexplored geological formations.\n\nNew mineral deposits and lost Diaspora settlements are discovered.\n\nIndustrial workshops expand, bringing together craftsmen from different metallurgical traditions."
+    },
+    {
+      "id": "event-073",
+      "sourceOrder": 73,
+      "era": "era-06",
+      "title": "The Pact of the Great Depths",
+      "date": {
+        "kind": "year",
+        "label": "238 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 238,
+        "endYear": 238,
+        "approximate": false
+      },
+      "description": "Several powerful Oceanic Mermaid confederations recognise a common supreme authority.\n\nThe agreement establishes an important precedent for the centralised maritime political order that will follow."
+    },
+    {
+      "id": "event-074",
+      "sourceOrder": 74,
+      "era": "era-06",
+      "title": "The Invention of the Aux Letter Sender",
+      "date": {
+        "kind": "range",
+        "label": "260–340 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 260,
+        "endYear": 340,
+        "approximate": false
+      },
+      "description": "Gnomish engineers develop the Aux Letter Sender, magically linking sheets of paper across distance.\n\nThe invention transforms political communication within the Cradle.\n\nPermanent ideological associations can now maintain sustained exchanges between distant communities."
+    },
+    {
+      "id": "event-075",
+      "sourceOrder": 75,
+      "era": "era-06",
+      "title": "The War of the Seven Deepwater Thrones",
+      "date": {
+        "kind": "range",
+        "label": "271–305 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 271,
+        "endYear": 305,
+        "approximate": false
+      },
+      "description": "Rival Oceanic Mermaid confederations fight for supremacy.\n\nThe victorious political formations establish a more durable hierarchy of territorial authority.\n\nThe conflict prepares the foundation of the Mesomaic Matriarchy."
+    },
+    {
+      "id": "event-076",
+      "sourceOrder": 76,
+      "era": "era-07",
+      "title": "The Formation of the Arkos Empire",
+      "date": {
+        "kind": "range",
+        "label": "311–375 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 311,
+        "endYear": 375,
+        "approximate": false
+      },
+      "description": "High Elven dynasties consolidate several Daelilai successor territories into the Arkos Empire.\n\nThe Empire develops a hierarchical political system centred upon High Elven aristocratic authority.\n\nOrdinary Elves, Humans, Gnomes and Dwarves occupy unequal positions within its institutions.\n\nFormal racial privilege becomes an enduring source of political instability."
+    },
+    {
+      "id": "event-077",
+      "sourceOrder": 77,
+      "era": "era-07",
+      "title": "The Foundation of the Mesomaic Matriarchy",
+      "date": {
+        "kind": "year",
+        "label": "318 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 318,
+        "endYear": 318,
+        "approximate": false
+      },
+      "description": "The principal Oceanic Mermaid confederations establish the Mesomaic Matriarchy.\n\nThe supreme ruler becomes known as the Quintessa.\n\nHexadoras, Quadridoras and Matriarchs govern subordinate territories according to the established hierarchy.\n\nThe new state combines traditional martial legitimacy with increasingly permanent political administration."
+    },
+    {
+      "id": "event-078",
+      "sourceOrder": 78,
+      "era": "era-07",
+      "title": "The Vote of Pursuance",
+      "date": {
+        "kind": "year",
+        "label": "342 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 342,
+        "endYear": 342,
+        "approximate": false
+      },
+      "description": "The Mesomaic Matriarchy institutionalises procedures governing challenges for higher political office.\n\nA two-thirds majority of eligible Mermaid authorities is required to authorise certain challenges.\n\nThe system preserves martial succession while limiting destabilising contests."
+    },
+    {
+      "id": "event-079",
+      "sourceOrder": 79,
+      "era": "era-07",
+      "title": "The Emergence of Gnomish Parties",
+      "date": {
+        "kind": "range",
+        "label": "340–400 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 340,
+        "endYear": 400,
+        "approximate": false
+      },
+      "description": "Ideological unions develop into permanent political parties.\n\nParties appoint representatives authorised to communicate collective positions.\n\nThe representatives are speakers rather than necessarily permanent leaders.\n\nThe Cradle Forum begins evolving toward a parliamentary institution."
+    },
+    {
+      "id": "event-080",
+      "sourceOrder": 80,
+      "era": "era-07",
+      "title": "The Expansion of Dwarven Communities Abroad",
+      "date": {
+        "kind": "year",
+        "label": "347 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 347,
+        "endYear": 347,
+        "approximate": false
+      },
+      "description": "Dwarven artisans and merchants establish permanent communities in the territories associated with Misan and the former Daelilai political sphere.\n\nThese migrations contribute to the later substantial Dwarven population of Arkos and the Archon Sphere."
+    },
+    {
+      "id": "event-081",
+      "sourceOrder": 81,
+      "era": "era-07",
+      "title": "The First Great Mesomaic Census",
+      "date": {
+        "kind": "year",
+        "label": "371 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 371,
+        "endYear": 371,
+        "approximate": false
+      },
+      "description": "The Matriarchy conducts a systematic assessment of its underwater territories, coastal possessions and Human populations.\n\nThe resulting records strengthen military administration and resource allocation."
+    },
+    {
+      "id": "event-082",
+      "sourceOrder": 82,
+      "era": "era-07",
+      "title": "The First Arkos Civil War",
+      "date": {
+        "kind": "range",
+        "label": "376–430 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 376,
+        "endYear": 430,
+        "approximate": false
+      },
+      "description": "Disputes over taxation, racial privilege and political authority develop into armed conflict.\n\nThe imperial hierarchy survives, but the war exposes deep institutional weaknesses.\n\nThe grievances remain unresolved."
+    },
+    {
+      "id": "event-083",
+      "sourceOrder": 83,
+      "era": "era-07",
+      "title": "The Institutionalisation of the Cradle Parliament",
+      "date": {
+        "kind": "range",
+        "label": "400–480 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 400,
+        "endYear": 480,
+        "approximate": false
+      },
+      "description": "The Cradle's political parties establish a common parliamentary framework.\n\nThe Parliament coordinates consultation, representation and foreign diplomacy without becoming a centralised government.\n\nParticipating parties retain control over their own membership, policies and representatives."
+    },
+    {
+      "id": "event-084",
+      "sourceOrder": 84,
+      "era": "era-07",
+      "title": "The Riverine Alliance Period",
+      "date": {
+        "kind": "range",
+        "label": "405–450 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 405,
+        "endYear": 450,
+        "approximate": false
+      },
+      "description": "The Thalassian River Concord experiences increasing diplomatic and commercial activity.\n\nIndividual Matriarchies negotiate agreements with neighbouring terrestrial powers.\n\nThe Confluence Assembly remains a forum for consultation rather than a sovereign authority."
+    },
+    {
+      "id": "event-085",
+      "sourceOrder": 85,
+      "era": "era-07",
+      "title": "The Mechanical Workshop Movement",
+      "date": {
+        "kind": "range",
+        "label": "426–481 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 426,
+        "endYear": 481,
+        "approximate": false
+      },
+      "description": "Dwarven engineers develop improved pumps, lifting machinery and rail-guided transport systems.\n\nIndustrial production becomes increasingly mechanised.\n\nThese developments establish the foundations of later railway engineering."
+    },
+    {
+      "id": "event-086",
+      "sourceOrder": 86,
+      "era": "era-07",
+      "title": "The Expansion of the Misantha Trading Cities",
+      "date": {
+        "kind": "range",
+        "label": "431–490 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 431,
+        "endYear": 490,
+        "approximate": false
+      },
+      "description": "The Misantha settlements strengthen their commercial networks and civic institutions.\n\nTheir political culture increasingly differs from the hierarchical traditions of Arkos and the Lorelei.\n\nCommunal childrearing and flexible social arrangements remain important features of their society."
+    },
+    {
+      "id": "event-087",
+      "sourceOrder": 87,
+      "era": "era-07",
+      "title": "The Second Coastal Consolidation",
+      "date": {
+        "kind": "year",
+        "label": "472 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 472,
+        "endYear": 472,
+        "approximate": false
+      },
+      "description": "The Mesomaic Matriarchy strengthens its coastal possessions.\n\nHuman military formations receive increasingly defined administrative responsibilities.\n\nPolitical supremacy remains firmly in Mermaid hands."
+    },
+    {
+      "id": "event-088",
+      "sourceOrder": 88,
+      "era": "era-07",
+      "title": "The Emergence of Specialist Blocs",
+      "date": {
+        "kind": "range",
+        "label": "480–560 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 480,
+        "endYear": 560,
+        "approximate": false
+      },
+      "description": "Gnomish political parties form larger associations based upon complementary expertise.\n\nWeapons engineers cooperate with military specialists, while agricultural, commercial and industrial parties establish comparable relationships.\n\nThese associations become known as Blocs.\n\nTheir purpose is to combine knowledge and coordinate practical interests rather than compete for control of a central government."
+    },
+    {
+      "id": "event-089",
+      "sourceOrder": 89,
+      "era": "era-07",
+      "title": "The Lorelei Frontier Campaigns",
+      "date": {
+        "kind": "range",
+        "label": "491–540 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 491,
+        "endYear": 540,
+        "approximate": false
+      },
+      "description": "Lorelei forces expand into the Direwolf Forests and Aglecian Mountain Range.\n\nThe campaigns strengthen the authority of their ruling Matriarchs and military aristocracy."
+    },
+    {
+      "id": "event-090",
+      "sourceOrder": 90,
+      "era": "era-07",
+      "title": "The Wars of the Broken Confluence",
+      "date": {
+        "kind": "range",
+        "label": "503–529 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 503,
+        "endYear": 529,
+        "approximate": false
+      },
+      "description": "Several River Mermaid Matriarchies attempt to establish greater authority over the Thalassian Concord.\n\nOther Matriarchies resist.\n\nThe conflicts reaffirm the independence of individual riverine communities."
+    },
+    {
+      "id": "event-091",
+      "sourceOrder": 91,
+      "era": "era-07",
+      "title": "The Consolidation of Imperial and Industrial Institutions",
+      "date": {
+        "kind": "range",
+        "label": "537–566 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 537,
+        "endYear": 566,
+        "approximate": false
+      },
+      "description": "Dwarven advances in ventilation, drainage and mechanical pumping permit the expansion of deeper industrial districts.\n\nThe Cradle's specialist political associations become increasingly sophisticated.\n\nThe Lorelei Conclaves consolidate their authority in preparation for the establishment of a hereditary empire."
+    },
+    {
+      "id": "event-092",
+      "sourceOrder": 92,
+      "era": "era-08",
+      "title": "The Foundation of the Loretician Empire",
+      "date": {
+        "kind": "year",
+        "label": "567 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 567,
+        "endYear": 567,
+        "approximate": false
+      },
+      "description": "The Lorelei Conclaves consolidate into the Loretician Empire, governed by a hereditary Imperial Matriarch.\n\nPowerful noble houses retain considerable territorial and military influence.\n\nThe Empire's institutions emphasise martial prestige, aristocratic authority and established political hierarchy.\n\nLumos Humans become important participants in its intellectual, technical and religious life, although their political position remains shaped by the imperial order.\n\nLoreticia develops into one of the continent's principal powers."
+    },
+    {
+      "id": "event-093",
+      "sourceOrder": 93,
+      "era": "era-08",
+      "title": "The Expansion of Specialist Diplomacy",
+      "date": {
+        "kind": "range",
+        "label": "580–680 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 580,
+        "endYear": 680,
+        "approximate": false
+      },
+      "description": "The Cradle Parliament increasingly refers foreign diplomatic matters to Blocs possessing relevant expertise.\n\nCommercial negotiations involve economic specialists, while military questions are considered by the War Bloc.\n\nThe arrangement improves coordination without establishing a permanent executive authority over all Gnomish communities."
+    },
+    {
+      "id": "event-094",
+      "sourceOrder": 94,
+      "era": "era-08",
+      "title": "The Standardisation of Dwarven Engineering",
+      "date": {
+        "kind": "range",
+        "label": "592–648 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 592,
+        "endYear": 648,
+        "approximate": false
+      },
+      "description": "Dwarven workshops develop common measurements and manufacturing standards.\n\nOzimanthus Runesmiths support these developments because variations in materials can interfere with reliable magical inscriptions.\n\nRail-guided freight systems expand between underground settlements."
+    },
+    {
+      "id": "event-095",
+      "sourceOrder": 95,
+      "era": "era-08",
+      "title": "The Escalation of Maritime Restrictions",
+      "date": {
+        "kind": "range",
+        "label": "603–669 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 603,
+        "endYear": 669,
+        "approximate": false
+      },
+      "description": "The Mesomaic Matriarchy imposes increasingly strict controls upon foreign shipping near its coastal territories.\n\nThe Sofogos League resists these restrictions.\n\nRepeated maritime incidents and unresolved territorial claims lead both powers toward a major war."
+    },
+    {
+      "id": "event-096",
+      "sourceOrder": 96,
+      "era": "era-08",
+      "title": "The Loretician Expansion",
+      "date": {
+        "kind": "range",
+        "label": "626–685 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 626,
+        "endYear": 685,
+        "approximate": false
+      },
+      "description": "The Empire strengthens its military institutions and territorial administration.\n\nPowerful noble houses consolidate control over important settlements and World Tree Branches.\n\nIts growing influence changes the regional balance of power."
+    },
+    {
+      "id": "event-097",
+      "sourceOrder": 97,
+      "era": "era-08",
+      "title": "The War of the Seas",
+      "date": {
+        "kind": "year",
+        "label": "676 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 676,
+        "endYear": 676,
+        "approximate": false
+      },
+      "description": "The Mesomaic Matriarchy defeats the Sofogos League in a decisive maritime war.\n\nMermaid forces destroy the League's naval power and compel the defeated principalities to accept reparations and coastal territorial concessions.\n\nThe war is the culmination of centuries of maritime rivalry.\n\nIt destroys the League's ability to maintain its former position and triggers a major Human displacement."
+    },
+    {
+      "id": "event-098",
+      "sourceOrder": 98,
+      "era": "era-08",
+      "title": "The Great Coastal Displacement",
+      "date": {
+        "kind": "range",
+        "label": "677–690 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 677,
+        "endYear": 690,
+        "approximate": false
+      },
+      "description": "Large numbers of Sofogos flee territories lost to the Mesomaic Matriarchy.\n\nSome remain under Mermaid authority and become part of established Mesomaic Human communities.\n\nOthers migrate inland, where their arrival creates tensions with existing Elven and Gnomish settlements.\n\nThe surviving League institutions struggle to coordinate the displaced population."
+    },
+    {
+      "id": "event-099",
+      "sourceOrder": 99,
+      "era": "era-08",
+      "title": "The Convention of Expert Deference",
+      "date": {
+        "kind": "range",
+        "label": "680–760 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 680,
+        "endYear": 760,
+        "approximate": false
+      },
+      "description": "The Cradle Parliament increasingly adopts the practice of referring specialised questions to the Bloc best qualified to assess them.\n\nRecommendations are debated and circulated among participating parties.\n\nThe convention improves collective action while preserving the voluntary character of Gnomish political participation."
+    },
+    {
+      "id": "event-100",
+      "sourceOrder": 100,
+      "era": "era-08",
+      "title": "The Second Arkos Civil War",
+      "date": {
+        "kind": "range",
+        "label": "686–720 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 686,
+        "endYear": 720,
+        "approximate": false
+      },
+      "description": "Renewed disputes over taxation, political authority and racial privilege destabilise the Arkos Empire.\n\nThe imperial order survives, but Human opposition and broader dissatisfaction continue increasing.\n\nThe war contributes to the long decline of the Empire's caste-based political institutions."
+    },
+    {
+      "id": "event-101",
+      "sourceOrder": 101,
+      "era": "era-08",
+      "title": "The Inland Encroachment Wars",
+      "date": {
+        "kind": "range",
+        "label": "691–705 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 691,
+        "endYear": 705,
+        "approximate": false
+      },
+      "description": "Displaced Sofogos populations clash with neighbouring Elven and Gnomish powers over settlement rights and territory.\n\nThe refugees lack a unified political authority capable of securing their position.\n\nThe conflict creates the conditions for the emergence of Algion."
+    },
+    {
+      "id": "event-102",
+      "sourceOrder": 102,
+      "era": "era-08",
+      "title": "The First Dwarven Mechanised Production Complexes",
+      "date": {
+        "kind": "year",
+        "label": "704 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 704,
+        "endYear": 704,
+        "approximate": false
+      },
+      "description": "Dwarven workshops begin integrating multiple manufacturing processes within larger industrial facilities.\n\nTraditional extraordinary smithing remains dependent upon the direct participation of qualified craftsmen.\n\nMechanical improvements nevertheless increase the efficiency of conventional production."
+    },
+    {
+      "id": "event-103",
+      "sourceOrder": 103,
+      "era": "era-08",
+      "title": "The Campaigns of Algion",
+      "date": {
+        "kind": "range",
+        "label": "706–714 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 706,
+        "endYear": 714,
+        "approximate": false
+      },
+      "description": "Algion emerges as a prominent Sofogos military leader.\n\nHis campaigns defeat opposing Elven forces and Gnomish Golem formations.\n\nThe victories unite substantial portions of the displaced Sofogos population and establish the foundations of a new sovereign kingdom."
+    },
+    {
+      "id": "event-104",
+      "sourceOrder": 104,
+      "era": "era-08",
+      "title": "The Dissolution of the League and Foundation of Algonia",
+      "date": {
+        "kind": "range",
+        "label": "715–719 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 715,
+        "endYear": 719,
+        "approximate": false
+      },
+      "description": "The surviving institutions of the Sofogos League dissolve.\n\nIn 719 A.Di., Algion establishes the Algonian Tri-City Kingdom.\n\nThe Kingdom comprises three fortified hilltop cities: Rukia, Sodono and Revitide.\n\nRukia becomes the capital and an important holy centre of Selemina.\n\nAlgonia develops a political identity centred upon sovereignty, military capability and the preservation of Sofogos traditions."
+    },
+    {
+      "id": "event-105",
+      "sourceOrder": 105,
+      "era": "era-08",
+      "title": "The Consolidation of Algonia",
+      "date": {
+        "kind": "range",
+        "label": "720–750 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 720,
+        "endYear": 750,
+        "approximate": false
+      },
+      "description": "The Kingdom strengthens its fortifications and political institutions.\n\nIt develops close relations with Dwarven city-states, whose people recognise parallels between their own Diaspora and the Sofogos struggle for survival.\n\nAlgonia also develops an enduring ideological opposition to Gnomish indenture and the political subordination of Human populations."
+    },
+    {
+      "id": "event-106",
+      "sourceOrder": 106,
+      "era": "era-08",
+      "title": "The Second Demonic Incursion",
+      "date": {
+        "kind": "range",
+        "label": "751–760 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 751,
+        "endYear": 760,
+        "approximate": false
+      },
+      "description": "Demonic forces threaten the Misantha River and surrounding settlements.\n\nParadisian soldiers distinguish themselves during the defence of the region.\n\nThe crisis strengthens cooperation among the Misantha communities and accelerates their political consolidation."
+    },
+    {
+      "id": "event-107",
+      "sourceOrder": 107,
+      "era": "era-08",
+      "title": "The Foundation of the Misan Republic",
+      "date": {
+        "kind": "year",
+        "label": "761 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 761,
+        "endYear": 761,
+        "approximate": false
+      },
+      "description": "The Misantha communities establish the Misan Republic.\n\nIts political system is organised around representative parties, a council and an indirectly elected Presider.\n\nThe Republic preserves the region's commercial traditions, communal childrearing and comparatively flexible social arrangements.\n\nParadisian mercenary organisations become important military and political institutions."
+    },
+    {
+      "id": "event-108",
+      "sourceOrder": 108,
+      "era": "era-09",
+      "title": "The Consolidation of the Misan Republic",
+      "date": {
+        "kind": "range",
+        "label": "762–810 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 762,
+        "endYear": 810,
+        "approximate": false
+      },
+      "description": "The Republic strengthens its representative institutions and commercial networks.\n\nPolitical parties compete for influence, while merchant associations acquire increasing economic importance.\n\nParadisian mercenary companies contribute military expertise and develop substantial political influence.\n\nMisan emerges as a major commercial power with a political system distinct from the hereditary aristocracies of Arkos and Loreticia."
+    },
+    {
+      "id": "event-109",
+      "sourceOrder": 109,
+      "era": "era-09",
+      "title": "The Republican River Skirmishes",
+      "date": {
+        "kind": "range",
+        "label": "783–816 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 783,
+        "endYear": 816,
+        "approximate": false
+      },
+      "description": "Misanese forces clash with hostile Thalassian Matriarchies over navigation and territorial rights.\n\nOther River Mermaid communities maintain friendly relations with the Republic and occasionally support it against their rivals.\n\nMisan increasingly negotiates directly with individual Matriarchs rather than treating the Thalassian Concord as a unified state."
+    },
+    {
+      "id": "event-110",
+      "sourceOrder": 110,
+      "era": "era-09",
+      "title": "The Growth of Resistance in Arkos",
+      "date": {
+        "kind": "range",
+        "label": "790–842 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 790,
+        "endYear": 842,
+        "approximate": false
+      },
+      "description": "Human communities demand greater political representation and the abolition of racial privileges.\n\nGnomish and Dwarven populations also seek improved political standing.\n\nAlgonia provides financial assistance and advice to selected resistance movements.\n\nThe Empire's inability to reconcile these demands progressively weakens its authority."
+    },
+    {
+      "id": "event-111",
+      "sourceOrder": 111,
+      "era": "era-09",
+      "title": "The First Powered Underground Railways",
+      "date": {
+        "kind": "year",
+        "label": "817 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 817,
+        "endYear": 817,
+        "approximate": false
+      },
+      "description": "Dwarven engineers develop practical powered railway systems.\n\nInitially intended for industrial freight, the systems connect workshops, mines and manufacturing districts.\n\nThe development builds upon centuries of rail-guided transportation and mechanical engineering."
+    },
+    {
+      "id": "event-112",
+      "sourceOrder": 112,
+      "era": "era-09",
+      "title": "The Confluence Trade Agreements",
+      "date": {
+        "kind": "year",
+        "label": "829 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 829,
+        "endYear": 829,
+        "approximate": false
+      },
+      "description": "Several Thalassian Matriarchies establish commercial agreements with Misanese merchants.\n\nThe arrangements increase trade in biological products, machinery and specialised craftsmanship.\n\nThey do not bind Matriarchies that decline to participate."
+    },
+    {
+      "id": "event-113",
+      "sourceOrder": 113,
+      "era": "era-09",
+      "title": "The Breakdown of Arkos",
+      "date": {
+        "kind": "range",
+        "label": "831–842 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 831,
+        "endYear": 842,
+        "approximate": false
+      },
+      "description": "Political unrest develops into a crisis of imperial authority.\n\nHuman opposition becomes increasingly organised, while other populations challenge the privileges of the ruling aristocracy.\n\nAttempts to preserve the existing political hierarchy deepen resistance."
+    },
+    {
+      "id": "event-114",
+      "sourceOrder": 114,
+      "era": "era-09",
+      "title": "The Third Arkos Civil War",
+      "date": {
+        "kind": "range",
+        "label": "843–851 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 843,
+        "endYear": 851,
+        "approximate": false
+      },
+      "description": "Armed revolt erupts across the Empire.\n\nHuman communities form an important part of the opposition, supported by Gnomish, Dwarven and Elven reformist interests.\n\nAlgonian advisers assist selected Human enclaves.\n\nThe conflict destroys the existing imperial political order."
+    },
+    {
+      "id": "event-115",
+      "sourceOrder": 115,
+      "era": "era-09",
+      "title": "The Great Settlement",
+      "date": {
+        "kind": "year",
+        "label": "851 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 851,
+        "endYear": 851,
+        "approximate": false
+      },
+      "description": "Representatives negotiate a new constitutional arrangement.\n\nFormal racial caste privileges are abolished, and broader political participation is recognised.\n\nThe highest office nevertheless remains reserved for a female High Elf.\n\nThe settlement establishes the constitutional foundations of the Archon Sphere."
+    },
+    {
+      "id": "event-116",
+      "sourceOrder": 116,
+      "era": "era-09",
+      "title": "The Foundation of the Archon Sphere",
+      "date": {
+        "kind": "year",
+        "label": "852 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 852,
+        "endYear": 852,
+        "approximate": false
+      },
+      "description": "The Archon Sphere replaces the Arkos Empire.\n\nIts political system centres upon a multiracial Matriarch Council under a female High Elven Archon.\n\nHumans, Gnomes, Dwarves and Elves gain broader opportunities for political participation.\n\nThe Sphere becomes one of the continent's principal powers."
+    },
+    {
+      "id": "event-117",
+      "sourceOrder": 117,
+      "era": "era-09",
+      "title": "The First Archonal Reforms",
+      "date": {
+        "kind": "range",
+        "label": "853–900 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 853,
+        "endYear": 900,
+        "approximate": false
+      },
+      "description": "The new government reorganises its administration and incorporates formerly subordinate populations into the constitutional order.\n\nHuman representatives gain greater influence.\n\nDwarven and Gnomish communities strengthen their positions within the economy and political institutions.\n\nAlgonia develops increasingly close diplomatic relations with the Sphere."
+    },
+    {
+      "id": "event-118",
+      "sourceOrder": 118,
+      "era": "era-09",
+      "title": "The Expansion of Dwarven Passenger Railways",
+      "date": {
+        "kind": "range",
+        "label": "864–913 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 864,
+        "endYear": 913,
+        "approximate": false
+      },
+      "description": "Powered railway systems are adapted for civilian transportation.\n\nPassenger services connect residential districts, workshops and commercial centres.\n\nNeighbouring city-states negotiate common specifications to facilitate inter-city travel.\n\nThe development demonstrates the capacity of independent Dwarven communities to coordinate major infrastructure without establishing a central government."
+    },
+    {
+      "id": "event-119",
+      "sourceOrder": 119,
+      "era": "era-09",
+      "title": "The Mesomaic Administrative Reforms",
+      "date": {
+        "kind": "range",
+        "label": "886–921 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 886,
+        "endYear": 921,
+        "approximate": false
+      },
+      "description": "The Matriarchy strengthens its territorial administration.\n\nHuman commanders receive more clearly defined responsibilities within coastal garrisons and terrestrial settlements.\n\nUltimate political authority remains with Mermaid rulers."
+    },
+    {
+      "id": "event-120",
+      "sourceOrder": 120,
+      "era": "era-09",
+      "title": "The Deepening of Algonian–Dwarven Relations",
+      "date": {
+        "kind": "range",
+        "label": "890–960 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 890,
+        "endYear": 960,
+        "approximate": false
+      },
+      "description": "Commercial and diplomatic relationships between Algonia and the Dwarven city-states become increasingly established.\n\nTheir shared histories of displacement create a strong foundation for mutual understanding.\n\nDwarven industry provides opportunities for trade and technical cooperation.\n\nThe relationship contributes to Algonia's long-term political survival."
+    },
+    {
+      "id": "event-121",
+      "sourceOrder": 121,
+      "era": "era-09",
+      "title": "The Age of Three Continental Powers",
+      "date": {
+        "kind": "range",
+        "label": "901–950 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 901,
+        "endYear": 950,
+        "approximate": false
+      },
+      "description": "The Loretician Empire, Misan Republic and Archon Sphere emerge as the three principal Elven-led political powers.\n\nLoreticia preserves hereditary imperial authority.\n\nMisan operates through representative republican institutions.\n\nThe Archon Sphere combines a High Elven supreme office with multiracial constitutional participation.\n\nTheir coexistence establishes a complex continental balance of power."
+    },
+    {
+      "id": "event-122",
+      "sourceOrder": 122,
+      "era": "era-09",
+      "title": "The Debate of the Worthy Challenger",
+      "date": {
+        "kind": "year",
+        "label": "947 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 947,
+        "endYear": 947,
+        "approximate": false
+      },
+      "description": "A Mesomaic dispute raises questions about the political advancement of exceptional Human commanders.\n\nThe Matriarchy reaffirms that Humans may theoretically pursue challenges against Mermaid authorities.\n\nHowever, eligibility and authorisation remain controlled through Mermaid political procedures.\n\nThe decision preserves martial merit as an ideal without surrendering Mermaid political supremacy."
+    },
+    {
+      "id": "event-123",
+      "sourceOrder": 123,
+      "era": "era-09",
+      "title": "The Commercial Renaissance",
+      "date": {
+        "kind": "range",
+        "label": "951–1000 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 951,
+        "endYear": 1000,
+        "approximate": false
+      },
+      "description": "Trade expands between the principal continental powers, the Cradle, Dwarven city-states and aquatic communities.\n\nMisanese merchants become important intermediaries.\n\nDwarven metallurgy and machinery attract increasing foreign interest.\n\nGnomish enterprises expand their international commercial relationships."
+    },
+    {
+      "id": "event-124",
+      "sourceOrder": 124,
+      "era": "era-09",
+      "title": "The Development of Algonian Specialised Forces",
+      "date": {
+        "kind": "range",
+        "label": "960–1040 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 960,
+        "endYear": 1040,
+        "approximate": false
+      },
+      "description": "Algonia increasingly emphasises highly trained and adaptable military formations.\n\nIts limited territory and population encourage a doctrine based upon reconnaissance, difficult-terrain operations and independent missions.\n\nThese traditions establish the foundations of its modern specialised military forces."
+    },
+    {
+      "id": "event-125",
+      "sourceOrder": 125,
+      "era": "era-09",
+      "title": "The River Wars of Three Currents",
+      "date": {
+        "kind": "range",
+        "label": "981–1014 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 981,
+        "endYear": 1014,
+        "approximate": false
+      },
+      "description": "Rival Thalassian Matriarchies fight over strategic river junctions.\n\nMisan supports selected Mermaid allies while opposing others.\n\nThe conflicts reinforce the political fragmentation of the Thalassian Concord."
+    },
+    {
+      "id": "event-126",
+      "sourceOrder": 126,
+      "era": "era-09",
+      "title": "The Loretician–Archon Frontier Disputes",
+      "date": {
+        "kind": "range",
+        "label": "1001–1040 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1001,
+        "endYear": 1040,
+        "approximate": false
+      },
+      "description": "Territorial disagreements increase between the Loretician Empire and Archon Sphere.\n\nTheir competing political interests and unresolved border questions establish the foundations of a prolonged rivalry."
+    },
+    {
+      "id": "event-127",
+      "sourceOrder": 127,
+      "era": "era-09",
+      "title": "The First Dwarven Road Vehicle Experiments",
+      "date": {
+        "kind": "range",
+        "label": "1012–1067 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1012,
+        "endYear": 1067,
+        "approximate": false
+      },
+      "description": "Dwarven engineers investigate self-propelled vehicles capable of travelling independently of railway networks.\n\nExperimental machines demonstrate the potential of mechanical road transportation but remain unreliable."
+    },
+    {
+      "id": "event-128",
+      "sourceOrder": 128,
+      "era": "era-09",
+      "title": "The Expansion of Technical Exchange",
+      "date": {
+        "kind": "range",
+        "label": "1041–1080 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1041,
+        "endYear": 1080,
+        "approximate": false
+      },
+      "description": "Gnomish experimentation, Dwarven metallurgy and Elven magical engineering increasingly influence one another.\n\nWorkshops develop new approaches to machinery, materials and industrial production.\n\nTechnological progress accelerates through international exchange."
+    },
+    {
+      "id": "event-129",
+      "sourceOrder": 129,
+      "era": "era-09",
+      "title": "The Great Coral Restoration",
+      "date": {
+        "kind": "year",
+        "label": "1042 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1042,
+        "endYear": 1042,
+        "approximate": false
+      },
+      "description": "Several Mesomaic settlements undertake extensive underwater habitat cultivation.\n\nThe programmes demonstrate the continued importance of biological husbandry.\n\nThey also reflect Mermaid religious traditions in which worship is determined by personal belief and intention rather than compulsory ritual."
+    },
+    {
+      "id": "event-130",
+      "sourceOrder": 130,
+      "era": "era-09",
+      "title": "The Last Pre-Gunpowder Generation",
+      "date": {
+        "kind": "range",
+        "label": "1080–1126 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1080,
+        "endYear": 1126,
+        "approximate": false
+      },
+      "description": "Advances in metallurgy, chemical processing and pressure containment prepare the foundations of a technological transformation.\n\nGnomish workshops investigate energetic materials for industrial and military applications.\n\nContinental armies continue relying upon established combinations of conventional weapons and magic."
+    },
+    {
+      "id": "event-131",
+      "sourceOrder": 131,
+      "era": "era-10",
+      "title": "The Invention of Gunpowder",
+      "date": {
+        "kind": "year",
+        "label": "1127 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1127,
+        "endYear": 1127,
+        "approximate": false
+      },
+      "description": "Gnomish inventors develop gunpowder.\n\nThe discovery offers applications in mining, construction, excavation and warfare.\n\nIndependent enterprises begin investigating its potential.\n\nThe Cradle's decentralised political structure prevents any single authority from exercising exclusive control over the technology.\n\nGunpowder becomes one of the most consequential inventions in recorded history."
+    },
+    {
+      "id": "event-132",
+      "sourceOrder": 132,
+      "era": "era-10",
+      "title": "The Development of Early Firearms",
+      "date": {
+        "kind": "range",
+        "label": "1130–1180 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1130,
+        "endYear": 1180,
+        "approximate": false
+      },
+      "description": "Gnomish engineers develop increasingly practical firearms and artillery.\n\nEarly weapons suffer from unreliable manufacture and inconsistent performance.\n\nNevertheless, their military advantages become apparent.\n\nFor the physically smaller Gnomes, firearms offer a means of reducing disadvantages in conventional combat."
+    },
+    {
+      "id": "event-133",
+      "sourceOrder": 133,
+      "era": "era-10",
+      "title": "The Dwarven Gunpowder Mining Revolution",
+      "date": {
+        "kind": "range",
+        "label": "1143–1176 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1143,
+        "endYear": 1176,
+        "approximate": false
+      },
+      "description": "Dwarven workshops experiment with gunpowder-powered excavation tools and firearms.\n\nTheir metallurgical expertise permits increasingly reliable pressure-bearing components.\n\nControlled explosive excavation becomes common in suitable mining operations.\n\nTraditional excavation skills remain essential, but explosives permit more efficient work through difficult geological formations."
+    },
+    {
+      "id": "event-134",
+      "sourceOrder": 134,
+      "era": "era-10",
+      "title": "The Aquatic Response to Gunpowder",
+      "date": {
+        "kind": "range",
+        "label": "1158–1230 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1158,
+        "endYear": 1230,
+        "approximate": false
+      },
+      "description": "Mermaid specialists examine terrestrial explosive weapons.\n\nConventional firearms prove difficult to use effectively underwater.\n\nAquatic engineers therefore investigate alternative applications suited to their environments.\n\nBiological artillery organisms are improved through observations of terrestrial projectile technology.\n\nThe development reinforces the distinctive character of Mermaid military engineering."
+    },
+    {
+      "id": "event-135",
+      "sourceOrder": 135,
+      "era": "era-10",
+      "title": "The International Spread of Gunpowder",
+      "date": {
+        "kind": "range",
+        "label": "1180–1220 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1180,
+        "endYear": 1220,
+        "approximate": false
+      },
+      "description": "Gunpowder knowledge spreads through commerce, travelling engineers and military procurement.\n\nGnomish associations disagree over the wisdom of exporting weapons technology.\n\nThe Cradle's political decentralisation makes universal restrictions difficult to enforce.\n\nThe Loretician Empire, Archon Sphere, Misan Republic, Algonia and Dwarven city-states gradually adopt gunpowder technologies."
+    },
+    {
+      "id": "event-136",
+      "sourceOrder": 136,
+      "era": "era-10",
+      "title": "The Standardisation of Firearms and Artillery",
+      "date": {
+        "kind": "range",
+        "label": "1208–1250 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1208,
+        "endYear": 1250,
+        "approximate": false
+      },
+      "description": "Dwarven and Gnomish workshops develop increasingly reliable weapons and ammunition.\n\nArtillery transforms siege warfare and fortification design.\n\nMilitary power becomes increasingly dependent upon industrial production, logistics and technical expertise."
+    },
+    {
+      "id": "event-137",
+      "sourceOrder": 137,
+      "era": "era-10",
+      "title": "The Council on Explosive Safety",
+      "date": {
+        "kind": "year",
+        "label": "1249 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1249,
+        "endYear": 1249,
+        "approximate": false
+      },
+      "description": "Industrial accidents prompt several Dwarven city-states to establish common principles for the storage, transportation and use of explosives.\n\nThe agreements demonstrate the Council of City Elders' capacity to coordinate technical standards while preserving local autonomy."
+    },
+    {
+      "id": "event-138",
+      "sourceOrder": 138,
+      "era": "era-10",
+      "title": "The Mesomaic Coastal Defence Programme",
+      "date": {
+        "kind": "year",
+        "label": "1254 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1254,
+        "endYear": 1254,
+        "approximate": false
+      },
+      "description": "The Matriarchy undertakes extensive improvements to its coastal fortifications.\n\nHuman garrisons, amphibious Mermaid formations and underwater defensive systems become more closely coordinated.\n\nThe programme reflects growing awareness of the threat posed by modern terrestrial weapons."
+    },
+    {
+      "id": "event-139",
+      "sourceOrder": 139,
+      "era": "era-10",
+      "title": "The Armed Peace",
+      "date": {
+        "kind": "range",
+        "label": "1251–1273 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1251,
+        "endYear": 1273,
+        "approximate": false
+      },
+      "description": "Military competition intensifies between the Loretician Empire and Archon Sphere.\n\nBoth powers strengthen their fortifications, artillery and industrial capabilities.\n\nTheir unresolved frontier disputes increasingly threaten a major war."
+    },
+    {
+      "id": "event-140",
+      "sourceOrder": 140,
+      "era": "era-10",
+      "title": "The First Loretician–Archon War",
+      "date": {
+        "kind": "range",
+        "label": "1274–1282 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1274,
+        "endYear": 1282,
+        "approximate": false
+      },
+      "description": "War erupts between the Loretician Empire and Archon Sphere.\n\nBoth powers employ increasingly sophisticated gunpowder artillery and industrial manufacturing.\n\nThe conflict demonstrates the growing importance of logistics, fortifications and production capacity.\n\nNeither side achieves a decisive victory.\n\nA negotiated settlement ends the fighting in 1282 A.Di., but the underlying rivalry remains unresolved."
+    },
+    {
+      "id": "event-141",
+      "sourceOrder": 141,
+      "era": "era-11",
+      "title": "The Expansion of Military Manufacturing",
+      "date": {
+        "kind": "range",
+        "label": "1283–1320 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1283,
+        "endYear": 1320,
+        "approximate": false
+      },
+      "description": "The First Loretician–Archon War stimulates investment in metallurgy, machinery and weapons production.\n\nGnomish enterprises develop increasingly sophisticated manufacturing methods.\n\nDwarven foundries expand conventional industrial production while preserving their extraordinary smithing traditions.\n\nThe growth of military industry produces innovations with civilian applications."
+    },
+    {
+      "id": "event-142",
+      "sourceOrder": 142,
+      "era": "era-11",
+      "title": "The Mechanisation of Riverine Settlements",
+      "date": {
+        "kind": "range",
+        "label": "1290–1340 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1290,
+        "endYear": 1340,
+        "approximate": false
+      },
+      "description": "Prosperous River Mermaid communities acquire increasing quantities of mechanical equipment.\n\nPumps, construction machinery and transport systems are adapted to freshwater environments.\n\nTheir integration with biological husbandry produces distinctive hybrid infrastructure.\n\nAdoption varies between Matriarchies according to wealth, geography and political priorities."
+    },
+    {
+      "id": "event-143",
+      "sourceOrder": 143,
+      "era": "era-11",
+      "title": "The Expansion of Engine Power and Railways",
+      "date": {
+        "kind": "range",
+        "label": "1321–1390 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1321,
+        "endYear": 1390,
+        "approximate": false
+      },
+      "description": "Industrial engines become increasingly important in manufacturing and transportation.\n\nDwarven engineers improve locomotive performance.\n\nSurface powers expand their own railway networks through technological exchange and domestic development.\n\nThe resulting improvements transform commerce, industry and military logistics."
+    },
+    {
+      "id": "event-144",
+      "sourceOrder": 144,
+      "era": "era-11",
+      "title": "The Integration of Golems and Gunpowder",
+      "date": {
+        "kind": "range",
+        "label": "1320–1380 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1320,
+        "endYear": 1380,
+        "approximate": false
+      },
+      "description": "Gnomish military specialists investigate ways of combining Golem technology with modern weapons.\n\nConstructs transport equipment, prepare fortifications, support artillery and perform demanding industrial tasks.\n\nThe developments encourage closer cooperation between specialist Blocs."
+    },
+    {
+      "id": "event-145",
+      "sourceOrder": 145,
+      "era": "era-11",
+      "title": "The War of the Five Tributaries",
+      "date": {
+        "kind": "year",
+        "label": "1362 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1362,
+        "endYear": 1362,
+        "approximate": false
+      },
+      "description": "A territorial dispute between Thalassian Matriarchies escalates into regional war.\n\nThe Confluence Assembly attempts mediation but cannot impose a settlement.\n\nThe fighting ends through local negotiations.\n\nThe conflict demonstrates the continued limits of riverine political unity."
+    },
+    {
+      "id": "event-146",
+      "sourceOrder": 146,
+      "era": "era-11",
+      "title": "The First Practical Dwarven Automobile",
+      "date": {
+        "kind": "year",
+        "label": "1368 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1368,
+        "endYear": 1368,
+        "approximate": false
+      },
+      "description": "Dwarven engineers produce practical self-propelled automobiles intended for surface transportation.\n\nUnlike trains, automobiles can operate independently of fixed railway networks.\n\nTheir earliest applications include commercial transport, engineering expeditions and travel between surface settlements.\n\nThe invention establishes the Dwarves as pioneers of modern automotive engineering."
+    },
+    {
+      "id": "event-147",
+      "sourceOrder": 147,
+      "era": "era-11",
+      "title": "The Automobile Revolution",
+      "date": {
+        "kind": "range",
+        "label": "1391–1435 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1391,
+        "endYear": 1435,
+        "approximate": false
+      },
+      "description": "Dwarven manufacturers improve engines, reliability and production techniques.\n\nSpecialised automobile workshops expand.\n\nForeign governments, merchants and engineers acquire Dwarven vehicles through purchase, trade and negotiated agreements.\n\nThe spread of automobiles encourages road construction and new forms of commercial transportation."
+    },
+    {
+      "id": "event-148",
+      "sourceOrder": 148,
+      "era": "era-11",
+      "title": "The Expansion of Industrial Competition",
+      "date": {
+        "kind": "range",
+        "label": "1400–1470 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1400,
+        "endYear": 1470,
+        "approximate": false
+      },
+      "description": "The growing sophistication of continental industry increases demand for engineering knowledge and manufactured goods.\n\nGnomish enterprises operating abroad encounter disputes over commercial obligations and political authority.\n\nLoretician expectations of imperial control increasingly conflict with Gnomish traditions of independent enterprise.\n\nThe Cradle Parliament becomes more important in coordinating diplomatic responses."
+    },
+    {
+      "id": "event-149",
+      "sourceOrder": 149,
+      "era": "era-11",
+      "title": "The Growth of Hybrid Transport",
+      "date": {
+        "kind": "range",
+        "label": "1438–1460 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1438,
+        "endYear": 1460,
+        "approximate": false
+      },
+      "description": "The Mesomaic Matriarchy integrates increasingly sophisticated mechanical components into biological transport systems.\n\nHuman coastal garrisons benefit from improved logistics.\n\nUnderwater formations continue employing specialised living mounts and biological equipment."
+    },
+    {
+      "id": "event-150",
+      "sourceOrder": 150,
+      "era": "era-11",
+      "title": "The Approach of the Bushfire War",
+      "date": {
+        "kind": "range",
+        "label": "1461–1470 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1461,
+        "endYear": 1470,
+        "approximate": false
+      },
+      "description": "Relations between the Loretician Empire and Gnomish interests deteriorate.\n\nDisputes concerning technological commerce, foreign political commitments and the treatment of Gnomish enterprises become increasingly difficult to resolve.\n\nThe Cradle's specialist Blocs examine military preparedness and the economic consequences of a possible conflict."
+    },
+    {
+      "id": "event-151",
+      "sourceOrder": 151,
+      "era": "era-12",
+      "title": "The Outbreak of the Bushfire War",
+      "date": {
+        "kind": "year",
+        "label": "1471 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1471,
+        "endYear": 1471,
+        "approximate": false
+      },
+      "description": "War breaks out between the Loretician Empire and Gnomish forces associated with the Cradle.\n\nThe conflict develops from escalating disputes over commerce, political authority and the independence of Gnomish communities.\n\nLoretician forces undertake operations against contested Gnomish territories.\n\nIndividual Cradle communities, enterprises and military associations mobilise according to their interests and assessments of the threat.\n\nThe War Bloc coordinates defensive recommendations, while other Blocs address production and logistics."
+    },
+    {
+      "id": "event-152",
+      "sourceOrder": 152,
+      "era": "era-12",
+      "title": "The War of Engineers",
+      "date": {
+        "kind": "range",
+        "label": "1472–1473 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1472,
+        "endYear": 1473,
+        "approximate": false
+      },
+      "description": "Gnomish forces employ artillery, Golem formations, fortifications and extensive engineering support.\n\nTheir smaller formations exploit terrain, mobility and specialised technical knowledge.\n\nIrregular warfare, ambushes and sabotage complicate Loretician operations.\n\nThe conflict demonstrates both the strengths and weaknesses of decentralised military organisation."
+    },
+    {
+      "id": "event-153",
+      "sourceOrder": 153,
+      "era": "era-12",
+      "title": "The Strain of Prolonged Warfare",
+      "date": {
+        "kind": "range",
+        "label": "1474–1475 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1474,
+        "endYear": 1475,
+        "approximate": false
+      },
+      "description": "Continued fighting places increasing pressure upon Gnomish commerce and industrial resources.\n\nManufacturers balance military requirements against civilian production.\n\nThe Loretician Empire confronts the difficulty of sustaining operations against dispersed resistance supported by sophisticated engineering.\n\nThe growing costs encourage diplomatic efforts to end the conflict."
+    },
+    {
+      "id": "event-154",
+      "sourceOrder": 154,
+      "era": "era-12",
+      "title": "The Conclusion of the Bushfire War",
+      "date": {
+        "kind": "year",
+        "label": "1476 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1476,
+        "endYear": 1476,
+        "approximate": false
+      },
+      "description": "The Bushfire War ends after five years of fighting.\n\nLoretician forces withdraw from the contested Gnomish territories, and the Cradle retains its political independence.\n\nThe war strengthens the practical importance of parliamentary coordination and specialist Blocs.\n\nIt does not produce a centralised Gnomish government.\n\nThe conflict becomes an important historical example of a decentralised civilisation resisting a conventionally organised imperial power."
+    },
+    {
+      "id": "event-155",
+      "sourceOrder": 155,
+      "era": "era-12",
+      "title": "The Postwar Industrial Expansion",
+      "date": {
+        "kind": "range",
+        "label": "1477–1500 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1477,
+        "endYear": 1500,
+        "approximate": false
+      },
+      "description": "Industrial resources are redirected toward civilian production.\n\nGnomish manufacturers apply wartime engineering developments to commercial technologies.\n\nDwarven settlements expand road infrastructure to accommodate automobile traffic.\n\nLoretician military planners reassess the limitations exposed by the Bushfire War."
+    },
+    {
+      "id": "event-156",
+      "sourceOrder": 156,
+      "era": "era-12",
+      "title": "The Mesomaic Military Review",
+      "date": {
+        "kind": "year",
+        "label": "1482 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1482,
+        "endYear": 1482,
+        "approximate": false
+      },
+      "description": "The Matriarchy assesses its coastal defences against modern artillery and industrial weapons.\n\nThe review encourages further integration of conventional military equipment with biological defensive systems."
+    },
+    {
+      "id": "event-157",
+      "sourceOrder": 157,
+      "era": "era-12",
+      "title": "The Development of Hybrid Coastal Defences",
+      "date": {
+        "kind": "range",
+        "label": "1501–1530 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1501,
+        "endYear": 1530,
+        "approximate": false
+      },
+      "description": "Mesomaic engineers combine cultivated defensive organisms with mechanical fortifications and conventional artillery.\n\nHuman garrisons increasingly operate firearms and industrial military equipment.\n\nMermaid forces continue employing specialised aquatic weapons and living mounts."
+    },
+    {
+      "id": "event-158",
+      "sourceOrder": 158,
+      "era": "era-12",
+      "title": "The Modernisation of Continental Armaments",
+      "date": {
+        "kind": "range",
+        "label": "1516–1550 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1516,
+        "endYear": 1550,
+        "approximate": false
+      },
+      "description": "Bolt-action rifles, machine guns and increasingly sophisticated artillery become important features of continental armies.\n\nIndustrial manufacturing improves the availability of standardised weapons and ammunition.\n\nMilitary organisation adapts to the growing effectiveness of defensive firepower."
+    },
+    {
+      "id": "event-159",
+      "sourceOrder": 159,
+      "era": "era-12",
+      "title": "The Expansion of International Machinery Trade",
+      "date": {
+        "kind": "range",
+        "label": "1519–1557 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1519,
+        "endYear": 1557,
+        "approximate": false
+      },
+      "description": "Dwarven locomotives, automobiles, industrial tools and metallurgical products become increasingly important international commodities.\n\nMajor city-states establish strong commercial relationships with foreign powers.\n\nGnomish enterprises expand their international operations."
+    },
+    {
+      "id": "event-160",
+      "sourceOrder": 160,
+      "era": "era-12",
+      "title": "The Confluence Industrial Disputes",
+      "date": {
+        "kind": "year",
+        "label": "1547 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1547,
+        "endYear": 1547,
+        "approximate": false
+      },
+      "description": "Competition over industrial goods and profitable trading routes creates tensions between Thalassian Matriarchies.\n\nSome seek closer cooperation with terrestrial states.\n\nOthers attempt to restrict foreign commercial influence.\n\nThe disputes demonstrate the political consequences of industrialisation within a decentralised society."
+    },
+    {
+      "id": "event-161",
+      "sourceOrder": 161,
+      "era": "era-12",
+      "title": "The Emergence of Powered Aviation",
+      "date": {
+        "kind": "range",
+        "label": "1551–1575 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1551,
+        "endYear": 1575,
+        "approximate": false
+      },
+      "description": "Advances in Gnomish aerodynamic experimentation and Dwarven engine technology contribute to the development of powered aircraft.\n\nThe earliest machines possess limited capabilities.\n\nContinental governments and commercial enterprises begin investigating their military and civilian applications."
+    },
+    {
+      "id": "event-162",
+      "sourceOrder": 162,
+      "era": "era-12",
+      "title": "The Riverine Mechanisation Period",
+      "date": {
+        "kind": "range",
+        "label": "1572–1596 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1572,
+        "endYear": 1596,
+        "approximate": false
+      },
+      "description": "Mechanical pumps, industrial tools and transport equipment become increasingly common in prosperous River Mermaid settlements.\n\nTheir integration with biological cultivation produces sophisticated hybrid infrastructure.\n\nTechnological development remains uneven between Matriarchies."
+    },
+    {
+      "id": "event-163",
+      "sourceOrder": 163,
+      "era": "era-12",
+      "title": "The Mechanisation of Military Transport",
+      "date": {
+        "kind": "range",
+        "label": "1576–1600 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1576,
+        "endYear": 1600,
+        "approximate": false
+      },
+      "description": "Military trucks, armoured cars and aircraft begin influencing continental military doctrine.\n\nDwarven manufacturers provide engines and machinery through commercial arrangements.\n\nGnomish engineers develop specialised military equipment.\n\nThe principal continental powers increasingly recognise the importance of mechanised logistics."
+    },
+    {
+      "id": "event-164",
+      "sourceOrder": 164,
+      "era": "era-12",
+      "title": "The Expansion of Military Industrial Contracts",
+      "date": {
+        "kind": "year",
+        "label": "1593 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1593,
+        "endYear": 1593,
+        "approximate": false
+      },
+      "description": "Foreign governments increasingly seek Dwarven expertise in modern weapons and machinery.\n\nIndividual city-states negotiate contracts according to their interests.\n\nMatters affecting multiple communities may be referred to the Council of City Elders."
+    },
+    {
+      "id": "event-165",
+      "sourceOrder": 165,
+      "era": "era-12",
+      "title": "The Loretician–Archon Arms Race",
+      "date": {
+        "kind": "range",
+        "label": "1601–1611 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1601,
+        "endYear": 1611,
+        "approximate": false
+      },
+      "description": "Relations between the Loretician Empire and Archon Sphere deteriorate.\n\nBoth powers undertake extensive military modernisation.\n\nArtillery, machine guns, motor vehicles, aircraft and modern communications become important components of military planning."
+    },
+    {
+      "id": "event-166",
+      "sourceOrder": 166,
+      "era": "era-12",
+      "title": "The Mesomaic Coastal Settlement Reforms",
+      "date": {
+        "kind": "year",
+        "label": "1608 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1608,
+        "endYear": 1608,
+        "approximate": false
+      },
+      "description": "The Matriarchy reorganises portions of its coastal administration to accommodate expanding populations and industrial infrastructure.\n\nMesomaic Human communities become increasingly important to terrestrial industries and garrisons.\n\nTheir economic importance grows without a corresponding transformation of political status."
+    },
+    {
+      "id": "event-167",
+      "sourceOrder": 167,
+      "era": "era-13",
+      "title": "The Second Loretician–Archon War",
+      "date": {
+        "kind": "year",
+        "label": "1612 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1612,
+        "endYear": 1612,
+        "approximate": false
+      },
+      "description": "War erupts between the Loretician Empire and Archon Sphere.\n\nBoth powers mobilise modern industrial armies equipped with increasingly sophisticated firearms, artillery and mechanical transport.\n\nIndustrial production, transportation networks and the ability to sustain prolonged military operations become central to the conflict.\n\nThe Cradle, Dwarven city-states and Mermaid powers observe the war closely without becoming principal belligerents."
+    },
+    {
+      "id": "event-168",
+      "sourceOrder": 168,
+      "era": "era-13",
+      "title": "The Development of Trench Warfare",
+      "date": {
+        "kind": "range",
+        "label": "1613–1614 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1613,
+        "endYear": 1614,
+        "approximate": false
+      },
+      "description": "Modern artillery and defensive firearms inflict severe casualties upon attacking forces.\n\nRepeated offensives fail to achieve decisive breakthroughs.\n\nExtensive trench systems and fortified defensive positions become increasingly important.\n\nThe fighting demonstrates the limitations of traditional offensive doctrine against industrial firepower."
+    },
+    {
+      "id": "event-169",
+      "sourceOrder": 169,
+      "era": "era-13",
+      "title": "The Expansion of Chemical and Artillery Warfare",
+      "date": {
+        "kind": "year",
+        "label": "1615 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1615,
+        "endYear": 1615,
+        "approximate": false
+      },
+      "description": "Chemical weapons and increasingly sophisticated artillery contribute to the destructive character of the conflict.\n\nMilitary planners investigate methods of overcoming entrenched positions.\n\nThe growing demands of ammunition production and equipment replacement place enormous pressure upon both economies."
+    },
+    {
+      "id": "event-170",
+      "sourceOrder": 170,
+      "era": "era-13",
+      "title": "The Air War",
+      "date": {
+        "kind": "year",
+        "label": "1616 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1616,
+        "endYear": 1616,
+        "approximate": false
+      },
+      "description": "Aircraft become increasingly important in reconnaissance, interception and bombing operations.\n\nSpecialised fighter and bomber roles develop.\n\nThe conflict accelerates advances in aircraft performance, communications and military aviation doctrine."
+    },
+    {
+      "id": "event-171",
+      "sourceOrder": 171,
+      "era": "era-13",
+      "title": "The Introduction of Tanks",
+      "date": {
+        "kind": "year",
+        "label": "1617 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1617,
+        "endYear": 1617,
+        "approximate": false
+      },
+      "description": "Purpose-built armoured fighting vehicles enter combat.\n\nTheir development reflects the need to overcome fortified positions and defensive firepower.\n\nEarly tanks suffer from mechanical limitations but demonstrate the potential of combining armour, firepower and mobility."
+    },
+    {
+      "id": "event-172",
+      "sourceOrder": 172,
+      "era": "era-13",
+      "title": "The Development of Combined-Arms Operations",
+      "date": {
+        "kind": "year",
+        "label": "1618 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1618,
+        "endYear": 1618,
+        "approximate": false
+      },
+      "description": "Military formations increasingly coordinate infantry, artillery, armoured vehicles and aircraft.\n\nCommanders recognise that no single weapon system can reliably overcome every modern battlefield threat.\n\nThe development marks an important transition toward mechanised warfare."
+    },
+    {
+      "id": "event-173",
+      "sourceOrder": 173,
+      "era": "era-13",
+      "title": "The Exhaustion of the Belligerents",
+      "date": {
+        "kind": "year",
+        "label": "1619 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1619,
+        "endYear": 1619,
+        "approximate": false
+      },
+      "description": "The prolonged conflict places severe pressure upon the Loretician and Archonal economies.\n\nMilitary casualties, industrial demands and political fatigue undermine the ability of both powers to continue offensive operations.\n\nNeither side achieves a decisive victory."
+    },
+    {
+      "id": "event-174",
+      "sourceOrder": 174,
+      "era": "era-13",
+      "title": "The Armistice",
+      "date": {
+        "kind": "year",
+        "label": "1620 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1620,
+        "endYear": 1620,
+        "approximate": false
+      },
+      "description": "The Second Loretician–Archon War ends through an armistice.\n\nBoth powers emerge militarily exhausted and politically dissatisfied.\n\nThe conflict transforms military planning throughout the known world.\n\nThe underlying rivalry remains unresolved."
+    },
+    {
+      "id": "event-175",
+      "sourceOrder": 175,
+      "era": "era-14",
+      "title": "The Reconstruction of Continental Industry",
+      "date": {
+        "kind": "range",
+        "label": "1621–1640 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1621,
+        "endYear": 1640,
+        "approximate": false
+      },
+      "description": "The former belligerents begin rebuilding damaged infrastructure and reorganising their military establishments.\n\nWartime innovations increasingly enter civilian production.\n\nDwarven manufacturers expand their work in engines, industrial machinery and armaments.\n\nGnomish enterprises investigate new applications for communications, transportation and mechanical technology."
+    },
+    {
+      "id": "event-176",
+      "sourceOrder": 176,
+      "era": "era-14",
+      "title": "The Question of Human Command",
+      "date": {
+        "kind": "year",
+        "label": "1631 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1631,
+        "endYear": 1631,
+        "approximate": false
+      },
+      "description": "The growing importance of experienced Human officers within the Mesomaic Matriarchy prompts renewed debate over political authority.\n\nPragmatic Mermaid rulers recognise the military value of capable Human commanders.\n\nTraditionalists resist any weakening of Mermaid political supremacy.\n\nThe Matriarchy preserves the distinction between delegated military authority and ultimate political sovereignty."
+    },
+    {
+      "id": "event-177",
+      "sourceOrder": 177,
+      "era": "era-14",
+      "title": "The Expansion of Civilian Mechanisation",
+      "date": {
+        "kind": "range",
+        "label": "1641–1665 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1641,
+        "endYear": 1665,
+        "approximate": false
+      },
+      "description": "Automobiles, electrical infrastructure and radio communications become increasingly widespread.\n\nIndustrial manufacturing improves the availability of machinery and consumer goods.\n\nRailways and road networks strengthen commercial connections between major settlements.\n\nTechnological development increasingly transforms everyday life."
+    },
+    {
+      "id": "event-178",
+      "sourceOrder": 178,
+      "era": "era-14",
+      "title": "The Council of Commercial Neutrality",
+      "date": {
+        "kind": "year",
+        "label": "1644 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1644,
+        "endYear": 1644,
+        "approximate": false
+      },
+      "description": "Several Dwarven city-states convene a Council of City Elders to discuss foreign military contracts.\n\nThe deliberations reaffirm a preference for avoiding direct participation in foreign wars.\n\nHowever, the Council does not establish absolute neutrality or prohibit independent commercial relationships.\n\nIndividual city-states retain the right to negotiate according to their own interests."
+    },
+    {
+      "id": "event-179",
+      "sourceOrder": 179,
+      "era": "era-14",
+      "title": "The Modernisation of the Mesomaic Fleet",
+      "date": {
+        "kind": "year",
+        "label": "1656 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1656,
+        "endYear": 1656,
+        "approximate": false
+      },
+      "description": "The Matriarchy expands its use of industrial equipment and hybrid biological-mechanical systems.\n\nTraditional aquatic mounts and living weapons continue serving alongside modern machinery.\n\nThe resulting military establishment remains focused upon underwater superiority, coastal defence and the protection of established maritime territories."
+    },
+    {
+      "id": "event-180",
+      "sourceOrder": 180,
+      "era": "era-14",
+      "title": "The Expansion of Aviation",
+      "date": {
+        "kind": "range",
+        "label": "1666–1685 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1666,
+        "endYear": 1685,
+        "approximate": false
+      },
+      "description": "Aircraft become increasingly useful for commercial transportation, reconnaissance and military operations.\n\nImproved engines, manufacturing techniques and aerodynamic knowledge increase their reliability and performance.\n\nThe growth of aviation creates new industries and changes the strategic importance of distance and geography."
+    },
+    {
+      "id": "event-181",
+      "sourceOrder": 181,
+      "era": "era-14",
+      "title": "The Second Confluence Trade Expansion",
+      "date": {
+        "kind": "year",
+        "label": "1674 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1674,
+        "endYear": 1674,
+        "approximate": false
+      },
+      "description": "Several Thalassian Matriarchies establish new commercial arrangements with neighbouring terrestrial powers.\n\nThe agreements increase local prosperity and access to modern technology.\n\nThey also strengthen the independence of individual Matriarchies by allowing them to pursue their own economic interests.\n\nThe Confluence Assembly remains unable to establish a unified commercial policy."
+    },
+    {
+      "id": "event-182",
+      "sourceOrder": 182,
+      "era": "era-14",
+      "title": "The Debate over Modern Warfare",
+      "date": {
+        "kind": "range",
+        "label": "1686–1700 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1686,
+        "endYear": 1700,
+        "approximate": false
+      },
+      "description": "Military planners throughout the continent study the Second Loretician–Archon War.\n\nDebates emerge over the relative importance of fortifications, mechanisation, artillery, infantry and airpower.\n\nIndustrial capacity and communications become central considerations in military planning."
+    },
+    {
+      "id": "event-183",
+      "sourceOrder": 183,
+      "era": "era-14",
+      "title": "The Northern Tributary Conflicts",
+      "date": {
+        "kind": "range",
+        "label": "1691–1703 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1691,
+        "endYear": 1703,
+        "approximate": false
+      },
+      "description": "A succession of territorial disputes erupts between competing River Mermaid Matriarchies.\n\nSome terrestrial powers intervene through local alliances.\n\nThe Confluence Assembly provides a forum for negotiation but cannot impose a collective settlement.\n\nThe conflicts demonstrate the continued political fragmentation of the Thalassian Concord."
+    },
+    {
+      "id": "event-184",
+      "sourceOrder": 184,
+      "era": "era-15",
+      "title": "The Expansion of Modern Industry",
+      "date": {
+        "kind": "range",
+        "label": "1701–1720 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1701,
+        "endYear": 1720,
+        "approximate": false
+      },
+      "description": "Mass production and increasingly sophisticated manufacturing systems transform the economies of the known world.\n\nRailways, automobiles, electrical systems and communications networks become more widespread.\n\nDwarven city-states remain important centres of mechanical engineering and metallurgy.\n\nGnomish enterprises continue pursuing innovation through competition and specialist cooperation.\n\nThe principal continental powers invest in industrial infrastructure and military modernisation.\n\nAquatic societies adopt selected technologies according to their geographical and political circumstances."
+    },
+    {
+      "id": "event-185",
+      "sourceOrder": 185,
+      "era": "era-15",
+      "title": "The Mesomaic Doctrine of Established Waters",
+      "date": {
+        "kind": "year",
+        "label": "1712 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1712,
+        "endYear": 1712,
+        "approximate": false
+      },
+      "description": "The Mesomaic Matriarchy formally prioritises the defence and administration of its existing territories.\n\nThe policy reflects the growing costs of inland operations, the increasing military capabilities of terrestrial powers and the strategic sufficiency of established coastal buffer zones.\n\nIt marks the culmination of a gradual transition from territorial expansion toward consolidation."
+    },
+    {
+      "id": "event-186",
+      "sourceOrder": 186,
+      "era": "era-15",
+      "title": "The Mechanised Arms Race",
+      "date": {
+        "kind": "range",
+        "label": "1721–1740 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1721,
+        "endYear": 1740,
+        "approximate": false
+      },
+      "description": "The principal continental powers expand their modernisation programmes.\n\nImproved tanks, aircraft, motor vehicles, firearms and radio communications become increasingly important.\n\nMilitary establishments develop new doctrines based upon the lessons of the Second Loretician–Archon War.\n\nAlgonia continues emphasising highly trained, adaptable formations suited to its limited territory."
+    },
+    {
+      "id": "event-187",
+      "sourceOrder": 187,
+      "era": "era-15",
+      "title": "The Growth of Mesomaic Human Communities",
+      "date": {
+        "kind": "year",
+        "label": "1725 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1725,
+        "endYear": 1725,
+        "approximate": false
+      },
+      "description": "Centuries of shared history have produced substantial Human populations identifying culturally as Mesomaic.\n\nMany have adopted Mermaid concepts of martial honour, strength and social obligation.\n\nTheir communities provide soldiers, officers, administrators and industrial workers essential to the Matriarchy's terrestrial possessions.\n\nNevertheless, resentment toward Mermaid political supremacy persists."
+    },
+    {
+      "id": "event-188",
+      "sourceOrder": 188,
+      "era": "era-15",
+      "title": "The Strengthening of Algonian–Dwarven Friendship",
+      "date": {
+        "kind": "year",
+        "label": "1734 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1734,
+        "endYear": 1734,
+        "approximate": false
+      },
+      "description": "Diplomatic and commercial relationships between Algonia and the Dwarven city-states continue deepening.\n\nTheir shared histories of displacement and survival remain important foundations of mutual understanding.\n\nDwarven industry provides valuable opportunities for trade and technical cooperation.\n\nAlgonia's relationship with the Archon Sphere and Dwarven communities contributes to its continued independence."
+    },
+    {
+      "id": "event-189",
+      "sourceOrder": 189,
+      "era": "era-15",
+      "title": "The Confluence Neutrality Disputes",
+      "date": {
+        "kind": "year",
+        "label": "1738 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1738,
+        "endYear": 1738,
+        "approximate": false
+      },
+      "description": "The Thalassian River Concord experiences disagreements over whether individual Matriarchies should support particular terrestrial powers.\n\nThe Confluence Assembly fails to establish a common foreign policy.\n\nIts members continue negotiating alliances independently.\n\nThe disputes demonstrate that centuries of diplomatic cooperation have not transformed the Concord into a unified state."
+    },
+    {
+      "id": "event-190",
+      "sourceOrder": 190,
+      "era": "era-15",
+      "title": "The Uneasy Continental Peace",
+      "date": {
+        "kind": "range",
+        "label": "1741–1750 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1741,
+        "endYear": 1750,
+        "approximate": false
+      },
+      "description": "The Loretician Empire, Archon Sphere and other regional powers continue modernising their armed forces.\n\nIndustrial competition and strategic rivalry persist despite the absence of another major continental war.\n\nMisan maintains its commercial and republican institutions.\n\nAlgonia preserves its sovereignty through diplomacy, specialised military capability and strong external relationships.\n\nThe Cradle remains economically influential but politically decentralised.\n\nDwarven city-states continue pursuing commerce, engineering and internal development."
+    },
+    {
+      "id": "event-191",
+      "sourceOrder": 191,
+      "era": "era-15",
+      "title": "The Modernisation of the Underground Cities",
+      "date": {
+        "kind": "year",
+        "label": "1742 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1742,
+        "endYear": 1742,
+        "approximate": false
+      },
+      "description": "Several major Dwarven city-states undertake extensive infrastructure improvements.\n\nModern railways, electrical systems, ventilation equipment, industrial machinery and public utilities transform daily life.\n\nTraditional excavation, communal governance and extraordinary smithing remain central to Dwarven civilisation."
+    },
+    {
+      "id": "event-192",
+      "sourceOrder": 192,
+      "era": "era-15",
+      "title": "The Mesomaic Succession Settlement",
+      "date": {
+        "kind": "year",
+        "label": "1746 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1746,
+        "endYear": 1746,
+        "approximate": false
+      },
+      "description": "A high-ranking Matriarch publicly announces her intention to depart in search of an honourable death.\n\nHer announcement permits eligible successors to pursue the established political and martial procedures before she leaves.\n\nThe succession is resolved without requiring the ageing Matriarch to remain in office indefinitely.\n\nThe event demonstrates the continuing importance of traditional Mermaid customs within an industrialised state."
+    },
+    {
+      "id": "event-193",
+      "sourceOrder": 193,
+      "era": "era-15",
+      "title": "The Expansion of Modern Engineering",
+      "date": {
+        "kind": "range",
+        "label": "1751–1755 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1751,
+        "endYear": 1755,
+        "approximate": false
+      },
+      "description": "Gnomish enterprises continue developing industrial and communications technologies.\n\nDwarven manufacturers improve engines, locomotives, automobiles and conventional military equipment.\n\nMermaid specialists increasingly combine mechanical systems with biological cultivation.\n\nTechnological development remains uneven, but the known world becomes increasingly interconnected."
+    },
+    {
+      "id": "event-194",
+      "sourceOrder": 194,
+      "era": "era-15",
+      "title": "The Council of Industrial Cooperation",
+      "date": {
+        "kind": "year",
+        "label": "1754 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1754,
+        "endYear": 1754,
+        "approximate": false
+      },
+      "description": "Representatives from numerous Dwarven city-states convene to discuss industrial standards, transportation compatibility and commercial obligations.\n\nThe Council establishes agreements intended to facilitate cooperation without diminishing the autonomy of participating communities."
+    },
+    {
+      "id": "event-195",
+      "sourceOrder": 195,
+      "era": "era-15",
+      "title": "The Intensification of Strategic Competition",
+      "date": {
+        "kind": "range",
+        "label": "1756–1761 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1756,
+        "endYear": 1761,
+        "approximate": false
+      },
+      "description": "International rivalries increasingly influence military planning, industrial investment and diplomacy.\n\nThe Loretician Empire and Archon Sphere remain wary of one another.\n\nMisan balances its commercial interests against regional security concerns.\n\nAlgonia maintains close relationships with the Archon Sphere and Dwarven city-states while continuing its opposition to Gnomish systems of Human subordination.\n\nThe Cradle Parliament coordinates common interests through specialist Blocs."
+    },
+    {
+      "id": "event-196",
+      "sourceOrder": 196,
+      "era": "era-15",
+      "title": "The Misantha Border Incidents",
+      "date": {
+        "kind": "year",
+        "label": "1757 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1757,
+        "endYear": 1757,
+        "approximate": false
+      },
+      "description": "Disputes between Misanese authorities and several Thalassian Matriarchies produce renewed skirmishes along contested waterways.\n\nOther River Mermaid communities continue trading peacefully with the Republic and maintaining their established alliances.\n\nThe incidents reaffirm the fragmented nature of Thalassian foreign relations."
+    },
+    {
+      "id": "event-197",
+      "sourceOrder": 197,
+      "era": "era-15",
+      "title": "The Continuing Search",
+      "date": {
+        "kind": "year",
+        "label": "1758 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1758,
+        "endYear": 1758,
+        "approximate": false
+      },
+      "description": "Dwarven excavation expeditions discover additional remains of settlements dating to the Great Dwarven Diaspora.\n\nDespite millennia of technological progress, the obligation to seek missing kin and preserve the memory of the dead remains deeply embedded in Dwarven culture.\n\nThe discoveries demonstrate that the historical consequences of the Amalgamation remain relevant in the modern age."
+    },
+    {
+      "id": "event-198",
+      "sourceOrder": 198,
+      "era": "era-15",
+      "title": "The Deepwater Security Assessment",
+      "date": {
+        "kind": "year",
+        "label": "1760 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1760,
+        "endYear": 1760,
+        "approximate": false
+      },
+      "description": "Mesomaic authorities review the security of their maritime domains and coastal possessions.\n\nThe Matriarchy remains confident in its ability to defend its established territories.\n\nNevertheless, its military leadership recognises the growing capabilities of industrialised terrestrial powers.\n\nIts doctrine continues prioritising maritime dominance, coastal defence and strategic buffer zones."
+    },
+    {
+      "id": "event-199",
+      "sourceOrder": 199,
+      "era": "era-15",
+      "title": "The Uneasy Peace",
+      "date": {
+        "kind": "year",
+        "label": "1761 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1761,
+        "endYear": 1761,
+        "approximate": false
+      },
+      "description": "The known world enters a period of relative political continuity.\n\nThe principal continental powers remain divided by longstanding rivalries.\n\nThe Cradle retains its distinctive parliamentary institutions and technologically sophisticated economy.\n\nDwarven city-states continue maintaining their autonomy while participating extensively in international commerce.\n\nThe Mesomaic Matriarchy remains a centralised maritime power whose Human population is culturally integrated but politically subordinate.\n\nThe Thalassian River Concord remains a loose association of independent Matriarchies.\n\nNo single civilisation exercises authority over the known world."
+    },
+    {
+      "id": "event-200",
+      "sourceOrder": 200,
+      "era": "era-15",
+      "title": "The Beginning of the Storyline",
+      "date": {
+        "kind": "year",
+        "label": "1762 A.Di.",
+        "notation": "A.Di.",
+        "startYear": 1762,
+        "endYear": 1762,
+        "approximate": false
+      },
+      "description": "Approximately eight thousand seven hundred and sixty years have passed since the Amalgamation.\n\nThe known world possesses industrial and military technology broadly comparable to Earth's late 1920s through mid-1930s.\n\nFirearms, artillery, automobiles, railways, aircraft and radio communications coexist with magical engineering, Golems, extraordinary metallurgy and sophisticated biological technologies.\n\nThe major political powers remain independent, divided by historical grievances, competing interests and distinct political traditions.\n\nThe Loretician Empire and Archon Sphere remain strategic rivals.\n\nThe Misan Republic maintains its commercial and republican institutions.\n\nAlgonia survives as the sole exclusively Human sovereign kingdom.\n\nThe Cradle Parliament continues coordinating Gnomish interests without becoming a central government.\n\nThe Dwarven city-states preserve their communal political traditions and technological independence.\n\nThe Mesomaic Matriarchy retains control over extensive maritime and coastal territories.\n\nThe Thalassian River Concord remains decentralised, with individual Matriarchies pursuing their own diplomatic interests.\n\nThe religions of the known world likewise remain diverse. The World Tree, Gorgos, the Paradisian deities, Selemina and the Tidal Pantheon continue to shape their respective societies. The Church of the One-Eyed Serpent, whose deity appeared mysteriously during the long conflicts between the Mesomaic powers and the Sofogos League, maintains a presence among Human communities, including within Algonia.\n\nThe world enters the storyline with the legacy of the Amalgamation still visible in its political institutions, cultures, technologies and unresolved historical grievances."
     }
+  ],
+  "chronologicalOrder": [
+    "event-001",
+    "event-002",
+    "event-003",
+    "event-004",
+    "event-005",
+    "event-006",
+    "event-007",
+    "event-008",
+    "event-009",
+    "event-010",
+    "event-011",
+    "event-012",
+    "event-013",
+    "event-014",
+    "event-015",
+    "event-016",
+    "event-017",
+    "event-018",
+    "event-019",
+    "event-020",
+    "event-021",
+    "event-022",
+    "event-023",
+    "event-024",
+    "event-025",
+    "event-026",
+    "event-027",
+    "event-028",
+    "event-029",
+    "event-030",
+    "event-031",
+    "event-032",
+    "event-033",
+    "event-034",
+    "event-035",
+    "event-036",
+    "event-037",
+    "event-038",
+    "event-039",
+    "event-040",
+    "event-041",
+    "event-042",
+    "event-043",
+    "event-044",
+    "event-045",
+    "event-046",
+    "event-047",
+    "event-048",
+    "event-049",
+    "event-050",
+    "event-051",
+    "event-052",
+    "event-053",
+    "event-054",
+    "event-055",
+    "event-056",
+    "event-057",
+    "event-058",
+    "event-059",
+    "event-060",
+    "event-061",
+    "event-062",
+    "event-063",
+    "event-064",
+    "event-065",
+    "event-066",
+    "event-067",
+    "event-068",
+    "event-069",
+    "event-070",
+    "event-071",
+    "event-072",
+    "event-073",
+    "event-074",
+    "event-075",
+    "event-076",
+    "event-077",
+    "event-079",
+    "event-078",
+    "event-080",
+    "event-081",
+    "event-082",
+    "event-083",
+    "event-084",
+    "event-085",
+    "event-086",
+    "event-087",
+    "event-088",
+    "event-089",
+    "event-090",
+    "event-091",
+    "event-092",
+    "event-093",
+    "event-094",
+    "event-095",
+    "event-096",
+    "event-097",
+    "event-098",
+    "event-099",
+    "event-100",
+    "event-101",
+    "event-102",
+    "event-103",
+    "event-104",
+    "event-105",
+    "event-106",
+    "event-107",
+    "event-108",
+    "event-109",
+    "event-110",
+    "event-111",
+    "event-112",
+    "event-113",
+    "event-114",
+    "event-115",
+    "event-116",
+    "event-117",
+    "event-118",
+    "event-119",
+    "event-120",
+    "event-121",
+    "event-122",
+    "event-123",
+    "event-124",
+    "event-125",
+    "event-126",
+    "event-127",
+    "event-128",
+    "event-129",
+    "event-130",
+    "event-131",
+    "event-132",
+    "event-133",
+    "event-134",
+    "event-135",
+    "event-136",
+    "event-137",
+    "event-139",
+    "event-138",
+    "event-140",
+    "event-141",
+    "event-142",
+    "event-144",
+    "event-143",
+    "event-145",
+    "event-146",
+    "event-147",
+    "event-148",
+    "event-149",
+    "event-150",
+    "event-151",
+    "event-152",
+    "event-153",
+    "event-154",
+    "event-155",
+    "event-156",
+    "event-157",
+    "event-158",
+    "event-159",
+    "event-160",
+    "event-161",
+    "event-162",
+    "event-163",
+    "event-164",
+    "event-165",
+    "event-166",
+    "event-167",
+    "event-168",
+    "event-169",
+    "event-170",
+    "event-171",
+    "event-172",
+    "event-173",
+    "event-174",
+    "event-175",
+    "event-176",
+    "event-177",
+    "event-178",
+    "event-179",
+    "event-180",
+    "event-181",
+    "event-182",
+    "event-183",
+    "event-184",
+    "event-185",
+    "event-186",
+    "event-187",
+    "event-188",
+    "event-189",
+    "event-190",
+    "event-191",
+    "event-192",
+    "event-193",
+    "event-194",
+    "event-195",
+    "event-196",
+    "event-197",
+    "event-198",
+    "event-199",
+    "event-200"
   ]
 }
