@@ -56,6 +56,7 @@ related:
   - master-historical-chronology
   - science-and-technology
   - radio-communications
+  - automobiles
 ---
 The year **1762 A.Di.** is the contemporary reference point of the Known World and the commencement of the storyline. Approximately 8,760 years after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.
 

@@ -22,6 +22,7 @@ related:
   - gnomish-magi-technology
   - master-historical-chronology
   - dwarven-railways
+  - automobiles
 ---
 **Dwarven manufacturing and metallurgy** encompass conventional mechanical engineering and three ancestral disciplines of extraordinary craftsmanship. These disciplines are the Runic Smithing of the Ozimanthus, the Mana Imbuement of the Forusins and the Composite Smithing of the Lekoa.
 
@@ -143,5 +144,7 @@ For the broader technological context, see [Science and Technology of the Known 
 Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Ozimanthus, Forusins, Lekoa, Dwarves and Dwarven City-States articles supply the detailed supplementary descriptions of the three traditions.
 
 Recovered user-attributed statements from the Dwarves discussion of 19 November 2026 establish cross-training, qualified Dwarven participation in extraordinary manufacturing, mechanical assistance at nonessential stages, material variability and the intuitive limitations of Composite Smithing. A later recovered user-attributed statement explicitly identifies conventional metallurgy and engineering alongside the three arts. These statements and the definitive chronology support the distinction maintained in this article. The recovery is not a complete original transcript or independently authenticated verbatim codex.
+
+A later recovered statement in the Explore World Technology discussion of 23 November 2026 describes the three arts as normal Dwarven manufacturing and rejects the notion of normal manufacture without them. See [Automobiles](/Galatonia/articles/automobiles/) and the TEC010 source inventory. Its precise relationship to the definitive chronology's conventional-production distinction remains open for the batch audit; the distinction is retained here without claiming complete reconciliation.
 
 This article retains draft status. No new alloys, runes, material capacities, manufacturing procedures, production statistics, universal industrial standards or engineering specifications are assigned. The dedicated ancestral articles retain their existing scope.

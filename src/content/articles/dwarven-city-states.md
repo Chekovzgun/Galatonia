@@ -40,6 +40,7 @@ related:
   - master-historical-chronology
   - dwarven-manufacturing-and-metallurgy
   - dwarven-railways
+  - automobiles
 ---
 The **Dwarven City-States** are a collection of independent political communities established by the Dwarven peoples following the Amalgamation.
 
@@ -169,7 +170,7 @@ Dwarven railway technology progressed through several technological stages, incl
 
 Although railways addressed the requirements of underground transportation, surface travel presented different geographical circumstances.
 
-The development of railway engines contributed to the invention of automobiles, which were initially developed for surface transportation.
+The development of railway engines contributed to the invention of [automobiles](/Galatonia/articles/automobiles/), which were initially developed for surface transportation.
 
 Dwarven automotive technology was subsequently adopted by other civilisations through trade and negotiated arrangements.
 

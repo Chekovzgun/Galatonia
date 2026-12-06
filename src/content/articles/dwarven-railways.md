@@ -22,6 +22,7 @@ related:
   - inked-magic
   - mana-containers
   - master-historical-chronology
+  - automobiles
 ---
 **Dwarven railways** are rail-guided transportation systems developed by Dwarven engineers to serve the industrial and civilian requirements of their subterranean settlements. Their origins lie in earlier rail-guided freight systems and the development of mechanical engineering within the independent Dwarven city-states.
 
@@ -98,7 +99,7 @@ Between 1012 and 1067 A.Di., Dwarven engineers investigated self-propelled road 
 
 The recovered technology discussion identifies engine miniaturisation as a connection between locomotive development and the automobile. Whereas railways were developed primarily for underground transportation, automobiles addressed the requirements of surface travel.
 
-This relationship does not establish that all automobiles use the same propulsion systems as locomotives.
+This relationship does not establish that all automobiles use the same propulsion systems as locomotives. See [Automobiles](/Galatonia/articles/automobiles/) for the subsequent development and international adaptation of road vehicles.
 
 ## International adoption
 

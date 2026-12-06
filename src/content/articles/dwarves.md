@@ -37,6 +37,7 @@ related:
   - science-and-technology
   - dwarven-manufacturing-and-metallurgy
   - dwarven-railways
+  - automobiles
 ---
 The **Dwarves** are one of the five principal peoples of the Known World. Their civilisation is distinguished by subterranean settlements, communal responsibilities, independent city-states and specialised smithing traditions.
 
@@ -66,7 +67,7 @@ The Ozimanthus employ runes, the Forusins imbue mana into their creations, and t
 
 ## Transportation
 
-Dwarves developed [trains](/Galatonia/articles/dwarven-railways/) for their underground settlements. Railway technology progressed from steam power through ink-based heating and rune-based electrical rail systems. Development of train engines subsequently contributed to the creation of automobiles for surface travel. Other civilisations adopted Dwarven automotive technology.
+Dwarves developed [trains](/Galatonia/articles/dwarven-railways/) for their underground settlements. Railway technology progressed from steam power through ink-based heating and rune-based electrical rail systems. Development of train engines subsequently contributed to the creation of [automobiles](/Galatonia/articles/automobiles/) for surface travel. Other civilisations adopted Dwarven automotive technology.
 
 ## Surface settlements
 

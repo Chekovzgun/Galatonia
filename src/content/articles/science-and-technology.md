@@ -26,6 +26,7 @@ related:
   - radio-communications
   - dwarven-manufacturing-and-metallurgy
   - dwarven-railways
+  - automobiles
 ---
 **Science and technology in the Known World** encompass conventional mechanical and industrial engineering, magical engineering, extraordinary metallurgy and biological cultivation. By 1762 A.Di., these traditions coexist with railways, automobiles, powered aircraft, firearms, artillery and radio communications.
 
@@ -51,7 +52,7 @@ The construction of the Great Wall in 25–5 B.A. illustrates large-scale cooper
 | [Radio Communications](/Galatonia/articles/radio-communications/) | Conventional radio waves, particularly important in military communications. |
 | [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) | Runic Smithing, Mana Imbuement, Composite Smithing and conventional mechanised production. |
 | [Dwarven Railways](/Galatonia/articles/dwarven-railways/) | Powered underground freight and passenger transportation. |
-| Automobiles | Self-propelled vehicles originating in Dwarven surface transport. |
+| [Automobiles](/Galatonia/articles/automobiles/) | Self-propelled vehicles originating in Dwarven surface transport. |
 | Powered Aviation | Aircraft developed through aerodynamic experimentation and engine technology. |
 | Volume Engine | Archon-associated propulsion system identified in earlier project summaries; detailed mechanics require further source review. |
 | Mermaid Biological Technology | Cultivated aquatic organisms and integration with mechanical systems. |
