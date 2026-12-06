@@ -5,11 +5,13 @@ section: history
 status: placeholder
 infobox:
   "Period": "Late pre-recorded history"
-  "Proposed dates": "650–2 B.A."
+  "Chronology": "650–2 B.A. (working master chronology)"
   "Coalition leader": "Aurora"
 related:
-  - pre-recorded-history
   - galatonia
+  - pre-recorded-history
+  - aurora
+  - beginning-of-recorded-history
 ---
 The **Age of Catastrophe** was the epoch in which mysterious Demons ravaged the Known World. Aurora, an Elven hero, rallied previously divided peoples into an alliance that drove them away.
 
@@ -21,7 +23,7 @@ Dwarves joined after recognising the threat to the wider community and the pligh
 
 ## The Wall
 
-Dwarves built the Wall and supplied its metals, with Gnomish golems, engineers and planners contributing to construction. Dwarves also created the first weapon stockpile. Cooperation between Gnomish and Lumos engineers was sometimes strained.
+Dwarven metal supplies and Gnomish engineers, planners and golems contributed to the construction of the Wall. Dwarves also created the first weapon stockpile. Cooperation between Gnomish and Lumos engineers was sometimes strained.
 
 ## Victory and settlement
 
@@ -34,15 +36,12 @@ Aurora's subsequent disappearance marked the beginning of recorded history.
 | Date | Event |
 | --- | --- |
 | 650 B.A. | Beginning of the Age of Catastrophe |
-| 350–150 B.A. | First Demonic Incursion |
-| 100–50 B.A. | Great Coalition |
 | 30 B.A. | Formation of Aurora's Alliance |
-| 25–10 B.A. | Allied campaigns |
 | 2 B.A. | Defeat of the demonic threat |
 | 1 B.A. | Great Peace |
 | 1 A.Di. | Aurora's disappearance |
 
-These dates derive from the working master chronology of 20 November 2026; their final canonical approval remains to be checked. The exact construction dates of the Wall are not established here.
+These principal milestones follow the master chronology accepted in the November 20 discussion, as indicated by recovered conversation context. More granular campaign dates and the exact construction dates of the Wall are withheld pending direct source verification.
 
 ## References
 
