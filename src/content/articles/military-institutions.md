@@ -24,6 +24,7 @@ related:
   - archon-general-headquarters
   - archon-military-ranks-and-uniforms
   - archon-infantry-doctrine
+  - archon-standard-infantry-platoon
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -128,7 +129,7 @@ The following references form the planned military institutional collection. Ent
 | [Archon General Headquarters](/Galatonia/articles/archon-general-headquarters/) | National defence, service coordination and mobilisation |
 | [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) | Rank hierarchy, insignia and uniform distinctions; visuals reserved for Batch 12 |
 | [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/) | General organisational and doctrinal principles |
-| Archon Standard Infantry Platoon | 27-person establishment and team structure |
+| [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) | 27-person establishment and team structure |
 | Archon Heavy Gun Teams | Institutional team roles; weapon specifications excluded |
 | Archon Infantry Company | Standard 140-person establishment and permitted organisational variation |
 | Archon Company Headquarters Element | 32-person reinforced headquarters platoon |

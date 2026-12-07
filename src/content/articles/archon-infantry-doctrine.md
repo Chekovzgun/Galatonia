@@ -17,6 +17,7 @@ related:
   - master-historical-chronology
   - archon-general-headquarters
   - science-and-technology
+  - archon-standard-infantry-platoon
 ---
 **Archon infantry doctrine** is the established infantry tradition of the [Archon Sphere](/Galatonia/articles/archon-sphere/), characterised by the complementary principles of sustained firepower and manoeuvre. Its organisational identity rests upon the platoon as the smallest formal tactical unit and the division of responsibilities between Riflemen Teams and Heavy Gun Teams.
 
@@ -28,7 +29,7 @@ The platoon constitutes the smallest formally recognised tactical unit within th
 
 The documented standard Infantry Platoon includes two Riflemen Teams and two Heavy Gun Teams. The organisation reflects the distinction between the infantry element and the specialised sustained-fire element, while retaining flexibility below platoon level.
 
-Detailed platoon personnel strengths, team composition and appointments are addressed separately in the military institutional collection.
+Detailed platoon personnel strengths, team composition and appointments are documented in [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/).
 
 ## Fire and movement
 
@@ -77,6 +78,6 @@ These milestones do not independently establish when the contemporary Archon inf
 
 Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Targeted retrieval from Archon Military Lore recovered user-attributed statements of 23 November 2026 at 15:32:57 UTC establishing the platoon as the smallest formal tactical unit, and at 20:49:51 UTC establishing the emphasis on volume of fire and movement and the protection of Heavy Gun Teams. The 15:26:52 UTC statement identifies the standard two Riflemen Team and two Heavy Gun Team arrangement. Earlier technology discussion material corroborates the central role of sustained-fire support. The recovered assistant codex draft of 24 November 2026 at 01:48:06 UTC provides supplementary editorial context, not independent user confirmation of additional details.
 
-The recovered statements are attributed excerpts and summaries rather than a complete original transcript. The platoon appointment discrepancy recorded in the source inventory is reserved for the relevant formation entry. No new doctrine, operational procedure, formation establishment, equipment specification or historical date is assigned.
+The recovered statements are attributed excerpts and summaries rather than a complete original transcript. The platoon appointment discrepancy recorded in the source inventory has been reconciled in the dedicated formation entry using subsequently recovered user-attributed establishment statements. No new doctrine, operational procedure, formation establishment, equipment specification or historical date is assigned.
 
 This article retains draft status.

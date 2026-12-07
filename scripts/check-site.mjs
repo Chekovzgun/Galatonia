@@ -17,7 +17,7 @@ const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
-const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine'];
+const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon'];
 routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
@@ -54,7 +54,7 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 // Validate the reciprocal relationship graph for all migrated batches.
 const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military];
-assert.equal(articleIds.length, 98);
+assert.equal(articleIds.length, 99);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -263,7 +263,7 @@ for (const id of technology) {
 console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles, draft status and overview links.');
 
 // Military migration: source-matched history, editorial status and overview links.
-const militaryReferenceCounts = [18, 14, 9, 3, 8];
+const militaryReferenceCounts = [18, 14, 9, 3, 8, 5];
 let militaryReferences = 0;
 const militaryOverview = await sourceArticle('military-institutions');
 for (const [index, id] of military.entries()) {
@@ -314,3 +314,12 @@ const infantryDoctrine = await sourceArticle('archon-infantry-doctrine');
 assert.match(infantryDoctrine, /platoon constitutes the smallest formally recognised tactical unit/);
 assert.match(infantryDoctrine, /two Riflemen Teams and two Heavy Gun Teams/);
 assert.match(infantryDoctrine, /volume of fire and movement/);
+
+// Verify the recovered standard platoon establishment and appointments.
+const platoonSource = await sourceArticle('archon-standard-infantry-platoon');
+assert.ok(platoonSource.includes('| HQ Riflemen Team | 10 | Lieutenant (LT), platoon commander |'));
+assert.ok(platoonSource.includes('| Riflemen Team | 9 | Platoon Sergeant, usually First Sergeant (1SG) |'));
+assert.ok(platoonSource.includes('| Senior Heavy Gun Team | 4 | Second Sergeant (2SG) |'));
+assert.ok(platoonSource.includes('| Junior Heavy Gun Team | 4 | Corporal (Cpl) |'));
+assert.equal([10, 9, 4, 4].reduce((sum, n) => sum + n, 0), 27);
+assert.ok(platoonSource.includes('| **Total** | **27** |'));
