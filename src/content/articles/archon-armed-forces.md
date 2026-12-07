@@ -22,6 +22,7 @@ related:
   - archon-military-ranks-and-uniforms
   - archon-infantry-doctrine
   - archon-standard-infantry-platoon
+  - archon-heavy-gun-teams
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 

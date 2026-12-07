@@ -18,6 +18,7 @@ related:
   - archon-sphere
   - archon-military-ranks-and-uniforms
   - master-historical-chronology
+  - archon-heavy-gun-teams
 ---
 The **Archon Standard Infantry Platoon** is the standard infantry formation of the land forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its established strength is 27 military personnel, including its commander and subordinate team appointments.
 
@@ -41,7 +42,7 @@ The original description refers to three sections while identifying four compone
 
 The Lieutenant leads the HQ Riflemen Team and commands the platoon. The user additionally specified that a Corporal or another senior enlisted member within that team assists the Lieutenant in its administration.
 
-The second Riflemen Team is associated with the Platoon Sergeant appointment, usually held by a First Sergeant. The senior Heavy Gun Team is led by a Second Sergeant, who supervises both Heavy Gun Teams. The junior Heavy Gun Team is led by a Corporal and is subordinate to the senior Heavy Gun appointment.
+The second Riflemen Team is associated with the Platoon Sergeant appointment, usually held by a First Sergeant. The senior Heavy Gun Team is led by a Second Sergeant, who supervises both [Heavy Gun Teams](/Galatonia/articles/archon-heavy-gun-teams/). The junior Heavy Gun Team is led by a Corporal and is subordinate to the senior Heavy Gun appointment.
 
 These grades follow the documented [Archon military rank structure](/Galatonia/articles/archon-military-ranks-and-uniforms/). The Corporal or senior enlisted assistant to the Lieutenant is an included team member, not an additional officer or an extra personnel allocation. The recovered description of the junior Heavy Gun appointment as an executive or deputy role concerns that element, rather than a platoon-level Captain or company executive officer.
 
@@ -51,7 +52,7 @@ The two Riflemen Teams and two Heavy Gun Teams constitute the standard personnel
 
 The standard Infantry Platoon is distinct from a reinforced Company Headquarters Element or a Specialist Platoon. Those establishments and their appointments are addressed separately in the military institutional collection.
 
-The recovered user statements identify the team strengths and principal appointments. They do not provide a fully verified individual roster for every member, and no additional billets, equipment quantities or operational procedures are inferred.
+The recovered user statements identify the team strengths and principal appointments. The dedicated Heavy Gun Teams article additionally records the four-person role composition; the recovered material does not provide a fully verified individual roster for every platoon member, and no additional billets, equipment quantities or operational procedures are inferred.
 
 ## Historical context
 

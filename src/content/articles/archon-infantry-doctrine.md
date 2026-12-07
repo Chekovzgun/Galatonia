@@ -18,6 +18,7 @@ related:
   - archon-general-headquarters
   - science-and-technology
   - archon-standard-infantry-platoon
+  - archon-heavy-gun-teams
 ---
 **Archon infantry doctrine** is the established infantry tradition of the [Archon Sphere](/Galatonia/articles/archon-sphere/), characterised by the complementary principles of sustained firepower and manoeuvre. Its organisational identity rests upon the platoon as the smallest formal tactical unit and the division of responsibilities between Riflemen Teams and Heavy Gun Teams.
 
@@ -35,7 +36,7 @@ Detailed platoon personnel strengths, team composition and appointments are docu
 
 The doctrinal emphasis on volume of fire and movement establishes sustained firepower as a supporting component of infantry manoeuvre rather than a substitute for the infantry itself.
 
-Heavy Gun Teams are a central feature of this institutional arrangement. Their responsibilities are distinguished from those of the Riflemen Teams, and the protection of Heavy Gun personnel is explicitly emphasised in the recovered user description.
+[Heavy Gun Teams](/Galatonia/articles/archon-heavy-gun-teams/) are a central feature of this institutional arrangement. Their responsibilities are distinguished from those of the Riflemen Teams, and the protection of Heavy Gun personnel is explicitly emphasised in the recovered user description.
 
 The relationship between these elements is fundamental to the fictional doctrine. It does not establish a universal engagement procedure, an immutable formation arrangement or a requirement that every specialist formation employ the same organisation.
 

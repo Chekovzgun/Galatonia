@@ -135,10 +135,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Reconciliation: the specific user-attributed establishment statements take precedence over the inconsistent 24 November 01:12 summary assigning Captain/XO wording to the HQ Riflemen Team. Standard platoon commander is LT; PS normally 1SG; senior HG appointment 2SG and junior Cpl. No additional officer or headquarters staff is added. Retain the source's three-section wording without inventing formal section titles or additional establishments; the four-team count is unambiguous.
 - MIL006 records established personnel counts and appointments only. Five canonical historical rows contextualise the institution without dating its adoption. Earlier overview and doctrine article language updated to acknowledge the reconciliation.
 
+## MIL007 — Heavy Gun Team source recovery
+
+- Explore World Technology, 23 November 2026 at 11:00:55 and 11:01:48 UTC: retrieved user-attributed summaries identify supporting personnel around the machine-gun elements and the four-team infantry structure. Archon Military Lore, 23 November 2026 at 15:26:52 UTC: each HG Team consists of four personnel (gunner, assistant gunner, two riflemen); the senior 2SG supervises both teams and junior Cpl serves as deputy. This confirms eight personnel across both teams, included within the 27-person standard platoon. The sources do not independently establish which crew role the leader occupies.
+- Recovered assistant codex draft, 24 November 2026 at 02:07:45 UTC: Archon Heavy Gun Teams — The Foundation of Suppressive Fire, corroborates the composition and appointments, and describes practicable self-sufficiency and company resupply. Retain administrative context with its assistant-proposal provenance; defer weapon and ammunition details to Batch 10. No new procedures or equipment allocations assigned.
+- Five canonical historical rows are contextual, not evidence of the establishment's adoption date. MIL006 updated to acknowledge newly recovered HG role composition without assigning the remaining individual platoon billets.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL006 migrated. MIL007–MIL025 pending.
+Status: source inventory established; MIL001–MIL007 migrated. MIL008–MIL025 pending.
