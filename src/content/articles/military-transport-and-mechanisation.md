@@ -23,6 +23,7 @@ related:
   - master-historical-chronology
   - archon-military-equipment
   - ka350-c-tmfg
+  - misan-military-equipment
 ---
 **Military transport and mechanisation** encompass the development of powered transportation and industrial machinery within the military institutions of the Known World. Railways, motor vehicles, aircraft and cultivated aquatic transport systems coexist in 1762 A.Di., reflecting the distinct engineering traditions and geographical circumstances of the major civilisations.
 
