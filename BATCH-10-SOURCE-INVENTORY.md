@@ -116,10 +116,15 @@ The following source rows were inspected in the stored timeline. They contextual
 - Targeted recovery returned author statements dated 23 November 2026, 20:59:40 UTC and 21:04:37 UTC, establishing the name Ka12 Rudinsger Individual Combat Arms Rifle, classification, calibre, seven-round magazine, low-magnification optic, selected Inked Magic characteristics and state-owned Rudinsger manufacture. The earlier codex dated 24 November 2026, 02:11:57 UTC supplies supplementary consolidated appearance and institutional context. Retain the distinction between attributed author statements and earlier assistant consolidation.
 - Five canonical event rows matched as historical context, not model-specific adoption dates. No new design or procurement details assigned. The article records fictional equipment at descriptive encyclopaedic level; artwork remains deferred.
 
+## EQP007 — Ka279 RAW
+
+- Targeted recovery returned author-attributed summaries from Archon Military Lore, 23 November 2026 at 21:19:44 UTC (Ka279 Rothschild Automatic Weapon, light machine gun, curved magazine) and 21:21:53 UTC (accepted earlier description, including appearance and fictional magical characteristics). The earlier consolidated codex of 24 November 2026 at 02:47:44 UTC supplies the epithet and distinguishes the rifleman-associated weapon from the Ka7 RHA. These are source summaries rather than complete original transcripts.
+- Five canonical historical rows matched as wider industrial context, not model-specific dates. Record the fictional designation, general appearance, magical tradition and institutional identity at encyclopaedic level. No new manufacturer, equipment allocation, mechanical details or introduction date assigned; original artwork remains reserved for Batch 12.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP006 migrated. EQP007–EQP024 pending.
+Status: source inventory established; EQP001–EQP007 migrated. EQP008–EQP024 pending.

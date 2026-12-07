@@ -19,6 +19,7 @@ related:
   - archon-standard-infantry-platoon
   - inked-magic
   - master-historical-chronology
+  - ka279-raw
 ---
 The **Ka12 Rudinsger Individual Combat Arms Rifle**, abbreviated **Ka12 RICA**, is the standard infantry rifle associated with the Archon Sphere. The author established its designation, general classification and manufacturer in the Archon military discussion.
 

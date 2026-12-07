@@ -22,6 +22,7 @@ related:
   - military-transport-and-mechanisation
   - archon-military-equipment
   - ka12-rica
+  - ka279-raw
 ---
 **Military technology and equipment** in the Known World reflect the coexistence of conventional industrial engineering, magical disciplines, extraordinary metallurgy, Golems and cultivated biological systems. These traditions developed unevenly across civilisations and remain distinct in 1762 A.Di.
 
@@ -87,7 +88,7 @@ The following entries form the planned military equipment collection. Titles rem
 | [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) | Documented transport, armour and aviation history; no invented models |
 | [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) | National equipment overview |
 | [Ka12 RICA](/Galatonia/articles/ka12-rica/) | Named fictional rifle |
-| Ka279 RAW | Named fictional light machine gun |
+| [Ka279 RAW](/Galatonia/articles/ka279-raw/) | Named fictional light machine gun |
 | Ka7 RHA | Named fictional heavy machine gun |
 | Ra9 REAP | Named fictional anti-armour weapon |
 | Ka17-b AMR | Named fictional anti-materiel rifle |
