@@ -17,7 +17,7 @@ const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
-const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon', 'archon-infantry-battalion', 'archon-battalion-headquarters-company', 'archon-combat-support-company', 'archon-logistics-company'];
+const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon', 'archon-infantry-battalion', 'archon-battalion-headquarters-company', 'archon-combat-support-company', 'archon-logistics-company', 'archon-regiment'];
 routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
@@ -54,7 +54,7 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 // Validate the reciprocal relationship graph for all migrated batches.
 const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military];
-assert.equal(articleIds.length, 107);
+assert.equal(articleIds.length, 108);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -263,7 +263,7 @@ for (const id of technology) {
 console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles, draft status and overview links.');
 
 // Military migration: source-matched history, editorial status and overview links.
-const militaryReferenceCounts = [18, 14, 9, 3, 8, 5, 5, 5, 5, 5, 6, 5, 5, 6];
+const militaryReferenceCounts = [18, 14, 9, 3, 8, 5, 5, 5, 5, 5, 6, 5, 5, 6, 6];
 let militaryReferences = 0;
 const militaryOverview = await sourceArticle('military-institutions');
 for (const [index, id] of military.entries()) {
@@ -379,3 +379,11 @@ for (const row of ["| Headquarters Element | 24 |","| Supply Element | 40 |","| 
 assert.equal(24 + 40 + 60 + 40 + 30, 194);
 assert.match(logisticsSource, /planning responsibilities of D-IV/);
 assert.match(logisticsSource, /consolidation-level provenance/);
+
+// Verify the typical regiment composition and preserve the limits of its establishment.
+const regimentSource = await sourceArticle('archon-regiment');
+for (const row of ['| Infantry Battalions | 3 |', '| Specialised Battalions | 2 |', '| **Typical battalion total** | **5** |']) assert.ok(regimentSource.includes(row), 'Missing regiment row: ' + row);
+assert.equal(3 + 2, 5);
+assert.match(regimentSource, /typical rather than an independently verified universal establishment/);
+assert.match(regimentSource, /headquarters does not possess company status/);
+assert.match(regimentSource, /strength of a complete regiment is not established/);

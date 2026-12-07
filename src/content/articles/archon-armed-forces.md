@@ -27,6 +27,7 @@ related:
   - archon-infantry-battalion
   - archon-combat-support-company
   - archon-logistics-company
+  - archon-regiment
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -64,7 +65,7 @@ The detailed offices, staff appointments and establishment of General Headquarte
 
 The land forces possess a formal hierarchy of platoons, companies, battalions, regiments, divisions and corps. Field Army Headquarters constitute staff-based institutions rather than a further permanent standardised formation. The platoon is the smallest formal tactical unit; smaller teams exist within the organisation without constituting a separate universal squad echelon.
 
-The recovered military inventory distinguishes infantry formations from specialised battalions and identifies regiments and divisions as permanent organisational levels. No brigade echelon is established in the reviewed Archon structure.
+The recovered military inventory distinguishes infantry formations from specialised battalions and identifies [regiments](/Galatonia/articles/archon-regiment/) and divisions as permanent organisational levels. No brigade echelon is established in the reviewed Archon structure.
 
 See [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/) for the established organisational principles. Detailed establishments, command appointments and the organisation of supporting elements are reserved for their respective articles. The [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) documents the 27-person establishment and Lieutenant command appointment, resolving the earlier conflicting source attribution.
 

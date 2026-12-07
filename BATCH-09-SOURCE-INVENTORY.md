@@ -182,10 +182,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Assistant establishment at 12:59:45 UTC records HQ 24, Supply 40, Transportation 60, Maintenance and Recovery 40, Mana Sustainment 30. Codex 27 repeats the figures and distinguishes company implementation from D-IV planning. The component strengths and functions retain their consolidation-level provenance. D-IV planning role is now documented in MIL012 by cross-reference; its formal title remains unverified. Command appointments, individual team breakdowns and equipment allocations were not recovered. No new billets or allocations inferred.
 - Six canonical historical references contextualise the formation without dating its adoption. The five element totals sum to 194 and are included in the 1,118-person battalion establishment.
 
+## MIL015 — Regiment establishment
+
+- Targeted conversation retrieval returned no additional matching original passages. The previously inventoried user-attributed Archon Military Lore summary of 24 November 2026 at approximately 20:48 UTC establishes a typical three-infantry-battalion and two-specialised-battalion structure, with specialised battalions augmenting the infantry-heavy regiment. Earlier project summaries additionally identify a permanent formation, armour/artillery/other possible specialisations, and Regimental Headquarters without company status. These summary-level details retain their provenance.
+- Preserve the five-battalion count as typical, not universal. No mandatory mix of the two specialised battalions, separate wholly armoured/artillery regiment, total regimental strength, headquarters allocation or command grade established. The 1,118-person infantry battalion standard does not apply to specialised formations by analogy. Earlier 21:08 UTC material identifies four regiments per division; further division details reserved for MIL016.
+- Six historical references are contextual; no adoption date inferred. No new brigade or operational procedures introduced.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL014 migrated. MIL015–MIL025 pending.
+Status: source inventory established; MIL001–MIL015 migrated. MIL016–MIL025 pending.

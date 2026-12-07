@@ -22,6 +22,7 @@ related:
   - archon-battalion-headquarters-company
   - archon-combat-support-company
   - archon-logistics-company
+  - archon-regiment
 ---
 The **Archon Infantry Battalion** is a standard infantry formation of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). Its accepted establishment comprises seven companies and 1,118 military personnel, excluding independently seconded Faith Healers.
 
@@ -73,7 +74,7 @@ See [Faith Magic](/Galatonia/articles/faith-magic/) for the wider religious and 
 
 The standard Infantry Battalion does not incorporate specialised armour or artillery battalions as organic formations. These are separate battalion-level formations within the wider military hierarchy. The presence of infantry mortar support does not contradict this distinction.
 
-The regiment and higher formations are addressed separately. No brigade echelon or additional battalion headquarters is introduced.
+The [Archon Regiment](/Galatonia/articles/archon-regiment/) and higher formations are addressed separately. No brigade echelon or additional battalion headquarters is introduced.
 
 ## Historical context
 
