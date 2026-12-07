@@ -153,10 +153,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Earlier project summaries describe two Riflemen Teams, one four-person Heavy Gun Team (led by 2SG), a four-person Communications Team replacing the second HG Team, and a four-person Medical Team. Day-to-day HQ leadership rests with the XO in that summary. These details are retained at summary-level provenance; no new direct confirmation is claimed. Twelve personnel are assigned to the three four-person teams in the summary, leaving an arithmetic remainder of twenty for other included personnel. Exact Riflemen Team strengths and command billet distribution remain unverified. Do not import the ordinary platoon's 10/9 split or invent an additional headquarters staff group.
 - Five historical references contextualise military administration and development without dating the headquarters establishment. MIL008 and MIL006 cross-linked; no new tactical or equipment detail assigned.
 
+## MIL010 — Specialist Platoon source recovery
+
+- Archon Military Lore, 23 November 2026 at 21:48:20 UTC: retrieved user-attributed summary establishes a dedicated 27-person Specialist Platoon with its own Lieutenant and the ordinary platoon structure except that both HG Teams are replaced by four-person specialist teams. First Team: sapper, explosives technician, two riflemen. Second Team: anti-armour specialist, ammunition bearer, two riflemen.
+- At 21:52:50 UTC the user accepted the standard HG leadership arrangement for the specialist teams: 2SG leads First Team and supervises both; Cpl leads Second Team as deputy. The user accepted offensive and defensive engineering responsibilities. Launcher details are retained for Batch 10 source review, not this institutional entry.
+- The 21:52:51 UTC assistant consolidation lists HQ Riflemen Team 10, Riflemen Team 9, specialist teams 4 and 4. The exact 10/9 split is consistent with the retained ordinary structure but was not independently repeated in the recovered user statement; label accordingly. Leadership is included in total strength, and no specific crew-role/leader mapping is inferred. Five historical rows are contextual; no adoption date established.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL009 migrated. MIL010–MIL025 pending.
+Status: source inventory established; MIL001–MIL010 migrated. MIL011–MIL025 pending.

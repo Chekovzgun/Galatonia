@@ -19,6 +19,7 @@ related:
   - archon-military-ranks-and-uniforms
   - master-historical-chronology
   - archon-company-headquarters-element
+  - archon-specialist-platoon
 ---
 **Heavy Gun Teams (HG Teams)** are the specialised sustained-fire elements of the standard infantry formations of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). Each standard Infantry Platoon incorporates two four-person Heavy Gun Teams alongside its two Riflemen Teams.
 
@@ -57,7 +58,7 @@ The Heavy Gun Teams represent the sustained-fire component of [Archon Infantry D
 
 The recovered earlier codex describes the teams as self-sustaining as practicable, with company-level resupply. This is retained as supplementary context about their administrative relationship to the wider infantry organisation, rather than a separately verified logistical establishment.
 
-Detailed company supply arrangements and specialist platoon establishments are treated in their respective institutional references. Individual weapon specifications and equipment allocations are reserved for Batch 10.
+Detailed company supply arrangements are treated in their respective institutional references. The [Archon Specialist Platoon](/Galatonia/articles/archon-specialist-platoon/) replaces the two Heavy Gun Teams with specialist teams while retaining the ordinary platoon strength. Individual weapon specifications and equipment allocations are reserved for Batch 10.
 
 ## Historical context
 

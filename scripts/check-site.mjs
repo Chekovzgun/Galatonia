@@ -17,7 +17,7 @@ const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
-const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element'];
+const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon'];
 routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
@@ -54,7 +54,7 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 // Validate the reciprocal relationship graph for all migrated batches.
 const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military];
-assert.equal(articleIds.length, 102);
+assert.equal(articleIds.length, 103);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -263,7 +263,7 @@ for (const id of technology) {
 console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles, draft status and overview links.');
 
 // Military migration: source-matched history, editorial status and overview links.
-const militaryReferenceCounts = [18, 14, 9, 3, 8, 5, 5, 5, 5];
+const militaryReferenceCounts = [18, 14, 9, 3, 8, 5, 5, 5, 5, 5];
 let militaryReferences = 0;
 const militaryOverview = await sourceArticle('military-institutions');
 for (const [index, id] of military.entries()) {
@@ -344,3 +344,10 @@ assert.match(companyHQSource, /All three command appointments are included in th
 assert.match(companyHQSource, /Individual strengths not verified/);
 assert.match(companyHQSource, /not a newly confirmed team roster/);
 assert.equal(32 + 4 * 27, 140);
+
+// Verify the specialist platoon establishment and distinguish recovered consolidation.
+const specialistSource = await sourceArticle('archon-specialist-platoon');
+for (const row of ['| HQ Riflemen Team | 10 | Earlier consolidated establishment |', '| Riflemen Team | 9 | Earlier consolidated establishment |', '| First Specialist Team | 4 | User-established composition |', '| Second Specialist Team | 4 | User-established composition |', '| **Total** | **27** | User-established strength |', '| Sapper | 1 |', '| Explosives technician | 1 |', '| Anti-armour specialist | 1 |', '| Ammunition bearer | 1 |', '| First Specialist Team leader | Second Sergeant (2SG) |', '| Second Specialist Team leader | Corporal (Cpl) |']) assert.ok(specialistSource.includes(row), 'Missing specialist establishment row: ' + row);
+assert.equal(10 + 9 + 4 + 4, 27);
+assert.equal([...specialistSource.matchAll(/^\| Riflemen \| 2 \|$/gm)].length, 2);
+assert.match(specialistSource, /not separately restated by the user/);

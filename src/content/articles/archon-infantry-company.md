@@ -19,6 +19,7 @@ related:
   - archon-infantry-doctrine
   - master-historical-chronology
   - archon-company-headquarters-element
+  - archon-specialist-platoon
 ---
 The **Archon Infantry Company** is a permanent infantry formation of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), comprising a reinforced Headquarters Element and subordinate infantry and specialist platoons. The standard establishment contains 140 military personnel.
 
@@ -54,7 +55,7 @@ The Headquarters Element is a reinforced platoon-sized organisation within the c
 
 The Assault and Reserve Elements use the personnel establishment of the [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/). The standard company allocation comprises two Assault platoons and one Reserve platoon. These labels describe assignments within the company rather than distinct permanent platoon types.
 
-The Specialist Element is a dedicated 27-person platoon commanded by a Lieutenant. Its specialist personnel arrangement differs from the standard infantry establishment while retaining the same total personnel strength. The detailed establishment is treated in the dedicated Specialist Platoon reference.
+The Specialist Element is a dedicated 27-person platoon commanded by a Lieutenant. Its specialist personnel arrangement differs from the standard infantry establishment while retaining the same total personnel strength. The detailed establishment is treated in [Archon Specialist Platoon](/Galatonia/articles/archon-specialist-platoon/).
 
 The recovered user statements permit reassignment between the Assault and Reserve designations by the company commander. Consequently, the standard allocation shown above is not a universal fixed arrangement for every Infantry Company.
 
