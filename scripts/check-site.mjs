@@ -17,7 +17,7 @@ const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
-const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon', 'archon-infantry-battalion', 'archon-battalion-headquarters-company', 'archon-combat-support-company', 'archon-logistics-company', 'archon-regiment', 'archon-division', 'archon-corps-and-field-army-headquarters', 'archon-military-communications'];
+const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon', 'archon-infantry-battalion', 'archon-battalion-headquarters-company', 'archon-combat-support-company', 'archon-logistics-company', 'archon-regiment', 'archon-division', 'archon-corps-and-field-army-headquarters', 'archon-military-communications', 'loretician-military-institutions'];
 routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
@@ -54,7 +54,7 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 // Validate the reciprocal relationship graph for all migrated batches.
 const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military];
-assert.equal(articleIds.length, 111);
+assert.equal(articleIds.length, 112);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -263,7 +263,7 @@ for (const id of technology) {
 console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles, draft status and overview links.');
 
 // Military migration: source-matched history, editorial status and overview links.
-const militaryReferenceCounts = [18, 14, 9, 3, 8, 5, 5, 5, 5, 5, 6, 5, 5, 6, 6, 6, 6, 5];
+const militaryReferenceCounts = [18, 14, 9, 3, 8, 5, 5, 5, 5, 5, 6, 5, 5, 6, 6, 6, 6, 5, 11];
 let militaryReferences = 0;
 const militaryOverview = await sourceArticle('military-institutions');
 for (const [index, id] of military.entries()) {
@@ -410,3 +410,9 @@ assert.ok(militaryCommunicationsSource.includes('| Aux systems | Written communi
 assert.match(militaryCommunicationsSource, /Four-person Communications Team \(earlier project summary\)/);
 assert.match(militaryCommunicationsSource, /30-person Communications Element/);
 assert.match(militaryCommunicationsSource, /Network separation does not independently establish encryption/);
+
+// Preserve the documented Loretician military tradition and its editorial limits.
+const loreticianMilitarySource = await sourceArticle('loretician-military-institutions');
+assert.match(loreticianMilitarySource, /Mage Corps in lieu of infantry mortars/);
+assert.match(loreticianMilitarySource, /does not establish the absence of conventional artillery/);
+assert.match(loreticianMilitarySource, /not transferred to the Loretician Empire by analogy/);

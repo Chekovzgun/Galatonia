@@ -206,10 +206,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - MIL009 records the summary-level four-person company headquarters Communications Team; MIL012 establishes the 30-person battalion Communications Element. MIL014 records military Aux support within Mana Sustainment at consolidation-level provenance. Earlier project summaries identify an individual platoon communications specialist within the HQ Riflemen Team; no additional personnel are assigned. No newly recovered original conversation passage is claimed for MIL018.
 - Five canonical historical rows provide contextual milestones, not dates of Archon military adoption. No technical protocols, equipment allocations or additional communications establishments introduced. This concludes the Archon-specific institutional entries.
 
+## MIL019 — Loretician Military Institutions and Mage Corps
+
+- Existing Loretician Empire article documents conventional formations integrating mages, respected mages, predominantly Elven population, noble houses' historical territorial and military influence, magical-industrial development and principally towed artillery. Previously inventoried user-attributed summary of 24 November 2026 at approximately 09:00 UTC identifies Mage Corps support in lieu of infantry mortars. The latter statement does not establish the absence of conventional artillery. No newly recovered complete original transcript claimed.
+- Preserve the established institutional character without importing Archon formations, ranks, personnel establishments or service branches. The Mage Corps foundation date, formal subdivisions, command hierarchy and relationship to contemporary noble houses remain unestablished. Detailed equipment entries remain for Batch 10; detailed Loretician military organisation remains deferred for future lore development.
+- Eleven historical references contextualise the Empire's formation, wars and military modernisation. None independently dates the establishment of the Mage Corps.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL018 migrated. MIL019–MIL025 pending.
+Status: source inventory established; MIL001–MIL019 migrated. MIL020–MIL025 pending.
