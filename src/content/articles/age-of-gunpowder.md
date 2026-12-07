@@ -33,6 +33,7 @@ related:
   - industrial-development-and-technical-exchange
   - military-technology-and-equipment
   - firearms-of-the-known-world
+  - artillery-of-the-known-world
 ---
 The **Age of Gunpowder (1127–1282 A.Di.)** began in 1127 A.Di. with the Gnomish invention of gunpowder. Its subsequent diffusion contributed to the transformation of warfare and the development of distinct military-industrial traditions. The era ended in 1282 A.Di. with the conclusion of the First Loretician–Archon War. The Age of Industrialisation followed in 1283 A.Di.
 

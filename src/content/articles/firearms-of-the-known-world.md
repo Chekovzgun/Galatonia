@@ -19,6 +19,7 @@ related:
   - dwarven-communal-militias
   - mermaid-biological-technology
   - master-historical-chronology
+  - artillery-of-the-known-world
 ---
 **Firearms of the Known World** encompass a diverse collection of military equipment shaped by the industrial, magical and environmental traditions of their users. Their development followed the Gnomish invention of gunpowder in 1127 A.Di., although the different civilisations did not subsequently adopt a uniform technological tradition.
 

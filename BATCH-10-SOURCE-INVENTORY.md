@@ -95,10 +95,15 @@ The following source rows were inspected in the stored timeline. They contextual
 - Targeted recovery of Explore World Technology, 23 November 2026, returned author-attributed summaries: 10:45 UTC Loretician magical-industrial tradition and metallurgical contributions; 10:50–11:14 UTC Dwarven preferences, Gnomish platforms, mercenary-dependent Misan equipment and Algonian diversity; 11:15 UTC broad rifle calibre convergence with explicit variation. These are summary-level source leads, not complete transcripts.
 - Existing national and institutional articles corroborate the comparative account. Twelve canonical event rows matched. No universal calibre or ammunition interchangeability, invented model, introduction date or technical procedure is assigned.
 
+## EQP003 — comparative artillery traditions
+
+- Existing national, military institution and biological technology articles establish Loretician towed artillery, Misan comparatively small self-propelled platforms, Dwarven static artillery, Archon organic mortar and field gun elements, and Mermaid living artillery and hybrid coastal defences. Earlier project summaries identify Archon towed and Gnomish self-propelled equipment as provisional source leads; no newly recovered complete transcript is claimed.
+- Seventeen canonical event rows matched, including living arsenals, international gunpowder adoption, Golem integration and historical industrialisation. No invented model, introduction date, technical specification or equipment establishment assigned. The general overview does not substitute for dedicated fictional equipment entries.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP002 migrated. EQP003–EQP024 pending.
+Status: source inventory established; EQP001–EQP003 migrated. EQP004–EQP024 pending.
