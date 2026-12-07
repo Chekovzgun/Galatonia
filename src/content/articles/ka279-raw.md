@@ -20,10 +20,11 @@ related:
   - archon-heavy-gun-teams
   - inked-magic
   - master-historical-chronology
+  - ka7-rha
 ---
 The **Ka279 Rothschild Automatic Weapon**, abbreviated **Ka279 RAW**, is a light machine gun associated with the infantry equipment of the Archon Sphere. The author established its name and general classification during the Archon military discussion.
 
-The earlier codex presents the weapon under the epithet *The Rifleman's Automatic Weapon*. It is distinct from the Ka7 RHA heavy machine gun and belongs to the equipment tradition documented in [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/).
+The earlier codex presents the weapon under the epithet *The Rifleman's Automatic Weapon*. It is distinct from the [Ka7 RHA](/Galatonia/articles/ka7-rha/) heavy machine gun and belongs to the equipment tradition documented in [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/).
 
 ## Appearance and magical tradition
 

@@ -23,6 +23,7 @@ related:
   - archon-military-equipment
   - ka12-rica
   - ka279-raw
+  - ka7-rha
 ---
 **Firearms of the Known World** encompass a diverse collection of military equipment shaped by the industrial, magical and environmental traditions of their users. Their development followed the Gnomish invention of gunpowder in 1127 A.Di., although the different civilisations did not subsequently adopt a uniform technological tradition.
 
