@@ -23,6 +23,7 @@ related:
   - dwarven-manufacturing-and-metallurgy
   - dwarven-railways
   - industrial-development-and-technical-exchange
+  - dwarven-communal-militias
 ---
 The **Council of City Elders** is an inter-city deliberative institution of Dwarven civilisation. Any Dwarven city-state may convene a Council when a matter concerns the Dwarven peoples collectively.
 

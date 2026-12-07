@@ -42,6 +42,7 @@ related:
   - dwarven-railways
   - automobiles
   - military-institutions
+  - dwarven-communal-militias
 ---
 The **Dwarven City-States** are a collection of independent political communities established by the Dwarven peoples following the Amalgamation.
 
@@ -197,7 +198,7 @@ Warfare between Dwarven city-states is comparatively uncommon.
 
 Their political independence does not necessarily result in persistent military rivalry.
 
-Detailed military establishments and defensive infrastructure are addressed separately within the military section of the encyclopaedia.
+The documented military tradition is addressed in [Dwarven Communal Militias](/Galatonia/articles/dwarven-communal-militias/). Detailed military establishments and defensive infrastructure remain subject to further source verification.
 
 ## International relations
 

@@ -222,10 +222,15 @@ The following are contextual source anchors verified by ID/title/date in the sto
 
 - Existing Cradle Parliament and technology articles and canonical events 056, 151 and 154 establish specialist associations, War Bloc recommendations and decentralised mobilisation. No central standing army or universal establishment inferred. Five historical references checked. No newly recovered original transcript claimed.
 
+## MIL022 — Dwarven Communal Militias
+
+- Existing Dwarves, Dwarven City-States and Council of City Elders articles document local militias, fortified surface settlements, static artillery, explosive weapons and autonomous city-states. Previously inventoried 23 November 2026 10:51 UTC user-attributed summary supports local defensive orientation. No newly retrieved original transcript claimed.
+- Preserve the 1644 A.Di. preference for avoiding direct participation in foreign wars without inferring absolute neutrality or central military authority. Six historical references provide context; no universal militia establishment, recruitment rules, rank structure or equipment allocation introduced.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL021 migrated. MIL022–MIL025 pending.
+Status: source inventory established; MIL001–MIL022 migrated. MIL023–MIL025 pending.
