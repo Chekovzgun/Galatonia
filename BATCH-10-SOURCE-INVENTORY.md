@@ -141,10 +141,15 @@ The following source rows were inspected in the stored timeline. They contextual
 - Targeted retrieval recovered the author's fixed-barrel clarification of 24 November 2026 at 12:56:50 UTC, assistant proposal at 12:56:52 UTC and author acceptance at 12:57:21 UTC. The accepted proposal identifies the Ka350-c Tebetlin Multi-Barrel Field Gun, Tebetlin manufacture, fixed-barrel appearance and carriage weight-reduction magic. Consolidated Codex 25 at 13:40:20 UTC supplies the Field Gun Platoon association; its 26-person establishment is independently present in the Batch 09 institutional article. These are attributed summaries, not a complete transcript.
 - Six canonical event rows matched as wider industrial context. The earlier provisional designation is now resolved at the accepted-proposal provenance level. No invented specifications, quantities or introduction dates; detailed engineering and operating information remain outside descriptive scope. Artwork remains deferred.
 
+## EQP012 — Ka36 T-PAS
+
+- Targeted conversation retrieval returned the author-attributed statement of 24 November 2026 at 12:46:34 UTC explicitly specifying Ka36 Tebetlin Portable Artillery System (T-PAS) LIM; the acceptances at 12:47:05 and 12:48:29 UTC concern the equipment establishment. The assistant codex at 13:18:08 UTC supplies the 60 mm light infantry mortar classification, Tebetlin manufacturer attribution, conventional firing and fictional Inked Magic and Formulaic Magic characteristics. These are summaries, not full transcripts; codex details remain distinguished from direct author statements.
+- Five canonical event rows matched as wider industrial context. The Light Mortar Platoon association is consistent with the Batch 09 institutional entry. No quantities are inferred from personnel strength; detailed equipment allocations remain in the source discussion. No invented specifications or introduction dates. Artwork remains deferred.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP011 migrated. EQP012–EQP024 pending.
+Status: source inventory established; EQP001–EQP012 migrated. EQP013–EQP024 pending.

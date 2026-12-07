@@ -16,6 +16,7 @@ related:
   - incantation-magic
   - master-historical-chronology
   - loretician-military-institutions
+  - ka36-t-pas
 ---
 **Formulaic Magic** is one of the four documented magical disciplines of the Known World. Developed after the Amalgamation, it quantifies the world into mathematical equations that practitioners can edit to produce desired outcomes.
 
