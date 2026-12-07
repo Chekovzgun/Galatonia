@@ -227,10 +227,15 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Existing Dwarves, Dwarven City-States and Council of City Elders articles document local militias, fortified surface settlements, static artillery, explosive weapons and autonomous city-states. Previously inventoried 23 November 2026 10:51 UTC user-attributed summary supports local defensive orientation. No newly retrieved original transcript claimed.
 - Preserve the 1644 A.Di. preference for avoiding direct participation in foreign wars without inferring absolute neutrality or central military authority. Six historical references provide context; no universal militia establishment, recruitment rules, rank structure or equipment allocation introduced.
 
+## MIL023 — Algonian Military Institutions
+
+- Existing Algonian Tri-City Kingdom, Archon Sphere and Dwarven City-States articles establish specialised military orientation, allied industrial relationships and historical assistance to Human resistance. Canonical event 124 explicitly dates the development of specialised forces to 960–1040 A.Di., with reconnaissance, difficult-terrain operations and independent missions. Ten canonical references were matched against complete event records.
+- Targeted recovery returned summary-level material on procurement and domestic research but no complete original institutional transcript or MIL023 draft. The article is bounded by the existing national material and the chronology. No new formations, ranks, force totals, classified projects, treaties or equipment allocations inferred.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL022 migrated. MIL023–MIL025 pending.
+Status: source inventory established; MIL001–MIL023 migrated. MIL024–MIL025 pending.

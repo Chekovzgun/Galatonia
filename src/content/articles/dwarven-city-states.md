@@ -43,6 +43,7 @@ related:
   - automobiles
   - military-institutions
   - dwarven-communal-militias
+  - algonian-military-institutions
 ---
 The **Dwarven City-States** are a collection of independent political communities established by the Dwarven peoples following the Amalgamation.
 

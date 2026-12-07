@@ -41,6 +41,7 @@ related:
   - misan-military-institutions
   - gnomish-military-institutions
   - dwarven-communal-militias
+  - algonian-military-institutions
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -162,7 +163,7 @@ The following references form the planned military institutional collection. Ent
 | [Misan Military Institutions](/Galatonia/articles/misan-military-institutions/) | Mercenary tradition and riverine defence |
 | [Gnomish Military Institutions](/Galatonia/articles/gnomish-military-institutions/) | Specialist blocs, military coordination and Golem formations |
 | [Dwarven Communal Militias](/Galatonia/articles/dwarven-communal-militias/) | City-state defence and local militias |
-| Algonian Military Institutions | Specialised military orientation and allied relationships |
+| [Algonian Military Institutions](/Galatonia/articles/algonian-military-institutions/) | Specialised military orientation and allied relationships |
 | Mesomaic Military Institutions | Maritime and coastal defence; coastal labour legions and political distinctions |
 | Thalassian Military Institutions | Independent Matriarchies and riverine defence; no invented central standing army |
 
