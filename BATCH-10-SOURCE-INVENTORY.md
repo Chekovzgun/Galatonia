@@ -176,10 +176,15 @@ The following source rows were inspected in the stored timeline. They contextual
 - Targeted personal-context retrieval returned author-attributed summaries from Archon Military Lore on 24 November 2026 at 06:33:39 UTC (magical ignition; artillery corps as a subset of the Mage Corps), 06:34:30 UTC (conventional towed artillery and fictional earth-strut stabilisation), and 09:00:28 UTC (Mage Corps substitutes for infantry mortars and associated cultural context). The earlier assistant consolidation at 09:17:05 UTC corroborates these distinctions. These are retrieved summaries rather than a complete transcript.
 - Thirteen canonical historical rows matched as contextual milestones. Preserve the distinction between conventional artillery, magical integration and infantry mortar substitution; no inferred formations, personnel strengths, model names, specifications or introduction dates assigned. Detailed engineering and operating information remains outside the article's descriptive scope.
 
+## EQP019 — Loretician Military Detection Systems
+
+- Existing Loretician national and institutional articles establish the original mapping application, subsequent military adaptation, Formulaic Magic and Gnomish-derived Aux computing. Earlier project-context summaries describe the mana-net, radar analogy and four-mage staffing detail; these remain summary-level source leads. No newly recovered original conversation passage or independently verified formal system name is claimed.
+- Seven canonical historical rows matched as contextual milestones, not invention or introduction dates. No new detection performance, operating procedures, equipment designations or personnel establishments assigned. EQP016–EQP019 complete at draft migration level.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP018 migrated. EQP019–EQP024 pending.
+Status: source inventory established; EQP001–EQP019 migrated. EQP020–EQP024 pending.

@@ -19,6 +19,7 @@ related:
   - loretician-magical-ammunition
   - incantation-magic
   - master-historical-chronology
+  - loretician-military-detection-systems
 ---
 **Loretician artillery and military magic** describe the integration of conventional artillery equipment and magical specialists within the military institutions of the [Loretician Empire](/Galatonia/articles/loretician-empire/).
 

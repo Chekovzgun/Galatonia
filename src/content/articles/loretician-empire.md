@@ -43,6 +43,7 @@ related:
   - loretician-firearms
   - loretician-magical-ammunition
   - loretician-artillery-and-military-magic
+  - loretician-military-detection-systems
 ---
 The **Loretician Empire** is a major Elven political entity of the Known World, descended from the matriarchal communities of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/).
 
@@ -169,6 +170,8 @@ The documented institutional organisation is addressed in [Loretician Military I
 Loretician engineers developed detection systems employing Formulaic Magic in conjunction with Gnomish-derived Aux computing technology.
 
 Originally associated with mapping, these systems subsequently acquired military applications.
+
+See [Loretician Military Detection Systems](/Galatonia/articles/loretician-military-detection-systems/) for the dedicated equipment reference.
 
 Their development illustrates the integration of different technological traditions within Loretician industry.
 
