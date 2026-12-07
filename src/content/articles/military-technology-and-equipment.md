@@ -30,6 +30,7 @@ related:
   - ka36-t-pas
   - ka48-rudmig
   - ka10-carbine
+  - archon-standard-rifleman-equipment
 ---
 **Military technology and equipment** in the Known World reflect the coexistence of conventional industrial engineering, magical disciplines, extraordinary metallurgy, Golems and cultivated biological systems. These traditions developed unevenly across civilisations and remain distinct in 1762 A.Di.
 
@@ -103,7 +104,7 @@ The following entries form the planned military equipment collection. Titles rem
 | [Ka36 T-PAS](/Galatonia/articles/ka36-t-pas/) | Named fictional light mortar |
 | [Ka48 RUDMIG](/Galatonia/articles/ka48-rudmig/) | Named fictional medium mortar |
 | [Ka10 Carbine](/Galatonia/articles/ka10-carbine/) | Named fictional bolt-action carbine |
-| Archon Standard Rifleman Equipment | Personal equipment and source-backed kit |
+| [Archon Standard Rifleman Equipment](/Galatonia/articles/archon-standard-rifleman-equipment/) | Personal equipment and source-backed kit |
 | Loretician Firearms | Magical-industrial firearms tradition |
 | Loretician Magical Ammunition | Documented magical ammunition category |
 | Loretician Artillery and Military Magic | Artillery and Mage Corps equipment distinctions |

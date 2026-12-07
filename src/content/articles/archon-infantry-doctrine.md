@@ -22,6 +22,7 @@ related:
   - archon-infantry-company
   - ka279-raw
   - ka7-rha
+  - archon-standard-rifleman-equipment
 ---
 **Archon infantry doctrine** is the established infantry tradition of the [Archon Sphere](/Galatonia/articles/archon-sphere/), characterised by the complementary principles of sustained firepower and manoeuvre. Its organisational identity rests upon the platoon as the smallest formal tactical unit and the division of responsibilities between Riflemen Teams and Heavy Gun Teams.
 

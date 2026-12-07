@@ -31,6 +31,7 @@ related:
   - ka36-t-pas
   - ka48-rudmig
   - ka10-carbine
+  - archon-standard-rifleman-equipment
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its documented technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
@@ -83,7 +84,7 @@ The following designations are retained from the Batch 10 migration roster and e
 | [Ka36 T-PAS](/Galatonia/articles/ka36-t-pas/) | Named fictional light mortar |
 | [Ka48 RUDMIG](/Galatonia/articles/ka48-rudmig/) | Named fictional medium mortar |
 | [Ka10 Carbine](/Galatonia/articles/ka10-carbine/) | Named fictional bolt-action carbine |
-| Archon Standard Rifleman Equipment | Personal equipment and source-backed kit |
+| [Archon Standard Rifleman Equipment](/Galatonia/articles/archon-standard-rifleman-equipment/) | Personal equipment and source-backed kit |
 
 The DSR remains deferred pending additional author-supplied material and is not included as an established equipment entry.
 
