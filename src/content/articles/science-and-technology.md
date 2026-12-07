@@ -33,6 +33,7 @@ related:
   - industrial-development-and-technical-exchange
   - military-institutions
   - archon-armed-forces
+  - archon-infantry-doctrine
 ---
 **Science and technology in the Known World** encompass conventional mechanical and industrial engineering, magical engineering, extraordinary metallurgy and biological cultivation. By 1762 A.Di., these traditions coexist with railways, automobiles, powered aircraft, firearms, artillery and radio communications.
 

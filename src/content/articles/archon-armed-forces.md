@@ -20,6 +20,7 @@ related:
   - powered-aviation
   - archon-general-headquarters
   - archon-military-ranks-and-uniforms
+  - archon-infantry-doctrine
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -59,7 +60,7 @@ The land forces possess a formal hierarchy of platoons, companies, battalions, r
 
 The recovered military inventory distinguishes infantry formations from specialised battalions and identifies regiments and divisions as permanent organisational levels. No brigade echelon is established in the reviewed Archon structure.
 
-Detailed establishments, command appointments and the organisation of supporting elements are reserved for their respective articles. The recovered source inventory includes a discrepancy concerning platoon leadership appointments which will be resolved at the relevant article rather than assumed here.
+See [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/) for the established organisational principles. Detailed establishments, command appointments and the organisation of supporting elements are reserved for their respective articles. The recovered source inventory includes a discrepancy concerning platoon leadership appointments which will be resolved at the relevant article rather than assumed here.
 
 The existence of standard establishments does not establish the total number of formations maintained by the Sphere, its national personnel strength, or its wartime mobilisation ceiling.
 

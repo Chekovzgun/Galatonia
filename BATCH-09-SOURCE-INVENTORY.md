@@ -124,10 +124,15 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Junior Officers: 2LT, 1LT, LT, CPT — one, two, three and four horizontal bars. Field Officers: MAJ, LTC, COL — one, two and three stars. General Officers: BGEN, MGEN, LTGEN, GEN — one, two, three and four stars with oak leaves. The three-star devices form a triangle; the four-star General device forms a diamond. The common fastening button is not a rank-defining star.
 - All eleven officer grades are now directly supported by the supplied chart. Earlier mixed bar-and-star designs and the proposed three-star Major are superseded, not retained as alternative specifications. The enlisted chart and field-uniform textual specifications are unchanged. Image archival integration is reserved for Batch 12; the image itself has not been added to the repository in this correction.
 
+## MIL005 — infantry doctrine source recovery
+
+- Archon Military Lore, 23 November 2026, 15:32:57 UTC: user-attributed recovery confirms that the platoon is the smallest formally recognised tactical unit and commanders may create smaller subdivisions. At 20:49:51 UTC the user identifies volume of fire and movement as the doctrinal principle and emphasises protection of Heavy Gun Teams. At 15:26:52 UTC the user identifies two Riflemen Teams and two Heavy Gun Teams in the standard platoon. The new recovery also attributes the Lieutenant and 1SG rifle-team appointments to the 15:26:52 statement; retain this as evidence for MIL006 and compare with the conflicting earlier summary before resolving the appointment discrepancy.
+- The recovered assistant codex draft of 24 November 2026, 01:48:06 UTC, describes fire and movement, flexible sub-platoon organisation and magical supplementation of conventional technology. Treat this as supplementary editorial context, not a newly authenticated complete approved codex. MIL005 preserves the institutional principles without expanding them into operational instructions. The eight historical rows are contextual, not doctrine introduction dates.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL004 migrated. MIL005–MIL025 pending.
+Status: source inventory established; MIL001–MIL005 migrated. MIL006–MIL025 pending.

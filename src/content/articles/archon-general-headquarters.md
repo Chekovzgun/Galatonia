@@ -17,6 +17,7 @@ related:
   - master-historical-chronology
   - galatonia-in-1762
   - archon-military-ranks-and-uniforms
+  - archon-infantry-doctrine
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
