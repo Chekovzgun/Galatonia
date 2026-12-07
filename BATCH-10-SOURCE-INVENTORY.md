@@ -161,10 +161,15 @@ The following source rows were inspected in the stored timeline. They contextual
 - Targeted personal-context retrieval returned author-attributed statements from Archon Military Lore dated 23 November 2026 at 20:56:34 UTC: four hand grenades (two pairs), entrenching tool, combat knife, issued canteen, two pairs of socks, IFAK and twelve extra ammunition strips. The 20:58:17 UTC statement establishes standard steel helmets, no body armour/Kevlar and the stated mobility rationale. The earlier assistant codex of 24 November 2026 at 02:51:46 UTC supplies the title Standard Archon Rifleman — The Foundation of the Infantry, Ka12 RICA with optic, navy-blue tunic with gold trimming and tan load-bearing equipment. These are attributed summaries, not complete transcripts; direct author evidence supersedes earlier shorthand kit summaries.
 - Five canonical historical rows matched as wider industrial context. Uniform colours remain supplementary codex material pending approved artwork reconciliation. No new equipment quantities or technical specifications assigned; no detailed ammunition schedule or operating procedures introduced. Artwork remains deferred. EQP005–EQP015 complete at draft migration level.
 
+## EQP016 — Loretician Firearms
+
+- Targeted personal-context retrieval of Explore World Technology returned author-attributed summaries from 23 November 2026: 10:45:12 UTC (Incantation Magic instead of percussion caps, subsequent Inked Magic and Dwarven metallurgy); 10:47:34 UTC (ordinary-user accessibility and ambient mana versus separate power-pack distinctions); 11:15:37 and 11:16:17 UTC (general rifle calibre convergence with cartridge variation and distinct Loretician magical ammunition monopoly). These are attributed summaries rather than a complete transcript.
+- Nine canonical event rows matched as wider historical context. The article distinguishes the firearms tradition from the separate magical ammunition topic (EQP017) and Mage Corps equipment (EQP018). No Loretician model names were recovered; no invented manufacturers, allocations, detailed engineering or introduction dates assigned.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP015 migrated. EQP016–EQP024 pending.
+Status: source inventory established; EQP001–EQP016 migrated. EQP017–EQP024 pending.
