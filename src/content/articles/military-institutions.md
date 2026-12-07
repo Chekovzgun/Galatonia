@@ -21,6 +21,7 @@ related:
   - galatonia-in-1762
   - master-historical-chronology
   - archon-armed-forces
+  - archon-general-headquarters
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -122,7 +123,7 @@ The following references form the planned military institutional collection. Ent
 | Article | Scope |
 | --- | --- |
 | [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) | Service branches and institutional hierarchy |
-| Archon General Headquarters | National defence, service coordination and mobilisation |
+| [Archon General Headquarters](/Galatonia/articles/archon-general-headquarters/) | National defence, service coordination and mobilisation |
 | Archon Military Ranks and Uniforms | Rank hierarchy, insignia and uniform distinctions; visuals reserved for Batch 12 |
 | Archon Infantry Doctrine | General organisational and doctrinal principles |
 | Archon Standard Infantry Platoon | 27-person establishment and team structure |

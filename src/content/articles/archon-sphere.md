@@ -45,6 +45,7 @@ related:
   - volume-engine
   - military-institutions
   - archon-armed-forces
+  - archon-general-headquarters
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
 
@@ -185,7 +186,7 @@ The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) constitute a
 
 ### General Headquarters
 
-General Headquarters oversees national defence, institutional training, military doctrine, mobilisation, procurement and coordination between service branches.
+[General Headquarters](/Galatonia/articles/archon-general-headquarters/) oversees national defence, institutional training, military doctrine, mobilisation, procurement and coordination between service branches.
 
 Its peacetime establishment remains comparatively lean, expanding its operational responsibilities through wartime mobilisation and the reassignment of personnel to Field Army Headquarters.
 

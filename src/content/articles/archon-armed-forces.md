@@ -18,6 +18,7 @@ related:
   - science-and-technology
   - radio-communications
   - powered-aviation
+  - archon-general-headquarters
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -45,7 +46,7 @@ These are descriptive branch categories. The reviewed material does not establis
 
 ## Central military administration
 
-General Headquarters oversees the military institution across all three service branches. Its established responsibilities encompass national defence, military administration, doctrine, institutional training, mobilisation, procurement and coordination between the services.
+[General Headquarters](/Galatonia/articles/archon-general-headquarters/) oversees the military institution across all three service branches. Its established responsibilities encompass national defence, military administration, doctrine, institutional training, mobilisation, procurement and coordination between the services.
 
 The peacetime establishment is comparatively lean. During wartime, personnel from General Headquarters may be reassigned to Field Army Headquarters. The distinction between central administration and operational staff appointments is retained in the recovered source material.
 

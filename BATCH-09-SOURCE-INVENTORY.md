@@ -106,10 +106,15 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Existing Archon Sphere article and previously recovered Archon Military Lore summaries (24 November 2026) support land, maritime and aerial branches; General Headquarters; the established land formation hierarchy; no brigade echelon; staff-based Field Army Headquarters; lean peacetime administration and wartime personnel reassignment. No new original conversation passage is claimed as recovered for MIL002.
 - The historical rows contextualise political foundation, frontier rivalry, industrial warfare and modernisation; none establishes an armed forces founding date or a specific formation introduction date. Naval and aerial service establishments, constitutional military command authority and national force totals remain unspecified. DSR stays deferred; no tactical or equipment detail is added.
 
+## MIL003 — General Headquarters
+
+- Targeted conversation search returned no additional matching passages. Available prior-conversation excerpts preserve the user's statements that General Headquarters oversees land, sea and air operations, national defence, army management, doctrine, institutional training, mobilisation, procurement oversight and inter-service coordination; that peacetime staffing is limited to the minimum needed for military upkeep; and that personnel are drafted and reassigned to Field Army positions when war breaks out. Previously inventoried summaries and existing Archon articles corroborate these descriptions. No complete original transcript is claimed.
+- Field Army Headquarters remain staff-based institutions usually housed in an existing constituent corps; detailed corps structure and appointments are deferred to MIL017. The nine canonical historical rows are contextual milestones, not evidence of GHQ's foundation or specific staff arrangements. No new directorates, national personnel figures or command appointments are assigned.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL002 migrated. MIL003–MIL025 pending.
+Status: source inventory established; MIL001–MIL003 migrated. MIL004–MIL025 pending.
