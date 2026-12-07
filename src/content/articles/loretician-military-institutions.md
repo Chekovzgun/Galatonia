@@ -55,7 +55,7 @@ See [Incantation Magic](/Galatonia/articles/incantation-magic/), [Inked Magic](/
 
 The Empire employs conventional firearms and principally towed artillery, with magical systems contributing to their operation. Loretician detection technology also incorporates Formulaic Magic and Gnomish-derived Aux computing. Its earlier mapping application precedes its military use in the established national account.
 
-See [Loretician Artillery and Military Magic](/Galatonia/articles/loretician-artillery-and-military-magic/) for the documented artillery corps relationship and equipment tradition. Detailed equipment specifications and allocations belong to the dedicated military technology collection.
+See [Loretician Artillery and Military Magic](/Galatonia/articles/loretician-artillery-and-military-magic/) for the equipment tradition and the provisional artillery corps relationship. Detailed equipment specifications and allocations belong to the dedicated military technology collection.
 
 ## Historical development
 

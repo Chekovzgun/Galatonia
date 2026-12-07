@@ -4,7 +4,7 @@ summary: "The Ka12 Rudinsger Individual Combat Arms Rifle, a standard infantry r
 section: military
 status: placeholder
 infobox:
-  "Full designation": "Ka12 Rudinsger Individual Combat Arms Rifle"
+  "Full designation": "Ka12 Rudinsger Individual Combat Arms Rifle (earlier summary; expansion unverified)"
   "Abbreviation": "Ka12 RICA"
   "Origin": "Archon Sphere"
   "Manufacturer": "Rudinsger (state-owned)"
@@ -24,7 +24,7 @@ related:
   - ka10-carbine
   - archon-standard-rifleman-equipment
 ---
-The **Ka12 Rudinsger Individual Combat Arms Rifle**, abbreviated **Ka12 RICA**, is the standard infantry rifle associated with the Archon Sphere. The author established its designation, general classification and manufacturer in the Archon military discussion.
+The **Ka12 Rudinsger Individual Combat Arms Rifle**, abbreviated **Ka12 RICA**, is the standard infantry rifle associated with the Archon Sphere. The short designation and general classification are retained from the project record. The expanded name and manufacturer attribution are preserved from earlier migration summaries, pending independent verification of the original author passage.
 
 The rifle represents the combination of conventional mechanical equipment and selected magical enhancements characteristic of [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/).
 
@@ -42,7 +42,7 @@ These characteristics distinguish the rifle's fictional material and magical tra
 
 ## Manufacture and institutional role
 
-Rudinsger is a state-owned manufacturer. Its association with the Ka12 is established by the recovered author statements and earlier consolidated codex. The available sources do not establish the company's founding date, manufacturing locations or production quantities.
+Earlier migration summaries state that Rudinsger is a state-owned manufacturer associated with the Ka12. This attribution remains provisional pending verification of the underlying author material. The available sources do not establish the company's founding date, manufacturing locations or production quantities.
 
 The earlier codex identifies the Ka12 as the principal rifle associated with the Riflemen Teams of the [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/). This description does not independently establish a universal allocation across every formation or service branch.
 
@@ -64,7 +64,7 @@ See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-worl
 
 ## References and editorial scope
 
-The recovered author statements of 23 November 2026 at 20:59:40 UTC and 21:04:37 UTC establish the full designation, bolt-action classification, seven-round magazine, calibre, optical sight, selective Inked Magic and state-owned Rudinsger manufacture. The earlier assistant codex of 24 November 2026 at 02:11:57 UTC supplies supplementary consolidated descriptions, including wooden furniture, a fixed magazine and the rifle's institutional role. These are recovered attributed passages and a prior consolidation, not an independently authenticated complete transcript.
+The initial migration recorded attributed source leads from 23 November 2026 at 20:59:40 UTC and 21:04:37 UTC for the full designation and equipment characteristics. The consolidation audit did not independently recover the original wording establishing the expanded Ka12 designation or manufacturer attribution; these are retained as earlier-summary material, not freshly verified author statements. The earlier assistant codex of 24 November 2026 at 02:11:57 UTC supplies supplementary consolidated descriptions, including wooden furniture, a fixed magazine and the rifle's institutional role. These are recovered attributed passages and a prior consolidation, not an independently authenticated complete transcript.
 
 Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Historical references contextualise technological development rather than dating the Ka12 itself.
 

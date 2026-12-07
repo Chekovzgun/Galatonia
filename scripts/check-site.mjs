@@ -508,6 +508,7 @@ assert.match(archonEquipmentSource, /not independently confirm acronym expansion
 const ka12Source = await sourceArticle('ka12-rica');
 assert.match(ka12Source, /Ka12 Rudinsger Individual Combat Arms Rifle/);
 assert.match(ka12Source, /Rudinsger is a state-owned manufacturer/);
+assert.match(ka12Source, /expansion unverified/);
 assert.match(ka12Source, /does not identify the rifle's design, adoption or introduction date/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka12-rica/'));
 
@@ -580,6 +581,7 @@ assert.ok(loreticianFirearmsSource.includes('/Galatonia/articles/loretician-magi
 
 const loreticianArtillerySource = await sourceArticle('loretician-artillery-and-military-magic');
 assert.match(loreticianArtillerySource, /artillery corps as a subset of the Mage Corps/);
+assert.match(loreticianArtillerySource, /did not recover an original author passage confirming this precise command relationship/);
 assert.match(loreticianArtillerySource, /in place of conventional infantry mortars/);
 assert.match(loreticianArtillerySource, /conventional towed equipment/);
 assert.ok(loreticianMilitarySource.includes('/Galatonia/articles/loretician-artillery-and-military-magic/'));
@@ -627,3 +629,7 @@ assert.equal(equipment.length, 24);
 for (const id of equipment.slice(1)) {
   assert.ok(equipmentOverview.includes('/Galatonia/articles/' + id + '/'), 'Complete equipment index: ' + id);
 }
+
+assert.equal(equipmentReferences, 233);
+assert.equal(routes.length, 155);
+assert.equal(new Set(articleIds).size, articleIds.length);

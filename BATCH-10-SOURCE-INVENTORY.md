@@ -70,7 +70,7 @@ The following source rows were inspected in the stored timeline. They contextual
 | EQP008 | Ka7 RHA | ka7-rha | Named fictional heavy machine gun |
 | EQP009 | Ra9 REAP | ra9-reap | Named fictional anti-armour weapon |
 | EQP010 | Ka17-b AMR | ka17-b-amr | Named fictional anti-materiel rifle |
-| EQP011 | Ka350-c TMFG | ka350-c-tmfg | Named fictional field gun; suffix pending verification |
+| EQP011 | Ka350-c TMFG | ka350-c-tmfg | Named fictional field gun; designation corroborated at audit |
 | EQP012 | Ka36 T-PAS | ka36-t-pas | Named fictional light mortar |
 | EQP013 | Ka48 RUDMIG | ka48-rudmig | Named fictional medium mortar |
 | EQP014 | Ka10 Carbine | ka10-carbine | Named fictional bolt-action carbine |
@@ -208,10 +208,14 @@ The following source rows were inspected in the stored timeline. They contextual
 - Preserve the distinction between marine and freshwater habitats, centralised Mesomaic institutions and autonomous Thalassian Matriarchies, and civilian transport and documented military applications. No invented organisms, technical mechanisms, equipment models, allocations, fleet inventories or introduction dates.
 - Fifteen canonical historical rows matched as historical context. EQP001–EQP024 complete at draft migration level; full consolidation audit, CI and author approval remain outstanding.
 
+## Consolidation audit — 8 December 2026
+
+See BATCH-10-AUDIT.md for the structural checks and source reconciliation. Earlier migration notes are retained as an editorial record; their reported retrieval timestamps are source leads unless independently corroborated. The audit recovered author-attributed naming material for Ka279 RAW, Ka7 RHA, Ra9 REAP, Ka350-c TMFG, Ka36 T-PAS LIM and Ka48 RUDMIG MIM, and author-attributed material for Ka17-b and the standard rifleman kit. The full Ka12 expansion and precise Loretician artillery corps relationship remain provisional. The rifleman kit is corroborated by the 23 November 2026 21:29:39 UTC author-attributed account; no new quantities were invented. All articles retain placeholder status.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP024 migrated. Consolidation audit, CI and author approval pending.
+Status: EQP001–EQP024 migrated; static consolidation audit completed with provisional source qualifications. CI and explicit author approval pending.

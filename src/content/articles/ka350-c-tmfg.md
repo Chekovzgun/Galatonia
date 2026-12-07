@@ -59,6 +59,8 @@ See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-wo
 
 ## References and editorial scope
 
+The consolidation audit retrieved the author-attributed designation Ka350-c Tebetlin Multi-Barrel Field Gun (TMFG) from 24 November 2026 at 12:46:34 UTC. The full name is therefore supported independently of the earlier recorded assistant proposal; the supplementary equipment descriptions remain at their original summary-level provenance.
+
 Recovered attributed conversation material from Archon Military Lore records the author's fixed-barrel clarification on 24 November 2026 at 12:56:50 UTC. The assistant's proposal at 12:56:52 UTC supplied the Tebetlin designation, appearance and carriage magic, followed by the author's acceptance at 12:57:21 UTC. The consolidated Codex 25 at 13:40:20 UTC supplies supplementary institutional context. These are recovered summaries of the earlier discussion, not a complete transcript. The wider Archon artillery weight-reduction tradition is corroborated by author-attributed material from 24 November 2026 at 06:41:47 and 06:43:23 UTC.
 
 Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The historical references contextualise industrial development rather than establish model-specific dates.

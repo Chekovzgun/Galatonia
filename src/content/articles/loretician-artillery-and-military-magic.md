@@ -35,7 +35,7 @@ These are descriptive characteristics of the fictional setting. The available ma
 
 ## Artillery and the Mage Corps
 
-The author expressly identifies the artillery corps as a subset of the Mage Corps. This is an institutional relationship, not merely the occasional attachment of individual mages to a separate artillery organisation.
+Earlier migration summaries identify the artillery corps as a subset of the Mage Corps. The consolidation audit did not recover an original author passage confirming this precise command relationship. It remains provisional, distinct from the documented integration of magical specialists and the use of the Mage Corps in lieu of infantry mortars.
 
 The Mage Corps also performs infantry-support functions in place of conventional infantry mortars. This distinction does not establish the absence of conventional artillery in the Empire.
 
@@ -77,7 +77,7 @@ See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-wo
 
 ## References and editorial scope
 
-Targeted conversation retrieval from Archon Military Lore returned author-attributed summaries dated 24 November 2026 at 06:33:39 UTC, establishing magical ignition and the artillery corps as a subset of the Mage Corps; at 06:34:30 UTC, establishing conventional towed artillery and fictional earth-strut stabilisation; and at 09:00:28 UTC, establishing the Mage Corps substitution for infantry mortars and its cultural context. The earlier assistant consolidation at 09:17:05 UTC corroborates these distinctions. These are retrieved summaries, not a complete original transcript.
+The initial migration recorded author-attributed source leads dated 24 November 2026 at 06:33:39 UTC, establishing magical ignition and the artillery corps as a subset of the Mage Corps; at 06:34:30 UTC, establishing conventional towed artillery and fictional earth-strut stabilisation; and at 09:00:28 UTC, establishing the Mage Corps substitution for infantry mortars and its cultural context. The earlier assistant consolidation at 09:17:05 UTC is a supplementary source lead, not independent confirmation. These are previously recorded summaries, not a complete original transcript. The precise artillery corps relationship remains provisional following the consolidation audit.
 
 The existing national, institutional and comparative artillery articles provide supplementary context. Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/).
 
