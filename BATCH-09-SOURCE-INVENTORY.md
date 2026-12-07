@@ -212,10 +212,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Preserve the established institutional character without importing Archon formations, ranks, personnel establishments or service branches. The Mage Corps foundation date, formal subdivisions, command hierarchy and relationship to contemporary noble houses remain unestablished. Detailed equipment entries remain for Batch 10; detailed Loretician military organisation remains deferred for future lore development.
 - Eleven historical references contextualise the Empire's formation, wars and military modernisation. None independently dates the establishment of the Mage Corps.
 
+## MIL020 — Misan Military Institutions
+
+- Existing Misan Republic article documents substantial reliance upon mercenaries, riverine geography, compact firearms, boat carbines, tracked vehicles and small self-propelled artillery. Master chronology events 107 and 108 expressly identify Paradisian mercenary organisations as military and political institutions at the Republic's foundation and their substantial political influence during consolidation. Historical influence is not extrapolated into a contemporary command structure; Paradisians are an ethnocultural group, not a sovereign nation.
+- Thalassian Concord and canonical river-conflict records establish local relationships varying between individual Matriarchies, including cooperation, conflict and commerce. Geographical overlap is not political subordination. No universal hostility, collective defence treaty or named mercenary company inferred.
+- Eleven canonical historical references checked against the master record. No new original transcript retrieved or claimed. Government/contracted-force balance, exact military hierarchy, personnel totals and equipment allocations remain unestablished.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL019 migrated. MIL020–MIL025 pending.
+Status: source inventory established; MIL001–MIL020 migrated. MIL021–MIL025 pending.

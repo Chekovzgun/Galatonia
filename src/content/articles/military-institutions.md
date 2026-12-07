@@ -38,6 +38,7 @@ related:
   - archon-corps-and-field-army-headquarters
   - archon-military-communications
   - loretician-military-institutions
+  - misan-military-institutions
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -156,7 +157,7 @@ The following references form the planned military institutional collection. Ent
 | [Archon Corps and Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/) | Limited known corps structure; staff-based field army HQ |
 | [Archon Military Communications](/Galatonia/articles/archon-military-communications/) | Institutional communications roles and complementary technologies |
 | [Loretician Military Institutions and Mage Corps](/Galatonia/articles/loretician-military-institutions/) | Documented mage integration; detailed establishments deferred |
-| Misan Military Institutions | Mercenary tradition and riverine defence; no invented organisations |
+| [Misan Military Institutions](/Galatonia/articles/misan-military-institutions/) | Mercenary tradition and riverine defence |
 | Gnomish Military Institutions | Specialist blocs, military coordination and Golem formations |
 | Dwarven Communal Militias | City-state defence and local militias |
 | Algonian Military Institutions | Specialised military orientation and allied relationships |

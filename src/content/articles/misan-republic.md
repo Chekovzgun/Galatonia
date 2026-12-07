@@ -41,6 +41,7 @@ related:
   - master-historical-chronology
   - mermaid-biological-technology
   - military-institutions
+  - misan-military-institutions
 ---
 The **Misan Republic** is a riverine political entity of the Known World, established in 761 A.Di. following the successful resistance against the Second Demonic Incursion (751–760 A.Di.) along the Misantha River.
 
@@ -168,7 +169,7 @@ The Misan Republic possesses a military tradition heavily reliant upon mercenary
 
 Mercenaries undertake substantial military responsibilities, reflecting an approach to national defence that differs from the extensive standing military institutions of the Archon Sphere.
 
-The precise division of responsibilities between government-controlled forces and contracted military formations remains reserved for dedicated military articles.
+The documented mercenary tradition and riverine defence institutions are addressed in [Misan Military Institutions](/Galatonia/articles/misan-military-institutions/). The precise division of responsibilities between government-controlled forces and contracted military formations remains unestablished.
 
 ### Riverine defence
 

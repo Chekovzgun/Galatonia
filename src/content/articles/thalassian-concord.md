@@ -33,6 +33,7 @@ related:
   - tidal-pantheon
   - mermaid-biological-technology
   - military-institutions
+  - misan-military-institutions
 ---
 The **Thalassian Concord** is a loose confederation of River Mermaid communities inhabiting the inland waterways of the Known World.
 
