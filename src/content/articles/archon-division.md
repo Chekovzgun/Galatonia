@@ -16,6 +16,7 @@ related:
   - archon-armed-forces
   - archon-sphere
   - master-historical-chronology
+  - archon-corps-and-field-army-headquarters
 ---
 The **Archon Division** is a land-force formation of the [Archon Sphere](/Galatonia/articles/archon-sphere/) comprising four regiments. It occupies the organisational level between the regiment and corps within the hierarchy of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
 
@@ -41,7 +42,7 @@ The earlier military discussion allows a division to be employed in lieu of a co
 
 The detailed divisional command appointments, headquarters establishment and subordinate staff arrangements have not been established in the available source material. The command structures of regiments, battalions or other formations are not transferred to the division by analogy.
 
-The corps remains the superior formal formation in the established hierarchy. Corps organisation and Field Army Headquarters are treated separately in the military institutional collection. No brigade echelon is introduced.
+The corps remains the superior formal formation in the established hierarchy. Corps organisation and Field Army Headquarters are treated in [Archon Corps and Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/). No brigade echelon is introduced.
 
 ## Historical context
 

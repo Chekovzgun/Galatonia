@@ -51,6 +51,7 @@ related:
   - archon-standard-infantry-platoon
   - archon-regiment
   - archon-division
+  - archon-corps-and-field-army-headquarters
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
 

@@ -194,10 +194,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Preserve four regiments without extrapolating the typical five-battalion regimental organisation into a universal divisional establishment. Divisional headquarters strength, total personnel, command ranks and detailed staff arrangements remain unverified. A mission assigned in lieu of a higher formation does not alter the division's formal echelon. No brigade or additional formation introduced.
 - Six historical references contextualise institutional development without establishing an adoption date. Corps and Field Army Headquarters reserved for MIL017.
 
+## MIL017 — Corps and Field Army Headquarters
+
+- Previously inventoried Archon Military Lore summaries of 24 November 2026 at approximately 21:17–21:22 UTC and available direct user excerpts identify Field Army Headquarters as large staff-based institutions usually housed within an existing constituent corps structure. The user explicitly described lean peacetime staffing of General Headquarters and wartime drafting and reassignment to Field Army positions. MIL003 preserves the national headquarters remit. No newly retrieved complete original transcript is claimed.
+- Earlier project summaries identify corps as comprising multiple divisions; exact divisional counts and corps staff arrangements remain unestablished. Preserve Field Army Headquarters as staff institutions rather than fixed permanent formations. No fixed corps count, universal field army establishment, personnel strength, command grade or staff directorate is assigned. Do not infer complete transfer or dissolution of General Headquarters during wartime.
+- Six canonical historical references contextualise higher military institutions without establishing their foundation dates. Division and General Headquarters articles cross-linked.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL016 migrated. MIL017–MIL025 pending.
+Status: source inventory established; MIL001–MIL017 migrated. MIL018–MIL025 pending.
