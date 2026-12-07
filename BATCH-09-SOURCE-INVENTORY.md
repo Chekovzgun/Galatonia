@@ -200,10 +200,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Earlier project summaries identify corps as comprising multiple divisions; exact divisional counts and corps staff arrangements remain unestablished. Preserve Field Army Headquarters as staff institutions rather than fixed permanent formations. No fixed corps count, universal field army establishment, personnel strength, command grade or staff directorate is assigned. Do not infer complete transfer or dissolution of General Headquarters during wartime.
 - Six canonical historical references contextualise higher military institutions without establishing their foundation dates. Division and General Headquarters articles cross-linked.
 
+## MIL018 — Archon Military Communications
+
+- Existing Batch 08 Radio Communications and Aux Communications Networks articles distinguish conventional voice radio from written and administrative Aux systems. The Explore World Technology user-attributed summaries support conventional radio's economic basis; military Aux isolation, ordinary default lack of encryption and ink-vibration limitations remain summary-level descriptions. Preserve that provenance and do not equate isolation with encryption.
+- MIL009 records the summary-level four-person company headquarters Communications Team; MIL012 establishes the 30-person battalion Communications Element. MIL014 records military Aux support within Mana Sustainment at consolidation-level provenance. Earlier project summaries identify an individual platoon communications specialist within the HQ Riflemen Team; no additional personnel are assigned. No newly recovered original conversation passage is claimed for MIL018.
+- Five canonical historical rows provide contextual milestones, not dates of Archon military adoption. No technical protocols, equipment allocations or additional communications establishments introduced. This concludes the Archon-specific institutional entries.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL017 migrated. MIL018–MIL025 pending.
+Status: source inventory established; MIL001–MIL018 migrated. MIL019–MIL025 pending.

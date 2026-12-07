@@ -24,6 +24,7 @@ related:
   - master-historical-chronology
   - radio-communications
   - archon-logistics-company
+  - archon-military-communications
 ---
 **Aux communications networks** are the infrastructure associated with the Gnomish development of magical written communication and information processing. They extend the linked-paper principles of the [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) into the communications environment of the [Aux Computer](/Galatonia/articles/aux-computer/).
 

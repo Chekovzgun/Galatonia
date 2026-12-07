@@ -19,6 +19,7 @@ related:
   - archon-military-ranks-and-uniforms
   - master-historical-chronology
   - archon-battalion-headquarters-company
+  - archon-military-communications
 ---
 The **Archon Company Headquarters Element** is the reinforced headquarters platoon within the [Archon Infantry Company](/Galatonia/articles/archon-infantry-company/). Its standard establishment comprises 32 military personnel and includes the company's principal command appointments.
 

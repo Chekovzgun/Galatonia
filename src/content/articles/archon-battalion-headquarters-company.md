@@ -20,6 +20,7 @@ related:
   - faith-magic
   - master-historical-chronology
   - archon-logistics-company
+  - archon-military-communications
 ---
 The **Archon Battalion Headquarters Company** is the headquarters formation of the standard [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/). Its accepted establishment comprises 133 military personnel, distributed between four elements. It incorporates the battalion's principal command appointments and administrative, security, communications and medical personnel.
 
@@ -76,7 +77,7 @@ Its strength matches that of a standard Infantry Platoon numerically. This does 
 
 The Communications Element comprises 30 military personnel. It constitutes a dedicated battalion-level communications establishment distinct from the communications personnel of subordinate infantry companies.
 
-The internal teams, specialist appointments and equipment quantities are not established by the available recovered material. Detailed communications institutions are addressed separately in the military collection.
+The internal teams, specialist appointments and equipment quantities are not established by the available recovered material. The wider institutional context is addressed in [Archon Military Communications](/Galatonia/articles/archon-military-communications/).
 
 ## Medical Element
 

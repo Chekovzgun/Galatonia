@@ -30,6 +30,7 @@ related:
   - archon-regiment
   - archon-division
   - archon-corps-and-field-army-headquarters
+  - archon-military-communications
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -77,7 +78,7 @@ The existence of standard establishments does not establish the total number of 
 
 Archon military institutions operate within the industrial and magical context of 1762 A.Di. Conventional machinery, transportation infrastructure and magical engineering coexist within the broader technological landscape.
 
-[Radio Communications](/Galatonia/articles/radio-communications/) and written Aux systems constitute distinct communication technologies. Archon administrative use of Aux systems and conventional voice radio is documented in the existing national article. Detailed communications appointments and institutional arrangements belong to the dedicated military communications reference.
+[Radio Communications](/Galatonia/articles/radio-communications/) and written Aux systems constitute distinct communication technologies. Archon administrative use of Aux systems and conventional voice radio is documented in the existing national article. Documented communications appointments and institutional arrangements are addressed in [Archon Military Communications](/Galatonia/articles/archon-military-communications/).
 
 The Archon Sphere also possesses an established aviation tradition, discussed in [Powered Aviation](/Galatonia/articles/powered-aviation/). The existence of aviation technology does not establish a particular aerial service establishment.
 

@@ -16,6 +16,7 @@ related:
   - archon-armed-forces
   - aux-communications-networks
   - master-historical-chronology
+  - archon-military-communications
 ---
 The **Archon Logistics Company** is one of the seven companies of the standard [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/). Its accepted establishment contains 194 military personnel divided between five independent elements. The company is responsible for the administrative implementation of battalion logistics and is distinct from the battalion's Headquarters Company.
 

@@ -21,6 +21,7 @@ related:
   - powered-aviation
   - industrial-development-and-technical-exchange
   - archon-armed-forces
+  - archon-military-communications
 ---
 **Radio communications** in the Known World employ ordinary radio waves rather than relying upon magical written transmission. Conventional radio constitutes an important component of modern communications technology, particularly within military establishments.
 
@@ -52,7 +53,7 @@ The recovered user-attributed technology discussion identifies the military as t
 
 The existing [Archon Sphere](/Galatonia/articles/archon-sphere/) article distinguishes conventional radio from Gnomish-derived Aux systems. Radio forms an important part of Archon communications technology, while Aux systems are employed for written communications and administrative purposes rather than as substitutes for conventional voice radio.
 
-This distinction does not establish particular radio allocations, command-net structures or equipment specifications. The organisation and employment of communications personnel belong to the dedicated military institutional references.
+This distinction does not establish particular radio allocations, command-net structures or equipment specifications. The documented organisation of communications personnel is addressed in [Archon Military Communications](/Galatonia/articles/archon-military-communications/).
 
 ### Wider military development
 
