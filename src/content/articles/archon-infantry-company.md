@@ -21,6 +21,7 @@ related:
   - archon-company-headquarters-element
   - archon-specialist-platoon
   - archon-infantry-battalion
+  - ra9-reap
 ---
 The **Archon Infantry Company** is a permanent infantry formation of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), comprising a reinforced Headquarters Element and subordinate infantry and specialist platoons. The standard establishment contains 140 military personnel.
 

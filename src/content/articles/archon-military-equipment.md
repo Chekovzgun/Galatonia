@@ -25,6 +25,7 @@ related:
   - ka12-rica
   - ka279-raw
   - ka7-rha
+  - ra9-reap
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its documented technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
@@ -71,7 +72,7 @@ The following designations are retained from the Batch 10 migration roster and e
 | [Ka12 RICA](/Galatonia/articles/ka12-rica/) | Named fictional rifle |
 | [Ka279 RAW](/Galatonia/articles/ka279-raw/) | Named fictional light machine gun |
 | [Ka7 RHA](/Galatonia/articles/ka7-rha/) | Named fictional heavy machine gun |
-| Ra9 REAP | Named fictional anti-armour weapon |
+| [Ra9 REAP](/Galatonia/articles/ra9-reap/) | Named fictional anti-armour weapon |
 | Ka17-b AMR | Named fictional anti-materiel rifle |
 | Ka350-c TMFG | Named fictional field gun; suffix pending verification |
 | Ka36 T-PAS | Named fictional light mortar |

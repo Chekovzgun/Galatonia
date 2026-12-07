@@ -126,10 +126,15 @@ The following source rows were inspected in the stored timeline. They contextual
 - Targeted recovery returned author-attributed statements from Archon Military Lore on 23 November 2026 at 21:24:09 UTC (Ka7 Rothschild Heavy Automatic, general classification and appearance) and 21:28:38 UTC (accepted fictional cartridge designation). The consolidated codex of 24 November 2026 at 02:49:22 UTC supplies the epithet, fictional magical characteristics and four-person Heavy Gun Team association. These are attributed summaries, not a complete transcript.
 - Five canonical event rows matched as historical industrial context rather than model-specific dates. The article preserves the Ka7's descriptive identity, fictional cartridge designation and distinction from the Ka279 RAW. Detailed mechanical, ammunition-allocation and operating information is outside this entry's scope; manufacturer and introduction date remain independently unverified. Artwork remains reserved for Batch 12.
 
+## EQP009 — Ra9 REAP
+
+- Targeted recovery returned author-attributed statements from Archon Military Lore on 23 November 2026 at 21:50:45 UTC (Ra9 Reusable Explosive Armour Penetration System, reusable character) and 21:51:11 UTC (conventional weapon, no Inked Magic). The 24 November 2026 consolidated codex at 02:50:35 UTC supplies classification and institutional context. Further author-attributed material at 09:01:25 UTC and 09:02:07 UTC reconfirms the anti-armour weapon and accepts the fictional Archon technological distinction. These are attributed summaries, not a complete transcript.
+- Six canonical historical rows matched as industrial context rather than model-specific dates. The article preserves the fictional designation, conventional character and Specialist Platoon association. No new manufacturer, technical specification, procurement quantity or introduction date assigned. Detailed engineering, operating and ammunition-allocation information falls outside this article's descriptive scope; original artwork remains reserved for Batch 12.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP008 migrated. EQP009–EQP024 pending.
+Status: source inventory established; EQP001–EQP009 migrated. EQP010–EQP024 pending.

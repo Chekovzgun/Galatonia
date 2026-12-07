@@ -20,6 +20,7 @@ related:
   - master-historical-chronology
   - archon-combat-support-company
   - archon-military-equipment
+  - ra9-reap
 ---
 The **Archon Specialist Platoon** is the dedicated specialist component of the standard [Archon Infantry Company](/Galatonia/articles/archon-infantry-company/). It retains the 27-person strength of the ordinary infantry platoon but replaces its two Heavy Gun Teams with two four-person specialist teams.
 
