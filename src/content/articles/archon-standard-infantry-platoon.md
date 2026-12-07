@@ -24,6 +24,7 @@ related:
   - archon-specialist-platoon
   - archon-military-communications
   - archon-military-equipment
+  - ka12-rica
 ---
 The **Archon Standard Infantry Platoon** is the standard infantry formation of the land forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its established strength is 27 military personnel, including its commander and subordinate team appointments.
 
