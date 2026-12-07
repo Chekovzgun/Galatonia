@@ -18,7 +18,7 @@ const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-fai
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
 const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon', 'archon-infantry-battalion', 'archon-battalion-headquarters-company', 'archon-combat-support-company', 'archon-logistics-company', 'archon-regiment', 'archon-division', 'archon-corps-and-field-army-headquarters', 'archon-military-communications', 'loretician-military-institutions', 'misan-military-institutions', 'gnomish-military-institutions', 'dwarven-communal-militias', 'algonian-military-institutions', 'mesomaic-military-institutions', 'thalassian-military-institutions'];
-const equipment = ['military-technology-and-equipment', 'firearms-of-the-known-world', 'artillery-of-the-known-world', 'military-transport-and-mechanisation', 'archon-military-equipment', 'ka12-rica', 'ka279-raw', 'ka7-rha', 'ra9-reap', 'ka17-b-amr', 'ka350-c-tmfg', 'ka36-t-pas', 'ka48-rudmig', 'ka10-carbine', 'archon-standard-rifleman-equipment', 'loretician-firearms', 'loretician-magical-ammunition', 'loretician-artillery-and-military-magic', 'loretician-military-detection-systems', 'misan-military-equipment', 'gnomish-military-golems'];
+const equipment = ['military-technology-and-equipment', 'firearms-of-the-known-world', 'artillery-of-the-known-world', 'military-transport-and-mechanisation', 'archon-military-equipment', 'ka12-rica', 'ka279-raw', 'ka7-rha', 'ra9-reap', 'ka17-b-amr', 'ka350-c-tmfg', 'ka36-t-pas', 'ka48-rudmig', 'ka10-carbine', 'archon-standard-rifleman-equipment', 'loretician-firearms', 'loretician-magical-ammunition', 'loretician-artillery-and-military-magic', 'loretician-military-detection-systems', 'misan-military-equipment', 'gnomish-military-golems', 'dwarven-defensive-equipment'];
 routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
@@ -55,7 +55,7 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 // Validate the reciprocal relationship graph for all migrated batches.
 const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment];
-assert.equal(articleIds.length, 139);
+assert.equal(articleIds.length, 140);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -460,7 +460,7 @@ assert.match(thalassianMilitarySource, /not a verified founding date/);
 assert.match(algonianMilitarySource, /centralised procurement/);
 
 // Equipment migration: canonical references, editorial status and overview links.
-const equipmentReferenceCounts = [22, 12, 17, 17, 12, 5, 5, 5, 6, 5, 6, 5, 5, 5, 5, 9, 6, 13, 7, 12, 13];
+const equipmentReferenceCounts = [22, 12, 17, 17, 12, 5, 5, 5, 6, 5, 6, 5, 5, 5, 5, 9, 6, 13, 7, 12, 13, 13];
 let equipmentReferences = 0;
 const equipmentOverview = await sourceArticle('military-technology-and-equipment');
 for (const [index, id] of equipment.entries()) {
@@ -605,3 +605,9 @@ assert.match(gnomishMilitaryGolemsSource, /tracked artillery description remains
 assert.match(gnomishMilitaryGolemsSource, /does not establish central ownership of military Golems/);
 assert.ok(gnomishMilitarySource.includes('/Galatonia/articles/gnomish-military-golems/'));
 assert.ok((await sourceArticle('golems')).includes('/Galatonia/articles/gnomish-military-golems/'));
+
+const dwarvenEquipmentSource = await sourceArticle('dwarven-defensive-equipment');
+assert.match(dwarvenEquipmentSource, /does not establish a separate arts-free Dwarven manufacturing tradition/);
+assert.match(dwarvenEquipmentSource, /Equipment manufactured for foreign customers is not necessarily representative/);
+assert.ok(dwarvenMilitiaSource.includes('/Galatonia/articles/dwarven-defensive-equipment/'));
+assert.ok((await sourceArticle('dwarven-city-states')).includes('/Galatonia/articles/dwarven-defensive-equipment/'));

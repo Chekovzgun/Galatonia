@@ -191,10 +191,16 @@ The following source rows were inspected in the stored timeline. They contextual
 - Existing Golems, Gnomish Magi-Technology and Batch 08 source inventory record previously recovered author-attributed material from Explore World Technology on 23 November 2026 (11:07–11:10 UTC), establishing remote operator stations, mana receivers, haptic gloves, limited balance and movement assistance, internal mana containers and the normal operator arrangement. Earlier project summaries identify military heavy weapons and tracked self-propelled artillery Golems with onboard ammunition storage; these specific platform details remain provisional. No newly recovered original conversation passage is claimed.
 - Thirteen canonical historical rows matched as engineering and institutional context, not model-specific dates. Distinguish the War Bloc's coordinating role from centralised national ownership or procurement. No invented models, specifications, weapon configurations, equipment allocations or operating procedures.
 
+## EQP022 — Dwarven Defensive Equipment
+
+- Existing Dwarves, Dwarven City-States, Dwarven Communal Militias and comparative equipment articles establish fortified settlements, static artillery, explosive weapons and a preference for shotguns and defensive equipment. Earlier attributed summaries are retained through the Batch 09 and Batch 10 inventories; no newly recovered original conversation passage is claimed.
+- Preserve the Batch 08 manufacturing reconciliation: the three ancestral arts are integral to Dwarven manufacture, with mechanised supporting operations and qualified smith participation at specialised stages. No model-specific magical effects or universal equipment allocation are inferred. Distinguish foreign manufacture from militia inventories and commercial neutrality from absolute neutrality.
+- Thirteen canonical historical rows matched as industrial and institutional context rather than equipment introduction dates. No invented models, specifications, manufacturers, quantities or operating procedures.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP021 migrated. EQP022–EQP024 pending.
+Status: source inventory established; EQP001–EQP022 migrated. EQP023–EQP024 pending.
