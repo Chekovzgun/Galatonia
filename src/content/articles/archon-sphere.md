@@ -46,6 +46,7 @@ related:
   - military-institutions
   - archon-armed-forces
   - archon-general-headquarters
+  - archon-military-ranks-and-uniforms
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
 
@@ -198,7 +199,7 @@ The platoon constitutes the smallest formal tactical unit, with smaller teams or
 
 Archon infantry doctrine emphasises sustained firepower in support of manoeuvre.
 
-Detailed military establishments, equipment classifications, rank structures and institutional responsibilities are addressed in the dedicated Archon military articles.
+Detailed military establishments, equipment classifications, [rank structures](/Galatonia/articles/archon-military-ranks-and-uniforms/) and institutional responsibilities are addressed in the dedicated Archon military articles.
 
 ## International relations
 

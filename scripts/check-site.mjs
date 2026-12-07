@@ -17,7 +17,7 @@ const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
-const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters'];
+const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms'];
 routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
@@ -54,7 +54,7 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 // Validate the reciprocal relationship graph for all migrated batches.
 const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military];
-assert.equal(articleIds.length, 96);
+assert.equal(articleIds.length, 97);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -263,7 +263,7 @@ for (const id of technology) {
 console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles, draft status and overview links.');
 
 // Military migration: source-matched history, editorial status and overview links.
-const militaryReferenceCounts = [18, 14, 9];
+const militaryReferenceCounts = [18, 14, 9, 3];
 let militaryReferences = 0;
 const militaryOverview = await sourceArticle('military-institutions');
 for (const [index, id] of military.entries()) {
@@ -284,3 +284,14 @@ for (const [index, id] of military.entries()) {
   militaryReferences += rows.length;
 }
 console.log('Verified ' + militaryReferences + ' canonical event rows across ' + military.length + ' military articles, draft status and overview links.');
+
+// Preserve the definitive enlisted chart rather than earlier artwork revisions.
+const rankSource = await sourceArticle('archon-military-ranks-and-uniforms');
+assert.ok(rankSource.includes('| Corporal | Cpl | 2 | Yes | 0 |'));
+assert.ok(rankSource.includes('| Second Sergeant | 2SG | 3 | Yes | 1 |'));
+assert.ok(rankSource.includes('| First Sergeant | 1SG | 3 | Yes | 2 |'));
+assert.ok(rankSource.includes('| Master Sergeant | M.Sgt | 3 | Yes | 3 |'));
+assert.ok(rankSource.includes('| Company Sergeant Major | CSM | 3 | Yes | 3 | Separate CSM pin worn on the tunic |'));
+assert.ok(rankSource.includes('| Sergeant Major of the Army | SMA | 3 | No | 0 | Star with oak-leaf wreath |'));
+assert.match(rankSource, /All enlisted chevrons point downwards/);
+assert.match(rankSource, /Grade requested; symbol proposed/);

@@ -19,6 +19,7 @@ related:
   - radio-communications
   - powered-aviation
   - archon-general-headquarters
+  - archon-military-ranks-and-uniforms
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -74,7 +75,7 @@ For the general industrial context, see [Science and Technology of the Known Wor
 
 ## Institutional scope
 
-The Archon military material distinguishes institutional administration, service branches, field formations, ranks and uniforms, and communications. These subjects form the basis of the dedicated Archon entries within [Military Institutions of the Known World](/Galatonia/articles/military-institutions/).
+The Archon military material distinguishes institutional administration, service branches, field formations, [ranks and uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/), and communications. These subjects form the basis of the dedicated Archon entries within [Military Institutions of the Known World](/Galatonia/articles/military-institutions/).
 
 Specialised institutions for which the user deferred development, including the DSR, are not assigned an organisation or establishment.
 
