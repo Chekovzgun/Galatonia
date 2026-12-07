@@ -165,10 +165,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Accepted assistant consolidation at 13:00:18 UTC: HQ 133 + four Infantry Companies 560 + Combat Support 231 + Logistics 194 = 1,118 military personnel, excluding seconded Faith Healers. Command appointments LTC, MAJ XO and M.Sgt battalion sergeant major corroborated by previously inventoried 14:04 UTC user-attributed material. Individual company strengths are attributed to the accepted consolidation, not new direct user quotations. No independent total of seconded personnel inferred.
 - Six canonical historical references are contextual, not establishment dates. Internal company allocations remain for MIL012–014. No brigade, embedded specialised battalions, or new equipment allocations introduced.
 
+## MIL012 — Battalion Headquarters Company establishment
+
+- Targeted Archon Military Lore retrieval recovered user-attributed acceptance on 24 November 2026 at 12:36:12 UTC of 133 military personnel: Command/Admin 36, Security 27, Communications 30, Medical 40, excluding Faith Healers. The 12:35:31 UTC statement identifies Faith Healers as independent religious practitioners attached to medical elements, assisting conventional surgeons and outside military command/rank. Previously inventoried 14:04 UTC material corroborates LTC, MAJ XO and M.Sgt battalion sergeant major.
+- Recovered assistant Codex 14 consolidation at 13:02:30 and 13:03:51 UTC identifies D-I–D-V within Command/Admin, counts 6/6/8/6/4 (30 total), command included within 36. The six-person remainder is arithmetic only. Exact directorate titles/functions, other individual appointments and internal Security/Communications/Medical substructures were not recovered. Preserve consolidation provenance and do not invent staff names or assignments. No total of seconded healers inferred.
+- Five canonical historical references contextualise the formation; none establishes its adoption date. The 133-person headquarters is included within the 1,118-person battalion. No new equipment or operational procedures added.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL011 migrated. MIL012–MIL025 pending.
+Status: source inventory established; MIL001–MIL012 migrated. MIL013–MIL025 pending.

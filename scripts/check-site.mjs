@@ -17,7 +17,7 @@ const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
-const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon', 'archon-infantry-battalion'];
+const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon', 'archon-infantry-battalion', 'archon-battalion-headquarters-company'];
 routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
@@ -54,7 +54,7 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 // Validate the reciprocal relationship graph for all migrated batches.
 const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military];
-assert.equal(articleIds.length, 104);
+assert.equal(articleIds.length, 105);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -263,7 +263,7 @@ for (const id of technology) {
 console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles, draft status and overview links.');
 
 // Military migration: source-matched history, editorial status and overview links.
-const militaryReferenceCounts = [18, 14, 9, 3, 8, 5, 5, 5, 5, 5, 6];
+const militaryReferenceCounts = [18, 14, 9, 3, 8, 5, 5, 5, 5, 5, 6, 5];
 let militaryReferences = 0;
 const militaryOverview = await sourceArticle('military-institutions');
 for (const [index, id] of military.entries()) {
@@ -358,3 +358,11 @@ for (const row of ['| Headquarters Company | 1 | 133 | 133 |', '| Infantry Compa
 assert.equal(133 + 4 * 140 + 231 + 194, 1118);
 assert.match(battalionSource, /exclusion from the military personnel count/);
 assert.match(battalionSource, /does not incorporate specialised armour or artillery battalions/);
+
+// Preserve the accepted HQ company establishment and consolidation-level directorate allocation.
+const battalionHQSource = await sourceArticle('archon-battalion-headquarters-company');
+for (const row of ['| Command and Administration | 36 |', '| Security | 27 |', '| Communications | 30 |', '| Medical | 40 |', '| **Total** | **133** |', '| D-I | 6 |', '| D-II | 6 |', '| D-III | 8 |', '| D-IV | 6 |', '| D-V | 4 |', '| **Directorate subtotal** | **30** |']) assert.ok(battalionHQSource.includes(row), 'Missing battalion HQ row: ' + row);
+assert.equal(36 + 27 + 30 + 40, 133);
+assert.equal(6 + 6 + 8 + 6 + 4, 30);
+assert.match(battalionHQSource, /not a verified individual staff roster/);
+assert.match(battalionHQSource, /Seconded Faith Healers are excluded from both totals/);

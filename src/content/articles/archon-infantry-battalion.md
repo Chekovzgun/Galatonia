@@ -19,6 +19,7 @@ related:
   - archon-military-ranks-and-uniforms
   - master-historical-chronology
   - faith-magic
+  - archon-battalion-headquarters-company
 ---
 The **Archon Infantry Battalion** is a standard infantry formation of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). Its accepted establishment comprises seven companies and 1,118 military personnel, excluding independently seconded Faith Healers.
 
@@ -50,7 +51,7 @@ These appointments are consistent with the documented [Archon military rank stru
 
 ## Component companies
 
-The Headquarters Company contains the battalion's command, administrative, security, communications and medical elements. Its internal personnel establishments and staff directorates are addressed in the dedicated Headquarters Company reference.
+The Headquarters Company contains the battalion's command, administrative, security, communications and medical elements. Its internal personnel establishment and recovered staff directorate allocation are addressed in [Archon Battalion Headquarters Company](/Galatonia/articles/archon-battalion-headquarters-company/).
 
 The four Infantry Companies constitute the principal infantry component of the battalion, each retaining the standard 140-person establishment.
 
