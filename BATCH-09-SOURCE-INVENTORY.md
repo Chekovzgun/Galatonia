@@ -159,10 +159,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - At 21:52:50 UTC the user accepted the standard HG leadership arrangement for the specialist teams: 2SG leads First Team and supervises both; Cpl leads Second Team as deputy. The user accepted offensive and defensive engineering responsibilities. Launcher details are retained for Batch 10 source review, not this institutional entry.
 - The 21:52:51 UTC assistant consolidation lists HQ Riflemen Team 10, Riflemen Team 9, specialist teams 4 and 4. The exact 10/9 split is consistent with the retained ordinary structure but was not independently repeated in the recovered user statement; label accordingly. Leadership is included in total strength, and no specific crew-role/leader mapping is inferred. Five historical rows are contextual; no adoption date established.
 
+## MIL011 — Infantry Battalion establishment recovery
+
+- Archon Military Lore, 24 November 2026 at 12:29:02 UTC: recovered user-attributed summary confirms seven companies: HQ, four 140-person Infantry Companies, Combat Support, and separate Logistics. At 12:35:31 UTC the user identifies Faith Healers as independent religious practitioners, normally two to three per medical element; secondment and exclusion from military strength accepted around 12:36 UTC. The previously inventoried 12:37 UTC material distinguishes organic infantry mortar support from separate specialised armour and artillery battalions.
+- Accepted assistant consolidation at 13:00:18 UTC: HQ 133 + four Infantry Companies 560 + Combat Support 231 + Logistics 194 = 1,118 military personnel, excluding seconded Faith Healers. Command appointments LTC, MAJ XO and M.Sgt battalion sergeant major corroborated by previously inventoried 14:04 UTC user-attributed material. Individual company strengths are attributed to the accepted consolidation, not new direct user quotations. No independent total of seconded personnel inferred.
+- Six canonical historical references are contextual, not establishment dates. Internal company allocations remain for MIL012–014. No brigade, embedded specialised battalions, or new equipment allocations introduced.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL010 migrated. MIL011–MIL025 pending.
+Status: source inventory established; MIL001–MIL011 migrated. MIL012–MIL025 pending.

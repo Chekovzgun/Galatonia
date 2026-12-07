@@ -20,6 +20,7 @@ related:
   - master-historical-chronology
   - archon-company-headquarters-element
   - archon-specialist-platoon
+  - archon-infantry-battalion
 ---
 The **Archon Infantry Company** is a permanent infantry formation of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), comprising a reinforced Headquarters Element and subordinate infantry and specialist platoons. The standard establishment contains 140 military personnel.
 
@@ -61,7 +62,7 @@ The recovered user statements permit reassignment between the Assault and Reserv
 
 ## Institutional context
 
-The company is part of the wider land-force hierarchy and reflects the organisational principles discussed in [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/). Four standard Infantry Companies account for 560 military personnel within the accepted standard Infantry Battalion establishment. Battalion headquarters, combat support and logistics companies are separate establishments.
+The company is part of the wider land-force hierarchy and reflects the organisational principles discussed in [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/). Four standard Infantry Companies account for 560 military personnel within the accepted [standard Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) establishment. Battalion headquarters, combat support and logistics companies are separate establishments.
 
 See [Military Institutions of the Known World](/Galatonia/articles/military-institutions/) for the wider collection. This reference records personnel establishment and command relationships; it does not prescribe operational procedures or equipment allocations.
 
