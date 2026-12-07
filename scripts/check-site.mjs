@@ -482,7 +482,7 @@ for (const [index, id] of equipment.entries()) {
 }
 console.log('Verified ' + equipmentReferences + ' canonical event rows across ' + equipment.length + ' equipment articles, draft status and overview links.');
 assert.match(equipmentOverview, /invention of gunpowder by Gnomish inventors in 1127 A\.Di\./);
-assert.match(equipmentOverview, /does not establish a sovereign Gnomish military procurement authority/);
+assert.match(equipmentOverview, /did not establish a sovereign Gnomish military procurement authority/);
 assert.match(equipmentOverview, /Mesomaic equipment is not automatically assigned to River Mermaid Matriarchies/);
 
 const firearmsSource = await sourceArticle('firearms-of-the-known-world');

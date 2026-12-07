@@ -47,3 +47,7 @@ All 24 articles remain drafts. Earlier migration retrieval notes are retained as
 The validation script now additionally asserts 233 equipment historical references, 155 expected routes and unique article IDs. The source inventory and provenance corrections are committed on the development branch. No changes to the canonical chronology, active calendar or production branch are authorised by this audit.
 
 Remaining: create pull request, execute full build and automated checks, obtain explicit owner approval, merge and verify production deployment. Static audit completion does not establish successful CI or final canon acceptance.
+
+## CI correction
+
+PR #12 initial workflow run 47885655906 passed unit tests and the site build, then failed the site validation because the assertion expected “does not establish” while the unchanged overview correctly reads “did not establish”. The assertion was aligned to the historical wording without altering the article. All 70 article-specific Batch 10 regular-expression assertions were checked against their source articles before the correction; this was the sole mismatch. A new full CI run is required.
