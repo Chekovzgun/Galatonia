@@ -17,6 +17,7 @@ related:
   - misantha-river
   - thalassian-concord
   - master-historical-chronology
+  - thalassian-military-institutions
 ---
 The **Misan military institutions** reflect the commercial and riverine traditions of the [Misan Republic](/Galatonia/articles/misan-republic/). The Republic relies substantially upon mercenary forces for its military responsibilities, distinguishing its institutional arrangements from those of neighbouring powers with extensive standing armed forces.
 

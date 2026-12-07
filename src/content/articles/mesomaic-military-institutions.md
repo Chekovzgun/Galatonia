@@ -17,6 +17,7 @@ related:
   - mesomaic-coastal-territories
   - mermaid-biological-technology
   - master-historical-chronology
+  - thalassian-military-institutions
 ---
 **Mesomaic military institutions** comprise the maritime and coastal defensive arrangements of the [Mesomaic Matriarchy](/Galatonia/articles/mesomaic-matriarchy/). Their development reflects the aquatic physiology and martial traditions of the [Oceanic Mermaids](/Galatonia/articles/oceanic-mermaids/), the administration of conquered coastal populations and the incorporation of industrial technologies into established biological systems.
 

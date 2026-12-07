@@ -238,10 +238,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Eighteen canonical event records checked. Coastal Labour Legions (74 A.Di.) and Human Arena Commands (148 A.Di.) predate formal Mesomaic foundation (318 A.Di.); distinguish Oceanic predecessors from the later state. Events 122 and 176 preserve political subordination and the distinction between delegated military authority and ultimate political sovereignty. Events 138, 156, 157, 179, 185 and 198 establish coastal coordination, modernisation and the Doctrine of Established Waters.
 - No modern military ranks, service establishments, fleet composition, current Legion strength or uniform garrison affiliation inferred. Equipment specifications remain reserved for Batch 10.
 
+## MIL025 — Thalassian Military Institutions
+
+- Existing Thalassian Concord, River Mermaids, Misan Military Institutions and Mermaid Biological Technology articles document autonomous territorial packs, independent participation in Aurora's alliance, riverine defence and local diplomatic arrangements. Eighteen complete canonical event records inspected; events 061, 090, 145, 183 and 189 establish the limits of collective authority. Events 109, 125 and 196 establish variation in relations with Misan.
+- The Great Peace in 1 B.A. is formal recognition, not a military founding date. General mechanisation does not establish uniform equipment allocations. No central standing army, supreme military commander, universal mutual-defence obligation, ranks or personnel establishments inferred.
+- No newly recovered complete original conversation transcript claimed. Distinguish the Thalassian institutional tradition from Mesomaic political and military arrangements.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL024 migrated. MIL025 pending.
+Status: MIL001–MIL025 migrated; article migration complete. Editorial audit, full CI validation, pull request review and author approval pending.

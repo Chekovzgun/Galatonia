@@ -23,6 +23,7 @@ related:
   - master-historical-chronology
   - industrial-development-and-technical-exchange
   - mesomaic-military-institutions
+  - thalassian-military-institutions
 ---
 **Mermaid biological technology** encompasses the cultivation and specialised employment of aquatic organisms for practical purposes. Its foundations precede the Amalgamation and remain central to the technological traditions of both Oceanic and River Mermaids.
 
