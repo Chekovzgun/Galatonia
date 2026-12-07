@@ -41,6 +41,7 @@ related:
   - firearms-of-the-known-world
   - artillery-of-the-known-world
   - loretician-firearms
+  - loretician-magical-ammunition
 ---
 The **Loretician Empire** is a major Elven political entity of the Known World, descended from the matriarchal communities of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/).
 

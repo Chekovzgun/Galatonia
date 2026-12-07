@@ -32,6 +32,7 @@ related:
   - ka10-carbine
   - archon-standard-rifleman-equipment
   - loretician-firearms
+  - loretician-magical-ammunition
 ---
 **Military technology and equipment** in the Known World reflect the coexistence of conventional industrial engineering, magical disciplines, extraordinary metallurgy, Golems and cultivated biological systems. These traditions developed unevenly across civilisations and remain distinct in 1762 A.Di.
 
@@ -107,7 +108,7 @@ The following entries form the planned military equipment collection. Titles rem
 | [Ka10 Carbine](/Galatonia/articles/ka10-carbine/) | Named fictional bolt-action carbine |
 | [Archon Standard Rifleman Equipment](/Galatonia/articles/archon-standard-rifleman-equipment/) | Personal equipment and source-backed kit |
 | [Loretician Firearms](/Galatonia/articles/loretician-firearms/) | Magical-industrial firearms tradition |
-| Loretician Magical Ammunition | Documented magical ammunition category |
+| [Loretician Magical Ammunition](/Galatonia/articles/loretician-magical-ammunition/) | Documented magical ammunition category |
 | Loretician Artillery and Military Magic | Artillery and Mage Corps equipment distinctions |
 | Loretician Military Detection Systems | Provisional mana-net concept; verify source |
 | Misan Military Equipment | Compact firearms and riverine equipment |

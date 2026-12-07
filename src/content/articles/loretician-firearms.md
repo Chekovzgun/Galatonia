@@ -19,6 +19,7 @@ related:
   - inked-magic
   - dwarves
   - master-historical-chronology
+  - loretician-magical-ammunition
 ---
 **Loretician firearms** constitute a distinctive magical-industrial equipment tradition of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Their development reflects the incorporation of magic into manufactured equipment and the contribution of Dwarven metallurgy to firearms and cartridges.
 
@@ -44,7 +45,7 @@ The author separately described broad convergence towards approximately 7.62 mm 
 
 The Loretician Empire possesses a distinctive magical ammunition tradition, including heavy anti-materiel firearms associated with magically enhanced ammunition. Its documented combination of Inked and Formulaic Magic distinguishes this category from the more general firearms tradition. The author identifies the Empire as holding a monopoly over this particular magical ammunition technology.
 
-A dedicated magical ammunition entry is planned separately in the equipment collection. The present article does not assign named models or reproduce detailed engineering, performance or operating information.
+See [Loretician Magical Ammunition](/Galatonia/articles/loretician-magical-ammunition/) for the dedicated equipment reference. The present article does not assign named models or reproduce detailed engineering, performance or operating information.
 
 ## Institutional context
 

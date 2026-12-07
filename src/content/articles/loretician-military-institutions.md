@@ -19,6 +19,7 @@ related:
   - formulaic-magic
   - master-historical-chronology
   - loretician-firearms
+  - loretician-magical-ammunition
 ---
 The **Loretician military institutions** are the armed institutions of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Their distinctive character arises from the integration of magical specialists and magically enhanced equipment into conventional military formations. The Mage Corps occupies a prominent position within this tradition.
 
