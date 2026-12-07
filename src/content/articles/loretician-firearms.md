@@ -20,6 +20,7 @@ related:
   - dwarves
   - master-historical-chronology
   - loretician-magical-ammunition
+  - loretician-artillery-and-military-magic
 ---
 **Loretician firearms** constitute a distinctive magical-industrial equipment tradition of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Their development reflects the incorporation of magic into manufactured equipment and the contribution of Dwarven metallurgy to firearms and cartridges.
 

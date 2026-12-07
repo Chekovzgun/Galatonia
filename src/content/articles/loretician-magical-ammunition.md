@@ -18,6 +18,7 @@ related:
   - inked-magic
   - formulaic-magic
   - master-historical-chronology
+  - loretician-artillery-and-military-magic
 ---
 **Loretician magical ammunition** constitutes a specialised equipment tradition of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Earlier project summaries identify the combination of [Inked Magic](/Galatonia/articles/inked-magic/) and [Formulaic Magic](/Galatonia/articles/formulaic-magic/) as a distinguishing characteristic of this fictional technology.
 

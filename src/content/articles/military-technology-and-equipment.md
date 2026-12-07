@@ -33,6 +33,7 @@ related:
   - archon-standard-rifleman-equipment
   - loretician-firearms
   - loretician-magical-ammunition
+  - loretician-artillery-and-military-magic
 ---
 **Military technology and equipment** in the Known World reflect the coexistence of conventional industrial engineering, magical disciplines, extraordinary metallurgy, Golems and cultivated biological systems. These traditions developed unevenly across civilisations and remain distinct in 1762 A.Di.
 
@@ -109,7 +110,7 @@ The following entries form the planned military equipment collection. Titles rem
 | [Archon Standard Rifleman Equipment](/Galatonia/articles/archon-standard-rifleman-equipment/) | Personal equipment and source-backed kit |
 | [Loretician Firearms](/Galatonia/articles/loretician-firearms/) | Magical-industrial firearms tradition |
 | [Loretician Magical Ammunition](/Galatonia/articles/loretician-magical-ammunition/) | Documented magical ammunition category |
-| Loretician Artillery and Military Magic | Artillery and Mage Corps equipment distinctions |
+| [Loretician Artillery and Military Magic](/Galatonia/articles/loretician-artillery-and-military-magic/) | Artillery and Mage Corps equipment distinctions |
 | Loretician Military Detection Systems | Provisional mana-net concept; verify source |
 | Misan Military Equipment | Compact firearms and riverine equipment |
 | Gnomish Military Golems | Military platforms distinct from general Golem article |

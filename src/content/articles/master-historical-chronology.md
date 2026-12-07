@@ -114,6 +114,7 @@ related:
   - archon-standard-rifleman-equipment
   - loretician-firearms
   - loretician-magical-ammunition
+  - loretician-artillery-and-military-magic
 ---
 Chronological span: c. 7000 B.A.–1762 A.Di. Status: Consolidated historical canon Scope: The complete shared history of the known world, incorporating the Elven, Human, Gnomish, Dwarven and Mermaid civilisations.
 

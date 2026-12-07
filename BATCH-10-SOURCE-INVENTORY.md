@@ -171,10 +171,15 @@ The following source rows were inspected in the stored timeline. They contextual
 - Existing EQP016 and Batch 10 inventory record author-attributed source leads from 23 November 2026 at 11:15:37 and 11:16:17 UTC concerning specialised magical ammunition and its Loretician monopoly; the 24 November 2026 09:02 UTC summary concerns heavy anti-materiel equipment and anti-armour magic. Project-context summaries identify the combined Inked and Formulaic Magic enhancement. Fresh targeted personal-context retrieval did not recover the original relevant passages; exact wording and further details remain unverified. No new direct-author recovery claimed.
 - Six canonical historical rows matched as contextual industrial milestones. Distinguish the specialised ammunition category from general magical ignition and avoid generalising the monopoly to other technologies. No invented models, manufacturers, specifications, quantities or introduction dates. Entry remains draft pending further source verification.
 
+## EQP018 — Loretician Artillery and Military Magic
+
+- Targeted personal-context retrieval returned author-attributed summaries from Archon Military Lore on 24 November 2026 at 06:33:39 UTC (magical ignition; artillery corps as a subset of the Mage Corps), 06:34:30 UTC (conventional towed artillery and fictional earth-strut stabilisation), and 09:00:28 UTC (Mage Corps substitutes for infantry mortars and associated cultural context). The earlier assistant consolidation at 09:17:05 UTC corroborates these distinctions. These are retrieved summaries rather than a complete transcript.
+- Thirteen canonical historical rows matched as contextual milestones. Preserve the distinction between conventional artillery, magical integration and infantry mortar substitution; no inferred formations, personnel strengths, model names, specifications or introduction dates assigned. Detailed engineering and operating information remains outside the article's descriptive scope.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP017 migrated. EQP018–EQP024 pending.
+Status: source inventory established; EQP001–EQP018 migrated. EQP019–EQP024 pending.

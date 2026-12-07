@@ -20,6 +20,7 @@ related:
   - master-historical-chronology
   - loretician-firearms
   - loretician-magical-ammunition
+  - loretician-artillery-and-military-magic
 ---
 The **Loretician military institutions** are the armed institutions of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Their distinctive character arises from the integration of magical specialists and magically enhanced equipment into conventional military formations. The Mage Corps occupies a prominent position within this tradition.
 
@@ -53,7 +54,7 @@ See [Incantation Magic](/Galatonia/articles/incantation-magic/), [Inked Magic](/
 
 The Empire employs conventional firearms and principally towed artillery, with magical systems contributing to their operation. Loretician detection technology also incorporates Formulaic Magic and Gnomish-derived Aux computing. Its earlier mapping application precedes its military use in the established national account.
 
-Detailed weapon classifications, equipment specifications and allocations belong to the dedicated military technology collection.
+See [Loretician Artillery and Military Magic](/Galatonia/articles/loretician-artillery-and-military-magic/) for the documented artillery corps relationship and equipment tradition. Detailed equipment specifications and allocations belong to the dedicated military technology collection.
 
 ## Historical development
 

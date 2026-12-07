@@ -24,6 +24,7 @@ related:
   - ka350-c-tmfg
   - ka36-t-pas
   - ka48-rudmig
+  - loretician-artillery-and-military-magic
 ---
 **Artillery of the Known World** encompasses several distinct military engineering traditions. Conventional artillery developed through gunpowder technology and industrial manufacture, while magical and biological systems reflect the specialised technologies of individual civilisations.
 
@@ -64,7 +65,7 @@ Earlier project summaries identify towed artillery as an Archon tradition. Indiv
 
 The [Loretician Empire](/Galatonia/articles/loretician-empire/) principally employs towed artillery with magical-industrial integration.
 
-Its Mage Corps provides certain forms of support associated elsewhere with conventional infantry mortars. This distinction does not establish the absence of conventional artillery in the Empire. Individual equipment and the magical tradition are addressed separately within the equipment collection.
+Its Mage Corps provides certain forms of support associated elsewhere with conventional infantry mortars. This distinction does not establish the absence of conventional artillery in the Empire. See [Loretician Artillery and Military Magic](/Galatonia/articles/loretician-artillery-and-military-magic/) for the dedicated equipment reference.
 
 ## Misan Republic
 
