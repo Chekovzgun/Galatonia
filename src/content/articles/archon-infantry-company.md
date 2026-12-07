@@ -18,6 +18,7 @@ related:
   - archon-military-ranks-and-uniforms
   - archon-infantry-doctrine
   - master-historical-chronology
+  - archon-company-headquarters-element
 ---
 The **Archon Infantry Company** is a permanent infantry formation of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), comprising a reinforced Headquarters Element and subordinate infantry and specialist platoons. The standard establishment contains 140 military personnel.
 
@@ -47,7 +48,7 @@ The earlier user description states that an Infantry Company usually contains fo
 
 The Captain commands the company, supported by a senior Lieutenant as executive officer and a Company Sergeant Major. These appointments follow the established [Archon military ranks](/Galatonia/articles/archon-military-ranks-and-uniforms/). Senior Lieutenant describes seniority within the Lieutenant grade rather than a separate commissioned rank.
 
-The Headquarters Element is a reinforced platoon-sized organisation within the company's personnel strength. Its additional communications and medical personnel distinguish its establishment from that of a standard Infantry Platoon. Its internal personnel breakdown belongs to the dedicated Headquarters Element reference.
+The Headquarters Element is a reinforced platoon-sized organisation within the company's personnel strength. Its additional communications and medical personnel distinguish its establishment from that of a standard Infantry Platoon. Its documented component organisation and unresolved internal personnel breakdown are addressed in [Archon Company Headquarters Element](/Galatonia/articles/archon-company-headquarters-element/).
 
 ## Component organisation
 

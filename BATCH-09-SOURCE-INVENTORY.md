@@ -147,10 +147,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - The standard comprises 32 HQ + 54 Assault + 27 Specialist + 27 Reserve = 140. Five platoon-sized elements includes HQ; four subordinate platoons account for 108. Captain, XO and CSM are included in the HQ count. The general four-to-five-platoon description is not assigned an unverified alternative personnel total. The senior Lieutenant is a senior holder of LT rank, not a new grade. Detailed HQ and Specialist establishments reserved for MIL009–010.
 - Five canonical historical rows contextualise the formation without establishing an introduction date. No new operational procedures or equipment allocations assigned.
 
+## MIL009 — Company Headquarters Element establishment
+
+- Targeted conversation retrieval returned no matching original passages. Previously inventoried user-attributed summaries of 23 November 2026 at 21:38:39, 21:42:38, 21:43:26 and 21:43:59 UTC establish the 32-person reinforced headquarters, company Captain, senior Lieutenant XO and Master Sergeant CSM, with additional communications and casualty-triage personnel. MIL008 confirms all principal command appointments are included within the headquarters count.
+- Earlier project summaries describe two Riflemen Teams, one four-person Heavy Gun Team (led by 2SG), a four-person Communications Team replacing the second HG Team, and a four-person Medical Team. Day-to-day HQ leadership rests with the XO in that summary. These details are retained at summary-level provenance; no new direct confirmation is claimed. Twelve personnel are assigned to the three four-person teams in the summary, leaving an arithmetic remainder of twenty for other included personnel. Exact Riflemen Team strengths and command billet distribution remain unverified. Do not import the ordinary platoon's 10/9 split or invent an additional headquarters staff group.
+- Five historical references contextualise military administration and development without dating the headquarters establishment. MIL008 and MIL006 cross-linked; no new tactical or equipment detail assigned.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL008 migrated. MIL009–MIL025 pending.
+Status: source inventory established; MIL001–MIL009 migrated. MIL010–MIL025 pending.

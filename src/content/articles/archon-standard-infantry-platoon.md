@@ -20,6 +20,7 @@ related:
   - master-historical-chronology
   - archon-heavy-gun-teams
   - archon-infantry-company
+  - archon-company-headquarters-element
 ---
 The **Archon Standard Infantry Platoon** is the standard infantry formation of the land forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its established strength is 27 military personnel, including its commander and subordinate team appointments.
 
@@ -51,7 +52,7 @@ These grades follow the documented [Archon military rank structure](/Galatonia/a
 
 The two Riflemen Teams and two Heavy Gun Teams constitute the standard personnel establishment. Smaller subdivisions may be arranged at commanders' discretion without creating another universally standardised echelon.
 
-The standard Infantry Platoon is a component of the [Archon Infantry Company](/Galatonia/articles/archon-infantry-company/) and is distinct from a reinforced Company Headquarters Element or a Specialist Platoon. Those establishments and their appointments are addressed separately in the military institutional collection.
+The standard Infantry Platoon is a component of the [Archon Infantry Company](/Galatonia/articles/archon-infantry-company/) and is distinct from a reinforced [Company Headquarters Element](/Galatonia/articles/archon-company-headquarters-element/) or a Specialist Platoon. Those establishments and their appointments are addressed separately in the military institutional collection.
 
 The recovered user statements identify the team strengths and principal appointments. The dedicated Heavy Gun Teams article additionally records the four-person role composition; the recovered material does not provide a fully verified individual roster for every platoon member, and no additional billets, equipment quantities or operational procedures are inferred.
 
