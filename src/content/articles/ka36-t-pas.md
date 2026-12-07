@@ -18,6 +18,7 @@ related:
   - inked-magic
   - formulaic-magic
   - master-historical-chronology
+  - ka48-rudmig
 ---
 The **Ka36 Tebetlin Portable Artillery System (T-PAS) LIM**, abbreviated **Ka36 T-PAS**, is a fictional light infantry mortar of the Archon Sphere. Its designation was explicitly supplied by the author during the Archon military discussion.
 
@@ -37,7 +38,7 @@ The Ka36 is associated with the Light Mortar Platoon of the [Archon Combat Suppo
 
 The author's earlier discussion also accepted the associated light-mortar equipment establishment. This is separate source evidence rather than a quantity inferred from personnel strength. The detailed establishment is retained in the original source discussion; this entry documents the equipment's institutional identity rather than operational arrangements.
 
-The Ka48 RUDMIG is identified separately as the medium infantry mortar in the migration roster. Its own designation and characteristics remain subject to the dedicated equipment entry.
+The [Ka48 RUDMIG](/Galatonia/articles/ka48-rudmig/) is the medium infantry mortar documented in its dedicated equipment entry.
 
 ## Historical context
 

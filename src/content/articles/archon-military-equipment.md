@@ -29,6 +29,7 @@ related:
   - ka17-b-amr
   - ka350-c-tmfg
   - ka36-t-pas
+  - ka48-rudmig
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its documented technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
@@ -79,7 +80,7 @@ The following designations are retained from the Batch 10 migration roster and e
 | [Ka17-b AMR](/Galatonia/articles/ka17-b-amr/) | Named fictional anti-materiel rifle |
 | [Ka350-c TMFG](/Galatonia/articles/ka350-c-tmfg/) | Named fictional field gun; recovered Tebetlin designation |
 | [Ka36 T-PAS](/Galatonia/articles/ka36-t-pas/) | Named fictional light mortar |
-| Ka48 RUDMIG | Named fictional medium mortar |
+| [Ka48 RUDMIG](/Galatonia/articles/ka48-rudmig/) | Named fictional medium mortar |
 | Ka10 Carbine | Named fictional bolt-action carbine |
 | Archon Standard Rifleman Equipment | Personal equipment and source-backed kit |
 

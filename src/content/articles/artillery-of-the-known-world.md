@@ -23,6 +23,7 @@ related:
   - archon-military-equipment
   - ka350-c-tmfg
   - ka36-t-pas
+  - ka48-rudmig
 ---
 **Artillery of the Known World** encompasses several distinct military engineering traditions. Conventional artillery developed through gunpowder technology and industrial manufacture, while magical and biological systems reflect the specialised technologies of individual civilisations.
 

@@ -146,10 +146,15 @@ The following source rows were inspected in the stored timeline. They contextual
 - Targeted conversation retrieval returned the author-attributed statement of 24 November 2026 at 12:46:34 UTC explicitly specifying Ka36 Tebetlin Portable Artillery System (T-PAS) LIM; the acceptances at 12:47:05 and 12:48:29 UTC concern the equipment establishment. The assistant codex at 13:18:08 UTC supplies the 60 mm light infantry mortar classification, Tebetlin manufacturer attribution, conventional firing and fictional Inked Magic and Formulaic Magic characteristics. These are summaries, not full transcripts; codex details remain distinguished from direct author statements.
 - Five canonical event rows matched as wider industrial context. The Light Mortar Platoon association is consistent with the Batch 09 institutional entry. No quantities are inferred from personnel strength; detailed equipment allocations remain in the source discussion. No invented specifications or introduction dates. Artwork remains deferred.
 
+## EQP013 — Ka48 RUDMIG
+
+- Targeted conversation recovery returned the author statement of 24 November 2026 at 12:46:34 UTC explicitly specifying Ka48 Rudinsger Medium Infantry Gun (RUDMIG) MIM. The subsequent assistant response at 12:46:36 UTC and consolidated Codex 20 at 13:22:39 UTC supply supplementary medium infantry mortar classification, 81 mm calibre, Rudinsger manufacturer attribution, conventional firing and fictional magical characteristics, including weight reduction. Distinguish author designation from assistant codex detail; recovered excerpts and summaries are not complete transcripts.
+- Five canonical event rows matched as wider industrial context. The Medium Mortar Platoon association is consistent with the Batch 09 institutional article. Detailed equipment allocations and operating arrangements remain outside the descriptive scope. No new specifications, quantities or introduction dates assigned. Artwork remains deferred.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP012 migrated. EQP013–EQP024 pending.
+Status: source inventory established; EQP001–EQP013 migrated. EQP014–EQP024 pending.
