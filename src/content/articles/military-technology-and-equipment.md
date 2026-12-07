@@ -36,6 +36,7 @@ related:
   - loretician-artillery-and-military-magic
   - loretician-military-detection-systems
   - misan-military-equipment
+  - gnomish-military-golems
 ---
 **Military technology and equipment** in the Known World reflect the coexistence of conventional industrial engineering, magical disciplines, extraordinary metallurgy, Golems and cultivated biological systems. These traditions developed unevenly across civilisations and remain distinct in 1762 A.Di.
 
@@ -115,7 +116,7 @@ The following entries form the planned military equipment collection. Titles rem
 | [Loretician Artillery and Military Magic](/Galatonia/articles/loretician-artillery-and-military-magic/) | Artillery and Mage Corps equipment distinctions |
 | [Loretician Military Detection Systems](/Galatonia/articles/loretician-military-detection-systems/) | Mapping origins and magical detection; summary-level mana-net details |
 | [Misan Military Equipment](/Galatonia/articles/misan-military-equipment/) | Compact firearms and riverine equipment |
-| Gnomish Military Golems | Military platforms distinct from general Golem article |
+| [Gnomish Military Golems](/Galatonia/articles/gnomish-military-golems/) | Military platforms distinct from general Golem article |
 | Dwarven Defensive Equipment | Static artillery and defensive technologies |
 | Algonian Military Equipment | Procurement, research and documented equipment categories |
 | Mermaid Aquatic Military Equipment | Living arsenals and hybrid equipment; distinguish habitats |

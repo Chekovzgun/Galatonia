@@ -38,6 +38,7 @@ related:
   - industrial-development-and-technical-exchange
   - military-institutions
   - gnomish-military-institutions
+  - gnomish-military-golems
 ---
 The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation.
 

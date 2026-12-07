@@ -22,6 +22,7 @@ related:
   - automobiles
   - powered-aviation
   - volume-engine
+  - gnomish-military-golems
 ---
 **Mana containers** are artificial devices that store mana for subsequent use. Their construction is described as complex, and their existence enables the development of more advanced magical technologies.
 

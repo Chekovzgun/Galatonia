@@ -186,10 +186,15 @@ The following source rows were inspected in the stored timeline. They contextual
 - Existing Misan Republic, Misan Military Institutions and comparative equipment articles establish compact firearms, bolt-action rifles and boat carbines, tracked vehicles, comparatively small self-propelled artillery, riverine defence and substantial mercenary reliance. Earlier project-context summaries describe compact mortar-like pieces; this remains a summary-level lead. The previously inventoried Explore World Technology material from 23 November 2026 supplies context, but no newly recovered original passage is claimed.
 - Twelve canonical historical rows matched as institutional and industrial context rather than equipment-specific dates. Distinguish mercenary reliance from a uniform inventory, and riverine geography from political or military subordination of River Mermaid communities. No new model designations, manufacturers, quantities, technical specifications or introduction dates assigned.
 
+## EQP021 — Gnomish Military Golems
+
+- Existing Golems, Gnomish Magi-Technology and Batch 08 source inventory record previously recovered author-attributed material from Explore World Technology on 23 November 2026 (11:07–11:10 UTC), establishing remote operator stations, mana receivers, haptic gloves, limited balance and movement assistance, internal mana containers and the normal operator arrangement. Earlier project summaries identify military heavy weapons and tracked self-propelled artillery Golems with onboard ammunition storage; these specific platform details remain provisional. No newly recovered original conversation passage is claimed.
+- Thirteen canonical historical rows matched as engineering and institutional context, not model-specific dates. Distinguish the War Bloc's coordinating role from centralised national ownership or procurement. No invented models, specifications, weapon configurations, equipment allocations or operating procedures.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP020 migrated. EQP021–EQP024 pending.
+Status: source inventory established; EQP001–EQP021 migrated. EQP022–EQP024 pending.
