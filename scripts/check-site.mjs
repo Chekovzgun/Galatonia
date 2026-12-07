@@ -294,4 +294,17 @@ assert.ok(rankSource.includes('| Master Sergeant | M.Sgt | 3 | Yes | 3 |'));
 assert.ok(rankSource.includes('| Company Sergeant Major | CSM | 3 | Yes | 3 | Separate CSM pin worn on the tunic |'));
 assert.ok(rankSource.includes('| Sergeant Major of the Army | SMA | 3 | No | 0 | Star with oak-leaf wreath |'));
 assert.match(rankSource, /All enlisted chevrons point downwards/);
-assert.match(rankSource, /Grade requested; symbol proposed/);
+// Preserve the definitive commissioned officer chart supplied on 7 December 2026.
+assert.ok(rankSource.includes("| Junior Officers | Second Lieutenant | 2LT | One horizontal bar |"));
+assert.ok(rankSource.includes("| Junior Officers | First Lieutenant | 1LT | Two horizontal bars |"));
+assert.ok(rankSource.includes("| Junior Officers | Lieutenant | LT | Three horizontal bars |"));
+assert.ok(rankSource.includes("| Junior Officers | Captain | CPT | Four horizontal bars |"));
+assert.ok(rankSource.includes("| Field Officers | Major | MAJ | One star |"));
+assert.ok(rankSource.includes("| Field Officers | Lieutenant Colonel | LTC | Two horizontal stars |"));
+assert.ok(rankSource.includes("| Field Officers | Colonel | COL | Three stars arranged in a triangle |"));
+assert.ok(rankSource.includes("| General Officers | Brigadier General | BGEN | One star with oak leaves |"));
+assert.ok(rankSource.includes("| General Officers | Major General | MGEN | Two horizontal stars with oak leaves |"));
+assert.ok(rankSource.includes("| General Officers | Lieutenant General | LTGEN | Three stars arranged in a triangle with oak leaves |"));
+assert.ok(rankSource.includes("| General Officers | General | GEN | Four stars arranged in a diamond with oak leaves |"));
+assert.match(rankSource, /three grade groups/);
+assert.match(rankSource, /common golden fastening button/);

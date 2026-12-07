@@ -1,12 +1,14 @@
 ---
 title: "Archon Military Ranks and Uniforms"
-summary: "The documented rank hierarchy, shoulder insignia and field-uniform distinctions of the Archon military, including the definitive enlisted chart and the recovered officer design."
+summary: "The documented rank hierarchy, shoulder insignia and field-uniform distinctions of the Archon military, including the definitive enlisted and commissioned officer charts."
 section: military
 status: placeholder
 infobox:
   "Civilisation": "Archon Sphere"
   "Enlisted grades": "Ten documented entries, including CSM and SMA"
   "Enlisted insignia": "Golden circle, downward chevrons and upper rockers; SMA star and oak-leaf wreath"
+  "Commissioned officer grades": "Eleven grades in three groups"
+  "Officer insignia": "Horizontal bars; stars; stars with oak leaves"
   "Rank placement": "Shoulder epaulettes"
   "CSM distinction": "Separate tunic pin"
   "Officer field headwear": "Folded field cap without visor"
@@ -19,7 +21,7 @@ related:
 ---
 **Archon military ranks and uniforms** identify grades and appointments within the military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). The recovered rank and uniform discussion establishes distinct enlisted and officer insignia systems, with ranks displayed upon shoulder epaulettes.
 
-The definitive enlisted specification is preserved below. The officer chart distinguishes directly recovered user requirements from the subsequent assistant design proposal, whose complete final approval sequence has not been recovered.
+The definitive enlisted specification and the commissioned officer chart supplied by the author on 7 December 2026 are preserved below. The supplied officer chart supersedes earlier conflicting designs and proposals.
 
 ## Enlisted insignia
 
@@ -44,27 +46,27 @@ The final user correction of 24 November 2026 supersedes earlier versions of the
 
 ## Officer insignia
 
-The user specified horizontal bars for Second Lieutenant and First Lieutenant, consistent with the horizontal bars of Lieutenant Colonel and Colonel. The original officer list included a distinct Lieutenant grade between First Lieutenant and Captain. The user subsequently requested the inclusion of Major and a coherent officer design.
+Commissioned officers are divided into three grade groups: Junior Officers (2LT–CPT), Field Officers (MAJ–COL) and General Officers (BGEN–GEN). The author-supplied commissioned officer chart is the controlling visual reference for the following eleven grades.
 
-The following table preserves the recovered officer design, distinguishing directly specified grades and symbols from subsequent proposal-only additions. The three-star Major design and the higher general grades are retained as provisional rather than independently confirmed final artwork.
-
-| Grade | Abbreviation | Recovered insignia design | Source status |
+| Grade group | Grade | Abbreviation | Insignia |
 | --- | --- | --- | --- |
-| Second Lieutenant | 2LT | One horizontal bar | User specified |
-| First Lieutenant | 1LT | Two horizontal bars | User specified |
-| Lieutenant | LT | One star | User specified |
-| Captain | CPT | Two horizontal stars | User specified |
-| Major | MAJ | Three stars arranged in a triangle | Grade requested; symbol proposed |
-| Lieutenant Colonel | LTC | Two stars and one horizontal bar | User specified |
-| Colonel | COL | Two stars and two horizontal bars | User specified |
-| Brigadier General | BGEN | One star and oak leaves | User specified in original list |
-| Major General | MGEN | Two stars and oak leaves | User specified in original list |
-| Lieutenant General | LTGEN | Three stars and oak leaves | Recovered proposal |
-| General | GEN | Four stars and oak leaves | Recovered proposal |
+| Junior Officers | Second Lieutenant | 2LT | One horizontal bar |
+| Junior Officers | First Lieutenant | 1LT | Two horizontal bars |
+| Junior Officers | Lieutenant | LT | Three horizontal bars |
+| Junior Officers | Captain | CPT | Four horizontal bars |
+| Field Officers | Major | MAJ | One star |
+| Field Officers | Lieutenant Colonel | LTC | Two horizontal stars |
+| Field Officers | Colonel | COL | Three stars arranged in a triangle |
+| General Officers | Brigadier General | BGEN | One star with oak leaves |
+| General Officers | Major General | MGEN | Two horizontal stars with oak leaves |
+| General Officers | Lieutenant General | LTGEN | Three stars arranged in a triangle with oak leaves |
+| General Officers | General | GEN | Four stars arranged in a diamond with oak leaves |
 
-The precise officer chart was proposed after the requested addition of Major. The full final approval sequence for that chart has not been independently recovered. In particular, neither the proposed Major insignia nor the proposed extensions above Major General are promoted to confirmed specifications on this evidence alone.
+Junior Officers are distinguished by one to four horizontal golden bars, increasing with grade. Field Officers are distinguished by one to three golden stars. General Officers are distinguished by one to four golden stars accompanied by oak leaves, indicating progressively higher strategic command responsibility.
 
-The abbreviations and grade names are retained as documented or conventional expansions of the recovered abbreviations; no equivalence to an external military rank system is established.
+The reference depicts dark blue shoulder boards with golden edging and a common golden fastening button. The button is not counted among the rank-defining stars. The arrangement of rank devices follows the supplied chart, including the triangular arrangement of three stars and the diamond arrangement of four stars for General.
+
+This final chart supersedes the earlier proposed insignia in which Lieutenant and Captain used stars and Lieutenant Colonel and Colonel combined stars with bars. It confirms the single-star Major and the four General Officer grades. The chart does not establish promotion criteria, exact appointment-to-rank mappings or equivalence to external military systems.
 
 ## Field uniforms
 
@@ -106,6 +108,6 @@ The following canonical milestones contextualise the contemporary military insti
 
 Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Targeted retrieval from Archon Military Lore recovered the user's definitive enlisted chart of 24 November 2026 at 09:49:46 UTC, earlier epaulette and CSM pin corrections at 09:35:40 UTC, the original officer list at 10:00:34 UTC, the horizontal-bar correction at 10:04:49 UTC, the later assistant officer design at 10:09:33 UTC, and uniform and artwork requirements at 10:26:23 and 10:31:50 UTC.
 
-These are attributed retrieval summaries rather than a complete original transcript. The final enlisted specification supersedes earlier conflicting chart versions. The later officer proposal is retained with explicit provenance and source limitations; the original artwork, helmet and emblem details require visual or direct-source verification. Rank artwork is reserved for Batch 12.
+These are attributed retrieval summaries rather than a complete original transcript. The final enlisted specification supersedes earlier conflicting chart versions. The commissioned officer chart supplied directly by the author on 7 December 2026, headed “The Archon Sphere Armed Forces — Military Rank Structure — Commissioned Officer Ranks”, supersedes earlier officer proposals. The supplied image establishes all eleven grades and the three insignia groups. The field uniform artwork, helmet and separate military emblem remain subject to visual or direct-source verification. Archival integration of the rank artwork is reserved for Batch 12.
 
 This article retains draft status. No new ranks, military insignia, dress regulations or appointment structures are invented.
