@@ -36,6 +36,7 @@ related:
   - mermaid-biological-technology
   - military-institutions
   - mesomaic-military-institutions
+  - mermaid-aquatic-military-equipment
 ---
 The **Mesomaic Matriarchy** is the principal political entity of the Oceanic Mermaids, exercising authority over extensive maritime territories and conquered coastal regions of the Known World.
 

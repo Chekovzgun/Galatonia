@@ -19,6 +19,7 @@ related:
   - mermaid-biological-technology
   - mesomaic-military-institutions
   - master-historical-chronology
+  - mermaid-aquatic-military-equipment
 ---
 **Thalassian military institutions** encompass the martial and defensive arrangements of the autonomous [River Mermaid](/Galatonia/articles/river-mermaids/) communities associated with the [Thalassian Concord](/Galatonia/articles/thalassian-concord/). Their organisation reflects territorial pack traditions, freshwater environments and the political independence of individual Matriarchies.
 
@@ -66,7 +67,7 @@ River Mermaid communities retain biological husbandry adapted to freshwater envi
 
 Technological adoption varies according to local resources, geography and political priorities. General mechanisation does not establish uniform military equipment, procurement arrangements or the adoption of particular weapons by every Matriarchy.
 
-See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for the broader engineering tradition. Individual equipment specifications remain reserved for the military technology collection.
+See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for the broader engineering tradition. See [Mermaid Aquatic Military Equipment](/Galatonia/articles/mermaid-aquatic-military-equipment/) for the dedicated equipment reference.
 
 ## Distinction from Mesomaic institutions
 

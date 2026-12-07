@@ -202,10 +202,16 @@ The following source rows were inspected in the stored timeline. They contextual
 - Existing national, military institution and comparative firearms articles establish carbines, rifles, shotguns, larger-calibre firearms and magically enhanced equipment, centralised procurement, foreign commissions, modification and domestic research. The institutional article records previously recovered author-attributed summaries from 18 November 2026 (16:33–16:38 UTC) and 23 November 2026 (11:18–11:19 UTC). No newly recovered original conversation passage is claimed.
 - Thirteen canonical historical rows matched as wider institutional and industrial context. Distinguish foreign commissions from exclusive import dependence, and diplomatic relationships from common equipment standards. Preserve classified projects as unspecified; do not canonise earlier assistant proposals. No invented models, manufacturers, specifications, magical effects, allocations or dates.
 
+## EQP024 — Mermaid Aquatic Military Equipment
+
+- Existing Mermaid Biological Technology and Batch 08 inventory preserve earlier author-attributed material from the Mermaid discussion of 20 November 2026 identifying aquatic husbandry, living transport stingrays, martial pufferfish and incorporation of surface technology. The crossbow analogy remains a project-summary lead, with no newly recovered original passage claimed.
+- Preserve the distinction between marine and freshwater habitats, centralised Mesomaic institutions and autonomous Thalassian Matriarchies, and civilian transport and documented military applications. No invented organisms, technical mechanisms, equipment models, allocations, fleet inventories or introduction dates.
+- Fifteen canonical historical rows matched as historical context. EQP001–EQP024 complete at draft migration level; full consolidation audit, CI and author approval remain outstanding.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP023 migrated. EQP024 pending.
+Status: source inventory established; EQP001–EQP024 migrated. Consolidation audit, CI and author approval pending.

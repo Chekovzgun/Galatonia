@@ -28,6 +28,7 @@ related:
   - firearms-of-the-known-world
   - artillery-of-the-known-world
   - military-transport-and-mechanisation
+  - mermaid-aquatic-military-equipment
 ---
 **Mermaid biological technology** encompasses the cultivation and specialised employment of aquatic organisms for practical purposes. Its foundations precede the Amalgamation and remain central to the technological traditions of both Oceanic and River Mermaids.
 
@@ -166,4 +167,4 @@ Recovered user-attributed statements from the Mermaid discussion of 20 November 
 
 The recovered statements are attributed summaries rather than a complete authenticated transcript. The master chronology controls historical dates; dates proposed in earlier racial histories are not substituted for the definitive chronology.
 
-This article retains draft status. No new organisms, species names, breeding methods, genetic mechanisms, technical specifications or industrial locations are assigned. Detailed military equipment is reserved for the appropriate later migration batch.
+This article retains draft status. No new organisms, species names, breeding methods, genetic mechanisms, technical specifications or industrial locations are assigned. See [Mermaid Aquatic Military Equipment](/Galatonia/articles/mermaid-aquatic-military-equipment/) for the dedicated military equipment reference.

@@ -39,6 +39,7 @@ related:
   - gnomish-military-golems
   - dwarven-defensive-equipment
   - algonian-military-equipment
+  - mermaid-aquatic-military-equipment
 ---
 **Military technology and equipment** in the Known World reflect the coexistence of conventional industrial engineering, magical disciplines, extraordinary metallurgy, Golems and cultivated biological systems. These traditions developed unevenly across civilisations and remain distinct in 1762 A.Di.
 
@@ -121,7 +122,7 @@ The following entries form the planned military equipment collection. Titles rem
 | [Gnomish Military Golems](/Galatonia/articles/gnomish-military-golems/) | Military platforms distinct from general Golem article |
 | [Dwarven Defensive Equipment](/Galatonia/articles/dwarven-defensive-equipment/) | Static artillery and defensive technologies |
 | [Algonian Military Equipment](/Galatonia/articles/algonian-military-equipment/) | Procurement, research and documented equipment categories |
-| Mermaid Aquatic Military Equipment | Living arsenals and hybrid equipment; distinguish habitats |
+| [Mermaid Aquatic Military Equipment](/Galatonia/articles/mermaid-aquatic-military-equipment/) | Living arsenals and hybrid equipment; distinguish habitats |
 
 ## Contemporary scope
 

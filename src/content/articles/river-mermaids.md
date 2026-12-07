@@ -27,6 +27,7 @@ related:
   - tidal-pantheon
   - mermaid-biological-technology
   - thalassian-military-institutions
+  - mermaid-aquatic-military-equipment
 ---
 The **River Mermaids** are one of the two principal variants of the Mermaid species, distinguished by their adaptation to freshwater environments and comparatively decentralised political organisation. Their independent territorial communities cooperate through the Thalassian Concord.
 

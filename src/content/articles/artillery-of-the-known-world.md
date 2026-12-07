@@ -28,6 +28,7 @@ related:
   - misan-military-equipment
   - gnomish-military-golems
   - dwarven-defensive-equipment
+  - mermaid-aquatic-military-equipment
 ---
 **Artillery of the Known World** encompasses several distinct military engineering traditions. Conventional artillery developed through gunpowder technology and industrial manufacture, while magical and biological systems reflect the specialised technologies of individual civilisations.
 
