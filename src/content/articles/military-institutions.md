@@ -44,6 +44,7 @@ related:
   - algonian-military-institutions
   - mesomaic-military-institutions
   - thalassian-military-institutions
+  - military-technology-and-equipment
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -169,7 +170,7 @@ The following references form the planned military institutional collection. Ent
 | [Mesomaic Military Institutions](/Galatonia/articles/mesomaic-military-institutions/) | Maritime and coastal defence; coastal labour legions and political distinctions |
 | [Thalassian Military Institutions](/Galatonia/articles/thalassian-military-institutions/) | Independent Matriarchies and riverine defence; no invented central standing army |
 
-Individual weapons and equipment are addressed separately. The existence of a military institution does not independently establish its equipment allocations, total strength or operational doctrine.
+Individual weapons and equipment are addressed in [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/). The existence of a military institution does not independently establish its equipment allocations, total strength or operational doctrine.
 
 ## Contemporary context
 

@@ -85,10 +85,15 @@ The following source rows were inspected in the stored timeline. They contextual
 | EQP023 | Algonian Military Equipment | algonian-military-equipment | Procurement, research and documented equipment categories |
 | EQP024 | Mermaid Aquatic Military Equipment | mermaid-aquatic-military-equipment | Living arsenals and hybrid equipment; distinguish habitats |
 
+## EQP001 — comparative military technology overview
+
+- Existing national, institutional and general technology articles supply the documented comparative characteristics. All 22 historical source anchors were matched against stored canonical event records. The historical anchors contextualise technological development without dating individual models.
+- The overview links existing institutional and technology material and lists the remaining 23 planned titles without links to unwritten articles. No new original transcript is claimed, no specifications or universal allocations inferred, and no additional canon introduced.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP024 pending.
+Status: source inventory established; EQP001 migrated. EQP002–EQP024 pending.
