@@ -26,6 +26,7 @@ related:
   - ka7-rha
   - ra9-reap
   - ka17-b-amr
+  - ka350-c-tmfg
 ---
 **Military technology and equipment** in the Known World reflect the coexistence of conventional industrial engineering, magical disciplines, extraordinary metallurgy, Golems and cultivated biological systems. These traditions developed unevenly across civilisations and remain distinct in 1762 A.Di.
 
@@ -95,7 +96,7 @@ The following entries form the planned military equipment collection. Titles rem
 | [Ka7 RHA](/Galatonia/articles/ka7-rha/) | Named fictional heavy machine gun |
 | [Ra9 REAP](/Galatonia/articles/ra9-reap/) | Named fictional anti-armour weapon |
 | [Ka17-b AMR](/Galatonia/articles/ka17-b-amr/) | Named fictional anti-materiel rifle |
-| Ka350-c TMFG | Named fictional field gun; suffix pending verification |
+| [Ka350-c TMFG](/Galatonia/articles/ka350-c-tmfg/) | Named fictional field gun; recovered Tebetlin designation |
 | Ka36 T-PAS | Named fictional light mortar |
 | Ka48 RUDMIG | Named fictional medium mortar |
 | Ka10 Carbine | Named fictional bolt-action carbine |

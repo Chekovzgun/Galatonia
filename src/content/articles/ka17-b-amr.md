@@ -20,6 +20,7 @@ related:
   - ra9-reap
   - archon-combat-support-company
   - master-historical-chronology
+  - ka350-c-tmfg
 ---
 The **Ka17-b Rudinsger Anti-Material Rifle**, abbreviated **Ka17-b AMR**, is a conventional specialist firearm of the Archon Sphere. Its designation and non-magical character were established in the original Archon military discussion.
 

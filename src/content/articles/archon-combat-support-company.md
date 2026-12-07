@@ -22,6 +22,7 @@ related:
   - archon-military-equipment
   - ra9-reap
   - ka17-b-amr
+  - ka350-c-tmfg
 ---
 The **Archon Combat Support Company** is one of the seven companies of the standard [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/). Its accepted establishment comprises 231 military personnel. It provides the battalion with dedicated reconnaissance, mortar, anti-material, field gun and engineering elements in addition to the infantry companies' own specialist platoons.
 

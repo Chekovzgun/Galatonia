@@ -27,6 +27,7 @@ related:
   - ka7-rha
   - ra9-reap
   - ka17-b-amr
+  - ka350-c-tmfg
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its documented technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
@@ -75,7 +76,7 @@ The following designations are retained from the Batch 10 migration roster and e
 | [Ka7 RHA](/Galatonia/articles/ka7-rha/) | Named fictional heavy machine gun |
 | [Ra9 REAP](/Galatonia/articles/ra9-reap/) | Named fictional anti-armour weapon |
 | [Ka17-b AMR](/Galatonia/articles/ka17-b-amr/) | Named fictional anti-materiel rifle |
-| Ka350-c TMFG | Named fictional field gun; suffix pending verification |
+| [Ka350-c TMFG](/Galatonia/articles/ka350-c-tmfg/) | Named fictional field gun; recovered Tebetlin designation |
 | Ka36 T-PAS | Named fictional light mortar |
 | Ka48 RUDMIG | Named fictional medium mortar |
 | Ka10 Carbine | Named fictional bolt-action carbine |

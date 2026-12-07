@@ -21,6 +21,7 @@ related:
   - mermaid-biological-technology
   - master-historical-chronology
   - archon-military-equipment
+  - ka350-c-tmfg
 ---
 **Artillery of the Known World** encompasses several distinct military engineering traditions. Conventional artillery developed through gunpowder technology and industrial manufacture, while magical and biological systems reflect the specialised technologies of individual civilisations.
 
