@@ -232,10 +232,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Existing Algonian Tri-City Kingdom, Archon Sphere and Dwarven City-States articles establish specialised military orientation, allied industrial relationships and historical assistance to Human resistance. Canonical event 124 explicitly dates the development of specialised forces to 960–1040 A.Di., with reconnaissance, difficult-terrain operations and independent missions. Ten canonical references were matched against complete event records.
 - Targeted recovery returned summary-level material on procurement and domestic research but no complete original institutional transcript or MIL023 draft. The article is bounded by the existing national material and the chronology. No new formations, ranks, force totals, classified projects, treaties or equipment allocations inferred.
 
+## MIL024 — Mesomaic Military Institutions
+
+- Existing Mesomaic Matriarchy, Oceanic Mermaids, Mesomaic Coastal Territories and Mermaid Biological Technology articles support maritime and coastal defence, the political hierarchy and biological-industrial integration. Targeted prior-conversation retrieval returned no additional original passages.
+- Eighteen canonical event records checked. Coastal Labour Legions (74 A.Di.) and Human Arena Commands (148 A.Di.) predate formal Mesomaic foundation (318 A.Di.); distinguish Oceanic predecessors from the later state. Events 122 and 176 preserve political subordination and the distinction between delegated military authority and ultimate political sovereignty. Events 138, 156, 157, 179, 185 and 198 establish coastal coordination, modernisation and the Doctrine of Established Waters.
+- No modern military ranks, service establishments, fleet composition, current Legion strength or uniform garrison affiliation inferred. Equipment specifications remain reserved for Batch 10.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL023 migrated. MIL024–MIL025 pending.
+Status: source inventory established; MIL001–MIL024 migrated. MIL025 pending.
