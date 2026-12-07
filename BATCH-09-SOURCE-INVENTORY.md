@@ -188,10 +188,16 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Preserve the five-battalion count as typical, not universal. No mandatory mix of the two specialised battalions, separate wholly armoured/artillery regiment, total regimental strength, headquarters allocation or command grade established. The 1,118-person infantry battalion standard does not apply to specialised formations by analogy. Earlier 21:08 UTC material identifies four regiments per division; further division details reserved for MIL016.
 - Six historical references are contextual; no adoption date inferred. No new brigade or operational procedures introduced.
 
+## MIL016 — Division establishment
+
+- Previously inventoried user-attributed Archon Military Lore summary of 24 November 2026 at approximately 21:08 UTC establishes four regiments per division, typical battlefront assignment, broad area-of-operations responsibility and possible employment in lieu of a corps or field army for major missions. Available project summaries corroborate the institutional description. This migration uses the existing inventory and project context; no newly retrieved original transcript is claimed.
+- Preserve four regiments without extrapolating the typical five-battalion regimental organisation into a universal divisional establishment. Divisional headquarters strength, total personnel, command ranks and detailed staff arrangements remain unverified. A mission assigned in lieu of a higher formation does not alter the division's formal echelon. No brigade or additional formation introduced.
+- Six historical references contextualise institutional development without establishing an adoption date. Corps and Field Army Headquarters reserved for MIL017.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL015 migrated. MIL016–MIL025 pending.
+Status: source inventory established; MIL001–MIL016 migrated. MIL017–MIL025 pending.

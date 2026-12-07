@@ -18,6 +18,7 @@ related:
   - archon-armed-forces
   - archon-sphere
   - master-historical-chronology
+  - archon-division
 ---
 The **Archon Regiment** is a permanent land-force formation of the [Archon Sphere](/Galatonia/articles/archon-sphere/). The typical regiment comprises three infantry battalions and two specialised battalions, with the specialised formations augmenting the infantry-heavy regimental structure.
 
@@ -49,7 +50,7 @@ Its personnel strength, command appointments, staff directorates and internal or
 
 ## Relationship to the division
 
-A division comprises four regiments according to the previously inventoried Archon military discussion. The regiment remains a permanent organisational formation within this wider hierarchy. The divisional organisation and its institutional responsibilities are addressed in the dedicated division reference.
+An [Archon Division](/Galatonia/articles/archon-division/) comprises four regiments according to the previously inventoried Archon military discussion. The regiment remains a permanent organisational formation within this wider hierarchy. The divisional organisation and its institutional responsibilities are addressed in that dedicated reference.
 
 See [Military Institutions of the Known World](/Galatonia/articles/military-institutions/) for the wider institutional collection.
 

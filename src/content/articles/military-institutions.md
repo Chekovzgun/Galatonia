@@ -34,6 +34,7 @@ related:
   - archon-combat-support-company
   - archon-logistics-company
   - archon-regiment
+  - archon-division
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -148,7 +149,7 @@ The following references form the planned military institutional collection. Ent
 | [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/) | 231-person establishment and six specialist platoons |
 | [Archon Logistics Company](/Galatonia/articles/archon-logistics-company/) | 194-person establishment and five logistics elements |
 | [Archon Regiment](/Galatonia/articles/archon-regiment/) | Permanent infantry-heavy formation and specialised battalions |
-| Archon Division | Four regiments and battlefront responsibility |
+| [Archon Division](/Galatonia/articles/archon-division/) | Four regiments and battlefront responsibility |
 | Archon Corps and Field Army Headquarters | Limited known corps structure; staff-based field army HQ |
 | Archon Military Communications | Institutional communications roles; cross-link Batch 08 technology |
 | Loretician Military Institutions and Mage Corps | Documented mage integration; detailed establishments deferred |
