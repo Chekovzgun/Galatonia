@@ -131,10 +131,15 @@ The following source rows were inspected in the stored timeline. They contextual
 - Targeted recovery returned author-attributed statements from Archon Military Lore on 23 November 2026 at 21:50:45 UTC (Ra9 Reusable Explosive Armour Penetration System, reusable character) and 21:51:11 UTC (conventional weapon, no Inked Magic). The 24 November 2026 consolidated codex at 02:50:35 UTC supplies classification and institutional context. Further author-attributed material at 09:01:25 UTC and 09:02:07 UTC reconfirms the anti-armour weapon and accepts the fictional Archon technological distinction. These are attributed summaries, not a complete transcript.
 - Six canonical historical rows matched as industrial context rather than model-specific dates. The article preserves the fictional designation, conventional character and Specialist Platoon association. No new manufacturer, technical specification, procurement quantity or introduction date assigned. Detailed engineering, operating and ammunition-allocation information falls outside this article's descriptive scope; original artwork remains reserved for Batch 12.
 
+## EQP010 — Ka17-b AMR
+
+- Targeted recovery returned author-attributed statements from Archon Military Lore on 24 November 2026 at 12:54:24 UTC and 12:57:21 UTC establishing the Ka17-b Rudinsger Anti-Material Rifle designation, .50 calibre and explicitly conventional character. The consolidated codex at 13:38:55 UTC supplies its principal Combat Support Company Anti-Material Platoon association and distinction from heavy-armour equipment. These are attributed summaries, not a complete transcript.
+- Five canonical event rows matched as historical industrial context rather than model-specific dates. Preserve the author's formal spelling Anti-Material while using anti-materiel as the general category. Detailed mechanical and operating information is outside the encyclopaedic entry's scope. No invented specifications, allocations or dates; artwork remains deferred.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP009 migrated. EQP010–EQP024 pending.
+Status: source inventory established; EQP001–EQP010 migrated. EQP011–EQP024 pending.

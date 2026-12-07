@@ -19,6 +19,7 @@ related:
   - archon-infantry-company
   - archon-combat-support-company
   - master-historical-chronology
+  - ka17-b-amr
 ---
 The **Ra9 Reusable Explosive Armour Penetration System**, abbreviated **Ra9 REAP**, is a conventional anti-armour weapon developed by the Archon Sphere. Its designation and reusable character were established by the author in the Archon military discussion.
 
