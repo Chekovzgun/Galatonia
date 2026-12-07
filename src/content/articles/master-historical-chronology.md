@@ -85,6 +85,7 @@ related:
   - archon-infantry-battalion
   - archon-battalion-headquarters-company
   - archon-combat-support-company
+  - archon-logistics-company
 ---
 Chronological span: c. 7000 B.A.–1762 A.Di. Status: Consolidated historical canon Scope: The complete shared history of the known world, incorporating the Elven, Human, Gnomish, Dwarven and Mermaid civilisations.
 

@@ -19,6 +19,7 @@ related:
   - archon-military-ranks-and-uniforms
   - faith-magic
   - master-historical-chronology
+  - archon-logistics-company
 ---
 The **Archon Battalion Headquarters Company** is the headquarters formation of the standard [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/). Its accepted establishment comprises 133 military personnel, distributed between four elements. It incorporates the battalion's principal command appointments and administrative, security, communications and medical personnel.
 
@@ -63,7 +64,7 @@ The earlier consolidated headquarters codex identifies five staff directorates w
 
 These directorate allocations are retained from the recovered assistant consolidation. They are not independently authenticated as direct user-specified allocations. The five directorates account for 30 of the 36 personnel in that consolidation, leaving six personnel outside the directorate subtotal, including the principal command appointments.
 
-The six-person remainder is an arithmetic consequence of the earlier establishment, not a verified individual staff roster. The exact directorate titles, responsibilities and remaining individual appointments could not be recovered in sufficient detail. No names or functions are assigned to the numbered directorates on the basis of external military analogies.
+The six-person remainder is an arithmetic consequence of the earlier establishment, not a verified individual staff roster. The exact directorate titles, responsibilities and remaining individual appointments could not be recovered in sufficient detail. No names or functions are assigned to the numbered directorates on the basis of external military analogies. Subsequently recovered Codex 27 material distinguishes D-IV logistical planning from the implementation responsibilities of the [Archon Logistics Company](/Galatonia/articles/archon-logistics-company/); its formal title remains unverified.
 
 ## Security Element
 
