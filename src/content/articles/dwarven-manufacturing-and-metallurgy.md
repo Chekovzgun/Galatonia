@@ -27,6 +27,7 @@ related:
   - industrial-development-and-technical-exchange
   - dwarven-communal-militias
   - dwarven-defensive-equipment
+  - algonian-military-equipment
 ---
 **Dwarven manufacturing and metallurgy** are founded upon three ancestral disciplines, collectively constituting ordinary Dwarven manufacturing practice. These disciplines are the Runic Smithing of the Ozimanthus, the Mana Imbuement of the Forusins and the Composite Smithing of the Lekoa.
 

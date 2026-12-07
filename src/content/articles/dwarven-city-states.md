@@ -45,6 +45,7 @@ related:
   - dwarven-communal-militias
   - algonian-military-institutions
   - dwarven-defensive-equipment
+  - algonian-military-equipment
 ---
 The **Dwarven City-States** are a collection of independent political communities established by the Dwarven peoples following the Amalgamation.
 

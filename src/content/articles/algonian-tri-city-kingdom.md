@@ -46,6 +46,7 @@ related:
   - military-institutions
   - algonian-military-institutions
   - firearms-of-the-known-world
+  - algonian-military-equipment
 ---
 The **Algonian Tri-City Kingdom**, commonly referred to as Algonia, is the sole exclusively Human kingdom of the contemporary Known World. Established by the Hero Algion following the dissolution of the League of Principalities, the Kingdom comprises the cities of Rukia, Sodono and Revitide.
 
@@ -139,7 +140,7 @@ Algonian military development emphasises specialised forces rather than replicat
 
 Its technological repertoire encompasses carbines, rifles, shotguns, larger-calibre firearms and magically enhanced equipment. Algonia commissions equipment from allied civilisations while maintaining domestic research and development capabilities.
 
-The Kingdom's military-industrial relationships with its allies complement its own specialised technological development. Detailed force establishments, equipment specifications and classified projects remain reserved for dedicated military articles.
+The Kingdom's military-industrial relationships with its allies complement its own specialised technological development. See [Algonian Military Equipment](/Galatonia/articles/algonian-military-equipment/) for the documented equipment repertoire. Detailed force establishments, equipment specifications and classified projects remain unestablished.
 
 ## Contemporary significance
 
