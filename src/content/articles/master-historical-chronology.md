@@ -72,6 +72,31 @@ related:
   - volume-engine
   - mermaid-biological-technology
   - industrial-development-and-technical-exchange
+  - military-institutions
+  - archon-armed-forces
+  - archon-general-headquarters
+  - archon-military-ranks-and-uniforms
+  - archon-infantry-doctrine
+  - archon-standard-infantry-platoon
+  - archon-heavy-gun-teams
+  - archon-infantry-company
+  - archon-company-headquarters-element
+  - archon-specialist-platoon
+  - archon-infantry-battalion
+  - archon-battalion-headquarters-company
+  - archon-combat-support-company
+  - archon-logistics-company
+  - archon-regiment
+  - archon-division
+  - archon-corps-and-field-army-headquarters
+  - archon-military-communications
+  - loretician-military-institutions
+  - misan-military-institutions
+  - gnomish-military-institutions
+  - dwarven-communal-militias
+  - algonian-military-institutions
+  - mesomaic-military-institutions
+  - thalassian-military-institutions
 ---
 Chronological span: c. 7000 B.A.–1762 A.Di. Status: Consolidated historical canon Scope: The complete shared history of the known world, incorporating the Elven, Human, Gnomish, Dwarven and Mermaid civilisations.
 

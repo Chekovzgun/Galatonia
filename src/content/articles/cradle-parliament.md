@@ -36,6 +36,8 @@ related:
   - aux-computer
   - aux-communications-networks
   - industrial-development-and-technical-exchange
+  - military-institutions
+  - gnomish-military-institutions
 ---
 The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation.
 

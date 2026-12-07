@@ -18,6 +18,7 @@ related:
   - master-historical-chronology
   - formulaic-magic
   - inked-magic
+  - loretician-military-institutions
 ---
 **Incantation Magic** is one of the four documented magical disciplines of the Known World. It produces magical effects through spoken words and the expenditure of the practitioner's internal mana.
 

@@ -21,6 +21,7 @@ related:
   - gnomish-historical-chronology
   - master-historical-chronology
   - aux-letter-sender
+  - gnomish-military-institutions
 ---
 **Golems** are magical constructs associated with the Gnomish engineering tradition. They have historically served in labour, communications, construction, logistics and specialised industrial and military roles. The Gnomes inherited magi-technological knowledge from their ancestral realities and adapted Golem technology to the conditions of the Known World.
 

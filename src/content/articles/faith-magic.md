@@ -18,6 +18,8 @@ related:
   - seleminism
   - religion-and-pantheons
   - master-historical-chronology
+  - archon-infantry-battalion
+  - archon-battalion-headquarters-company
 ---
 **Faith Magic** is one of the four documented magical disciplines of the Known World. Through prayer or ritual, worshippers act as conduits for the power of surviving deities. The potency of this magic depends upon the power of the deity concerned following the Amalgamation.
 

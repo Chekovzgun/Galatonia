@@ -36,6 +36,8 @@ related:
   - master-historical-chronology
   - gorgonian-faith
   - radio-communications
+  - military-institutions
+  - loretician-military-institutions
 ---
 The **Loretician Empire** is a major Elven political entity of the Known World, descended from the matriarchal communities of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/).
 
@@ -155,7 +157,7 @@ The Empire also possesses specialised magically enhanced ammunition, representin
 
 Loretician artillery principally employs towed platforms, with magical systems contributing to their operation and stabilisation.
 
-Detailed weapon classifications, specifications and military organisation are reserved for the dedicated Loretician military articles.
+The documented institutional organisation is addressed in [Loretician Military Institutions and Mage Corps](/Galatonia/articles/loretician-military-institutions/). Detailed weapon classifications and specifications remain reserved for the military technology collection.
 
 ### Magical detection systems
 

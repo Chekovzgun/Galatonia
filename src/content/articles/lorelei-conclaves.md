@@ -30,6 +30,7 @@ related:
   - elven-historical-chronology
   - dwarven-historical-chronology
   - master-historical-chronology
+  - loretician-military-institutions
 ---
 The **Lorelei Conclaves** were a collection of matriarchal Elven communities that emerged during the pre-recorded Age of Clans.
 

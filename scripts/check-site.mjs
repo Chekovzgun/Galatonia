@@ -17,7 +17,8 @@ const chronology = ["concordant-calendar","months-of-the-year","days-of-the-week
 const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-faith', 'paradisian-pantheon', 'seleminism', 'tidal-pantheon', 'church-of-the-one-eyed-serpent'];
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
-routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology].map(id => 'articles/' + id + '/'));
+const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon', 'archon-infantry-battalion', 'archon-battalion-headquarters-company', 'archon-combat-support-company', 'archon-logistics-company', 'archon-regiment', 'archon-division', 'archon-corps-and-field-army-headquarters', 'archon-military-communications', 'loretician-military-institutions', 'misan-military-institutions', 'gnomish-military-institutions', 'dwarven-communal-militias', 'algonian-military-institutions', 'mesomaic-military-institutions', 'thalassian-military-institutions'];
+routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
@@ -52,8 +53,8 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 
 // Validate the reciprocal relationship graph for all migrated batches.
-const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology];
-assert.equal(articleIds.length, 93);
+const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military];
+assert.equal(articleIds.length, 118);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -260,3 +261,199 @@ for (const id of technology) {
   assert.equal(refs.length, new Set(refs).size, id + ': duplicate canonical event row');
 }
 console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles, draft status and overview links.');
+
+// Military migration: source-matched history, editorial status and overview links.
+const militaryReferenceCounts = [18, 14, 9, 3, 8, 5, 5, 5, 5, 5, 6, 5, 5, 6, 6, 6, 6, 5, 11, 11, 5, 6, 10, 18, 18];
+let militaryReferences = 0;
+const militaryOverview = await sourceArticle('military-institutions');
+for (const [index, id] of military.entries()) {
+  const article = await sourceArticle(id);
+  assert.match(article, /^section: military$/m);
+  assert.match(article, /^status: placeholder$/m);
+  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
+  if (index) assert.ok(militaryOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing military overview link: ' + id);
+  const rows = [...article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+  assert.equal(rows.length, militaryReferenceCounts[index], id + ': historical reference count');
+  assert.equal(new Set(rows.map(m=>m[3])).size, rows.length, id + ': duplicate historical row');
+  for (const [, date, title, eventId] of rows) {
+    const event = canonical.events.find(e => e.id === eventId);
+    assert.ok(event, id + ': unknown event ' + eventId);
+    assert.equal(date, event.date.label);
+    assert.equal(title, event.title);
+  }
+  militaryReferences += rows.length;
+}
+assert.equal(military.length, 25);
+assert.equal(militaryReferences, 201);
+console.log('Verified ' + militaryReferences + ' canonical event rows across ' + military.length + ' military articles, draft status and overview links.');
+
+// Preserve the definitive enlisted chart rather than earlier artwork revisions.
+const rankSource = await sourceArticle('archon-military-ranks-and-uniforms');
+assert.ok(rankSource.includes('| Corporal | Cpl | 2 | Yes | 0 |'));
+assert.ok(rankSource.includes('| Second Sergeant | 2SG | 3 | Yes | 1 |'));
+assert.ok(rankSource.includes('| First Sergeant | 1SG | 3 | Yes | 2 |'));
+assert.ok(rankSource.includes('| Master Sergeant | M.Sgt | 3 | Yes | 3 |'));
+assert.ok(rankSource.includes('| Company Sergeant Major | CSM | 3 | Yes | 3 | Separate CSM pin worn on the tunic |'));
+assert.ok(rankSource.includes('| Sergeant Major of the Army | SMA | 3 | No | 0 | Star with oak-leaf wreath |'));
+assert.match(rankSource, /All enlisted chevrons point downwards/);
+// Preserve the definitive commissioned officer chart supplied on 7 December 2026.
+assert.ok(rankSource.includes("| Junior Officers | Second Lieutenant | 2LT | One horizontal bar |"));
+assert.ok(rankSource.includes("| Junior Officers | First Lieutenant | 1LT | Two horizontal bars |"));
+assert.ok(rankSource.includes("| Junior Officers | Lieutenant | LT | Three horizontal bars |"));
+assert.ok(rankSource.includes("| Junior Officers | Captain | CPT | Four horizontal bars |"));
+assert.ok(rankSource.includes("| Field Officers | Major | MAJ | One star |"));
+assert.ok(rankSource.includes("| Field Officers | Lieutenant Colonel | LTC | Two horizontal stars |"));
+assert.ok(rankSource.includes("| Field Officers | Colonel | COL | Three stars arranged in a triangle |"));
+assert.ok(rankSource.includes("| General Officers | Brigadier General | BGEN | One star with oak leaves |"));
+assert.ok(rankSource.includes("| General Officers | Major General | MGEN | Two horizontal stars with oak leaves |"));
+assert.ok(rankSource.includes("| General Officers | Lieutenant General | LTGEN | Three stars arranged in a triangle with oak leaves |"));
+assert.ok(rankSource.includes("| General Officers | General | GEN | Four stars arranged in a diamond with oak leaves |"));
+assert.match(rankSource, /three grade groups/);
+assert.match(rankSource, /common golden fastening button/);
+
+// Preserve the established formal organisational level and doctrinal identity.
+const infantryDoctrine = await sourceArticle('archon-infantry-doctrine');
+assert.match(infantryDoctrine, /platoon constitutes the smallest formally recognised tactical unit/);
+assert.match(infantryDoctrine, /two Riflemen Teams and two Heavy Gun Teams/);
+assert.match(infantryDoctrine, /volume of fire and movement/);
+
+// Verify the recovered standard platoon establishment and appointments.
+const platoonSource = await sourceArticle('archon-standard-infantry-platoon');
+assert.ok(platoonSource.includes('| HQ Riflemen Team | 10 | Lieutenant (LT), platoon commander |'));
+assert.ok(platoonSource.includes('| Riflemen Team | 9 | Platoon Sergeant, usually First Sergeant (1SG) |'));
+assert.ok(platoonSource.includes('| Senior Heavy Gun Team | 4 | Second Sergeant (2SG) |'));
+assert.ok(platoonSource.includes('| Junior Heavy Gun Team | 4 | Corporal (Cpl) |'));
+assert.equal([10, 9, 4, 4].reduce((sum, n) => sum + n, 0), 27);
+assert.ok(platoonSource.includes('| **Total** | **27** |'));
+
+// Verify the documented HG Team establishment.
+const hgSource = await sourceArticle('archon-heavy-gun-teams');
+for (const row of ['| Gunner | 1 |', '| Assistant gunner | 1 |', '| Riflemen | 2 |', '| **Total per team** | **4** |', '| Senior Heavy Gun Team | 4 | Second Sergeant (2SG) |', '| Junior Heavy Gun Team | 4 | Corporal (Cpl) |', '| **Combined establishment** | **8** |']) assert.ok(hgSource.includes(row), 'Missing HG establishment row: ' + row);
+assert.equal(1 + 1 + 2, 4);
+assert.equal(2 * 4, 8);
+
+// Verify the standard company establishment, including headquarters appointments.
+const infantryCompanySource = await sourceArticle('archon-infantry-company');
+for (const row of ['| Headquarters Element | 1 | 32 | 32 |', '| Assault Element (standard allocation) | 2 | 27 | 54 |', '| Specialist Element | 1 | 27 | 27 |', '| Reserve Element (standard allocation) | 1 | 27 | 27 |', '| **Total** | **5** | — | **140** |', '| Company Commander | Captain (CPT) |', '| Executive Officer | Senior Lieutenant (LT) |', '| Company Sergeant Major (CSM) | Master Sergeant (M.Sgt) |']) assert.ok(infantryCompanySource.includes(row), 'Missing company establishment row: ' + row);
+assert.equal(32 + 4 * 27, 140);
+assert.match(infantryCompanySource, /included in the headquarters establishment and are not counted again/);
+
+// Preserve the headquarters strength and its unresolved internal allocation.
+const companyHQSource = await sourceArticle('archon-company-headquarters-element');
+assert.ok(companyHQSource.includes('"Personnel": "32"'));
+assert.ok(companyHQSource.includes('| **Total headquarters establishment** | | **32** |'));
+assert.match(companyHQSource, /All three command appointments are included in the 32-person strength/);
+assert.match(companyHQSource, /Individual strengths not verified/);
+assert.match(companyHQSource, /not a newly confirmed team roster/);
+assert.equal(32 + 4 * 27, 140);
+
+// Verify the specialist platoon establishment and distinguish recovered consolidation.
+const specialistSource = await sourceArticle('archon-specialist-platoon');
+for (const row of ['| HQ Riflemen Team | 10 | Earlier consolidated establishment |', '| Riflemen Team | 9 | Earlier consolidated establishment |', '| First Specialist Team | 4 | User-established composition |', '| Second Specialist Team | 4 | User-established composition |', '| **Total** | **27** | User-established strength |', '| Sapper | 1 |', '| Explosives technician | 1 |', '| Anti-armour specialist | 1 |', '| Ammunition bearer | 1 |', '| First Specialist Team leader | Second Sergeant (2SG) |', '| Second Specialist Team leader | Corporal (Cpl) |']) assert.ok(specialistSource.includes(row), 'Missing specialist establishment row: ' + row);
+assert.equal(10 + 9 + 4 + 4, 27);
+assert.equal([...specialistSource.matchAll(/^\| Riflemen \| 2 \|$/gm)].length, 2);
+assert.match(specialistSource, /not separately restated by the user/);
+
+// Preserve the accepted standard infantry battalion establishment.
+const battalionSource = await sourceArticle('archon-infantry-battalion');
+for (const row of ['| Headquarters Company | 1 | 133 | 133 |', '| Infantry Companies | 4 | 140 | 560 |', '| Combat Support Company | 1 | 231 | 231 |', '| Logistics Company | 1 | 194 | 194 |', '| **Total** | **7** | — | **1,118** |', '| Battalion Commander | Lieutenant Colonel (LTC) |', '| Executive Officer | Major (MAJ) |', '| Battalion Sergeant Major | Master Sergeant (M.Sgt) |']) assert.ok(battalionSource.includes(row), 'Missing battalion establishment row: ' + row);
+assert.equal(133 + 4 * 140 + 231 + 194, 1118);
+assert.match(battalionSource, /exclusion from the military personnel count/);
+assert.match(battalionSource, /does not incorporate specialised armour or artillery battalions/);
+
+// Preserve the accepted HQ company establishment and consolidation-level directorate allocation.
+const battalionHQSource = await sourceArticle('archon-battalion-headquarters-company');
+for (const row of ['| Command and Administration | 36 |', '| Security | 27 |', '| Communications | 30 |', '| Medical | 40 |', '| **Total** | **133** |', '| D-I | 6 |', '| D-II | 6 |', '| D-III | 8 |', '| D-IV | 6 |', '| D-V | 4 |', '| **Directorate subtotal** | **30** |']) assert.ok(battalionHQSource.includes(row), 'Missing battalion HQ row: ' + row);
+assert.equal(36 + 27 + 30 + 40, 133);
+assert.equal(6 + 6 + 8 + 6 + 4, 30);
+assert.match(battalionHQSource, /not a verified individual staff roster/);
+assert.match(battalionHQSource, /Seconded Faith Healers are excluded from both totals/);
+
+// Verify the accepted combat support company total and recovered component establishment.
+const combatSupportSource = await sourceArticle('archon-combat-support-company');
+for (const row of ["| Headquarters Element | 29 |","| Reconnaissance Platoon | 38 |","| Light Mortar Platoon | 38 |","| Medium Mortar Platoon | 26 |","| Anti-Material Platoon | 38 |","| Field Gun Platoon | 26 |","| Combat Engineering Platoon | 36 |","| **Total** | **231** |"]) assert.ok(combatSupportSource.includes(row), 'Missing combat support row: ' + row);
+assert.equal(29 + 38 + 38 + 26 + 38 + 26 + 36, 231);
+assert.match(combatSupportSource, /consolidation-level provenance/);
+
+// Verify the accepted logistics company establishment and preserved provenance.
+const logisticsSource = await sourceArticle('archon-logistics-company');
+for (const row of ["| Headquarters Element | 24 |","| Supply Element | 40 |","| Transportation Element | 60 |","| Maintenance and Recovery Element | 40 |","| Mana Sustainment Element | 30 |","| **Total** | **194** |"]) assert.ok(logisticsSource.includes(row), 'Missing logistics row: ' + row);
+assert.equal(24 + 40 + 60 + 40 + 30, 194);
+assert.match(logisticsSource, /planning responsibilities of D-IV/);
+assert.match(logisticsSource, /consolidation-level provenance/);
+
+// Verify the typical regiment composition and preserve the limits of its establishment.
+const regimentSource = await sourceArticle('archon-regiment');
+for (const row of ['| Infantry Battalions | 3 |', '| Specialised Battalions | 2 |', '| **Typical battalion total** | **5** |']) assert.ok(regimentSource.includes(row), 'Missing regiment row: ' + row);
+assert.equal(3 + 2, 5);
+assert.match(regimentSource, /typical rather than an independently verified universal establishment/);
+assert.match(regimentSource, /headquarters does not possess company status/);
+assert.match(regimentSource, /strength of a complete regiment is not established/);
+
+// Verify the established division structure and limits of its documented establishment.
+const divisionSource = await sourceArticle('archon-division');
+assert.ok(divisionSource.includes('| Regiments | 4 |'));
+assert.match(divisionSource, /battlefront or a wide area of operations/);
+assert.match(divisionSource, /in lieu of a corps or field army/);
+assert.match(divisionSource, /does not independently establish a fixed divisional battalion count or personnel total/);
+
+// Preserve the higher-command institutional distinctions and unresolved establishments.
+const corpsSource = await sourceArticle('archon-corps-and-field-army-headquarters');
+assert.match(corpsSource, /A corps comprises multiple divisions/);
+assert.match(corpsSource, /Field Army Headquarters are large institutions composed of staff appointments/);
+assert.match(corpsSource, /usually housed within the existing structure of one of its constituent corps/);
+assert.match(corpsSource, /personnel from General Headquarters are drafted and reassigned to Field Army positions/);
+assert.match(corpsSource, /does not establish a standard number of divisions per corps/);
+
+// Preserve Archon communications roles and their source limitations.
+const militaryCommunicationsSource = await sourceArticle('archon-military-communications');
+assert.ok(militaryCommunicationsSource.includes('| Conventional radio | Voice communications |'));
+assert.ok(militaryCommunicationsSource.includes('| Aux systems | Written communications and administration |'));
+assert.match(militaryCommunicationsSource, /Four-person Communications Team \(earlier project summary\)/);
+assert.match(militaryCommunicationsSource, /30-person Communications Element/);
+assert.match(militaryCommunicationsSource, /Network separation does not independently establish encryption/);
+
+// Preserve the documented Loretician military tradition and its editorial limits.
+const loreticianMilitarySource = await sourceArticle('loretician-military-institutions');
+assert.match(loreticianMilitarySource, /Mage Corps in lieu of infantry mortars/);
+assert.match(loreticianMilitarySource, /does not establish the absence of conventional artillery/);
+assert.match(loreticianMilitarySource, /not transferred to the Loretician Empire by analogy/);
+
+// Preserve the documented Misan mercenary tradition and limits of institutional knowledge.
+const misanMilitarySource = await sourceArticle('misan-military-institutions');
+assert.match(misanMilitarySource, /Paradisian mercenary organisations as important military and political institutions/);
+assert.match(misanMilitarySource, /precise division of responsibilities between government-controlled forces and contracted formations remains unestablished/);
+assert.match(misanMilitarySource, /geographical overlap does not establish political or military subordination/);
+
+const gnomishMilitarySource = await sourceArticle('gnomish-military-institutions');
+assert.match(gnomishMilitarySource, /without constituting a sovereign central military authority/);
+assert.match(gnomishMilitarySource, /War Bloc coordinated defensive recommendations/);
+
+const dwarvenMilitiaSource = await sourceArticle('dwarven-communal-militias');
+assert.match(dwarvenMilitiaSource, /protection of settlements and communities rather than extensive standing expeditionary armies/);
+assert.match(dwarvenMilitiaSource, /without imposing absolute neutrality or prohibiting independent commercial relationships/);
+assert.match(dwarvenMilitiaSource, /does not establish a central military command/);
+
+// Preserve the documented Algonian specialised military tradition and its limits.
+const algonianMilitarySource = await sourceArticle('algonian-military-institutions');
+assert.match(algonianMilitarySource, /960–1040 A\.Di\./);
+assert.match(algonianMilitarySource, /reconnaissance, difficult-terrain operations and independent missions/);
+assert.match(algonianMilitarySource, /does not establish a common military command/);
+assert.match(algonianMilitarySource, /personnel establishments and equipment allocations remain unestablished/);
+
+// Preserve the documented Mesomaic institutions and political distinction.
+const mesomaicMilitarySource = await sourceArticle('mesomaic-military-institutions');
+assert.match(mesomaicMilitarySource, /Coastal Labour Legions were established in 74 A\.Di\./);
+assert.match(mesomaicMilitarySource, /preceding the formal foundation of the Matriarchy/);
+assert.match(mesomaicMilitarySource, /distinction between delegated military authority and ultimate political sovereignty/);
+assert.match(mesomaicMilitarySource, /Doctrine of Established Waters/);
+assert.match(mesomaicMilitarySource, /do not independently establish a corresponding modern military rank hierarchy/);
+
+// Preserve Thalassian autonomy and the limits of collective authority.
+const thalassianMilitarySource = await sourceArticle('thalassian-military-institutions');
+assert.match(thalassianMilitarySource, /forum for negotiation rather than a sovereign military authority/);
+assert.match(thalassianMilitarySource, /does not establish a central standing army, a universal mutual-defence obligation/);
+assert.match(thalassianMilitarySource, /Geographical overlap does not establish political or military subordination/);
+assert.match(thalassianMilitarySource, /not a verified founding date/);
+
+assert.match(algonianMilitarySource, /centralised procurement/);

@@ -43,6 +43,16 @@ related:
   - radio-communications
   - powered-aviation
   - volume-engine
+  - military-institutions
+  - archon-armed-forces
+  - archon-general-headquarters
+  - archon-military-ranks-and-uniforms
+  - archon-infantry-doctrine
+  - archon-standard-infantry-platoon
+  - archon-regiment
+  - archon-division
+  - archon-corps-and-field-army-headquarters
+  - algonian-military-institutions
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
 
@@ -179,23 +189,23 @@ By 1762 A.Di., the Sphere's technological development belongs to the Modern Age,
 
 ## Military institutions
 
-The Archon military constitutes an established national defence institution incorporating land, maritime and aerial service branches.
+The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) constitute an established national defence institution incorporating land, maritime and aerial service branches.
 
 ### General Headquarters
 
-General Headquarters oversees national defence, institutional training, military doctrine, mobilisation, procurement and coordination between service branches.
+[General Headquarters](/Galatonia/articles/archon-general-headquarters/) oversees national defence, institutional training, military doctrine, mobilisation, procurement and coordination between service branches.
 
 Its peacetime establishment remains comparatively lean, expanding its operational responsibilities through wartime mobilisation and the reassignment of personnel to Field Army Headquarters.
 
 ### Land forces
 
-Archon land forces possess an established hierarchy of formations encompassing platoons, companies, battalions, regiments, divisions and corps.
+Archon land forces possess an established hierarchy of formations encompassing platoons, companies, battalions, [regiments](/Galatonia/articles/archon-regiment/), [divisions](/Galatonia/articles/archon-division/) and corps.
 
-The platoon constitutes the smallest formal tactical unit, with smaller teams organised according to operational requirements.
+The [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) constitutes the smallest formal tactical unit, with smaller teams organised according to operational requirements.
 
-Archon infantry doctrine emphasises sustained firepower in support of manoeuvre.
+[Archon infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/) emphasises sustained firepower in support of manoeuvre.
 
-Detailed military establishments, equipment classifications, rank structures and institutional responsibilities are addressed in the dedicated Archon military articles.
+Detailed military establishments, equipment classifications, [rank structures](/Galatonia/articles/archon-military-ranks-and-uniforms/) and institutional responsibilities are addressed in the dedicated Archon military articles.
 
 ## International relations
 
