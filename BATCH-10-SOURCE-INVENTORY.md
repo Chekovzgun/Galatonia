@@ -100,10 +100,15 @@ The following source rows were inspected in the stored timeline. They contextual
 - Existing national, military institution and biological technology articles establish Loretician towed artillery, Misan comparatively small self-propelled platforms, Dwarven static artillery, Archon organic mortar and field gun elements, and Mermaid living artillery and hybrid coastal defences. Earlier project summaries identify Archon towed and Gnomish self-propelled equipment as provisional source leads; no newly recovered complete transcript is claimed.
 - Seventeen canonical event rows matched, including living arsenals, international gunpowder adoption, Golem integration and historical industrialisation. No invented model, introduction date, technical specification or equipment establishment assigned. The general overview does not substitute for dedicated fictional equipment entries.
 
+## EQP004 — military transport and mechanisation
+
+- Existing Dwarven Railways, Automobiles, Powered Aviation, Volume Engine, Archon Logistics Company, Misan Republic and Mermaid Biological Technology articles establish transport traditions and institutional context. Seventeen canonical event rows matched against the master chronology, including railway development, practical automobiles, aviation, hybrid aquatic transport and military mechanisation.
+- Distinguish civilian origins from subsequent military adoption, and general equipment categories from specific vehicle models. Retain the Volume Engine's provisional engineering status and the distinction between Oceanic and River Mermaid technology. No new original transcript claimed; no invented models, fleet inventories, manufacturers, technical specifications or equipment allocations.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001–EQP003 migrated. EQP004–EQP024 pending.
+Status: source inventory established; EQP001–EQP004 migrated. EQP005–EQP024 pending.

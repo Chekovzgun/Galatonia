@@ -23,6 +23,7 @@ related:
   - galatonia-in-1762
   - master-historical-chronology
   - industrial-development-and-technical-exchange
+  - military-transport-and-mechanisation
 ---
 **Automobiles** are self-propelled road vehicles developed by Dwarven engineers for transportation beyond fixed railway networks. Their invention emerged from earlier locomotive engineering and the particular requirements of Dwarven surface settlements.
 

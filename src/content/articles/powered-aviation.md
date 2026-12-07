@@ -23,6 +23,7 @@ related:
   - volume-engine
   - industrial-development-and-technical-exchange
   - archon-armed-forces
+  - military-transport-and-mechanisation
 ---
 **Powered aviation** comprises the technologies developed to sustain and propel aircraft within the Known World. Its emergence is dated to 1551–1575 A.Di., when Gnomish aerodynamic experimentation and Dwarven engine technology contributed to the development of powered aircraft.
 

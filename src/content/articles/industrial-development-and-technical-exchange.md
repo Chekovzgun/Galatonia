@@ -25,6 +25,7 @@ related:
   - galatonia-in-1762
   - master-historical-chronology
   - military-technology-and-equipment
+  - military-transport-and-mechanisation
 ---
 **Industrial development and technical exchange** describe the historical transformation of production and engineering in the Known World through the recovery of ancestral knowledge, mechanisation, professional cooperation and the exchange of technologies between civilisations.
 
