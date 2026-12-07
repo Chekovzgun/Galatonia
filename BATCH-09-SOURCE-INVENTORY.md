@@ -230,11 +230,11 @@ The following are contextual source anchors verified by ID/title/date in the sto
 ## MIL023 — Algonian Military Institutions
 
 - Existing Algonian Tri-City Kingdom, Archon Sphere and Dwarven City-States articles establish specialised military orientation, allied industrial relationships and historical assistance to Human resistance. Canonical event 124 explicitly dates the development of specialised forces to 960–1040 A.Di., with reconnaissance, difficult-terrain operations and independent missions. Ten canonical references were matched against complete event records.
-- Targeted recovery returned summary-level material on procurement and domestic research but no complete original institutional transcript or MIL023 draft. The article is bounded by the existing national material and the chronology. No new formations, ranks, force totals, classified projects, treaties or equipment allocations inferred.
+- Acceptance-stage recovery retrieved user-attributed summaries from 18 November 2026 at 16:33–16:38 UTC and 23 November 2026 at 11:18–11:19 UTC, establishing versatile specialised formations, centralised procurement, commissions from allies and neighbours, modification of existing weapons and independent research and development. No complete original transcript is claimed. The earlier assistant draft's classified programme is not independently authenticated. The article is bounded by the existing national material and the chronology. No new formations, ranks, force totals, classified projects, treaties or equipment allocations inferred.
 
 ## MIL024 — Mesomaic Military Institutions
 
-- Existing Mesomaic Matriarchy, Oceanic Mermaids, Mesomaic Coastal Territories and Mermaid Biological Technology articles support maritime and coastal defence, the political hierarchy and biological-industrial integration. Targeted prior-conversation retrieval returned no additional original passages.
+- Existing Mesomaic Matriarchy, Oceanic Mermaids, Mesomaic Coastal Territories and Mermaid Biological Technology articles support maritime and coastal defence, the political hierarchy and biological-industrial integration. No additional original user-attributed passages were recovered for MIL024.
 - Eighteen canonical event records checked. Coastal Labour Legions (74 A.Di.) and Human Arena Commands (148 A.Di.) predate formal Mesomaic foundation (318 A.Di.); distinguish Oceanic predecessors from the later state. Events 122 and 176 preserve political subordination and the distinction between delegated military authority and ultimate political sovereignty. Events 138, 156, 157, 179, 185 and 198 establish coastal coordination, modernisation and the Doctrine of Established Waters.
 - No modern military ranks, service establishments, fleet composition, current Legion strength or uniform garrison affiliation inferred. Equipment specifications remain reserved for Batch 10.
 
@@ -250,4 +250,11 @@ Each article uses the established military section, placeholder status, source-b
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: MIL001–MIL025 migrated; article migration complete. Editorial audit, full CI validation, pull request review and author approval pending.
+## Acceptance-stage source and structural audit
+
+- All 25 migrated articles were individually retrieved from commit 5e71f510 and checked against the canonical timeline data: 201 historical reference rows matched event ID, date and title; no within-article duplicate rows, missing master chronology links or incorrect military section/draft metadata were found. The 25 articles contain 231 outgoing related-article references. Reciprocal relationships between military entries and their existing related articles were inspected. The expected 118 migrated reference articles exclude the separately registered history-index page; 131 static routes are expected.
+- Confirmed the canonical timeline JSON is unchanged from the main baseline and the master chronology article body is unchanged; only related-article metadata was extended. Preserved the definitive commissioned officer chart and the established personnel totals. Full build, rendered routes and repository-wide validation remain subject to CI.
+- Acceptance-stage recovery supports the Algonian procurement clarification documented above. It also surfaced a possible mixed military/civilian General Headquarters establishment and figures of 8,000 directorate personnel and 9,186 total. A focused follow-up recovery did not substantiate those figures or their explicit author acceptance. Record them as an unresolved provenance lead, not established canon or a new establishment; MIL003 retains its existing bounded account pending reliable source verification.
+- Mesomaic and Thalassian detailed establishments remain unspecified. The DSR remains explicitly deferred. The migration retains placeholder status and does not independently authenticate every historical narrative or original artwork.
+
+Status: MIL001–MIL025 migrated; source-level structural audit complete. Full CI validation, pull request review and author approval pending.

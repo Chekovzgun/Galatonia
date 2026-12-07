@@ -45,7 +45,7 @@ Algonia's opposition to Gnomish indenture and its support for Human resistance m
 
 ## Procurement and research
 
-The existing national article documents the commissioning of equipment from allied civilisations alongside domestic research and development, including magically enhanced equipment. These arrangements complement Algonia's specialised military orientation.
+The existing national article and recovered user-attributed descriptions document centralised procurement, equipment commissions from allied and neighbouring civilisations, modification of existing weapons and domestic research and development. These arrangements complement Algonia's specialised military orientation, including its established emphasis on special forces.
 
 The existence of foreign commissions does not establish the exclusive dependence of Algonian forces upon foreign manufacture. Individual equipment specifications and the details of classified projects remain outside the scope of this institutional entry.
 
@@ -74,4 +74,4 @@ The military organisations of the Archon Sphere and Dwarven city-states are not 
 
 Historical dates and event titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Algonian Tri-City Kingdom, Archon Sphere and Dwarven City-States articles provide supplementary political and industrial context. Event 124 expressly establishes the specialised military tradition and its historical development; the other historical references contextualise the Kingdom's sovereignty and relationships.
 
-Targeted prior-conversation recovery returned summary-level material on Algonian firearms procurement and research, but no complete original institutional transcript or MIL023 draft. This article therefore retains draft status. No new formations, ranks, personnel totals, classified projects or contemporary conflicts are introduced.
+The acceptance-stage conversation recovery provides user-attributed summaries from 18 November 2026 at 16:33–16:38 UTC and 23 November 2026 at 11:18–11:19 UTC, supporting versatile specialised formations, centralised procurement, foreign commissions, modification and domestic research. These are attributed summaries rather than complete original transcripts. Earlier assistant descriptions of classified programmes are not treated as independent confirmation. This article therefore retains draft status. No new formations, ranks, personnel totals, classified projects or contemporary conflicts are introduced.

@@ -70,7 +70,7 @@ See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-techn
 
 ## Distinction from Mesomaic institutions
 
-Although River and Oceanic Mermaids share ancestral martial and biological traditions, their political arrangements differ substantially. The centralised hierarchy of the [Mesomaic Military Institutions](/Galatonia/articles/mesomaic-military-institutions/) is not transferred to the Thalassian Concord by analogy.
+Although River and Oceanic Mermaids share ancestral martial and biological traditions, their political arrangements differ substantially. The centralised Mesomaic hierarchy described in [Mesomaic Military Institutions](/Galatonia/articles/mesomaic-military-institutions/) is not transferred to the Thalassian Concord by analogy.
 
 The Mesomaic political ranks, Vote of Pursuance, Coastal Labour Legions and Doctrine of Established Waters are not established as Thalassian institutions.
 

@@ -283,6 +283,8 @@ for (const [index, id] of military.entries()) {
   }
   militaryReferences += rows.length;
 }
+assert.equal(military.length, 25);
+assert.equal(militaryReferences, 201);
 console.log('Verified ' + militaryReferences + ' canonical event rows across ' + military.length + ' military articles, draft status and overview links.');
 
 // Preserve the definitive enlisted chart rather than earlier artwork revisions.
@@ -453,3 +455,5 @@ assert.match(thalassianMilitarySource, /forum for negotiation rather than a sove
 assert.match(thalassianMilitarySource, /does not establish a central standing army, a universal mutual-defence obligation/);
 assert.match(thalassianMilitarySource, /Geographical overlap does not establish political or military subordination/);
 assert.match(thalassianMilitarySource, /not a verified founding date/);
+
+assert.match(algonianMilitarySource, /centralised procurement/);
