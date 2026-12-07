@@ -17,6 +17,7 @@ related:
   - council-of-city-elders
   - dwarven-manufacturing-and-metallurgy
   - master-historical-chronology
+  - firearms-of-the-known-world
 ---
 **Dwarven communal militias** constitute an important component of the defensive institutions maintained by the autonomous [Dwarven City-States](/Galatonia/articles/dwarven-city-states/). Their military tradition emphasises the protection of settlements and communities rather than extensive standing expeditionary armies.
 

@@ -38,6 +38,7 @@ related:
   - radio-communications
   - military-institutions
   - loretician-military-institutions
+  - firearms-of-the-known-world
 ---
 The **Loretician Empire** is a major Elven political entity of the Known World, descended from the matriarchal communities of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/).
 

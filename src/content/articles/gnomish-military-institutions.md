@@ -15,6 +15,7 @@ related:
   - gnomish-magi-technology
   - golems
   - master-historical-chronology
+  - firearms-of-the-known-world
 ---
 **Gnomish military institutions** reflect the independent communities, enterprises and specialist associations of the Cradle. The [Cradle Parliament](/Galatonia/articles/cradle-parliament/) coordinates relevant expertise without constituting a sovereign central military authority.
 

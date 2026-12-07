@@ -25,6 +25,7 @@ related:
   - mesomaic-military-institutions
   - thalassian-military-institutions
   - military-technology-and-equipment
+  - firearms-of-the-known-world
 ---
 **Mermaid biological technology** encompasses the cultivation and specialised employment of aquatic organisms for practical purposes. Its foundations precede the Amalgamation and remain central to the technological traditions of both Oceanic and River Mermaids.
 

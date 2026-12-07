@@ -18,7 +18,7 @@ const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-fai
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
 const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon', 'archon-infantry-battalion', 'archon-battalion-headquarters-company', 'archon-combat-support-company', 'archon-logistics-company', 'archon-regiment', 'archon-division', 'archon-corps-and-field-army-headquarters', 'archon-military-communications', 'loretician-military-institutions', 'misan-military-institutions', 'gnomish-military-institutions', 'dwarven-communal-militias', 'algonian-military-institutions', 'mesomaic-military-institutions', 'thalassian-military-institutions'];
-const equipment = ['military-technology-and-equipment'];
+const equipment = ['military-technology-and-equipment', 'firearms-of-the-known-world'];
 routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
@@ -55,7 +55,7 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 // Validate the reciprocal relationship graph for all migrated batches.
 const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment];
-assert.equal(articleIds.length, 119);
+assert.equal(articleIds.length, 120);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -460,7 +460,7 @@ assert.match(thalassianMilitarySource, /not a verified founding date/);
 assert.match(algonianMilitarySource, /centralised procurement/);
 
 // Equipment migration: canonical references, editorial status and overview links.
-const equipmentReferenceCounts = [22];
+const equipmentReferenceCounts = [22, 12];
 let equipmentReferences = 0;
 const equipmentOverview = await sourceArticle('military-technology-and-equipment');
 for (const [index, id] of equipment.entries()) {
@@ -484,3 +484,8 @@ console.log('Verified ' + equipmentReferences + ' canonical event rows across ' 
 assert.match(equipmentOverview, /invention of gunpowder by Gnomish inventors in 1127 A\.Di\./);
 assert.match(equipmentOverview, /does not establish a sovereign Gnomish military procurement authority/);
 assert.match(equipmentOverview, /Mesomaic equipment is not automatically assigned to River Mermaid Matriarchies/);
+
+const firearmsSource = await sourceArticle('firearms-of-the-known-world');
+assert.match(firearmsSource, /rather than the development of percussion caps/);
+assert.match(firearmsSource, /not a universal ammunition standard/);
+assert.match(firearmsSource, /Human garrisons in Mesomaic coastal territories/);

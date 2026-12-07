@@ -90,10 +90,15 @@ The following source rows were inspected in the stored timeline. They contextual
 - Existing national, institutional and general technology articles supply the documented comparative characteristics. All 22 historical source anchors were matched against stored canonical event records. The historical anchors contextualise technological development without dating individual models.
 - The overview links existing institutional and technology material and lists the remaining 23 planned titles without links to unwritten articles. No new original transcript is claimed, no specifications or universal allocations inferred, and no additional canon introduced.
 
+## EQP002 — comparative firearms traditions
+
+- Targeted recovery of Explore World Technology, 23 November 2026, returned author-attributed summaries: 10:45 UTC Loretician magical-industrial tradition and metallurgical contributions; 10:50–11:14 UTC Dwarven preferences, Gnomish platforms, mercenary-dependent Misan equipment and Algonian diversity; 11:15 UTC broad rifle calibre convergence with explicit variation. These are summary-level source leads, not complete transcripts.
+- Existing national and institutional articles corroborate the comparative account. Twelve canonical event rows matched. No universal calibre or ammunition interchangeability, invented model, introduction date or technical procedure is assigned.
+
 ## Migration and acceptance
 
 Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
 
 After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
 
-Status: source inventory established; EQP001 migrated. EQP002–EQP024 pending.
+Status: source inventory established; EQP001–EQP002 migrated. EQP003–EQP024 pending.

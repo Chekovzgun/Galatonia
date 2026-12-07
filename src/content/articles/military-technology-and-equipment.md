@@ -17,6 +17,7 @@ related:
   - mermaid-biological-technology
   - master-historical-chronology
   - galatonia-in-1762
+  - firearms-of-the-known-world
 ---
 **Military technology and equipment** in the Known World reflect the coexistence of conventional industrial engineering, magical disciplines, extraordinary metallurgy, Golems and cultivated biological systems. These traditions developed unevenly across civilisations and remain distinct in 1762 A.Di.
 
@@ -77,7 +78,7 @@ The following entries form the planned military equipment collection. Titles rem
 
 | Article | Scope |
 | --- | --- |
-| Firearms of the Known World | National traditions and historical context |
+| [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) | National traditions and historical context |
 | Artillery of the Known World | Comparative artillery traditions |
 | Military Transport and Mechanisation | Documented transport, armour and aviation history; no invented models |
 | Archon Military Equipment | National equipment overview |
