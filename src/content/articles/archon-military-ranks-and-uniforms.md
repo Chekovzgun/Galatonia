@@ -25,6 +25,7 @@ related:
   - archon-specialist-platoon
   - archon-infantry-battalion
   - archon-battalion-headquarters-company
+  - archon-combat-support-company
 ---
 **Archon military ranks and uniforms** identify grades and appointments within the military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). The recovered rank and uniform discussion establishes distinct enlisted and officer insignia systems, with ranks displayed upon shoulder epaulettes.
 

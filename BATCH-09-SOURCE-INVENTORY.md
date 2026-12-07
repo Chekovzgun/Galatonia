@@ -171,10 +171,15 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Recovered assistant Codex 14 consolidation at 13:02:30 and 13:03:51 UTC identifies D-I–D-V within Command/Admin, counts 6/6/8/6/4 (30 total), command included within 36. The six-person remainder is arithmetic only. Exact directorate titles/functions, other individual appointments and internal Security/Communications/Medical substructures were not recovered. Preserve consolidation provenance and do not invent staff names or assignments. No total of seconded healers inferred.
 - Five canonical historical references contextualise the formation; none establishes its adoption date. The 133-person headquarters is included within the 1,118-person battalion. No new equipment or operational procedures added.
 
+## MIL013 — Combat Support Company establishment recovery
+
+- Targeted Archon Military Lore retrieval: user-attributed acceptance of 231 personnel on 24 November 2026 at 12:59:22 UTC. Assistant ToE consolidation at 13:00:18 UTC identifies HQ Element 29, Reconnaissance Platoon 38, Light Mortar Platoon 38, Medium Mortar Platoon 26, Anti-Material Platoon 38, Field Gun Platoon 26 and Combat Engineering Platoon 36; Captain, Lieutenant XO and Master Sergeant CSM. These allocations and appointments retain their consolidation-level provenance; no complete original transcript or independently verified internal roster was retrieved. The seven component strengths sum to 231.
+- Preserve the recovered Anti-Material designation; no invented individual billets, sub-team counts, equipment allocations or operational procedures. Battalion-level support is distinct from specialised armour and artillery battalions. Five historical references are contextual rather than formation adoption dates.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL012 migrated. MIL013–MIL025 pending.
+Status: source inventory established; MIL001–MIL013 migrated. MIL014–MIL025 pending.

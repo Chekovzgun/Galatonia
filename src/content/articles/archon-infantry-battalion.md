@@ -20,6 +20,7 @@ related:
   - master-historical-chronology
   - faith-magic
   - archon-battalion-headquarters-company
+  - archon-combat-support-company
 ---
 The **Archon Infantry Battalion** is a standard infantry formation of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). Its accepted establishment comprises seven companies and 1,118 military personnel, excluding independently seconded Faith Healers.
 
@@ -55,7 +56,7 @@ The Headquarters Company contains the battalion's command, administrative, secur
 
 The four Infantry Companies constitute the principal infantry component of the battalion, each retaining the standard 140-person establishment.
 
-The Combat Support Company constitutes the separate battalion-level supporting formation. The accepted organisation includes organic infantry mortar support. The detailed elements and their personnel allocations are reserved for the dedicated Combat Support Company reference.
+The Combat Support Company constitutes the separate battalion-level supporting formation. The accepted organisation includes organic infantry mortar support. The recovered component establishments are recorded in [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/).
 
 The Logistics Company is a distinct company rather than a subdivision of the Headquarters Company. Its 194-person establishment is retained from the accepted consolidation. The internal logistics organisation is addressed separately.
 

@@ -31,6 +31,7 @@ related:
   - archon-specialist-platoon
   - archon-infantry-battalion
   - archon-battalion-headquarters-company
+  - archon-combat-support-company
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -142,7 +143,7 @@ The following references form the planned military institutional collection. Ent
 | [Archon Specialist Platoon](/Galatonia/articles/archon-specialist-platoon/) | 27-person establishment and specialist roles |
 | [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) | Seven companies; 1,118 military personnel |
 | [Archon Battalion Headquarters Company](/Galatonia/articles/archon-battalion-headquarters-company/) | 133-person establishment and staff directorates |
-| Archon Combat Support Company | 231-person establishment; recover component details |
+| [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/) | 231-person establishment and six specialist platoons |
 | Archon Logistics Company | 194-person establishment; recover component details |
 | Archon Regiment | Permanent infantry-heavy formation and specialised battalions |
 | Archon Division | Four regiments and battlefront responsibility |
