@@ -218,10 +218,14 @@ The following are contextual source anchors verified by ID/title/date in the sto
 - Thalassian Concord and canonical river-conflict records establish local relationships varying between individual Matriarchies, including cooperation, conflict and commerce. Geographical overlap is not political subordination. No universal hostility, collective defence treaty or named mercenary company inferred.
 - Eleven canonical historical references checked against the master record. No new original transcript retrieved or claimed. Government/contracted-force balance, exact military hierarchy, personnel totals and equipment allocations remain unestablished.
 
+## MIL021 — Gnomish Military Institutions
+
+- Existing Cradle Parliament and technology articles and canonical events 056, 151 and 154 establish specialist associations, War Bloc recommendations and decentralised mobilisation. No central standing army or universal establishment inferred. Five historical references checked. No newly recovered original transcript claimed.
+
 ## Migration and acceptance
 
 Each article uses the established military section, placeholder status, source-backed infobox and related references, British spelling, body links using the project base, exact source-matched historical references where relevant and a References and editorial scope section. Keep distinctions between direct user statements, assistant proposals and existing repository summaries. No links to unwritten entries. Maintain reciprocal relationships with previously migrated articles, update the military overview as entries are created, and extend site test definitions per article. Preserve the master chronology body and active calendar. All 25 entries are proposed; if a topic lacks sufficient evidence, explicitly revise the roster or keep a bounded provisional entry, not invented lore.
 
 If all proposed entries migrate, the branch will contain 118 articles and 131 expected static routes. After article migration: complete source and canonical audit, reconcile discrepancies, run CI, create/review pull request, obtain explicit author approval and only then merge and verify deployment.
 
-Status: source inventory established; MIL001–MIL020 migrated. MIL021–MIL025 pending.
+Status: source inventory established; MIL001–MIL021 migrated. MIL022–MIL025 pending.
