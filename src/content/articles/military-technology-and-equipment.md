@@ -20,6 +20,7 @@ related:
   - firearms-of-the-known-world
   - artillery-of-the-known-world
   - military-transport-and-mechanisation
+  - archon-military-equipment
 ---
 **Military technology and equipment** in the Known World reflect the coexistence of conventional industrial engineering, magical disciplines, extraordinary metallurgy, Golems and cultivated biological systems. These traditions developed unevenly across civilisations and remain distinct in 1762 A.Di.
 
@@ -83,7 +84,7 @@ The following entries form the planned military equipment collection. Titles rem
 | [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) | National traditions and historical context |
 | [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) | Comparative artillery traditions |
 | [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) | Documented transport, armour and aviation history; no invented models |
-| Archon Military Equipment | National equipment overview |
+| [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) | National equipment overview |
 | Ka12 RICA | Named fictional rifle |
 | Ka279 RAW | Named fictional light machine gun |
 | Ka7 RHA | Named fictional heavy machine gun |

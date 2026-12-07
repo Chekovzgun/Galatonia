@@ -54,6 +54,7 @@ related:
   - archon-corps-and-field-army-headquarters
   - algonian-military-institutions
   - firearms-of-the-known-world
+  - archon-military-equipment
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
 
