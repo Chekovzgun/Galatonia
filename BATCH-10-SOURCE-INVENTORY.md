@@ -1,0 +1,94 @@
+# Batch 10 — Military Technology and Equipment: source inventory and migration plan
+
+Base: main at 337f06e267ad6b8ddb85f76f67b60ef776e92a32 (merged PR #11). Production workflow #22 succeeded. Baseline: 118 migrated reference articles, 131 static routes, 200 canonical events, 15 historical eras, 1,960 reciprocal article references and 1,099 historical reference rows.
+
+## Scope and source hierarchy
+
+The recovered Wiki Part I roadmap identifies Batch 10 as Weapons and Military Equipment, encompassing firearms, artillery, vehicles and other equipment. The 24-entry roster below is a proposed editorial migration plan, not additional lore or a previously approved fixed article count. Batch 09 established institutions and establishments; Batch 08 established general technologies. Avoid duplicating their content. Batch 12 retains approved artwork and visual archives.
+
+The definitive master chronology controls dates. Distinguish explicit author statements, accepted earlier consolidations, assistant proposals and repository-level summaries. Before migrating each entry, recover its specific sources and preserve exact nomenclature; where no reliable details exist, retain a bounded provisional article, consolidate with another entry or defer. No invented specifications, equipment allocations, manufacturers, programmes, technical drawings or dates. Record fictional equipment at encyclopaedic descriptive level; do not turn fictional descriptions into construction or operating instructions. No DSR migration until the author supplies specifics.
+
+## Source inventory
+
+### Archon Sphere
+
+- Existing Archon Sphere and Batch 09 articles establish the conventional/magical industrial context, the infantry organisation and equipment categories, but intentionally reserve individual equipment entries for this batch.
+- Recovered prior assistant codex roster (24 November 2026, 13:38 UTC) lists Ka12 RICA, Ka279 RAW, Ka7 RHA, Ra9 REAP, Ka36 T-PAS LIM, Ka48 RUDMIG MIM, Ka10 bolt-action carbine, Ka17-b AMR and Ka350-c TMFG. Retain the designations as source leads, not independently verified expansions. Exact suffixes, styling and original codex titles require targeted confirmation.
+- Recovered author-attributed 24 November 2026, 12:54 UTC statement identifies Ka17-b as a conventional anti-materiel rifle; 12:41 UTC material confirms the light/medium mortar distinction and accepted Ka36/Ka48 designations. Earlier assistant REAP description at 09:01 UTC follows the author's confirmation of an anti-armour weapon; full naming and equipment details require targeted verification. Do not infer ammunition counts from institutional establishments.
+- Project-context summaries identify Ka12 as a bolt-action rifle, Ka279 as a light machine gun, Ka7 as a heavy machine gun, Ra9 as a reusable anti-armour weapon, Ka350-c as a field gun and Ka10 as a bolt-action carbine. These are leads for individual entries rather than new transcript recoveries.
+- Standard rifleman kit has earlier summary-level documentation; verify individual items and distinguish personal equipment, uniform artwork and institutional personnel establishments. Artwork remains reserved for Batch 12.
+
+### Other civilisations
+
+- Loretician Empire: existing national and institutional articles establish the historical transition from Incantation to Inked Magic in firearms, specialised magical ammunition, towed artillery and Mage Corps integration. Recovered 24 November 2026, 09:02 UTC author-attributed summary mentions anti-armour magic and heavy two-person anti-materiel rifles. The mana-net detection concept remains summary-level and requires specific source recovery; do not infer detection ranges or operational performance.
+- Misan Republic: compact firearms, boat carbines, tracked vehicles and comparatively small self-propelled artillery are recorded in the national article. Exact designations, establishments and manufacturing arrangements remain unspecified.
+- Gnomes: Batch 08 documents the Golem engineering tradition; Batch 09 records decentralised institutions. Military Golem platforms and self-propelled equipment remain source leads; do not infer uniform weapon configurations or treat the Cradle Parliament as a national procurement authority.
+- Dwarves: existing city-state and military articles establish static artillery and explosive defensive technologies. The three smithing arts remain integral to manufacture; do not contradict the Batch 08 manufacturing reconciliation or infer a universal weapons industry or militia allocation.
+- Algonia: existing national article and Batch 09 audit establish varied firearm categories, centralised procurement, foreign commissions, modification and domestic research. Named classified projects are not independently authenticated; do not reconstruct them.
+- Mermaids: Batch 08 records living transport, cultivation and hybrid infrastructure, with previously recovered author-attributed pufferfish martial-application material reserved for this batch. Master chronology documents living arsenals and hybrid coastal defences. Distinguish Oceanic and River environments; do not transfer equipment universally across Matriarchies. No invented organisms or weapon mechanisms.
+
+## Canonical historical anchors
+
+The following source rows were inspected in the stored timeline. They contextualise technological development, not the introduction dates of named modern models.
+
+| Date | Event | ID |
+| --- | --- | --- |
+| 3400–3250 B.A. | The Development of Living Arsenals | event-021 |
+| 1127 A.Di. | The Invention of Gunpowder | event-131 |
+| 1143–1176 A.Di. | The Dwarven Gunpowder Mining Revolution | event-133 |
+| 1158–1230 A.Di. | The Aquatic Response to Gunpowder | event-134 |
+| 1208–1250 A.Di. | The Standardisation of Firearms and Artillery | event-136 |
+| 1254 A.Di. | The Mesomaic Coastal Defence Programme | event-138 |
+| 1274–1282 A.Di. | The First Loretician–Archon War | event-140 |
+| 1283–1320 A.Di. | The Expansion of Military Manufacturing | event-141 |
+| 1471 A.Di. | The Outbreak of the Bushfire War | event-151 |
+| 1476 A.Di. | The Conclusion of the Bushfire War | event-154 |
+| 1482 A.Di. | The Mesomaic Military Review | event-156 |
+| 1501–1530 A.Di. | The Development of Hybrid Coastal Defences | event-157 |
+| 1576–1600 A.Di. | The Mechanisation of Military Transport | event-163 |
+| 1593 A.Di. | The Expansion of Military Industrial Contracts | event-164 |
+| 1601–1611 A.Di. | The Loretician–Archon Arms Race | event-165 |
+| 1612 A.Di. | The Second Loretician–Archon War | event-167 |
+| 1616 A.Di. | The Air War | event-170 |
+| 1618 A.Di. | The Development of Combined-Arms Operations | event-172 |
+| 1656 A.Di. | The Modernisation of the Mesomaic Fleet | event-179 |
+| 1686–1700 A.Di. | The Debate over Modern Warfare | event-182 |
+| 1721–1740 A.Di. | The Mechanised Arms Race | event-186 |
+| 1762 A.Di. | The Beginning of the Storyline | event-200 |
+
+## Proposed article roster
+
+| ID | Article | Slug | Scope |
+| --- | --- | --- | --- |
+| EQP001 | Military Technology and Equipment | military-technology-and-equipment | Comparative index and technological development |
+| EQP002 | Firearms of the Known World | firearms-of-the-known-world | National traditions and historical context |
+| EQP003 | Artillery of the Known World | artillery-of-the-known-world | Comparative artillery traditions |
+| EQP004 | Military Transport and Mechanisation | military-transport-and-mechanisation | Documented transport, armour and aviation history; no invented models |
+| EQP005 | Archon Military Equipment | archon-military-equipment | National equipment overview |
+| EQP006 | Ka12 RICA | ka12-rica | Named fictional rifle |
+| EQP007 | Ka279 RAW | ka279-raw | Named fictional light machine gun |
+| EQP008 | Ka7 RHA | ka7-rha | Named fictional heavy machine gun |
+| EQP009 | Ra9 REAP | ra9-reap | Named fictional anti-armour weapon |
+| EQP010 | Ka17-b AMR | ka17-b-amr | Named fictional anti-materiel rifle |
+| EQP011 | Ka350-c TMFG | ka350-c-tmfg | Named fictional field gun; suffix pending verification |
+| EQP012 | Ka36 T-PAS | ka36-t-pas | Named fictional light mortar |
+| EQP013 | Ka48 RUDMIG | ka48-rudmig | Named fictional medium mortar |
+| EQP014 | Ka10 Carbine | ka10-carbine | Named fictional bolt-action carbine |
+| EQP015 | Archon Standard Rifleman Equipment | archon-standard-rifleman-equipment | Personal equipment and source-backed kit |
+| EQP016 | Loretician Firearms | loretician-firearms | Magical-industrial firearms tradition |
+| EQP017 | Loretician Magical Ammunition | loretician-magical-ammunition | Documented magical ammunition category |
+| EQP018 | Loretician Artillery and Military Magic | loretician-artillery-and-military-magic | Artillery and Mage Corps equipment distinctions |
+| EQP019 | Loretician Military Detection Systems | loretician-military-detection-systems | Provisional mana-net concept; verify source |
+| EQP020 | Misan Military Equipment | misan-military-equipment | Compact firearms and riverine equipment |
+| EQP021 | Gnomish Military Golems | gnomish-military-golems | Military platforms distinct from general Golem article |
+| EQP022 | Dwarven Defensive Equipment | dwarven-defensive-equipment | Static artillery and defensive technologies |
+| EQP023 | Algonian Military Equipment | algonian-military-equipment | Procurement, research and documented equipment categories |
+| EQP024 | Mermaid Aquatic Military Equipment | mermaid-aquatic-military-equipment | Living arsenals and hybrid equipment; distinguish habitats |
+
+## Migration and acceptance
+
+Use the existing weapon-equipment and technology templates, military section, placeholder status, British spelling, source-backed infoboxes, reciprocal related-article metadata, project-base body links and exact historical rows where supported. Keep the master chronology body and timeline data unchanged. Link each new article from the overview only when it exists. Extend site checks per article. The projected final totals, if all 24 entries migrate, are 142 migrated reference articles and 155 static routes. Actual totals must be verified at acceptance.
+
+After migration, perform source and structural audit, reconcile nomenclature and unresolved provenance, validate CI on a pull request, obtain explicit author approval, then merge and verify production deployment.
+
+Status: source inventory established; EQP001–EQP024 pending.
