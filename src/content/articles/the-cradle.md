@@ -44,8 +44,6 @@ The Cradle is situated within the mountainous eastern portion of the documented 
 
 Its mountainous environment constitutes one of the defining geographical characteristics of Gnomish civilisation.
 
-The precise elevations, mountain range boundaries, valleys and natural passages within the Cradle remain undocumented.
-
 ### Regional position
 
 The Cradle lies east of the central territories of the Archon Sphere and is geographically associated with the mountainous frontier upon which the Wall was constructed.
@@ -70,8 +68,6 @@ Early Gnomish engineering traditions included the construction of golems from ma
 
 These technologies constituted foundations for the subsequent development of increasingly sophisticated engineering and industrial capabilities.
 
-The precise locations of the earliest settlements and engineering centres remain unassigned.
-
 ## Settlements and population
 
 ### Gnomish communities
@@ -89,8 +85,6 @@ Human populations within Gnomish territories include numerous [Paradisian](/Gala
 Their historical circumstances include indentured servitude, economic dependence and restricted freedom.
 
 These arrangements have contributed to ideological opposition from the Algonian Tri-City Kingdom, which has historically supported resistance movements within Gnomish territories.
-
-The distribution and population of individual Human settlements within the Cradle remain unspecified.
 
 ## Communications and regional integration
 
@@ -136,11 +130,9 @@ This distinguishes its technological traditions from the ancestral smithing disc
 
 ### Gunpowder
 
-The Gnomish invention of gunpowder in 1127 A.Di. inaugurated the Age of Gunpowder.
+The [Gnomish invention of gunpowder](/Galatonia/history/#event-131) in 1127 A.Di. inaugurated the Age of Gunpowder.
 
 Subsequent Gnomish military development emphasised the integration of firearms and artillery into golem platforms.
-
-The specific location of the invention and the identities of its inventors remain unspecified.
 
 ## Political geography
 
@@ -160,7 +152,7 @@ The Parliament's authority derives principally from recognised expertise and the
 
 The geographical extent of the Cradle must therefore be distinguished from the authority exercised by individual parliamentary blocs.
 
-Neither the region nor its representative institution should be automatically classified as a conventional sovereign nation-state.
+Neither the region nor its representative institution constitutes a conventional sovereign nation-state.
 
 ## Historical significance
 
@@ -174,11 +166,9 @@ These wartime institutions contributed to the subsequent development of organise
 
 ### Construction of the Wall
 
-During the Great Wall's construction in 25–5 B.A., Gnomish engineers contributed alongside Dwarven metallurgists, Elven magical specialists and Human engineers.
+During the [Great Wall's construction](/Galatonia/history/#event-058) in 25–5 B.A., Gnomish engineers contributed alongside Dwarven metallurgists, Elven magical specialists and Human engineers.
 
 The Wall remains an important geographical landmark associated with the mountainous frontier between the Cradle and the Archon Sphere.
-
-Its exact footprint is governed by the master regional map.
 
 ## Relations with neighbouring civilisations
 
@@ -188,15 +178,13 @@ The [Archon Sphere](/Galatonia/articles/archon-sphere/) occupies the continental
 
 Their geographical proximity is accompanied by historical relationships involving Gnomish populations, technological development and the exchange of goods and knowledge.
 
-Their precise contemporary territorial and diplomatic arrangements remain unspecified.
-
 ### Loretician Empire
 
 Gnomish relations with the Loretician Empire encompass both technological competition and historical armed conflict.
 
 During the Age of Catastrophe, cooperation between Gnomish and Lumos engineers was sometimes strained.
 
-The two civilisations subsequently experienced armed conflict during the recorded era.
+The [Bushfire War](/Galatonia/history/#event-151) began in 1471 A.Di. and [ended in 1476 A.Di.](/Galatonia/history/#event-154), with Loretician withdrawal from contested Gnomish territories.
 
 ### Algonian Tri-City Kingdom
 
@@ -217,32 +205,3 @@ By 1762 A.Di., the Cradle remains the principal homeland of Gnomish civilisation
 Its mountainous geography, autonomous communities, professional institutions and distinctive industrial traditions contribute to its regional identity.
 
 The Cradle's geographical identity remains distinct from the representative authority of the Cradle Parliament.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
-| 6950–6700 B.A. | [The Great Dispersal](/Galatonia/history/#event-003) |
-| 6500–6000 B.A. | [The Reconstruction of Civilisation](/Galatonia/history/#event-005) |
-| 5000–4600 B.A. | [The Arrival of Paradisian Refugees in the Cradle](/Galatonia/history/#event-012) |
-| 4600–4200 B.A. | [The Growth of Human Labour Settlements](/Galatonia/history/#event-014) |
-| 4200–3800 B.A. | [The Institutionalisation of Human Indentured Servitude](/Galatonia/history/#event-016) |
-| 2600–2300 B.A. | [The Exploitation of Gnomes Abroad](/Galatonia/history/#event-026) |
-| 2300–2000 B.A. | [The First Cradle Diplomatic Forum](/Galatonia/history/#event-029) |
-| 2000–1600 B.A. | [The Rise of Gnomish Voluntary Unions](/Galatonia/history/#event-033) |
-| 1600–1300 B.A. | [The Expansion of Messenger Networks](/Galatonia/history/#event-037) |
-| 1300–1000 B.A. | [The Cradle's Diplomatic Recognition](/Galatonia/history/#event-041) |
-| 30–20 B.A. | [The Gnomish Military Forum](/Galatonia/history/#event-056) |
-| 25–5 B.A. | [The Construction of the Great Wall](/Galatonia/history/#event-058) |
-| 260–340 A.Di. | [The Invention of the Aux Letter Sender](/Galatonia/history/#event-074) |
-| 400–480 A.Di. | [The Institutionalisation of the Cradle Parliament](/Galatonia/history/#event-083) |
-| 480–560 A.Di. | [The Emergence of Specialist Blocs](/Galatonia/history/#event-088) |
-| 680–760 A.Di. | [The Convention of Expert Deference](/Galatonia/history/#event-099) |
-| 1127 A.Di. | [The Invention of Gunpowder](/Galatonia/history/#event-131) |
-| 1471 A.Di. | [The Outbreak of the Bushfire War](/Galatonia/history/#event-151) |
-| 1476 A.Di. | [The Conclusion of the Bushfire War](/Galatonia/history/#event-154) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.

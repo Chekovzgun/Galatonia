@@ -182,7 +182,7 @@ function historicalRows(id, article) {
   for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
   return rows;
 }
-for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14],['ozimanthus',4],['forusins',4],['lekoa',4],['oceanic-mermaids',27],['river-mermaids',22],['nations-and-civilisations',20],['daelilai',6],['lorelei-conclaves',6],['loretician-empire',17],['arkos-empire',11],['misan-republic',13],['cradle-parliament',19],['league-of-principalities',13],['algonian-tri-city-kingdom',14],['dwarven-city-states',23],['council-of-city-elders',10],['mesomaic-matriarchy',35],['thalassian-concord',21]]) {
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14],['ozimanthus',4],['forusins',4],['lekoa',4],['oceanic-mermaids',27],['river-mermaids',22],['nations-and-civilisations',20],['daelilai',6],['lorelei-conclaves',6],['loretician-empire',17],['arkos-empire',11],['misan-republic',13],['cradle-parliament',19],['league-of-principalities',13],['algonian-tri-city-kingdom',14],['dwarven-city-states',23],['council-of-city-elders',10],['mesomaic-matriarchy',35],['thalassian-concord',21],['geography-of-the-known-world',9],['atlas-of-the-known-world',4],['the-cradle',20],['the-wall',11],['misantha-river',14]]) {
   assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
   const publicArticle = await sourceArticle(id);
   const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
@@ -1000,3 +1000,19 @@ assert.match(await sourceArticle('mesomaic-matriarchy'), /342 A\.Di\./);
 assert.match(await sourceArticle('thalassian-concord'), /not a sovereign authority and cannot impose a collective settlement/);
 assert.match(await sourceArticle('thalassian-concord'), /Formal diplomatic recognition occurred at the \[Great Peace\]/);
 console.log('Verified Dwarven and Mermaid political institutions and historical mappings.');
+
+// R05 geography: preserve relative positions, regional scope and unconfigured map.
+for (const id of ["geography-of-the-known-world","atlas-of-the-known-world","the-cradle","the-wall","misantha-river"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Canonical historical reference|references and editorial scope|reserved for further|earlier editorial drafts|working historical chronology|source verification|subject to further documentation|master image not yet available|proposed digital atlas|contemporary setting|relevant to the storyline/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('geography-of-the-known-world'), /does not constitute the entirety of the planet/);
+assert.match(await sourceArticle('atlas-of-the-known-world'), /The continent extends beyond the Wall into the demonic territories/);
+assert.match(await sourceArticle('atlas-of-the-known-world'), /Grey waterways/);
+assert.match(await sourceArticle('atlas-of-the-known-world'), /Gold crosses/);
+assert.match(await sourceArticle('the-cradle'), /not constitute a conventional sovereign nation-state|constitutes a conventional sovereign nation-state/);
+assert.match(await sourceArticle('the-wall'), /does not extend across the entirety of the continent/);
+assert.match(await sourceArticle('misantha-river'), /does not establish exclusive political authority/);
+assert.deepEqual(JSON.parse(await readFile(new URL('../src/data/atlas.json', import.meta.url), 'utf8')), {map:null,markers:[]});
+console.log('Verified geographical distinctions, retained reference mappings and unconfigured atlas.');

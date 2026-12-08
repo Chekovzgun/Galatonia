@@ -32,7 +32,7 @@ related:
   - dwarven-historical-chronology
   - master-historical-chronology
 ---
-The **Wall**, also called the Great Wall in the master chronology, is a monumental defensive structure constructed in 25–5 B.A. during the Age of Catastrophe as part of Aurora's alliance against the Demons.
+The **Wall**, also called the Great Wall, is a monumental defensive structure [constructed in 25–5 B.A.](/Galatonia/history/#event-058) during the Age of Catastrophe as part of Aurora's alliance against the Demons.
 
 Situated within a narrow mountainous bottleneck between the Archon Sphere and the Cradle, the Wall separates the principal inhabited continental region from the demonic territories beyond.
 
@@ -55,8 +55,6 @@ The Wall does not extend across the entirety of the continent or the complete bo
 The continental landmass continues beyond the Wall into territories associated with the Demons.
 
 These regions remain geographically undocumented within the contemporary regional atlas.
-
-Their precise environmental characteristics, inhabitants and territorial extent remain unspecified.
 
 ## Historical origins
 
@@ -86,15 +84,11 @@ The project demonstrated the importance of cooperation between peoples whose pol
 
 Their participation reflected the importance of engineering and magi-technological expertise within Gnomish civilisation.
 
-The precise construction methods and mechanical systems employed during the project remain unspecified.
-
 ### Dwarven contributions
 
 [Dwarven](/Galatonia/articles/dwarves/) communities supplied metal and metallurgical expertise to support the construction effort.
 
 Their contributions reflected the manufacturing capabilities associated with their ancestral smithing traditions.
-
-The precise application of Ozimanthus, Forusins and Lekoa craftsmanship within the Wall has not been established.
 
 Dwarves also contributed to the wider allied war effort through the creation of the first weapon stockpile.
 
@@ -104,7 +98,7 @@ Lumos engineers participated in the broader allied engineering effort during the
 
 Cooperation between Lumos and Gnomish engineers was sometimes strained.
 
-The definitive chronology states that Elven magical specialists and Human engineers participated extensively; the precise distribution of their responsibilities remains unspecified.
+Elven magical specialists and Human engineers participated extensively in the allied construction effort.
 
 ## Defensive significance
 
@@ -113,8 +107,6 @@ The Wall was constructed in response to the demonic threat.
 Its position within a narrow geographical bottleneck reflects the defensive significance of the surrounding terrain.
 
 The structure constitutes a physical landmark separating the inhabited region from territories associated with the Demons.
-
-Its original defensive installations, structural composition and subsequent modifications remain reserved for further documentation.
 
 ## Victory and the Great Peace
 
@@ -132,7 +124,7 @@ Aurora's subsequent disappearance marked the beginning of recorded history in 1 
 
 The [Misan Republic](/Galatonia/articles/misan-republic/) was established in 761 A.Di. following resistance against the Second Demonic Incursion of 751–760 A.Di.
 
-The available historical material does not establish whether this incursion involved a breach of the Wall, an alternative route into inhabited territories or another means of demonic emergence.
+Whether the Second Demonic Incursion involved a breach of the Wall, an alternative route or another means of demonic emergence remains unknown.
 
 Consequently, the relationship between the Wall and the Second Demonic Incursion remains unresolved.
 
@@ -140,25 +132,11 @@ Consequently, the relationship between the Wall and the Second Demonic Incursion
 
 By 1762 A.Di., the Wall remains an established geographical and historical landmark.
 
-Its contemporary ownership, administrative jurisdiction, maintenance responsibilities and military establishments remain unspecified.
-
 Its proximity to the Archon Sphere and the Cradle does not independently establish exclusive ownership by either civilisation.
 
 ## Cartographical representation
 
-The Wall is represented in black on the original annotated regional map.
-
-Subsequent cartographical representations must preserve its geographical position, orientation and relative dimensions.
-
-The following conventions apply:
-
-- The Wall occupies the established mountainous bottleneck.
-- Its length must conform to the master reference map.
-- It must not be extended across unrelated mountain ranges.
-- It must not be arbitrarily shortened.
-- The territories beyond the Wall must be represented as unknown continental land rather than ocean.
-
-The Wall's exact dimensions, elevation and coordinates remain unassigned until an authoritative geographical scale and the original map can be examined.
+The regional atlas represents the Wall in black, at the mountainous bottleneck separating the inhabited region from unknown continental land beyond. The Wall is not the entire frontier. Its exact dimensions, elevation and coordinates are not established.
 
 ## Contemporary significance
 
@@ -167,23 +145,3 @@ The Wall remains one of the most prominent physical legacies of the Age of Catas
 Its historical significance derives not only from its defensive purpose but also from the collective efforts of civilisations that united against the Demons.
 
 It represents an enduring geographical reminder of the circumstances that preceded the establishment of recorded history.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 650 B.A. | [The Beginning of the Age of Catastrophe](/Galatonia/history/#event-047) |
-| 350–150 B.A. | [The First Demonic Incursion](/Galatonia/history/#event-050) |
-| 30 B.A. | [The Formation of Aurora's Alliance](/Galatonia/history/#event-055) |
-| 30–20 B.A. | [The Gnomish Military Forum](/Galatonia/history/#event-056) |
-| 25–10 B.A. | [The Great Coalition Campaigns](/Galatonia/history/#event-057) |
-| 25–5 B.A. | [The Construction of the Great Wall](/Galatonia/history/#event-058) |
-| 2 B.A. | [The Defeat of the Demonic Threat](/Galatonia/history/#event-060) |
-| 1 B.A. | [The Great Peace](/Galatonia/history/#event-061) |
-| 1 A.Di. | [Aurora's Disappearance](/Galatonia/history/#event-062) |
-| 751–760 A.Di. | [The Second Demonic Incursion](/Galatonia/history/#event-106) |
-| 761 A.Di. | [The Foundation of the Misan Republic](/Galatonia/history/#event-107) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.

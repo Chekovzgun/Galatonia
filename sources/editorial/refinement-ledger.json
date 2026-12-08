@@ -4082,6 +4082,352 @@
       "withheld": [
         "Exact founding date and individual temporary league membership, Assembly procedures, jurisdiction, religious institutions, industrial capabilities and commercial arrangements, navigation and defence agreements, and contemporary Mesomaic diplomacy unspecified. No specific Concord role in Second Demonic Incursion established. Recognition in 1 B.A. is not a founding date."
       ]
+    },
+    "geography-of-the-known-world": {
+      "sourcePath": "src/content/articles/geography-of-the-known-world.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "beea01271722e5556ec69cb1d72bc59f1005bb08",
+      "historicalReferences": [
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "3000 B.A.",
+          "title": "The Great Dwarven Emergence",
+          "id": "event-023"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "491–540 A.Di.",
+          "title": "The Lorelei Frontier Campaigns",
+          "id": "event-089"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "1712 A.Di.",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "id": "event-185"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.",
+      "withheld": [
+        "Exact borders, coordinates, distances, elevations, Wall dimensions and orientation, desert extent, climate, inhabitants and history remain unassigned. Original master image not available in repository. No map footprint altered."
+      ]
+    },
+    "atlas-of-the-known-world": {
+      "sourcePath": "src/content/articles/atlas-of-the-known-world.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "a4302eb47174c747726b3f35b51587daf5b237cf",
+      "historicalReferences": [
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "491–540 A.Di.",
+          "title": "The Lorelei Frontier Campaigns",
+          "id": "event-089"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.",
+      "withheld": [
+        "Original annotated master map image absent from repository; all existing legend entries preserved as recorded cartographical conventions, not independently image-verified. Keep exact reference footprint, Algonia not adjacent to Wall, demonic land beyond Wall, obscured grey demonic territory distinct from grey waterways, no arbitrary elongation or shortening, Cradle colour unassigned. Original proposed digital layers, grid and map classifications are implementation notes, not in-world historical maps. No image, markers, coordinates, scale or boundaries generated. Infobox reference, scale and summary revised; removed unconfigured digital-atlas status from public infobox, preserving exact baseline metadata in Git."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Atlas of the Known World\"\nsummary: \"The regional atlas, authoritative cartographical conventions, political colour legend and proposed interactive map framework.\"\nsection: geography\nstatus: placeholder\ninfobox:\n  \"Scope\": \"Principal continental region, not the entire planet\"\n  \"Reference\": \"Original user-annotated master map\"\n  \"Reference year\": \"1762 A.Di.\"\n  \"Scale\": \"Unassigned\"\n  \"Digital atlas\": \"Proposed; master image not yet available\"\nrelated:\n  - geography-of-the-known-world\n  - nations-and-civilisations\n  - galatonia-in-1762\n  - archon-sphere\n  - algonian-tri-city-kingdom\n  - misan-republic\n  - thalassian-concord\n  - loretician-empire\n  - cradle-parliament\n  - dwarven-city-states\n  - mesomaic-matriarchy\n  - age-of-catastrophe\n  - the-cradle\n  - misantha-river\n  - the-wall\n  - direwolf-forests\n  - aglecian-mountain-range\n  - archon-territories\n  - rukia\n  - sodono\n  - revitide\n  - mesomaic-coastal-territories\n---\n"
+    },
+    "the-cradle": {
+      "sourcePath": "src/content/articles/the-cradle.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "2796edfde0fb0237c0478f1e4ef162d4af0a7a59",
+      "historicalReferences": [
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6950–6700 B.A.",
+          "title": "The Great Dispersal",
+          "id": "event-003"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4600–4200 B.A.",
+          "title": "The Growth of Human Labour Settlements",
+          "id": "event-014"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "2600–2300 B.A.",
+          "title": "The Exploitation of Gnomes Abroad",
+          "id": "event-026"
+        },
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "2000–1600 B.A.",
+          "title": "The Rise of Gnomish Voluntary Unions",
+          "id": "event-033"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "1300–1000 B.A.",
+          "title": "The Cradle's Diplomatic Recognition",
+          "id": "event-041"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "400–480 A.Di.",
+          "title": "The Institutionalisation of the Cradle Parliament",
+          "id": "event-083"
+        },
+        {
+          "date": "480–560 A.Di.",
+          "title": "The Emergence of Specialist Blocs",
+          "id": "event-088"
+        },
+        {
+          "date": "680–760 A.Di.",
+          "title": "The Convention of Expert Deference",
+          "id": "event-099"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.",
+      "withheld": [
+        "Precise elevations, mountain boundaries, valleys, passages, earliest settlement and engineering centre locations, Human settlement populations, gunpowder inventor and location, exact Wall footprint and contemporary diplomatic arrangements remain unspecified."
+      ]
+    },
+    "the-wall": {
+      "sourcePath": "src/content/articles/the-wall.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "141090b7832bd0043bb6a8b62521fab03b5c7150",
+      "historicalReferences": [
+        {
+          "date": "650 B.A.",
+          "title": "The Beginning of the Age of Catastrophe",
+          "id": "event-047"
+        },
+        {
+          "date": "350–150 B.A.",
+          "title": "The First Demonic Incursion",
+          "id": "event-050"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "2 B.A.",
+          "title": "The Defeat of the Demonic Threat",
+          "id": "event-060"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "1 A.Di.",
+          "title": "Aurora's Disappearance",
+          "id": "event-062"
+        },
+        {
+          "date": "751–760 A.Di.",
+          "title": "The Second Demonic Incursion",
+          "id": "event-106"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.",
+      "withheld": [
+        "Unverified master map footprint, orientation, relative length, exact dimensions and coordinates; do not shorten or extend. Exact construction methods, specialised smithing applications, division of allied responsibilities, structural composition, installations, modifications, ownership, administration and maintenance remain unestablished. No explanation of second incursion or breach invented. Unknown land beyond retained."
+      ]
+    },
+    "misantha-river": {
+      "sourcePath": "src/content/articles/misantha-river.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "c19717458bb111b49109d16fe5c81ea19b06571f",
+      "historicalReferences": [
+        {
+          "date": "3500–2900 B.A.",
+          "title": "The Growth of the Misantha Settlements",
+          "id": "event-020"
+        },
+        {
+          "date": "1250–950 B.A.",
+          "title": "The Consolidation of the Daelilai Successor States",
+          "id": "event-042"
+        },
+        {
+          "date": "1100–950 B.A.",
+          "title": "The Misantha Passage Conflicts",
+          "id": "event-043"
+        },
+        {
+          "date": "900 B.A.",
+          "title": "The Establishment of Mixed River Markets",
+          "id": "event-044"
+        },
+        {
+          "date": "45 B.A.",
+          "title": "The Misantha Crisis",
+          "id": "event-054"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "431–490 A.Di.",
+          "title": "The Expansion of the Misantha Trading Cities",
+          "id": "event-086"
+        },
+        {
+          "date": "751–760 A.Di.",
+          "title": "The Second Demonic Incursion",
+          "id": "event-106"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "783–816 A.Di.",
+          "title": "The Republican River Skirmishes",
+          "id": "event-109"
+        },
+        {
+          "date": "829 A.Di.",
+          "title": "The Confluence Trade Agreements",
+          "id": "event-112"
+        },
+        {
+          "date": "981–1014 A.Di.",
+          "title": "The River Wars of Three Currents",
+          "id": "event-125"
+        },
+        {
+          "date": "1757 A.Di.",
+          "title": "The Misantha Border Incidents",
+          "id": "event-196"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.",
+      "withheld": [
+        "Exact source, course, length, tributaries, discharge, ecology, ports, routes, infrastructure, economics, jurisdiction, fishing and access agreements, military installations and participation of specific River Mermaid communities in the second incursion unspecified. Dangerous aquatic creatures and hunting-party claims withheld consistently with Misan Republic previous refinement. No river course drawn."
+      ]
     }
   }
 }
