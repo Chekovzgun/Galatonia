@@ -11,15 +11,15 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 | R03 Homepage and article pilot | Complete |
 | R04 Foundational and historical content | Complete |
 | R05 Peoples, nations and geography | Complete |
-| R06 Religion, magic and technology | In progress |
-| R07 Military institutions and equipment | Pending |
+| R06 Religion, magic and technology | Complete |
+| R07 Military institutions and equipment | In progress |
 | R08 Historical figures and remaining pages | Pending |
 | R09 Whole-site quality assurance | Pending |
 | R10 Consolidation and review handover | Pending |
 
 ## Article tracker
 
-Fully reviewed: 94 / 144 (92 previously reviewed, plus two final technology articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
+Fully reviewed: 98 / 144 (94 previously reviewed, plus four military institutions articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -245,3 +245,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - Exact previous head 05b6c56bef2373ee53c710df8fb6939f9b8f14f1 passed workflow 48074529415. R01–R05 complete; R06 final source-level cohort.
 - 9a8c5e66156efaddbc8f3fdb398e62d405f2eecf: refined mermaid-biological-technology and industrial-development-and-technical-exchange. Retained restoration of aquatic husbandry, reef cities, long flat transport stingrays, saltwater/freshwater distinction, voluntary Confluence agreements, coral restoration and hybrid biological-mechanical development, multiracial engineering cooperation, Gnomish independent enterprise, Dwarven three-arts manufacturing and city-state autonomy, industrial competition and technological exchange. Preserved the useful six-row hybrid development table. Removed public Earth comparison from industrial synthesis and infobox; exact original frontmatter and setting benchmark retained internally. All 40 historical mappings and original provenance and reciprocal relationships independently verified against baseline. Complete original technical transcripts not independently recovered; no new organisms, engineering specifications, industrial rankings, canon, dates, artwork or routes. Pre-write editorial check initially matched the substring 'available material' within 'unavailable materials'; corrected to whole-word matching without altering the established historical claim. Cumulative historical mappings retained: 903.
 - 94/144 source-level reviewed. R06 roster independently verified: religion 7/7, magic 8/8, technology 14/14; final package CI pending. Next: verify exact head CI, mark R06 complete, then begin R07 with military-institutions, archon-armed-forces, archon-general-headquarters and archon-military-ranks-and-uniforms. PR #15 draft, production unchanged; browser/device QA deferred to R09.
+
+## Manual session 28 — National military institutions and Archon ranks
+
+- Exact previous head 2b0da40b99da258b91065aac78b66ee4440977e4 passed workflow 48075819165. All 29 R06 articles validated; R01–R06 complete, R07 in progress.
+- 8919285395d2155d299991f681eed3dd493fa4c5: refined military-institutions, archon-armed-forces, archon-general-headquarters and archon-military-ranks-and-uniforms. Preserved the comparative institutional overview, Archon land/maritime/aerial services, national defence and institutional remit, lean peacetime GHQ and reassignment of staff to Field Army positions, platoon as smallest formal tactical echelon, all ten enlisted and eleven commissioned officer rank table rows exactly, CSM pin, downward chevrons, rocker allocations, officer folded field cap and shoulder placement. No change to accepted rank designs. Original chart artwork was not independently reinspected; enlisted steel helmet, emblem description and separate male/female uniform reference requirements preserved in internal ledger, awaiting direct visual/source verification. DSR remains deferred; no inferred service establishments or national force totals. Removed editorial migration notices and Earth comparative benchmark from public prose/infobox, preserving original frontmatter internally. All 44 historical mappings, provenance, relationships and 21 rank rows independently checked against baseline. Military migration tests now use historicalRows to preserve date/title/ID, duplicate detection, counts and overview links. No new military institutions, rank insignia, canon, dates, equipment specifications, routes or artwork. Cumulative historical mappings retained: 947.
+- 98/144 source-level reviewed; latest CI pending. R07 military institutions 4/25 refined; equipment 1/24 (Ka12 RICA pilot). Next: verify exact head CI, then refine archon-infantry-doctrine, archon-standard-infantry-platoon, archon-heavy-gun-teams and archon-infantry-company, preserving source-established tables and unresolved details without adding new specifications. PR #15 draft, production unchanged; browser/device QA deferred to R09.
