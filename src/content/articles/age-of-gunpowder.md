@@ -8,7 +8,6 @@ infobox:
   "End": "1282 A.Di."
   "Origin": "Gnomes of the Cradle"
   "Defining event": "Invention of gunpowder"
-  "Reference year": "1762 A.Di."
 related:
   - galatonia
   - beginning-of-recorded-history
@@ -73,9 +72,9 @@ Algonian military technology reflects its emphasis on specialised operations, do
 
 ## Subsequent magic and industrial development
 
-Gunpowder did not displace magic. Magical disciplines support various technological functions, including material preservation and thermal management. By the storyline era, railways, automobiles, aircraft, radio and magical computing coexist with traditional magical disciplines.
+Gunpowder did not displace magic. Magical disciplines support various technological functions, including material preservation and thermal management. By the Modern Age, railways, automobiles, aircraft, radio and magical computing coexist with traditional magical disciplines.
 
-## Canonical chronology
+## Chronology
 
 | Date | Event |
 | --- | --- |
@@ -90,8 +89,4 @@ Gunpowder did not displace magic. Magical disciplines support various technologi
 | 1251–1273 A.Di. | [The Armed Peace](/Galatonia/history/#event-139) |
 | 1274–1282 A.Di. | [The First Loretician–Archon War](/Galatonia/history/#event-140) |
 
-The source-era listing retains the original event order, including overlapping periods. The invention of gunpowder in 1127 A.Di. and the conclusion of the First Loretician–Archon War in 1282 A.Di. delimit the canonical Age of Gunpowder. The Modern Age begins in 1701 A.Di.; the storyline starts in 1762 A.Di. The 635-year difference between 1127 and 1762 is not the duration of this historical era.
-
-## References and editorial scope
-
-Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.
+The Age of Gunpowder was followed by the Age of Industrialisation. See [Historical Eras](/Galatonia/articles/historical-eras/) for the wider periodisation.
