@@ -5,6 +5,7 @@ import { readFile, readdir, stat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve, extname, sep } from 'node:path';
 import { chromium } from 'playwright';
+import { checkReferenceTools } from './check-reference-browser.mjs';
 const root = fileURLToPath(new URL('../dist/', import.meta.url));
 const base = '/Galatonia/';
 const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.json':'application/json','.wasm':'application/wasm','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg'};
@@ -66,6 +67,7 @@ try {
   await page.waitForURL(url=>normalize(url.href)===base+'articles/aux-letter-sender/');
   assert.match(await page.locator('h1').textContent(),/Aux Letter Sender/);
   console.log('Verified 145 indexed article pages, six representative search queries, no-result behaviour, and actual UI navigation at the project base URL.');
+  await checkReferenceTools(browser, origin, base);
 } finally {
   await browser?.close();
   await new Promise(resolve => server.close(resolve));
