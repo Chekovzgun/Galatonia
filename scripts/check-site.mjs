@@ -156,6 +156,28 @@ assert.equal(Object.keys(racialIndex.articles).length,5);
 console.log('Verified exact source descriptions and dates for all five racial chronologies and union coverage of 200 canonical events.');
 
 
+// Refined articles retain the original canonical mappings in non-rendered editorial records.
+const refinementLedger = JSON.parse(await readFile(new URL('../sources/editorial/refinement-ledger.json', import.meta.url), 'utf8')).articles;
+function historicalRows(id, article) {
+  const publicRows = [...article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+  const record = refinementLedger[id];
+  if (!record) return publicRows;
+  assert.equal(record.sourcePath, 'src/content/articles/' + id + '.md');
+  assert.equal(record.baselineCommit, '1ca4737195b4be92e7cf30fe0763f6002f322ea1');
+  assert.match(record.sourceBlob, /^[a-f0-9]{40}$/);
+  assert.ok(record.editorialRecord.trim() && record.withheld.length);
+  const rows = record.historicalReferences.map(row => ['',row.date,row.title,row.id]);
+  assert.equal(new Set(rows.map(row => row[3])).size, rows.length);
+  for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
+  return rows;
+}
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24]]) {
+  assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
+  const publicArticle = await sourceArticle(id);
+  const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+  for (const value of [publicArticle,html]) assert.doesNotMatch(value, /references and editorial scope|earlier migration summaries|recovered source material|pending independent verification|reserved for further elaboration|the author specified|storyline year|Earth's late 1920s/i);
+}
+
 // Retrospective article audit: all 53 prior lore articles have a canonical
 // source reference. Every linked event row must preserve the exact source date
 // and title, and no previously unconfirmed date may survive in those tables.
@@ -164,8 +186,8 @@ assert.equal(auditedArticles.length,53);
 let auditedReferences = 0;
 for (const id of auditedArticles) {
   const article = await sourceArticle(id);
-  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//, id);
-  for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
+  if (!refinementLedger[id]) assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//, id);
+  for (const [, date, title, eventId] of historicalRows(id, article)) {
     const event = canonical.events.find(e => e.id === eventId);
     assert.ok(event,id + ': unknown event ' + eventId);
     assert.equal(date,event.date.label,id + ': source date mismatch for ' + eventId);
@@ -183,7 +205,7 @@ assert.match(await sourceArticle('archon-sphere'), /"Established": "852 A\.Di\."
 assert.match(await sourceArticle('thalassian-concord'), /Confluence Assembly/);
 assert.match(await sourceArticle('dwarven-city-states'), /3000 B\.A\./);
 assert.match(await sourceArticle('cradle-parliament'), /1476 A\.Di\./);
-console.log('Verified ' + auditedReferences + ' canonical event rows across 53 retrospective lore articles.');
+console.log('Verified ' + auditedReferences + ' canonical event mappings across 53 retrospective lore articles, including internal refinement records.');
 
 // Religion migration: preserve draft status and canonical historical citations.
 const religionReferenceCounts = [8, 7, 5, 6, 9, 7, 9];
@@ -476,9 +498,9 @@ for (const [index, id] of equipment.entries()) {
   const article = await sourceArticle(id);
   assert.match(article, /^section: military$/m);
   assert.match(article, /^status: placeholder$/m);
-  assert.ok(article.includes('/Galatonia/articles/master-historical-chronology/'));
+  if (!refinementLedger[id]) assert.ok(article.includes('/Galatonia/articles/master-historical-chronology/'));
   if (index) assert.ok(equipmentOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing equipment overview link: ' + id);
-  const rows = [...article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+  const rows = historicalRows(id, article);
   assert.equal(rows.length, equipmentReferenceCounts[index], id + ': historical reference count');
   assert.equal(new Set(rows.map(m=>m[3])).size, rows.length, id + ': duplicate historical row');
   for (const [, date, title, eventId] of rows) {
@@ -489,7 +511,7 @@ for (const [index, id] of equipment.entries()) {
   }
   equipmentReferences += rows.length;
 }
-console.log('Verified ' + equipmentReferences + ' canonical event rows across ' + equipment.length + ' equipment articles, draft status and overview links.');
+console.log('Verified ' + equipmentReferences + ' canonical event mappings across ' + equipment.length + ' equipment articles, internal status and overview links.');
 assert.match(equipmentOverview, /invention of gunpowder by Gnomish inventors in 1127 A\.Di\./);
 assert.match(equipmentOverview, /did not establish a sovereign Gnomish military procurement authority/);
 assert.match(equipmentOverview, /Mesomaic equipment is not automatically assigned to River Mermaid Matriarchies/);
@@ -515,10 +537,13 @@ assert.match(archonEquipmentSource, /DSR remains deferred/);
 assert.match(archonEquipmentSource, /not independently confirm acronym expansions/);
 
 const ka12Source = await sourceArticle('ka12-rica');
-assert.match(ka12Source, /Ka12 Rudinsger Individual Combat Arms Rifle/);
-assert.match(ka12Source, /Rudinsger is a state-owned manufacturer/);
-assert.match(ka12Source, /expansion unverified/);
-assert.match(ka12Source, /does not identify the rifle's design, adoption or introduction date/);
+assert.doesNotMatch(ka12Source, /Rudinsger|Introduction date|expansion unverified/);
+assert.match(refinementLedger['ka12-rica'].editorialRecord, /expanded Ka12 designation or manufacturer attribution/);
+assert.ok(refinementLedger['ka12-rica'].withheld.some(note => note.includes('Rudinsger')));
+assert.match(ka12Source, /5\.56 mm calibre with a fixed seven-round magazine/);
+assert.match(ka12Source, /low-magnification optical sight/);
+assert.match(ka12Source, /preserving the wooden stock, reducing maintenance requirements and assisting with barrel heat management/);
+assert.match(ka12Source, /principal rifle of the Riflemen Teams/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka12-rica/'));
 
 const ka279Source = await sourceArticle('ka279-raw');
@@ -802,3 +827,13 @@ for (const id of [...articleIds, 'history-index']) {
   assert.doesNotMatch(html, /Editorial placeholder\. Canonical details are pending\./);
 }
 console.log('Verified shared article reading order, collapsible contents, anchor targets and fact panels.');
+
+const refinedArchon = await sourceArticle('archon-sphere');
+assert.match(refinedArchon, /representatives of Elves, Humans, Dwarves and Gnomes/);
+assert.match(refinedArchon, /held exclusively by a female High Elf/);
+assert.match(refinedArchon, /843–851 A\.Di\./);
+assert.match(refinedArchon, /851 A\.Di\. abolished formal racial caste privileges/);
+assert.match(refinedArchon, /1274–1282 A\.Di\./);
+assert.match(refinedArchon, /1612–1620 A\.Di\./);
+assert.match(refinedArchon, /910 years/);
+console.log('Verified pilot article canon and preserved internal provenance.');
