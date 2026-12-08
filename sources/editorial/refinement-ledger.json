@@ -4952,6 +4952,164 @@
       "withheld": [
         "Three known gods not necessarily exhaustive. Exact origin, doctrine, priestly powers, specific meaning of Fortune, relationships among deities, rites, texts, temples and effects of diaspora on religious institutions unspecified. No Urdat resistance doctrine or divine source of Paradisian enhancement magic or Samithia-related martial achievements inferred. No identity between Roson and One-Eyed Serpent assumed. Original transcript incomplete."
       ]
+    },
+    "seleminism": {
+      "sourcePath": "src/content/articles/seleminism.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "a94ec0d59a9b5e898de4a5ec24ea62b5326bb2d8",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "3600–2900 B.A.",
+          "title": "The Development of the Sofogos Principalities",
+          "id": "event-019"
+        },
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and developments follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Sofogos, Rukia, Algonian Tri-City Kingdom, League of Principalities and Book of All Things articles support the account of religious beliefs, Faith Magic and cultural context. These articles have been directly reviewed. The recovered user-authored statements from the Humans discussion of 18 November 2026 corroborate Selemina's creation belief and the priests' area-based prayers strengthening courage, will and belief among allies, requiring continued prayer and concentration. Other nonhistorical claims remain inherited working-source material.\n\nThe complete original religious discussion and dedicated codex text have not been independently recovered. This article retains draft status. No new deity, doctrine, scripture, priestly hierarchy, holy site, ritual, founding date or divine ability is introduced.",
+      "withheld": [
+        "Original dedicated codex and complete discussion not independently recovered. Exact deity origin, scripture, complete creation narrative, relationship to Book of All Things, prayer radius/duration/strength/recipient count, immunity to fear and universal ability not established. No inferred postwar doctrinal change, temple, holy-institution foundation date, priestly hierarchy, official state religion, theological relationship or exclusive allegiance. Creation belief distinguished from cosmological account. Continued prayer and concentration preserved."
+      ]
+    },
+    "tidal-pantheon": {
+      "sourcePath": "src/content/articles/tidal-pantheon.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "5011b9eb5b9e466cc69ea22b536a7953c960dbab",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6950–6700 B.A.",
+          "title": "The Great Dispersal",
+          "id": "event-003"
+        },
+        {
+          "date": "6400–5900 B.A.",
+          "title": "The Restoration of Aquatic Husbandry",
+          "id": "event-006"
+        },
+        {
+          "date": "5800 B.A.",
+          "title": "The First Great Reef Cities",
+          "id": "event-009"
+        },
+        {
+          "date": "1042 A.Di.",
+          "title": "The Great Coral Restoration",
+          "id": "event-129"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical developments and dates follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Mermaids, Oceanic Mermaids, River Mermaids, Mesomaic Matriarchy and Thalassian Concord articles support the discussion of religious practice and cultural context. The preserved excerpt from the Mermaid worldbuilding discussion of 20 November 2026 supports the examples of martial excellence and coral cultivation as equally legitimate forms of personal devotion. The complete original discussion and dedicated codex text have not been independently recovered.\n\nThis article retains draft status. No new deities, divine domains, priestly institutions, rites, powers or historical dates are introduced.",
+      "withheld": [
+        "Original complete discussion and codex not independently recovered. No exact pantheon formation date, deity names, number, domains, Faith Magic, formal clergy, liturgy, ritual calendar or separate freshwater pantheon established. No prohibition of ceremonies, automatic devotion of all activities, or assumption early cultivation was worship. No theological relationship, simultaneous-adherence rules or exact emergence date for Serpent inferred. Personal belief and intention, both martial and coral examples preserved."
+      ]
+    },
+    "church-of-the-one-eyed-serpent": {
+      "sourcePath": "src/content/articles/church-of-the-one-eyed-serpent.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "b03b17f59ecfd5c71ead5c7d9bb11dddde29a16e",
+      "historicalReferences": [
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "2450 B.A.",
+          "title": "The Beginning of Organised League–Mermaid Warfare",
+          "id": "event-027"
+        },
+        {
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations",
+          "id": "event-063"
+        },
+        {
+          "date": "37–62 A.Di.",
+          "title": "The First Coastal Wars",
+          "id": "event-064"
+        },
+        {
+          "date": "603–669 A.Di.",
+          "title": "The Escalation of Maritime Restrictions",
+          "id": "event-095"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical developments and dates follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Sofogos, Mermaids, Mesomaic Matriarchy, League of Principalities and Algonian Tri-City Kingdom articles provide supplementary religious and cultural context.\n\nThe preserved excerpt from the Mermaid worldbuilding discussion of 20 November 2026 supports the deity's sudden appearance, conversions without apparent prior exposure and the lack of particular concern initially shown by the two societies. The complete original discussion and dedicated codex text have not been independently recovered.\n\nThis article retains draft status. No new origin, divine power, religious doctrine, ecclesiastical hierarchy or exact emergence date has been assigned.",
+      "withheld": [
+        "Original complete discussion and codex not independently recovered. Exact emergence, first conversion and institutional founding dates, mechanism of conversions, identity of earliest adherents, divine domain, powers, scriptures, clergy, rites, sites, hierarchy, institutional/legal standing, adherent numbers and syncretic doctrine details unspecified. No event causation, displacement of older pantheon, political equality, doctrinal conflict, or rules of dual adherence inferred. Roson not identified with Serpent. Sudden appearance, conversions without prior exposure and initial lack of concern retained."
+      ]
     }
   }
 }
