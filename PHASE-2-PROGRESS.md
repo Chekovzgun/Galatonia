@@ -9,7 +9,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 | R01 Work plan and ledger | Complete |
 | R02 Global design and public notices | Complete |
 | R03 Homepage and article pilot | Complete |
-| R04 Foundational and historical content | Deferred — calendar canon decision |
+| R04 Foundational and historical content | Calendar approval received in part; refinement pending |
 | R05 Peoples, nations and geography | In progress |
 | R06 Religion, magic and technology | Pending |
 | R07 Military institutions and equipment | Pending |
@@ -132,3 +132,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - 793203904694b2c374dffd3e5c1e75dac49f1c05: atomic source, ledger and regression-test commit covering races-and-peoples, elves, high-elves, humans, gnomes, dwarves and mermaids. Removed public editorial-scope footers, unspecified-detail notices and repetitive historical-reference tables; retained descriptive comparisons, established biology, culture, history and political distinctions; integrated selected historical event links and subject links naturally. British spelling corrected where applicable. No new articles, routes, artwork or lore.
 - Preserved all 117 original historical mappings (7, 14, 9, 20, 24, 23, 20 respectively), exact original source blobs, original scope text and withheld details in internal ledger. Cumulative 27 articles, 242 historical reference mappings plus 675 chronology appearances tracked separately. Independently re-read the seven exact baseline blobs and committed files; verified every original mapping, source SHA and reciprocal related list. Seven source-level editorial regression checks passed; full rendered site CI pending.
 - Next: verify latest exact head CI and resolve any failures; continue R05 remaining peoples (world-tree, great-human-diaspora, lumos, paradisians, sofogos, ozimanthus, forusins, lekoa, oceanic-mermaids, river-mermaids), bounded according to tool limits. Preserve canonical source data and existing status metadata. Browser/device QA deferred to R09. PR #15 remains draft; no production merge or deployment.
+
+## Author approval and CI repair — 2026-12-08
+
+- Author supplied a screenshot of the last message in the previous chat: "The months and the days are approved". Record this as explicit approval of the proposed twelve months and seven weekdays, including their existing order and ordinary month durations. Exact spellings: Aurelis, Vaelis, Thalen, Elaris, Sylven, Lumeris, Solanis, Avaris, Serath, Velaris, Morven, Nivaris; Dawneday, Earthday, Forgeday, Tideday, Starday, Hearthday, Restday. No new names or dates introduced. Distinguish proposed leap-year calculation, proposed exact epoch date, unassigned epoch weekday and B.A. leap treatment from the approved month and weekday scheme; do not infer separate approval for those mechanics. Retain source proposal internally and do not assign historical month/day values. Calendar configuration remains unchanged until safe implementation is validated.
+- Workflow 48004934400 failed at test:site because the expanded reference-count roster contained one extra closing bracket; unit tests, build and 157 generated routes succeeded. cab71a5b2c4818f32fbc14cf63e9682b3cc90435 removes the extra bracket without changing assertion coverage or article data. Confirm exact latest head CI before further article changes.
+- Next: prioritise the three deferred R04 calendar articles and consider partial calendar presentation without unapproved mechanics once CI passes. Then resume R05 remaining peoples. 27/144 source-level reviewed; PR #15 draft, production unchanged. No visual QA performed.
