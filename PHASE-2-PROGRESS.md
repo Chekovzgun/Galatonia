@@ -14,8 +14,8 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 | R06 Religion, magic and technology | Complete |
 | R07 Military institutions and equipment | Complete — CI passed |
 | R08 Historical figures and remaining pages | Complete — CI passed |
-| R09 Whole-site quality assurance | In progress — baseline integrity audit |
-| R10 Consolidation and review handover | Pending |
+| R09 Whole-site quality assurance | Complete — CI #166 passed |
+| R10 Consolidation and review handover | In progress — final handover CI pending |
 
 ## Article tracker
 
@@ -426,3 +426,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - Exact head c884f840dad463391a29043f8f6515c4f31546b0 passed workflow 48162634075 (#165), job 147818954777. Keyboard skip link, reading-mode persistence, native disclosures, narrow-table keyboard scrolling and no-JavaScript fallback passed, alongside all earlier baseline, search, reference, desktop and mobile suites. Session 74 downloaded reading artifact 16219755565 and reviewed eight captures, finding consistent dark-mode presentation and readable fallback. Interrupted before committing the next stage; session 75 confirmed head and resumed. Accessibility/reading-mode QA complete within the agreed test scope, not a full WCAG or screen-reader audit.
 - Added final whole-site browser regression across all 157 routes (145 article pages including history-index and 12 non-article routes) at 1440 and 390 pixels: 314 page visits, HTTP and local resource errors, JavaScript errors, titles, single heading/main landmark, responsive navigation, default reading mode, page-width containment and actual rendered internal fragment targets. JSON report and failure screenshots preserved in separate artifact. Existing baseline and functional checks retained; no application, article or canon changes. Final suite awaits CI.
 - R09 10/11 validated categories. Next verify exact head, address any failures, inspect final regression report, then complete R09 and proceed to R10 handover. PR #15 draft; production unchanged.
+
+## Manual session 76 — R09 completion and R10 review handover
+
+- Exact head 4f0bb2d93fb2a15f835fbe35fd4e9ec63f068369 passed workflow 48164176200 (#166), build job 147824424219. Downloaded final-regression artifact 16217528607 and inspected regression-report.json: 157 distinct routes, 157 desktop and 157 mobile results, 9,162 internal links, 3,235 rendered fragment targets, zero failures. Maximum document width equalled each tested viewport (1440 and 390). All previous checks passed. R09 complete, 11/11 categories validated.
+- Consolidated the work-plan package status and authored PHASE-2-HANDOVER.md with verified evidence, before/after examples, source boundaries, outstanding author decisions and the explicit release gate. Documentation-only commit, no application, article, canon or deployment changes. R10 remains in progress until CI passes for the final handover head. PR #15 remains draft and unmerged; production baseline unchanged.
+- Next: verify exact handover head and CI, confirm no concurrent changes and present final author review. Stop substantive edits after successful validation; do not merge or deploy without explicit author approval.

@@ -23,16 +23,16 @@ Baseline: production commit 1ca4737195b4be92e7cf30fe0763f6002f322ea1, 144 migrat
 
 | ID | Deliverable | Status |
 | --- | --- | --- |
-| R01 | Work plan, editorial standard, source baseline and progress ledger | Started |
-| R02 | Parchment design tokens, site shell, global public notices, responsive accessibility | Pending |
-| R03 | Homepage portal and article-layout pilot; Ka12 RICA and Archon Sphere examples | Pending |
-| R04 | Foundational, history, calendar and racial chronologies | Pending |
-| R05 | Peoples, nations, geography | Pending |
-| R06 | Religion, magic and technology | Pending |
-| R07 | Military institutions and equipment | Pending |
-| R08 | Historical figures, all remaining articles, sections, archive/search/tool copy | Pending |
-| R09 | Curated related links, historical citations, mobile and desktop QA, search/link tests, whole-site editorial audit | Pending |
-| R10 | Consolidation, final PR CI on exact head and review handover | Pending |
+| R01 | Work plan, editorial standard, source baseline and progress ledger | Complete |
+| R02 | Parchment design tokens, site shell, global public notices, responsive accessibility | Complete |
+| R03 | Homepage portal and article-layout pilot; Ka12 RICA and Archon Sphere examples | Complete |
+| R04 | Foundational, history, calendar and racial chronologies | Complete |
+| R05 | Peoples, nations, geography | Complete |
+| R06 | Religion, magic and technology | Complete |
+| R07 | Military institutions and equipment | Complete |
+| R08 | Historical figures, all remaining articles, sections, archive/search/tool copy | Complete |
+| R09 | Curated related links, historical citations, mobile and desktop QA, search/link tests, whole-site editorial audit | Complete |
+| R10 | Consolidation, final PR CI on exact head and review handover | In progress — final handover CI pending |
 
 Use the actual article roster in scripts/check-site.mjs, reconcile all 144 migrated articles exactly once in a progress ledger; also review history-index and other generated pages. Re-read each source before editing. Bounded cohorts (roughly 6–12 articles per iteration, adjusted to tool limits). Preserve original Markdown in baseline Git commit; record removed uncertain details and historical event IDs with exact original source path/commit in internal notes as each article is migrated. Never count a partial article as complete. Track blockers and next exact cohort in repository progress ledger. For existing tests dependent on editorial prose or historical row format, update assertions only with corresponding source changes: validate preserved facts, exact timeline/calendar data and retained internal event mappings, avoid weakening unrelated checks. Add rendered HTML checks for development-language regressions without catching legitimate in-world references.
 
