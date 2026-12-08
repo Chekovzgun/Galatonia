@@ -67,3 +67,12 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - e3b5d6e: homepage portal structure, canonical date phrases, existing article links and search link regression checks; no prior tests removed.
 - R01/R02 complete; R03 in progress. 0/144 articles fully reviewed; source articles and canonical timeline/calendar unchanged. No browser screenshots available; CI for new head pending.
 - Next: verify CI on the latest exact head, then R03 shared article template: title and lead, compact right-side infobox, collapsible contents, responsive tables and mobile flow. Inspect Ka12 RICA and Archon Sphere source and content-sensitive tests before pilot prose edits; preserve internal provenance and historical mappings. No merge without approval.
+
+## Manual session 04 — Shared article layout
+
+- Previous exact head d07f2ebdc4da2362cdb0123834ac1d76c7bb5bfc passed workflow 47996984793 (#45), confirming the homepage portal implementation and existing validation gates.
+- f768ff5: reorganise shared article template into title, summary lead, native collapsible contents, fact panel and article body. Preserve all source content, figures, related metadata and visual archive associations. Add progressive semantic table scroll wrappers with keyboard access for overflow; no-JavaScript content remains available.
+- 18c4500: compact leather-headed infobox with alternating parchment fact rows; wide-screen right-side placement at 1100px and stacked reading order on narrower screens; improved heading hierarchy, table styling and related link presentation. No links culled yet. The wide-screen breakpoint and fact row proportions are design choices subject to actual browser review.
+- d3ab66d: regression checks for all 144 migrated articles plus history-index, including lead/contents/fact panel order, collapsible contents and anchor targets. No existing tests removed.
+- R01/R02 complete, R03 in progress. 0/144 article markdown files fully reviewed. No source prose, chronology, calendar or gallery assets changed. Actual browser/device appearance and table overflow behaviour not yet verified; CI for latest checkpoint pending.
+- Next: verify CI against exact latest head; fix any issues. Then perform pilot editorial revisions of Ka12 RICA and Archon Sphere with exact source reads and internal provenance ledger, adapting source-sensitive tests only as necessary. Do not count template changes as article edits. PR #15 remains draft, production main unchanged.
