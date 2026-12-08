@@ -541,6 +541,255 @@
         "Retain all 15 chronological rows as relevant to the era; remove administrative source-era discussion, preserve Great Peace and transition to Age of Restoration.",
         "No change to canonical era assignments or timeline data."
       ]
+    },
+    "aurora": {
+      "sourcePath": "src/content/articles/aurora.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "bd532dc86a687bff77201832952209f49c9ba350",
+      "historicalReferences": [
+        {
+          "date": "650 B.A.",
+          "title": "The Beginning of the Age of Catastrophe",
+          "id": "event-047"
+        },
+        {
+          "date": "350–150 B.A.",
+          "title": "The First Demonic Incursion",
+          "id": "event-050"
+        },
+        {
+          "date": "100–50 B.A.",
+          "title": "The Formation of the Great Coalition",
+          "id": "event-053"
+        },
+        {
+          "date": "45 B.A.",
+          "title": "The Misantha Crisis",
+          "id": "event-054"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "12–5 B.A.",
+          "title": "The Final Oceanic Campaigns",
+          "id": "event-059"
+        },
+        {
+          "date": "2 B.A.",
+          "title": "The Defeat of the Demonic Threat",
+          "id": "event-060"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "1 A.Di.",
+          "title": "Aurora's Disappearance",
+          "id": "event-062"
+        }
+      ],
+      "editorialRecord": "Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Age of Catastrophe and Beginning of Recorded History articles provide supplementary cultural and institutional context. The Batch 11 review distinguishes documented coalition events from Aurora's personal biography and retains all twelve existing canonical historical rows. No newly recovered original biographical transcript is claimed. Earlier nonchronological cultural details retain their existing repository-level provenance; unspecified personal details remain unresolved. The article retains draft status.",
+      "withheld": [
+        "Do not assert unknown ancestry, birth date, affiliations or magical abilities; no attribution of pre-30 B.A. coalition events to Aurora personally.",
+        "Preserve genuine uncertainty about disappearance, precise date and fate; twelve contextual event mappings remain in ledger, selected events linked in prose."
+      ]
+    },
+    "beginning-of-recorded-history": {
+      "sourcePath": "src/content/articles/beginning-of-recorded-history.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "eef18858ff062197494f6d98a7389398f34d0224",
+      "historicalReferences": [],
+      "editorialRecord": "Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.",
+      "withheld": [
+        "Remove out-of-world storyline and canonical proposal discussion; preserve year-only dating, no year zero, historical traditions and political transition.",
+        "Specific epoch day remains unconfirmed; proposed month/weekday mechanics are not activated. Existing unlinked date table retained with neutral labels."
+      ]
+    },
+    "age-of-gunpowder": {
+      "sourcePath": "src/content/articles/age-of-gunpowder.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "4cec61fbb382240db754bd08adfb322b6c151fc1",
+      "historicalReferences": [
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1130–1180 A.Di.",
+          "title": "The Development of Early Firearms",
+          "id": "event-132"
+        },
+        {
+          "date": "1143–1176 A.Di.",
+          "title": "The Dwarven Gunpowder Mining Revolution",
+          "id": "event-133"
+        },
+        {
+          "date": "1158–1230 A.Di.",
+          "title": "The Aquatic Response to Gunpowder",
+          "id": "event-134"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1249 A.Di.",
+          "title": "The Council on Explosive Safety",
+          "id": "event-137"
+        },
+        {
+          "date": "1254 A.Di.",
+          "title": "The Mesomaic Coastal Defence Programme",
+          "id": "event-138"
+        },
+        {
+          "date": "1251–1273 A.Di.",
+          "title": "The Armed Peace",
+          "id": "event-139"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        }
+      ],
+      "editorialRecord": "Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.",
+      "withheld": [
+        "Retain all ten chronology rows, exact era limits and distinction between era and subsequent technological legacy; remove reference-year and storyline framing."
+      ]
+    },
+    "galatonia-in-1762": {
+      "sourcePath": "src/content/articles/galatonia-in-1762.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "2da6766fb03ccb75c5e1ac835db5ef1d7ad3142f",
+      "historicalReferences": [
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1712 A.Di.",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "id": "event-185"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1756–1761 A.Di.",
+          "title": "The Intensification of Strategic Competition",
+          "id": "event-195"
+        },
+        {
+          "date": "1761 A.Di.",
+          "title": "The Uneasy Peace",
+          "id": "event-199"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Galatonia remains the encyclopaedia title, not an established in-world name. Unspecified details remain unresolved.",
+      "withheld": [
+        "Retitle display as The Known World in 1762 A.Di. without changing route; Galatonia remains encyclopaedia title.",
+        "Remove out-of-world Earth comparison and storyline framing; preserve geopolitical and technological descriptions; no inference of ongoing war from historical rivalry.",
+        "Fourteen original historical references retained internally; selected recent events linked in prose."
+      ]
+    },
+    "dating-conventions": {
+      "sourcePath": "src/content/articles/dating-conventions.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "49c51ec0b88c546da744e0b45752f108a141fc1e",
+      "historicalReferences": [],
+      "editorialRecord": "The year notation, canonical date examples and absence of a year zero follow the definitive master chronology. Interval arithmetic is an editorial calculation, not an additional historical event.",
+      "withheld": [
+        "Preserve B.A./A.Di. expansions, absence of year zero, dating examples and interval arithmetic. No exact month/day inferred.",
+        "Remove source-administration discussion and calendar proposal from public prose; proposal retained in original source and other unchanged calendar articles."
+      ]
+    },
+    "historical-eras": {
+      "sourcePath": "src/content/articles/historical-eras.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "3fbc2445151afffbc207ec5f926faf546e2e0c58",
+      "historicalReferences": [],
+      "editorialRecord": "The dates and era names above are taken from the [Definitive Historical Timeline of the Amalgamated World](/Galatonia/articles/master-historical-chronology/). The explanatory paragraphs are editorial summaries of the events in each era; the complete descriptions appear in the master chronology and [interactive timeline](/Galatonia/history/#timeline).",
+      "withheld": [
+        "Retain all fifteen era names, ranges, counts and summaries, and timeline anchors; remove editorial supersession, storyline and Earth comparison.",
+        "Preserve overlap of historical events without changing source-era assignments."
+      ]
     }
   }
 }
