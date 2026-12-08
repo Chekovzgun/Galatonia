@@ -18,6 +18,7 @@ related:
   - thalassian-concord
   - master-historical-chronology
   - thalassian-military-institutions
+  - misan-military-equipment
 ---
 The **Misan military institutions** reflect the commercial and riverine traditions of the [Misan Republic](/Galatonia/articles/misan-republic/). The Republic relies substantially upon mercenary forces for its military responsibilities, distinguishing its institutional arrangements from those of neighbouring powers with extensive standing armed forces.
 
@@ -41,7 +42,7 @@ The Republic's substantial reliance upon mercenaries is retained in the contempo
 
 The [Misantha River](/Galatonia/articles/misantha-river/) and the Republic's wider inland waterways are central to its military geography. The existing national article identifies compact firearms, boat carbines, tracked vehicles and comparatively small self-propelled artillery platforms as features of Misanese military technology associated with its terrain.
 
-These descriptions establish a general technological character rather than specific unit establishments, procurement arrangements or operational doctrine. Detailed equipment classifications remain reserved for the military technology collection.
+These descriptions establish a general technological character rather than specific unit establishments, procurement arrangements or operational doctrine. See [Misan Military Equipment](/Galatonia/articles/misan-military-equipment/) for the dedicated equipment reference.
 
 ## Relations with the Thalassian Concord
 

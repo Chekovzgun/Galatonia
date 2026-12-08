@@ -39,6 +39,8 @@ related:
   - dwarven-railways
   - automobiles
   - dwarven-communal-militias
+  - loretician-firearms
+  - dwarven-defensive-equipment
 ---
 The **Dwarves** are one of the five principal peoples of the Known World. Their civilisation is distinguished by subterranean settlements, communal responsibilities, independent city-states and specialised smithing traditions.
 

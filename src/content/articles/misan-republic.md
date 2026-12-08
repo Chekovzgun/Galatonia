@@ -42,6 +42,10 @@ related:
   - mermaid-biological-technology
   - military-institutions
   - misan-military-institutions
+  - firearms-of-the-known-world
+  - artillery-of-the-known-world
+  - military-transport-and-mechanisation
+  - misan-military-equipment
 ---
 The **Misan Republic** is a riverine political entity of the Known World, established in 761 A.Di. following the successful resistance against the Second Demonic Incursion (751–760 A.Di.) along the Misantha River.
 
@@ -183,7 +187,7 @@ Misan artillery traditions include comparatively small self-propelled platforms.
 
 Their development reflects the mobility requirements associated with riverine terrain.
 
-Detailed weapon classifications, procurement arrangements and mercenary organisations are addressed separately within the military and technology sections of the encyclopaedia.
+See [Misan Military Equipment](/Galatonia/articles/misan-military-equipment/) for the dedicated equipment reference. Detailed procurement arrangements and mercenary organisations remain subject to further source verification.
 
 ## International relations
 

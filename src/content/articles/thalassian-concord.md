@@ -35,6 +35,7 @@ related:
   - military-institutions
   - misan-military-institutions
   - thalassian-military-institutions
+  - mermaid-aquatic-military-equipment
 ---
 The **Thalassian Concord** is a loose confederation of River Mermaid communities inhabiting the inland waterways of the Known World.
 

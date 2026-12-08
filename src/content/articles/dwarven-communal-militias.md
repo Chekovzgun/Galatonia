@@ -17,6 +17,9 @@ related:
   - council-of-city-elders
   - dwarven-manufacturing-and-metallurgy
   - master-historical-chronology
+  - firearms-of-the-known-world
+  - artillery-of-the-known-world
+  - dwarven-defensive-equipment
 ---
 **Dwarven communal militias** constitute an important component of the defensive institutions maintained by the autonomous [Dwarven City-States](/Galatonia/articles/dwarven-city-states/). Their military tradition emphasises the protection of settlements and communities rather than extensive standing expeditionary armies.
 
@@ -32,7 +35,7 @@ Dwarven surface settlements are often fortified. The established military tradit
 
 [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) provides the wider context for the civilisation's engineering capabilities and military-industrial contributions. The three smithing traditions underpin Dwarven manufacture; the existence of defensive equipment does not establish a uniform equipment allocation among city-state militias.
 
-Individual weapons and equipment specifications remain reserved for the military technology collection.
+See [Dwarven Defensive Equipment](/Galatonia/articles/dwarven-defensive-equipment/) for the dedicated equipment reference.
 
 ## Historical participation
 

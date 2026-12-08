@@ -24,6 +24,7 @@ related:
   - master-historical-chronology
   - automobiles
   - industrial-development-and-technical-exchange
+  - military-transport-and-mechanisation
 ---
 **Dwarven railways** are rail-guided transportation systems developed by Dwarven engineers to serve the industrial and civilian requirements of their subterranean settlements. Their origins lie in earlier rail-guided freight systems and the development of mechanical engineering within the independent Dwarven city-states.
 

@@ -15,6 +15,9 @@ related:
   - gnomish-magi-technology
   - golems
   - master-historical-chronology
+  - firearms-of-the-known-world
+  - artillery-of-the-known-world
+  - gnomish-military-golems
 ---
 **Gnomish military institutions** reflect the independent communities, enterprises and specialist associations of the Cradle. The [Cradle Parliament](/Galatonia/articles/cradle-parliament/) coordinates relevant expertise without constituting a sovereign central military authority.
 
@@ -30,7 +33,7 @@ During the Bushfire War (1471–1476 A.Di.), communities, enterprises and milita
 
 ## Military technology
 
-[Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) and [Golems](/Galatonia/articles/golems/) form an important part of the Gnomish military tradition. Military constructs reflect the civilisation's specialist engineering expertise. Their existence does not establish a universal personnel or formation establishment. Individual equipment specifications remain reserved for Batch 10.
+[Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) and [Golems](/Galatonia/articles/golems/) form an important part of the Gnomish military tradition. Military constructs reflect the civilisation's specialist engineering expertise. Their existence does not establish a universal personnel or formation establishment. See [Gnomish Military Golems](/Galatonia/articles/gnomish-military-golems/) for the dedicated equipment reference.
 
 ## Institutional scope
 

@@ -18,7 +18,8 @@ const religion = ['religion-and-pantheons', 'world-tree-worship', 'gorgonian-fai
 const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic', 'inked-magic', 'faith-magic', 'mana-containers', 'ley-lines'];
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
 const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon', 'archon-infantry-battalion', 'archon-battalion-headquarters-company', 'archon-combat-support-company', 'archon-logistics-company', 'archon-regiment', 'archon-division', 'archon-corps-and-field-army-headquarters', 'archon-military-communications', 'loretician-military-institutions', 'misan-military-institutions', 'gnomish-military-institutions', 'dwarven-communal-militias', 'algonian-military-institutions', 'mesomaic-military-institutions', 'thalassian-military-institutions'];
-routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military].map(id => 'articles/' + id + '/'));
+const equipment = ['military-technology-and-equipment', 'firearms-of-the-known-world', 'artillery-of-the-known-world', 'military-transport-and-mechanisation', 'archon-military-equipment', 'ka12-rica', 'ka279-raw', 'ka7-rha', 'ra9-reap', 'ka17-b-amr', 'ka350-c-tmfg', 'ka36-t-pas', 'ka48-rudmig', 'ka10-carbine', 'archon-standard-rifleman-equipment', 'loretician-firearms', 'loretician-magical-ammunition', 'loretician-artillery-and-military-magic', 'loretician-military-detection-systems', 'misan-military-equipment', 'gnomish-military-golems', 'dwarven-defensive-equipment', 'algonian-military-equipment', 'mermaid-aquatic-military-equipment'];
+routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
@@ -53,8 +54,8 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 
 // Validate the reciprocal relationship graph for all migrated batches.
-const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military];
-assert.equal(articleIds.length, 118);
+const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment];
+assert.equal(articleIds.length, 142);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -457,3 +458,178 @@ assert.match(thalassianMilitarySource, /Geographical overlap does not establish 
 assert.match(thalassianMilitarySource, /not a verified founding date/);
 
 assert.match(algonianMilitarySource, /centralised procurement/);
+
+// Equipment migration: canonical references, editorial status and overview links.
+const equipmentReferenceCounts = [22, 12, 17, 17, 12, 5, 5, 5, 6, 5, 6, 5, 5, 5, 5, 9, 6, 13, 7, 12, 13, 13, 13, 15];
+let equipmentReferences = 0;
+const equipmentOverview = await sourceArticle('military-technology-and-equipment');
+for (const [index, id] of equipment.entries()) {
+  const article = await sourceArticle(id);
+  assert.match(article, /^section: military$/m);
+  assert.match(article, /^status: placeholder$/m);
+  assert.ok(article.includes('/Galatonia/articles/master-historical-chronology/'));
+  if (index) assert.ok(equipmentOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing equipment overview link: ' + id);
+  const rows = [...article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+  assert.equal(rows.length, equipmentReferenceCounts[index], id + ': historical reference count');
+  assert.equal(new Set(rows.map(m=>m[3])).size, rows.length, id + ': duplicate historical row');
+  for (const [, date, title, eventId] of rows) {
+    const event = canonical.events.find(e => e.id === eventId);
+    assert.ok(event, id + ': unknown event ' + eventId);
+    assert.equal(date, event.date.label);
+    assert.equal(title, event.title);
+  }
+  equipmentReferences += rows.length;
+}
+console.log('Verified ' + equipmentReferences + ' canonical event rows across ' + equipment.length + ' equipment articles, draft status and overview links.');
+assert.match(equipmentOverview, /invention of gunpowder by Gnomish inventors in 1127 A\.Di\./);
+assert.match(equipmentOverview, /did not establish a sovereign Gnomish military procurement authority/);
+assert.match(equipmentOverview, /Mesomaic equipment is not automatically assigned to River Mermaid Matriarchies/);
+
+const firearmsSource = await sourceArticle('firearms-of-the-known-world');
+assert.match(firearmsSource, /rather than the development of percussion caps/);
+assert.match(firearmsSource, /not a universal ammunition standard/);
+assert.match(firearmsSource, /Human garrisons in Mesomaic coastal territories/);
+
+const artillerySource = await sourceArticle('artillery-of-the-known-world');
+assert.match(artillerySource, /predating the invention of gunpowder/);
+assert.match(artillerySource, /does not establish the absence of conventional artillery/);
+assert.match(artillerySource, /a universal Gnomish artillery establishment is not established/);
+
+const militaryTransportSource = await sourceArticle('military-transport-and-mechanisation');
+assert.match(militaryTransportSource, /rather than as a specifically military invention/);
+assert.match(militaryTransportSource, /detailed internal design remains provisional/);
+assert.match(militaryTransportSource, /does not establish a corresponding vehicle inventory/);
+
+const archonEquipmentSource = await sourceArticle('archon-military-equipment');
+assert.match(archonEquipmentSource, /personnel establishments alone do not establish weapon quantities/);
+assert.match(archonEquipmentSource, /DSR remains deferred/);
+assert.match(archonEquipmentSource, /not independently confirm acronym expansions/);
+
+const ka12Source = await sourceArticle('ka12-rica');
+assert.match(ka12Source, /Ka12 Rudinsger Individual Combat Arms Rifle/);
+assert.match(ka12Source, /Rudinsger is a state-owned manufacturer/);
+assert.match(ka12Source, /expansion unverified/);
+assert.match(ka12Source, /does not identify the rifle's design, adoption or introduction date/);
+assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka12-rica/'));
+
+const ka279Source = await sourceArticle('ka279-raw');
+assert.match(ka279Source, /Ka279 Rothschild Automatic Weapon/);
+assert.match(ka279Source, /does not define a separate permanent specialist appointment/);
+assert.match(ka279Source, /does not date the development, adoption or production of the Ka279 itself/);
+assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka279-raw/'));
+
+const ka7Source = await sourceArticle('ka7-rha');
+assert.match(ka7Source, /Ka7 Rothschild Heavy Automatic/);
+assert.match(ka7Source, /four-person \[Archon Heavy Gun Teams\]/);
+assert.match(ka7Source, /does not establish the Ka7's design, adoption or introduction date/);
+assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka7-rha/'));
+
+const ra9Source = await sourceArticle('ra9-reap');
+assert.match(ra9Source, /Ra9 Reusable Explosive Armour Penetration System/);
+assert.match(ra9Source, /explicitly conventional and does not incorporate Inked Magic/);
+assert.match(ra9Source, /does not independently date the invention, adoption or introduction of the Ra9/);
+assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ra9-reap/'));
+
+const ka17Source = await sourceArticle('ka17-b-amr');
+assert.match(ka17Source, /Ka17-b Rudinsger Anti-Material Rifle/);
+assert.match(ka17Source, /does not incorporate Inked Magic/);
+assert.match(ka17Source, /does not independently establish the weapon's design, adoption or introduction date/);
+assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka17-b-amr/'));
+
+const ka350Source = await sourceArticle('ka350-c-tmfg');
+assert.match(ka350Source, /Ka350-c Tebetlin Multi-Barrel Field Gun/);
+assert.match(ka350Source, /fixed-barrel configuration was expressly specified by the author/);
+assert.match(ka350Source, /Personnel strength alone does not establish the quantity of equipment assigned/);
+assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka350-c-tmfg/'));
+
+const ka36Source = await sourceArticle('ka36-t-pas');
+assert.match(ka36Source, /Ka36 Tebetlin Portable Artillery System \(T-PAS\) LIM/);
+assert.match(ka36Source, /codex-summary provenance level/);
+assert.match(ka36Source, /does not independently establish the design, adoption or introduction date of the Ka36/);
+assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka36-t-pas/'));
+
+const ka48Source = await sourceArticle('ka48-rudmig');
+assert.match(ka48Source, /Ka48 Rudinsger Medium Infantry Gun \(RUDMIG\) MIM/);
+assert.match(ka48Source, /codex-summary provenance level/);
+assert.match(ka48Source, /does not independently establish the design, adoption or introduction date of the Ka48/);
+assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka48-rudmig/'));
+assert.ok(ka36Source.includes('/Galatonia/articles/ka48-rudmig/'));
+
+const ka10Source = await sourceArticle('ka10-carbine');
+assert.match(ka10Source, /Ka10 Bolt-Action Carbine/);
+assert.match(ka10Source, /Codex 22 principally associates the Ka10 with Reconnaissance Teams/);
+assert.match(ka10Source, /does not independently establish the design, adoption or introduction date of the Ka10/);
+assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka10-carbine/'));
+
+const riflemanEquipmentSource = await sourceArticle('archon-standard-rifleman-equipment');
+assert.match(riflemanEquipmentSource, /steel helmets as standard issue/);
+assert.match(riflemanEquipmentSource, /four hand grenades and twelve extra ammunition strips/);
+assert.match(riflemanEquipmentSource, /not part of the standard rifleman equipment/);
+for (const id of equipment.slice(5, 15)) {
+  assert.ok(archonEquipmentSource.includes('/Galatonia/articles/' + id + '/'), 'Archon equipment index: ' + id);
+}
+
+const loreticianFirearmsSource = await sourceArticle('loretician-firearms');
+assert.match(loreticianFirearmsSource, /rather than being restricted to mages/);
+assert.match(loreticianFirearmsSource, /This does not establish a universal Loretician standard/);
+assert.match(loreticianFirearmsSource, /Named firearm models": "Not established in reviewed sources"/);
+
+const loreticianAmmunitionSource = await sourceArticle('loretician-magical-ammunition');
+assert.match(loreticianAmmunitionSource, /not a monopoly over firearms, ammunition manufacture or the magical disciplines themselves/);
+assert.match(loreticianAmmunitionSource, /their exact wording remains unverified/);
+assert.ok(loreticianFirearmsSource.includes('/Galatonia/articles/loretician-magical-ammunition/'));
+
+const loreticianArtillerySource = await sourceArticle('loretician-artillery-and-military-magic');
+assert.match(loreticianArtillerySource, /artillery corps as a subset of the Mage Corps/);
+assert.match(loreticianArtillerySource, /did not recover an original author passage confirming this precise command relationship/);
+assert.match(loreticianArtillerySource, /in place of conventional infantry mortars/);
+assert.match(loreticianArtillerySource, /conventional towed equipment/);
+assert.ok(loreticianMilitarySource.includes('/Galatonia/articles/loretician-artillery-and-military-magic/'));
+assert.ok(artillerySource.includes('/Galatonia/articles/loretician-artillery-and-military-magic/'));
+
+const loreticianDetectionSource = await sourceArticle('loretician-military-detection-systems');
+assert.match(loreticianDetectionSource, /mapping as the original application/);
+assert.match(loreticianDetectionSource, /not a claim that it operates through conventional radio waves/);
+assert.match(loreticianDetectionSource, /staffing detail remains provisional/);
+for (const id of equipment.slice(15, 19)) {
+  assert.ok(equipmentOverview.includes('/Galatonia/articles/' + id + '/'), 'Loretician equipment index: ' + id);
+}
+
+const misanEquipmentSource = await sourceArticle('misan-military-equipment');
+assert.match(misanEquipmentSource, /compact firearms, boat carbines, tracked vehicles and comparatively small self-propelled artillery/);
+assert.match(misanEquipmentSource, /does not constitute a single independently established national inventory/);
+assert.match(misanEquipmentSource, /No newly recovered original conversation passage is claimed/);
+assert.ok(misanMilitarySource.includes('/Galatonia/articles/misan-military-equipment/'));
+
+const gnomishMilitaryGolemsSource = await sourceArticle('gnomish-military-golems');
+assert.match(gnomishMilitaryGolemsSource, /one operator with each Golem/);
+assert.match(gnomishMilitaryGolemsSource, /tracked artillery description remains a summary-level source lead/);
+assert.match(gnomishMilitaryGolemsSource, /does not establish central ownership of military Golems/);
+assert.ok(gnomishMilitarySource.includes('/Galatonia/articles/gnomish-military-golems/'));
+assert.ok((await sourceArticle('golems')).includes('/Galatonia/articles/gnomish-military-golems/'));
+
+const dwarvenEquipmentSource = await sourceArticle('dwarven-defensive-equipment');
+assert.match(dwarvenEquipmentSource, /does not establish a separate arts-free Dwarven manufacturing tradition/);
+assert.match(dwarvenEquipmentSource, /Equipment manufactured for foreign customers is not necessarily representative/);
+assert.ok(dwarvenMilitiaSource.includes('/Galatonia/articles/dwarven-defensive-equipment/'));
+assert.ok((await sourceArticle('dwarven-city-states')).includes('/Galatonia/articles/dwarven-defensive-equipment/'));
+
+const algonianEquipmentSource = await sourceArticle('algonian-military-equipment');
+assert.match(algonianEquipmentSource, /centralised procurement and equipment commissions/);
+assert.match(algonianEquipmentSource, /Earlier assistant proposals are not independent confirmation of a classified programme/);
+assert.ok(algonianMilitarySource.includes('/Galatonia/articles/algonian-military-equipment/'));
+assert.ok((await sourceArticle('algonian-tri-city-kingdom')).includes('/Galatonia/articles/algonian-military-equipment/'));
+
+const mermaidEquipmentSource = await sourceArticle('mermaid-aquatic-military-equipment');
+assert.match(mermaidEquipmentSource, /centralised Mesomaic equipment tradition is not transferred to the Thalassian Concord/);
+assert.match(mermaidEquipmentSource, /civilian and general transport roles must be distinguished/);
+assert.ok(mesomaicMilitarySource.includes('/Galatonia/articles/mermaid-aquatic-military-equipment/'));
+assert.ok(thalassianMilitarySource.includes('/Galatonia/articles/mermaid-aquatic-military-equipment/'));
+assert.equal(equipment.length, 24);
+for (const id of equipment.slice(1)) {
+  assert.ok(equipmentOverview.includes('/Galatonia/articles/' + id + '/'), 'Complete equipment index: ' + id);
+}
+
+assert.equal(equipmentReferences, 233);
+assert.equal(routes.length, 155);
+assert.equal(new Set(articleIds).size, articleIds.length);

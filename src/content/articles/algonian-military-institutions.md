@@ -16,6 +16,7 @@ related:
   - archon-sphere
   - dwarven-city-states
   - master-historical-chronology
+  - algonian-military-equipment
 ---
 **Algonian military institutions** encompass the specialised military tradition of the [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/). The Kingdom's limited territory and population have encouraged the development of highly trained and adaptable military formations rather than the replication of larger continental military establishments.
 
@@ -47,7 +48,7 @@ Algonia's opposition to Gnomish indenture and its support for Human resistance m
 
 The existing national article and recovered user-attributed descriptions document centralised procurement, equipment commissions from allied and neighbouring civilisations, modification of existing weapons and domestic research and development. These arrangements complement Algonia's specialised military orientation, including its established emphasis on special forces.
 
-The existence of foreign commissions does not establish the exclusive dependence of Algonian forces upon foreign manufacture. Individual equipment specifications and the details of classified projects remain outside the scope of this institutional entry.
+The existence of foreign commissions does not establish the exclusive dependence of Algonian forces upon foreign manufacture. See [Algonian Military Equipment](/Galatonia/articles/algonian-military-equipment/) for the dedicated equipment reference. Individual equipment specifications and the details of classified projects remain outside the scope of this institutional entry.
 
 ## Contemporary institutional scope
 

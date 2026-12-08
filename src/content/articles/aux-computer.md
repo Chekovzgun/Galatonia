@@ -21,6 +21,7 @@ related:
   - master-historical-chronology
   - aux-communications-networks
   - radio-communications
+  - loretician-military-detection-systems
 ---
 The **Aux Computer** is a Gnomish information-processing device developed through successive improvements to the [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/). Its development extended the capabilities of magical written communications beyond the reproduction of messages, enabling information to be organised, retrieved, retained, verified and ultimately processed through computation.
 

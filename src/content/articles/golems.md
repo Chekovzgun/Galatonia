@@ -22,6 +22,7 @@ related:
   - master-historical-chronology
   - aux-letter-sender
   - gnomish-military-institutions
+  - gnomish-military-golems
 ---
 **Golems** are magical constructs associated with the Gnomish engineering tradition. They have historically served in labour, communications, construction, logistics and specialised industrial and military roles. The Gnomes inherited magi-technological knowledge from their ancestral realities and adapted Golem technology to the conditions of the Known World.
 
@@ -90,7 +91,7 @@ The definitive chronology records the participation of Golems in the defence of 
 
 During 1320–1380 A.Di., the integration of Golems with gunpowder-era technologies expanded their documented applications. Constructs transported equipment, supported engineering work and performed demanding industrial tasks.
 
-These records establish a diversity of roles without establishing a universal construction standard, payload capacity or range of movement. The general technical principles are treated here; specific military formations, weapons and deployment doctrine belong to the dedicated military references.
+These records establish a diversity of roles without establishing a universal construction standard, payload capacity or range of movement. The general technical principles are treated here; military equipment is addressed in [Gnomish Military Golems](/Galatonia/articles/gnomish-military-golems/), with institutional organisation treated separately.
 
 ## Contemporary significance
 

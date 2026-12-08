@@ -27,6 +27,14 @@ related:
   - automobiles
   - volume-engine
   - loretician-military-institutions
+  - ka12-rica
+  - ka279-raw
+  - ka7-rha
+  - ka350-c-tmfg
+  - ka36-t-pas
+  - ka48-rudmig
+  - loretician-firearms
+  - loretician-magical-ammunition
 ---
 **Inked Magic** is one of the four documented magical disciplines of the Known World. Developed by the [Gnomes](/Galatonia/articles/gnomes/), it employs written words imbued with mana, allowing the ink to retain the memory or attributes of a spell for subsequent activation.
 

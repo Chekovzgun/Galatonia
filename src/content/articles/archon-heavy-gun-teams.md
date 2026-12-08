@@ -20,6 +20,9 @@ related:
   - master-historical-chronology
   - archon-company-headquarters-element
   - archon-specialist-platoon
+  - archon-military-equipment
+  - ka279-raw
+  - ka7-rha
 ---
 **Heavy Gun Teams (HG Teams)** are the specialised sustained-fire elements of the standard infantry formations of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). Each standard Infantry Platoon incorporates two four-person Heavy Gun Teams alongside its two Riflemen Teams.
 

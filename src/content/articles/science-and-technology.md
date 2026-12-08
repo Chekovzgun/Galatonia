@@ -34,6 +34,7 @@ related:
   - military-institutions
   - archon-armed-forces
   - archon-infantry-doctrine
+  - military-technology-and-equipment
 ---
 **Science and technology in the Known World** encompass conventional mechanical and industrial engineering, magical engineering, extraordinary metallurgy and biological cultivation. By 1762 A.Di., these traditions coexist with railways, automobiles, powered aircraft, firearms, artillery and radio communications.
 
@@ -46,6 +47,8 @@ Before the Amalgamation, the peoples inhabited separate realities with their own
 During the reconstruction of civilisation in 6500–6000 B.A., surviving populations recovered and adapted ancestral knowledge. Gnomish engineers faced the loss of materials and infrastructure required to reproduce earlier technologies. Dwarven communities exchanged metallurgical knowledge as isolated populations re-established contact.
 
 The construction of the Great Wall in 25–5 B.A. illustrates large-scale cooperation among Dwarven metallurgists, Gnomish engineers, Elven magical specialists and Human engineers, despite disagreements between some participants.
+
+For the comparative military equipment collection, see [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/).
 
 ## Principal technological fields
 

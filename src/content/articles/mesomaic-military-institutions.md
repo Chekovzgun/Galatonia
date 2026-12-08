@@ -18,6 +18,7 @@ related:
   - mermaid-biological-technology
   - master-historical-chronology
   - thalassian-military-institutions
+  - mermaid-aquatic-military-equipment
 ---
 **Mesomaic military institutions** comprise the maritime and coastal defensive arrangements of the [Mesomaic Matriarchy](/Galatonia/articles/mesomaic-matriarchy/). Their development reflects the aquatic physiology and martial traditions of the [Oceanic Mermaids](/Galatonia/articles/oceanic-mermaids/), the administration of conquered coastal populations and the incorporation of industrial technologies into established biological systems.
 
@@ -63,7 +64,7 @@ The Mesomaic Military Review of 1482 A.Di. assessed coastal defences in the cont
 
 The modernisation of the Mesomaic fleet in 1656 A.Di. expanded the use of industrial and hybrid biological-mechanical systems without abandoning living mounts and equipment.
 
-See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for the wider engineering tradition. Individual weapon specifications, equipment allocations and fleet composition remain outside the scope of this institutional entry.
+See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for the wider engineering tradition. See [Mermaid Aquatic Military Equipment](/Galatonia/articles/mermaid-aquatic-military-equipment/) for the equipment tradition. Individual weapon specifications, equipment allocations and fleet composition remain outside the scope of this institutional entry.
 
 ## Doctrine of Established Waters
 

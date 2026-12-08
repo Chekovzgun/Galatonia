@@ -25,6 +25,7 @@ related:
   - mermaid-historical-chronology
   - misan-military-institutions
   - thalassian-military-institutions
+  - misan-military-equipment
 ---
 The **Misantha River** is a historically significant freshwater river associated with the western continental region of the Known World and the development of the Misan Republic.
 
