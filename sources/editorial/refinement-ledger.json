@@ -5618,6 +5618,202 @@
       "withheld": [
         "Direct attributed original two-sheet magical telegram excerpt recovered; mimicry and reply details retained from Batch 08 attributed summary, not independently recovered full passage. Exact linking device, inscriptions, mana cost, range, speed, encryption, addressing, multi-sheet links, power supply, physical cable requirement and manufacture unspecified. Sound-transmission details remain unverified in this source, reserved for dedicated network review. Mimicry not fifth formal discipline; no separate Aux Computer date inferred."
       ]
+    },
+    "aux-computer": {
+      "sourcePath": "src/content/articles/aux-computer.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "7ff7e034ee15b6c5540876cb7c5a70ecba452125",
+      "historicalReferences": [
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "340–400 A.Di.",
+          "title": "The Emergence of Gnomish Parties",
+          "id": "event-079"
+        },
+        {
+          "date": "400–480 A.Di.",
+          "title": "The Institutionalisation of the Cradle Parliament",
+          "id": "event-083"
+        },
+        {
+          "date": "480–560 A.Di.",
+          "title": "The Emergence of Specialist Blocs",
+          "id": "event-088"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The historical references document institutional predecessors and the broader development of Gnomish communications technology; they do not establish the invention date of the Aux Computer.\n\nThe Batch 08 source inventory records recovered user-attributed statements from the Explore World Technology discussion of 22 November 2026, alongside earlier project summaries. The development from forums through subdivision, search, sorting, storage, independent retention, verification and computation is directly supported by the recovered statements. Physical construction, micro-inscriptions and network architecture remain summary-level descriptions whose original passages have not been independently recovered.\n\nThis article retains draft status. No new invention date, hardware specification, numerical capacity, instruction language or network protocol is assigned.",
+      "withheld": [
+        "Targeted recovery this session corroborated the progression from forum subdivision, search engine, searching, sorting, information storage, independent storage, verification and computing (22 November 2026, 16:02:47 UTC), and computer analogy (15:59:06 UTC); original detailed hardware passages not independently recovered. Preserve summary-level metal table with fixed sheet, long inked sentences, micro-inscriptions retaining condensed written information, network addressing, relay stations and repositories internally rather than treating them as authenticated public specifications. Exact original frontmatter retained. No dimensions, encoding, grammar, storage capacity, processing rate, ownership, production, adoption or separate invention date established. No conventional electronic circuitry inferred."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Aux Computer\"\nsummary: \"The Gnomish magical information-processing device developed from the Aux Letter Sender and the increasingly sophisticated requirements of the Cradle's forums.\"\nsection: magic-technology\nstatus: placeholder\ninfobox:\n  \"Classification\": \"Magical information-processing device\"\n  \"Development\": \"Gnomes\"\n  \"Predecessor\": \"Aux Letter Sender\"\n  \"Principal functions\": \"Search, sorting, information retention, verification and computation\"\n  \"Invention date\": \"Not independently established\"\n  \"Physical form\": \"Metal table and fixed paper (provisional description)\"\nrelated:\n  - science-and-technology\n  - gnomish-magi-technology\n  - aux-letter-sender\n  - gnomes\n  - cradle-parliament\n  - inked-magic\n  - gnomish-historical-chronology\n  - master-historical-chronology\n  - aux-communications-networks\n  - radio-communications\n  - loretician-military-detection-systems\n---\n"
+    },
+    "aux-communications-networks": {
+      "sourcePath": "src/content/articles/aux-communications-networks.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "afddf56db703a7b6bb2ef0c7e021d99ecaae5944",
+      "historicalReferences": [
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "340–400 A.Di.",
+          "title": "The Emergence of Gnomish Parties",
+          "id": "event-079"
+        },
+        {
+          "date": "400–480 A.Di.",
+          "title": "The Institutionalisation of the Cradle Parliament",
+          "id": "event-083"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The cited events establish communications predecessors, institutional developments and contemporary context. They do not provide separate invention dates for Aux networking mechanisms.\n\nThe Batch 08 source inventory distinguishes recovered user-attributed material from earlier project summaries. The Explore World Technology statements of 21 and 22 November 2026 support linked-paper mimicry, the progression towards computing and the distinction from conventional radio. Existing repository articles on the Gnomes, Inked Magic and Archon Sphere provide supplementary context.\n\nUniversal keys, IP-like addressing, routing, relay stations, data centres, handshakes, default lack of encryption, separate military inscriptions and sound-related interference are preserved as summary-level descriptions. Their detailed original passages have not been independently recovered.\n\nThis article retains draft status. No new communications protocols, encryption methods, frequencies, transmission specifications, invention dates or infrastructure locations are assigned.",
+      "withheld": [
+        "Original full technical passages not independently recovered after targeted search. Preserve all existing summary-level descriptions internally: universal keys (IP-like destination identification, not Internet Protocol), routing, relay stations, handshake, data centres, condensed micro-inscriptions, ordinary networks unencrypted by default, separately inscribed isolated military networks, unreliable sound transmission from vibration interfering with ink. Withholding does not reject or alter these possible canon details. No actual protocol, encryption, immunity to interception, packet format, topology, capacity, speed, network location, coverage, cable construction or date inferred. Original frontmatter, including addressing and security descriptions, retained exactly in ledger. Radio/administrative Aux distinction corroborated by existing Archon article and 22 Nov 2026 15:59:06 UTC user-attributed statement."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Aux Communications Networks\"\nsummary: \"The Gnomish infrastructure connecting magical written communications and information-processing devices, including the distinction between ordinary Aux networks and separately inscribed military networks.\"\nsection: magic-technology\nstatus: placeholder\ninfobox:\n  \"Classification\": \"Magical written communications infrastructure\"\n  \"Development\": \"Gnomes\"\n  \"Predecessor\": \"Aux Letter Sender\"\n  \"Associated device\": \"Aux Computer\"\n  \"Transmission medium\": \"Magically linked written inscriptions\"\n  \"Addressing\": \"Universal key system (summary-level description)\"\n  \"Security\": \"Ordinary networks unencrypted by default; separate military networks (summary-level description)\"\n  \"Network invention date\": \"Not established\"\nrelated:\n  - science-and-technology\n  - gnomish-magi-technology\n  - aux-letter-sender\n  - aux-computer\n  - gnomes\n  - cradle-parliament\n  - inked-magic\n  - archon-sphere\n  - master-historical-chronology\n  - radio-communications\n  - archon-logistics-company\n  - archon-military-communications\n---\n"
+    },
+    "radio-communications": {
+      "sourcePath": "src/content/articles/radio-communications.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "5d9adaacfbfa3e381a5730f940f71a2803861da6",
+      "historicalReferences": [
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1641–1665 A.Di.",
+          "title": "The Expansion of Civilian Mechanisation",
+          "id": "event-177"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The 1601–1611 A.Di. event establishes the context of military communications modernisation, not a radio invention date. The later records explicitly establish the wider prevalence and military importance of radio.\n\nThe Batch 08 source inventory preserves user-attributed summaries from the Explore World Technology discussion of 22 November 2026, at 15:57 and 15:59 UTC, concerning ordinary radio waves, the economic infeasibility of mana-powered radio and the principal military application of conventional radio. The existing Archon Sphere and Aux Communications Networks articles provide supplementary context. A further targeted retrieval did not recover additional original passages.\n\nThis article retains draft status. No inventor, invention date, radio frequencies, technical specifications, national equipment allocations or communications doctrine are assigned.",
+      "withheld": [
+        "Targeted recovery corroborated ordinary radio waves, economic infeasibility of mana-powered radio and primarily military application (22 Nov 2026 15:59:06 UTC). No implication magical radio physically impossible or that magic cannot be used in a component. Exact inventor, invention date, location, specifications, frequencies, modulation, ranges, military allocations, doctrines, civilian broadcasting institutions or national adoption rates unspecified. Vibration/ink sound limitation retained as summary-level description in Aux network ledger, not promoted to independently verified physics. Earth technology comparison retained internally as benchmark, not public prose."
+      ]
+    },
+    "dwarven-manufacturing-and-metallurgy": {
+      "sourcePath": "src/content/articles/dwarven-manufacturing-and-metallurgy.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "27b0a1a1491220588dd24492e601fba22e861fe2",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "231–289 A.Di.",
+          "title": "The Revival of Dwarven Excavation and Manufacturing",
+          "id": "event-072"
+        },
+        {
+          "date": "426–481 A.Di.",
+          "title": "The Mechanical Workshop Movement",
+          "id": "event-085"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        },
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1701–1720 A.Di.",
+          "title": "The Expansion of Modern Industry",
+          "id": "event-184"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1754 A.Di.",
+          "title": "The Council of Industrial Cooperation",
+          "id": "event-194"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Ozimanthus, Forusins, Lekoa, Dwarves and Dwarven City-States articles supply the detailed supplementary descriptions of the three traditions.\n\nRecovered user-attributed statements from the Dwarves discussion of 19 November 2026 establish cross-training, qualified Dwarven participation in extraordinary manufacturing, mechanical assistance at nonessential stages, material variability and the intuitive limitations of Composite Smithing. The earlier inventory also attributed a statement concerning conventional metallurgy and engineering to 19 November 2026 at 15:55 UTC; that passage could not be independently recovered during the batch audit. Event-102 establishes mechanised production and qualified participation in extraordinary smithing; it does not independently establish a separate arts-free manufacturing industry. The recovery is not a complete original transcript or independently authenticated verbatim codex.\n\nThe exact user statement in Explore World Technology, 23 November 2026 at 08:56:17 UTC, is: “The three smithing arts is normal for Dwarven society. There is no such thing as normal manufacturing without it in their society.” See [Automobiles](/Galatonia/articles/automobiles/) and the TEC010 source inventory. The Batch 08 reconciliation reads the chronology's conventional-production distinction at the level of manufacturing operations, preserving the three arts as the foundation of ordinary Dwarven manufacture. This editorial interpretation remains subject to final owner review of the batch.\n\nThis article retains draft status. No new alloys, runes, material capacities, manufacturing procedures, production statistics, universal industrial standards or engineering specifications are assigned. The dedicated ancestral articles retain their existing scope.",
+      "withheld": [
+        "Original Dwarves transcript/codex incompletely recovered. Exact user clarification from 23 Nov 2026 08:56:17 UTC preserved in original editorial record: the three smithing arts constitute normal Dwarven manufacture, no separate ordinary manufacturing without them. Event-102 conventional production interpreted only at supporting-operation level; original batch reconciliation preserved. No inference all three arts used for every product or every component extraordinary. No new alloys, runes, material capacities, manufacturing procedures, production quantities, costs, times, labour allocation or universal standards."
+      ]
     }
   }
 }
