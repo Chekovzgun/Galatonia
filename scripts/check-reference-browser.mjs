@@ -58,8 +58,13 @@ export async function checkReferenceTools(browser, origin, base) {
     assert.equal(await page.locator('[data-event][open]').count(),0);
     await page.locator('[data-reset]').click();
     assert.equal(await page.locator('[data-era-view] [data-event]').count(),200);
+    console.log('Verified all 200 timeline records, 15 eras, nine filter combinations, invalid-year handling, canonical ordering, expansion and reset.');
+    // A same-document fragment navigation returns no HTTP response. Leave the
+    // history page first to test a fresh direct link, including startup behaviour.
+    await page.goto('about:blank');
     await go('history/#event-200');
     await page.locator('.timeline-filters').waitFor({state:'visible'});
+    assert.equal(new URL(page.url()).hash,'#event-200');
     assert.equal(await page.locator('#event-200').evaluate(node=>node.open && node.closest('[data-era]').open),true);
     assert.match(await page.locator('#event-200 summary').textContent(),/Known World in 1762/);
     await checkFilter({query:'zzqxvjknonexistent'});
