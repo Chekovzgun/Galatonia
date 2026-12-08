@@ -8,6 +8,7 @@ import { chromium } from 'playwright';
 import { checkReferenceTools } from './check-reference-browser.mjs';
 import { checkDesktopLayout } from './check-desktop-browser.mjs';
 import { checkMobileLayout } from './check-mobile-browser.mjs';
+import { checkReadingModes } from './check-reading-browser.mjs';
 const root = fileURLToPath(new URL('../dist/', import.meta.url));
 const base = '/Galatonia/';
 const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.json':'application/json','.wasm':'application/wasm','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg'};
@@ -72,6 +73,7 @@ try {
   await checkReferenceTools(browser, origin, base);
   await checkDesktopLayout(browser, origin, base);
   await checkMobileLayout(browser, origin, base);
+  await checkReadingModes(browser, origin, base);
 } finally {
   await browser?.close();
   await new Promise(resolve => server.close(resolve));

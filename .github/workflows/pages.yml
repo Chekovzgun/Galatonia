@@ -46,6 +46,14 @@ jobs:
           path: qa-mobile/
           if-no-files-found: ignore
           retention-days: 14
+      - name: Preserve reading-mode QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reading-qa-${{ github.run_id }}
+          path: qa-reading/
+          if-no-files-found: ignore
+          retention-days: 14
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
