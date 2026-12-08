@@ -5,12 +5,11 @@ section: calendar
 status: canon
 infobox:
   "Defining event": "Aurora's disappearance"
-  "Epoch year": "1 A.Di."
+  "Epoch": "1 Aurelis, 1 A.Di."
   "Preceding year": "1 B.A."
   "Year zero": "None"
   "B.A. expansion": "Before Aurora's Disappearance"
   "A.Di. expansion": "Anno Discessionis"
-  "Storyline reference": "1762 A.Di."
 related:
   - concordant-calendar
   - months-of-the-year
@@ -29,7 +28,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The **B.A. and A.Di. dating conventions** are the common chronological framework established by the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Aurora's disappearance marks 1 A.Di.
+The **B.A. and A.Di. dating conventions** provide the common framework for dating historical events. Aurora's disappearance marks 1 Aurelis, 1 A.Di.
 
 ## B.A. notation
 
@@ -37,7 +36,7 @@ The **B.A. and A.Di. dating conventions** are the common chronological framework
 
 ## A.Di. notation
 
-**A.Di. — Anno Discessionis.** Recorded years increase numerically from 1 A.Di. The storyline begins in 1762 A.Di. The fifteen canonical [historical eras](/Galatonia/articles/historical-eras/) use these same two notations.
+**A.Di. — Anno Discessionis.** Recorded years increase numerically from 1 A.Di. The fifteen [historical eras](/Galatonia/articles/historical-eras/) use these same two notations.
 
 ## Absence of a year zero
 
@@ -52,26 +51,18 @@ The year 1 B.A. is followed directly by 1 A.Di. There is no year zero.
 
 ## Historical intervals
 
-For equivalent points in two years using the same notation, the interval is the absolute difference of the year numbers. Across the epoch, add the two year numbers and subtract one. For example, 30 B.A. to 1 A.Di. is 30 years. From c. 7000 B.A. to 1762 A.Di., the arithmetic difference is approximately 8,761 years; the master source describes the historical span as approximately 8,760 years. Neither is an exact elapsed duration because the original Amalgamation date is approximate and month/day dates are not specified.
+For equivalent points in two years using the same notation, the interval is the absolute difference of the year numbers. Across the epoch, add the two year numbers and subtract one. For example, 30 B.A. to 1 A.Di. is 30 years. From c. 7000 B.A. to 1762 A.Di., the arithmetic difference is approximately 8,761 years; the historical span is commonly expressed as approximately 8,760 years. Neither is an exact elapsed duration because the original Amalgamation date is approximate and month/day dates are not specified.
 
 ## Historical date precision
 
-| Source notation | Interpretation |
+| Notation | Interpretation |
 | --- | --- |
 | Before 7000 B.A. | Open-ended ancestral period before the specified year |
 | c. 7000 B.A. | Approximate year of the Amalgamation |
 | 3000 B.A. | Specified year of the Great Dwarven Emergence |
 | 25–5 B.A. | Construction period of the Great Wall |
-| 843–851 A.Di. | Canonical Third Arkos Civil War period |
+| 843–851 A.Di. | Third Arkos Civil War period |
 | 1127 A.Di. | Specified year of the invention of gunpowder |
-| Date unassigned | A development for which the source supplies no numerical date |
+| Date unassigned | A development without a known numerical date |
 
-The definitive chronology contains 200 entries. Canonical numerical years and ranges supersede conflicting earlier proposals. Only the Amalgamation has an explicit circa qualifier. Events may overlap, and year-only dates do not establish months, days or exact elapsed durations.
-
-## Relationship with the calendar proposal
-
-The [Concordant Calendar](/Galatonia/articles/concordant-calendar/) separately proposes month names, weekday names, month lengths, leap rules and an epoch day. These detailed mechanics are not established by the definitive historical chronology. The proposed 1 Aurelis, 1 A.Di. epoch day is not confirmed; the year and abbreviation meanings are canonical. The active calendar configuration remains unconfigured.
-
-## Source
-
-The year notation, canonical date examples and absence of a year zero follow the definitive master chronology. Interval arithmetic is an editorial calculation, not an additional historical event.
+Historical events may overlap, and year-only dates do not establish months, days or exact elapsed durations.

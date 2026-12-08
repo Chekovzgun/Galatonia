@@ -1,5 +1,6 @@
 import { access, readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import { presentHistoricalEvent, presentMasterBody } from '../src/lib/history-presentation.mjs';
 
 const root = new URL('../dist/', import.meta.url);
 const base = '/Galatonia/';
@@ -24,6 +25,14 @@ routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chrono
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
+  // Shared shell: skip target, accessible navigation and progressively enabled theme control.
+  assert.match(html, /href="#main"/);
+  assert.match(html, /<main\b[^>]*\bid="main"[^>]*\btabindex="-1"/);
+  assert.match(html, /<nav\b[^>]*aria-label="Encyclopaedia"/);
+  assert.match(html, /<button\b[^>]*class="theme"[^>]*aria-label="Toggle dark reading mode"/);
+  if (!route.startsWith('articles/')) {
+    assert.doesNotMatch(html, /· Placeholder<\/span>|Placeholder\. Canonical articles for this section are pending\./);
+  }
   assert.match(html, /href="\/Galatonia\/"/);
   for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
     assert.ok(url.startsWith(base), 'URL missing project-site base: ' + url);
@@ -42,7 +51,8 @@ assert.match(history, /1274–1282 A\.Di\./);
 assert.match(history, /1368 A\.Di\./);
 assert.match(history, /Before 7000 B\.A\./);
 assert.match(history, /1762 A\.Di\./);
-assert.match(history, /The Beginning of the Storyline/);
+assert.match(history, /The Known World in 1762 A\.Di\./);
+assert.doesNotMatch(history, /The Beginning of the Storyline|Earth's late 1920s|enters the storyline/);
 assert.match(history, /data-chronological-view/);
 for (let i=1; i<=200; i++) {
   const id = 'event-' + String(i).padStart(3, '0');
@@ -78,22 +88,27 @@ for (const [id, targets] of graph) {
 console.log('Verified ' + [...graph.values()].reduce((n, targets) => n + targets.length, 0) + ' reciprocal related-article references.');
 
 
-// Proposed calendar data must remain documentary, not active.
+// Author-approved A.Di. calendar mechanics; no epoch weekday or retrospective leap rule inferred.
 const calendar = JSON.parse(await readFile(new URL('../src/data/calendar.json', import.meta.url), 'utf8'));
-assert.deepEqual(calendar, {configured:false, months:Array(12).fill(null), weekdays:[], epoch:null, leapRule:null, yearZero:false});
+const approvedMonthNames = ["Aurelis","Vaelis","Thalen","Elaris","Sylven","Lumeris","Solanis","Avaris","Serath","Velaris","Morven","Nivaris"];
+const approvedMonthLengths = [31,28,31,30,31,30,31,31,30,31,30,31];
+const approvedWeekdays = ["Dawneday","Earthday","Forgeday","Tideday","Starday","Hearthday","Restday"];
+assert.deepEqual(calendar, {configured:true, months:approvedMonthNames.map((name,i)=>({name,days:approvedMonthLengths[i]})), weekdays:approvedWeekdays, epoch:{year:1,month:1,day:1,weekday:null}, leapRule:{every:4,offset:0,month:2,extraDays:1,exceptEvery:100,includeEvery:400,basis:'adi'}, yearZero:false,hoursPerDay:24});
 const sourceArticle = id => readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
 const monthSource = await sourceArticle('months-of-the-year');
-const months = [...monthSource.matchAll(/^\| (\d+) \| ([A-Za-z]+) \| (\d+) \| (\d+) \|$/gm)]
-  .map(([, n, name, ordinary, leap]) => [Number(n),name,Number(ordinary),Number(leap)]);
+const months = [...monthSource.matchAll(/^\| (\d+) \| ([A-Za-z]+) \| (\d+) \| (\d+) \|$/gm)].map(([,n,name,ordinary,leap])=>[Number(n),name,Number(ordinary),Number(leap)]);
 assert.equal(months.length, 12);
 assert.deepEqual(months.map(m=>m[0]), Array.from({length:12}, (_,i)=>i+1));
-assert.deepEqual(months.map(m=>m[1]), ['Aurelis','Vaelis','Thalen','Elaris','Sylven','Lumeris','Solanis','Avaris','Serath','Velaris','Morven','Nivaris']);
-assert.deepEqual(months.map(m=>m[2]), [31,28,31,30,31,30,31,31,30,31,30,31]);
-assert.deepEqual(months.map(m=>m[3]), [31,29,31,30,31,30,31,31,30,31,30,31]);
+assert.deepEqual(months.map(m=>m[1]), approvedMonthNames);
+assert.deepEqual(months.map(m=>m[2]), approvedMonthLengths);
 assert.equal(months.reduce((n,m)=>n+m[2],0),365);
-assert.equal(months.reduce((n,m)=>n+m[3],0),366);
+const calendarProposalRecords = JSON.parse(await readFile(new URL('../sources/editorial/refinement-ledger.json', import.meta.url), 'utf8')).articles;
+const proposalMonths = [...calendarProposalRecords['months-of-the-year'].originalProposal.matchAll(/^\| (\d+) \| ([A-Za-z]+) \| (\d+) \| (\d+) \|$/gm)].map(([,n,name,ordinary,leap])=>[Number(n),name,Number(ordinary),Number(leap)]);
+assert.deepEqual(proposalMonths, months);
+assert.deepEqual(proposalMonths.map(m=>m[3]), [31,29,31,30,31,30,31,31,30,31,30,31]);
+assert.equal(proposalMonths.reduce((n,m)=>n+m[3],0),366);
 const weekdays = [...(await sourceArticle('days-of-the-week')).matchAll(/^\| (?:First|Second|Third|Fourth|Fifth|Sixth|Seventh) \| ([A-Za-z]+) \|$/gm)].map(m=>m[1]);
-assert.deepEqual(weekdays,['Dawneday','Earthday','Forgeday','Tideday','Starday','Hearthday','Restday']);
+assert.deepEqual(weekdays,approvedWeekdays);
 assert.equal(weekdays.length*24,168);
 assert.equal(7000+1762-1,8761);
 assert.equal(1762-1127,635);
@@ -105,13 +120,16 @@ const canonical = JSON.parse(await readFile(new URL('../sources/master-timeline/
 assert.deepEqual(timeline, canonical);
 assert.equal(timeline.events.length, 200);
 assert.equal(timeline.eras.length, 15);
-console.log('Verified proposed calendar arithmetic, unchanged unconfigured calendar, all 200 canonical events and 15 eras.');
+console.log('Verified approved calendar reference, approved leap arithmetic and A.Di. year-length calculations, all 200 canonical events and 15 eras.');
 
 const sourceText = (await Promise.all(canonical.sourceFiles.map(f => readFile(new URL('../' + f.path, import.meta.url), 'utf8'))))
   .map(s => s.trimEnd()).join('\n\n') + '\n';
 const expectedMasterBody = sourceText.replace(/^# The Definitive Historical Timeline of the Amalgamated World\n\n/,'').replace(/^### ([IVXLCDM]+\. The .+)$/gm,'## $1');
 const masterArticle = await sourceArticle('master-historical-chronology');
-assert.equal(masterArticle.slice(masterArticle.indexOf('\n---\n',4)+5),expectedMasterBody);
+const originalFinalEvent = canonical.events.find(event => event.id === 'event-200');
+assert.equal(originalFinalEvent.title, 'The Beginning of the Storyline');
+assert.match(originalFinalEvent.description, /Earth's late 1920s through mid-1930s/);
+assert.equal(masterArticle.slice(masterArticle.indexOf('\n---\n',4)+5), presentMasterBody(expectedMasterBody, originalFinalEvent));
 assert.equal((masterArticle.match(/^### .* — /gm)||[]).length,200);
 assert.equal((masterArticle.match(/^## [IVXLCDM]+\. The /gm)||[]).length,15);
 const eraArticle = await sourceArticle('historical-eras');
@@ -137,7 +155,8 @@ for (const [id, expectedIds] of Object.entries(racialIndex.articles)) {
   for (const eventId of expectedIds) {
     const event = canonical.events.find(e=>e.id===eventId);
     assert.ok(event, 'Unknown racial chronology source event ' + eventId);
-    const expected = '### ' + event.date.label + ' — ' + event.title + '\n\n' + event.description +
+    const presented = presentHistoricalEvent(event);
+    const expected = '### ' + presented.date.label + ' — ' + presented.title + '\n\n' + presented.description +
       '\n\n[View event in the master timeline](/Galatonia/history/#' + event.id + ')';
     assert.ok(article.includes(expected), id + ': source text differs for ' + event.id);
     seenSourceEvents.add(event.id);
@@ -148,6 +167,28 @@ assert.equal(Object.keys(racialIndex.articles).length,5);
 console.log('Verified exact source descriptions and dates for all five racial chronologies and union coverage of 200 canonical events.');
 
 
+// Refined articles retain the original canonical mappings in non-rendered editorial records.
+const refinementLedger = JSON.parse(await readFile(new URL('../sources/editorial/refinement-ledger.json', import.meta.url), 'utf8')).articles;
+function historicalRows(id, article) {
+  const publicRows = [...article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+  const record = refinementLedger[id];
+  if (!record) return publicRows;
+  assert.equal(record.sourcePath, 'src/content/articles/' + id + '.md');
+  assert.equal(record.baselineCommit, '1ca4737195b4be92e7cf30fe0763f6002f322ea1');
+  assert.match(record.sourceBlob, /^[a-f0-9]{40}$/);
+  assert.ok(record.editorialRecord.trim() && record.withheld.length);
+  const rows = record.historicalReferences.map(row => ['',row.date,row.title,row.id]);
+  assert.equal(new Set(rows.map(row => row[3])).size, rows.length);
+  for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
+  return rows;
+}
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14],['ozimanthus',4],['forusins',4],['lekoa',4],['oceanic-mermaids',27],['river-mermaids',22],['nations-and-civilisations',20],['daelilai',6],['lorelei-conclaves',6],['loretician-empire',17],['arkos-empire',11],['misan-republic',13],['cradle-parliament',19],['league-of-principalities',13],['algonian-tri-city-kingdom',14],['dwarven-city-states',23],['council-of-city-elders',10],['mesomaic-matriarchy',35],['thalassian-concord',21],['geography-of-the-known-world',9],['atlas-of-the-known-world',4],['the-cradle',20],['the-wall',11],['misantha-river',14],['direwolf-forests',3],['aglecian-mountain-range',3],['archon-territories',8],['mesomaic-coastal-territories',24],['rukia',6],['sodono',5],['revitide',5],['religion-and-pantheons',8],['world-tree-worship',7],['gorgonian-faith',5],['paradisian-pantheon',6],['seleminism',9],['tidal-pantheon',7],['church-of-the-one-eyed-serpent',9],['magic-and-mana',5],['mana',2],['incantation-magic',2],['formulaic-magic',2],['inked-magic',5],['faith-magic',5],['mana-containers',2],['ley-lines',2],['science-and-technology',14],['gnomish-magi-technology',15],['golems',11],['aux-letter-sender',10],['aux-computer',8],['aux-communications-networks',8],['radio-communications',4],['dwarven-manufacturing-and-metallurgy',10],['dwarven-railways',12],['automobiles',11],['powered-aviation',9],['volume-engine',4],['mermaid-biological-technology',16],['industrial-development-and-technical-exchange',24],['military-institutions',18],['archon-armed-forces',14],['archon-general-headquarters',9],['archon-military-ranks-and-uniforms',3],['archon-infantry-doctrine',8],['archon-standard-infantry-platoon',5],['archon-heavy-gun-teams',5],['archon-infantry-company',5],['archon-company-headquarters-element',5],['archon-specialist-platoon',5],['archon-infantry-battalion',6],['archon-battalion-headquarters-company',5],['archon-combat-support-company',5],['archon-logistics-company',6],['archon-regiment',6],['archon-division',6],['archon-corps-and-field-army-headquarters',6],['archon-military-communications',5],['loretician-military-institutions',11],['misan-military-institutions',11],['gnomish-military-institutions',5],['dwarven-communal-militias',6],['algonian-military-institutions',10],['mesomaic-military-institutions',18],['thalassian-military-institutions',18],['military-technology-and-equipment',22],['firearms-of-the-known-world',12],['artillery-of-the-known-world',17],['military-transport-and-mechanisation',17],['archon-military-equipment',12],['ka279-raw',5],['ka7-rha',5],['ra9-reap',6],['ka17-b-amr',5],['ka350-c-tmfg',6],['ka36-t-pas',5],['ka48-rudmig',5],['ka10-carbine',5],['archon-standard-rifleman-equipment',5],['loretician-firearms',9],['loretician-magical-ammunition',6],['loretician-artillery-and-military-magic',13],['loretician-military-detection-systems',7],['misan-military-equipment',12],['gnomish-military-golems',13],['dwarven-defensive-equipment',13],['algonian-military-equipment',13],['mermaid-aquatic-military-equipment',15],['characters-and-historical-figures',9],['algion',6]]) {
+  assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
+  const publicArticle = await sourceArticle(id);
+  const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+  for (const value of [publicArticle,html]) assert.doesNotMatch(value, /references and editorial scope|earlier migration summaries|recovered source material|pending independent verification|reserved for further elaboration|the author specified|storyline year|Earth's late 1920s/i);
+}
+
 // Retrospective article audit: all 53 prior lore articles have a canonical
 // source reference. Every linked event row must preserve the exact source date
 // and title, and no previously unconfirmed date may survive in those tables.
@@ -156,8 +197,8 @@ assert.equal(auditedArticles.length,53);
 let auditedReferences = 0;
 for (const id of auditedArticles) {
   const article = await sourceArticle(id);
-  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//, id);
-  for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
+  if (!refinementLedger[id]) assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//, id);
+  for (const [, date, title, eventId] of historicalRows(id, article)) {
     const event = canonical.events.find(e => e.id === eventId);
     assert.ok(event,id + ': unknown event ' + eventId);
     assert.equal(date,event.date.label,id + ': source date mismatch for ' + eventId);
@@ -175,7 +216,7 @@ assert.match(await sourceArticle('archon-sphere'), /"Established": "852 A\.Di\."
 assert.match(await sourceArticle('thalassian-concord'), /Confluence Assembly/);
 assert.match(await sourceArticle('dwarven-city-states'), /3000 B\.A\./);
 assert.match(await sourceArticle('cradle-parliament'), /1476 A\.Di\./);
-console.log('Verified ' + auditedReferences + ' canonical event rows across 53 retrospective lore articles.');
+console.log('Verified ' + auditedReferences + ' canonical event mappings across 53 retrospective lore articles, including internal refinement records.');
 
 // Religion migration: preserve draft status and canonical historical citations.
 const religionReferenceCounts = [8, 7, 5, 6, 9, 7, 9];
@@ -184,9 +225,9 @@ for (const [index, id] of religion.entries()) {
   const article = await sourceArticle(id);
   assert.match(article, /^section: religion$/m);
   assert.match(article, /^status: placeholder$/m);
-  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
+  if (!refinementLedger[id]) assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
   let count = 0;
-  for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
+  for (const [, date, title, eventId] of historicalRows(id, article)) {
     const event = canonical.events.find(e => e.id === eventId);
     assert.ok(event, id + ': unknown event ' + eventId);
     assert.equal(date, event.date.label);
@@ -199,7 +240,7 @@ for (const [index, id] of religion.entries()) {
 assert.equal(religionReferences, 51);
 const religiousOverview = await sourceArticle('religion-and-pantheons');
 for (const id of religion.slice(1)) assert.ok(religiousOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing overview link: ' + id);
-console.log('Verified ' + religionReferences + ' canonical event rows across ' + religion.length + ' religion articles, draft status and overview links.');
+console.log('Verified ' + religionReferences + ' canonical event mappings across ' + religion.length + ' religion articles, draft status and overview links.');
 
 // Magic migration: source fidelity and draft status.
 const magicReferenceCounts = [5, 2, 2, 2, 5, 5, 2, 2];
@@ -208,9 +249,9 @@ for (const [index, id] of magic.entries()) {
   const article = await sourceArticle(id);
   assert.match(article, /^section: magic-technology$/m);
   assert.match(article, /^status: placeholder$/m);
-  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
+  if (!refinementLedger[id]) assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
   let count = 0;
-  for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
+  for (const [, date, title, eventId] of historicalRows(id, article)) {
     const event = canonical.events.find(e => e.id === eventId);
     assert.ok(event, id + ': unknown event ' + eventId);
     assert.equal(date, event.date.label);
@@ -236,9 +277,9 @@ for (const [index, id] of technology.entries()) {
   const article = await sourceArticle(id);
   assert.match(article, /^section: magic-technology$/m);
   assert.match(article, /^status: placeholder$/m);
-  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
+  if (!refinementLedger[id]) assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
   let count = 0;
-  for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
+  for (const [, date, title, eventId] of historicalRows(id, article)) {
     const event = canonical.events.find(e => e.id === eventId);
     assert.ok(event, id + ': unknown event ' + eventId);
     assert.equal(date, event.date.label);
@@ -252,14 +293,14 @@ assert.equal(technology.length, 14);
 assert.equal(technologyReferences, 156);
 // Dwarven manufacturing reconciliation: distinguish mechanical assistance from specialised smithing.
 assert.match(await sourceArticle('dwarven-manufacturing-and-metallurgy'), /three arts are integral to Dwarven manufacturing/);
-assert.match(await sourceArticle('dwarven-manufacturing-and-metallurgy'), /Conventional production in the chronology is read in this stage-level sense/);
+assert.match(await sourceArticle('dwarven-manufacturing-and-metallurgy'), /Conventional mechanical production comprises supporting stages within Dwarven manufacturing, not a separate manufacturing tradition independent of the three arts/);
 assert.match(await sourceArticle('automobiles'), /machinery can perform supporting stages/);
 assert.match(await sourceArticle('science-and-technology'), /These arts constitute ordinary Dwarven manufacturing practice/);
 const technologyOverview = await sourceArticle('science-and-technology');
 for (const id of technology.slice(1)) assert.ok(technologyOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing technology overview link: ' + id);
 for (const id of technology) {
   const article = await sourceArticle(id);
-  const refs = [...article.matchAll(/\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)].map(m=>m[1]);
+  const refs = historicalRows(id, article).map(m=>m[3]);
   assert.equal(refs.length, new Set(refs).size, id + ': duplicate canonical event row');
 }
 console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles, draft status and overview links.');
@@ -272,9 +313,9 @@ for (const [index, id] of military.entries()) {
   const article = await sourceArticle(id);
   assert.match(article, /^section: military$/m);
   assert.match(article, /^status: placeholder$/m);
-  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
+  if (!refinementLedger[id]) assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
   if (index) assert.ok(militaryOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing military overview link: ' + id);
-  const rows = [...article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+  const rows = historicalRows(id, article);
   assert.equal(rows.length, militaryReferenceCounts[index], id + ': historical reference count');
   assert.equal(new Set(rows.map(m=>m[3])).size, rows.length, id + ': duplicate historical row');
   for (const [, date, title, eventId] of rows) {
@@ -346,15 +387,15 @@ assert.ok(companyHQSource.includes('"Personnel": "32"'));
 assert.ok(companyHQSource.includes('| **Total headquarters establishment** | | **32** |'));
 assert.match(companyHQSource, /All three command appointments are included in the 32-person strength/);
 assert.match(companyHQSource, /Individual strengths not verified/);
-assert.match(companyHQSource, /not a newly confirmed team roster/);
+assert.match(companyHQSource, /not a confirmed team roster/);
 assert.equal(32 + 4 * 27, 140);
 
 // Verify the specialist platoon establishment and distinguish recovered consolidation.
 const specialistSource = await sourceArticle('archon-specialist-platoon');
-for (const row of ['| HQ Riflemen Team | 10 | Earlier consolidated establishment |', '| Riflemen Team | 9 | Earlier consolidated establishment |', '| First Specialist Team | 4 | User-established composition |', '| Second Specialist Team | 4 | User-established composition |', '| **Total** | **27** | User-established strength |', '| Sapper | 1 |', '| Explosives technician | 1 |', '| Anti-armour specialist | 1 |', '| Ammunition bearer | 1 |', '| First Specialist Team leader | Second Sergeant (2SG) |', '| Second Specialist Team leader | Corporal (Cpl) |']) assert.ok(specialistSource.includes(row), 'Missing specialist establishment row: ' + row);
+for (const row of ['| HQ Riflemen Team | 10 | Retained standard-platoon allocation |', '| Riflemen Team | 9 | Retained standard-platoon allocation |', '| First Specialist Team | 4 | Established composition |', '| Second Specialist Team | 4 | Established composition |', '| **Total** | **27** | Established strength |', '| Sapper | 1 |', '| Explosives technician | 1 |', '| Anti-armour specialist | 1 |', '| Ammunition bearer | 1 |', '| First Specialist Team leader | Second Sergeant (2SG) |', '| Second Specialist Team leader | Corporal (Cpl) |']) assert.ok(specialistSource.includes(row), 'Missing specialist establishment row: ' + row);
 assert.equal(10 + 9 + 4 + 4, 27);
 assert.equal([...specialistSource.matchAll(/^\| Riflemen \| 2 \|$/gm)].length, 2);
-assert.match(specialistSource, /not separately restated by the user/);
+assert.match(specialistSource, /rather than a separately confirmed specialist establishment/);
 
 // Preserve the accepted standard infantry battalion establishment.
 const battalionSource = await sourceArticle('archon-infantry-battalion');
@@ -368,27 +409,29 @@ const battalionHQSource = await sourceArticle('archon-battalion-headquarters-com
 for (const row of ['| Command and Administration | 36 |', '| Security | 27 |', '| Communications | 30 |', '| Medical | 40 |', '| **Total** | **133** |', '| D-I | 6 |', '| D-II | 6 |', '| D-III | 8 |', '| D-IV | 6 |', '| D-V | 4 |', '| **Directorate subtotal** | **30** |']) assert.ok(battalionHQSource.includes(row), 'Missing battalion HQ row: ' + row);
 assert.equal(36 + 27 + 30 + 40, 133);
 assert.equal(6 + 6 + 8 + 6 + 4, 30);
-assert.match(battalionHQSource, /not a verified individual staff roster/);
+assert.match(battalionHQSource, /not a confirmed individual staff roster/);
 assert.match(battalionHQSource, /Seconded Faith Healers are excluded from both totals/);
 
 // Verify the accepted combat support company total and recovered component establishment.
 const combatSupportSource = await sourceArticle('archon-combat-support-company');
 for (const row of ["| Headquarters Element | 29 |","| Reconnaissance Platoon | 38 |","| Light Mortar Platoon | 38 |","| Medium Mortar Platoon | 26 |","| Anti-Material Platoon | 38 |","| Field Gun Platoon | 26 |","| Combat Engineering Platoon | 36 |","| **Total** | **231** |"]) assert.ok(combatSupportSource.includes(row), 'Missing combat support row: ' + row);
 assert.equal(29 + 38 + 38 + 26 + 38 + 26 + 36, 231);
-assert.match(combatSupportSource, /consolidation-level provenance/);
+assert.match(combatSupportSource, /individual component strengths remain provisional/);
+assert.match(refinementLedger['archon-combat-support-company'].editorialRecord, /consolidation-level provenance/);
 
 // Verify the accepted logistics company establishment and preserved provenance.
 const logisticsSource = await sourceArticle('archon-logistics-company');
 for (const row of ["| Headquarters Element | 24 |","| Supply Element | 40 |","| Transportation Element | 60 |","| Maintenance and Recovery Element | 40 |","| Mana Sustainment Element | 30 |","| **Total** | **194** |"]) assert.ok(logisticsSource.includes(row), 'Missing logistics row: ' + row);
 assert.equal(24 + 40 + 60 + 40 + 30, 194);
 assert.match(logisticsSource, /planning responsibilities of D-IV/);
-assert.match(logisticsSource, /consolidation-level provenance/);
+assert.match(logisticsSource, /individual element strengths remain provisional/);
+assert.match(refinementLedger['archon-logistics-company'].editorialRecord, /consolidation-level provenance/);
 
 // Verify the typical regiment composition and preserve the limits of its establishment.
 const regimentSource = await sourceArticle('archon-regiment');
 for (const row of ['| Infantry Battalions | 3 |', '| Specialised Battalions | 2 |', '| **Typical battalion total** | **5** |']) assert.ok(regimentSource.includes(row), 'Missing regiment row: ' + row);
 assert.equal(3 + 2, 5);
-assert.match(regimentSource, /typical rather than an independently verified universal establishment/);
+assert.match(regimentSource, /typical rather than a universal establishment/);
 assert.match(regimentSource, /headquarters does not possess company status/);
 assert.match(regimentSource, /strength of a complete regiment is not established/);
 
@@ -397,7 +440,7 @@ const divisionSource = await sourceArticle('archon-division');
 assert.ok(divisionSource.includes('| Regiments | 4 |'));
 assert.match(divisionSource, /battlefront or a wide area of operations/);
 assert.match(divisionSource, /in lieu of a corps or field army/);
-assert.match(divisionSource, /does not independently establish a fixed divisional battalion count or personnel total/);
+assert.match(divisionSource, /does not establish a fixed divisional battalion count or personnel total/);
 
 // Preserve the higher-command institutional distinctions and unresolved establishments.
 const corpsSource = await sourceArticle('archon-corps-and-field-army-headquarters');
@@ -411,15 +454,17 @@ assert.match(corpsSource, /does not establish a standard number of divisions per
 const militaryCommunicationsSource = await sourceArticle('archon-military-communications');
 assert.ok(militaryCommunicationsSource.includes('| Conventional radio | Voice communications |'));
 assert.ok(militaryCommunicationsSource.includes('| Aux systems | Written communications and administration |'));
-assert.match(militaryCommunicationsSource, /Four-person Communications Team \(earlier project summary\)/);
+assert.match(militaryCommunicationsSource, /Four-person Communications Team \(provisional allocation\)/);
 assert.match(militaryCommunicationsSource, /30-person Communications Element/);
-assert.match(militaryCommunicationsSource, /Network separation does not independently establish encryption/);
+assert.match(refinementLedger['archon-military-communications'].withheld.join(' '), /Network separation does not independently establish encryption/);
+assert.match(refinementLedger['archon-military-communications'].originalFrontmatter, /Separately inscribed networks/);
 
 // Preserve the documented Loretician military tradition and its editorial limits.
 const loreticianMilitarySource = await sourceArticle('loretician-military-institutions');
 assert.match(loreticianMilitarySource, /Mage Corps in lieu of infantry mortars/);
 assert.match(loreticianMilitarySource, /does not establish the absence of conventional artillery/);
-assert.match(loreticianMilitarySource, /not transferred to the Loretician Empire by analogy/);
+assert.match(loreticianMilitarySource, /personnel establishments remains unconfirmed/);
+assert.match(refinementLedger['loretician-military-institutions'].withheld.join(' '), /No Archon organisational arrangements transferred to Loreticia by analogy/);
 
 // Preserve the documented Misan mercenary tradition and limits of institutional knowledge.
 const misanMilitarySource = await sourceArticle('misan-military-institutions');
@@ -468,9 +513,9 @@ for (const [index, id] of equipment.entries()) {
   const article = await sourceArticle(id);
   assert.match(article, /^section: military$/m);
   assert.match(article, /^status: placeholder$/m);
-  assert.ok(article.includes('/Galatonia/articles/master-historical-chronology/'));
+  if (!refinementLedger[id]) assert.ok(article.includes('/Galatonia/articles/master-historical-chronology/'));
   if (index) assert.ok(equipmentOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing equipment overview link: ' + id);
-  const rows = [...article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+  const rows = historicalRows(id, article);
   assert.equal(rows.length, equipmentReferenceCounts[index], id + ': historical reference count');
   assert.equal(new Set(rows.map(m=>m[3])).size, rows.length, id + ': duplicate historical row');
   for (const [, date, title, eventId] of rows) {
@@ -481,7 +526,7 @@ for (const [index, id] of equipment.entries()) {
   }
   equipmentReferences += rows.length;
 }
-console.log('Verified ' + equipmentReferences + ' canonical event rows across ' + equipment.length + ' equipment articles, draft status and overview links.');
+console.log('Verified ' + equipmentReferences + ' canonical event mappings across ' + equipment.length + ' equipment articles, internal status and overview links.');
 assert.match(equipmentOverview, /invention of gunpowder by Gnomish inventors in 1127 A\.Di\./);
 assert.match(equipmentOverview, /did not establish a sovereign Gnomish military procurement authority/);
 assert.match(equipmentOverview, /Mesomaic equipment is not automatically assigned to River Mermaid Matriarchies/);
@@ -494,77 +539,84 @@ assert.match(firearmsSource, /Human garrisons in Mesomaic coastal territories/);
 const artillerySource = await sourceArticle('artillery-of-the-known-world');
 assert.match(artillerySource, /predating the invention of gunpowder/);
 assert.match(artillerySource, /does not establish the absence of conventional artillery/);
-assert.match(artillerySource, /a universal Gnomish artillery establishment is not established/);
+assert.match(artillerySource, /[Aa] universal Gnomish artillery establishment is not established/);
 
 const militaryTransportSource = await sourceArticle('military-transport-and-mechanisation');
 assert.match(militaryTransportSource, /rather than as a specifically military invention/);
-assert.match(militaryTransportSource, /detailed internal design remains provisional/);
+assert.match(refinementLedger['military-transport-and-mechanisation'].withheld.join(' '), /detailed internal Volume Engine proposal remains provisional/);
 assert.match(militaryTransportSource, /does not establish a corresponding vehicle inventory/);
 
 const archonEquipmentSource = await sourceArticle('archon-military-equipment');
-assert.match(archonEquipmentSource, /personnel establishments alone do not establish weapon quantities/);
-assert.match(archonEquipmentSource, /DSR remains deferred/);
-assert.match(archonEquipmentSource, /not independently confirm acronym expansions/);
+assert.match(archonEquipmentSource, /[Pp]ersonnel establishments alone do not establish weapon quantities/);
+assert.match(refinementLedger['archon-military-equipment'].withheld.join(' '), /DSR remains deferred/);
+assert.match(refinementLedger['archon-military-equipment'].withheld.join(' '), /acronym expansions and styling are not independently confirmed/);
 
 const ka12Source = await sourceArticle('ka12-rica');
-assert.match(ka12Source, /Ka12 Rudinsger Individual Combat Arms Rifle/);
-assert.match(ka12Source, /Rudinsger is a state-owned manufacturer/);
-assert.match(ka12Source, /expansion unverified/);
-assert.match(ka12Source, /does not identify the rifle's design, adoption or introduction date/);
+assert.doesNotMatch(ka12Source, /Rudinsger|Introduction date|expansion unverified/);
+assert.match(refinementLedger['ka12-rica'].editorialRecord, /expanded Ka12 designation or manufacturer attribution/);
+assert.ok(refinementLedger['ka12-rica'].withheld.some(note => note.includes('Rudinsger')));
+assert.match(ka12Source, /5\.56 mm calibre with a fixed seven-round magazine/);
+assert.match(ka12Source, /low-magnification optical sight/);
+assert.match(ka12Source, /preserving the wooden stock, reducing maintenance requirements and assisting with barrel heat management/);
+assert.match(ka12Source, /principal rifle of the Riflemen Teams/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka12-rica/'));
 
 const ka279Source = await sourceArticle('ka279-raw');
 assert.match(ka279Source, /Ka279 Rothschild Automatic Weapon/);
 assert.match(ka279Source, /does not define a separate permanent specialist appointment/);
-assert.match(ka279Source, /does not date the development, adoption or production of the Ka279 itself/);
+assert.match(ka279Source, /development, adoption and production dates of the Ka279 remain unknown/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka279-raw/'));
 
 const ka7Source = await sourceArticle('ka7-rha');
 assert.match(ka7Source, /Ka7 Rothschild Heavy Automatic/);
 assert.match(ka7Source, /four-person \[Archon Heavy Gun Teams\]/);
-assert.match(ka7Source, /does not establish the Ka7's design, adoption or introduction date/);
+assert.match(ka7Source, /Ka7's design, adoption and introduction dates remain unknown/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka7-rha/'));
 
 const ra9Source = await sourceArticle('ra9-reap');
 assert.match(ra9Source, /Ra9 Reusable Explosive Armour Penetration System/);
 assert.match(ra9Source, /explicitly conventional and does not incorporate Inked Magic/);
-assert.match(ra9Source, /does not independently date the invention, adoption or introduction of the Ra9/);
+assert.match(ra9Source, /invention, adoption and introduction dates of the Ra9 remain unknown/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ra9-reap/'));
 
 const ka17Source = await sourceArticle('ka17-b-amr');
 assert.match(ka17Source, /Ka17-b Rudinsger Anti-Material Rifle/);
 assert.match(ka17Source, /does not incorporate Inked Magic/);
-assert.match(ka17Source, /does not independently establish the weapon's design, adoption or introduction date/);
+assert.match(ka17Source, /weapon's design, adoption and introduction dates remain unknown/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka17-b-amr/'));
 
 const ka350Source = await sourceArticle('ka350-c-tmfg');
 assert.match(ka350Source, /Ka350-c Tebetlin Multi-Barrel Field Gun/);
-assert.match(ka350Source, /fixed-barrel configuration was expressly specified by the author/);
+assert.match(ka350Source, /fixed-barrel configuration/);
+assert.match(refinementLedger['ka350-c-tmfg'].withheld.join(' '), /fixed-barrel configuration was expressly specified by the author/);
 assert.match(ka350Source, /Personnel strength alone does not establish the quantity of equipment assigned/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka350-c-tmfg/'));
 
 const ka36Source = await sourceArticle('ka36-t-pas');
 assert.match(ka36Source, /Ka36 Tebetlin Portable Artillery System \(T-PAS\) LIM/);
-assert.match(ka36Source, /codex-summary provenance level/);
-assert.match(ka36Source, /does not independently establish the design, adoption or introduction date of the Ka36/);
+assert.match(ka36Source, /provisional attribution/);
+assert.match(refinementLedger['ka36-t-pas'].withheld.join(' '), /codex-summary provenance level/);
+assert.match(ka36Source, /design, adoption and introduction dates of the Ka36 remain unknown/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka36-t-pas/'));
 
 const ka48Source = await sourceArticle('ka48-rudmig');
 assert.match(ka48Source, /Ka48 Rudinsger Medium Infantry Gun \(RUDMIG\) MIM/);
-assert.match(ka48Source, /codex-summary provenance level/);
-assert.match(ka48Source, /does not independently establish the design, adoption or introduction date of the Ka48/);
+assert.match(ka48Source, /provisional attribution/);
+assert.match(refinementLedger['ka48-rudmig'].withheld.join(' '), /codex-summary provenance level/);
+assert.match(ka48Source, /design, adoption and introduction dates of the Ka48 remain unknown/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka48-rudmig/'));
 assert.ok(ka36Source.includes('/Galatonia/articles/ka48-rudmig/'));
 
 const ka10Source = await sourceArticle('ka10-carbine');
 assert.match(ka10Source, /Ka10 Bolt-Action Carbine/);
-assert.match(ka10Source, /Codex 22 principally associates the Ka10 with Reconnaissance Teams/);
-assert.match(ka10Source, /does not independently establish the design, adoption or introduction date of the Ka10/);
+assert.match(ka10Source, /Ka10 is principally associated with Reconnaissance Teams/);
+assert.match(refinementLedger['ka10-carbine'].editorialRecord, /Codex 22/);
+assert.match(ka10Source, /design, adoption and introduction dates of the Ka10 remain unknown/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka10-carbine/'));
 
 const riflemanEquipmentSource = await sourceArticle('archon-standard-rifleman-equipment');
-assert.match(riflemanEquipmentSource, /steel helmets as standard issue/);
-assert.match(riflemanEquipmentSource, /four hand grenades and twelve extra ammunition strips/);
+assert.match(riflemanEquipmentSource, /Steel helmets are standard issue/);
+assert.match(refinementLedger['archon-standard-rifleman-equipment'].editorialRecord, /four-grenade \(two pairs\) wording and twelve extra strips/);
 assert.match(riflemanEquipmentSource, /not part of the standard rifleman equipment/);
 for (const id of equipment.slice(5, 15)) {
   assert.ok(archonEquipmentSource.includes('/Galatonia/articles/' + id + '/'), 'Archon equipment index: ' + id);
@@ -573,38 +625,38 @@ for (const id of equipment.slice(5, 15)) {
 const loreticianFirearmsSource = await sourceArticle('loretician-firearms');
 assert.match(loreticianFirearmsSource, /rather than being restricted to mages/);
 assert.match(loreticianFirearmsSource, /This does not establish a universal Loretician standard/);
-assert.match(loreticianFirearmsSource, /Named firearm models": "Not established in reviewed sources"/);
+assert.match(loreticianFirearmsSource, /Named firearm models": "Unknown"/);
 
 const loreticianAmmunitionSource = await sourceArticle('loretician-magical-ammunition');
 assert.match(loreticianAmmunitionSource, /not a monopoly over firearms, ammunition manufacture or the magical disciplines themselves/);
-assert.match(loreticianAmmunitionSource, /their exact wording remains unverified/);
+assert.match(refinementLedger['loretician-magical-ammunition'].editorialRecord, /their exact wording remains unverified/);
 assert.ok(loreticianFirearmsSource.includes('/Galatonia/articles/loretician-magical-ammunition/'));
 
 const loreticianArtillerySource = await sourceArticle('loretician-artillery-and-military-magic');
-assert.match(loreticianArtillerySource, /artillery corps as a subset of the Mage Corps/);
-assert.match(loreticianArtillerySource, /did not recover an original author passage confirming this precise command relationship/);
+assert.match(refinementLedger['loretician-artillery-and-military-magic'].editorialRecord, /artillery corps as a subset of the Mage Corps/);
+assert.match(loreticianArtillerySource, /precise command relationship between the artillery corps and the Mage Corps remains unconfirmed/);
 assert.match(loreticianArtillerySource, /in place of conventional infantry mortars/);
 assert.match(loreticianArtillerySource, /conventional towed equipment/);
 assert.ok(loreticianMilitarySource.includes('/Galatonia/articles/loretician-artillery-and-military-magic/'));
 assert.ok(artillerySource.includes('/Galatonia/articles/loretician-artillery-and-military-magic/'));
 
 const loreticianDetectionSource = await sourceArticle('loretician-military-detection-systems');
-assert.match(loreticianDetectionSource, /mapping as the original application/);
-assert.match(loreticianDetectionSource, /not a claim that it operates through conventional radio waves/);
-assert.match(loreticianDetectionSource, /staffing detail remains provisional/);
+assert.match(loreticianDetectionSource, /Geographical mapping was the original application/);
+assert.match(loreticianDetectionSource, /distinct from conventional radio-wave technology/);
+assert.match(loreticianDetectionSource, /precise staffing and administrative relationship with the Mage Corps remain unconfirmed/);
 for (const id of equipment.slice(15, 19)) {
   assert.ok(equipmentOverview.includes('/Galatonia/articles/' + id + '/'), 'Loretician equipment index: ' + id);
 }
 
 const misanEquipmentSource = await sourceArticle('misan-military-equipment');
 assert.match(misanEquipmentSource, /compact firearms, boat carbines, tracked vehicles and comparatively small self-propelled artillery/);
-assert.match(misanEquipmentSource, /does not constitute a single independently established national inventory/);
-assert.match(misanEquipmentSource, /No newly recovered original conversation passage is claimed/);
+assert.match(misanEquipmentSource, /no single comprehensive national inventory is known/);
+assert.match(refinementLedger['misan-military-equipment'].editorialRecord, /No newly recovered original conversation passage is claimed/);
 assert.ok(misanMilitarySource.includes('/Galatonia/articles/misan-military-equipment/'));
 
 const gnomishMilitaryGolemsSource = await sourceArticle('gnomish-military-golems');
 assert.match(gnomishMilitaryGolemsSource, /one operator with each Golem/);
-assert.match(gnomishMilitaryGolemsSource, /tracked artillery description remains a summary-level source lead/);
+assert.match(refinementLedger['gnomish-military-golems'].withheld.join(' '), /Tracked artillery description remains a summary-level source lead/);
 assert.match(gnomishMilitaryGolemsSource, /does not establish central ownership of military Golems/);
 assert.ok(gnomishMilitarySource.includes('/Galatonia/articles/gnomish-military-golems/'));
 assert.ok((await sourceArticle('golems')).includes('/Galatonia/articles/gnomish-military-golems/'));
@@ -617,7 +669,7 @@ assert.ok((await sourceArticle('dwarven-city-states')).includes('/Galatonia/arti
 
 const algonianEquipmentSource = await sourceArticle('algonian-military-equipment');
 assert.match(algonianEquipmentSource, /centralised procurement and equipment commissions/);
-assert.match(algonianEquipmentSource, /Earlier assistant proposals are not independent confirmation of a classified programme/);
+assert.match(refinementLedger['algonian-military-equipment'].withheld.join(' '), /Earlier assistant proposals are not independent confirmation of a classified programme/);
 assert.ok(algonianMilitarySource.includes('/Galatonia/articles/algonian-military-equipment/'));
 assert.ok((await sourceArticle('algonian-tri-city-kingdom')).includes('/Galatonia/articles/algonian-military-equipment/'));
 
@@ -640,7 +692,7 @@ assert.match(figuresOverview, /^section: history$/m);
 assert.match(figuresOverview, /^status: placeholder$/m);
 assert.ok(figuresOverview.includes('/Galatonia/articles/aurora/'));
 assert.ok(figuresOverview.includes('/Galatonia/articles/algonian-tri-city-kingdom/'));
-assert.match(figuresOverview, /No sufficiently sourced contemporary character biographies have been recovered/);
+assert.match(refinementLedger['characters-and-historical-figures'].withheld.join(' '), /No sufficiently sourced contemporary character biographies have been recovered/);
 assert.ok((await sourceArticle('galatonia')).includes('/Galatonia/articles/characters-and-historical-figures/'));
 const figureReferenceCounts = [9, 6];
 let figureReferences = 0;
@@ -648,7 +700,7 @@ for (const [index, id] of figures.entries()) {
   const source = await sourceArticle(id);
   assert.match(source, /^section: history$/m);
   assert.match(source, /^status: placeholder$/m);
-  const rows = [...source.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+  const rows = historicalRows(id, source);
   assert.equal(rows.length, figureReferenceCounts[index], id + ': historical reference count');
   assert.equal(new Set(rows.map(m => m[3])).size, rows.length);
   for (const [, date, title, eventId] of rows) {
@@ -665,10 +717,10 @@ console.log('Verified ' + figureReferences + ' canonical event rows across ' + f
 const reviewedAuroraSource = await sourceArticle('aurora');
 assert.match(reviewedAuroraSource, /^section: history$/m);
 assert.match(reviewedAuroraSource, /^status: placeholder$/m);
-assert.match(reviewedAuroraSource, /they do not independently establish Aurora's personal involvement in those earlier events/);
-assert.match(reviewedAuroraSource, /does not establish a precise month or day, Aurora's death, survival or subsequent whereabouts/);
+assert.match(reviewedAuroraSource, /of 45 B\.A\. preceded the formation of Aurora's alliance/);
+assert.match(reviewedAuroraSource, /Its circumstances and her subsequent fate remain unknown/);
 assert.ok(reviewedAuroraSource.includes('/Galatonia/articles/characters-and-historical-figures/'));
-const auroraReviewRows = [...reviewedAuroraSource.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+const auroraReviewRows = historicalRows('aurora', reviewedAuroraSource);
 assert.equal(auroraReviewRows.length, 12);
 assert.equal(new Set(auroraReviewRows.map(m => m[3])).size, 12);
 for (const [, date, title, eventId] of auroraReviewRows) {
@@ -681,7 +733,7 @@ console.log('Reviewed Aurora: 12 existing canonical historical references preser
 
 const algionSource = await sourceArticle('algion');
 assert.match(algionSource, /In 719 A\.Di\., Algion established the Algonian Tri-City Kingdom/);
-assert.match(algionSource, /They do not independently establish his personal responsibility for every subsequent policy/);
+assert.match(algionSource, /Algion's personal responsibility for later policies and his role during this period remain unconfirmed/);
 assert.ok(figuresOverview.includes('/Galatonia/articles/algion/'));
 assert.ok((await sourceArticle('algonian-tri-city-kingdom')).includes('/Galatonia/articles/algion/'));
 assert.ok((await sourceArticle('league-of-principalities')).includes('/Galatonia/articles/algion/'));
@@ -716,8 +768,8 @@ for (const id of articleIds.filter(id => !visualCollections.some(c => c.articles
   assert.ok(!html.includes('id="visual-references-heading"'), 'Unexpected visual references section: ' + id);
 }
 if (!visualGallery.length) {
-  assert.match(archivePage, /Original image files are awaiting recovery and verification/);
-  assert.match(archivePage, /No illustrations are currently published in this gallery/);
+  assert.ok(!archivePage.includes('class="gallery"'), 'Empty visual gallery must not render image frames');
+  assert.ok(!archivePage.includes('awaiting recovery and verification'), 'Public archive must not expose editorial recovery status');
 } else {
   for (const image of visualGallery) {
     assert.ok(image.src && image.alt?.trim() && image.caption?.trim());
@@ -726,3 +778,610 @@ if (!visualGallery.length) {
   }
 }
 console.log('Verified ' + visualCollections.length + ' visual collections, ' + visualLinks + ' bidirectional article associations and ' + visualGallery.length + ' published gallery images.');
+
+
+// Phase II: protect contrast of the solid design tokens in both reading modes.
+// This is a palette check, not a substitute for browser-based accessibility testing.
+const designCss = await readFile(new URL('../src/styles/site.css', import.meta.url), 'utf8');
+const palette = selector => Object.assign({}, ...Array.from(designCss.matchAll(selector), m =>
+  Object.fromEntries(Array.from(m[1].matchAll(/--([\w-]+):\s*(#[\da-f]{6})\s*;/gi), t => [t[1], t[2]]))));
+const lightPalette = palette(/:root\s*\{([^}]+)\}/g);
+const darkPalette = {...lightPalette, ...palette(/:root\[data-theme=dark\]\s*\{([^}]+)\}/g)};
+function luminance(hex) {
+  assert.match(hex, /^#[\da-f]{6}$/i);
+  const [r, g, b] = hex.slice(1).match(/../g).map(v => parseInt(v, 16) / 255)
+    .map(v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4);
+  return .2126 * r + .7152 * g + .0722 * b;
+}
+for (const [mode, colours] of Object.entries({light: lightPalette, dark: darkPalette})) {
+  for (const [fg, bg, min] of [
+    ...['ink', 'muted', 'accent'].flatMap(fg => ['surface', 'paper', 'tint'].map(bg => [fg,bg,4.5])),
+    ['on-accent','accent',4.5], ['binding-ink','binding',4.5], ['binding-line','binding',3]
+  ]) {
+    const [hi, lo] = [luminance(colours[fg]), luminance(colours[bg])].sort((a,b) => b-a);
+    assert.ok((hi+.05)/(lo+.05) >= min, mode + ' palette contrast: ' + fg + ' / ' + bg);
+  }
+}
+console.log('Verified light and dark reading palette contrast and shared shell accessibility markers.');
+
+
+// Phase II homepage: preserve a navigable, content-bearing portal without new routes.
+const homePortal = await readFile(new URL('index.html', root), 'utf8');
+for (const heading of ['featured-heading','spotlight-heading','facts-heading','peoples-heading','browse-heading']) {
+  assert.ok(homePortal.includes('id="' + heading + '"'), 'Missing homepage portal heading: ' + heading);
+}
+for (const id of ['the-amalgamation','age-of-catastrophe','aurora','age-of-gunpowder','elves','humans','gnomes','dwarves','mermaids']) {
+  assert.ok(articleIds.includes(id));
+  assert.ok(homePortal.includes('href="' + base + 'articles/' + id + '/"'), 'Missing homepage article link: ' + id);
+}
+assert.ok(homePortal.includes('href="' + base + 'search/"'));
+assert.match(homePortal, /approximately seven millennia before recorded history/i);
+assert.match(homePortal, /1127 A\.Di\./);
+assert.doesNotMatch(homePortal, /editorial placeholder|awaiting recovery and verification|fictional calendar/i);
+console.log('Verified homepage portal sections and canonical featured article links.');
+
+
+// Phase II shared article template: reading order and navigable contents.
+for (const id of [...articleIds, 'history-index']) {
+  const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+  const title = html.indexOf('class="article-top"');
+  const lead = html.indexOf('class="article-lead"');
+  const body = html.indexOf('class="article-body"');
+  assert.ok(title >= 0 && lead > title && body > lead, 'Article reading order: ' + id);
+  const contentsNav = html.match(/<nav\b[^>]*class="toc article-contents"[^>]*>([\s\S]*?)<\/nav>/);
+  if (contentsNav) {
+    const disclosure = contentsNav[1].match(/<details\b[^>]*>/);
+    assert.ok(disclosure, 'Missing contents disclosure: ' + id);
+    const anchors = [...contentsNav[1].matchAll(/href="#([^"]+)"/g)];
+    assert.ok(anchors.length > 0, 'Empty contents: ' + id);
+    assert.equal(/\bopen\b/.test(disclosure[0]), anchors.length <= 12, 'Contents default state: ' + id);
+    assert.ok(contentsNav[1].includes('>Contents (' + anchors.length + ')</summary>'), 'Contents heading count: ' + id);
+    assert.match(contentsNav[1], /<summary\b[^>]*id="contents-heading"/);
+    assert.ok(contentsNav.index > lead && contentsNav.index < body, 'Contents placement: ' + id);
+    for (const [, anchor] of contentsNav[1].matchAll(/href="#([^"]+)"/g)) {
+      assert.ok(html.includes('id="' + anchor + '"'), 'Broken contents link: ' + id + '#' + anchor);
+    }
+  }
+  const side = html.indexOf('class="infobox article-side"');
+  if (side >= 0) {
+    assert.ok(side > lead && side < body, 'Fact panel placement: ' + id);
+    if (contentsNav) assert.ok(side > contentsNav.index, 'Contents must precede fact panel in reading order: ' + id);
+    assert.match(html, /<h2\b[^>]*id="article-facts"/);
+  }
+  assert.doesNotMatch(html, /Editorial placeholder\. Canonical details are pending\./);
+}
+console.log('Verified shared article reading order, length-aware collapsible contents, heading counts, anchor targets and fact panels.');
+
+const refinedArchon = await sourceArticle('archon-sphere');
+assert.match(refinedArchon, /representatives of Elves, Humans, Dwarves and Gnomes/);
+assert.match(refinedArchon, /held exclusively by a female High Elf/);
+assert.match(refinedArchon, /843–851 A\.Di\./);
+assert.match(refinedArchon, /851 A\.Di\. abolished formal racial caste privileges/);
+assert.match(refinedArchon, /1274–1282 A\.Di\./);
+assert.match(refinedArchon, /1612–1620 A\.Di\./);
+assert.match(refinedArchon, /910 years/);
+console.log('Verified pilot article canon and preserved internal provenance.');
+
+// Foundational cohort: preserve chronology where it is intrinsically useful.
+for (const [id, count] of [['pre-recorded-history',18],['age-of-catastrophe',15]]) {
+  const source = await sourceArticle(id);
+  const rows = [...source.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+  assert.equal(rows.length, count);
+  assert.deepEqual(rows.map(row => row[3]), refinementLedger[id].historicalReferences.map(row => row.id));
+}
+assert.match(await sourceArticle('book-of-all-things'), /The cause of the Closing remains unknown/);
+assert.match(await sourceArticle('the-amalgamation'), /c\. 7000 B\.A\./);
+assert.match(await sourceArticle('pre-recorded-history'), /no intervening year zero between 1 B\.A\. and 1 A\.Di\./);
+assert.match(await sourceArticle('age-of-catastrophe'), /The Great Peace closes the Age of Catastrophe in 1 B\.A\./);
+assert.doesNotMatch(await sourceArticle('galatonia'), /storyline begins|Reference year/);
+console.log('Verified foundational cohort historical mappings and retained period chronologies.');
+
+// Foundational cohort II: preserve historical chronology and dating without development framing.
+const gunpowderPeriodRows = [...(await sourceArticle('age-of-gunpowder')).matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+assert.deepEqual(gunpowderPeriodRows.map(row => row[3]), refinementLedger['age-of-gunpowder'].historicalReferences.map(row => row.id));
+assert.equal(gunpowderPeriodRows.length, 10);
+const recordedHistorySource = await sourceArticle('beginning-of-recorded-history');
+assert.match(recordedHistorySource, /1–310 A\.Di\./);
+assert.match(recordedHistorySource, /There is no year zero/);
+assert.match(recordedHistorySource, /The date of her disappearance is 1 Aurelis, 1 A\.Di\./);
+const datingSource = await sourceArticle('dating-conventions');
+assert.match(datingSource, /add the two year numbers and subtract one/);
+assert.match(datingSource, /8,761 years/);
+assert.match(datingSource, /There is no year zero/);
+const world1762 = await sourceArticle('galatonia-in-1762');
+assert.match(world1762, /^title: "The Known World in 1762 A\.Di\."$/m);
+assert.match(world1762, /Lumos, Paradisians and Sofogos are Human ethnocultural identities, not sovereign states/);
+for (const id of ['aurora','beginning-of-recorded-history','age-of-gunpowder','galatonia-in-1762','dating-conventions','historical-eras']) {
+  assert.doesNotMatch(await sourceArticle(id), /storyline|Earth's late 1920s|source-era listing|recovered source material|editorial summaries/i);
+}
+console.log('Verified foundational cohort II chronology, historical uncertainty and dating conventions.');
+
+// Preserve the underlying chronology while isolating the single non-diegetic final event presentation.
+assert.deepEqual(refinementLedger['master-historical-chronology'].chronologyEventIds, canonical.events.map(event => event.id));
+for (const [id, ids] of Object.entries(racialIndex.articles)) {
+  assert.deepEqual(refinementLedger[id].chronologyEventIds, ids);
+}
+const finalPresentation = presentHistoricalEvent(originalFinalEvent);
+assert.equal(finalPresentation.title, 'The Known World in 1762 A.Di.');
+assert.equal(finalPresentation.id, originalFinalEvent.id);
+assert.deepEqual(finalPresentation.date, originalFinalEvent.date);
+assert.equal(finalPresentation.era, originalFinalEvent.era);
+for (const event of canonical.events.filter(e => e.id !== 'event-200')) assert.deepEqual(presentHistoricalEvent(event), event);
+for (const id of ['master-historical-chronology', ...Object.keys(racialIndex.articles), 'history-index']) {
+  const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+  assert.doesNotMatch(html, /Source and editorial scope|editorial relevance decision|Consolidated historical canon|Earth's late 1920s|The Beginning of the Storyline|enters the storyline|author's master chronology/i);
+}
+console.log('Verified unchanged canonical records, chronology selections and reader-facing historical presentation.');
+
+// R05 principal peoples: preserve established distinctions and non-rendered provenance.
+for (const id of ["races-and-peoples","elves","high-elves","humans","gnomes","dwarves","mermaids"]) {
+  const article = await sourceArticle(id);
+  assert.doesNotMatch(article, /## Canonical historical reference|as the encyclopaedia expands|contemporary setting|not specified in this article|not assigned here|reserved for dedicated articles|reserved for separate articles/i);
+  assert.match(article, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('races-and-peoples'), /ethnocultural rather than sovereign national classifications/);
+assert.match(await sourceArticle('elves'), /approximately one hundred years/);
+assert.match(await sourceArticle('high-elves'), /approximately one thousand years/);
+assert.match(await sourceArticle('humans'), /ethnocultural identities, not sovereign nations/);
+assert.match(await sourceArticle('gnomes'), /forty to sixty years/);
+assert.match(await sourceArticle('dwarves'), /Specialised stages require qualified smiths/);
+assert.match(await sourceArticle('mermaids'), /They are not separate species/);
+console.log('Verified R05 principal peoples distinctions and preserved internal mappings.');
+
+// Approved calendar presentation and retained provenance.
+for (const id of ["concordant-calendar","months-of-the-year","days-of-the-week"]) {
+ const article = await sourceArticle(id);
+ const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+ for (const value of [article,html]) assert.doesNotMatch(value, /proposed calendar|calendar proposal|pending confirmation|editorial review|further worldbuilding|references and editorial notes|encyclopaedia implementation/i);
+ assert.match(refinementLedger[id].approvalRecord, /Just take the proposals for the calendar as canon/);
+ assert.ok(refinementLedger[id].originalProposal.includes('## References and editorial notes'));
+}
+const calendarPage = await readFile(new URL('calendar/index.html',root),'utf8');
+assert.match(calendarPage, /data-calendar-year/);
+assert.match(calendarPage, /data-calendar-days/);
+assert.match(calendarPage, /1 Aurelis, 1 A\.Di\./);
+for (const name of [...approvedMonthNames,...approvedWeekdays]) assert.ok(calendarPage.includes(name));
+assert.doesNotMatch(calendarPage, /First weekday<\/th>/);
+console.log('Verified canonical A.Di. year-length calculator without unsupported weekday calculations.');
+
+// R05 cultural identities: retain distinguishing lore and provenance.
+for (const id of ["world-tree","great-human-diaspora","lumos","paradisians","sofogos"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Canonical historical reference|available project context|available material|available lore|reserved for dedicated|reserved for further|not established here|not assigned in this article|in-world stigma|contemporary setting|as established in the definitive chronology|## Unresolved details/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('world-tree'), /Approaching 100 years/);
+assert.match(await sourceArticle('great-human-diaspora'), /ethnocultural identities, not sovereign nations/);
+assert.match(await sourceArticle('lumos'), /ethnocultural group, not an independent state/);
+assert.match(await sourceArticle('paradisians'), /not universal racial abilities/);
+assert.match(await sourceArticle('sofogos'), /ethnocultural community rather than a sovereign nation/);
+console.log('Verified R05 cultural identities and retained historical mappings.');
+
+// R05 Dwarven and Mermaid peoples: preserve established distinctions and reference mappings.
+for (const id of ["ozimanthus","forusins","lekoa","oceanic-mermaids","river-mermaids"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Canonical historical reference|references and editorial scope|reserved for the dedicated|reserved for further|not established here|contemporary setting/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('ozimanthus'), /Functional runic inscriptions require direct qualified Dwarven involvement/);
+assert.match(await sourceArticle('forusins'), /finite mana capacity/);
+assert.match(await sourceArticle('lekoa'), /cannot be reduced entirely to written formulas/);
+assert.match(await sourceArticle('oceanic-mermaids'), /318 A\.Di\./);
+assert.match(await sourceArticle('river-mermaids'), /recognised in 1 B\.A\./);
+assert.doesNotMatch(await sourceArticle('river-mermaids'), /\n\n\| --- \| --- \|\n\n/);
+console.log('Verified Dwarven and Mermaid peoples distinctions and retained historical mappings.');
+
+// R05 early political history: preserve political distinctions, dates and original references.
+for (const id of ["nations-and-civilisations","daelilai","lorelei-conclaves","loretician-empire","arkos-empire"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Canonical historical reference|references and editorial scope|reserved for further|reserved for dedicated|available material|contemporary setting|historical verification/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+for (const id of ['daelilai','lorelei-conclaves','loretician-empire','arkos-empire']) assert.match(await sourceArticle(id), /## Historical overview\n\n\| (?:Period|Date) \| (?:Development|Event) \|\n\| --- \| --- \|/);
+assert.match(await sourceArticle('nations-and-civilisations'), /Eight principal entities or groups of entities/);
+assert.match(await sourceArticle('daelilai'), /external aggression and internal conflict/);
+assert.match(await sourceArticle('lorelei-conclaves'), /hereditary imperial government/);
+assert.match(await sourceArticle('loretician-empire'), /hereditary Imperial Matriarch/);
+assert.match(await sourceArticle('arkos-empire'), /843–851 A\.Di\./);
+assert.match(await sourceArticle('arkos-empire'), /852 A\.Di\./);
+console.log('Verified R05 early political history and retained historical mappings.');
+
+// R05 continental institutions: retain distinct forms of government and provenance.
+for (const id of ["misan-republic","cradle-parliament","league-of-principalities","algonian-tri-city-kingdom"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Canonical historical reference|references and editorial scope|reserved for further|reserved for dedicated|available material|earlier drafts?|earlier geographical draft|working geography|source verification|dedicated equipment reference|dedicated historical biography/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('misan-republic'), /population votes to determine which political party governs/);
+assert.match(await sourceArticle('misan-republic'), /does not, by itself, establish political subordination/);
+assert.match(await sourceArticle('cradle-parliament'), /individual communities retain the ability to reject a proposal/);
+assert.match(await sourceArticle('cradle-parliament'), /not a conventional sovereign nation-state/);
+assert.match(await sourceArticle('league-of-principalities'), /Principality of Princes/);
+assert.match(await sourceArticle('algonian-tri-city-kingdom'), /Rukia, Sodono and Revitide/);
+assert.match(await sourceArticle('algonian-tri-city-kingdom'), /719 A\.Di\./);
+console.log('Verified continental institutional distinctions and historical mappings.');
+
+// R05 Dwarven and Mermaid political institutions: preserve distinct governance and provenance.
+for (const id of ["dwarven-city-states","council-of-city-elders","mesomaic-matriarchy","thalassian-concord"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Canonical historical reference|references and editorial scope|reserved for further|reserved for dedicated|available historical material|working historical chronology|source verification|subject to further historical documentation|remains unverified/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('dwarven-city-states'), /Individual city-states retain their independence/);
+assert.match(await sourceArticle('council-of-city-elders'), /Voluntary attendance must therefore be distinguished from optional compliance/);
+assert.match(await sourceArticle('mesomaic-matriarchy'), /A two-thirds majority is required/);
+assert.match(await sourceArticle('mesomaic-matriarchy'), /342 A\.Di\./);
+assert.match(await sourceArticle('thalassian-concord'), /not a sovereign authority and cannot impose a collective settlement/);
+assert.match(await sourceArticle('thalassian-concord'), /Formal diplomatic recognition occurred at the \[Great Peace\]/);
+console.log('Verified Dwarven and Mermaid political institutions and historical mappings.');
+
+// R05 geography: preserve relative positions, regional scope and unconfigured map.
+for (const id of ["geography-of-the-known-world","atlas-of-the-known-world","the-cradle","the-wall","misantha-river"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Canonical historical reference|references and editorial scope|reserved for further|earlier editorial drafts|working historical chronology|source verification|subject to further documentation|master image not yet available|proposed digital atlas|contemporary setting|relevant to the storyline/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('geography-of-the-known-world'), /does not constitute the entirety of the planet/);
+assert.match(await sourceArticle('atlas-of-the-known-world'), /The continent extends beyond the Wall into the demonic territories/);
+assert.match(await sourceArticle('atlas-of-the-known-world'), /Grey waterways/);
+assert.match(await sourceArticle('atlas-of-the-known-world'), /Gold crosses/);
+assert.match(await sourceArticle('the-cradle'), /not constitute a conventional sovereign nation-state|constitutes a conventional sovereign nation-state/);
+assert.match(await sourceArticle('the-wall'), /does not extend across the entirety of the continent/);
+assert.match(await sourceArticle('misantha-river'), /does not establish exclusive political authority/);
+assert.deepEqual(JSON.parse(await readFile(new URL('../src/data/atlas.json', import.meta.url), 'utf8')), {map:null,markers:[]});
+console.log('Verified geographical distinctions, retained reference mappings and unconfigured atlas.');
+
+// R05 regional geography: preserve historical relationships and map constraints.
+for (const id of ["direwolf-forests","aglecian-mountain-range","archon-territories","mesomaic-coastal-territories"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Canonical historical reference|references and editorial scope|reserved for further|reserved for dedicated|worldbuilding|subject to verification|must conform to the authoritative/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+for (const id of ['direwolf-forests','aglecian-mountain-range']) assert.match(await sourceArticle(id), /491–540 A\.Di\./);
+assert.match(await sourceArticle('archon-territories'), /does not extend along the entire eastern boundary/);
+assert.match(await sourceArticle('archon-territories'), /mainland coastal possessions south of the Archon Territories/);
+assert.match(await sourceArticle('mesomaic-coastal-territories'), /defensive buffer zones/);
+assert.match(await sourceArticle('mesomaic-coastal-territories'), /676 A\.Di\./);
+console.log('Verified regional geography distinctions and preserved historical mappings.');
+
+// R05 Algonian cities: confirmed geography and distinct capital and settlement dates.
+for (const id of ['rukia','sodono','revitide']) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Canonical historical reference|references and editorial scope|working geography|integration audit|middle hill|middle position|central hill|remaining hills|worldbuilding|master chronology/i);
+ assert.match(source, /Fortified hilltop city/);
+ assert.match(source, /719 A\.Di\./);
+ assert.match(source, /\/Galatonia\/history\/#event-104/);
+}
+assert.match(await sourceArticle('rukia'), /holy city of Selemina/);
+assert.match(await sourceArticle('rukia'), /rather than a known date for Rukia's original foundation/);
+console.log('Verified Algonian city distinctions and preserved historical mappings.');
+
+// R06 religious traditions: preserve doctrine and distinguish divine powers from other magic.
+for (const id of ["religion-and-pantheons","world-tree-worship","gorgonian-faith","paradisian-pantheon"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Historical reference|references and editorial scope|existing lore|reviewed material|reviewed sources|original magic discussion|original account|source material|definitive historical chronology/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('world-tree-worship'), /one thousand years/);
+assert.match(await sourceArticle('gorgonian-faith'), /Expansion of intellectual capabilities/);
+assert.match(await sourceArticle('gorgonian-faith'), /Acceleration of Human processes/);
+for (const row of ['| Urdat | Eagle | Freedom |','| Roson | Snake | Fortune |','| Samithia | Boar | War |']) assert.ok((await sourceArticle('paradisian-pantheon')).includes(row));
+console.log('Verified religious traditions and preserved canonical reference mappings.');
+
+// R06 remaining religion: preserve divine capabilities, personal devotion and unresolved origins.
+for (const id of ["seleminism","tidal-pantheon","church-of-the-one-eyed-serpent"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Historical reference|references and editorial scope|available lore|available material|available sources|reviewed material|reviewed sources|recovered user-authored|original discussion|existing lore|existing Algonian article|definitive historical chronology|subjects for further documentation/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('seleminism'), /strengthen courage, will and belief among allies within an affected area/);
+assert.match(await sourceArticle('seleminism'), /continued prayer and concentration/);
+assert.match(await sourceArticle('seleminism'), /distinct from the underlying cosmological account/);
+assert.match(await sourceArticle('tidal-pantheon'), /no less religious than a Mermaid who regards planting coral reefs/);
+assert.match(await sourceArticle('tidal-pantheon'), /1042 A\.Di\./);
+assert.match(await sourceArticle('church-of-the-one-eyed-serpent'), /without apparent previous exposure/);
+assert.match(await sourceArticle('church-of-the-one-eyed-serpent'), /The exact date of the deity's appearance remains unknown/);
+assert.match(await sourceArticle('church-of-the-one-eyed-serpent'), /not established to be identical to the One-Eyed Serpent/);
+console.log('Verified remaining religious traditions and all religion reference mappings.');
+
+// R06 foundational magical mechanics and historical provenance.
+for (const id of ["magic-and-mana","mana","incantation-magic","formulaic-magic"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Historical reference|references and editorial scope|available material|available accounts|reviewed material|reviewed sources|recovered source|recovered account|original statement|source inventory|definitive historical chronology|definitive chronology/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('mana'), /finite but renewable/);
+assert.match(await sourceArticle('mana'), /Death in cases of sufficiently severe depletion/);
+assert.match(await sourceArticle('mana'), /equivalent quantity of mana all at once/);
+assert.ok((await sourceArticle('incantation-magic')).includes("| ful'do velia foruiso | Fireball |"));
+assert.match(await sourceArticle('formulaic-magic'), /Personal mana expenditure is not eliminated/);
+assert.match(await sourceArticle('formulaic-magic'), /Less taxing in this example/);
+assert.match(await sourceArticle('formulaic-magic'), /Considerably more complex/);
+console.log('Verified foundational magical mechanics and canonical historical mappings.');
+
+// R06 remaining magical disciplines and mana infrastructure.
+for (const id of ["inked-magic","faith-magic","mana-containers","ley-lines"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Historical reference|references and editorial scope|available material|available accounts|reviewed material|reviewed sources|recovered source|recovered account|source inventory|definitive historical chronology|definitive chronology/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('inked-magic'), /Feeding mana into the same prepared inked word immediately recreates its effect/);
+assert.match(await sourceArticle('inked-magic'), /distinct historical origins and technical practices/);
+assert.match(await sourceArticle('faith-magic'), /conduits for the power of surviving deities/);
+assert.match(await sourceArticle('faith-magic'), /Continued prayer and concentration are required/);
+assert.match(await sourceArticle('mana-containers'), /Fastest method; usually involves multiple mages/);
+assert.match(await sourceArticle('mana-containers'), /most popular method/);
+assert.match(await sourceArticle('ley-lines'), /equivalent quantity of mana all at once/);
+assert.match(await sourceArticle('ley-lines'), /economically impractical/);
+console.log('Verified remaining magical mechanics and canonical historical mappings.');
+
+// R06 technology foundations and Gnomish engineering.
+for (const id of ["science-and-technology","gnomish-magi-technology","golems","aux-letter-sender"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Historical reference|references and editorial scope|reviewed material|reviewed sources|recovered source|recovered account|recovered technology|source inventory|definitive historical chronology|definitive chronology|earlier project summaries|source limits|provisional status|Earth's late/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.doesNotMatch(await sourceArticle('science-and-technology'), /Earth technology/);
+assert.match(await sourceArticle('science-and-technology'), /cannot replace specialised smithing/);
+assert.match(await sourceArticle('gnomish-magi-technology'), /engineering tradition rather than a fifth magical discipline/);
+assert.match(await sourceArticle('golems'), /one operator to each Golem/);
+assert.match(await sourceArticle('golems'), /mana receiver is distinct from the internal mana containers/);
+assert.match(await sourceArticle('aux-letter-sender'), /two pieces of paper connected by a magical device/);
+assert.match(await sourceArticle('aux-letter-sender'), /260–340 A\.Di\./);
+console.log('Verified technology foundations, Gnomish engineering and canonical historical mappings.');
+
+// R06 communication systems and Dwarven manufacturing.
+for (const id of ["aux-computer","aux-communications-networks","radio-communications","dwarven-manufacturing-and-metallurgy"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Historical reference|references and editorial scope|earlier project summaries|recovered (technology|discussion|source|user)|source inventory|reviewed material|available sources|available material|definitive chronology|definitive historical chronology|summary-level description|Earth computing|Earth's late/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('aux-computer'), /\| Independent retention \|/);
+assert.match(await sourceArticle('aux-computer'), /\| Computation \|/);
+assert.match(await sourceArticle('aux-communications-networks'), /written and administrative communications, distinct from conventional voice radio/);
+assert.match(refinementLedger['aux-computer'].originalFrontmatter, /Metal table and fixed paper/);
+assert.match(refinementLedger['aux-communications-networks'].originalFrontmatter, /Ordinary networks unencrypted by default/);
+for (const term of ['universal keys','relay stations','handshake','data centres','vibration interfering with ink']) assert.ok(refinementLedger['aux-communications-networks'].withheld.join(' ').includes(term));
+assert.match(await sourceArticle('radio-communications'), /mana-powered radio is economically infeasible/);
+assert.match(await sourceArticle('radio-communications'), /1641 and 1665 A\.Di\./);
+assert.match(await sourceArticle('dwarven-manufacturing-and-metallurgy'), /Only a Dwarf can exercise the specialised ability/);
+console.log('Verified communication distinctions, retained provisional Aux specifications and Dwarven manufacturing principles.');
+
+// R06 transport and propulsion: preserve canonical milestones and approved mechanics.
+for (const id of ["dwarven-railways","automobiles","powered-aviation","volume-engine"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Historical reference|references and editorial scope|recovered (technology|discussion|source|user|Explore|Dwarven|statements|material)|source inventory|reviewed material|reviewed sources|available sources|available material|definitive chronology|definitive historical chronology|Earth's late|modern Earth|the user explicitly|assistant design proposal/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('dwarven-railways'), /Wheel movement activates the rail inscriptions, while power is supplied externally through mana containers/);
+assert.match(await sourceArticle('dwarven-railways'), /817 A\.Di\./);
+assert.match(await sourceArticle('automobiles'), /1368 A\.Di\./);
+assert.match(await sourceArticle('automobiles'), /machinery can perform supporting stages/);
+assert.match(await sourceArticle('powered-aviation'), /approximately twenty passengers/);
+assert.match(await sourceArticle('powered-aviation'), /crop dusting is a potential application/);
+assert.match(await sourceArticle('volume-engine'), /hybrid aviation propulsion system/);
+assert.match(await sourceArticle('volume-engine'), /Propeller-driven/);
+assert.doesNotMatch(await sourceArticle('volume-engine'), /Proposed mechanism|mana-assisted airflow/);
+assert.match(refinementLedger['volume-engine'].originalFrontmatter, /Conventional combustion with mana-assisted airflow/);
+for (const term of ['internal-combustion','atmospheric mana','dedicated mana container','airframe weight reduction']) assert.ok(refinementLedger['volume-engine'].withheld.join(' ').includes(term));
+console.log('Verified transport history, approved propulsion principles and retained provisional Volume Engine design.');
+
+// R06 final technology cohort: biological engineering, exchange and autonomy.
+for (const id of ["mermaid-biological-technology","industrial-development-and-technical-exchange"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|recovered (Mermaid|original|user|automotive)|source inventory|\breviewed material\b|\breviewed sources\b|\bavailable sources\b|\bavailable material\b|definitive chronology|definitive historical chronology|Earth's late|editorial source reconciliation|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('mermaid-biological-technology'), /long, flat stingrays bred to carry their users/);
+assert.match(await sourceArticle('mermaid-biological-technology'), /same species, but are adapted to saltwater and freshwater environments respectively/);
+assert.match(await sourceArticle('mermaid-biological-technology'), /These arrangements were not binding upon all Matriarchies/);
+assert.match(await sourceArticle('mermaid-biological-technology'), /\| 1438–1460 A\.Di\. \|/);
+assert.match(await sourceArticle('industrial-development-and-technical-exchange'), /The three ancestral arts constitute normal Dwarven manufacture/);
+assert.match(await sourceArticle('industrial-development-and-technical-exchange'), /Human ethnocultural groups, not sovereign industrial states/);
+assert.match(await sourceArticle('industrial-development-and-technical-exchange'), /without diminishing the autonomy of participating cities/);
+assert.match(refinementLedger['industrial-development-and-technical-exchange'].originalFrontmatter, /late 1920s through mid-1930s/);
+for (const id of [...religion, ...magic, ...technology]) assert.ok(refinementLedger[id], 'Missing R06 reviewed article: ' + id);
+console.log('Verified all R06 religion, magic and technology articles, biological engineering and industrial autonomy.');
+
+// R07 national military institutions and confirmed ranks.
+for (const id of ["military-institutions","archon-armed-forces","archon-general-headquarters","archon-military-ranks-and-uniforms"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|recovered (Archon|military|rank|source|user|textual)|\breviewed (material|sources|rank)\b|\bavailable material\b|definitive chronology|definitive historical chronology|Earth's late|Batch 12|supplied by the author|the user deferred|editorial migration|## Historical reference|planned military institutional collection/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('archon-armed-forces'), /smallest formal tactical unit/);
+assert.match(await sourceArticle('archon-general-headquarters'), /personnel from General Headquarters are drafted and reassigned to Field Army positions/);
+assert.match(await sourceArticle('archon-general-headquarters'), /generally housed within the existing structure of one of their constituent corps/);
+assert.match(await sourceArticle('archon-military-ranks-and-uniforms'), /Folded field cap without a visor/);
+assert.match(refinementLedger['archon-military-ranks-and-uniforms'].withheld.join(' '), /steel helmet/);
+console.log('Verified military institutions, GHQ responsibilities and confirmed rank charts.');
+
+// R07 infantry organisation: retain all establishment and appointment checks.
+for (const id of ["archon-infantry-doctrine","archon-standard-infantry-platoon","archon-heavy-gun-teams","archon-infantry-company"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|recovered (Archon|user|material|earlier)|retrieved user|fictional doctrine|fictional institutional|earlier user description|source inventory|\bavailable material\b|definitive chronology|Batch 10|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('archon-standard-infantry-platoon'), /No additional headquarters personnel are added to the 27-person total/);
+assert.match(await sourceArticle('archon-infantry-company'), /usually contains four to five platoons/);
+assert.match(await sourceArticle('archon-infantry-company'), /Senior Lieutenant describes seniority within the Lieutenant grade rather than a separate commissioned rank/);
+console.log('Verified infantry organisation and retained source-established personnel tables.');
+
+// R07: headquarters and battalion establishment provenance.
+for (const id of ["archon-company-headquarters-element","archon-specialist-platoon","archon-infantry-battalion","archon-battalion-headquarters-company"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|earlier project summaries|recovered (assistant|material|Codex|consolidation)|the user (accepted|established|described)|earlier assistant|definitive chronology|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('archon-company-headquarters-element'), /recorded provisional component breakdown/);
+assert.match(await sourceArticle('archon-battalion-headquarters-company'), /Provisional personnel allocation/);
+assert.ok(refinementLedger['archon-specialist-platoon'].originalEstablishmentTables.some(row=>row.includes('Earlier consolidated establishment')));
+assert.ok(refinementLedger['archon-battalion-headquarters-company'].originalEstablishmentTables.some(row=>row.includes('Personnel in recovered consolidation')));
+console.log('Verified headquarters and battalion totals, retained establishment tables and source distinctions.');
+
+// R07 support and higher formations: established totals and source boundaries.
+for (const id of ["archon-combat-support-company","archon-logistics-company","archon-regiment","archon-division"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|recovered (assistant|material|table|company|earlier|functional)|the user (accepted|established)|accepted by the user|earlier project summaries|previously inventoried|earlier Codex|definitive chronology|\bavailable (material|source material)\b|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.ok(refinementLedger['archon-logistics-company'].originalEstablishmentTables.some(row=>row.includes('Documented responsibilities')));
+assert.match(await sourceArticle('archon-regiment'), /permanent land-force formation/);
+assert.match(await sourceArticle('archon-logistics-company'), /Mana Sustainment is a distinct organisational element/);
+console.log('Verified support and higher formation establishments and retained source distinctions.');
+
+// R07: higher command, communications and national institutional distinctions.
+for (const id of ["archon-corps-and-field-army-headquarters","archon-military-communications","loretician-military-institutions","misan-military-institutions"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|earlier project summaries|earlier project summary|previously inventoried|recovered summary-level|reviewed material|definitive chronology|definitive master chronology|\bavailable (material|sources)\b|Batch 08|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('misan-military-institutions'), /Human ethnocultural community, not a sovereign nation/);
+assert.match(await sourceArticle('misan-military-institutions'), /dangerous aquatic creatures/);
+assert.match(refinementLedger['archon-military-communications'].withheld.join(' '), /sound vibration and ink explanation/);
+console.log('Verified higher command, communications source distinctions and national institutions.');
+
+// R07 final military institutions cohort: autonomous communities and distinct political authority.
+for (const id of ["gnomish-military-institutions","dwarven-communal-militias","algonian-military-institutions","mesomaic-military-institutions","thalassian-military-institutions"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|definitive chronology|the available (material|record|sources)|reviewed historical material|recovered user-attributed|the existing national article|by analogy|no .* is inferred|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+for (const id of military) assert.ok(refinementLedger[id], 'Missing R07 military institution review: '+id);
+assert.match(await sourceArticle('mesomaic-military-institutions'), /preceding the formal foundation of the Matriarchy/);
+assert.match(await sourceArticle('thalassian-military-institutions'), /bound only participating Matriarchies/);
+console.log('Verified all military institution articles and distinct political and military traditions.');
+
+// R07 equipment overview cohort: preserve source context and historical references.
+for (const id of ["military-technology-and-equipment","firearms-of-the-known-world","artillery-of-the-known-world","military-transport-and-mechanisation"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|earlier project summaries|recovered author-attributed|definitive master chronology|the available material|the reviewed sources|worldbuilding characteristic|planned military equipment collection|named fictional|individual fictional|Earth technology|Earth's late|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(refinementLedger['military-technology-and-equipment'].originalFrontmatter, /Late 1920s to mid-1930s Earth technology/);
+assert.match(refinementLedger['artillery-of-the-known-world'].withheld.join(' '), /provisional Archon towed artillery and Gnomish self-propelled platform/);
+console.log('Verified equipment overview historical mappings and retained provisional material.');
+
+// R07 Archon equipment editorial cohort.
+for (const id of ["archon-military-equipment","ka279-raw","ka7-rha","ra9-reap"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|earlier consolidated codex|the author (established|described|subsequently)|recovered material|earlier project summaries|Batch 10|definitive chronology|fictional equipment|fictional setting|source verification|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+console.log('Verified Archon catalogue editorial refinement and retained original provenance.');
+
+// R07 continued descriptive equipment refinement.
+for (const id of ["ka17-b-amr","ka350-c-tmfg","ka36-t-pas","ka48-rudmig"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|earlier consolidated codex|earlier Codex 20|the author (established|described|supplied)|the author's (designation|earlier discussion)|definitive chronology|fictional (equipment|characteristic|light infantry mortar|medium infantry mortar)|codex-summary provenance level|earlier codex attribution|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+console.log('Verified continued equipment editorial refinement and retained attribution boundaries.');
+
+// R07 Archon completion and Loretician equipment editorial refinement.
+for (const id of ["ka10-carbine","archon-standard-rifleman-equipment","loretician-firearms","loretician-magical-ammunition"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|earlier (consolidated|codex|project summaries|source summaries)|Codex 22|the author('s)? (identified|specified|statement|explicitly established|separately described)|Batch 10|definitive chronology|fictional (specialist|military|technology|category|properties|kit)|reviewed material|reviewed sources|codex-summary|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+console.log('Verified Archon completion and Loretician source boundaries.');
+
+// R07 continued national equipment editorial refinement.
+for (const id of ["loretician-artillery-and-military-magic","loretician-military-detection-systems","misan-military-equipment","gnomish-military-golems"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|earlier (consolidated|codex|project summaries|source summaries)|the author('s)? (identified|specified|statement|explicitly established|separately described)|Batch 10|definitive chronology|reviewed material|reviewed sources|codex-summary|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+console.log('Verified national equipment editorial refinement and retained source boundaries.');
+
+// R07 final national equipment editorial refinement.
+for (const id of ["dwarven-defensive-equipment","algonian-military-equipment","mermaid-aquatic-military-equipment"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|earlier (consolidated|codex|project summaries|source summaries|assistant proposals)|the author('s)? (identified|specified|statement|explicitly established|separately described)|Batch \d+|definitive chronology|reviewed material|reviewed sources|codex-summary|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+for (const id of equipment) assert.ok(refinementLedger[id], 'Missing R07 equipment review: '+id);
+console.log('Verified all 24 military equipment article editorial records.');
+
+// R08 final article refinement and exact catalogue reconciliation.
+assert.deepEqual(Object.keys(refinementLedger).sort(), [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment, ...figures].sort());
+assert.equal(Object.values(refinementLedger).reduce((sum, record) => sum + record.historicalReferences.length, 0), 1347);
+for (const id of figures) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|editorial limitation|author-supplied|project sources|definitive (historical )?chronology|reviewed sources|storyline|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+console.log('Verified all 144 article editorial records and 1347 historical mappings.');
+
+// R09: audit reader-visible text and search-facing metadata on every built route.
+// Exclude executable scripts/styles and markup attributes, not actual visible prose.
+function publicText(html) {
+  return html.replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/&(?:apos|#39|#x27);/gi, "'")
+    .replace(/&(?:quot|#34);/gi, '"')
+    .replace(/&(?:nbsp|#160);/gi, ' ')
+    .replace(/\s+/g, ' ').trim();
+}
+const prohibitedPublic = [
+  /\beditorial placeholder\b/i,
+  /\breferences and editorial scope\b/i,
+  /\b(?:source and editorial scope|source inventory|earlier migration summaries)\b/i,
+  /\b(?:author-attributed|author-supplied|recovered user-authored|worldbuilding|codex-summary)\b/i,
+  /\b(?:the beginning of the storyline|enters the storyline|storyline year)\b/i,
+  /\bEarth['’]s late 1920s\b/i,
+  /\b(?:awaiting recovery and verification|canonical details are pending)\b/i,
+  /\ba Archon\b/i,
+  /\bfictional\b/i
+];
+// Ambiguous phrasing is reported separately for contextual review; it is not
+// automatically erased, since it may refer to legitimate in-world uncertainty.
+const reviewPublic = /\b(?:provisional|unverified|editorial|draft|fictional|repository|source summaries|reviewed sources|earlier accounts|a Elven|a earlier)\b/gi;
+let auditedRoutes = 0;
+const editorialCandidates = [];
+for (const route of routes) {
+  const html = await readFile(new URL(route + 'index.html', root), 'utf8');
+  const descTag = html.match(/<meta\b[^>]*\bname="description"[^>]*>/i);
+  assert.ok(descTag, route + ': missing description metadata');
+  const description = descTag[0].match(/\bcontent="([^"]*)"/i);
+  assert.ok(description?.[1]?.trim(), route + ': empty description metadata');
+  const title = html.match(/<title>([\s\S]*?)<\/title>/i);
+  assert.ok(title?.[1]?.trim(), route + ': empty title');
+  const text = publicText(html) + ' ' + publicText(description[1]);
+  for (const pattern of prohibitedPublic) {
+    assert.doesNotMatch(text, pattern, route + ': reader-facing editorial leakage');
+  }
+  const terms = [...new Set([...text.matchAll(reviewPublic)].map(m => m[0].toLowerCase()))];
+  if (terms.length) editorialCandidates.push({route, terms});
+  auditedRoutes++;
+}
+assert.equal(auditedRoutes, 157);
+console.log('Verified reader-visible text, titles and description metadata across ' + auditedRoutes + ' routes.');
+console.log('R09 contextual language review candidates: ' + JSON.stringify(editorialCandidates));
+
+// R09: all original related links remain available in the rendered article.
+let renderedRelatedCount = 0, compactRelatedCount = 0;
+for (const id of articleIds) {
+  const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+  const section = html.match(/<section\b[^>]*aria-labelledby="related-heading"[^>]*>([\s\S]*?)<\/section>/);
+  assert.ok(section, id + ': missing See also section');
+  const getLinks = content => [...content.matchAll(/href="\/Galatonia\/articles\/([^/]+)\/"/g)].map(m=>m[1]);
+  const primary = section[1].match(/<ul\b[^>]*\bdata-related-primary(?:=""|(?=\s|>))[^>]*>([\s\S]*?)<\/ul>/);
+  assert.ok(primary, id + ': missing primary related list');
+  const primaryIds = getLinks(primary[1]);
+  const allIds = getLinks(section[1]);
+  const expected = graph.get(id);
+  assert.deepEqual([...allIds].sort(), [...expected].sort(), id + ': full rendered relationship set');
+  assert.equal(primaryIds.length, Math.min(8,expected.length), id + ': compact list size');
+  if (expected.length > 8) {
+    assert.match(section[1], /<details\b[^>]*class="related-more"/);
+    assert.match(section[1], new RegExp('More related articles \\(' + (expected.length - 8) + '\\)'));
+    compactRelatedCount++;
+  } else {
+    assert.doesNotMatch(section[1], /class="related-more"/);
+  }
+  renderedRelatedCount += allIds.length;
+}
+assert.equal(renderedRelatedCount, 2380);
+console.log('Verified all ' + renderedRelatedCount + ' rendered related links; ' + compactRelatedCount + ' article lists use compact disclosure.');

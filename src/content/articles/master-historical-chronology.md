@@ -1,16 +1,14 @@
 ---
 title: "The Definitive Historical Timeline of the Amalgamated World"
-summary: "The authoritative unified historical chronology: 200 entries across fifteen eras, from before the Amalgamation to 1762 A.Di."
+summary: "Two hundred historical entries across fifteen eras, from before the Amalgamation to 1762 A.Di."
 section: history
 status: canon
 infobox:
-  "Status": "Consolidated historical canon"
   "Historical span": "c. 7000 B.A.–1762 A.Di."
-  "Canonical eras": "15"
+  "Historical eras": "15"
   "Historical entries": "200"
   "Recorded history begins": "1 A.Di."
   "Age of Gunpowder": "1127–1282 A.Di."
-  "Storyline reference year": "1762 A.Di."
 related:
   - historical-eras
   - dating-conventions
@@ -124,13 +122,9 @@ related:
   - characters-and-historical-figures
   - algion
 ---
-Chronological span: c. 7000 B.A.–1762 A.Di. Status: Consolidated historical canon Scope: The complete shared history of the known world, incorporating the Elven, Human, Gnomish, Dwarven and Mermaid civilisations.
+The historical chronology of the Known World encompasses fifteen eras, from the separate ancestral realities to 1762 A.Di. It traces the political, cultural, religious and technological developments of the Elven, Human, Gnomish, Dwarven and Mermaid civilisations.
 
-This is the unified chronology. Events are arranged by date, not by race. Their causes, developments and consequences are retained, including cultural, religious, political and technological changes that concern individual peoples.
-
-Where the original racial histories conflicted, the dates and sequence below supersede those accounts. Previously undated events have been assigned dates to establish a continuous historical record. These dates are now part of the consolidated chronology.
-
-The calendar uses B.A. (Before Aurora's Disappearance) and A.Di. (Anno Discessionis). The year 1 B.A. is followed by 1 A.Di., without a year zero.
+B.A. means Before Aurora's Disappearance; A.Di. means Anno Discessionis. The year 1 B.A. is followed by 1 A.Di., without a year zero.
 
 ## I. The Age of Amalgamation
 
@@ -2036,11 +2030,9 @@ The Thalassian River Concord remains a loose association of independent Matriarc
 
 No single civilisation exercises authority over the known world.
 
-### 1762 A.Di. — The Beginning of the Storyline
+### 1762 A.Di. — The Known World in 1762 A.Di.
 
 Approximately eight thousand seven hundred and sixty years have passed since the Amalgamation.
-
-The known world possesses industrial and military technology broadly comparable to Earth's late 1920s through mid-1930s.
 
 Firearms, artillery, automobiles, railways, aircraft and radio communications coexist with magical engineering, Golems, extraordinary metallurgy and sophisticated biological technologies.
 
@@ -2062,8 +2054,4 @@ The Thalassian River Concord remains decentralised, with individual Matriarchies
 
 The religions of the known world likewise remain diverse. The World Tree, Gorgos, the Paradisian deities, Selemina and the Tidal Pantheon continue to shape their respective societies. The Church of the One-Eyed Serpent, whose deity appeared mysteriously during the long conflicts between the Mesomaic powers and the Sofogos League, maintains a presence among Human communities, including within Algonia.
 
-The world enters the storyline with the legacy of the Amalgamation still visible in its political institutions, cultures, technologies and unresolved historical grievances.
-
-End of the Consolidated Historical Timeline — 1762 A.Di.
-
-This chronology is the authoritative master sequence for the five established civilisations. The dates, wars, foundations, migrations and technological developments listed here form one shared history, with the reconciled master dates taking precedence over conflicting dates in the individual racial histories.
+The legacy of the Amalgamation remains visible in the political institutions, cultures, technologies and unresolved historical grievances of the Known World.

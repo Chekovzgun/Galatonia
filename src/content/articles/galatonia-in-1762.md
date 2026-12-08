@@ -1,10 +1,10 @@
 ---
-title: "Galatonia in 1762 A.Di."
-summary: "The contemporary political, social and technological landscape at the beginning of the storyline."
+title: "The Known World in 1762 A.Di."
+summary: "The political, social and technological landscape of the Known World in 1762 A.Di."
 section: history
 status: placeholder
 infobox:
-  "Reference year": "1762 A.Di."
+  "Year": "1762 A.Di."
   "Historical era": "The Modern Age (1701–1762 A.Di.)"
 related:
   - galatonia
@@ -64,7 +64,7 @@ related:
   - archon-general-headquarters
   - military-technology-and-equipment
 ---
-The year **1762 A.Di.** is the contemporary reference point of the Known World and the commencement of the storyline. Approximately 8,760 years after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.
+In **1762 A.Di.**, approximately 8,760 years after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.
 
 ## Geopolitical landscape
 
@@ -106,11 +106,11 @@ The Daelilai, Lorelei Conclaves, Arkos Empire and League of Principalities no lo
 
 ## International relations
 
-Historical rivalries include the First Loretician–Archon War (1274–1282 A.Di.), Second Loretician–Archon War (1612–1620 A.Di.) and Bushfire War (1471–1476 A.Di.), Algonian ideological opposition to Gnomish civilisation, and maritime and territorial competition involving the Mesomaic Matriarchy. Algonia retains close ties with the Archon Sphere and Dwarves. Misan and the Thalassian Concord have complex overlapping territorial interests. These historical relationships do not establish that any particular war is active in 1762 A.Di.
+Historical rivalries include the First Loretician–Archon War (1274–1282 A.Di.), Second Loretician–Archon War (1612–1620 A.Di.) and Bushfire War (1471–1476 A.Di.), Algonian ideological opposition to Gnomish civilisation, and maritime and territorial competition involving the Mesomaic Matriarchy. Algonia retains close ties with the Archon Sphere and Dwarves. Misan and the Thalassian Concord have complex overlapping territorial interests. The [Mechanised Arms Race](/Galatonia/history/#event-186) of 1721–1740 A.Di. and [intensification of strategic competition](/Galatonia/history/#event-195) in 1756–1761 A.Di. preceded the [Uneasy Peace](/Galatonia/history/#event-199) of 1761 A.Di. Mesomaic maritime policy included the [Doctrine of Established Waters](/Galatonia/history/#event-185) of 1712 A.Di.
 
 ## Technology
 
-The setting combines industrial capabilities broadly comparable to Earth's late 1920s through mid-1930s with magical disciplines. Dwarven-developed trains and automobiles, propeller-driven aircraft, Gnomish levitation, conventional radio, Aux Letter Senders and Aux Computers coexist. [Civilian flight](/Galatonia/articles/powered-aviation/) is expensive and limited in passenger capacity. Incantation, Formulaic Magic, Inked Magic and Faith Magic support varied technologies according to each civilisation's traditions.
+Industrial technology coexists with magical disciplines. Dwarven-developed trains and automobiles, propeller-driven aircraft, Gnomish levitation, conventional radio, Aux Letter Senders and Aux Computers coexist. [Civilian flight](/Galatonia/articles/powered-aviation/) is expensive and limited in passenger capacity. Incantation, Formulaic Magic, Inked Magic and Faith Magic support varied technologies according to each civilisation's traditions.
 
 ## Military development
 
@@ -121,26 +121,3 @@ The Known World is in the Modern Age (1701–1762 A.Di.). Military institutions 
 ## Peoples and society
 
 Elves, Humans, Gnomes, Dwarves and Mermaids comprise the five principal peoples. Political boundaries do not necessarily correspond to racial or ethnocultural boundaries. Lumos, Paradisians and Sofogos are Human ethnocultural identities, not sovereign states. Elves include century-lived Elves and High Elves; Mermaids include Oceanic and River populations.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 567 A.Di. | [The Foundation of the Loretician Empire](/Galatonia/history/#event-092) |
-| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
-| 761 A.Di. | [The Foundation of the Misan Republic](/Galatonia/history/#event-107) |
-| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
-| 1274–1282 A.Di. | [The First Loretician–Archon War](/Galatonia/history/#event-140) |
-| 1471 A.Di. | [The Outbreak of the Bushfire War](/Galatonia/history/#event-151) |
-| 1476 A.Di. | [The Conclusion of the Bushfire War](/Galatonia/history/#event-154) |
-| 1612 A.Di. | [The Second Loretician–Archon War](/Galatonia/history/#event-167) |
-| 1620 A.Di. | [The Armistice](/Galatonia/history/#event-174) |
-| 1712 A.Di. | [The Mesomaic Doctrine of Established Waters](/Galatonia/history/#event-185) |
-| 1721–1740 A.Di. | [The Mechanised Arms Race](/Galatonia/history/#event-186) |
-| 1756–1761 A.Di. | [The Intensification of Strategic Competition](/Galatonia/history/#event-195) |
-| 1761 A.Di. | [The Uneasy Peace](/Galatonia/history/#event-199) |
-| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
-
-## References and editorial scope
-
-Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Galatonia remains the encyclopaedia title, not an established in-world name. Unspecified details remain unresolved.

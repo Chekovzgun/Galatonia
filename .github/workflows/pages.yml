@@ -11,9 +11,12 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Keep the browser QA runner compatible with the pinned Playwright release.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
@@ -22,6 +25,43 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: npm run test:site
+      - run: node scripts/check-baseline.mjs
+      - name: Install browser QA dependency
+        run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/check-search-browser.mjs
+      - name: Preserve desktop QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: desktop-qa-${{ github.run_id }}
+          path: qa-desktop/
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Preserve mobile QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mobile-qa-${{ github.run_id }}
+          path: qa-mobile/
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Preserve reading-mode QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reading-qa-${{ github.run_id }}
+          path: qa-reading/
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Preserve final regression evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-regression-${{ github.run_id }}
+          path: qa-final/
+          if-no-files-found: ignore
+          retention-days: 14
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:

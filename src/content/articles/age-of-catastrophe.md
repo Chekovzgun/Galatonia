@@ -43,7 +43,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The **Age of Catastrophe (650–1 B.A.)** was the epoch in which mysterious Demons ravaged the Known World. Aurora, an Elven hero, rallied previously divided peoples into an alliance that drove them away.
+The **Age of Catastrophe (650–1 B.A.)** was the epoch in which mysterious Demons ravaged the Known World. [Aurora](/Galatonia/articles/aurora/), an Elven hero, rallied previously divided peoples into an alliance that drove them away.
 
 ## The alliance
 
@@ -53,15 +53,15 @@ Dwarves joined after recognising the threat to the wider community and the pligh
 
 ## The Wall
 
-The Great Wall was constructed between 25 and 5 B.A. Dwarven metallurgists, Gnomish engineers, Elven magical specialists and Human engineers contributed to its completion. Dwarves also created the first weapon stockpile. Cooperation between Gnomish and Lumos engineers was sometimes strained.
+[The Great Wall](/Galatonia/articles/the-wall/) was constructed between 25 and 5 B.A. Dwarven metallurgists, Gnomish engineers, Elven magical specialists and Human engineers contributed to its completion. Dwarves also created the first weapon stockpile. Cooperation between Gnomish and Lumos engineers was sometimes strained.
 
 ## Victory and settlement
 
-The alliance drove away the Demons. Unprecedented peace accords followed. Humans sought greater autonomy but were sidelined by Elven racial politics and Gnomish interests in retaining their workforce. Dwarves advocated Human self-determination but lacked familiarity with surface political culture. The Great Peace of 1 B.A. formally recognised the Thalassian River Concord, with its Confluence Assembly serving as a forum for negotiation among autonomous Matriarchies.
+The alliance drove away the Demons. Unprecedented peace accords followed. Humans sought greater autonomy but were sidelined by Elven racial politics and Gnomish interests in retaining their workforce. Dwarves advocated Human self-determination but lacked familiarity with surface political culture. The Great Peace of 1 B.A. formally recognised the [Thalassian River Concord](/Galatonia/articles/thalassian-concord/), with its Confluence Assembly serving as a forum for negotiation among autonomous Matriarchies.
 
 Aurora's subsequent disappearance marked the beginning of recorded history.
 
-## Canonical chronology
+## Chronology
 
 | Date | Event |
 | --- | --- |
@@ -81,8 +81,4 @@ Aurora's subsequent disappearance marked the beginning of recorded history.
 | 2 B.A. | [The Defeat of the Demonic Threat](/Galatonia/history/#event-060) |
 | 1 B.A. | [The Great Peace](/Galatonia/history/#event-061) |
 
-The beginning of the Age of Catastrophe is recorded at the close of the preceding source era. The 14 entries assigned to Era V are retained in their original era, and the Great Peace closes the era in 1 B.A. Aurora's disappearance opens the Age of Restoration in 1 A.Di.
-
-## References and editorial scope
-
-Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.
+The Great Peace closes the Age of Catastrophe in 1 B.A. Aurora's disappearance opens the Age of Restoration in 1 A.Di.

@@ -2,10 +2,11 @@
 import timeline from '../data/timeline.json';
 import { validateCanonicalTimeline, groupCanonicalEvents, annotateCanonicalEvent } from '../lib/chronology.mjs';
 import { articlePath } from '../lib/navigation.mjs';
+import { presentHistoricalEvent } from '../lib/history-presentation.mjs';
 
 validateCanonicalTimeline(timeline);
 const eras = groupCanonicalEvents(timeline).map(era => ({
-  ...era, events: era.events.map(annotateCanonicalEvent),
+  ...era, events: era.events.map(event => presentHistoricalEvent(annotateCanonicalEvent(event))),
 }));
 const events = eras.flatMap(era => era.events);
 const filters = [
@@ -16,9 +17,9 @@ const filters = [
 const count = events.length;
 ---
 <section id="timeline">
-  <h2>Definitive historical timeline</h2>
-  <p class="muted">{count} canonical records · {eras.length} historical eras · c. 7000 B.A.–1762 A.Di.</p>
-  <p>B.A. means Before Aurora's Disappearance; A.Di. means Anno Discessionis. There is no year zero. Historical periods retain their original ranges and era assignments, including overlaps.</p>
+  <h2>Historical timeline</h2>
+  <p class="muted">{count} historical records · {eras.length} historical eras · c. 7000 B.A.–1762 A.Di.</p>
+  <p>B.A. means Before Aurora's Disappearance; A.Di. means Anno Discessionis. There is no year zero. Historical eras and periods may overlap.</p>
   <div data-timeline>
     <div class="timeline-filters panel" hidden>
       <div class="filters">
@@ -47,7 +48,7 @@ const count = events.length;
           <select name="kind"><option value="">All</option><option value="year">Single year</option><option value="range">Multi-year period</option><option value="before">Before the Amalgamation</option></select>
         </label>
         <label>View
-          <select name="view"><option value="era">Grouped by source era</option><option value="chronological">Continuous chronology</option></select>
+          <select name="view"><option value="era">Grouped by era</option><option value="chronological">Continuous chronology</option></select>
         </label>
       </div>
       <div class="timeline-actions">
@@ -55,7 +56,7 @@ const count = events.length;
         <button type="button" data-expand>Expand visible records</button>
         <button type="button" data-collapse>Collapse records</button>
       </div>
-      <p class="muted timeline-filter-note">People, civilisation and topic filters match words in the source text. They are editorial search aids, not exhaustive classifications of participants.</p>
+      <p class="muted timeline-filter-note">People, civilisation and topic filters match words in event descriptions rather than listing every participant.</p>
     </div>
     <p role="status" hidden data-results></p>
     <nav class="timeline-era-nav" aria-label="Jump to historical era">
@@ -71,7 +72,7 @@ const count = events.length;
             <summary><span class="event-date">{event.date.label}</span><span>{event.title}</span></summary>
             <div class="event-description">
               {event.description.split(/\n\n+/).map(paragraph => <p>{paragraph}</p>)}
-              <p class="muted event-era-label">Source era: {era.number}. {era.title}</p>
+              <p class="muted event-era-label">Historical era: {era.number}. {era.title}</p>
               {event.article && <p><a href={articlePath(event.article)}>Related encyclopaedia article</a></p>}
               <p><a class="event-permalink" href={'#' + event.id}>Link to this event</a></p>
             </div>

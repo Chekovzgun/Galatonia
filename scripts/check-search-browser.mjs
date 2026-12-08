@@ -1,0 +1,82 @@
+// R09: exercise the actual generated Pagefind index and UI in Chromium.
+import assert from 'node:assert/strict';
+import { createServer } from 'node:http';
+import { readFile, readdir, stat } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { resolve, extname, sep } from 'node:path';
+import { chromium } from 'playwright';
+import { checkReferenceTools } from './check-reference-browser.mjs';
+import { checkDesktopLayout } from './check-desktop-browser.mjs';
+import { checkMobileLayout } from './check-mobile-browser.mjs';
+import { checkReadingModes } from './check-reading-browser.mjs';
+import { checkWholeSite } from './check-whole-site-browser.mjs';
+const root = fileURLToPath(new URL('../dist/', import.meta.url));
+const base = '/Galatonia/';
+const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.json':'application/json','.wasm':'application/wasm','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg'};
+const server = createServer(async (req,res) => {
+  try {
+    const url = new URL(req.url,'http://localhost');
+    if (!url.pathname.startsWith(base)) {res.writeHead(404).end(); return;}
+    let path = resolve(root,decodeURIComponent(url.pathname.slice(base.length)));
+    if (path !== resolve(root) && !path.startsWith(resolve(root)+sep)) {res.writeHead(403).end(); return;}
+    if ((await stat(path)).isDirectory()) path = resolve(path,'index.html');
+    const bytes = await readFile(path);
+    res.writeHead(200,{'Content-Type':mime[extname(path)] || 'application/octet-stream'}).end(bytes);
+  } catch {res.writeHead(404).end();}
+});
+await new Promise(resolve => server.listen(0,'127.0.0.1',resolve));
+let browser;
+try {
+  const origin = 'http://127.0.0.1:' + server.address().port;
+  browser = await chromium.launch({headless:true});
+  const page = await browser.newPage();
+  await page.goto(origin+base+'search/');
+  await page.locator('.pagefind-ui__search-input').waitFor({timeout:20000});
+  const result = await page.evaluate(async () => {
+    const pf = await import('/Galatonia/pagefind/pagefind.js');
+    await pf.options({baseUrl:'/Galatonia/',bundlePath:'/Galatonia/pagefind/'});
+    const catalogue = await pf.search(null,{filters:{Type:'Article'}});
+    const docs = await Promise.all(catalogue.results.map(x=>x.data()));
+    const queries = ['Aux Letter Sender','Concordant Calendar','Algion','Ka12 RICA','Thalassian Concord','World Tree'];
+    const hits = {};
+    for (const q of queries) {
+      const s = await pf.search(q);
+      hits[q] = (await Promise.all(s.results.slice(0,10).map(x=>x.data()))).map(d=>({url:d.url,title:d.meta?.title}));
+    }
+    // Pagefind falls back to word prefixes for ordinary searches. Use exact
+    // phrase matching to test a genuinely absent phrase, independently of that feature.
+    const absent = await pf.search('"galatoniazznonexistentquery"');
+    return {docs:docs.map(d=>({url:d.url,title:d.meta?.title,content:d.content})),hits,absent:absent.results.length};
+  });
+  const expected = (await readdir(new URL('../src/content/articles/',import.meta.url))).filter(n=>n.endsWith('.md')).map(n=>base+'articles/'+n.slice(0,-3)+'/').sort();
+  const normalize = url => new URL(url,origin).pathname.replace(/index\.html$/,'').replace(/\/?$/,'/');
+  assert.equal(expected.length,145);
+  assert.deepEqual(result.docs.map(d=>normalize(d.url)).sort(),expected,'exact indexed article roster');
+  for(const doc of result.docs) {
+    assert.ok(doc.title?.trim(),'missing result title: '+doc.url);
+    assert.doesNotMatch(doc.content || '',/More related articles|Skip to content|Browse encyclopaedia/i,doc.url+': index contamination');
+  }
+  const targets = {'Aux Letter Sender':'aux-letter-sender','Concordant Calendar':'concordant-calendar','Algion':'algion','Ka12 RICA':'ka12-rica','Thalassian Concord':'thalassian-concord','World Tree':'world-tree'};
+  for (const [query,id] of Object.entries(targets)) {
+    const target = base+'articles/'+id+'/';
+    assert.ok(result.hits[query].some(d=>normalize(d.url)===target),query+': article absent from first ten results: '+JSON.stringify(result.hits[query]));
+    console.log(query+': result position '+(1+result.hits[query].findIndex(d=>normalize(d.url)===target)));
+  }
+  assert.equal(result.absent,0,'absent exact query should yield no results');
+  console.log('Verified zero results for an absent exact query.');
+  await page.locator('.pagefind-ui__search-input').fill('Aux Letter Sender');
+  const link = page.locator('#search a[href*="/articles/aux-letter-sender/"]').first();
+  await link.waitFor({timeout:20000});
+  await link.click();
+  await page.waitForURL(url=>normalize(url.href)===base+'articles/aux-letter-sender/');
+  assert.match(await page.locator('h1').textContent(),/Aux Letter Sender/);
+  console.log('Verified 145 indexed article pages, six representative search queries, no-result behaviour, and actual UI navigation at the project base URL.');
+  await checkReferenceTools(browser, origin, base);
+  await checkDesktopLayout(browser, origin, base);
+  await checkMobileLayout(browser, origin, base);
+  await checkReadingModes(browser, origin, base);
+  await checkWholeSite(browser, origin, base);
+} finally {
+  await browser?.close();
+  await new Promise(resolve => server.close(resolve));
+}

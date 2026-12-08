@@ -1,14 +1,13 @@
 ---
 title: "Historical Eras"
-summary: "The fifteen canonical historical eras established by the definitive master chronology."
+summary: "The fifteen historical eras of the Known World and their principal developments."
 section: history
 status: canon
 infobox:
-  "Canonical eras": "15"
+  "Historical eras": "15"
   "B.A. eras": "I–V"
   "A.Di. eras": "VI–XV"
   "Current era": "The Modern Age"
-  "Storyline reference year": "1762 A.Di."
 related:
   - the-amalgamation
   - book-of-all-things
@@ -37,7 +36,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The **Historical Eras** are the fifteen periods established by the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). They supersede the earlier three-category timeline and any conflicting periodisation in older racial histories.
+The **Historical Eras** divide the history of the Known World into fifteen periods, spanning the Amalgamation and the rise of modern industrial societies.
 
 ## Overview of historical periodisation
 
@@ -176,14 +175,10 @@ Former belligerents reconstruct their industries. Civilian mechanisation, aviati
 
 **1701–1762 A.Di.**
 
-Modern industry and mechanised military competition intensify. The major powers preserve their distinct political institutions amid strategic rivalry. The storyline begins in 1762 A.Di., with technology broadly comparable to Earth's late 1920s through mid-1930s.
+Modern industry and mechanised military competition intensify. The major powers preserve their distinct political institutions amid strategic rivalry. The historical period extends to 1762 A.Di.
 
 [View this era in the interactive timeline](/Galatonia/history/#era-15).
 
 ## Chronological conventions
 
-B.A. means Before Aurora's Disappearance; A.Di. means Anno Discessionis. The transition is directly from 1 B.A. to 1 A.Di. The five B.A. eras and ten A.Di. eras are distinct canonical periods, not merely display categories. Some source events begin outside or span the boundaries of their assigned era; their original assignments and date ranges remain unchanged. The Age of Gunpowder is specifically 1127–1282 A.Di., not the entire later technological history. The contemporary era is the Modern Age.
-
-## Source
-
-The dates and era names above are taken from the [Definitive Historical Timeline of the Amalgamated World](/Galatonia/articles/master-historical-chronology/). The explanatory paragraphs are editorial summaries of the events in each era; the complete descriptions appear in the master chronology and [interactive timeline](/Galatonia/history/#timeline).
+B.A. means Before Aurora's Disappearance; A.Di. means Anno Discessionis. The transition is directly from 1 B.A. to 1 A.Di. The five B.A. eras and ten A.Di. eras encompass overlapping historical developments; individual events may extend beyond the boundaries of an era. The Age of Gunpowder spans 1127–1282 A.Di. The contemporary era is the Modern Age.

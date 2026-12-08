@@ -1,21 +1,79 @@
 {
-  "configured": false,
+  "configured": true,
   "months": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    {
+      "name": "Aurelis",
+      "days": 31
+    },
+    {
+      "name": "Vaelis",
+      "days": 28
+    },
+    {
+      "name": "Thalen",
+      "days": 31
+    },
+    {
+      "name": "Elaris",
+      "days": 30
+    },
+    {
+      "name": "Sylven",
+      "days": 31
+    },
+    {
+      "name": "Lumeris",
+      "days": 30
+    },
+    {
+      "name": "Solanis",
+      "days": 31
+    },
+    {
+      "name": "Avaris",
+      "days": 31
+    },
+    {
+      "name": "Serath",
+      "days": 30
+    },
+    {
+      "name": "Velaris",
+      "days": 31
+    },
+    {
+      "name": "Morven",
+      "days": 30
+    },
+    {
+      "name": "Nivaris",
+      "days": 31
+    }
   ],
-  "weekdays": [],
-  "epoch": null,
-  "leapRule": null,
-  "yearZero": false
+  "weekdays": [
+    "Dawneday",
+    "Earthday",
+    "Forgeday",
+    "Tideday",
+    "Starday",
+    "Hearthday",
+    "Restday"
+  ],
+  "epoch": {
+    "year": 1,
+    "month": 1,
+    "day": 1,
+    "weekday": null
+  },
+  "leapRule": {
+    "every": 4,
+    "offset": 0,
+    "month": 2,
+    "extraDays": 1,
+    "exceptEvery": 100,
+    "includeEvery": 400,
+    "basis": "adi"
+  },
+  "yearZero": false,
+  "hoursPerDay": 24
 }

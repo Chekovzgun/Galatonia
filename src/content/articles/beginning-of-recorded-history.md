@@ -33,11 +33,11 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history of the Known World. Her disappearance established the chronological reference for the new era, beginning in 1 A.Di. The precise month and day are not specified in the definitive chronology.
+The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history of the Known World. Her disappearance established the chronological reference for the new era, beginning in 1 A.Di. The date of her disappearance is 1 Aurelis, 1 A.Di.
 
 ## Historical background
 
-During the Age of Catastrophe, Aurora rallied divided peoples against the Demons. The coalition drove away the Demons, and inter-civilisational peace agreements followed. Aurora's disappearance in 1 A.Di. opened the Age of Restoration (1–310 A.Di.), but did not resolve the underlying divisions between peoples.
+During the [Age of Catastrophe](/Galatonia/articles/age-of-catastrophe/), Aurora rallied divided peoples against the Demons. The coalition drove away the Demons, and inter-civilisational peace agreements followed. Aurora's disappearance in 1 A.Di. opened the Age of Restoration (1–310 A.Di.), but did not resolve the underlying divisions between peoples.
 
 ## Historical dating
 
@@ -51,7 +51,7 @@ A.Di. means Anno Discessionis; B.A. means Before Aurora's Disappearance. There i
 | 676 A.Di. | War of the Seas; defeat of the League of Principalities |
 | 761 A.Di. | Foundation of the Misan Republic following the Second Demonic Incursion (751–760 A.Di.) |
 | 1127 A.Di. | Beginning of the Age of Gunpowder |
-| 1762 A.Di. | Storyline reference year |
+| 1762 A.Di. | The Modern Age |
 
 ## Meaning of recorded history
 
@@ -61,10 +61,4 @@ Individual peoples retained historical traditions before this chronological epoc
 
 Elven societies retained their existing rivalries and institutions. Many Human communities were forced back into earlier political arrangements after Aurora's disappearance; the subsequent history of racial inequality and resistance included the formation of Arkos in 311–375 A.Di. Gnomish wartime professional unions provided a precedent for institutional development, while postwar negotiations exposed disagreements among Gnomes. Dwarves retained independent city-states and developed relationships with surface peoples. River Mermaid participation contributed to the development of the Thalassian Concord's collective diplomatic identity.
 
-## Canonical chronology
-
-The Great Peace occurred in 1 B.A. Aurora's disappearance followed in 1 A.Di. The chronology uses these dates and the canonical expansions of both abbreviations without establishing a specific epoch day. The proposed 1 Aurelis date and detailed month and weekday mechanics remain separate proposals.
-
-## References and editorial scope
-
-Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.
+The [Great Peace](/Galatonia/history/#event-061) occurred in 1 B.A., followed by [Aurora's disappearance](/Galatonia/history/#event-062) in 1 A.Di. See [B.A. and A.Di. Dating Conventions](/Galatonia/articles/dating-conventions/) for the historical dating system.

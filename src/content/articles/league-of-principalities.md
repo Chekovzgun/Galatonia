@@ -53,7 +53,7 @@ These conflicts contributed to the development of fortified settlements and incr
 
 ### Formation of the League
 
-Independent Human principalities eventually established a confederation known as the League of Principalities.
+Independent Human principalities [formed the League of Principalities](/Galatonia/history/#event-024) in 2900–2500 B.A.
 
 Its formation was motivated primarily by the necessity of coordinating resistance against Mermaid aggression.
 
@@ -73,8 +73,6 @@ The princes frequently competed against one another for leadership of the confed
 
 Although this arrangement preserved the independence of individual principalities, it also contributed to persistent political rivalry and difficulties in coordinating collective action.
 
-The precise procedures governing the selection of the League's leadership remain unestablished.
-
 ### Political instability
 
 The interests of individual principalities did not always correspond with those of the wider League.
@@ -91,7 +89,7 @@ The League was principally associated with the Sofogos ethnocultural community.
 
 Its inhabitants inherited traditions emphasising technological development, faith and the defence of independent Human settlements.
 
-Nevertheless, Sofogos identity should not be treated as synonymous with citizenship of the League.
+Sofogos identity extended beyond citizenship of the League.
 
 ### Selemina
 
@@ -153,7 +151,7 @@ The League therefore faced territorial pressures from both maritime and inland a
 
 In 676 A.Di., the League of Principalities formally entered into war with the Mesomaic Matriarchy.
 
-The conflict became known as the **War of the Seas**.
+The conflict became known as the [**War of the Seas**](/Galatonia/history/#event-097).
 
 ### Defeat of the League
 
@@ -190,9 +188,7 @@ These circumstances contributed to the progressive deterioration of the League a
 
 ## Hero Algion
 
-See [Algion](/Galatonia/articles/algion/) for the dedicated historical biography.
-
-During the final period of the League's existence, the Human hero Algion emerged as a significant military and political figure.
+During the final period of the League's existence, the Human hero [Algion](/Galatonia/articles/algion/) emerged as a significant military and political figure.
 
 Algion achieved decisive victories against Gnomish Golem Formations and Elven warriors.
 
@@ -202,19 +198,17 @@ Under Algion, the League was eventually dissolved.
 
 ## Establishment of the Algonian Tri-City Kingdom
 
-The League dissolved in 715–719 A.Di. Algion established the Algonian Tri-City Kingdom in 719 A.Di., centred upon three fortified hilltop cities:
+The League [dissolved in 715–719 A.Di.](/Galatonia/history/#event-104). Algion established the [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) in 719 A.Di., centred upon three fortified hilltop cities:
 
 | City | Significance |
 | --- | --- |
-| [Rukia](/Galatonia/articles/rukia/) | Middle hill (working geography); holy city of Selemina |
+| [Rukia](/Galatonia/articles/rukia/) | Capital of Algonia; holy city of Selemina |
 | [Sodono](/Galatonia/articles/sodono/) | Constituent city |
 | [Revitide](/Galatonia/articles/revitide/) | Constituent city |
 
 The Kingdom represented the remaining sovereign political expression of the Sofogos following the collapse of the League.
 
 Unlike its predecessor, Algonia constituted a kingdom rather than a confederation of competing principalities.
-
-Its subsequent political and military development is addressed in the dedicated article on the Algonian Tri-City Kingdom.
 
 ## Historical legacy
 
@@ -225,25 +219,3 @@ Its establishment demonstrated the ability of independent Human communities to o
 Its eventual collapse demonstrated the difficulties of maintaining a confederation whose constituent leaders remained divided by competing political interests.
 
 Although the League ceased to exist, its cultural and political legacy survived through the Algonian Tri-City Kingdom, the Sofogos ethnocultural community and Human populations inhabiting former League territories.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 3600–2900 B.A. | [The Development of the Sofogos Principalities](/Galatonia/history/#event-019) |
-| 2900–2500 B.A. | [The Formation of the Sofogos League](/Galatonia/history/#event-024) |
-| 2450 B.A. | [The Beginning of Organised League–Mermaid Warfare](/Galatonia/history/#event-027) |
-| 2300 B.A. | [The Agreements of the Outer Shoals](/Galatonia/history/#event-030) |
-| 1350–1150 B.A. | [The Era of Maritime Accommodation](/Galatonia/history/#event-040) |
-| 18 A.Di. | [The First Oceanic Coastal Occupations](/Galatonia/history/#event-063) |
-| 37–62 A.Di. | [The First Coastal Wars](/Galatonia/history/#event-064) |
-| 603–669 A.Di. | [The Escalation of Maritime Restrictions](/Galatonia/history/#event-095) |
-| 676 A.Di. | [The War of the Seas](/Galatonia/history/#event-097) |
-| 677–690 A.Di. | [The Great Coastal Displacement](/Galatonia/history/#event-098) |
-| 691–705 A.Di. | [The Inland Encroachment Wars](/Galatonia/history/#event-101) |
-| 706–714 A.Di. | [The Campaigns of Algion](/Galatonia/history/#event-103) |
-| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.

@@ -6,19 +6,25 @@ import { articlePath, sections, sitePath } from '../../lib/navigation.mjs';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles');
-  const titles = Object.fromEntries(articles.map(entry => [entry.id, entry.data.title]));
+  const titles = Object.fromEntries(articles.map(entry => [entry.id, { title: entry.data.title, section: entry.data.section }]));
   return articles.map(entry => ({
     params: { id: entry.id },
     props: { entry, related: entry.data.related.map(id => {
-      const title = titles[id];
-      if (!title) throw new Error('Unknown related article "' + id + '" in ' + entry.id);
-      return { id, title };
+      const target = titles[id];
+      if (!target) throw new Error('Unknown related article "' + id + '" in ' + entry.id);
+      return { id, ...target };
     }) },
   }));
 }
 
 const { entry, related } = Astro.props;
 const { data } = entry;
+// Prioritise direct contextual references and same-section articles, preserving all metadata links.
+const linkedIds = new Set([...((entry.body ?? '').matchAll(/\/Galatonia\/articles\/([^/]+)\//g))].map(match => match[1]));
+const relevance = article => Number(linkedIds.has(article.id)) * 2 + Number(article.section === data.section);
+const orderedRelated = [...related].sort((a, b) => relevance(b) - relevance(a));
+const primaryRelated = orderedRelated.slice(0, 8);
+const moreRelated = orderedRelated.slice(8);
 const visualReferences = visualCollections.filter(collection => collection.articles.includes(entry.id));
 const { Content, headings } = await render(entry);
 const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3);
@@ -27,13 +33,18 @@ const facts = Object.entries(data.infobox ?? {});
 const hasSide = Boolean(data.figure || facts.length);
 ---
 <Site title={data.title} description={data.summary} active={section.slug}>
-  <div class="breadcrumb"><a href={sitePath()}>Main Page</a> / <a href={sitePath(section.slug + '/')}>{section.title}</a></div>
+  <div class="breadcrumb" data-pagefind-ignore="all"><a href={sitePath()}>Main Page</a> / <a href={sitePath(section.slug + '/')}>{section.title}</a></div>
   <header class="article-top">
-    <h1 data-pagefind-meta="title">{data.title}</h1>
-    <p>{data.summary}</p>
+    <h1 data-pagefind-meta="title" data-pagefind-filter="Type:Article" data-pagefind-weight="10">{data.title}</h1>
   </header>
-  {data.status === 'placeholder' && <p class="notice">Editorial placeholder. Canonical details are pending.</p>}
   <article class:list={['article-layout', { 'with-side': hasSide }]}>
+    <p class="article-lead" data-pagefind-weight="2">{data.summary}</p>
+    {contents.length > 0 && <nav class="toc article-contents" aria-labelledby="contents-heading" data-pagefind-ignore>
+      <details open={contents.length <= 12}>
+        <summary id="contents-heading">Contents ({contents.length})</summary>
+        <ul>{contents.map(heading => <li class:list={[{ nested: heading.depth === 3 }]}><a href={'#' + heading.slug}>{heading.text}</a></li>)}</ul>
+      </details>
+    </nav>}
     {hasSide && <aside class="infobox article-side" aria-labelledby="article-facts">
       <h2 id="article-facts">{data.title}</h2>
       {data.figure && <figure>
@@ -45,20 +56,57 @@ const hasSide = Boolean(data.figure || facts.length);
       </dl>}
     </aside>}
     <div class="article-body">
-      {contents.length > 0 && <nav class="toc" aria-labelledby="contents-heading" data-pagefind-ignore>
-        <h2 id="contents-heading">Contents</h2>
-        <ul>{contents.map(heading => <li class:list={[{ nested: heading.depth === 3 }]}><a href={'#' + heading.slug}>{heading.text}</a></li>)}</ul>
-      </nav>}
       <div class="prose"><Content /></div>
-      {visualReferences.length > 0 && <section aria-labelledby="visual-references-heading">
+      {visualReferences.length > 0 && <section class="article-reference-section" aria-labelledby="visual-references-heading" data-pagefind-ignore="all">
         <h2 id="visual-references-heading">Visual archives</h2>
-        <p>Associated visual collections. Original illustrations may be awaiting recovery and verification.</p>
+        <p>Related collections in the visual archives.</p>
         <ul>{visualReferences.map(collection => <li><a href={sitePath('archives/#collection-' + collection.id)}>{collection.title}</a></li>)}</ul>
       </section>}
-      {related.length > 0 && <section>
-        <h2>See also</h2>
-        <ul>{related.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul>
+      {related.length > 0 && <section class="article-reference-section" aria-labelledby="related-heading" data-pagefind-ignore="all">
+        <h2 id="related-heading">See also</h2>
+        <ul class="related-links" data-related-primary>{primaryRelated.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul>
+        {moreRelated.length > 0 && <details class="related-more">
+          <summary>More related articles ({moreRelated.length})</summary>
+          <ul class="related-links" data-related-more>{moreRelated.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul>
+        </details>}
       </section>}
     </div>
   </article>
 </Site>
+<script>
+  // Keep semantic tables intact and allow wide tables to scroll independently.
+  for (const table of document.querySelectorAll<HTMLTableElement>('.prose table')) {
+    const wrapper = document.createElement('div');
+    wrapper.className = 'article-table-scroll';
+    table.before(wrapper);
+    wrapper.append(table);
+    const hint = document.createElement('p');
+    hint.className = 'article-table-hint';
+    hint.textContent = 'Scroll horizontally to read all columns.';
+    hint.hidden = true;
+    hint.setAttribute('data-pagefind-ignore', 'all');
+    wrapper.before(hint);
+    const label = table.caption?.textContent?.trim() || 'Article table';
+    function syncTableScroll() {
+      const scrollable = wrapper.scrollWidth > wrapper.clientWidth + 1;
+      hint.hidden = !scrollable;
+      if (scrollable) {
+        wrapper.tabIndex = 0;
+        wrapper.setAttribute('role', 'region');
+        wrapper.setAttribute('aria-label', label);
+      } else {
+        wrapper.removeAttribute('tabindex');
+        wrapper.removeAttribute('role');
+        wrapper.removeAttribute('aria-label');
+      }
+    }
+    syncTableScroll();
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(syncTableScroll);
+      observer.observe(wrapper);
+      observer.observe(table);
+    } else {
+      window.addEventListener('resize', syncTableScroll);
+    }
+  }
+</script>

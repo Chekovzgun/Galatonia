@@ -21,7 +21,7 @@ related:
   - dwarven-manufacturing-and-metallurgy
   - dwarven-railways
 ---
-The **Ozimanthus** are one of the three ancestral Dwarven peoples. Their principal manufacturing tradition, Runic Smithing, involves inscribing runes upon objects to impart additional attributes. Alongside Forusin Mana Imbuement and Lekoa Composite Smithing, it constitutes a foundation of Dwarven manufacturing.
+The **Ozimanthus** are one of the three ancestral Dwarven peoples. Their principal manufacturing tradition, Runic Smithing, involves inscribing runes upon objects to impart additional attributes. Alongside [Forusin Mana Imbuement](/Galatonia/articles/forusins/) and [Lekoa Composite Smithing](/Galatonia/articles/lekoa/), it constitutes a foundation of Dwarven manufacturing.
 
 ## Origins
 
@@ -41,7 +41,7 @@ Material variation affects the safety and effectiveness of runic inscriptions. A
 
 ## Industrial application
 
-Machinery can assist with particular stages of manufacturing but cannot replace the smith. Automated inscription is unsafe when material characteristics vary. Functional runic inscriptions require direct qualified Dwarven involvement and judgement.
+Dwarven industry established its first [mechanised production complexes](/Galatonia/history/#event-102) in 704 A.Di. Machinery can assist with particular stages of manufacturing but cannot replace the smith. Automated inscription is unsafe when material characteristics vary. Functional runic inscriptions require direct qualified Dwarven involvement and judgement.
 
 ## Transmission of knowledge
 
@@ -58,16 +58,3 @@ Although the Ozimanthus possess an ancestral affinity for their discipline, othe
 ## Contemporary significance
 
 Runic Smithing remains a foundation of Dwarven industry in 1762 A.Di. Its dependence on precision, material knowledge and skilled judgement illustrates why industrial machinery assists rather than replaces Dwarven smiths.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| Before 7000 B.A. | [The Age of Separate Worlds](/Galatonia/history/#event-001) |
-| 6500–6000 B.A. | [The Reconstruction of Civilisation](/Galatonia/history/#event-005) |
-| 592–648 A.Di. | [The Standardisation of Dwarven Engineering](/Galatonia/history/#event-094) |
-| 704 A.Di. | [The First Dwarven Mechanised Production Complexes](/Galatonia/history/#event-102) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural, biological, religious and technical details remain as documented in the previous article version; the supplied chronology does not independently authenticate every such detail. Original provenance remains in repository history. No additional dates or doctrines are assigned.

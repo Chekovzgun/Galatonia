@@ -53,7 +53,7 @@ related:
 
 ## Historical dating
 
-Events before Aurora's disappearance are retrospectively dated using B.A. notation. The Amalgamation is explicitly approximate; specified years and ranges in the definitive chronology are canonical. There is no intervening year zero between 1 B.A. and 1 A.Di. Individual peoples retained histories before the establishment of this common chronological reference.
+Events before Aurora's disappearance are retrospectively dated using B.A. notation. The date of the Amalgamation is approximate. There is no intervening year zero between 1 B.A. and 1 A.Di. Individual peoples retained histories before the establishment of this common chronological reference.
 
 ## Aftermath of the Amalgamation
 
@@ -63,7 +63,7 @@ Around 7000 B.A., the convergence of formerly independent realities devastated e
 
 ### Elves
 
-Two Elven populations developed alongside one another without initially understanding their separate origins. The weakened World Tree survived, and cultivated branches sustained the longevity of the Long-Lived Elves. The Age of Clans describes early Elven clan-based development; the definitive world chronology divides pre-recorded history into five canonical eras. Distinct societies and institutions eventually emerged, including the Daelilai, Lorelei Conclaves and Misan river settlements.
+Two Elven populations developed alongside one another without initially understanding their separate origins. The weakened World Tree survived, and cultivated branches sustained the longevity of the Long-Lived Elves. The Age of Clans describes early Elven clan-based development. Distinct societies and institutions eventually emerged, including the Daelilai, Lorelei Conclaves and Misan river settlements.
 
 ### Humans
 
@@ -89,7 +89,7 @@ From 650 B.A., Demons devastated the Known World. The Elven hero Aurora eventual
 
 Peace treaties followed the defeat of the Demons. Aurora's subsequent disappearance marks 1 A.Di., the beginning of recorded history.
 
-## Canonical eras
+## Historical eras
 
 - **I. The Age of Amalgamation:** Before 7000–5000 B.A.
 - **II. The Age of Emerging Civilisations:** 4999–3000 B.A.
@@ -97,7 +97,7 @@ Peace treaties followed the defeat of the Demons. Aurora's subsequent disappeara
 - **IV. The Age of Fragmentation:** 1499–651 B.A.
 - **V. The Age of Catastrophe:** 650 B.A.–1 B.A.
 
-## Selected chronological reference
+## Selected chronology
 
 | Date | Event |
 | --- | --- |
@@ -120,8 +120,4 @@ Peace treaties followed the defeat of the Demons. Aurora's subsequent disappeara
 | 1 B.A. | [The Great Peace](/Galatonia/history/#event-061) |
 | 1 A.Di. | [Aurora's Disappearance](/Galatonia/history/#event-062) |
 
-The full 61 entries of the pre-recorded source eras, including the open-ended ancestral period, appear in the [definitive master chronology](/Galatonia/articles/master-historical-chronology/).
-
-## References and editorial scope
-
-Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.
+For a fuller chronology, see the [historical timeline](/Galatonia/history/#timeline).

@@ -37,13 +37,11 @@ Paradisian populations developed around Elven clans in territories later associa
 
 ## Physical conditioning and magical traditions
 
-Paradisian culture emphasises physical fitness and adaptability. Their versatile magical traditions encompass enhancement and enchanting. Examples of possible capabilities associated with their conditioning and magical practices include acute hearing, night vision and exceptional physical conditioning. These are not universal racial abilities, and their precise biological or magical mechanisms are not established here.
+Paradisian culture emphasises physical fitness and adaptability. Their versatile magical traditions encompass enhancement and enchanting. Examples of possible capabilities associated with their conditioning and magical practices include acute hearing, night vision and exceptional physical conditioning. These are not universal racial abilities, and their precise biological or magical mechanisms are uncertain.
 
 ## Religion
 
-See [Paradisian Pantheon](/Galatonia/articles/paradisian-pantheon/) for the dedicated religious reference.
-
-Paradisian religious traditions include an animal pantheon with three established deities:
+Paradisian religious traditions include an [animal pantheon](/Galatonia/articles/paradisian-pantheon/) with three established deities:
 
 | Deity | Animal | Divine domain |
 | --- | --- | --- |
@@ -51,34 +49,18 @@ Paradisian religious traditions include an animal pantheon with three establishe
 | Roson | Snake | Fortune |
 | Samithia | Boar | War |
 
-Urdat is the Eagle God of Freedom, Roson the Snake God of Fortune, and Samithia the Boar God of War. Specific priestly powers, rituals and doctrines are not assigned in this article.
+Urdat is the Eagle God of Freedom, Roson the Snake God of Fortune, and Samithia the Boar God of War.
 
 ## Indentured servitude
 
-Many Humans living within Gnomish civilisation are Paradisians. Their historical circumstances include indentured servitude, which is distinct from chattel slavery but involves restricted freedom, economic dependence and exploitation.
+Many Humans living within Gnomish civilisation are Paradisians. Their historical circumstances include [indentured servitude](/Galatonia/history/#event-016), which is distinct from chattel slavery but involves restricted freedom, economic dependence and exploitation.
 
 This condition does not encompass every Paradisian. Other communities include citizens of the Misan Republic and Archon Sphere and isolated Human populations.
 
 ## Social reputation
 
-The Paradisians have been subject to the derogatory characterisation of a “wandering beggar race.” This is an in-world stigma associated with their dispersed circumstances, not an objective description of their abilities or culture.
+The Paradisians have been subject to the derogatory characterisation of a “wandering beggar race.” This prejudice reflects their dispersed circumstances rather than their abilities or culture.
 
 ## Contemporary identity
 
 The Paradisians are an ethnocultural group, not a sovereign nation. Their cultural and religious traditions do not determine a single political allegiance. Their geographical dispersal remains a consequence of the Great Human Diaspora.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
-| 5000–4600 B.A. | [The Arrival of Paradisian Refugees in the Cradle](/Galatonia/history/#event-012) |
-| 4600–4200 B.A. | [The Growth of Human Labour Settlements](/Galatonia/history/#event-014) |
-| 4200–3800 B.A. | [The Institutionalisation of Human Indentured Servitude](/Galatonia/history/#event-016) |
-| 751–760 A.Di. | [The Second Demonic Incursion](/Galatonia/history/#event-106) |
-| 761 A.Di. | [The Foundation of the Misan Republic](/Galatonia/history/#event-107) |
-| 762–810 A.Di. | [The Consolidation of the Misan Republic](/Galatonia/history/#event-108) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural, biological, religious and technical details remain as documented in the previous article version; the supplied chronology does not independently authenticate every such detail. Original provenance remains in repository history. No additional dates or doctrines are assigned.

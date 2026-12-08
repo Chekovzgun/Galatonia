@@ -1,25 +1,72 @@
 ---
 import Site from '../layouts/Site.astro';
-import { sections, sitePath } from '../lib/navigation.mjs';
+import { sections, sitePath, articlePath } from '../lib/navigation.mjs';
+
+const facts = [
+  { text: 'The Amalgamation occurred approximately seven millennia before recorded history.', article: 'the-amalgamation' },
+  { text: "Aurora's disappearance marks the beginning of recorded history in 1 A.Di.", article: 'aurora' },
+  { text: 'The invention of gunpowder by the Gnomes in 1127 A.Di. inaugurated the Age of Gunpowder.', article: 'age-of-gunpowder' },
+];
+const peoples = [
+  ['Elves', 'elves'], ['Humans', 'humans'], ['Gnomes', 'gnomes'],
+  ['Dwarves', 'dwarves'], ['Mermaids', 'mermaids'],
+];
 ---
 <Site title="Galatonia" active="home">
   <div class="breadcrumb">Main Page</div>
-  <section class="hero" aria-labelledby="welcome">
-    <div>
-      <p class="eyebrow">THE WORLD ENCYCLOPAEDIA</p>
-      <h1 id="welcome">Welcome to<br />Galatonia</h1>
-      <p class="intro">An encyclopaedia documenting the history, civilisations, peoples, technology and mythology of the post-Amalgamation world.</p>
-      <a class="primary" href="#browse">Browse the encyclopaedia <span aria-hidden="true">↓</span></a>
+  <section class="portal-welcome" aria-labelledby="welcome">
+    <div class="portal-ornament" aria-hidden="true">◆</div>
+    <p class="eyebrow">THE WORLD ENCYCLOPAEDIA</p>
+    <h1 id="welcome">Welcome to Galatonia</h1>
+    <p class="portal-subtitle">An encyclopaedia of the Known World</p>
+    <p>Discover the history, peoples, civilisations, beliefs and knowledge of the post-Amalgamation world.</p>
+    <div class="portal-actions">
+      <a class="primary" href={sitePath('search/')}><span class="magnifier" aria-hidden="true"></span> Search the encyclopaedia</a>
+      <a href="#browse">Browse by subject ↓</a>
     </div>
-    <div class="seal" aria-hidden="true"><div class="seal-inner"><span>G</span></div></div>
   </section>
   <nav class="quick-links" aria-label="Reference tools">
     <a href={sitePath('history/#timeline')}>Historical timeline <span aria-hidden="true">↗</span></a>
-    <a href={sitePath('geography/#atlas')}>Interactive atlas <span aria-hidden="true">↗</span></a>
-    <a href={sitePath('calendar/#calendar')}>Fictional calendar <span aria-hidden="true">↗</span></a>
+    <a href={sitePath('geography/#atlas')}>Geography and atlas <span aria-hidden="true">↗</span></a>
+    <a href={sitePath('calendar/#calendar')}>Calendar and timekeeping <span aria-hidden="true">↗</span></a>
   </nav>
-  <section id="browse">
-    <h2>Browse by subject</h2>
+  <div class="portal-grid">
+    <section class="portal-panel" aria-labelledby="featured-heading">
+      <h2 id="featured-heading" class="portal-panel-heading">Featured article</h2>
+      <div class="portal-panel-body">
+        <p class="portal-kicker">Origins of the Known World</p>
+        <h3><a href={articlePath('the-amalgamation')}>The Amalgamation</a></h3>
+        <p>Approximately seven thousand years before recorded history, fragments of countless separate realities converged into a single existence. The event reshaped continents and oceans, displaced entire peoples and brought diverse magical traditions into contact.</p>
+        <p>Surviving communities faced the loss of knowledge and the reconstruction of civilisation. The consequences of the Amalgamation continued to shape the societies of the Known World throughout the ensuing millennia.</p>
+        <a class="portal-read" href={articlePath('the-amalgamation')}>Read the full article →</a>
+      </div>
+    </section>
+    <section class="portal-panel" aria-labelledby="spotlight-heading">
+      <h2 id="spotlight-heading" class="portal-panel-heading">Historical spotlight</h2>
+      <div class="portal-panel-body">
+        <p class="portal-kicker">650–1 B.A.</p>
+        <h3><a href={articlePath('age-of-catastrophe')}>The Age of Catastrophe</a></h3>
+        <p>During the Age of Catastrophe, the Elven hero <a href={articlePath('aurora')}>Aurora</a> rallied the divided peoples against the Demons. The alliance's victory was followed by the Great Peace in 1 B.A.</p>
+        <a class="portal-read" href={articlePath('age-of-catastrophe')}>Explore the era →</a>
+      </div>
+    </section>
+    <section class="portal-panel" aria-labelledby="facts-heading">
+      <h2 id="facts-heading" class="portal-panel-heading">Did you know?</h2>
+      <div class="portal-panel-body">
+        <ul class="portal-facts">{facts.map(fact => <li>{fact.text} <a href={articlePath(fact.article)} aria-label={'Read about ' + fact.article.replaceAll('-', ' ')}>Read more</a></li>)}</ul>
+      </div>
+    </section>
+    <section class="portal-panel" aria-labelledby="peoples-heading">
+      <h2 id="peoples-heading" class="portal-panel-heading">Peoples of the Known World</h2>
+      <div class="portal-panel-body">
+        <p>Explore the peoples, their origins, societies and traditions.</p>
+        <ul class="portal-peoples">{peoples.map(([name,id]) => <li><a href={articlePath(id)}>{name}</a></li>)}</ul>
+        <a class="portal-read" href={sitePath('peoples/')}>Races and peoples →</a>
+      </div>
+    </section>
+  </div>
+  <section id="browse" class="portal-browse" aria-labelledby="browse-heading">
+    <h2 id="browse-heading">Explore the encyclopaedia</h2>
     <div class="subject-grid">
       {sections.map(section => <a class="subject" href={sitePath(section.slug + '/')}>
         <span class="subject-icon" aria-hidden="true">{section.icon}</span>

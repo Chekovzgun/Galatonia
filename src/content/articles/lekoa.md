@@ -23,19 +23,13 @@ The **Lekoa** are one of the three ancestral Dwarven peoples whose manufacturing
 
 Their principal discipline, **Composite Smithing**, involves the intuitive combination and processing of materials to produce extraordinary substances possessing characteristics beyond those of their constituent materials.
 
-Alongside the Runic Smithing of the Ozimanthus and the Mana Imbuement of the Forusins, Composite Smithing constitutes one of the three foundations of Dwarven manufacturing.
+Alongside the [Runic Smithing of the Ozimanthus](/Galatonia/articles/ozimanthus/) and the [Mana Imbuement of the Forusins](/Galatonia/articles/forusins/), Composite Smithing constitutes one of the three foundations of Dwarven manufacturing.
 
 ## Origins
 
-The Lekoa originated from one of the three distinct realities inhabited by the ancestral Dwarven populations before the Amalgamation.
+The Lekoa originated in one of the three distinct ancestral Dwarven realities. Like the Ozimanthus and Forusins, their ancestral civilisation consisted of extensive subterranean metropolises. The Amalgamation devastated these settlements, leaving surviving communities isolated beneath the surface.
 
-Like the Ozimanthus and Forusins, their ancestral civilisation consisted of extensive subterranean metropolises.
-
-The Amalgamation devastated these settlements, leaving surviving communities isolated beneath the surface.
-
-Throughout the subsequent subterranean diaspora, surviving Lekoa communities preserved their distinctive manufacturing tradition.
-
-As Dwarven communities gradually re-established contact with one another, Composite Smithing became integrated into the broader manufacturing culture of Dwarven civilisation.
+Throughout the subterranean diaspora, Lekoa communities preserved their manufacturing tradition. As Dwarven communities re-established contact, Composite Smithing became integrated into the wider manufacturing culture of Dwarven civilisation.
 
 ## Composite Smithing
 
@@ -83,15 +77,11 @@ The precise effects of subsequently heating, remelting or reworking composite ma
 
 ## Limitations of mechanised manufacturing
 
-Dwarven civilisation employs industrial machinery extensively.
-
-However, machinery cannot independently reproduce the intuitive capabilities of a Lekoa smith.
+Dwarven civilisation employs industrial machinery extensively, with its first [mechanised production complexes](/Galatonia/history/#event-102) established in 704 A.Di. Machinery cannot, however, independently reproduce the intuitive capabilities of a Lekoa smith.
 
 The manufacture of extraordinary composite materials requires the direct involvement of a qualified Dwarven practitioner during the relevant stages of production.
 
-This does not mean that every manufacturing operation must be performed manually.
-
-Machinery can undertake supporting processes, provided that the stages requiring Composite Smithing remain under the direct involvement of the smith.
+Machinery can undertake supporting processes, provided that the smith remains directly involved in the stages requiring Composite Smithing.
 
 The inability to fully articulate the intuitive processes of the Lekoa constitutes a fundamental obstacle to completely automated production.
 
@@ -126,16 +116,3 @@ Its continued reliance upon intuitive craftsmanship distinguishes Dwarven manufa
 Industrial advancement has expanded the scale and efficiency of Dwarven production without eliminating the requirement for individual smiths.
 
 The Lekoa tradition represents the continued importance of specialised ancestral craftsmanship within a technologically advancing civilisation.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| Before 7000 B.A. | [The Age of Separate Worlds](/Galatonia/history/#event-001) |
-| 6500–6000 B.A. | [The Reconstruction of Civilisation](/Galatonia/history/#event-005) |
-| 231–289 A.Di. | [The Revival of Dwarven Excavation and Manufacturing](/Galatonia/history/#event-072) |
-| 704 A.Di. | [The First Dwarven Mechanised Production Complexes](/Galatonia/history/#event-102) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural, biological, religious and technical details remain as documented in the previous article version; the supplied chronology does not independently authenticate every such detail. Original provenance remains in repository history. No additional dates or doctrines are assigned.

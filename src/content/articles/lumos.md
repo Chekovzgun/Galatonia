@@ -42,15 +42,11 @@ Machinery and magic are both regarded as expressions of innovation, rather than 
 
 ### Gorgos
 
-See [Gorgos and the Gorgonian Faith](/Galatonia/articles/gorgonian-faith/) for the dedicated religious reference.
-
-Gorgos, the God of Innovation, is the principal deity associated with Lumos religious traditions. Both machinery and magic constitute legitimate expressions of Innovation in the Gorgonian faith.
+Gorgos, the God of Innovation, is the principal deity associated with Lumos religious traditions. Both machinery and magic constitute legitimate expressions of Innovation in the [Gorgonian faith](/Galatonia/articles/gorgonian-faith/).
 
 ### Gorgonian Priests
 
 Gorgonian Priests employ Faith Magic to expand intellectual capabilities and accelerate Human processes. Their religious practices complement the broader Lumos emphasis on ingenuity and innovation.
-
-The precise limits and mechanisms of these abilities remain reserved for dedicated religious and magical articles.
 
 ## Integration into Loretician civilisation
 
@@ -62,25 +58,12 @@ Their political assimilation did not eliminate their distinctive ethnocultural a
 
 Lumos engineers and inventors are particularly associated with improving existing technologies. Their work contributes to the technological development of Loretician civilisation.
 
-During the Age of Catastrophe, Lumos engineers associated with the Lorelei Conclaves interacted with Gnomish engineers in the allied effort against the Demons. Cooperation was sometimes strained.
+During the Age of Catastrophe, Lumos engineers associated with the Lorelei Conclaves interacted with Gnomish engineers in the allied effort against the Demons during the [construction of the Great Wall](/Galatonia/history/#event-058). Cooperation was sometimes strained.
 
-Technological achievements of Lumos communities within the Loretician Empire should be situated within Loretician industrial history rather than attributed to a separate sovereign Lumos nation.
+These contributions form part of Loretician industrial history.
 
 ## Political identity
 
 The Lumos constitute an ethnocultural group, not an independent state. Their principal contemporary political and cultural home is the Loretician Empire.
 
 Their historical experience of assimilation differs from the indentured labour arrangements associated with Paradisian communities in Gnomish territories and the historical political struggles associated with the Sofogos.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
-| 25–5 B.A. | [The Construction of the Great Wall](/Galatonia/history/#event-058) |
-| 567 A.Di. | [The Foundation of the Loretician Empire](/Galatonia/history/#event-092) |
-| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural, biological, religious and technical details remain as documented in the previous article version; the supplied chronology does not independently authenticate every such detail. Original provenance remains in repository history. No additional dates or doctrines are assigned.

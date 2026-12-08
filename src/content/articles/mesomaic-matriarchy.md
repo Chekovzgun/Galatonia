@@ -62,13 +62,13 @@ This process established the foundations of the hierarchical political organisat
 
 The development of reef settlements, maritime communities and increasingly extensive territorial formations contributed to the emergence of larger Oceanic political powers.
 
-The Great Oceanic Dominions and conflicts associated with the Hundred Matriarchs represent stages of this consolidation in the working historical chronology.
+The Great Oceanic Dominions and the [Wars of the Hundred Matriarchs](/Galatonia/history/#event-018) represent stages of this consolidation.
 
 Repeated conflicts between competing powers eventually contributed to the establishment of the Mesomaic Matriarchy.
 
 ### Establishment of the Matriarchy
 
-The Mesomaic Matriarchy was formally established in 318 A.Di.
+The Mesomaic Matriarchy was [formally established in 318 A.Di.](/Galatonia/history/#event-077).
 
 Its establishment represented the consolidation of Oceanic Mermaid political institutions into a more extensive hierarchy headed by a supreme Matriarch known as the Quintessa.
 
@@ -100,8 +100,6 @@ Traditional pack Matriarchs remain an important component of Mesomaic society.
 
 The establishment of the Matriarchy did not abolish the leadership traditions of individual packs. Instead, these traditions were incorporated into a wider political hierarchy.
 
-The precise number of officeholders at each level is not fixed by the available historical material.
-
 ## Succession and the right to challenge
 
 ### Traditional succession
@@ -124,11 +122,11 @@ Once authorised, the challenge retains its traditional character as a duel to th
 
 The Vote of Pursuance therefore regulates the exercise of martial succession rather than replacing it with an electoral system.
 
-The Vote of Pursuance was institutionalised in 342 A.Di.
+The [Vote of Pursuance](/Galatonia/history/#event-078) was institutionalised in 342 A.Di.
 
 ### Voluntary departure
 
-Aging Matriarchs may announce their intention to relinquish their position and leave their communities in pursuit of an honourable death.
+Ageing Matriarchs may announce their intention to relinquish their position and leave their communities in pursuit of an honourable death.
 
 Such announcements allow prospective successors to compete for leadership before the departing Matriarch leaves.
 
@@ -184,7 +182,7 @@ The Matriarchy's treatment of conquered Humans traditionally presented them with
 
 Enslaved Humans undertake terrestrial labour and other responsibilities that Mermaids are physiologically less suited to performing.
 
-The Coastal Labour Legions were established in 74 A.Di. to administer terrestrial possessions and provide labour and military manpower.
+The [Coastal Labour Legions](/Galatonia/history/#event-066) were established in 74 A.Di. to administer terrestrial possessions and provide labour and military manpower.
 
 ### Arena trials
 
@@ -192,7 +190,7 @@ Humans who demonstrate exceptional capabilities through arena trials may attain 
 
 Successful individuals may exercise authority over other Humans and receive recognition for their martial abilities.
 
-However, such recognition does not establish political or social equality with Mermaids. In 947 A.Di., the Debate of the Worthy Challenger reaffirmed that Humans may theoretically pursue challenges against Mermaid authorities, subject to Mermaid-controlled eligibility and authorisation.
+However, such recognition does not establish political or social equality with Mermaids. In 947 A.Di., the [Debate of the Worthy Challenger](/Galatonia/history/#event-122) reaffirmed that Humans may theoretically pursue challenges against Mermaid authorities, subject to Mermaid-controlled eligibility and authorisation.
 
 ### Mesomaic cultural identity
 
@@ -200,11 +198,11 @@ Over successive generations, some Human populations living under Mermaid authori
 
 This cultural affiliation exists alongside their continued political and social subordination.
 
-Mesomaic identity should therefore be distinguished from membership of the Oceanic Mermaid population itself.
+Mesomaic cultural identity is therefore distinct from Oceanic Mermaid ancestry.
 
 ## Technology and industry
 
-The Matriarchy's technological traditions are founded upon the specialised employment and husbandry of marine organisms. See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for living transportation and hybrid engineering.
+The Matriarchy's [technological traditions](/Galatonia/articles/mermaid-biological-technology/) are founded upon the specialised employment and husbandry of marine organisms.
 
 Living transportation systems, aquatic weapons and biological equipment constitute important components of Mesomaic technological development.
 
@@ -238,13 +236,11 @@ The Mesomaic Matriarchy and Thalassian Concord represent distinct traditions of 
 
 While the Matriarchy possesses a centralised maritime hierarchy, the Concord consists of loosely associated River Mermaid communities.
 
-Oceanic Mermaids are principally associated with maritime environments and River Mermaids with inland waterways; the precise contemporary diplomatic relationship remains unverified.
+Oceanic Mermaids are principally associated with maritime environments and River Mermaids with inland waterways.
 
 ### Algonian Tri-City Kingdom
 
 The historical relationship between [Algonia](/Galatonia/articles/algonian-tri-city-kingdom/) and the Mesomaic Matriarchy is shaped by the defeat and territorial losses of the League of Principalities.
-
-The existence of this historical rivalry does not establish that an active war exists between them in 1762 A.Di.
 
 ## Contemporary significance
 
@@ -253,47 +249,3 @@ By 1762 A.Di., the Mesomaic Matriarchy remains a major maritime political power.
 Its centralised matriarchal hierarchy, regulated martial succession, biological technologies and coastal territorial policies distinguish it from other civilisations of the Known World.
 
 Its authority over conquered Human populations also represents one of the enduring consequences of the historical conflicts between Oceanic Mermaids and the coastal Human civilisations.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 4000–3850 B.A. | [The First Great Oceanic Confederations](/Galatonia/history/#event-017) |
-| 3700–3450 B.A. | [The Wars of the Hundred Matriarchs](/Galatonia/history/#event-018) |
-| 2150–1950 B.A. | [The Great Reef Consolidations](/Galatonia/history/#event-031) |
-| 1500 B.A. | [The Rise of the Great Deepwater Houses](/Galatonia/history/#event-038) |
-| 825–750 B.A. | [The Wars of the Southern Currents](/Galatonia/history/#event-045) |
-| 550–400 B.A. | [The Disturbance of the Deep](/Galatonia/history/#event-049) |
-| 145 B.A. | [The Battles of the Black Trenches](/Galatonia/history/#event-052) |
-| 12–5 B.A. | [The Final Oceanic Campaigns](/Galatonia/history/#event-059) |
-| 18 A.Di. | [The First Oceanic Coastal Occupations](/Galatonia/history/#event-063) |
-| 37–62 A.Di. | [The First Coastal Wars](/Galatonia/history/#event-064) |
-| 74 A.Di. | [The Establishment of the Coastal Labour Legions](/Galatonia/history/#event-066) |
-| 148 A.Di. | [The Human Arena Commands](/Galatonia/history/#event-069) |
-| 175–220 A.Di. | [The Emergence of Mesomaic Human Identity](/Galatonia/history/#event-070) |
-| 238 A.Di. | [The Pact of the Great Depths](/Galatonia/history/#event-073) |
-| 271–305 A.Di. | [The War of the Seven Deepwater Thrones](/Galatonia/history/#event-075) |
-| 318 A.Di. | [The Foundation of the Mesomaic Matriarchy](/Galatonia/history/#event-077) |
-| 342 A.Di. | [The Vote of Pursuance](/Galatonia/history/#event-078) |
-| 371 A.Di. | [The First Great Mesomaic Census](/Galatonia/history/#event-081) |
-| 472 A.Di. | [The Second Coastal Consolidation](/Galatonia/history/#event-087) |
-| 603–669 A.Di. | [The Escalation of Maritime Restrictions](/Galatonia/history/#event-095) |
-| 676 A.Di. | [The War of the Seas](/Galatonia/history/#event-097) |
-| 677–690 A.Di. | [The Great Coastal Displacement](/Galatonia/history/#event-098) |
-| 886–921 A.Di. | [The Mesomaic Administrative Reforms](/Galatonia/history/#event-119) |
-| 947 A.Di. | [The Debate of the Worthy Challenger](/Galatonia/history/#event-122) |
-| 1254 A.Di. | [The Mesomaic Coastal Defence Programme](/Galatonia/history/#event-138) |
-| 1438–1460 A.Di. | [The Growth of Hybrid Transport](/Galatonia/history/#event-149) |
-| 1482 A.Di. | [The Mesomaic Military Review](/Galatonia/history/#event-156) |
-| 1501–1530 A.Di. | [The Development of Hybrid Coastal Defences](/Galatonia/history/#event-157) |
-| 1608 A.Di. | [The Mesomaic Coastal Settlement Reforms](/Galatonia/history/#event-166) |
-| 1631 A.Di. | [The Question of Human Command](/Galatonia/history/#event-176) |
-| 1656 A.Di. | [The Modernisation of the Mesomaic Fleet](/Galatonia/history/#event-179) |
-| 1712 A.Di. | [The Mesomaic Doctrine of Established Waters](/Galatonia/history/#event-185) |
-| 1725 A.Di. | [The Growth of Mesomaic Human Communities](/Galatonia/history/#event-187) |
-| 1746 A.Di. | [The Mesomaic Succession Settlement](/Galatonia/history/#event-192) |
-| 1760 A.Di. | [The Deepwater Security Assessment](/Galatonia/history/#event-198) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.

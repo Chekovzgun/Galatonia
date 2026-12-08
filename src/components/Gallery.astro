@@ -11,8 +11,9 @@ for (const collection of collections) {
 }
 ---
 <section id="gallery">
-  <h2>Image gallery</h2>
-  {artwork.length > 0 ? <div class="gallery">
+  {artwork.length > 0 && <div>
+    <h2>Image gallery</h2>
+    <div class="gallery">
     {artwork.map(image => <figure>
       <a href={sitePath(image.src)}><img src={sitePath(image.src)} alt={image.alt} loading="lazy" /></a>
       <figcaption>
@@ -21,9 +22,9 @@ for (const collection of collections) {
         {image.article && <span> · <a href={articlePath(image.article)}>Related article</a></span>}
       </figcaption>
     </figure>)}
-  </div> : <p class="notice">Original image files are awaiting recovery and verification. No illustrations are currently published in this gallery.</p>}
+  </div></div>}
   <h2>Visual collections</h2>
-  <p>The following editorial collections identify the intended subjects and associated reference articles. Listing a collection does not establish that its artwork is available or approved.</p>
+  <p>Browse the subjects of the visual archives.</p>
   {collections.map(collection => <section id={'collection-' + collection.id}>
     <h3>{collection.title}</h3>
     <p>{collection.description}</p>

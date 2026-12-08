@@ -73,8 +73,6 @@ These environments exist alongside the mountainous and forested territories char
 
 A comparatively small desert region occupies part of the northeastern area of the documented continent.
 
-Its geographical extent, climate, inhabitants and historical significance remain subject to further documentation.
-
 ### Rivers and inland waterways
 
 Extensive river networks characterise the western continental region occupied by the Misan Republic.
@@ -141,7 +139,7 @@ Its political identity centres upon three fortified hilltop cities, established 
 - Sodono.
 - Revitide.
 
-The Kingdom's territorial representation should reflect its comparatively limited geographical extent rather than presenting it as a continental-scale power.
+Its three cities occupy a comparatively limited territory.
 
 ### Dwarven City-States
 
@@ -163,15 +161,13 @@ These coastal regions constitute defensive buffers rather than representing the 
 
 ## The Wall
 
-The Great Wall, constructed in 25–5 B.A., constitutes a major geographical and historical landmark associated with the Age of Catastrophe.
+The Great Wall, [constructed in 25–5 B.A.](/Galatonia/history/#event-058), constitutes a major geographical and historical landmark associated with the Age of Catastrophe.
 
 It occupies a narrow mountainous bottleneck between the Archon Sphere and the Cradle, separating the principal inhabited region from the demonic wastes beyond.
 
 Its placement takes advantage of the surrounding natural terrain.
 
 The Wall does not extend across the entire continent or follow the entirety of the political boundary between the Archon Sphere and Gnomish territories.
-
-Its precise dimensions, orientation and geographical footprint are to be established from the master reference map.
 
 ## Geographical relationships
 
@@ -196,26 +192,8 @@ The different environmental adaptations of Oceanic and River Mermaids also produ
 
 ## Cartographical scope
 
-The contemporary regional atlas documents the continental area containing the principal civilisations relevant to the storyline.
+The contemporary regional atlas documents the continental area containing the principal known civilisations.
 
 It does not establish the full extent of the planet, the number of continents, global ocean boundaries or the geographical limits of unexplored territories.
 
-Exact political borders, distances, elevations and geographical coordinates remain reserved for the master atlas and subsequent regional documentation.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
-| 3000 B.A. | [The Great Dwarven Emergence](/Galatonia/history/#event-023) |
-| 25–5 B.A. | [The Construction of the Great Wall](/Galatonia/history/#event-058) |
-| 491–540 A.Di. | [The Lorelei Frontier Campaigns](/Galatonia/history/#event-089) |
-| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
-| 761 A.Di. | [The Foundation of the Misan Republic](/Galatonia/history/#event-107) |
-| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
-| 1712 A.Di. | [The Mesomaic Doctrine of Established Waters](/Galatonia/history/#event-185) |
-| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.
+The atlas records relative geographical positions rather than absolute distances, elevations or coordinates.

@@ -2,7 +2,7 @@
   {
     "id": "cartography",
     "title": "Cartography",
-    "description": "Regional maps, atlas illustrations and geographical references. The annotated master map controls all derived geography.",
+    "description": "Regional geography, territories and landmarks of the Known World.",
     "articles": [
       "atlas-of-the-known-world",
       "geography-of-the-known-world",
@@ -12,7 +12,7 @@
   {
     "id": "historical-art",
     "title": "Historical artwork",
-    "description": "Illustrative interpretations of the Amalgamation and Age of Catastrophe, not independent historical evidence.",
+    "description": "Artistic traditions and interpretations of the Amalgamation and Age of Catastrophe.",
     "articles": [
       "the-amalgamation",
       "age-of-catastrophe",
@@ -23,7 +23,7 @@
   {
     "id": "military-organisation",
     "title": "Military organisation",
-    "description": "Field-manual diagrams and organisational references, subject to comparison with established formations.",
+    "description": "Military formations, headquarters and supporting institutions.",
     "articles": [
       "archon-standard-infantry-platoon",
       "archon-infantry-company",
@@ -36,7 +36,7 @@
   {
     "id": "insignia-uniforms",
     "title": "Insignia and uniforms",
-    "description": "Rank charts, field uniforms and heraldry. Author-approved rank references supersede earlier revisions.",
+    "description": "Military ranks, insignia, field uniforms and heraldry.",
     "articles": [
       "archon-military-ranks-and-uniforms"
     ]
@@ -44,7 +44,7 @@
   {
     "id": "equipment",
     "title": "Military equipment",
-    "description": "Equipment illustrations and field guides, subject to verification against the corresponding articles.",
+    "description": "Military equipment and service arms.",
     "articles": [
       "archon-military-equipment",
       "ka17-b-amr",

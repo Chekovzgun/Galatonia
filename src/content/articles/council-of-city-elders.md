@@ -33,7 +33,7 @@ Participation is voluntary, but decisions concerning the situation under deliber
 
 The Council developed from assemblies between independent subterranean communities addressing shared excavation corridors, resources and other common concerns. The need to resolve problems extending beyond individual settlements encouraged collective deliberation without abolishing local autonomy.
 
-Its expansion into a recognised institution is dated to 4500 B.A.; the date of its earliest inter-city deliberations is not separately specified.
+The [expansion of the Council of City Elders](/Galatonia/history/#event-015) into a recognised institution is dated to 4500 B.A. Its earliest inter-city deliberations predate this expansion.
 
 ## Foundations of Dwarven governance
 
@@ -53,7 +53,7 @@ Every Elder may participate in their local Council of Elders, but participation 
 
 Local Councils of Elders govern their respective autonomous city-states. Dwarven laws are comparatively rudimentary, and serious matters affecting an entire city may be considered on a case-by-case basis by its Council.
 
-The local Council of Elders should not be confused with the inter-city Council of City Elders.
+The local Council of Elders governs a single city, whereas the Council of City Elders deliberates on matters affecting multiple cities.
 
 ## Convening the Council of City Elders
 
@@ -75,7 +75,7 @@ Voluntary attendance must therefore be distinguished from optional compliance. T
 
 The Council may address matters including shared excavation corridors and resources, infrastructure, commerce, collective safety, industrial standards and contracts.
 
-These responsibilities reflect the practical requirements of cooperation between independent communities. They do not establish a universal policy concerning foreign residents, trade or military neutrality.
+These responsibilities reflect the practical requirements of cooperation between independent communities.
 
 ## Foreign relations
 
@@ -95,22 +95,3 @@ A matter affecting Dwarven civilisation collectively may be brought before a Cou
 ## Contemporary significance
 
 By 1762 A.Di., the Council of City Elders remains an important expression of Dwarven communal political culture. Its existence demonstrates how independent city-states can accept collective decisions on shared concerns without establishing a unified territorial state.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 6300–6000 B.A. | [The First Reconstructed Dwarven Cities](/Galatonia/history/#event-007) |
-| 5400–5000 B.A. | [The Consolidation of Early Political Institutions](/Galatonia/history/#event-011) |
-| 4500 B.A. | [The Expansion of the Council of City Elders](/Galatonia/history/#event-015) |
-| 126–174 A.Di. | [The Expansion of Inter-City Commerce](/Galatonia/history/#event-068) |
-| 592–648 A.Di. | [The Standardisation of Dwarven Engineering](/Galatonia/history/#event-094) |
-| 864–913 A.Di. | [The Expansion of Dwarven Passenger Railways](/Galatonia/history/#event-118) |
-| 1249 A.Di. | [The Council on Explosive Safety](/Galatonia/history/#event-137) |
-| 1593 A.Di. | [The Expansion of Military Industrial Contracts](/Galatonia/history/#event-164) |
-| 1644 A.Di. | [The Council of Commercial Neutrality](/Galatonia/history/#event-178) |
-| 1754 A.Di. | [The Council of Industrial Cooperation](/Galatonia/history/#event-194) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.

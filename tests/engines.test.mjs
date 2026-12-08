@@ -65,3 +65,16 @@ test('atlas fits an image and preserves the zoom anchor', () => {
   assert.deepEqual(view, { scale: 0.5, x: 0, y: 50 });
   assert.deepEqual(zoomAt(view, 1, 200, 150), { scale: 1, x: -200, y: -50 });
 });
+
+test('author-approved calendar computes A.Di. leap years without inventing epoch weekdays or B.A. rules', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const approved = JSON.parse(await readFile(new URL('../src/data/calendar.json', import.meta.url),'utf8'));
+  assert.doesNotThrow(() => validateCalendar(approved));
+  for (const [year,expected] of [[1,365],[4,366],[100,365],[400,366],[1700,365],[1760,366],[1762,365],[2000,366]]) {
+    assert.equal(approved.months.reduce((sum,_,i)=>sum+monthLength(approved,year,i+1),0),expected);
+    assert.equal(monthLength(approved,year,2),expected===366?29:28);
+  }
+  assert.throws(()=>monthLength(approved,0,1),/year/);
+  assert.throws(()=>monthLength(approved,-1,2),/B\.A\./);
+  assert.throws(()=>weekdayFor(approved,1,1,1),/weekday/);
+});

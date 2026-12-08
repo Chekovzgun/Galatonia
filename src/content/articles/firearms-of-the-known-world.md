@@ -36,21 +36,21 @@ related:
 
 ## Historical development
 
-The [Age of Gunpowder](/Galatonia/articles/age-of-gunpowder/) transformed warfare alongside mining, construction and excavation. Between 1208 and 1250 A.Di., Dwarven and Gnomish workshops contributed to the standardisation of firearms and artillery. Subsequent conflicts and industrial exchanges encouraged further development.
+The [Age of Gunpowder](/Galatonia/articles/age-of-gunpowder/) transformed warfare alongside mining, construction and excavation. Between 1208 and 1250 A.Di., Dwarven and Gnomish workshops contributed to the [standardisation of firearms and artillery](/Galatonia/history/#event-136). Subsequent conflicts and industrial exchanges encouraged further development.
 
-The First and Second Loretician–Archon wars provided important contexts for military manufacturing and modernisation. These historical periods do not independently establish the introduction dates of named contemporary weapons.
+The [First Loretician–Archon War](/Galatonia/history/#event-140) and [Second Loretician–Archon War](/Galatonia/history/#event-167) encouraged military manufacturing and modernisation.
 
 ## National traditions
 
 ### Archon Sphere
 
-The [Archon Sphere](/Galatonia/articles/archon-sphere/) employs conventional mechanical firearms incorporating selected applications of Inked Magic. Its documented equipment repertoire includes rifles, carbines and machine guns. Individual model descriptions belong to the dedicated Archon equipment articles.
+The [Archon Sphere](/Galatonia/articles/archon-sphere/) employs conventional mechanical firearms incorporating selected applications of Inked Magic. Its equipment repertoire includes rifles, carbines and machine guns.
 
 ### Loretician Empire
 
-The [Loretician Empire](/Galatonia/articles/loretician-empire/) developed a distinct magical-industrial tradition. Recovered author-attributed material establishes the historical transition from Incantation Magic to Inked Magic rather than the development of percussion caps.
+The [Loretician Empire](/Galatonia/articles/loretician-empire/) developed a distinct magical-industrial tradition. Its historical development involved the transition from Incantation Magic to Inked Magic rather than the development of percussion caps.
 
-Specialised magical ammunition and the contribution of Dwarven metallurgy further distinguish Loretician equipment. The extent of adoption and individual equipment classifications remain matters for dedicated references.
+Specialised magical ammunition and the contribution of Dwarven metallurgy further distinguish Loretician equipment.
 
 ### Misan Republic
 
@@ -62,43 +62,18 @@ Gnomish equipment development is associated with magical constructs and mobile p
 
 ### Dwarven city-states
 
-Dwarven communities possess firearms and retain distinctive metallurgical expertise. Recovered author-attributed descriptions establish a preference for shotguns, artillery and defensive equipment. This does not imply that every city-state has an identical inventory or that Dwarves do not manufacture other types of firearms. See [Dwarven Communal Militias](/Galatonia/articles/dwarven-communal-militias/).
+Dwarven communities possess firearms and retain distinctive metallurgical expertise. Dwarven communities favour shotguns, artillery and defensive equipment. Equipment varies among city-states, and Dwarven manufacture encompasses other types of firearms. See [Dwarven Communal Militias](/Galatonia/articles/dwarven-communal-militias/).
 
 ### Algonian Tri-City Kingdom
 
-The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) maintains diverse equipment categories reflecting its emphasis upon specialised military capabilities. Its documented repertoire includes rifles, carbines, shotguns and magically enhanced equipment. Foreign commissions and domestic research contribute to this diversity.
+The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) maintains diverse equipment categories reflecting its emphasis upon specialised military capabilities. Its repertoire includes rifles, carbines, shotguns and magically enhanced equipment. Foreign commissions and domestic research contribute to this diversity.
 
 ## Standardisation and variation
 
-The recovered author-attributed discussion of 23 November 2026 establishes a broad convergence in rifle calibres among many terrestrial designers, while explicitly preserving variation. This is a general worldbuilding characteristic, not a universal ammunition standard or a claim of interchangeability between national equipment.
-
-The existence of different weapon categories, magical traditions and specialist equipment does not establish a complete inventory of cartridges or model-specific specifications.
+Rifle calibres have broadly converged among many terrestrial designers, although variation remains. This convergence is not a universal ammunition standard.
 
 ## Aquatic environments
 
-The Aquatic Response to Gunpowder between 1158 and 1230 A.Di. documents the limitations of conventional firearms in underwater environments. Mermaid societies retained their established biological technologies while later incorporating selected industrial equipment. Human garrisons in Mesomaic coastal territories are documented users of conventional firearms.
+The [Aquatic Response to Gunpowder](/Galatonia/history/#event-134) between 1158 and 1230 A.Di. illustrates the limitations of conventional firearms in underwater environments. Mermaid societies retained their established biological technologies while later incorporating selected industrial equipment. Human garrisons in Mesomaic coastal territories are users of conventional firearms.
 
 The political and technological arrangements of River Mermaid communities vary. See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for the wider engineering tradition.
-
-## Historical reference
-
-| Date | Event |
-| --- | --- |
-| 1127 A.Di. | [The Invention of Gunpowder](/Galatonia/history/#event-131) |
-| 1143–1176 A.Di. | [The Dwarven Gunpowder Mining Revolution](/Galatonia/history/#event-133) |
-| 1158–1230 A.Di. | [The Aquatic Response to Gunpowder](/Galatonia/history/#event-134) |
-| 1208–1250 A.Di. | [The Standardisation of Firearms and Artillery](/Galatonia/history/#event-136) |
-| 1274–1282 A.Di. | [The First Loretician–Archon War](/Galatonia/history/#event-140) |
-| 1283–1320 A.Di. | [The Expansion of Military Manufacturing](/Galatonia/history/#event-141) |
-| 1501–1530 A.Di. | [The Development of Hybrid Coastal Defences](/Galatonia/history/#event-157) |
-| 1593 A.Di. | [The Expansion of Military Industrial Contracts](/Galatonia/history/#event-164) |
-| 1601–1611 A.Di. | [The Loretician–Archon Arms Race](/Galatonia/history/#event-165) |
-| 1612 A.Di. | [The Second Loretician–Archon War](/Galatonia/history/#event-167) |
-| 1721–1740 A.Di. | [The Mechanised Arms Race](/Galatonia/history/#event-186) |
-| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
-
-## References and editorial scope
-
-Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Existing national and institutional references provide supplementary context. Recovered author-attributed summaries from Explore World Technology, 23 November 2026, 10:45–11:15 UTC, support the comparative national traditions and general rifle calibre convergence. They are summaries rather than complete original transcripts.
-
-This article is part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new individual models, specifications, manufacturers, production quantities or introduction dates are assigned.
