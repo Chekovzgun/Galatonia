@@ -30,9 +30,15 @@ const hasSide = Boolean(data.figure || facts.length);
   <div class="breadcrumb"><a href={sitePath()}>Main Page</a> / <a href={sitePath(section.slug + '/')}>{section.title}</a></div>
   <header class="article-top">
     <h1 data-pagefind-meta="title">{data.title}</h1>
-    <p>{data.summary}</p>
   </header>
   <article class:list={['article-layout', { 'with-side': hasSide }]}>
+    <p class="article-lead">{data.summary}</p>
+    {contents.length > 0 && <nav class="toc article-contents" aria-labelledby="contents-heading" data-pagefind-ignore>
+      <details open>
+        <summary id="contents-heading">Contents</summary>
+        <ul>{contents.map(heading => <li class:list={[{ nested: heading.depth === 3 }]}><a href={'#' + heading.slug}>{heading.text}</a></li>)}</ul>
+      </details>
+    </nav>}
     {hasSide && <aside class="infobox article-side" aria-labelledby="article-facts">
       <h2 id="article-facts">{data.title}</h2>
       {data.figure && <figure>
@@ -44,20 +50,46 @@ const hasSide = Boolean(data.figure || facts.length);
       </dl>}
     </aside>}
     <div class="article-body">
-      {contents.length > 0 && <nav class="toc" aria-labelledby="contents-heading" data-pagefind-ignore>
-        <h2 id="contents-heading">Contents</h2>
-        <ul>{contents.map(heading => <li class:list={[{ nested: heading.depth === 3 }]}><a href={'#' + heading.slug}>{heading.text}</a></li>)}</ul>
-      </nav>}
       <div class="prose"><Content /></div>
-      {visualReferences.length > 0 && <section aria-labelledby="visual-references-heading">
+      {visualReferences.length > 0 && <section class="article-reference-section" aria-labelledby="visual-references-heading">
         <h2 id="visual-references-heading">Visual archives</h2>
         <p>Related collections in the visual archives.</p>
         <ul>{visualReferences.map(collection => <li><a href={sitePath('archives/#collection-' + collection.id)}>{collection.title}</a></li>)}</ul>
       </section>}
-      {related.length > 0 && <section>
-        <h2>See also</h2>
-        <ul>{related.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul>
+      {related.length > 0 && <section class="article-reference-section" aria-labelledby="related-heading">
+        <h2 id="related-heading">See also</h2>
+        <ul class="related-links">{related.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul>
       </section>}
     </div>
   </article>
 </Site>
+<script>
+  // Keep semantic tables intact and allow wide tables to scroll independently.
+  for (const table of document.querySelectorAll<HTMLTableElement>('.prose table')) {
+    const wrapper = document.createElement('div');
+    wrapper.className = 'article-table-scroll';
+    table.before(wrapper);
+    wrapper.append(table);
+    const label = table.caption?.textContent?.trim() || 'Article table';
+    function syncTableScroll() {
+      const scrollable = wrapper.scrollWidth > wrapper.clientWidth + 1;
+      if (scrollable) {
+        wrapper.tabIndex = 0;
+        wrapper.setAttribute('role', 'region');
+        wrapper.setAttribute('aria-label', label);
+      } else {
+        wrapper.removeAttribute('tabindex');
+        wrapper.removeAttribute('role');
+        wrapper.removeAttribute('aria-label');
+      }
+    }
+    syncTableScroll();
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(syncTableScroll);
+      observer.observe(wrapper);
+      observer.observe(table);
+    } else {
+      window.addEventListener('resize', syncTableScroll);
+    }
+  }
+</script>
