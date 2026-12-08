@@ -25,6 +25,10 @@ jobs:
       - run: npm run build
       - run: npm run test:site
       - run: node scripts/check-baseline.mjs
+      - name: Install browser QA dependency
+        run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/check-search-browser.mjs
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:

@@ -33,12 +33,12 @@ const facts = Object.entries(data.infobox ?? {});
 const hasSide = Boolean(data.figure || facts.length);
 ---
 <Site title={data.title} description={data.summary} active={section.slug}>
-  <div class="breadcrumb"><a href={sitePath()}>Main Page</a> / <a href={sitePath(section.slug + '/')}>{section.title}</a></div>
+  <div class="breadcrumb" data-pagefind-ignore="all"><a href={sitePath()}>Main Page</a> / <a href={sitePath(section.slug + '/')}>{section.title}</a></div>
   <header class="article-top">
-    <h1 data-pagefind-meta="title">{data.title}</h1>
+    <h1 data-pagefind-meta="title" data-pagefind-filter="Type:Article" data-pagefind-weight="10">{data.title}</h1>
   </header>
   <article class:list={['article-layout', { 'with-side': hasSide }]}>
-    <p class="article-lead">{data.summary}</p>
+    <p class="article-lead" data-pagefind-weight="2">{data.summary}</p>
     {contents.length > 0 && <nav class="toc article-contents" aria-labelledby="contents-heading" data-pagefind-ignore>
       <details open>
         <summary id="contents-heading">Contents</summary>
@@ -57,12 +57,12 @@ const hasSide = Boolean(data.figure || facts.length);
     </aside>}
     <div class="article-body">
       <div class="prose"><Content /></div>
-      {visualReferences.length > 0 && <section class="article-reference-section" aria-labelledby="visual-references-heading">
+      {visualReferences.length > 0 && <section class="article-reference-section" aria-labelledby="visual-references-heading" data-pagefind-ignore="all">
         <h2 id="visual-references-heading">Visual archives</h2>
         <p>Related collections in the visual archives.</p>
         <ul>{visualReferences.map(collection => <li><a href={sitePath('archives/#collection-' + collection.id)}>{collection.title}</a></li>)}</ul>
       </section>}
-      {related.length > 0 && <section class="article-reference-section" aria-labelledby="related-heading">
+      {related.length > 0 && <section class="article-reference-section" aria-labelledby="related-heading" data-pagefind-ignore="all">
         <h2 id="related-heading">See also</h2>
         <ul class="related-links" data-related-primary>{primaryRelated.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul>
         {moreRelated.length > 0 && <details class="related-more">

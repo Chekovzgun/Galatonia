@@ -19,7 +19,7 @@ export async function getStaticPaths() {
 const { section, articles } = Astro.props;
 ---
 <Site title={section.title} description={section.description} active={section.slug}>
-  <div class="breadcrumb"><a href={sitePath()}>Main Page</a> / {section.title}</div>
+  <div class="breadcrumb" data-pagefind-ignore="all"><a href={sitePath()}>Main Page</a> / {section.title}</div>
   <header class="article-top">
     <h1>{section.title}</h1>
     <p>{section.description}</p>
@@ -28,7 +28,7 @@ const { section, articles } = Astro.props;
   {section.slug === 'geography' && <Atlas />}
   {section.slug === 'calendar' && <Calendar />}
   {section.slug === 'archives' && <Gallery />}
-  {articles.length > 0 && <section>
+  {articles.length > 0 && <section data-pagefind-ignore="all">
     <h2>Articles</h2>
     <ul>
       {articles.map(entry => <li><a href={articlePath(entry.id)}>{entry.data.title}</a>
