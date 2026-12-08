@@ -19,7 +19,7 @@ const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic',
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
 const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon', 'archon-infantry-battalion', 'archon-battalion-headquarters-company', 'archon-combat-support-company', 'archon-logistics-company', 'archon-regiment', 'archon-division', 'archon-corps-and-field-army-headquarters', 'archon-military-communications', 'loretician-military-institutions', 'misan-military-institutions', 'gnomish-military-institutions', 'dwarven-communal-militias', 'algonian-military-institutions', 'mesomaic-military-institutions', 'thalassian-military-institutions'];
 const equipment = ['military-technology-and-equipment', 'firearms-of-the-known-world', 'artillery-of-the-known-world', 'military-transport-and-mechanisation', 'archon-military-equipment', 'ka12-rica', 'ka279-raw', 'ka7-rha', 'ra9-reap', 'ka17-b-amr', 'ka350-c-tmfg', 'ka36-t-pas', 'ka48-rudmig', 'ka10-carbine', 'archon-standard-rifleman-equipment', 'loretician-firearms', 'loretician-magical-ammunition', 'loretician-artillery-and-military-magic', 'loretician-military-detection-systems', 'misan-military-equipment', 'gnomish-military-golems', 'dwarven-defensive-equipment', 'algonian-military-equipment', 'mermaid-aquatic-military-equipment'];
-const figures = ['characters-and-historical-figures'];
+const figures = ['characters-and-historical-figures', 'algion'];
 routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment, ...figures].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
@@ -56,7 +56,7 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 // Validate the reciprocal relationship graph for all migrated batches.
 const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment, ...figures];
-assert.equal(articleIds.length, 143);
+assert.equal(articleIds.length, 144);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -632,7 +632,7 @@ for (const id of equipment.slice(1)) {
 }
 
 assert.equal(equipmentReferences, 233);
-assert.equal(routes.length, 156);
+assert.equal(routes.length, 157);
 assert.equal(new Set(articleIds).size, articleIds.length);
 
 const figuresOverview = await sourceArticle('characters-and-historical-figures');
@@ -642,7 +642,7 @@ assert.ok(figuresOverview.includes('/Galatonia/articles/aurora/'));
 assert.ok(figuresOverview.includes('/Galatonia/articles/algonian-tri-city-kingdom/'));
 assert.match(figuresOverview, /No sufficiently sourced contemporary character biographies have been recovered/);
 assert.ok((await sourceArticle('galatonia')).includes('/Galatonia/articles/characters-and-historical-figures/'));
-const figureReferenceCounts = [9];
+const figureReferenceCounts = [9, 6];
 let figureReferences = 0;
 for (const [index, id] of figures.entries()) {
   const source = await sourceArticle(id);
@@ -678,3 +678,12 @@ for (const [, date, title, eventId] of auroraReviewRows) {
   assert.equal(title, event.title);
 }
 console.log('Reviewed Aurora: 12 existing canonical historical references preserved; no duplicate article or route.');
+
+const algionSource = await sourceArticle('algion');
+assert.match(algionSource, /In 719 A\.Di\., Algion established the Algonian Tri-City Kingdom/);
+assert.match(algionSource, /They do not independently establish his personal responsibility for every subsequent policy/);
+assert.ok(figuresOverview.includes('/Galatonia/articles/algion/'));
+assert.ok((await sourceArticle('algonian-tri-city-kingdom')).includes('/Galatonia/articles/algion/'));
+assert.ok((await sourceArticle('league-of-principalities')).includes('/Galatonia/articles/algion/'));
+assert.equal(figures.length, 2);
+assert.equal(figureReferences, 15);

@@ -29,6 +29,7 @@ related:
   - master-historical-chronology
   - seleminism
   - church-of-the-one-eyed-serpent
+  - algion
 ---
 The **League of Principalities** was a historical confederation of Human principalities established principally by the Sofogos along the coastal regions of the Known World.
 
@@ -188,6 +189,8 @@ Its decline was associated with several interconnected circumstances:
 These circumstances contributed to the progressive deterioration of the League as an effective political confederation.
 
 ## Hero Algion
+
+See [Algion](/Galatonia/articles/algion/) for the dedicated historical biography.
 
 During the final period of the League's existence, the Human hero Algion emerged as a significant military and political figure.
 

@@ -21,6 +21,7 @@ related:
   - galatonia-in-1762
   - revitide
   - human-historical-chronology
+  - algion
 ---
 **Sodono** is one of the three constituent cities of the Algonian Tri-City Kingdom, alongside Rukia and Revitide.
 

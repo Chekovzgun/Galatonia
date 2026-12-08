@@ -71,10 +71,16 @@ Historical references establish the documented events, not unrecorded biographic
 - Earlier cultural context is retained and identified as repository-level material. The Great Peace's formal recognition of the Thalassian River Concord is supported by event-061. Aurora's ancestry beyond Elven identity, birth date, precise disappearance date and personal capabilities remain unspecified. No new original biographical transcript is claimed.
 - Existing article, related metadata and all historical rows preserved; index body cross-link and provenance qualifications added. No duplicate route or new character identity. 
 
+## FIG003 — Algion
+
+- Definitive events 097, 098, 101, 103, 104 and 105 establish the political background, campaigns of 706–714 A.Di., foundation in 719 A.Di. and subsequent consolidation. The earlier and later events contextualise his documented actions without establishing personal involvement or lifespan.
+- Existing national, League, Sofogos, city and Human historical chronology articles supply supplementary context. No newly recovered original biographical transcript is claimed.
+- Six exact canonical historical reference rows and nine reciprocal article relationships added. Dedicated biography linked from the figures index and the two relevant political articles. Personal details and constitutional title remain unestablished. No invented events or individual biography.
+
 ## Migration and acceptance
 
 Use the existing historical article convention, British spelling, placeholder status, source-backed infoboxes, reciprocal related metadata and project-base inline links. Preserve the master chronology, timeline data and active calendar. FIG002 is a review, not an additional migrated article. Link new entries only after creation; extend site checks to cover both new articles and the reviewed Aurora article without counting Aurora twice.
 
 After completing the roster, perform the structural and provenance audit, open a pull request, validate CI, obtain explicit author approval, merge and verify production deployment. No merge or deployment is authorised by this inventory.
 
-Status: FIG001 migrated and FIG002 reviewed; FIG003 biography pending. Contemporary character sources not recovered; roster remains provisional.
+Status: FIG001 and FIG003 migrated; FIG002 reviewed. Initial roster complete; consolidation audit, CI and explicit author approval pending. Contemporary character sources not recovered.

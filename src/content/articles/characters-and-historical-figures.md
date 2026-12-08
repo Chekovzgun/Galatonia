@@ -12,6 +12,7 @@ related:
   - aurora
   - algonian-tri-city-kingdom
   - master-historical-chronology
+  - algion
 ---
 **Characters and historical figures** comprise the individually identified people documented in the history and narrative material of [Galatonia](/Galatonia/articles/galatonia/). This index connects established historical accounts with dedicated biographical references, while preserving the distinction between historical events and personal details not established in the available sources.
 
@@ -20,7 +21,7 @@ related:
 | Figure | Documented identity and significance | Biography |
 | --- | --- | --- |
 | Aurora | Elven hero who united the participating peoples against the Demonic threat during the Age of Catastrophe. Aurora's disappearance marks 1 A.Di. | [Aurora](/Galatonia/articles/aurora/) |
-| Algion | Sofogos military leader whose campaigns preceded the foundation of the Algonian Tri-City Kingdom in 719 A.Di. | Dedicated biography pending migration |
+| Algion | Sofogos military leader whose campaigns preceded the foundation of the Algonian Tri-City Kingdom in 719 A.Di. | [Algion](/Galatonia/articles/algion/) |
 
 The definitive chronology dates Aurora's alliance to 30 B.A., the defeat of the principal Demonic forces to 2 B.A. and the Great Peace to 1 B.A. Aurora's disappearance marks the beginning of recorded history. The Oceanic Mermaid powers fought independently rather than submitting to Aurora's command.
 
