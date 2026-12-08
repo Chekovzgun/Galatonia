@@ -3593,6 +3593,495 @@
       "withheld": [
         "Working geography placing Rukia on middle hill is not master-chronology-confirmed. Exact city boundaries, municipal responsibilities, economic specialisations, royal succession, current officeholders, religious status within Algonia, resistance arrangements, current bloc diplomacy, force establishments, equipment specifications and classified projects remain unspecified. No current war inferred."
       ]
+    },
+    "dwarven-city-states": {
+      "sourcePath": "src/content/articles/dwarven-city-states.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "65777d5b37bbc254b02217095c49acf8f76d5089",
+      "historicalReferences": [
+        {
+          "date": "6300–6000 B.A.",
+          "title": "The First Reconstructed Dwarven Cities",
+          "id": "event-007"
+        },
+        {
+          "date": "4500 B.A.",
+          "title": "The Expansion of the Council of City Elders",
+          "id": "event-015"
+        },
+        {
+          "date": "3000 B.A.",
+          "title": "The Great Dwarven Emergence",
+          "id": "event-023"
+        },
+        {
+          "date": "2900–2700 B.A.",
+          "title": "The First Dwarven Surface City-States",
+          "id": "event-025"
+        },
+        {
+          "date": "650–550 B.A.",
+          "title": "The First Great Displacements",
+          "id": "event-048"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "47 A.Di.",
+          "title": "The First Great Human Refuge",
+          "id": "event-065"
+        },
+        {
+          "date": "126–174 A.Di.",
+          "title": "The Expansion of Inter-City Commerce",
+          "id": "event-068"
+        },
+        {
+          "date": "231–289 A.Di.",
+          "title": "The Revival of Dwarven Excavation and Manufacturing",
+          "id": "event-072"
+        },
+        {
+          "date": "426–481 A.Di.",
+          "title": "The Mechanical Workshop Movement",
+          "id": "event-085"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        },
+        {
+          "date": "817 A.Di.",
+          "title": "The First Powered Underground Railways",
+          "id": "event-111"
+        },
+        {
+          "date": "864–913 A.Di.",
+          "title": "The Expansion of Dwarven Passenger Railways",
+          "id": "event-118"
+        },
+        {
+          "date": "890–960 A.Di.",
+          "title": "The Deepening of Algonian–Dwarven Relations",
+          "id": "event-120"
+        },
+        {
+          "date": "1143–1176 A.Di.",
+          "title": "The Dwarven Gunpowder Mining Revolution",
+          "id": "event-133"
+        },
+        {
+          "date": "1249 A.Di.",
+          "title": "The Council on Explosive Safety",
+          "id": "event-137"
+        },
+        {
+          "date": "1368 A.Di.",
+          "title": "The First Practical Dwarven Automobile",
+          "id": "event-146"
+        },
+        {
+          "date": "1391–1435 A.Di.",
+          "title": "The Automobile Revolution",
+          "id": "event-147"
+        },
+        {
+          "date": "1644 A.Di.",
+          "title": "The Council of Commercial Neutrality",
+          "id": "event-178"
+        },
+        {
+          "date": "1742 A.Di.",
+          "title": "The Modernisation of the Underground Cities",
+          "id": "event-191"
+        },
+        {
+          "date": "1754 A.Di.",
+          "title": "The Council of Industrial Cooperation",
+          "id": "event-194"
+        },
+        {
+          "date": "1758 A.Di.",
+          "title": "The Continuing Search",
+          "id": "event-197"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.",
+      "withheld": [
+        "Specific funerary ceremonies, local variations, military establishments, defensive infrastructure and contemporary diplomacy with Loretician Empire unspecified. Local variations in Flag-bearer responsibilities and Human integration retained."
+      ]
+    },
+    "council-of-city-elders": {
+      "sourcePath": "src/content/articles/council-of-city-elders.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "4adfedc8e27c0b6c29c3b3ddd78efd6f4d5e1ce5",
+      "historicalReferences": [
+        {
+          "date": "6300–6000 B.A.",
+          "title": "The First Reconstructed Dwarven Cities",
+          "id": "event-007"
+        },
+        {
+          "date": "5400–5000 B.A.",
+          "title": "The Consolidation of Early Political Institutions",
+          "id": "event-011"
+        },
+        {
+          "date": "4500 B.A.",
+          "title": "The Expansion of the Council of City Elders",
+          "id": "event-015"
+        },
+        {
+          "date": "126–174 A.Di.",
+          "title": "The Expansion of Inter-City Commerce",
+          "id": "event-068"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "864–913 A.Di.",
+          "title": "The Expansion of Dwarven Passenger Railways",
+          "id": "event-118"
+        },
+        {
+          "date": "1249 A.Di.",
+          "title": "The Council on Explosive Safety",
+          "id": "event-137"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1644 A.Di.",
+          "title": "The Council of Commercial Neutrality",
+          "id": "event-178"
+        },
+        {
+          "date": "1754 A.Di.",
+          "title": "The Council of Industrial Cooperation",
+          "id": "event-194"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.",
+      "withheld": [
+        "Exact date of earliest inter-city deliberations unspecified. No universal policy concerning foreign residents, trade or military neutrality inferred. Voluntary attendance and situational compliance remain distinct."
+      ]
+    },
+    "mesomaic-matriarchy": {
+      "sourcePath": "src/content/articles/mesomaic-matriarchy.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "c5626b7be36d3884ce33f3c1f2fde3e5f89f9fb0",
+      "historicalReferences": [
+        {
+          "date": "4000–3850 B.A.",
+          "title": "The First Great Oceanic Confederations",
+          "id": "event-017"
+        },
+        {
+          "date": "3700–3450 B.A.",
+          "title": "The Wars of the Hundred Matriarchs",
+          "id": "event-018"
+        },
+        {
+          "date": "2150–1950 B.A.",
+          "title": "The Great Reef Consolidations",
+          "id": "event-031"
+        },
+        {
+          "date": "1500 B.A.",
+          "title": "The Rise of the Great Deepwater Houses",
+          "id": "event-038"
+        },
+        {
+          "date": "825–750 B.A.",
+          "title": "The Wars of the Southern Currents",
+          "id": "event-045"
+        },
+        {
+          "date": "550–400 B.A.",
+          "title": "The Disturbance of the Deep",
+          "id": "event-049"
+        },
+        {
+          "date": "145 B.A.",
+          "title": "The Battles of the Black Trenches",
+          "id": "event-052"
+        },
+        {
+          "date": "12–5 B.A.",
+          "title": "The Final Oceanic Campaigns",
+          "id": "event-059"
+        },
+        {
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations",
+          "id": "event-063"
+        },
+        {
+          "date": "37–62 A.Di.",
+          "title": "The First Coastal Wars",
+          "id": "event-064"
+        },
+        {
+          "date": "74 A.Di.",
+          "title": "The Establishment of the Coastal Labour Legions",
+          "id": "event-066"
+        },
+        {
+          "date": "148 A.Di.",
+          "title": "The Human Arena Commands",
+          "id": "event-069"
+        },
+        {
+          "date": "175–220 A.Di.",
+          "title": "The Emergence of Mesomaic Human Identity",
+          "id": "event-070"
+        },
+        {
+          "date": "238 A.Di.",
+          "title": "The Pact of the Great Depths",
+          "id": "event-073"
+        },
+        {
+          "date": "271–305 A.Di.",
+          "title": "The War of the Seven Deepwater Thrones",
+          "id": "event-075"
+        },
+        {
+          "date": "318 A.Di.",
+          "title": "The Foundation of the Mesomaic Matriarchy",
+          "id": "event-077"
+        },
+        {
+          "date": "342 A.Di.",
+          "title": "The Vote of Pursuance",
+          "id": "event-078"
+        },
+        {
+          "date": "371 A.Di.",
+          "title": "The First Great Mesomaic Census",
+          "id": "event-081"
+        },
+        {
+          "date": "472 A.Di.",
+          "title": "The Second Coastal Consolidation",
+          "id": "event-087"
+        },
+        {
+          "date": "603–669 A.Di.",
+          "title": "The Escalation of Maritime Restrictions",
+          "id": "event-095"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "886–921 A.Di.",
+          "title": "The Mesomaic Administrative Reforms",
+          "id": "event-119"
+        },
+        {
+          "date": "947 A.Di.",
+          "title": "The Debate of the Worthy Challenger",
+          "id": "event-122"
+        },
+        {
+          "date": "1254 A.Di.",
+          "title": "The Mesomaic Coastal Defence Programme",
+          "id": "event-138"
+        },
+        {
+          "date": "1438–1460 A.Di.",
+          "title": "The Growth of Hybrid Transport",
+          "id": "event-149"
+        },
+        {
+          "date": "1482 A.Di.",
+          "title": "The Mesomaic Military Review",
+          "id": "event-156"
+        },
+        {
+          "date": "1501–1530 A.Di.",
+          "title": "The Development of Hybrid Coastal Defences",
+          "id": "event-157"
+        },
+        {
+          "date": "1608 A.Di.",
+          "title": "The Mesomaic Coastal Settlement Reforms",
+          "id": "event-166"
+        },
+        {
+          "date": "1631 A.Di.",
+          "title": "The Question of Human Command",
+          "id": "event-176"
+        },
+        {
+          "date": "1656 A.Di.",
+          "title": "The Modernisation of the Mesomaic Fleet",
+          "id": "event-179"
+        },
+        {
+          "date": "1712 A.Di.",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "id": "event-185"
+        },
+        {
+          "date": "1725 A.Di.",
+          "title": "The Growth of Mesomaic Human Communities",
+          "id": "event-187"
+        },
+        {
+          "date": "1746 A.Di.",
+          "title": "The Mesomaic Succession Settlement",
+          "id": "event-192"
+        },
+        {
+          "date": "1760 A.Di.",
+          "title": "The Deepwater Security Assessment",
+          "id": "event-198"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.",
+      "withheld": [
+        "Exact numbers of officeholders per rank and contemporary diplomatic relationship with Concord unspecified. Historical rivalry with Algonia does not establish current war. Two-thirds approval requirement and Human eligibility constraints preserved."
+      ]
+    },
+    "thalassian-concord": {
+      "sourcePath": "src/content/articles/thalassian-concord.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "1319cffc86206ee77cfa24a13ae7a37429555be7",
+      "historicalReferences": [
+        {
+          "date": "4800–4200 B.A.",
+          "title": "The Expansion of Regional Communities",
+          "id": "event-013"
+        },
+        {
+          "date": "1900 B.A.",
+          "title": "The Riverine Trading Passages",
+          "id": "event-034"
+        },
+        {
+          "date": "1750–1550 B.A.",
+          "title": "The First Estuary Disputes",
+          "id": "event-036"
+        },
+        {
+          "date": "1100–950 B.A.",
+          "title": "The Misantha Passage Conflicts",
+          "id": "event-043"
+        },
+        {
+          "date": "900 B.A.",
+          "title": "The Establishment of Mixed River Markets",
+          "id": "event-044"
+        },
+        {
+          "date": "45 B.A.",
+          "title": "The Misantha Crisis",
+          "id": "event-054"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "405–450 A.Di.",
+          "title": "The Riverine Alliance Period",
+          "id": "event-084"
+        },
+        {
+          "date": "503–529 A.Di.",
+          "title": "The Wars of the Broken Confluence",
+          "id": "event-090"
+        },
+        {
+          "date": "783–816 A.Di.",
+          "title": "The Republican River Skirmishes",
+          "id": "event-109"
+        },
+        {
+          "date": "829 A.Di.",
+          "title": "The Confluence Trade Agreements",
+          "id": "event-112"
+        },
+        {
+          "date": "981–1014 A.Di.",
+          "title": "The River Wars of Three Currents",
+          "id": "event-125"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1362 A.Di.",
+          "title": "The War of the Five Tributaries",
+          "id": "event-145"
+        },
+        {
+          "date": "1547 A.Di.",
+          "title": "The Confluence Industrial Disputes",
+          "id": "event-160"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1674 A.Di.",
+          "title": "The Second Confluence Trade Expansion",
+          "id": "event-181"
+        },
+        {
+          "date": "1691–1703 A.Di.",
+          "title": "The Northern Tributary Conflicts",
+          "id": "event-183"
+        },
+        {
+          "date": "1738 A.Di.",
+          "title": "The Confluence Neutrality Disputes",
+          "id": "event-189"
+        },
+        {
+          "date": "1757 A.Di.",
+          "title": "The Misantha Border Incidents",
+          "id": "event-196"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. Recognition in 1 B.A. is not a founding date; no specific Concord role in the Second Demonic Incursion is established. No new boundaries, dates or current conflicts are assigned.",
+      "withheld": [
+        "Exact founding date and individual temporary league membership, Assembly procedures, jurisdiction, religious institutions, industrial capabilities and commercial arrangements, navigation and defence agreements, and contemporary Mesomaic diplomacy unspecified. No specific Concord role in Second Demonic Incursion established. Recognition in 1 B.A. is not a founding date."
+      ]
     }
   }
 }
