@@ -182,7 +182,7 @@ function historicalRows(id, article) {
   for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
   return rows;
 }
-for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14],['ozimanthus',4],['forusins',4],['lekoa',4],['oceanic-mermaids',27],['river-mermaids',22],['nations-and-civilisations',20],['daelilai',6],['lorelei-conclaves',6],['loretician-empire',17],['arkos-empire',11]]) {
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14],['ozimanthus',4],['forusins',4],['lekoa',4],['oceanic-mermaids',27],['river-mermaids',22],['nations-and-civilisations',20],['daelilai',6],['lorelei-conclaves',6],['loretician-empire',17],['arkos-empire',11],['misan-republic',13],['cradle-parliament',19],['league-of-principalities',13],['algonian-tri-city-kingdom',14]]) {
   assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
   const publicArticle = await sourceArticle(id);
   const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
@@ -971,3 +971,18 @@ assert.match(await sourceArticle('loretician-empire'), /hereditary Imperial Matr
 assert.match(await sourceArticle('arkos-empire'), /843–851 A\.Di\./);
 assert.match(await sourceArticle('arkos-empire'), /852 A\.Di\./);
 console.log('Verified R05 early political history and retained historical mappings.');
+
+// R05 continental institutions: retain distinct forms of government and provenance.
+for (const id of ["misan-republic","cradle-parliament","league-of-principalities","algonian-tri-city-kingdom"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Canonical historical reference|references and editorial scope|reserved for further|reserved for dedicated|available material|earlier drafts?|earlier geographical draft|working geography|source verification|dedicated equipment reference|dedicated historical biography/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('misan-republic'), /population votes to determine which political party governs/);
+assert.match(await sourceArticle('misan-republic'), /does not, by itself, establish political subordination/);
+assert.match(await sourceArticle('cradle-parliament'), /individual communities retain the ability to reject a proposal/);
+assert.match(await sourceArticle('cradle-parliament'), /not a conventional sovereign nation-state/);
+assert.match(await sourceArticle('league-of-principalities'), /Principality of Princes/);
+assert.match(await sourceArticle('algonian-tri-city-kingdom'), /Rukia, Sodono and Revitide/);
+assert.match(await sourceArticle('algonian-tri-city-kingdom'), /719 A\.Di\./);
+console.log('Verified continental institutional distinctions and historical mappings.');

@@ -52,7 +52,7 @@ The Cradle Parliament does not constitute a centralised sovereign government. It
 
 ### The Cradle Forum
 
-The origins of the Parliament can be traced to the Cradle Forum, an informal system of communication between individual Gnomes.
+The origins of the Parliament can be traced to the [Cradle Forum](/Galatonia/history/#event-029), an informal system of communication between individual Gnomes.
 
 Gnomes employed messenger golems to carry written questions to individuals possessing relevant expertise. These golems would subsequently return with answers.
 
@@ -64,7 +64,7 @@ The development of bird-like messenger golems subsequently improved the efficien
 
 As communication between individual Gnomes increased, those possessing similar professional interests, expertise and ideological positions began to associate with one another.
 
-These associations gradually developed into unions.
+These associations gradually developed into [voluntary unions](/Galatonia/history/#event-033).
 
 Membership did not inherently establish subordination to another individual. Instead, unions provided a means through which like-minded Gnomes could cooperate, exchange information and represent shared interests.
 
@@ -80,9 +80,7 @@ This wartime experience demonstrated the utility of organised professional delib
 
 ### Aux Letter Sender
 
-See [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) for the device's historical and technological development.
-
-The invention of the Aux Letter Sender substantially improved communication between Gnomish communities.
+The [invention](/Galatonia/history/#event-074) of the [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) substantially improved communication between Gnomish communities.
 
 The technology allowed writing upon one sheet of paper to be transmitted magically to a corresponding linked sheet.
 
@@ -102,7 +100,7 @@ A party speaker did not necessarily constitute the leader of that party. The pos
 
 ## Formation of blocs
 
-As parliamentary institutions developed, individual parties began forming larger blocs based upon complementary expertise and shared interests.
+Following the [institutionalisation of the Cradle Parliament](/Galatonia/history/#event-083) (400–480 A.Di.), individual parties began forming larger blocs based upon complementary expertise and shared interests.
 
 For example, parties representing weapons engineers, warriors, martial artists and physical endurance specialists might recognise the advantages of mutual consultation.
 
@@ -117,7 +115,7 @@ Illustrative blocs include:
 | Farmers Bloc | Agriculture and food production |
 | Enterprise Bloc | Business and enterprise |
 
-These examples illustrate the principle of professional organisation rather than an exhaustive or permanent list of parliamentary blocs.
+The composition of blocs reflects shared interests and complementary expertise.
 
 ## Political organisation
 
@@ -132,7 +130,7 @@ The Cradle Parliament operates through several interconnected levels of represen
 | Blocs | Coordinate parties possessing complementary expertise |
 | Parliament | Facilitate deliberation, collective consultation and representation |
 
-Unions represent an important historical stage in the development of the parliamentary system. They should not necessarily be understood as a mandatory administrative tier beneath every contemporary political party.
+Unions were an important historical stage in parliamentary development, rather than a mandatory administrative tier beneath every contemporary political party.
 
 ## Authority and decision-making
 
@@ -156,7 +154,7 @@ Diplomatic representation depends upon the nature of the matter under considerat
 
 A military matter may involve representatives associated with the War Bloc, whereas commercial negotiations may require representatives possessing economic or entrepreneurial expertise.
 
-Consequently, diplomatic agreements involving particular Gnomish blocs or communities should not automatically be interpreted as binding upon every Gnome or settlement within the Cradle.
+Diplomatic agreements involving particular Gnomish blocs or communities are not necessarily binding upon every Gnome or settlement within the Cradle.
 
 The precise scope of representation depends upon the parties concerned and the nature of the agreement.
 
@@ -188,32 +186,4 @@ By 1762 A.Di., the Cradle Parliament remains the principal framework through whi
 
 Its continued existence reflects the distinctive relationship between individual autonomy, economic competition, professional expertise and collective cooperation within Gnomish society.
 
-Although it performs functions commonly associated with national governments, the Cradle Parliament should not be classified as a conventional sovereign nation-state.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 5000–4600 B.A. | [The Arrival of Paradisian Refugees in the Cradle](/Galatonia/history/#event-012) |
-| 4200–3800 B.A. | [The Institutionalisation of Human Indentured Servitude](/Galatonia/history/#event-016) |
-| 2600–2300 B.A. | [The Exploitation of Gnomes Abroad](/Galatonia/history/#event-026) |
-| 2300–2000 B.A. | [The First Cradle Diplomatic Forum](/Galatonia/history/#event-029) |
-| 2000–1600 B.A. | [The Rise of Gnomish Voluntary Unions](/Galatonia/history/#event-033) |
-| 1600–1300 B.A. | [The Expansion of Messenger Networks](/Galatonia/history/#event-037) |
-| 1300–1000 B.A. | [The Cradle's Diplomatic Recognition](/Galatonia/history/#event-041) |
-| 30–20 B.A. | [The Gnomish Military Forum](/Galatonia/history/#event-056) |
-| 180–260 A.Di. | [The Rise of Gnomish Ideological Unions](/Galatonia/history/#event-071) |
-| 260–340 A.Di. | [The Invention of the Aux Letter Sender](/Galatonia/history/#event-074) |
-| 340–400 A.Di. | [The Emergence of Gnomish Parties](/Galatonia/history/#event-079) |
-| 400–480 A.Di. | [The Institutionalisation of the Cradle Parliament](/Galatonia/history/#event-083) |
-| 480–560 A.Di. | [The Emergence of Specialist Blocs](/Galatonia/history/#event-088) |
-| 580–680 A.Di. | [The Expansion of Specialist Diplomacy](/Galatonia/history/#event-093) |
-| 680–760 A.Di. | [The Convention of Expert Deference](/Galatonia/history/#event-099) |
-| 1461–1470 A.Di. | [The Approach of the Bushfire War](/Galatonia/history/#event-150) |
-| 1471 A.Di. | [The Outbreak of the Bushfire War](/Galatonia/history/#event-151) |
-| 1476 A.Di. | [The Conclusion of the Bushfire War](/Galatonia/history/#event-154) |
-| 1756–1761 A.Di. | [The Intensification of Strategic Competition](/Galatonia/history/#event-195) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.
+Although it performs functions commonly associated with national governments, the Cradle Parliament is not a conventional sovereign nation-state.

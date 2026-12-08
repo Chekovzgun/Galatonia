@@ -3254,6 +3254,345 @@
       "withheld": [
         "Exact castle administration, succession and universal legal code unspecified. Retained three civil wars, hierarchy and Great Settlement distinct from 852 foundation."
       ]
+    },
+    "misan-republic": {
+      "sourcePath": "src/content/articles/misan-republic.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "028bac9742cdcd099cb77519a5d8dd6743cd2d4b",
+      "historicalReferences": [
+        {
+          "date": "3500–2900 B.A.",
+          "title": "The Growth of the Misantha Settlements",
+          "id": "event-020"
+        },
+        {
+          "date": "1250–950 B.A.",
+          "title": "The Consolidation of the Daelilai Successor States",
+          "id": "event-042"
+        },
+        {
+          "date": "1100–950 B.A.",
+          "title": "The Misantha Passage Conflicts",
+          "id": "event-043"
+        },
+        {
+          "date": "900 B.A.",
+          "title": "The Establishment of Mixed River Markets",
+          "id": "event-044"
+        },
+        {
+          "date": "45 B.A.",
+          "title": "The Misantha Crisis",
+          "id": "event-054"
+        },
+        {
+          "date": "431–490 A.Di.",
+          "title": "The Expansion of the Misantha Trading Cities",
+          "id": "event-086"
+        },
+        {
+          "date": "751–760 A.Di.",
+          "title": "The Second Demonic Incursion",
+          "id": "event-106"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "762–810 A.Di.",
+          "title": "The Consolidation of the Misan Republic",
+          "id": "event-108"
+        },
+        {
+          "date": "783–816 A.Di.",
+          "title": "The Republican River Skirmishes",
+          "id": "event-109"
+        },
+        {
+          "date": "829 A.Di.",
+          "title": "The Confluence Trade Agreements",
+          "id": "event-112"
+        },
+        {
+          "date": "981–1014 A.Di.",
+          "title": "The River Wars of Three Currents",
+          "id": "event-125"
+        },
+        {
+          "date": "1757 A.Di.",
+          "title": "The Misantha Border Incidents",
+          "id": "event-196"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.",
+      "withheld": [
+        "Earlier draft accounts of dangerous aquatic creatures and Mermaid hunting parties were explicitly unverified and are withheld, not rejected as canon. Exact council portfolios, Presider term and succession, government/mercenary division of responsibilities, procurement, mercenary organisations, Concord agreements and Archon diplomacy remain unspecified. No contemporary hostility inferred."
+      ]
+    },
+    "cradle-parliament": {
+      "sourcePath": "src/content/articles/cradle-parliament.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "a6fd0e9771212ee4d7cf63a2d48684eae9bc4f42",
+      "historicalReferences": [
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "2600–2300 B.A.",
+          "title": "The Exploitation of Gnomes Abroad",
+          "id": "event-026"
+        },
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "2000–1600 B.A.",
+          "title": "The Rise of Gnomish Voluntary Unions",
+          "id": "event-033"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "1300–1000 B.A.",
+          "title": "The Cradle's Diplomatic Recognition",
+          "id": "event-041"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "180–260 A.Di.",
+          "title": "The Rise of Gnomish Ideological Unions",
+          "id": "event-071"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "340–400 A.Di.",
+          "title": "The Emergence of Gnomish Parties",
+          "id": "event-079"
+        },
+        {
+          "date": "400–480 A.Di.",
+          "title": "The Institutionalisation of the Cradle Parliament",
+          "id": "event-083"
+        },
+        {
+          "date": "480–560 A.Di.",
+          "title": "The Emergence of Specialist Blocs",
+          "id": "event-088"
+        },
+        {
+          "date": "580–680 A.Di.",
+          "title": "The Expansion of Specialist Diplomacy",
+          "id": "event-093"
+        },
+        {
+          "date": "680–760 A.Di.",
+          "title": "The Convention of Expert Deference",
+          "id": "event-099"
+        },
+        {
+          "date": "1461–1470 A.Di.",
+          "title": "The Approach of the Bushfire War",
+          "id": "event-150"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1756–1761 A.Di.",
+          "title": "The Intensification of Strategic Competition",
+          "id": "event-195"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.",
+      "withheld": [
+        "Illustrative bloc names retained as examples, not a permanent exhaustive list. No compulsory union hierarchy or universal diplomatic authority inferred."
+      ]
+    },
+    "league-of-principalities": {
+      "sourcePath": "src/content/articles/league-of-principalities.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "f715fc321f551e24bd503e4971fd21f480a2f6e2",
+      "historicalReferences": [
+        {
+          "date": "3600–2900 B.A.",
+          "title": "The Development of the Sofogos Principalities",
+          "id": "event-019"
+        },
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "2450 B.A.",
+          "title": "The Beginning of Organised League–Mermaid Warfare",
+          "id": "event-027"
+        },
+        {
+          "date": "2300 B.A.",
+          "title": "The Agreements of the Outer Shoals",
+          "id": "event-030"
+        },
+        {
+          "date": "1350–1150 B.A.",
+          "title": "The Era of Maritime Accommodation",
+          "id": "event-040"
+        },
+        {
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations",
+          "id": "event-063"
+        },
+        {
+          "date": "37–62 A.Di.",
+          "title": "The First Coastal Wars",
+          "id": "event-064"
+        },
+        {
+          "date": "603–669 A.Di.",
+          "title": "The Escalation of Maritime Restrictions",
+          "id": "event-095"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.",
+      "withheld": [
+        "Leadership selection procedure unspecified. Rukia's middle-hill position is working geography, not established by master chronology; capital and holy-city status retained."
+      ]
+    },
+    "algonian-tri-city-kingdom": {
+      "sourcePath": "src/content/articles/algonian-tri-city-kingdom.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "9a85cba9e07c9c3a821fe5d0c0ec96c18eaaae20",
+      "historicalReferences": [
+        {
+          "date": "3600–2900 B.A.",
+          "title": "The Development of the Sofogos Principalities",
+          "id": "event-019"
+        },
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        },
+        {
+          "date": "790–842 A.Di.",
+          "title": "The Growth of Resistance in Arkos",
+          "id": "event-110"
+        },
+        {
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "id": "event-114"
+        },
+        {
+          "date": "853–900 A.Di.",
+          "title": "The First Archonal Reforms",
+          "id": "event-117"
+        },
+        {
+          "date": "890–960 A.Di.",
+          "title": "The Deepening of Algonian–Dwarven Relations",
+          "id": "event-120"
+        },
+        {
+          "date": "960–1040 A.Di.",
+          "title": "The Development of Algonian Specialised Forces",
+          "id": "event-124"
+        },
+        {
+          "date": "1734 A.Di.",
+          "title": "The Strengthening of Algonian–Dwarven Friendship",
+          "id": "event-188"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.",
+      "withheld": [
+        "Working geography placing Rukia on middle hill is not master-chronology-confirmed. Exact city boundaries, municipal responsibilities, economic specialisations, royal succession, current officeholders, religious status within Algonia, resistance arrangements, current bloc diplomacy, force establishments, equipment specifications and classified projects remain unspecified. No current war inferred."
+      ]
     }
   }
 }

@@ -60,21 +60,19 @@ Its continued sovereignty rests partly upon close relationships with the Archon 
 
 Algonia traces its political origins to the Sofogos-associated [League of Principalities](/Galatonia/articles/league-of-principalities/), a confederation of Human principalities formed principally to resist Mermaid aggression.
 
-The League suffered a decisive defeat against the Mesomaic Matriarchy in the War of the Seas in 676 A.Di. Coastal territorial losses, reparations, continued inland pressure and competition between constituent princes undermined its political cohesion.
+The League suffered a decisive defeat against the Mesomaic Matriarchy in the [War of the Seas](/Galatonia/history/#event-097) in 676 A.Di. Coastal territorial losses, reparations, continued inland pressure and competition between constituent princes undermined its political cohesion.
 
 The League continued to exist after its defeat, but its deteriorating political circumstances preceded the emergence of Algion.
 
 ### Hero Algion
 
-See [Algion](/Galatonia/articles/algion/) for the dedicated historical biography.
+[Algion](/Galatonia/articles/algion/) emerged as a Human military and political figure during the final period of the League. His victories against Gnomish Golem Formations and Elven warriors form part of his historical legacy.
 
-Algion emerged as a Human military and political figure during the final period of the League. His victories against Gnomish Golem Formations and Elven warriors form part of his historical legacy.
-
-The League was eventually dissolved under Algion, and the Algonian Tri-City Kingdom was established in its place. The League dissolved in 715–719 A.Di., and the Kingdom was established in 719 A.Di.
+The League [dissolved in 715–719 A.Di.](/Galatonia/history/#event-104), and Algion established the Kingdom in its place in 719 A.Di.
 
 ## Geography and constituent cities
 
-Algonia is located southeast of the Archon Sphere. Unlike the extensive territories of neighbouring civilisations, its political identity centres upon three constituent cities. The definitive chronology identifies three fortified hilltop cities, with Rukia as the capital. The earlier geographical draft places Rukia in the middle; this precise relative arrangement is not established by the master chronology.
+Algonia is located southeast of the Archon Sphere. Unlike the extensive territories of neighbouring civilisations, its political identity centres upon three constituent cities. Its three fortified hilltop cities include Rukia, the capital.
 
 | City | Historical significance |
 | --- | --- |
@@ -82,21 +80,19 @@ Algonia is located southeast of the Archon Sphere. Unlike the extensive territor
 | [Sodono](/Galatonia/articles/sodono/) | Constituent city of the Kingdom |
 | [Revitide](/Galatonia/articles/revitide/) | Constituent city of the Kingdom |
 
-The precise boundaries, municipal responsibilities and economic specialisations of the three cities remain reserved for dedicated geographical articles.
-
 ## Political organisation
 
 The establishment of Algonia marked a transition from the League's confederation of competing princes to a kingdom centred upon three cities.
 
-The Kingdom maintains an exclusively Human political identity. Its precise royal succession arrangements, relationship between the monarchy and municipal authorities, and contemporary officeholders remain unspecified.
+The Kingdom maintains an exclusively Human political identity.
 
-Algonia's sovereignty should be distinguished from the wider distribution of Human communities throughout the Known World.
+Human communities throughout the Known World extend beyond Algonia's sovereign territory.
 
 ## Population and culture
 
 Algonian history is closely associated with the Sofogos, whose coastal communities developed traditions of technology, faith and independent Human political organisation.
 
-Sofogos identity is ethnocultural rather than national. Not all Sofogos are Algonian citizens, and Algonian nationality should not be treated as synonymous with Sofogos identity.
+Sofogos identity is ethnocultural rather than national. Not all Sofogos are Algonian citizens, and Algonian nationality and Sofogos identity are distinct.
 
 The Kingdom's historical experience reflects the wider struggles of Humans following the Great Human Diaspora.
 
@@ -106,7 +102,7 @@ Selemina occupies an important position within Sofogos religious tradition. Foll
 
 Rukia is the capital and an important holy centre of Selemina. Faith Magic associated with Selemina strengthens courage, will and belief among affected allies, requiring continued concentration.
 
-The Church of the One-Eyed Serpent represents a recognised minority religious tradition among the wider Sofogos population. Its precise institutional standing within Algonia remains unspecified.
+The Church of the One-Eyed Serpent represents a recognised minority religious tradition among the wider Sofogos population.
 
 ## International relations
 
@@ -130,13 +126,9 @@ Algonia remains ideologically opposed to Gnomish culture, particularly in the co
 
 It frequently funds resistance movements in Gnomish civilisation. Such opposition should be distinguished from hostility towards every individual Gnome.
 
-The precise arrangements of these movements and the contemporary diplomatic status of particular Gnomish blocs remain unspecified.
-
 ### Mesomaic Matriarchy
 
 The historical relationship between Algonia and the Mesomaic Matriarchy is shaped by the League's defeat and loss of coastal territories.
-
-The existence of this historical rivalry does not establish that a war is active in 1762 A.Di.
 
 ## Military institutions and technology
 
@@ -144,31 +136,8 @@ Algonian military development emphasises specialised forces rather than replicat
 
 Its technological repertoire encompasses carbines, rifles, shotguns, larger-calibre firearms and magically enhanced equipment. Algonia commissions equipment from allied civilisations while maintaining domestic research and development capabilities.
 
-The Kingdom's military-industrial relationships with its allies complement its own specialised technological development. See [Algonian Military Equipment](/Galatonia/articles/algonian-military-equipment/) for the documented equipment repertoire. Detailed force establishments, equipment specifications and classified projects remain unestablished.
+The Kingdom's military-industrial relationships with its allies complement its own specialised technological development. The [Algonian military equipment](/Galatonia/articles/algonian-military-equipment/) repertoire reflects these relationships.
 
 ## Contemporary significance
 
 By 1762 A.Di., Algonia remains the sole exclusively Human kingdom. Its three-city political structure, diplomatic relationships, resistance to Gnomish cultural practices and specialised military traditions distinguish it from the other political entities of the Known World.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 3600–2900 B.A. | [The Development of the Sofogos Principalities](/Galatonia/history/#event-019) |
-| 2900–2500 B.A. | [The Formation of the Sofogos League](/Galatonia/history/#event-024) |
-| 676 A.Di. | [The War of the Seas](/Galatonia/history/#event-097) |
-| 677–690 A.Di. | [The Great Coastal Displacement](/Galatonia/history/#event-098) |
-| 691–705 A.Di. | [The Inland Encroachment Wars](/Galatonia/history/#event-101) |
-| 706–714 A.Di. | [The Campaigns of Algion](/Galatonia/history/#event-103) |
-| 715–719 A.Di. | [The Dissolution of the League and Foundation of Algonia](/Galatonia/history/#event-104) |
-| 720–750 A.Di. | [The Consolidation of Algonia](/Galatonia/history/#event-105) |
-| 790–842 A.Di. | [The Growth of Resistance in Arkos](/Galatonia/history/#event-110) |
-| 843–851 A.Di. | [The Third Arkos Civil War](/Galatonia/history/#event-114) |
-| 853–900 A.Di. | [The First Archonal Reforms](/Galatonia/history/#event-117) |
-| 890–960 A.Di. | [The Deepening of Algonian–Dwarven Relations](/Galatonia/history/#event-120) |
-| 960–1040 A.Di. | [The Development of Algonian Specialised Forces](/Galatonia/history/#event-124) |
-| 1734 A.Di. | [The Strengthening of Algonian–Dwarven Friendship](/Galatonia/history/#event-188) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.
