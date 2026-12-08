@@ -13,13 +13,13 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 | R05 Peoples, nations and geography | Complete |
 | R06 Religion, magic and technology | Complete |
 | R07 Military institutions and equipment | Complete — CI passed |
-| R08 Historical figures and remaining pages | Complete — article scope; latest CI pending |
-| R09 Whole-site quality assurance | Pending |
+| R08 Historical figures and remaining pages | Complete — CI passed |
+| R09 Whole-site quality assurance | In progress — baseline integrity audit |
 | R10 Consolidation and review handover | Pending |
 
 ## Article tracker
 
-Fully reviewed: 144 / 144 (all migrated articles reconciled exactly against the site roster; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
+Fully reviewed: 144 / 144 (all migrated articles reconciled exactly against the site roster; article refinement CI passed). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -334,3 +334,10 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - Exact previous head a429bf7bff694300776d911c0cf32585a11ce441 passed workflow 48097202518. R07 complete.
 - 726e8594b6998b4be85400ea7901caa4364bb528: refined characters-and-historical-figures and algion, retaining the established historical actions of Aurora and Algion without adding personal biography or contemporary characters. Original roster limitations and biographical uncertainties preserved in the baseline and internal editorial records. All 15 historical mappings checked against canonical dates and titles, baseline source blobs and body article links verified, related metadata unchanged. Five affected direct assertions passed precommit. No new people, events, artwork, routes or canon. Original conversation transcripts not independently recovered.
 - Exact 144/144 article roster reconciled with the internal ledger, no missing or additional article IDs; all 1347 historical mappings retained. Added CI assertions for exact roster coverage and mapping total. R08 article scope complete, latest CI pending. Earlier R02/R03 interface copy and history-index work retained; re-audit all generated pages, related links, search, timeline, archive and calendar during R09. Actual mobile and desktop rendered inspection remains outstanding. Next: validate exact head CI, begin whole-site QA with source/metadata integrity, generated-page editorial audit and rendered checks as available. PR #15 remains draft; production unchanged.
+
+## Manual session 43 — R09 baseline integrity audit
+
+- Exact previous head f88bb791caadbb2907ad01a57244e271ca5cdde8 passed workflow 48097653339; R08 complete.
+- Independently retrieved complete, untruncated Git trees for baseline and current head. All 145 Markdown article files retained, including 144 migrated reference articles and the separate history-index guide. Verified all 144 ledger source paths and exact baseline blob SHAs; all 1347 ledger historical mappings match canonical event IDs, titles and dates, with no duplicates per article. Nine pre-existing protected source/public/timeline/gallery blobs unchanged. No deleted baseline files. Calendar data differs from original empty configuration as approved in R04: 12 month names and seven weekdays present; epoch/leap calculation remains disabled. Sampled seven baseline articles, exact historical row equality passed. Existing CI passed reciprocal graph checks; exact baseline relationship comparison awaits new CI.
+- 07f8d1bfb28073a7c7b02d899ad1ff4b38790e58: added scripts/check-baseline.mjs, comparing all original article rows, source blobs, internal section/status and exact related metadata sets, totals of 1347 mappings and 2380 reciprocal references, exact article roster and original timeline/gallery bytes. CI checkout now fetches full history and runs the baseline audit after existing tests; deployment conditions unchanged. New regression script not yet executed in this session; CI pending. No changes to articles, visual assets or canon in this cohort.
+- 144/144 refined; R09 in progress. Next: check exact head CI and correct any baseline integrity discrepancy before proceeding to whole-site public editorial language and related navigation audit. Actual desktop/mobile rendered inspection and interactive testing remain outstanding. PR #15 draft, production unchanged.
