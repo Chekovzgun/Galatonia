@@ -687,3 +687,42 @@ assert.ok((await sourceArticle('algonian-tri-city-kingdom')).includes('/Galatoni
 assert.ok((await sourceArticle('league-of-principalities')).includes('/Galatonia/articles/algion/'));
 assert.equal(figures.length, 2);
 assert.equal(figureReferences, 15);
+
+
+// Batch 12 — verify archive collection links in both directions.
+const visualCollections = JSON.parse(await readFile(new URL('../src/data/visual-collections.json', import.meta.url), 'utf8'));
+const visualGallery = JSON.parse(await readFile(new URL('../src/data/gallery.json', import.meta.url), 'utf8'));
+const archivePage = await readFile(new URL('archives/index.html', root), 'utf8');
+assert.equal(visualCollections.length, 5);
+assert.equal(new Set(visualCollections.map(c => c.id)).size, visualCollections.length);
+let visualLinks = 0;
+for (const collection of visualCollections) {
+  assert.match(collection.id, /^[a-z0-9-]+$/);
+  assert.ok(collection.title.trim() && collection.description.trim());
+  assert.ok(collection.articles.length);
+  assert.equal(new Set(collection.articles).size, collection.articles.length);
+  assert.ok(archivePage.includes('id="collection-' + collection.id + '"'));
+  for (const id of collection.articles) {
+    assert.ok(articleIds.includes(id), 'Unknown visual collection article: ' + id);
+    assert.ok(archivePage.includes('href="' + base + 'articles/' + id + '/"'));
+    const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+    assert.ok(html.includes('href="' + base + 'archives/#collection-' + collection.id + '"'), 'Missing visual archive backlink: ' + id);
+    visualLinks++;
+  }
+}
+assert.equal(visualLinks, 17);
+for (const id of articleIds.filter(id => !visualCollections.some(c => c.articles.includes(id)))) {
+  const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+  assert.ok(!html.includes('id="visual-references-heading"'), 'Unexpected visual references section: ' + id);
+}
+if (!visualGallery.length) {
+  assert.match(archivePage, /Original image files are awaiting recovery and verification/);
+  assert.match(archivePage, /No illustrations are currently published in this gallery/);
+} else {
+  for (const image of visualGallery) {
+    assert.ok(image.src && image.alt?.trim() && image.caption?.trim());
+    assert.ok(archivePage.includes('src="' + base + image.src.replace(/^\/+/, '') + '"'));
+    if (image.article) assert.ok(articleIds.includes(image.article));
+  }
+}
+console.log('Verified ' + visualCollections.length + ' visual collections, ' + visualLinks + ' bidirectional article associations and ' + visualGallery.length + ' published gallery images.');
