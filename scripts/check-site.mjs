@@ -716,8 +716,8 @@ for (const id of articleIds.filter(id => !visualCollections.some(c => c.articles
   assert.ok(!html.includes('id="visual-references-heading"'), 'Unexpected visual references section: ' + id);
 }
 if (!visualGallery.length) {
-  assert.match(archivePage, /Original image files are awaiting recovery and verification/);
-  assert.match(archivePage, /No illustrations are currently published in this gallery/);
+  assert.ok(!archivePage.includes('class="gallery"'), 'Empty visual gallery must not render image frames');
+  assert.ok(!archivePage.includes('awaiting recovery and verification'), 'Public archive must not expose editorial recovery status');
 } else {
   for (const image of visualGallery) {
     assert.ok(image.src && image.alt?.trim() && image.caption?.trim());
