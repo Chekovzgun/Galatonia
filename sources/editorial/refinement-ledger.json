@@ -1,0 +1,174 @@
+{
+  "articles": {
+    "ka12-rica": {
+      "sourcePath": "src/content/articles/ka12-rica.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "4f5d5ac55946748f1d399d20795e63e82616218a",
+      "historicalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "The initial migration recorded attributed source leads from 23 November 2026 at 20:59:40 UTC and 21:04:37 UTC for the full designation and equipment characteristics. The consolidation audit did not independently recover the original wording establishing the expanded Ka12 designation or manufacturer attribution; these are retained as earlier-summary material, not freshly verified author statements. The earlier assistant codex of 24 November 2026 at 02:11:57 UTC supplies supplementary consolidated descriptions, including wooden furniture, a fixed magazine and the rifle's institutional role. These are recovered attributed passages and a prior consolidation, not an independently authenticated complete transcript.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Historical references contextualise technological development rather than dating the Ka12 itself.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new technical specifications, ammunition allocations, manufacturers or model introduction dates are assigned.",
+      "withheld": [
+        "Expanded name Ka12 Rudinsger Individual Combat Arms Rifle; Rudinsger as state-owned manufacturer: earlier summaries, not independently verified.",
+        "Introduction, design and adoption dates; manufacturer founding, locations and production quantities; unspecified performance characteristics and universal service allocation not asserted."
+      ]
+    },
+    "archon-sphere": {
+      "sourcePath": "src/content/articles/archon-sphere.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "3da3769a3d06c95056cfd0c668bc61205d07e914",
+      "historicalReferences": [
+        {
+          "date": "311–375 A.Di.",
+          "title": "The Formation of the Arkos Empire",
+          "id": "event-076"
+        },
+        {
+          "date": "376–430 A.Di.",
+          "title": "The First Arkos Civil War",
+          "id": "event-082"
+        },
+        {
+          "date": "686–720 A.Di.",
+          "title": "The Second Arkos Civil War",
+          "id": "event-100"
+        },
+        {
+          "date": "790–842 A.Di.",
+          "title": "The Growth of Resistance in Arkos",
+          "id": "event-110"
+        },
+        {
+          "date": "831–842 A.Di.",
+          "title": "The Breakdown of Arkos",
+          "id": "event-113"
+        },
+        {
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "id": "event-114"
+        },
+        {
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "id": "event-115"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "853–900 A.Di.",
+          "title": "The First Archonal Reforms",
+          "id": "event-117"
+        },
+        {
+          "date": "901–950 A.Di.",
+          "title": "The Age of Three Continental Powers",
+          "id": "event-121"
+        },
+        {
+          "date": "1001–1040 A.Di.",
+          "title": "The Loretician–Archon Frontier Disputes",
+          "id": "event-126"
+        },
+        {
+          "date": "1251–1273 A.Di.",
+          "title": "The Armed Peace",
+          "id": "event-139"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1613–1614 A.Di.",
+          "title": "The Development of Trench Warfare",
+          "id": "event-168"
+        },
+        {
+          "date": "1615 A.Di.",
+          "title": "The Expansion of Chemical and Artillery Warfare",
+          "id": "event-169"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1617 A.Di.",
+          "title": "The Introduction of Tanks",
+          "id": "event-171"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1619 A.Di.",
+          "title": "The Exhaustion of the Belligerents",
+          "id": "event-173"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1756–1761 A.Di.",
+          "title": "The Intensification of Strategic Competition",
+          "id": "event-195"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.",
+      "withheld": [
+        "Exact council membership count, appointment procedures and administrative distribution; Archon selection, term and powers; precise boundaries and subdivisions; contemporary diplomatic arrangements not established.",
+        "Earth late-1920s to mid-1930s comparison and storyline framing are out-of-world development context, not public lore.",
+        "Full historical reference table moved to internal record; selected events linked in prose. No additional events or dates inferred."
+      ]
+    }
+  }
+}
