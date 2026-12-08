@@ -30,6 +30,14 @@ jobs:
         run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
       - run: npx playwright install --with-deps chromium
       - run: node scripts/check-search-browser.mjs
+      - name: Preserve desktop QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: desktop-qa-${{ github.run_id }}
+          path: qa-desktop/
+          if-no-files-found: ignore
+          retention-days: 14
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
