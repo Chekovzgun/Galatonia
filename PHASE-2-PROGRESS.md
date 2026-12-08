@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 123 / 144 (119 previously reviewed, plus four equipment overview articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
+Fully reviewed: 127 / 144 (123 previously reviewed, plus four Archon equipment articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -293,3 +293,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 
 - Exact previous head 7d5d88397fd64c5e4fda0ba216a7e11c1b063517 failed workflow 48091781242 on a case-sensitive assertion for the unchanged statement that a universal Gnomish artillery establishment is not established. Adjusted the initial-letter match to accept either sentence position, preserving the exact substantive requirement. No article, metadata, provenance, historical mapping, or catalogue changes.
 - 123/144 articles reviewed; 1172 historical mappings retained; R07 institutions 25/25, equipment 5/24. Corrective CI pending. Next: verify exact head CI before the Archon equipment cohort. PR #15 remains draft; production unchanged.
+
+## Manual session 36 — Archon equipment catalogue
+
+- Exact corrective head 8c67df817a1406f2f61b19e74cf1ce926fd20aab passed workflow 48092269735. R07 equipment refinement resumed.
+- 3748010389a5618383e18afebccafd169fec650d: refined archon-military-equipment, ka279-raw, ka7-rha and ra9-reap. Retained catalogue destinations, established designations, broad classifications, magical/conventional distinction and institutional context. Public descriptive prose condensed; prior detailed descriptions and source attribution preserved in baseline, with editorial provenance in ledger. DSR deferral and index nomenclature caveats preserved internally. Exact original overview summary and Ka7 infobox label retained internally, public wording revised. All 28 historical mappings, source blobs, reciprocal metadata and catalogue links independently verified. Complete original transcripts not independently recovered. No new technical specifications, operating procedures, allocations, manufacturers, dates, artwork or routes. Cumulative historical mappings retained: 1200.
+- 127/144 source-level reviewed; latest CI pending. R07 military institutions 25/25 refined; equipment 9/24 (including Ka12 RICA pilot). Next: verify exact head CI, then continue the remaining Archon equipment entries in a bounded editorial cohort. PR #15 draft, production unchanged; browser/device QA deferred to R09.
