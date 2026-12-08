@@ -9117,6 +9117,105 @@
         "Crossbow analogy remains summary-level terminology, not a verified original passage; original description retained in baseline. Civilian transport distinguished from military roles, and Mesomaic arrangements not transferred to autonomous Thalassian Matriarchies."
       ],
       "originalFrontmatter": "---\ntitle: \"Mermaid Aquatic Military Equipment\"\nsummary: \"The living arsenals, specialised aquatic organisms and hybrid coastal defensive equipment of Mermaid civilisations, distinguishing marine and freshwater traditions.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Principal people\": \"Mermaids\"\n  \"Technological tradition\": \"Biological husbandry and hybrid biological-mechanical systems\"\n  \"Early living arsenals\": \"3400–3250 B.A.\"\n  \"Marine context\": \"Mesomaic Matriarchy\"\n  \"Freshwater context\": \"Autonomous Thalassian Matriarchies\"\n  \"Named equipment models\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - artillery-of-the-known-world\n  - military-transport-and-mechanisation\n  - mermaid-biological-technology\n  - mesomaic-matriarchy\n  - thalassian-concord\n  - mesomaic-military-institutions\n  - thalassian-military-institutions\n  - oceanic-mermaids\n  - river-mermaids\n  - master-historical-chronology\n---\n"
+    },
+    "characters-and-historical-figures": {
+      "sourcePath": "src/content/articles/characters-and-historical-figures.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "f7e35ef1632b890de7106fae4ecb105ee23baa9b",
+      "historicalReferences": [
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "2 B.A.",
+          "title": "The Defeat of the Demonic Threat",
+          "id": "event-060"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "1 A.Di.",
+          "title": "Aurora's Disappearance",
+          "id": "event-062"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Aurora and Algonian Tri-City Kingdom articles supply supplementary context. The Batch 11 source inventory records the provisional editorial roster and unresolved character-source requirements.\n\nThis overview is an editorial synthesis of the existing repository material, not a newly recovered character codex or a complete catalogue of named individuals. It retains draft status. No new people, personal details, character relationships or historical events are introduced.",
+      "withheld": [
+        "No sufficiently sourced contemporary character biographies have been recovered. The original roster and its limitations remain in the baseline and editorial record; no contemporary cast or personal details inferred. Galatonia denotes the encyclopaedia, not an established geographical name."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Characters and Historical Figures\"\nsummary: \"An index of documented individuals in the history of the Known World, distinguishing established historical actions from unresolved biographical and contemporary character material.\"\nsection: history\nstatus: placeholder\ninfobox:\n  \"Scope\": \"Documented historical figures and characters\"\n  \"Historical source\": \"Definitive master chronology\"\n  \"Reference year\": \"1762 A.Di.\"\nrelated:\n  - galatonia\n  - aurora\n  - algonian-tri-city-kingdom\n  - master-historical-chronology\n  - algion\n---\n"
+    },
+    "algion": {
+      "sourcePath": "src/content/articles/algion.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "f5b4b297121012e4cc15d104fe9a5bd98e8a0385",
+      "historicalReferences": [
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        }
+      ],
+      "editorialRecord": "Historical dates, event titles and principal historical actions follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/), especially events 101, 103 and 104. The existing Algonian Tri-City Kingdom, League of Principalities and Sofogos articles provide supplementary political and cultural context. The historical references before and after Algion's documented actions are contextual rather than personal biographical dates.\n\nThis article is an editorial synthesis of existing repository material, not a newly recovered original character transcript. It retains draft status. No additional personal biography, historical event, military establishment, lineage or succession has been invented.",
+      "withheld": [
+        "Historical events preceding and following Algion's documented actions are contextual rather than personal biographical dates. Personal responsibility for subsequent policies, religious affiliation, title, succession and death remain unconfirmed."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Algion\"\nsummary: \"The Sofogos military leader remembered as Hero Algion, whose campaigns and political leadership preceded the establishment of the Algonian Tri-City Kingdom in 719 A.Di.\"\nsection: history\nstatus: placeholder\ninfobox:\n  \"People\": \"Human\"\n  \"Ethnocultural affiliation\": \"Sofogos\"\n  \"Historical designation\": \"Hero Algion\"\n  \"Documented campaigns\": \"706–714 A.Di.\"\n  \"Political legacy\": \"Foundation of the Algonian Tri-City Kingdom\"\n  \"Foundation of Algonia\": \"719 A.Di.\"\n  \"Birth and death\": \"Not established\"\nrelated:\n  - characters-and-historical-figures\n  - algonian-tri-city-kingdom\n  - league-of-principalities\n  - sofogos\n  - human-historical-chronology\n  - master-historical-chronology\n  - rukia\n  - sodono\n  - revitide\n---\n"
     }
   }
 }
