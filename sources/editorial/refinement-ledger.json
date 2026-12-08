@@ -6527,6 +6527,165 @@
       "withheld": [
         "Original definitive ten enlisted rows and eleven commissioned officer rows preserved exactly. Officer chart supplied 7 Dec 2026 supersedes earlier proposals; image not independently reinspected here. Enlisted steel helmet and two crossed swords beneath golden shield bearing oak wreath and single pointed star retained as summary-level details awaiting original artwork/direct-source verification, not rejected. Separate male/female enlisted/officer visual reference requirements preserved internally. No dress regulations, measurements, pay, promotion or branch equivalence inferred. No new artwork, ranks, insignia or appointments."
       ]
+    },
+    "archon-infantry-doctrine": {
+      "sourcePath": "src/content/articles/archon-infantry-doctrine.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "ec9e9a1637135261f94c779894424d9ad9ae1545",
+      "historicalReferences": [
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1613–1614 A.Di.",
+          "title": "The Development of Trench Warfare",
+          "id": "event-168"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Targeted retrieval from Archon Military Lore recovered user-attributed statements of 23 November 2026 at 15:32:57 UTC establishing the platoon as the smallest formal tactical unit, and at 20:49:51 UTC establishing the emphasis on volume of fire and movement and the protection of Heavy Gun Teams. The 15:26:52 UTC statement identifies the standard two Riflemen Team and two Heavy Gun Team arrangement. Earlier technology discussion material corroborates the central role of sustained-fire support. The recovered assistant codex draft of 24 November 2026 at 01:48:06 UTC provides supplementary editorial context, not independent user confirmation of additional details.\n\nThe recovered statements are attributed excerpts and summaries rather than a complete original transcript. The platoon appointment discrepancy recorded in the source inventory has been reconciled in the dedicated formation entry using subsequently recovered user-attributed establishment statements. No new doctrine, operational procedure, formation establishment, equipment specification or historical date is assigned.\n\nThis article retains draft status.",
+      "withheld": [
+        "Original user-attributed statements and prior assistant codex preserved; not a complete transcript. No new operational procedures, tactical prescriptions, equipment specifications, doctrine manual, other service doctrine or introduction date. Prior assistant supplementary material is not independent user approval."
+      ]
+    },
+    "archon-standard-infantry-platoon": {
+      "sourcePath": "src/content/articles/archon-standard-infantry-platoon.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "4714f2648728892ab465961898d1ea5c0bb92501",
+      "historicalReferences": [
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Targeted conversation retrieval from Archon Military Lore recovered user-attributed establishment statements of 23 November 2026 at 15:26:52 UTC (27 personnel, team composition and leadership appointments), 15:27:47 UTC (accepted ten- and nine-person Riflemen Teams and two four-person Heavy Gun Teams), and 15:28:34 UTC (Corporal or senior enlisted assistant within the Lieutenant's team).\n\nThese retrieved summaries directly identify the Lieutenant as platoon commander and the usual First Sergeant as Platoon Sergeant. They resolve the conflicting earlier summary of 24 November 2026 at 01:12 UTC that assigned Captain or executive officer wording to the HQ Riflemen Team. The earlier wording is retained in the Batch 09 source inventory as superseded attribution, not as an alternative establishment. The retrieved summaries are not a complete original transcript.\n\nThis article retains draft status. No new establishment, individual equipment allocation, operational instruction or introduction date is assigned.",
+      "withheld": [
+        "Original reference to three sections alongside four teams remains recorded; no additional section HQ or billets inferred. Earlier Captain/XO wording superseded by 23 November 2026 attributed Lieutenant command and 27-person establishment. All appointments included in counts. No full individual roster, extra equipment allocations or operational procedures inferred."
+      ]
+    },
+    "archon-heavy-gun-teams": {
+      "sourcePath": "src/content/articles/archon-heavy-gun-teams.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "a0d2670c84382a32d6efd17456d60277059b1598",
+      "historicalReferences": [
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Targeted retrieval from Explore World Technology recovered user-attributed statements of 23 November 2026 at 11:00:55 and 11:01:48 UTC concerning the personnel and four-team organisation. The Archon Military Lore statement of 23 November 2026 at 15:26:52 UTC explicitly identifies four personnel per Heavy Gun Team, consisting of a gunner, assistant gunner and two riflemen, as well as the senior Second Sergeant and junior Corporal appointments.\n\nThe earlier assistant codex draft, Archon Heavy Gun Teams — The Foundation of Suppressive Fire, dated 24 November 2026 at 02:07:45 UTC, corroborates the organisational description and provides supplementary context concerning supply. Its weapon and ammunition details are outside this article's institutional scope and are reserved for subsequent source review in Batch 10.\n\nThe retrieved material consists of attributed summaries, not a complete original transcript. This article retains draft status. No new personnel appointments, tactical procedures, equipment allocations or historical dates are assigned.",
+      "withheld": [
+        "Original assistant codex description of teams as self-sustaining as practicable with company-level resupply retained internally as supplementary context pending direct confirmation; no verified separate logistical establishment inferred. Team leader crew billet unspecified. No new personnel, equipment allocations or tactical procedures. Original role and command tables retained."
+      ]
+    },
+    "archon-infantry-company": {
+      "sourcePath": "src/content/articles/archon-infantry-company.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "fc48eae073846a7ef28dead0be133196046d4c6a",
+      "historicalReferences": [
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Targeted retrieval from Archon Military Lore recovered user-attributed statements of 23 November 2026 at 21:37:16 UTC (usual four-to-five-platoon company and its elements), 21:38:39 UTC (Captain and senior Lieutenant executive officer), 21:42:38 UTC (reinforced 32-person headquarters), 21:43:26 and 21:43:59 UTC (CSM and Master Sergeant grade), and 21:48:20, 21:53:09 and 22:44:41 UTC (specialist establishment, reserve establishment, inclusive command appointments and accepted company organisation). The previously recovered 24 November establishment summaries corroborate the 140-person standard.\n\nThe available material consists of attributed summaries rather than a complete original transcript. The standard five-element count includes headquarters; the earlier general description of four to five platoons is not silently converted into an alternative establishment. No new personnel appointments, equipment allocations, operational procedures or introduction dates are assigned.\n\nThis article retains draft status.",
+      "withheld": [
+        "Usual four-to-five-platoon description retained alongside standard five-element 140-person company including HQ; no alternative establishment calculated. HQ internal distribution unresolved. No extra command personnel, new appointments, allocations or operational procedures. Senior Lieutenant is seniority, not separate rank. Original attributed summaries preserved."
+      ]
     }
   }
 }
