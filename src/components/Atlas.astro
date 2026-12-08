@@ -12,7 +12,7 @@ if (markers.some(marker => !map || !marker.title || !marker.article ||
 }
 ---
 <section id="atlas">
-  <h2>Interactive atlas</h2>
+  <h2>{map ? 'Interactive atlas' : 'Geographical references'}</h2>
   {map ? <div data-atlas>
     <div class="map-tools" hidden>
       <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
@@ -21,7 +21,7 @@ if (markers.some(marker => !map || !marker.title || !marker.article ||
     </div>
     <p class="muted" id="atlas-instructions" hidden>Drag to pan, or focus the map and use the arrow keys. Use + and − to zoom.</p>
     <figure>
-      <div class="atlas-viewport" tabindex="0" role="region" aria-label="Fictional map" aria-describedby="atlas-instructions">
+      <div class="atlas-viewport" tabindex="0" role="region" aria-label="Map of the Known World" aria-describedby="atlas-instructions">
         <div class="atlas-layer" data-width={map.width} data-height={map.height}>
           <img src={sitePath(map.src)} alt={map.alt} width={map.width} height={map.height} draggable="false" />
           {markers.map((marker, index) => <a class="marker" href={articlePath(marker.article)}
@@ -35,7 +35,7 @@ if (markers.some(marker => !map || !marker.title || !marker.article ||
       <h3 id="map-locations">Map locations</h3>
       <ol>{markers.map(marker => <li><a href={articlePath(marker.article)}>{marker.title}</a></li>)}</ol>
     </section>}
-  </div> : <p class="notice">Placeholder. The interactive atlas is awaiting the canonical continental map.</p>}
+  </div> : <ul><li><a href={articlePath('atlas-of-the-known-world')}>Atlas of the Known World</a></li><li><a href={articlePath('geography-of-the-known-world')}>Geography of the Known World</a></li></ul>}
 </section>
 <script>
   import { fitMap, zoomAt } from '../lib/atlas.mjs';
