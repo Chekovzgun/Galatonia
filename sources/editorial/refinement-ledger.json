@@ -6262,6 +6262,271 @@
         "Original Earth comparison late 1920s to mid-1930s retained internally in exact original frontmatter and baseline, not public prose. Synthesis of canonical chronology and existing Batch 08 materials, not additional original transcript recovery. No new events, industrial institutions, trade agreements, specifications, economic statistics, production volumes, licensing regimes, uniform ownership, universal trade authority or ranking. Preserve three ancestral arts as ordinary Dwarven manufacture, machinery supporting stages only; separate ethnocultural groups from sovereign political industries."
       ],
       "originalFrontmatter": "---\ntitle: \"Industrial Development and Technical Exchange\"\nsummary: \"The historical development of industrial production, engineering standards, machinery trade and technological cooperation among the civilisations of the Known World.\"\nsection: magic-technology\nstatus: placeholder\ninfobox:\n  \"Scope\": \"Industrial history and international technical exchange\"\n  \"Principal traditions\": \"Gnomish magi-technology; Dwarven metallurgy; Elven magical engineering; Mermaid biological husbandry; Human engineering\"\n  \"Major period of technical exchange\": \"1041–1080 A.Di.\"\n  \"Expansion of international machinery trade\": \"1519–1557 A.Di.\"\n  \"Expansion of modern industry\": \"1701–1720 A.Di.\"\n  \"Contemporary technological level\": \"Broadly comparable to Earth's late 1920s through mid-1930s\"\nrelated:\n  - science-and-technology\n  - gnomish-magi-technology\n  - dwarven-manufacturing-and-metallurgy\n  - mermaid-biological-technology\n  - dwarven-railways\n  - automobiles\n  - powered-aviation\n  - radio-communications\n  - age-of-gunpowder\n  - cradle-parliament\n  - council-of-city-elders\n  - galatonia-in-1762\n  - master-historical-chronology\n  - military-technology-and-equipment\n  - military-transport-and-mechanisation\n---\n"
+    },
+    "military-institutions": {
+      "sourcePath": "src/content/articles/military-institutions.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "6d140922dc820e99f0834dc4c109fdf2391bee45",
+      "historicalReferences": [
+        {
+          "date": "2450 B.A.",
+          "title": "The Beginning of Organised League–Mermaid Warfare",
+          "id": "event-027"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1254 A.Di.",
+          "title": "The Mesomaic Coastal Defence Programme",
+          "id": "event-138"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1644 A.Di.",
+          "title": "The Council of Commercial Neutrality",
+          "id": "event-178"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and developments follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Existing national and technology articles provide supplementary institutional context. The Batch 09 source inventory distinguishes recovered user-attributed statements, accepted establishment summaries, earlier assistant proposals and unresolved questions.\n\nThis comparative overview is an editorial synthesis, not an independently recovered original codex. Detailed Archon appointments and establishments require article-level source review. The DSR remains deferred. No new military institutions, force totals, command appointments, campaigns, equipment allocations or doctrinal specifications are assigned.\n\nThis article retains draft status.",
+      "withheld": [
+        "Comparative overview based on original chronology and Batch 09 inventory, not independent complete original codex. Original Earth era benchmark retained internally. No national totals, comparative military ranking, new command hierarchy, force strengths, allocations, campaigns, uniform defence agreement or central Thalassian/Gnomish army inferred. DSR deferred; detailed establishments reserved for individual sources. Original references to migration batches retained only in editorial record."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Military Institutions of the Known World\"\nsummary: \"A comparative overview of military institutions, defence traditions, command arrangements and historical military development among the civilisations of the Known World.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Reference year\": \"1762 A.Di.\"\n  \"Historical context\": \"Age of Catastrophe; Age of Gunpowder; Age of Industrialisation; Modern Age\"\n  \"Institutional traditions\": \"Standing armed forces; mage corps; mercenary formations; specialist associations; communal militias; maritime and riverine defence\"\n  \"Comparative technological level\": \"Late 1920s to mid-1930s Earth technology\"\nrelated:\n  - archon-sphere\n  - loretician-empire\n  - misan-republic\n  - cradle-parliament\n  - dwarven-city-states\n  - algonian-tri-city-kingdom\n  - mesomaic-matriarchy\n  - thalassian-concord\n  - science-and-technology\n  - galatonia-in-1762\n  - master-historical-chronology\n  - archon-armed-forces\n  - archon-general-headquarters\n  - archon-military-ranks-and-uniforms\n  - archon-infantry-doctrine\n  - archon-standard-infantry-platoon\n  - archon-heavy-gun-teams\n  - archon-infantry-company\n  - archon-company-headquarters-element\n  - archon-specialist-platoon\n  - archon-infantry-battalion\n  - archon-battalion-headquarters-company\n  - archon-combat-support-company\n  - archon-logistics-company\n  - archon-regiment\n  - archon-division\n  - archon-corps-and-field-army-headquarters\n  - archon-military-communications\n  - loretician-military-institutions\n  - misan-military-institutions\n  - gnomish-military-institutions\n  - dwarven-communal-militias\n  - algonian-military-institutions\n  - mesomaic-military-institutions\n  - thalassian-military-institutions\n  - military-technology-and-equipment\n---\n"
+    },
+    "archon-armed-forces": {
+      "sourcePath": "src/content/articles/archon-armed-forces.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "80061e04cc345a25efd646be31167adab47e6f1f",
+      "historicalReferences": [
+        {
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "id": "event-115"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "853–900 A.Di.",
+          "title": "The First Archonal Reforms",
+          "id": "event-117"
+        },
+        {
+          "date": "1001–1040 A.Di.",
+          "title": "The Loretician–Archon Frontier Disputes",
+          "id": "event-126"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Institutional descriptions are supported by the existing Archon Sphere article and the recovered Archon Military Lore material recorded in the Batch 09 source inventory, including the 24 November 2026 summaries concerning the service hierarchy, Field Army Headquarters and General Headquarters.\n\nThis article is a bounded institutional synthesis, not a complete independently authenticated original codex. No additional original conversation passages are claimed as recovered for MIL002. Detailed ranks, formations, appointments and establishment figures require targeted source review in their respective entries. No new service titles, command authorities, military headquarters, personnel totals or equipment specifications are introduced.\n\nThis article retains draft status.",
+      "withheld": [
+        "Original complete Archon codex not recovered. No brigade echelon inferred; no separate official service titles, service HQs, maritime/aerial establishments, national totals, wartime ceiling, precise political command relationship, GHQ founding date, or claim all formations established during wars. DSR explicitly deferred. Original 27-person Lieutenant-commanded platoon attribution retained."
+      ]
+    },
+    "archon-general-headquarters": {
+      "sourcePath": "src/content/articles/archon-general-headquarters.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "fde1f3265f1036896691ff72873f93f0a0ab3f42",
+      "historicalReferences": [
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The Batch 09 source inventory records the previously recovered Archon Military Lore summaries of 24 November 2026 concerning General Headquarters and Field Army Headquarters. The available prior-conversation context preserves the user's explicit description of the institution's responsibilities, its lean peacetime establishment and the wartime reassignment of personnel to Field Army positions. Existing Archon Sphere and Archon Armed Forces articles provide supplementary repository context.\n\nA new targeted conversation search did not return further matching passages. The available prior-conversation excerpts and earlier attributed summaries are retained with their source limitations; no complete original transcript is claimed.\n\nThis article retains draft status. No new staff offices, personnel counts, rank appointments, constitutional command authorities or foundation dates are assigned.",
+      "withheld": [
+        "GHQ remit, lean peace staffing, wartime reassignment and Field Army HQ embedded within existing corps retained. No founding date, staff counts, rank appointments, independent service HQs, service chiefs, constitutional command authorities or inference all personnel transfer or GHQ ceases to exist. Earlier attributed summaries and user excerpts, not complete original transcript."
+      ]
+    },
+    "archon-military-ranks-and-uniforms": {
+      "sourcePath": "src/content/articles/archon-military-ranks-and-uniforms.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "7da764979851d450eca4011849161a98406174c0",
+      "historicalReferences": [
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Targeted retrieval from Archon Military Lore recovered the user's definitive enlisted chart of 24 November 2026 at 09:49:46 UTC, earlier epaulette and CSM pin corrections at 09:35:40 UTC, the original officer list at 10:00:34 UTC, the horizontal-bar correction at 10:04:49 UTC, the later assistant officer design at 10:09:33 UTC, and uniform and artwork requirements at 10:26:23 and 10:31:50 UTC.\n\nThese are attributed retrieval summaries rather than a complete original transcript. The final enlisted specification supersedes earlier conflicting chart versions. The commissioned officer chart supplied directly by the author on 7 December 2026, headed “The Archon Sphere Armed Forces — Military Rank Structure — Commissioned Officer Ranks”, supersedes earlier officer proposals. The supplied image establishes all eleven grades and the three insignia groups. The field uniform artwork, helmet and separate military emblem remain subject to visual or direct-source verification. Archival integration of the rank artwork is reserved for Batch 12.\n\nThis article retains draft status. No new ranks, military insignia, dress regulations or appointment structures are invented.",
+      "withheld": [
+        "Original definitive ten enlisted rows and eleven commissioned officer rows preserved exactly. Officer chart supplied 7 Dec 2026 supersedes earlier proposals; image not independently reinspected here. Enlisted steel helmet and two crossed swords beneath golden shield bearing oak wreath and single pointed star retained as summary-level details awaiting original artwork/direct-source verification, not rejected. Separate male/female enlisted/officer visual reference requirements preserved internally. No dress regulations, measurements, pay, promotion or branch equivalence inferred. No new artwork, ranks, insignia or appointments."
+      ]
     }
   }
 }
