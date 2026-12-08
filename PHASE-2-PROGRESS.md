@@ -12,14 +12,14 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 | R04 Foundational and historical content | Complete |
 | R05 Peoples, nations and geography | Complete |
 | R06 Religion, magic and technology | Complete |
-| R07 Military institutions and equipment | Complete — source-level review; latest CI pending |
-| R08 Historical figures and remaining pages | Pending |
+| R07 Military institutions and equipment | Complete — CI passed |
+| R08 Historical figures and remaining pages | Complete — article scope; latest CI pending |
 | R09 Whole-site quality assurance | Pending |
 | R10 Consolidation and review handover | Pending |
 
 ## Article tracker
 
-Fully reviewed: 142 / 144 (139 previously reviewed, plus the final three national equipment articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
+Fully reviewed: 144 / 144 (all migrated articles reconciled exactly against the site roster; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -328,3 +328,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - Exact previous head f2ad43d9b65c4c3cd222ec2e0968b71c212c26e2 passed workflow 48096243542.
 - 15ec27566bdc897802f2251721854f0edf3a0c4e: refined dwarven-defensive-equipment, algonian-military-equipment and mermaid-aquatic-military-equipment. Retained the ancestral smithing and communal defence traditions, distinction between foreign commissions and domestic research, and the distinct marine and freshwater equipment traditions. Original source attributions, provisional classified project leads and martial pufferfish analogy remain in the internal ledger and baseline. No new equipment specifications, project identities, organisms, dates, artwork, routes or canon. All 41 historical mappings checked against canonical dates and titles; original baseline blobs, frontmatter and body article links preserved. Six affected direct assertions passed before commit. Cumulative historical mappings retained: 1332. Complete original conversation transcripts not independently recovered.
 - 142/144 source-level reviewed. R07 editorial scope complete: institutions 25/25, equipment 24/24; latest CI pending. Next: verify exact head CI, then R08 historical figures, characters-and-historical-figures and algion (confirm remaining article IDs against repository). PR #15 draft, production unchanged; rendered visual/device QA deferred to R09.
+
+## Manual session 42 — R08 final article refinement
+
+- Exact previous head a429bf7bff694300776d911c0cf32585a11ce441 passed workflow 48097202518. R07 complete.
+- 726e8594b6998b4be85400ea7901caa4364bb528: refined characters-and-historical-figures and algion, retaining the established historical actions of Aurora and Algion without adding personal biography or contemporary characters. Original roster limitations and biographical uncertainties preserved in the baseline and internal editorial records. All 15 historical mappings checked against canonical dates and titles, baseline source blobs and body article links verified, related metadata unchanged. Five affected direct assertions passed precommit. No new people, events, artwork, routes or canon. Original conversation transcripts not independently recovered.
+- Exact 144/144 article roster reconciled with the internal ledger, no missing or additional article IDs; all 1347 historical mappings retained. Added CI assertions for exact roster coverage and mapping total. R08 article scope complete, latest CI pending. Earlier R02/R03 interface copy and history-index work retained; re-audit all generated pages, related links, search, timeline, archive and calendar during R09. Actual mobile and desktop rendered inspection remains outstanding. Next: validate exact head CI, begin whole-site QA with source/metadata integrity, generated-page editorial audit and rendered checks as available. PR #15 remains draft; production unchanged.
