@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 49 / 144 (45 previously reviewed, plus four continental political institutions; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
+Fully reviewed: 53 / 144 (49 previously reviewed, plus four Dwarven and Mermaid political institutions; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -173,3 +173,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 
 - Workflow 48011518931 at c5ab2c9d5d3efdf09fdf024319809ce56c633977 passed unit tests and build but failed test:site: existing assertion requires 1476 A.Di. in Cradle Parliament public source. The historical mapping remained in the internal ledger, but visible date was lost on removing the redundant table.
 - 20d11bcdc5acee8f5979c4235c794f6f1538768f restores the Bushfire War's 1471 A.Di. outbreak and 1476 A.Di. conclusion in the Collective crises narrative, grounded in canonical event-151 and event-154; preserves autonomy and War Bloc coordination, unchanged frontmatter, existing tests and timeline. No new lore. Article count remains 49/144. Verify corrected exact head CI before resuming four remaining nations. PR #15 remains draft, production unchanged.
+
+## Manual session 16 — Dwarven and Mermaid political institutions
+
+- Exact previous head 1afb079acd7cd6579975d89958f7ebe07c914ce0 passed corrective workflow 48012372757. R01–R04 complete; R05 in progress.
+- 629dd72644152f7d8fea37c4455d2ebea7e78bf0: refined dwarven-city-states, council-of-city-elders, mesomaic-matriarchy and thalassian-concord. Preserved independent city-state governance, voluntary inter-city attendance and binding situational decisions, Mesomaic hierarchy and two-thirds Vote of Pursuance, Human status and historical coastal territories, Concord pack autonomy and non-sovereign Confluence Assembly, and formal recognition rather than founding in 1 B.A. Removed development commentary and redundant historical tables; retained exact frontmatter, original source provenance, withheld details and 89 historical mappings, independently checked against baseline. Cumulative historical mappings retained: 559. No new lore, routes, articles or artwork.
+- 53/144 source-level reviewed; latest CI pending. All 14 nations articles refined, including Archon Sphere from R03, pending cohort validation. Next: verify exact head CI, then begin geography (geography-of-the-known-world, atlas-of-the-known-world, the-cradle, the-wall, misantha-river and remaining regional articles in bounded cohorts). PR #15 draft, production unchanged; browser/device QA deferred to R09.
