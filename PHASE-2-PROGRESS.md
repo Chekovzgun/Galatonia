@@ -7,8 +7,8 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 | Package | Status |
 | --- | --- |
 | R01 Work plan and ledger | Complete |
-| R02 Global design and public notices | In progress |
-| R03 Homepage and article pilot | Pending |
+| R02 Global design and public notices | Complete |
+| R03 Homepage and article pilot | In progress |
 | R04 Foundational and historical content | Pending |
 | R05 Peoples, nations and geography | Pending |
 | R06 Religion, magic and technology | Pending |
@@ -58,3 +58,12 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - 6fe4777: shared shell assertions across existing routes, palette contrast regression checks and category placeholder regression checks; all prior canon/route/graph checks retained. Independent calculation of tested solid colour pairs: light text minimum 5.26:1, dark text minimum 6.91:1; header control border contrast 4.17:1 light, 4.51:1 dark. These are token checks, not full browser accessibility certification.
 - R02 implementation checkpoint reached; retain In progress until CI is confirmed. R01 complete, 0/144 articles reviewed, no article or canonical source data changed. No browser rendering or mobile/device testing performed; reserve visual QA for R09 and review against actual screenshots if available.
 - CI for 6fe47772a0869932cef22944c953378ed91e5eef not yet returned at last check. Next: confirm exact latest head CI, resolve any failures, mark R02 complete (visual QA remains R09), then implement R03 homepage portal and article layout pilot. Production main unchanged; PR #15 remains draft and unmerged.
+
+## Manual session 03 — Homepage portal
+
+- Exact previous head 945120c79ce2dd1c46f7b26e68508232394867bc passed workflow 47996634186 (#41). R02 implementation and automated gate complete; actual browser visual QA deferred to R09.
+- 34d6277: redesigned homepage as reader-facing portal, with welcome/frontispiece, prominent search, featured Amalgamation, Age of Catastrophe spotlight, Aurora and Age of Gunpowder facts, five peoples links, existing subject navigation and reference tool links. Read the-amalgamation.md, age-of-catastrophe.md, aurora.md and age-of-gunpowder.md at the previous head before composing excerpts; no new facts or artwork introduced. Featured subjects chosen as representative foundational lore.
+- 8045432: responsive parchment portal styles, leather heading bands, ornamental rules, serif panel prose and mobile-first grids.
+- e3b5d6e: homepage portal structure, canonical date phrases, existing article links and search link regression checks; no prior tests removed.
+- R01/R02 complete; R03 in progress. 0/144 articles fully reviewed; source articles and canonical timeline/calendar unchanged. No browser screenshots available; CI for new head pending.
+- Next: verify CI on the latest exact head, then R03 shared article template: title and lead, compact right-side infobox, collapsible contents, responsive tables and mobile flow. Inspect Ka12 RICA and Archon Sphere source and content-sensitive tests before pilot prose edits; preserve internal provenance and historical mappings. No merge without approval.
