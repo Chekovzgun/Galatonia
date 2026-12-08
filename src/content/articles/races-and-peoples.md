@@ -6,7 +6,6 @@ status: placeholder
 infobox:
   "Principal peoples": "Elves, Humans, Gnomes, Dwarves and Mermaids"
   "Common historical origin": "The Amalgamation"
-  "Reference year": "1762 A.Di."
 related:
   - galatonia
   - the-amalgamation
@@ -40,7 +39,7 @@ The five peoples possess distinct biological characteristics, cultural tradition
 
 The [Amalgamation](/Galatonia/articles/the-amalgamation/) disrupted existing civilisations and brought surviving populations into unfamiliar environments. Over approximately seven millennia of [pre-recorded history](/Galatonia/articles/pre-recorded-history/), these populations adapted, established settlements and developed new societies.
 
-During the Age of Catastrophe, Elves, Humans, Gnomes, Dwarves and participating River Mermaid communities united under Aurora against the Demons. The cooperation did not eliminate pre-existing divisions, and the subsequent history of the Known World continued to encompass trade, migration, diplomacy, conflict and cultural exchange.
+During the Age of Catastrophe, Elves, Humans, Gnomes, Dwarves and participating River Mermaid communities [united under Aurora](/Galatonia/history/#event-055) against the Demons. The [Great Peace](/Galatonia/history/#event-061) did not eliminate pre-existing divisions, and the subsequent history of the Known World continued to encompass trade, migration, diplomacy, conflict and cultural exchange.
 
 ## Elves
 
@@ -60,7 +59,7 @@ Three established Human ethnocultural groups are the Lumos, Paradisians and Sofo
 
 These identities are ethnocultural rather than sovereign national classifications. Human communities have experienced widely differing conditions, ranging from refuge and integration to indentured servitude and political subordination.
 
-The Algonian Tri-City Kingdom is the sole exclusively Human kingdom in the contemporary setting.
+The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) is the sole exclusively Human kingdom.
 
 ## Gnomes
 
@@ -102,20 +101,4 @@ Mermaid societies emphasise strength and survival, with matriarchal leadership a
 
 Political entities in the Known World should not be treated as synonymous with the peoples that founded them. The Archon Sphere contains multiple peoples; Human communities inhabit several civilisations; and Mermaid political geography includes overlapping riverine and territorial jurisdictions.
 
-This article describes broad established patterns rather than characteristics universally shared by every member of a people. The biology, religions, histories and institutions of each population are explored in dedicated articles as the encyclopaedia expands.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| Before 7000 B.A. | [The Age of Separate Worlds](/Galatonia/history/#event-001) |
-| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
-| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
-| 350–150 B.A. | [The First Demonic Incursion](/Galatonia/history/#event-050) |
-| 30 B.A. | [The Formation of Aurora's Alliance](/Galatonia/history/#event-055) |
-| 1 B.A. | [The Great Peace](/Galatonia/history/#event-061) |
-| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
-
-## References and editorial scope
-
-Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.
+These broad patterns encompass considerable variation in the lives, beliefs and affiliations of individuals.

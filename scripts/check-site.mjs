@@ -177,7 +177,7 @@ function historicalRows(id, article) {
   for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
   return rows;
 }
-for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0]]) {
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20]]]) {
   assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
   const publicArticle = await sourceArticle(id);
   const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
@@ -894,3 +894,18 @@ for (const id of ['master-historical-chronology', ...Object.keys(racialIndex.art
   assert.doesNotMatch(html, /Source and editorial scope|editorial relevance decision|Consolidated historical canon|Earth's late 1920s|The Beginning of the Storyline|enters the storyline|author's master chronology/i);
 }
 console.log('Verified unchanged canonical records, chronology selections and reader-facing historical presentation.');
+
+// R05 principal peoples: preserve established distinctions and non-rendered provenance.
+for (const id of ["races-and-peoples","elves","high-elves","humans","gnomes","dwarves","mermaids"]) {
+  const article = await sourceArticle(id);
+  assert.doesNotMatch(article, /## Canonical historical reference|as the encyclopaedia expands|contemporary setting|not specified in this article|not assigned here|reserved for dedicated articles|reserved for separate articles/i);
+  assert.match(article, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('races-and-peoples'), /ethnocultural rather than sovereign national classifications/);
+assert.match(await sourceArticle('elves'), /approximately one hundred years/);
+assert.match(await sourceArticle('high-elves'), /approximately one thousand years/);
+assert.match(await sourceArticle('humans'), /ethnocultural identities, not sovereign nations/);
+assert.match(await sourceArticle('gnomes'), /forty to sixty years/);
+assert.match(await sourceArticle('dwarves'), /Specialised stages require qualified smiths/);
+assert.match(await sourceArticle('mermaids'), /They are not separate species/);
+console.log('Verified R05 principal peoples distinctions and preserved internal mappings.');
