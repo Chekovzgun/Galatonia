@@ -9,8 +9,8 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 | R01 Work plan and ledger | Complete |
 | R02 Global design and public notices | Complete |
 | R03 Homepage and article pilot | Complete |
-| R04 Foundational and historical content | In progress |
-| R05 Peoples, nations and geography | Pending |
+| R04 Foundational and historical content | Deferred — calendar canon decision |
+| R05 Peoples, nations and geography | In progress |
 | R06 Religion, magic and technology | Pending |
 | R07 Military institutions and equipment | Pending |
 | R08 Historical figures and remaining pages | Pending |
@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 20 / 144 (two editorial pilots, ten foundational articles, dating conventions, historical eras and six chronology articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Add article IDs and individual source/revision notes, including original event IDs removed from reader-facing tables and reasons for withholding unverified assertions. Baseline Git commit preserves all original article files.
+Fully reviewed: 27 / 144 (20 previously reviewed, plus seven principal peoples articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Add article IDs and individual source/revision notes, including original event IDs removed from reader-facing tables and reasons for withholding unverified assertions. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -125,3 +125,10 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - b75e552: apply same event-200 reader-facing transformation in interactive timeline, without altering canonical JSON, IDs, order, dates or eras. e146102: refine historical records guide (additional route, not part of 144 article count). 1f7157d: keep exact original data checks and compare master body to deterministic presentation, racial selections to canonical event text with the same explicit exception; retain all other validations. Tests also check underlying event-200 original title and comparison.
 - Verified byte-identical blob SHAs against production baseline for timeline.json, calendar.json, canonical records.json, racial-selections.json and all three original master chronology source files. No new canon, routes or artwork. Some unrefined articles may still display original event-200 reference title; address in their own cohorts/R09. Latest CI pending; browser review outstanding.
 - R01–R03 complete; R04 chronology work done at source level, pending CI and deferred canon decision on three proposed calendar articles. 20/144 reviewed, plus historical records guide. Next: verify exact head CI; if successful, continue R05 peoples, nations and geography (first cohort races-and-peoples, elves, high-elves, humans, gnomes, dwarves, mermaids as appropriate; inspect exact roster and checks). Record R04 as deferred calendar confirmation, not fully complete until resolved. No merge or production deployment.
+
+## Manual session 09 — Principal peoples
+
+- Recovered handover from previous chat; exact prior head a61ae91ce94b495a379a88bcf7fb8da65f85af45 passed workflow 48002217278. R04 historical chronology validated; the three proposed calendar articles remain deferred pending explicit author canon confirmation. R05 commenced.
+- 793203904694b2c374dffd3e5c1e75dac49f1c05: atomic source, ledger and regression-test commit covering races-and-peoples, elves, high-elves, humans, gnomes, dwarves and mermaids. Removed public editorial-scope footers, unspecified-detail notices and repetitive historical-reference tables; retained descriptive comparisons, established biology, culture, history and political distinctions; integrated selected historical event links and subject links naturally. British spelling corrected where applicable. No new articles, routes, artwork or lore.
+- Preserved all 117 original historical mappings (7, 14, 9, 20, 24, 23, 20 respectively), exact original source blobs, original scope text and withheld details in internal ledger. Cumulative 27 articles, 242 historical reference mappings plus 675 chronology appearances tracked separately. Independently re-read the seven exact baseline blobs and committed files; verified every original mapping, source SHA and reciprocal related list. Seven source-level editorial regression checks passed; full rendered site CI pending.
+- Next: verify latest exact head CI and resolve any failures; continue R05 remaining peoples (world-tree, great-human-diaspora, lumos, paradisians, sofogos, ozimanthus, forusins, lekoa, oceanic-mermaids, river-mermaids), bounded according to tool limits. Preserve canonical source data and existing status metadata. Browser/device QA deferred to R09. PR #15 remains draft; no production merge or deployment.
