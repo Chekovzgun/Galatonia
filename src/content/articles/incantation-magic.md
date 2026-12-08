@@ -22,32 +22,24 @@ related:
   - loretician-firearms
   - loretician-artillery-and-military-magic
 ---
-**Incantation Magic** is one of the four documented magical disciplines of the Known World. It produces magical effects through spoken words and the expenditure of the practitioner's internal mana.
+**Incantation Magic** is one of the four magical disciplines of the Known World. It produces magical effects through spoken words and the expenditure of the practitioner's internal mana.
 
-The discipline requires both knowledge of the appropriate incantation and sufficient mana to produce its effect. The available material documents its ancestral association with the Century Elves and its use in producing effects such as fireballs, healing and earth manipulation.
+The discipline requires both knowledge of the appropriate incantation and sufficient mana to produce its effect. The discipline is associated with ancestral Century Elven traditions, including fireballs, healing and earth manipulation.
 
 ## Fundamental principles
 
-Two requirements are established for the performance of Incantation Magic:
+Incantation Magic has two requirements:
 
 - Knowledge of the words of the intended incantation.
 - Sufficient internal mana to cast the spell.
 
 Knowing the words alone is insufficient. The practitioner's ability to supply mana is an essential part of the magical process.
 
-The reviewed material does not establish a complete grammar for incantations, how words acquire their magical significance, or whether pronunciation, language, intention or additional conditions affect particular spells. No new linguistic or magical rule is assigned to explain the relationship between an incantation and its effect.
-
-## Documented incantation
-
-The recovered source inventory records the following example:
+## Example incantation
 
 | Incantation | Effect |
 | --- | --- |
 | ful'do velia foruiso | Fireball |
-
-This is the documented example of a spoken fireball incantation. Its wording is preserved as recorded in the source inventory. The original statement has not been independently compared with the complete discussion transcript.
-
-No translation of the constituent words, exact casting cost, dimensions, temperature, range or duration of the resulting fireball is established. The example does not supply a general spell-construction grammar.
 
 ## Internal mana and limitations
 
@@ -55,43 +47,26 @@ Incantation Magic draws upon the practitioner's own [mana](/Galatonia/articles/m
 
 The expenditure of mana therefore places demands upon the practitioner. Excessive expenditure can cause exhaustion, breathlessness, headaches and difficulty breathing. Sufficiently severe depletion may result in death.
 
-The available descriptions do not establish a prescribed sequence of symptoms, an exact threshold for safe casting or a numerical expenditure for any documented incantation. The finite nature of internal mana does not establish that every practitioner possesses identical reserves or casting capabilities.
-
-Internal mana can replenish, but a universal recovery rate or precise means of accelerating replenishment has not been documented.
+Internal mana can replenish.
 
 ## Relationship with Formulaic Magic
 
-[Formulaic Magic](/Galatonia/articles/formulaic-magic/) uses the practitioner's own mana to manipulate surrounding mana through mathematical equations. This distinguishes it from the documented use of internal mana in Incantation Magic.
+[Formulaic Magic](/Galatonia/articles/formulaic-magic/) uses the practitioner's own mana to manipulate surrounding mana through mathematical equations. Incantation Magic instead draws directly upon internal mana.
 
-The recovered comparison of the two disciplines uses the example of a fireball. Producing the effect through Formulaic Magic can be less taxing than using an incantation, but the formulaic method is considerably more complex.
-
-This comparison concerns the documented example. It does not establish that every formulaic spell is necessarily more efficient than every incantation, or that Formulaic Magic eliminates personal mana expenditure.
+Producing a fireball through Formulaic Magic can be less taxing than using an incantation, but the formulaic method is considerably more complex.
 
 ## Elven magical traditions
 
-The definitive historical chronology identifies incantation magic as a tradition developed by ordinary Elves before the Amalgamation.
+Incantation magic was a tradition of ordinary Elves during the [Age of Separate Worlds](/Galatonia/history/#event-001), before the Amalgamation.
 
-The existing [Elves](/Galatonia/articles/elves/) article associates Century Elven incantation traditions with fireballs, healing and earth manipulation. These examples illustrate the variety of documented applications without constituting an exhaustive spell catalogue.
+[Century Elven](/Galatonia/articles/elves/) incantations include fireballs, healing and earth manipulation.
 
-The ancestral [High Elves](/Galatonia/articles/high-elves/) are associated with ceremonial druidic rites concerned with vegetation, growth and life energy. These traditions are distinct historical associations. The available sources do not establish that ordinary Elves alone can practise Incantation Magic, that High Elves cannot learn it, or that every individual possesses identical magical aptitude.
+The ancestral [High Elves](/Galatonia/articles/high-elves/) are associated with ceremonial druidic rites concerned with vegetation, growth and life energy.
 
 ## Historical and contemporary context
 
-Incantation traditions existed among the ancestral Elves before the Amalgamation, approximately 7000 B.A. No exact date of the discipline's discovery or invention is supplied.
+Incantation traditions predate the Amalgamation, approximately 7000 B.A.
 
-By 1762 A.Di., the Known World possesses a diverse range of magical and industrial technologies. The broader historical reference establishes the setting in which the four documented disciplines coexist, rather than a dated account of the development of individual incantations.
+By 1762 A.Di., the Known World possesses a diverse range of magical and industrial technologies. The four disciplines coexist within this technological landscape.
 
 For an overview of the disciplines and their relationships with mana, see [Magic and Mana of the Known World](/Galatonia/articles/magic-and-mana/).
-
-## Historical reference
-
-| Date | Event |
-| --- | --- |
-| Before 7000 B.A. | [The Age of Separate Worlds](/Galatonia/history/#event-001) |
-| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
-
-## References and editorial scope
-
-Historical context follows the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The casting requirements, example incantation, mana limitations and comparison with Formulaic Magic follow the recovered user-attributed material catalogued in the Batch 07 source inventory, based on the Explore World Technology discussion of 21 November 2026 (UTC). The existing Elves, High Elves and Mana articles supply supplementary context.
-
-The source inventory contains recovered summaries rather than complete original transcripts or verbatim codex copies. This article retains draft status. No new incantation, spell grammar, numerical mana cost, casting procedure or historical discovery date has been invented.

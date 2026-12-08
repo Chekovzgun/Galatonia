@@ -5110,6 +5110,105 @@
       "withheld": [
         "Original complete discussion and codex not independently recovered. Exact emergence, first conversion and institutional founding dates, mechanism of conversions, identity of earliest adherents, divine domain, powers, scriptures, clergy, rites, sites, hierarchy, institutional/legal standing, adherent numbers and syncretic doctrine details unspecified. No event causation, displacement of older pantheon, political equality, doctrinal conflict, or rules of dual adherence inferred. Roson not identified with Serpent. Sudden appearance, conversions without prior exposure and initial lack of concern retained."
       ]
+    },
+    "magic-and-mana": {
+      "sourcePath": "src/content/articles/magic-and-mana.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "8a8ece05699dfa8261046094218953ce0377f399",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical developments and dates follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The magical mechanics are drawn from the recovered user-attributed material catalogued in the Batch 07 source inventory, based on the Explore World Technology discussion of 21–22 November 2026 (UTC). Existing articles on the Elves, High Elves, Gnomes, Paradisians, the Book of All Things and religion supply additional cultural and historical context.\n\nThe recovered conversation material consists of summaries rather than complete original transcripts or verbatim codex copies. This article retains draft status. No new discipline, magical equation, divine ability, mana measurement, charging rate or discovery date is introduced. Historical references provide context and do not establish precise invention dates for the four disciplines or mana-storage technologies.",
+      "withheld": [
+        "Original full transcript and codex not independently recovered; Batch 07 attributed summaries preserved. No universal mana unit, reserves or recovery rates, complete equation, quantified efficiency, indefinite inscription reuse, zero-energy or arbitrary remote activation, precise origin dates or inferred divine powers. No classification of druidic rites as Faith Magic or fifth discipline, nor assumption Paradisian enhancement divine. Fossil-fuel analogy retained in provenance."
+      ]
+    },
+    "mana": {
+      "sourcePath": "src/content/articles/mana.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "d6712fd10e9cb8d7b5d4b168120aa853b474c4cc",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical context follows the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The descriptions of internal mana, depletion, ambient mana, storage, charging, natural accumulation and re-seeding follow the recovered user-attributed material recorded in the Batch 07 source inventory, based on the Explore World Technology discussion of 21–22 November 2026 (UTC). The existing overview and cultural articles provide supplementary context.\n\nThe source inventory contains recovered summaries rather than complete original transcripts. This article retains draft status pending review. No new physical theory, mana unit, reserve capacity, recovery mechanism, physiological threshold, charging rate or historical discovery date is assigned.",
+      "withheld": [
+        "No numerical depletion thresholds, fixed symptom progression, reserve capacities, race-specific quantities, recovery rates or methods, ambient density distribution, environmental link to replenishment, container engineering specifications or discovery dates established. Faith Magic's relationship to personal mana unknown. Original attributed summaries preserved; fossil fuel analogy retained internally."
+      ]
+    },
+    "incantation-magic": {
+      "sourcePath": "src/content/articles/incantation-magic.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "feca28eb5de1538a6e35f9bf0537a762405140fd",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical context follows the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The casting requirements, example incantation, mana limitations and comparison with Formulaic Magic follow the recovered user-attributed material catalogued in the Batch 07 source inventory, based on the Explore World Technology discussion of 21 November 2026 (UTC). The existing Elves, High Elves and Mana articles supply supplementary context.\n\nThe source inventory contains recovered summaries rather than complete original transcripts or verbatim codex copies. This article retains draft status. No new incantation, spell grammar, numerical mana cost, casting procedure or historical discovery date has been invented.",
+      "withheld": [
+        "Exact incantation spelling preserved from attributed inventory; full original transcript not authenticated. No translation, grammar, pronunciation rule, casting medium beyond spoken words, other conditions, numerical cost, range, temperature, duration, reserve/recovery threshold, universal formulaic efficiency, exclusive racial eligibility or invention date established. Spell examples not exhaustive."
+      ]
+    },
+    "formulaic-magic": {
+      "sourcePath": "src/content/articles/formulaic-magic.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "56b4d2f44b5ccdfdda36b482576d2b09314cf513",
+      "historicalReferences": [
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical context follows the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Recovered user-attributed material from the Explore World Technology discussion of 21 November 2026, at 18:13 UTC, establishes the discipline's post-Amalgamation origin, mathematical representation and manipulation of the world, personal and surrounding mana interaction, and the fireball comparison. The earlier statement at 18:07 UTC establishes the contrasting role of internal mana as fuel in Incantation Magic.\n\nThe recovered material comprises attributed conversation summaries, not a complete transcript or independently authenticated verbatim codex. The article retains draft status. No specific equation, calculation method, numerical mana cost, invention date or new casting rule has been introduced.",
+      "withheld": [
+        "Attributed original description 'infinitely more complex' preserved in baseline as qualitative comparison, not numerical measurement. No equations, constants, notation, numerical efficiency, universal personal/ambient consumption ratio, density threshold, calculation medium, curricula, activation rules, inventor, originating civilisation or invention date established. Fireball comparison not universal efficiency claim. No automatic classification of mathematical devices or inscriptions. Full transcript/codex not recovered."
+      ]
     }
   }
 }
