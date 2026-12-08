@@ -5814,6 +5814,231 @@
       "withheld": [
         "Original Dwarves transcript/codex incompletely recovered. Exact user clarification from 23 Nov 2026 08:56:17 UTC preserved in original editorial record: the three smithing arts constitute normal Dwarven manufacture, no separate ordinary manufacturing without them. Event-102 conventional production interpreted only at supporting-operation level; original batch reconciliation preserved. No inference all three arts used for every product or every component extraordinary. No new alloys, runes, material capacities, manufacturing procedures, production quantities, costs, times, labour allocation or universal standards."
       ]
+    },
+    "dwarven-railways": {
+      "sourcePath": "src/content/articles/dwarven-railways.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "c416cc529639cdae25411f093f6b9b90cd5f3a31",
+      "historicalReferences": [
+        {
+          "date": "426–481 A.Di.",
+          "title": "The Mechanical Workshop Movement",
+          "id": "event-085"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "817 A.Di.",
+          "title": "The First Powered Underground Railways",
+          "id": "event-111"
+        },
+        {
+          "date": "864–913 A.Di.",
+          "title": "The Expansion of Dwarven Passenger Railways",
+          "id": "event-118"
+        },
+        {
+          "date": "1012–1067 A.Di.",
+          "title": "The First Dwarven Road Vehicle Experiments",
+          "id": "event-127"
+        },
+        {
+          "date": "1321–1390 A.Di.",
+          "title": "The Expansion of Engine Power and Railways",
+          "id": "event-143"
+        },
+        {
+          "date": "1368 A.Di.",
+          "title": "The First Practical Dwarven Automobile",
+          "id": "event-146"
+        },
+        {
+          "date": "1519–1557 A.Di.",
+          "title": "The Expansion of International Machinery Trade",
+          "id": "event-159"
+        },
+        {
+          "date": "1742 A.Di.",
+          "title": "The Modernisation of the Underground Cities",
+          "id": "event-191"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1754 A.Di.",
+          "title": "The Council of Industrial Cooperation",
+          "id": "event-194"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Existing repository articles on the Dwarves, their city-states, manufacturing traditions and the Council of City Elders provide supplementary context.\n\nRecovered user-attributed statements from the Dwarves discussion of 19 November 2026 and the Explore World Technology discussion of 23 November 2026 establish the underground origin of trains, surface purpose of automobiles, early steam boilers assisted by Inked Magic, the motivation to reduce underground pollution, the continued existence of conventional combustion-based trains, and the accepted principle of externally supplied mana powering wheel-activated rail inscriptions.\n\nThe recovered material consists of attributed summaries rather than a complete authenticated original transcript. More sustainable steam heating and mana-powered alternatives are described as development approaches rather than universally adopted designs.\n\nThis article retains draft status. No new railway gauges, routes, stations, numerical performance specifications, propulsion transition dates, fuel requirements, rune diagrams or electrical parameters are assigned.",
+      "withheld": [
+        "Attributed summaries rather than complete authenticated transcript. Exact transition dates, fuels, heat inscriptions, boiler pressure, efficiency, rune construction, placement/capacity of mana containers, electrical transfer and motor designs, gauges, routes and stations unspecified. No universal adoption of any propulsion arrangement, no assumption all underground roads absent or uniform network ownership. Wheel activation is not energy generation; external mana supply retained. Conventional combustion trains remain."
+      ]
+    },
+    "automobiles": {
+      "sourcePath": "src/content/articles/automobiles.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "dcf972d4afe7a4555fa5803f1fe61b033d432faf",
+      "historicalReferences": [
+        {
+          "date": "1012–1067 A.Di.",
+          "title": "The First Dwarven Road Vehicle Experiments",
+          "id": "event-127"
+        },
+        {
+          "date": "1368 A.Di.",
+          "title": "The First Practical Dwarven Automobile",
+          "id": "event-146"
+        },
+        {
+          "date": "1391–1435 A.Di.",
+          "title": "The Automobile Revolution",
+          "id": "event-147"
+        },
+        {
+          "date": "1477–1500 A.Di.",
+          "title": "The Postwar Industrial Expansion",
+          "id": "event-155"
+        },
+        {
+          "date": "1519–1557 A.Di.",
+          "title": "The Expansion of International Machinery Trade",
+          "id": "event-159"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1641–1665 A.Di.",
+          "title": "The Expansion of Civilian Mechanisation",
+          "id": "event-177"
+        },
+        {
+          "date": "1701–1720 A.Di.",
+          "title": "The Expansion of Modern Industry",
+          "id": "event-184"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The Dwarves, Dwarven City-States and Dwarven Railways articles supply supplementary cultural and technical context.\n\nThe recovered user-attributed Dwarves discussion of 19 November 2026 establishes the underground purpose of trains, the surface purpose of cars and the availability of Dwarven inventions through purchase, trade or negotiation. The Explore World Technology discussion of 23 November 2026 establishes the miniaturisation of locomotive engines, short-distance surface travel, migrant craftsmen, the robustness of Dwarven automobiles, Human manufacture using existing technology, Inked Magic component substitution, mana-container engine alternatives and the existence of other automotive industries.\n\nThe same technology discussion contains a broad statement about the three arts constituting normal Dwarven manufacture. The Batch 08 reconciliation treats conventional mechanical operations as supporting stages within the wider Dwarven manufacturing tradition, rather than an independent arts-free industry. This distinction concerns manufacture, not the choice of vehicle propulsion. The recovered material consists of attributed summaries rather than complete authenticated transcripts.\n\nThis article retains draft status. No new automotive models, manufacturers, numerical specifications, fuel standards, production statistics or national industrial allocations are assigned.",
+      "withheld": [
+        "Original attributed summaries and exact user statement on ordinary Dwarven manufacture preserved. No assumption every vehicle uses all three arts or each component extraordinary, no arts-free Dwarven industry. Exact propulsion choices by nation, fuel, transmission, mana conversion mechanism, components substituted, performance, production, manufacturers, road regulations and ownership unspecified. Human ethnocultural groups are not sovereign industries. No assumption all underground roads absent."
+      ]
+    },
+    "powered-aviation": {
+      "sourcePath": "src/content/articles/powered-aviation.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "b2d6d0705c3dba47ddbacf6d894e9e1840186a86",
+      "historicalReferences": [
+        {
+          "date": "1551–1575 A.Di.",
+          "title": "The Emergence of Powered Aviation",
+          "id": "event-161"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1666–1685 A.Di.",
+          "title": "The Expansion of Aviation",
+          "id": "event-180"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Existing repository articles supply supplementary information on Gnomish engineering, Archon aviation and the contemporary technological setting.\n\nRecovered user-attributed statements from the Explore World Technology discussion of 24 November 2026, 09:12–09:15 UTC, establish the Gnomish invention of magical flight through weightlessness inscriptions and mana propulsion, its limited scalability, the Archon hybrid Volume Engine, the explicit use of propellers, expensive luxury passenger aviation accommodating approximately twenty passengers, and potential mana-powered crop dusting alongside other civilian propulsion arrangements.\n\nThese recovered statements are attributed summaries rather than a complete authenticated original transcript. The historical chronology controls dates, while the technology discussion supplies technical and civilian design constraints.\n\nThis article retains draft status. No new aircraft models, engine specifications, performance figures, propulsion invention dates, airlines or airfields are assigned. The Volume Engine's recovered internal design proposal is documented separately with its source limitations.",
+      "withheld": [
+        "Original complete transcript not recovered; attributed user statements retained. External Earth era/airline comparison retained internally. No precise weightlessness or propulsion mechanics, supported mass, consumption, output, performance, invention dates, carriers, routes, airfields, prices, or universal radio installation inferred. Approximately twenty passengers is described luxury scale, not statutory limit. Crop dusting is potential use, not confirmed production. Volume Engine internal assistant proposal withheld; hybrid propeller configuration retained."
+      ]
+    },
+    "volume-engine": {
+      "sourcePath": "src/content/articles/volume-engine.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "2813890c486e69158a402b86420fa6bf8f349e31",
+      "historicalReferences": [
+        {
+          "date": "1551–1575 A.Di.",
+          "title": "The Emergence of Powered Aviation",
+          "id": "event-161"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1666–1685 A.Di.",
+          "title": "The Expansion of Aviation",
+          "id": "event-180"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The historical references concern the broader emergence, development and contemporary presence of aviation; none establishes the Volume Engine's separate invention date.\n\nThe recovered Explore World Technology discussion of 24 November 2026 contains user-attributed statements at 09:12:13 UTC establishing the Gnomish method, its limited scalability and Archon development of the Volume Engine for greater thrust; at 09:13:13 UTC identifying the engine as hybrid and requesting development of its mechanism; and at 09:14:26 UTC specifying propeller propulsion. The subsequent assistant proposal at 09:14:28 UTC describes conventional combustion, magical augmentation of airflow, a dedicated mana container and separate airframe weight reduction.\n\nThe recovered material is an attributed summary rather than a complete authenticated transcript. The assistant proposal is distinguished from direct user statements; explicit approval of each internal design element has not been independently verified.\n\nThis article retains draft status. No new engine cycle, inscription construction, fuel specification, numerical performance, invention date or aircraft model is assigned. For the broader industrial context, see [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/).",
+      "withheld": [
+        "User-attributed statements 24 Nov 2026 09:12:13, 09:13:13, 09:14:26 UTC establish Archon origin, hybrid nature, propellers, greater thrust/larger operations. Assistant proposal 09:14:28 UTC: conventional internal-combustion engine mechanically driving propeller; Inked Magic augmenting airflow/thrust through atmospheric mana manipulation; dedicated mana container supplying inscriptions; separate airframe weight reduction. Explicit approval of each component not independently verified; retain proposal and original frontmatter in ledger and baseline, withhold from public article until approval. No new cycles, fuel, air volume, motor details, performance, universal installation, weight-reduction requirement, foreign availability or invention date."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Volume Engine\"\nsummary: \"The Archon Sphere's hybrid propeller-driven aviation engine, developed to overcome the limited scalability of earlier Gnomish magical flight.\"\nsection: magic-technology\nstatus: placeholder\ninfobox:\n  \"Developer\": \"Archon Sphere\"\n  \"Classification\": \"Hybrid aircraft propulsion\"\n  \"Propulsion configuration\": \"Propeller-driven\"\n  \"Development objective\": \"Greater thrust and larger aviation operations\"\n  \"Proposed mechanism\": \"Conventional combustion with mana-assisted airflow\"\n  \"Invention date\": \"Not established\"\nrelated:\n  - science-and-technology\n  - powered-aviation\n  - archon-sphere\n  - inked-magic\n  - mana-containers\n  - gnomish-magi-technology\n  - master-historical-chronology\n  - military-transport-and-mechanisation\n---\n"
     }
   }
 }
