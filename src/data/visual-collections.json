@@ -1,0 +1,54 @@
+[
+  {
+    "id": "cartography",
+    "title": "Cartography",
+    "description": "Regional maps, atlas illustrations and geographical references. The annotated master map controls all derived geography.",
+    "articles": [
+      "atlas-of-the-known-world",
+      "geography-of-the-known-world",
+      "the-wall"
+    ]
+  },
+  {
+    "id": "historical-art",
+    "title": "Historical artwork",
+    "description": "Illustrative interpretations of the Amalgamation and Age of Catastrophe, not independent historical evidence.",
+    "articles": [
+      "the-amalgamation",
+      "age-of-catastrophe",
+      "aurora",
+      "world-tree"
+    ]
+  },
+  {
+    "id": "military-organisation",
+    "title": "Military organisation",
+    "description": "Field-manual diagrams and organisational references, subject to comparison with established formations.",
+    "articles": [
+      "archon-standard-infantry-platoon",
+      "archon-infantry-company",
+      "archon-infantry-battalion",
+      "archon-battalion-headquarters-company",
+      "archon-combat-support-company",
+      "archon-logistics-company"
+    ]
+  },
+  {
+    "id": "insignia-uniforms",
+    "title": "Insignia and uniforms",
+    "description": "Rank charts, field uniforms and heraldry. Author-approved rank references supersede earlier revisions.",
+    "articles": [
+      "archon-military-ranks-and-uniforms"
+    ]
+  },
+  {
+    "id": "equipment",
+    "title": "Military equipment",
+    "description": "Equipment illustrations and field guides, subject to verification against the corresponding articles.",
+    "articles": [
+      "archon-military-equipment",
+      "ka17-b-amr",
+      "ka10-carbine"
+    ]
+  }
+]
