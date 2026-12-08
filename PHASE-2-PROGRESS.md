@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 127 / 144 (123 previously reviewed, plus four Archon equipment articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
+Fully reviewed: 131 / 144 (127 previously reviewed, plus four Archon specialist equipment articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -304,3 +304,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 
 - Exact previous head fcbae45ce3e43c7a84423adb3e6f0bf2f16b6ed7 failed workflow 48093425978 on a case-sensitive assertion for the unchanged statement that personnel establishments alone do not establish weapon quantities. Corrected the initial-letter match without weakening the substantive requirement. Independently checked all ten direct assert.match assertions for the four session 36 articles; the other nine passed. No article, metadata, provenance, historical mapping, or catalogue changes.
 - 127/144 articles reviewed; 1200 historical mappings retained; R07 institutions 25/25, equipment 9/24. Corrective CI pending. Next: verify exact head CI before the next bounded Archon equipment cohort. Check all affected direct assertions before committing subsequent cohorts, including sentence-initial capitalisation. PR #15 remains draft; production unchanged.
+
+## Manual session 38 — Archon specialist equipment catalogue
+
+- Exact corrective head 5d4182b0af6bcf0e6f708c299960336d2e111768 passed workflow 48094200255. R07 equipment refinement resumed.
+- 5972eb2b6c3a9c376a1ec0d15fb211722f3c5744: refined ka17-b-amr, ka350-c-tmfg, ka36-t-pas and ka48-rudmig. Retained accepted designations, general classifications, institutional associations and conventional/magical distinctions. Condensed public descriptions without adding specifications or operational details; full original descriptions preserved in baseline with attribution in ledger. Both mortar manufacturer attributions and supplementary technological descriptions remain provisional, not independently confirmed direct author statements. Original mortar frontmatter retained internally. All 21 historical mappings, exact expected metadata, source blobs and existing article links independently checked. All 13 affected direct assertions and link checks passed before commit. Original full transcripts not independently recovered. No new technical specifications, allocations, manufacturer identities, dates, artwork or routes. Cumulative historical mappings retained: 1221.
+- 131/144 source-level reviewed; latest CI pending. R07 military institutions 25/25 refined; equipment 13/24 (including Ka12 RICA pilot). Next: verify exact head CI, then refine ka10-carbine, archon-standard-rifleman-equipment, loretician-firearms and loretician-magical-ammunition in a bounded editorial cohort. Check affected assertions before commit. PR #15 draft, production unchanged; browser/device QA deferred to R09.
