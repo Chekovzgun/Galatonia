@@ -17,7 +17,6 @@ export async function getStaticPaths() {
 }
 
 const { section, articles } = Astro.props;
-const hasTool = ['history', 'geography', 'calendar', 'archives'].includes(section.slug);
 ---
 <Site title={section.title} description={section.description} active={section.slug}>
   <div class="breadcrumb"><a href={sitePath()}>Main Page</a> / {section.title}</div>
@@ -29,12 +28,11 @@ const hasTool = ['history', 'geography', 'calendar', 'archives'].includes(sectio
   {section.slug === 'geography' && <Atlas />}
   {section.slug === 'calendar' && <Calendar />}
   {section.slug === 'archives' && <Gallery />}
-  {(articles.length > 0 || !hasTool) && <section>
+  {articles.length > 0 && <section>
     <h2>Articles</h2>
-    {articles.length ? <ul>
+    <ul>
       {articles.map(entry => <li><a href={articlePath(entry.id)}>{entry.data.title}</a>
-        {entry.data.status === 'placeholder' && <span class="muted"> · Placeholder</span>}
       </li>)}
-    </ul> : <p class="notice">Placeholder. Canonical articles for this section are pending.</p>}
+    </ul>
   </section>}
 </Site>
