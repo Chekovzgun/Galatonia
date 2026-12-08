@@ -182,7 +182,7 @@ function historicalRows(id, article) {
   for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
   return rows;
 }
-for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0]]) {
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14]]) {
   assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
   const publicArticle = await sourceArticle(id);
   const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
@@ -929,3 +929,16 @@ assert.match(calendarPage, /Months of an ordinary year/);
 for (const name of [...approvedMonthNames,...approvedWeekdays]) assert.ok(calendarPage.includes(name));
 assert.doesNotMatch(calendarPage, /First weekday<\/th>|data-calendar-year=/);
 console.log('Verified partial calendar presentation without year-specific calculations.');
+
+// R05 cultural identities: retain distinguishing lore and provenance.
+for (const id of ["world-tree","great-human-diaspora","lumos","paradisians","sofogos"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Canonical historical reference|available project context|available material|available lore|reserved for dedicated|reserved for further|not established here|not assigned in this article|in-world stigma|contemporary setting|as established in the definitive chronology|## Unresolved details/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('world-tree'), /Approaching 100 years/);
+assert.match(await sourceArticle('great-human-diaspora'), /ethnocultural identities, not sovereign nations/);
+assert.match(await sourceArticle('lumos'), /ethnocultural group, not an independent state/);
+assert.match(await sourceArticle('paradisians'), /not universal racial abilities/);
+assert.match(await sourceArticle('sofogos'), /ethnocultural community rather than a sovereign nation/);
+console.log('Verified R05 cultural identities and retained historical mappings.');

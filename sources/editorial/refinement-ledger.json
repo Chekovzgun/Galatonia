@@ -2244,6 +2244,301 @@
       ],
       "approvalRecord": "Author message recovered on 2026-12-08: \"The months and the days are approved\". Names, order and ordinary month lengths accepted; other mechanics not inferred.",
       "originalProposal": "---\ntitle: \"Days of the Week\"\nsummary: \"The seven proposed weekdays of the Concordant Calendar, their order, duration and chronological application.\"\nsection: calendar\nstatus: placeholder\ninfobox:\n  \"Calendar\": \"Concordant Calendar (proposed)\"\n  \"Days per week\": \"7\"\n  \"Hours per day\": \"24\"\n  \"Hours per week\": \"168\"\n  \"First weekday\": \"Dawneday\"\n  \"Final weekday\": \"Restday\"\n  \"Epoch weekday\": \"Unassigned\"\nrelated:\n  - concordant-calendar\n  - months-of-the-year\n  - beginning-of-recorded-history\n  - aurora\n  - dating-conventions\n---\nThe proposed [Concordant Calendar](/Galatonia/articles/concordant-calendar/) divides the passage of time into seven-day weeks, with each day consisting of twenty-four hours.\n\nThe seven named weekdays provide a common framework for chronological documentation throughout the Known World.\n\nTheir names and sequence remain proposed calendar conventions pending confirmation.\n\n## Sequence of weekdays\n\n| Order | Day |\n| --- | --- |\n| First | Dawneday |\n| Second | Earthday |\n| Third | Forgeday |\n| Fourth | Tideday |\n| Fifth | Starday |\n| Sixth | Hearthday |\n| Seventh | Restday |\n\nFollowing Restday, the weekly cycle begins again with Dawneday.\n\n## Duration\n\nEach day comprises twenty-four hours under the proposed system, resulting in a weekly duration of 168 hours.\n\nAn ordinary year of 365 days comprises fifty-two complete weeks and one additional day.\n\nA leap year of 366 days comprises fifty-two complete weeks and two additional days.\n\nConsequently, the weekday upon which a new year begins advances by one day following an ordinary year and two days following a leap year, assuming an uninterrupted weekly cycle.\n\n## Chronological reference\n\nThe proposed calendar epoch is 1 Aurelis, 1 A.Di., associated with the disappearance of Aurora.\n\nHowever, the weekday corresponding to this proposed epoch remains unspecified.\n\nUntil an epoch weekday is established, the weekday corresponding to an arbitrary historical date cannot be uniquely determined.\n\n## Cultural and religious significance\n\nThe names of the proposed weekdays contain references to concepts including dawn, earth, forging, tides, stars, hearth and rest.\n\nTheir precise linguistic origins, religious associations and historical development remain undocumented.\n\nThe name Restday does not independently establish a universal day of rest, mandatory religious observance or cessation of commercial activity.\n\nIndividual civilisations may possess different working arrangements, religious practices and cultural approaches to the passage of time.\n\n## Encyclopaedia implementation\n\nThe seven proposed weekdays are documented for editorial review.\n\nThe active calendar configuration does not yet specify weekday names or an epoch weekday.\n\nHistorical dates retain their established chronological precision. Weekdays are not assigned retrospectively without a confirmed calendar framework and sufficient date information.\n\n## References and editorial notes\n\nThe weekday names, sequence and proposed day length are taken from C001, whose repository content was directly inspected in the preceding turn. C002 was directly fetched and verified in this turn. The original November 25 calendar discussion and user acceptance of the proposal have not been independently verified. The weekly duration and annual weekday shifts are arithmetic deductions conditional on the proposed calendar and an uninterrupted weekly cycle. No etymologies, divine associations, work schedules, holidays or epoch weekday are established. The active calendar configuration and master timeline remain unchanged.\n"
+    },
+    "world-tree": {
+      "sourcePath": "src/content/articles/world-tree.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "ad0ccfe3c172d006146de1cc3801fdc393fd872d",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5400–5000 B.A.",
+          "title": "The Consolidation of Early Political Institutions",
+          "id": "event-011"
+        },
+        {
+          "date": "626–685 A.Di.",
+          "title": "The Loretician Expansion",
+          "id": "event-096"
+        }
+      ],
+      "editorialRecord": "Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.",
+      "withheld": [
+        "Original location, dimensions, origin, number and location of surviving branches, propagation, effective range, connection mechanics, timing and physiological consequences of loss or restoration, and exact relationship with druidic rites remain unspecified."
+      ]
+    },
+    "great-human-diaspora": {
+      "sourcePath": "src/content/articles/great-human-diaspora.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "db08e692c1ef24cc646f7b78f10fc50ad794de95",
+      "historicalReferences": [
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6950–6700 B.A.",
+          "title": "The Great Dispersal",
+          "id": "event-003"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4600–4200 B.A.",
+          "title": "The Growth of Human Labour Settlements",
+          "id": "event-014"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "650–550 B.A.",
+          "title": "The First Great Displacements",
+          "id": "event-048"
+        },
+        {
+          "date": "47 A.Di.",
+          "title": "The First Great Human Refuge",
+          "id": "event-065"
+        },
+        {
+          "date": "83–130 A.Di.",
+          "title": "The Growth of Mixed Communities",
+          "id": "event-067"
+        },
+        {
+          "date": "175–220 A.Di.",
+          "title": "The Emergence of Mesomaic Human Identity",
+          "id": "event-070"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "790–842 A.Di.",
+          "title": "The Growth of Resistance in Arkos",
+          "id": "event-110"
+        },
+        {
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "id": "event-114"
+        },
+        {
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "id": "event-115"
+        },
+        {
+          "date": "1725 A.Di.",
+          "title": "The Growth of Mesomaic Human Communities",
+          "id": "event-187"
+        }
+      ],
+      "editorialRecord": "Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore is retained; its original provenance is available in repository history. This reconciliation does not independently authenticate material outside the supplied chronology. Unspecified details remain unresolved.",
+      "withheld": [
+        "No fixed end date, new population estimates, exclusive ethnic boundaries or new political institutions asserted."
+      ]
+    },
+    "lumos": {
+      "sourcePath": "src/content/articles/lumos.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "557a4643844f90a37b667762aa6b5ffb1032bcab",
+      "historicalReferences": [
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural, biological, religious and technical details remain as documented in the previous article version; the supplied chronology does not independently authenticate every such detail. Original provenance remains in repository history. No additional dates or doctrines are assigned.",
+      "withheld": [
+        "Precise limits and mechanisms of Gorgonian priestly abilities unspecified; no sovereign Lumos state or separate national industry asserted."
+      ]
+    },
+    "paradisians": {
+      "sourcePath": "src/content/articles/paradisians.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "d4b8ea5fd7b0b79da0e0fe4a57949459ec0e736e",
+      "historicalReferences": [
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4600–4200 B.A.",
+          "title": "The Growth of Human Labour Settlements",
+          "id": "event-014"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "751–760 A.Di.",
+          "title": "The Second Demonic Incursion",
+          "id": "event-106"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "762–810 A.Di.",
+          "title": "The Consolidation of the Misan Republic",
+          "id": "event-108"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural, biological, religious and technical details remain as documented in the previous article version; the supplied chronology does not independently authenticate every such detail. Original provenance remains in repository history. No additional dates or doctrines are assigned.",
+      "withheld": [
+        "Mechanisms of enhanced senses and conditioning, specific priestly powers, rites and doctrines unspecified. Retain possible capabilities as non-universal; preserve derogatory description only as a documented prejudice."
+      ]
+    },
+    "sofogos": {
+      "sourcePath": "src/content/articles/sofogos.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "b320d194d940d0f41fa65f101f0045105b4fc26b",
+      "historicalReferences": [
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "3600–2900 B.A.",
+          "title": "The Development of the Sofogos Principalities",
+          "id": "event-019"
+        },
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "2450 B.A.",
+          "title": "The Beginning of Organised League–Mermaid Warfare",
+          "id": "event-027"
+        },
+        {
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations",
+          "id": "event-063"
+        },
+        {
+          "date": "37–62 A.Di.",
+          "title": "The First Coastal Wars",
+          "id": "event-064"
+        },
+        {
+          "date": "603–669 A.Di.",
+          "title": "The Escalation of Maritime Restrictions",
+          "id": "event-095"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier cultural, biological, religious and technical details remain as documented in the previous article version; the supplied chronology does not independently authenticate every such detail. Original provenance remains in repository history. The One-Eyed Serpent's emergence has no specified year in the master source. No additional dates or doctrines are assigned.",
+      "withheld": [
+        "Exact date of emergence of the One-Eyed Serpent and limits, range or duration of Selemina-associated magic remain unspecified."
+      ]
     }
   }
 }
