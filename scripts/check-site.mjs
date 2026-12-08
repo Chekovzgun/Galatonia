@@ -1326,7 +1326,8 @@ const prohibitedPublic = [
   /\b(?:the beginning of the storyline|enters the storyline|storyline year)\b/i,
   /\bEarth['’]s late 1920s\b/i,
   /\b(?:awaiting recovery and verification|canonical details are pending)\b/i,
-  /\ba Archon\b/i
+  /\ba Archon\b/i,
+  /\bfictional\b/i
 ];
 // Ambiguous phrasing is reported separately for contextual review; it is not
 // automatically erased, since it may refer to legitimate in-world uncertainty.
@@ -1352,3 +1353,29 @@ for (const route of routes) {
 assert.equal(auditedRoutes, 157);
 console.log('Verified reader-visible text, titles and description metadata across ' + auditedRoutes + ' routes.');
 console.log('R09 contextual language review candidates: ' + JSON.stringify(editorialCandidates));
+
+// R09: all original related links remain available in the rendered article.
+let renderedRelatedCount = 0, compactRelatedCount = 0;
+for (const id of articleIds) {
+  const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+  const section = html.match(/<section\b[^>]*aria-labelledby="related-heading"[^>]*>([\s\S]*?)<\/section>/);
+  assert.ok(section, id + ': missing See also section');
+  const getLinks = content => [...content.matchAll(/href="\/Galatonia\/articles\/([^/]+)\/"/g)].map(m=>m[1]);
+  const primary = section[1].match(/<ul\b[^>]*\bdata-related-primary(?:=""|(?=\s|>))[^>]*>([\s\S]*?)<\/ul>/);
+  assert.ok(primary, id + ': missing primary related list');
+  const primaryIds = getLinks(primary[1]);
+  const allIds = getLinks(section[1]);
+  const expected = graph.get(id);
+  assert.deepEqual([...allIds].sort(), [...expected].sort(), id + ': full rendered relationship set');
+  assert.equal(primaryIds.length, Math.min(8,expected.length), id + ': compact list size');
+  if (expected.length > 8) {
+    assert.match(section[1], /<details\b[^>]*class="related-more"/);
+    assert.match(section[1], new RegExp('More related articles \\(' + (expected.length - 8) + '\\)'));
+    compactRelatedCount++;
+  } else {
+    assert.doesNotMatch(section[1], /class="related-more"/);
+  }
+  renderedRelatedCount += allIds.length;
+}
+assert.equal(renderedRelatedCount, 2380);
+console.log('Verified all ' + renderedRelatedCount + ' rendered related links; ' + compactRelatedCount + ' article lists use compact disclosure.');

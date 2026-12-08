@@ -255,3 +255,8 @@ footer > div { flex-wrap: wrap; }
   .with-side:not(:has(> .article-contents)) > .article-side { grid-row: 1 / 3; }
   .with-side:not(:has(> .article-contents)) > .article-body { grid-row: 2; }
 }
+
+/* Keep long related-article lists compact without removing navigable links. */
+.related-more { margin-top: .8rem; border-top: 1px solid var(--line); }
+.related-more summary { padding: .65rem 0; color: var(--accent); font-weight: 600; }
+.related-more .related-links { margin-top: .35rem; }

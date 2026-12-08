@@ -6,19 +6,25 @@ import { articlePath, sections, sitePath } from '../../lib/navigation.mjs';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles');
-  const titles = Object.fromEntries(articles.map(entry => [entry.id, entry.data.title]));
+  const titles = Object.fromEntries(articles.map(entry => [entry.id, { title: entry.data.title, section: entry.data.section }]));
   return articles.map(entry => ({
     params: { id: entry.id },
     props: { entry, related: entry.data.related.map(id => {
-      const title = titles[id];
-      if (!title) throw new Error('Unknown related article "' + id + '" in ' + entry.id);
-      return { id, title };
+      const target = titles[id];
+      if (!target) throw new Error('Unknown related article "' + id + '" in ' + entry.id);
+      return { id, ...target };
     }) },
   }));
 }
 
 const { entry, related } = Astro.props;
 const { data } = entry;
+// Prioritise direct contextual references and same-section articles, preserving all metadata links.
+const linkedIds = new Set([...((entry.body ?? '').matchAll(/\/Galatonia\/articles\/([^/]+)\//g))].map(match => match[1]));
+const relevance = article => Number(linkedIds.has(article.id)) * 2 + Number(article.section === data.section);
+const orderedRelated = [...related].sort((a, b) => relevance(b) - relevance(a));
+const primaryRelated = orderedRelated.slice(0, 8);
+const moreRelated = orderedRelated.slice(8);
 const visualReferences = visualCollections.filter(collection => collection.articles.includes(entry.id));
 const { Content, headings } = await render(entry);
 const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3);
@@ -58,7 +64,11 @@ const hasSide = Boolean(data.figure || facts.length);
       </section>}
       {related.length > 0 && <section class="article-reference-section" aria-labelledby="related-heading">
         <h2 id="related-heading">See also</h2>
-        <ul class="related-links">{related.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul>
+        <ul class="related-links" data-related-primary>{primaryRelated.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul>
+        {moreRelated.length > 0 && <details class="related-more">
+          <summary>More related articles ({moreRelated.length})</summary>
+          <ul class="related-links" data-related-more>{moreRelated.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul>
+        </details>}
       </section>}
     </div>
   </article>

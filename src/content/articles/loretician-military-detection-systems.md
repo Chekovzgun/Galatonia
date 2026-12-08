@@ -1,6 +1,6 @@
 ---
 title: "Loretician Military Detection Systems"
-summary: "The fictional Loretician detection tradition combining Formulaic Magic and Gnomish-derived Aux computing, originating in geographical mapping."
+summary: "The Loretician detection tradition combining Formulaic Magic and Gnomish-derived Aux computing, originating in geographical mapping."
 section: military
 status: placeholder
 infobox:
