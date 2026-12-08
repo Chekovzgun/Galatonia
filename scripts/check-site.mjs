@@ -24,6 +24,14 @@ routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chrono
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
+  // Shared shell: skip target, accessible navigation and progressively enabled theme control.
+  assert.match(html, /href="#main"/);
+  assert.match(html, /<main\b[^>]*\bid="main"[^>]*\btabindex="-1"/);
+  assert.match(html, /<nav\b[^>]*aria-label="Encyclopaedia"/);
+  assert.match(html, /<button\b[^>]*class="theme"[^>]*aria-label="Toggle dark reading mode"/);
+  if (!route.startsWith('articles/')) {
+    assert.doesNotMatch(html, /· Placeholder<\/span>|Placeholder\. Canonical articles for this section are pending\./);
+  }
   assert.match(html, /href="\/Galatonia\/"/);
   for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
     assert.ok(url.startsWith(base), 'URL missing project-site base: ' + url);
@@ -726,3 +734,28 @@ if (!visualGallery.length) {
   }
 }
 console.log('Verified ' + visualCollections.length + ' visual collections, ' + visualLinks + ' bidirectional article associations and ' + visualGallery.length + ' published gallery images.');
+
+
+// Phase II: protect contrast of the solid design tokens in both reading modes.
+// This is a palette check, not a substitute for browser-based accessibility testing.
+const designCss = await readFile(new URL('../src/styles/site.css', import.meta.url), 'utf8');
+const palette = selector => Object.assign({}, ...Array.from(designCss.matchAll(selector), m =>
+  Object.fromEntries(Array.from(m[1].matchAll(/--([\w-]+):\s*(#[\da-f]{6})\s*;/gi), t => [t[1], t[2]]))));
+const lightPalette = palette(/:root\s*\{([^}]+)\}/g);
+const darkPalette = {...lightPalette, ...palette(/:root\[data-theme=dark\]\s*\{([^}]+)\}/g)};
+function luminance(hex) {
+  assert.match(hex, /^#[\da-f]{6}$/i);
+  const [r, g, b] = hex.slice(1).match(/../g).map(v => parseInt(v, 16) / 255)
+    .map(v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4);
+  return .2126 * r + .7152 * g + .0722 * b;
+}
+for (const [mode, colours] of Object.entries({light: lightPalette, dark: darkPalette})) {
+  for (const [fg, bg, min] of [
+    ...['ink', 'muted', 'accent'].flatMap(fg => ['surface', 'paper', 'tint'].map(bg => [fg,bg,4.5])),
+    ['on-accent','accent',4.5], ['binding-ink','binding',4.5], ['binding-line','binding',3]
+  ]) {
+    const [hi, lo] = [luminance(colours[fg]), luminance(colours[bg])].sort((a,b) => b-a);
+    assert.ok((hi+.05)/(lo+.05) >= min, mode + ' palette contrast: ' + fg + ' / ' + bg);
+  }
+}
+console.log('Verified light and dark reading palette contrast and shared shell accessibility markers.');
