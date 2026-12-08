@@ -1,7 +1,7 @@
 ---
 import { sections, sitePath } from '../lib/navigation.mjs';
 import '../styles/site.css';
-const { title, description = 'The Galatonia worldbuilding encyclopaedia.', active = '' } = Astro.props;
+const { title, description = 'An encyclopaedia of the history, peoples and civilisations of the Known World.', active = '' } = Astro.props;
 ---
 <!doctype html>
 <html lang="en">
@@ -24,7 +24,7 @@ const { title, description = 'The Galatonia worldbuilding encyclopaedia.', activ
         <a class="brand" href={sitePath()}><span class="brand-mark" aria-hidden="true">G</span><span>Galatonia<small>WORLD ENCYCLOPAEDIA</small></span></a>
         <div class="tools">
           <a class="search-link" href={sitePath('search/')}><span class="magnifier" aria-hidden="true"></span> Search</a>
-          <button class="theme" type="button" aria-label="Toggle dark mode" aria-pressed="false"><span aria-hidden="true">◐</span></button>
+          <button class="theme" type="button" aria-label="Toggle dark reading mode" aria-pressed="false"><span aria-hidden="true">◐</span></button>
         </div>
       </div>
     </header>
@@ -51,12 +51,10 @@ const { title, description = 'The Galatonia worldbuilding encyclopaedia.', activ
       syncNavigation();
       desktop.addEventListener('change', syncNavigation);
       const button = document.querySelector<HTMLButtonElement>('.theme');
-      const preferred = matchMedia('(prefers-color-scheme: dark)');
       const root = document.documentElement;
-      const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : preferred.matches;
+      const isDark = () => root.dataset.theme === 'dark';
       function syncTheme() { button?.setAttribute('aria-pressed', String(isDark())); }
       syncTheme();
-      preferred.addEventListener('change', syncTheme);
       button?.addEventListener('click', () => {
         root.dataset.theme = isDark() ? 'light' : 'dark';
         try { localStorage.setItem('galatonia-theme', root.dataset.theme); } catch {}
