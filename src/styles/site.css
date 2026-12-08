@@ -261,3 +261,11 @@ footer > div { flex-wrap: wrap; }
 .related-more { margin-top: .8rem; border-top: 1px solid var(--line); }
 .related-more summary { padding: .65rem 0; color: var(--accent); font-weight: 600; }
 .related-more .related-links { margin-top: .35rem; }
+
+/* Keep multi-column article tables readable on narrow phones. */
+.article-table-hint { margin: 1.1rem 0 .25rem; color: var(--muted); font: .8rem/1.4 var(--sans); }
+.article-table-hint:not([hidden]) + .article-table-scroll { margin-top: .25rem; }
+@media (max-width: 649px) {
+  .article-table-scroll table:has(tr > :nth-child(3)) { min-width: 28rem; }
+  .article-table-scroll th { overflow-wrap: normal; }
+}

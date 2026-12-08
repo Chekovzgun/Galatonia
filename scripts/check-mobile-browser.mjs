@@ -81,8 +81,26 @@ export async function checkMobileLayout(browser,origin,base) {
           if(name==='formation') {
             const table=page.locator('.article-table-scroll').first();
             await table.scrollIntoViewIfNeeded();
+            if(viewport.width<650) {
+              const hint=page.locator('.article-table-hint').first();
+              await hint.waitFor({state:'visible'});
+              await hint.scrollIntoViewIfNeeded();
+              assert.match(await hint.textContent(),/Scroll horizontally/);
+              assert.equal(await table.getAttribute('role'),'region');
+              assert.equal(await table.getAttribute('tabindex'),'0');
+              assert.ok(await table.getAttribute('aria-label'));
+              assert.ok(await table.evaluate(node=>node.scrollWidth>node.clientWidth+1),'wide table must scroll locally');
+              assert.ok(await table.locator('table').evaluate(node=>node.getBoundingClientRect().width>=448),'readable table width');
+              assert.equal(await table.locator('th').first().evaluate(node=>getComputedStyle(node).overflowWrap),'normal');
+            }
             await page.screenshot({path:resolve(directory,prefix+'-table.png'),animations:'disabled'});
             assert.ok(await table.evaluate(node=>node.clientWidth>0 && node.getBoundingClientRect().right<=innerWidth+1),'table scroll region contained');
+            if(viewport.width<650) {
+              await table.evaluate(node=>node.scrollLeft=node.scrollWidth-node.clientWidth);
+              assert.ok(await table.evaluate(node=>node.scrollLeft>0),'right-hand columns reachable');
+              await page.screenshot({path:resolve(directory,prefix+'-table-right.png'),animations:'disabled'});
+              assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'table scroll must not enlarge page');
+            }
           }
           if(name==='history') {
             await page.locator('#timeline input[name="query"]').fill('Aux Letter Sender');

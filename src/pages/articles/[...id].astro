@@ -80,9 +80,16 @@ const hasSide = Boolean(data.figure || facts.length);
     wrapper.className = 'article-table-scroll';
     table.before(wrapper);
     wrapper.append(table);
+    const hint = document.createElement('p');
+    hint.className = 'article-table-hint';
+    hint.textContent = 'Scroll horizontally to read all columns.';
+    hint.hidden = true;
+    hint.setAttribute('data-pagefind-ignore', 'all');
+    wrapper.before(hint);
     const label = table.caption?.textContent?.trim() || 'Article table';
     function syncTableScroll() {
       const scrollable = wrapper.scrollWidth > wrapper.clientWidth + 1;
+      hint.hidden = !scrollable;
       if (scrollable) {
         wrapper.tabIndex = 0;
         wrapper.setAttribute('role', 'region');
