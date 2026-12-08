@@ -1,6 +1,6 @@
 ---
 title: "Ka48 RUDMIG"
-summary: "The Ka48 Rudinsger Medium Infantry Gun MIM, a Archon medium infantry mortar associated with the battalion's Medium Mortar Platoon."
+summary: "The Ka48 Rudinsger Medium Infantry Gun MIM, an Archon medium infantry mortar associated with the battalion's Medium Mortar Platoon."
 section: military
 status: placeholder
 infobox:

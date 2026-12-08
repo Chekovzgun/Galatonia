@@ -1,6 +1,6 @@
 ---
 title: "Ka10 Carbine"
-summary: "The Ka10 Bolt-Action Carbine, a Archon reconnaissance firearm distinguished by its compact appearance and specialised classification."
+summary: "The Ka10 Bolt-Action Carbine, an Archon reconnaissance firearm distinguished by its compact appearance and specialised classification."
 section: military
 status: placeholder
 infobox:

@@ -1306,3 +1306,49 @@ for (const id of figures) {
  assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
 }
 console.log('Verified all 144 article editorial records and 1347 historical mappings.');
+
+// R09: audit reader-visible text and search-facing metadata on every built route.
+// Exclude executable scripts/styles and markup attributes, not actual visible prose.
+function publicText(html) {
+  return html.replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/&(?:apos|#39|#x27);/gi, "'")
+    .replace(/&(?:quot|#34);/gi, '"')
+    .replace(/&(?:nbsp|#160);/gi, ' ')
+    .replace(/\s+/g, ' ').trim();
+}
+const prohibitedPublic = [
+  /\beditorial placeholder\b/i,
+  /\breferences and editorial scope\b/i,
+  /\b(?:source and editorial scope|source inventory|earlier migration summaries)\b/i,
+  /\b(?:author-attributed|author-supplied|recovered user-authored|worldbuilding|codex-summary)\b/i,
+  /\b(?:the beginning of the storyline|enters the storyline|storyline year)\b/i,
+  /\bEarth['’]s late 1920s\b/i,
+  /\b(?:awaiting recovery and verification|canonical details are pending)\b/i,
+  /\ba Archon\b/i
+];
+// Ambiguous phrasing is reported separately for contextual review; it is not
+// automatically erased, since it may refer to legitimate in-world uncertainty.
+const reviewPublic = /\b(?:provisional|unverified|editorial|draft|fictional|repository|source summaries|reviewed sources|earlier accounts|a Elven|a earlier)\b/gi;
+let auditedRoutes = 0;
+const editorialCandidates = [];
+for (const route of routes) {
+  const html = await readFile(new URL(route + 'index.html', root), 'utf8');
+  const descTag = html.match(/<meta\b[^>]*\bname="description"[^>]*>/i);
+  assert.ok(descTag, route + ': missing description metadata');
+  const description = descTag[0].match(/\bcontent="([^"]*)"/i);
+  assert.ok(description?.[1]?.trim(), route + ': empty description metadata');
+  const title = html.match(/<title>([\s\S]*?)<\/title>/i);
+  assert.ok(title?.[1]?.trim(), route + ': empty title');
+  const text = publicText(html) + ' ' + publicText(description[1]);
+  for (const pattern of prohibitedPublic) {
+    assert.doesNotMatch(text, pattern, route + ': reader-facing editorial leakage');
+  }
+  const terms = [...new Set([...text.matchAll(reviewPublic)].map(m => m[0].toLowerCase()))];
+  if (terms.length) editorialCandidates.push({route, terms});
+  auditedRoutes++;
+}
+assert.equal(auditedRoutes, 157);
+console.log('Verified reader-visible text, titles and description metadata across ' + auditedRoutes + ' routes.');
+console.log('R09 contextual language review candidates: ' + JSON.stringify(editorialCandidates));
