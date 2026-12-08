@@ -5209,6 +5209,120 @@
       "withheld": [
         "Attributed original description 'infinitely more complex' preserved in baseline as qualitative comparison, not numerical measurement. No equations, constants, notation, numerical efficiency, universal personal/ambient consumption ratio, density threshold, calculation medium, curricula, activation rules, inventor, originating civilisation or invention date established. Fireball comparison not universal efficiency claim. No automatic classification of mathematical devices or inscriptions. Full transcript/codex not recovered."
       ]
+    },
+    "inked-magic": {
+      "sourcePath": "src/content/articles/inked-magic.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "1e93c0d13a36f98b85c6fcb0a49e1f08b04226a3",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical context follows the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The Gnomish origin of Inked Magic, the imbuement of written words with mana, the retention of spell memory or attributes, the immediate recreation of an effect when mana is supplied, roughly equivalent expenditure to Incantation Magic, and the mimicry of the Aux Letter Sender follow the recovered user-attributed material catalogued in the Batch 07 source inventory, based on the Explore World Technology discussion of 21 November 2026 at 18:21 UTC. Existing Gnomes and Ozimanthus articles supply supplementary context.\n\nThe inventory contains recovered summaries rather than complete original transcripts or independently authenticated verbatim codex text. This article retains draft status. No additional ink formulation, unsupported activation procedure, numerical mana cost, durability guarantee, discovery date or unconfirmed relationship with Dwarven Runic Smithing is introduced.",
+      "withheld": [
+        "Original Batch 07 attributed summaries rather than complete transcript/codex. Ink chemistry, preparation materials and costs, theory, lifespan, activation count, universal transcription, indefinite reuse, continuous operation, remote activation, exact origin date and numerical costs unspecified. Wire analogy does not require continuous ink cable; no inference all Aux Computer functions rely solely on Inked Magic. Runic Smithing distinct, theoretical relation unresolved. No invented activation or industrial procedure."
+      ]
+    },
+    "faith-magic": {
+      "sourcePath": "src/content/articles/faith-magic.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "0ab059840ce5038031c6fe2059b5a56a85017ea0",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical context follows the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The divine-conduit principle, prayer or ritual and dependence upon the surviving deity's post-Amalgamation power follow the user-attributed material catalogued in the Batch 07 source inventory, based on the Explore World Technology discussion of 21 November 2026 at 18:24 UTC. The Book of All Things, Gorgonian Faith, Seleminism and Religion and Pantheons articles provide supplementary cosmological and religious context.\n\nThe inventory contains recovered summaries rather than complete original transcripts. A further attempt to retrieve the original Faith Magic discussion did not recover it. This article retains draft status. No new divine abilities, ritual requirements, numerical potency scales, mana expenditure rules or precise origin dates have been introduced.",
+      "withheld": [
+        "Original full Faith Magic discussion/codex not recovered. Universal prayers, initiation, belief threshold, internal mana costs, duration, eligibility, numerical divine potency or ranking, restoration mechanism and precise origin date unspecified. No extra powers inferred for named gods; no universal immunity to fear, exact Selemina radius, Gorgonian targets or numerical effects. No classification of druidic/Paradisian practices as Faith Magic, no assumed prohibition of combining disciplines. Cosmological account distinguished from religious interpretations."
+      ]
+    },
+    "mana-containers": {
+      "sourcePath": "src/content/articles/mana-containers.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "d4b23bbf58eda53ea2368bb77d1270630f53f0dd",
+      "historicalReferences": [
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical context follows the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existence and complexity of artificial mana containers, their technological significance and their charging methods follow the user-attributed material catalogued in the Batch 07 source inventory, based on the Explore World Technology discussion of 22 November 2026 at 15:48–15:54 UTC. The existing Mana and Magic and Mana articles provide supplementary context.\n\nThe source inventory contains recovered summaries, not complete original transcripts. A targeted retrieval attempt during this migration did not recover the original discussion. The article retains draft status. No new container design, capacity, charging rate, extraction procedure, industrial application or precise invention date has been introduced.",
+      "withheld": [
+        "Original attributed summary, not complete transcript/codex. Exact construction, materials, dimensions, capacity, storage/discharge mechanism, standard interface, portability, service life, leakage, efficiency, number of mages, charging procedure/rates, extraction equipment/locations/ownership, cost and invention date unspecified. Fastest distinct from most popular; no inferred economic ranking or new industrial application. Fossil-fuel analogy retained in provenance."
+      ]
+    },
+    "ley-lines": {
+      "sourcePath": "src/content/articles/ley-lines.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "826b78b398a18024c099a155c8141047239a32e6",
+      "historicalReferences": [
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical context follows the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The natural accumulation of mana, comparison with fossil fuels, popularity of ley-line extraction, depletion of concentrated mana and financial impracticality of re-seeding follow the user-attributed material catalogued in the Batch 07 source inventory, based on the Explore World Technology discussion of 22 November 2026 at 15:49–15:54 UTC. The existing Magic and Mana, Mana and Mana Containers articles provide supplementary context.\n\nThe inventory contains recovered conversation summaries rather than complete original transcripts. This article retains draft status. No geographical distribution, extraction technology, numerical deposit capacity, recovery rate, resource price or precise discovery date has been invented.",
+      "withheld": [
+        "Fossil-fuel analogy concerns accumulation/exploitation timescales, not chemical/geological identity. Physical shape, depth, dimensions, geographic distribution, continuous networks/intersections, extraction equipment and rate, deposit quantity/depletion threshold/recovery rate, charging efficiency, pricing, ownership, trade, disputes and discovery date unspecified. Re-seeding requires simultaneous equivalent release; no gradual substitute or economically sustainable programme inferred. Original complete transcript unavailable."
+      ]
     }
   }
 }
