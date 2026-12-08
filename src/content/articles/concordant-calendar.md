@@ -7,8 +7,10 @@ infobox:
   "Alternative name": "Common Calendar"
   "Months per year": "12"
   "Ordinary year": "365 days"
+  "Leap year": "366 days"
+  "Hours per day": "24"
   "Days per week": "7"
-  "Epoch year": "1 A.Di."
+  "Epoch": "1 Aurelis, 1 A.Di."
   "Year zero": "None"
 related:
   - beginning-of-recorded-history
@@ -23,7 +25,7 @@ related:
   - historical-eras
   - master-historical-chronology
 ---
-The **Concordant Calendar**, also known as the Common Calendar, provides a common framework for timekeeping in the Known World. Its year comprises twelve named months and its week seven named days. Its chronological reference is associated with Aurora's disappearance in 1 A.Di.
+The **Concordant Calendar**, also known as the Common Calendar, provides a common framework for timekeeping in the Known World. The solar calendar has twelve named months, seven named weekdays and twenty-four-hour days. It has ancient Elven origins and a Daelilaian precursor. Its chronological reference is associated with Aurora's disappearance in 1 A.Di.
 
 ## Chronological basis
 
@@ -32,7 +34,7 @@ The **Concordant Calendar**, also known as the Common Calendar, provides a commo
 | B.A. | Before Aurora's Disappearance |
 | A.Di. | Anno Discessionis |
 
-There is no year zero: 1 B.A. is followed by 1 A.Di. The precise month and day of Aurora's disappearance remain unknown. See [B.A. and A.Di. Dating Conventions](/Galatonia/articles/dating-conventions/) for historical intervals and notation.
+There is no year zero: 1 B.A. is followed by 1 A.Di. Aurora's disappearance establishes the epoch of 1 Aurelis, 1 A.Di. The weekday of that date is unknown. See [B.A. and A.Di. Dating Conventions](/Galatonia/articles/dating-conventions/) for historical intervals and notation.
 
 ## Structure of the year
 
@@ -52,6 +54,10 @@ The ordinary year consists of 365 days distributed across twelve [months](/Galat
 | 10 | Velaris | 31 |
 | 11 | Morven | 30 |
 | 12 | Nivaris | 31 |
+
+## Leap years
+
+Every fourth A.Di. year is a leap year, except years divisible by one hundred unless also divisible by four hundred. The additional day is 29 Vaelis, bringing the year to 366 days. The corresponding leap-year convention for B.A. dates is unknown.
 
 ## Structure of the week
 

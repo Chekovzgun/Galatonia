@@ -88,15 +88,15 @@ for (const [id, targets] of graph) {
 console.log('Verified ' + [...graph.values()].reduce((n, targets) => n + targets.length, 0) + ' reciprocal related-article references.');
 
 
-// Approved calendar reference is available, but date calculation remains disabled.
+// Author-approved A.Di. calendar mechanics; no epoch weekday or retrospective leap rule inferred.
 const calendar = JSON.parse(await readFile(new URL('../src/data/calendar.json', import.meta.url), 'utf8'));
 const approvedMonthNames = ["Aurelis","Vaelis","Thalen","Elaris","Sylven","Lumeris","Solanis","Avaris","Serath","Velaris","Morven","Nivaris"];
 const approvedMonthLengths = [31,28,31,30,31,30,31,31,30,31,30,31];
 const approvedWeekdays = ["Dawneday","Earthday","Forgeday","Tideday","Starday","Hearthday","Restday"];
-assert.deepEqual(calendar, {configured:false, months:approvedMonthNames.map((name,i)=>({name,days:approvedMonthLengths[i]})), weekdays:approvedWeekdays, epoch:null, leapRule:null, yearZero:false});
+assert.deepEqual(calendar, {configured:true, months:approvedMonthNames.map((name,i)=>({name,days:approvedMonthLengths[i]})), weekdays:approvedWeekdays, epoch:{year:1,month:1,day:1,weekday:null}, leapRule:{every:4,offset:0,month:2,extraDays:1,exceptEvery:100,includeEvery:400,basis:'adi'}, yearZero:false,hoursPerDay:24});
 const sourceArticle = id => readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
 const monthSource = await sourceArticle('months-of-the-year');
-const months = [...monthSource.matchAll(/^\| (\d+) \| ([A-Za-z]+) \| (\d+) \|$/gm)].map(([,n,name,ordinary])=>[Number(n),name,Number(ordinary)]);
+const months = [...monthSource.matchAll(/^\| (\d+) \| ([A-Za-z]+) \| (\d+) \| (\d+) \|$/gm)].map(([,n,name,ordinary,leap])=>[Number(n),name,Number(ordinary),Number(leap)]);
 assert.equal(months.length, 12);
 assert.deepEqual(months.map(m=>m[0]), Array.from({length:12}, (_,i)=>i+1));
 assert.deepEqual(months.map(m=>m[1]), approvedMonthNames);
@@ -104,7 +104,7 @@ assert.deepEqual(months.map(m=>m[2]), approvedMonthLengths);
 assert.equal(months.reduce((n,m)=>n+m[2],0),365);
 const calendarProposalRecords = JSON.parse(await readFile(new URL('../sources/editorial/refinement-ledger.json', import.meta.url), 'utf8')).articles;
 const proposalMonths = [...calendarProposalRecords['months-of-the-year'].originalProposal.matchAll(/^\| (\d+) \| ([A-Za-z]+) \| (\d+) \| (\d+) \|$/gm)].map(([,n,name,ordinary,leap])=>[Number(n),name,Number(ordinary),Number(leap)]);
-assert.deepEqual(proposalMonths.map(m=>m.slice(0,3)), months);
+assert.deepEqual(proposalMonths, months);
 assert.deepEqual(proposalMonths.map(m=>m[3]), [31,29,31,30,31,30,31,31,30,31,30,31]);
 assert.equal(proposalMonths.reduce((n,m)=>n+m[3],0),366);
 const weekdays = [...(await sourceArticle('days-of-the-week')).matchAll(/^\| (?:First|Second|Third|Fourth|Fifth|Sixth|Seventh) \| ([A-Za-z]+) \|$/gm)].map(m=>m[1]);
@@ -120,7 +120,7 @@ const canonical = JSON.parse(await readFile(new URL('../sources/master-timeline/
 assert.deepEqual(timeline, canonical);
 assert.equal(timeline.events.length, 200);
 assert.equal(timeline.eras.length, 15);
-console.log('Verified approved calendar reference, preserved proposed arithmetic, disabled date calculations, all 200 canonical events and 15 eras.');
+console.log('Verified approved calendar reference, approved leap arithmetic and A.Di. year-length calculations, all 200 canonical events and 15 eras.');
 
 const sourceText = (await Promise.all(canonical.sourceFiles.map(f => readFile(new URL('../' + f.path, import.meta.url), 'utf8'))))
   .map(s => s.trimEnd()).join('\n\n') + '\n';
@@ -718,7 +718,7 @@ const reviewedAuroraSource = await sourceArticle('aurora');
 assert.match(reviewedAuroraSource, /^section: history$/m);
 assert.match(reviewedAuroraSource, /^status: placeholder$/m);
 assert.match(reviewedAuroraSource, /of 45 B\.A\. preceded the formation of Aurora's alliance/);
-assert.match(reviewedAuroraSource, /The circumstances and precise date of Aurora's disappearance remain unknown, as does her subsequent fate/);
+assert.match(reviewedAuroraSource, /Its circumstances and her subsequent fate remain unknown/);
 assert.ok(reviewedAuroraSource.includes('/Galatonia/articles/characters-and-historical-figures/'));
 const auroraReviewRows = historicalRows('aurora', reviewedAuroraSource);
 assert.equal(auroraReviewRows.length, 12);
@@ -883,7 +883,7 @@ assert.equal(gunpowderPeriodRows.length, 10);
 const recordedHistorySource = await sourceArticle('beginning-of-recorded-history');
 assert.match(recordedHistorySource, /1–310 A\.Di\./);
 assert.match(recordedHistorySource, /There is no year zero/);
-assert.match(recordedHistorySource, /The precise month and day of her disappearance remain unknown/);
+assert.match(recordedHistorySource, /The date of her disappearance is 1 Aurelis, 1 A\.Di\./);
 const datingSource = await sourceArticle('dating-conventions');
 assert.match(datingSource, /add the two year numbers and subtract one/);
 assert.match(datingSource, /8,761 years/);
@@ -932,16 +932,17 @@ console.log('Verified R05 principal peoples distinctions and preserved internal 
 for (const id of ["concordant-calendar","months-of-the-year","days-of-the-week"]) {
  const article = await sourceArticle(id);
  const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
- for (const value of [article,html]) assert.doesNotMatch(value, /proposed calendar|calendar proposal|pending confirmation|editorial review|further worldbuilding|references and editorial notes|encyclopaedia implementation|1 Aurelis, 1 A\.Di\./i);
- assert.match(refinementLedger[id].approvalRecord, /months and the days are approved/);
+ for (const value of [article,html]) assert.doesNotMatch(value, /proposed calendar|calendar proposal|pending confirmation|editorial review|further worldbuilding|references and editorial notes|encyclopaedia implementation/i);
+ assert.match(refinementLedger[id].approvalRecord, /Just take the proposals for the calendar as canon/);
  assert.ok(refinementLedger[id].originalProposal.includes('## References and editorial notes'));
 }
 const calendarPage = await readFile(new URL('calendar/index.html',root),'utf8');
-assert.match(calendarPage, /data-calendar-reference/);
-assert.match(calendarPage, /Months of an ordinary year/);
+assert.match(calendarPage, /data-calendar-year/);
+assert.match(calendarPage, /data-calendar-days/);
+assert.match(calendarPage, /1 Aurelis, 1 A\.Di\./);
 for (const name of [...approvedMonthNames,...approvedWeekdays]) assert.ok(calendarPage.includes(name));
-assert.doesNotMatch(calendarPage, /First weekday<\/th>|data-calendar-year=/);
-console.log('Verified partial calendar presentation without year-specific calculations.');
+assert.doesNotMatch(calendarPage, /First weekday<\/th>/);
+console.log('Verified canonical A.Di. year-length calculator without unsupported weekday calculations.');
 
 // R05 cultural identities: retain distinguishing lore and provenance.
 for (const id of ["world-tree","great-human-diaspora","lumos","paradisians","sofogos"]) {

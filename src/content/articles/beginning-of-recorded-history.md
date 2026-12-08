@@ -33,7 +33,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history of the Known World. Her disappearance established the chronological reference for the new era, beginning in 1 A.Di. The precise month and day of her disappearance remain unknown.
+The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history of the Known World. Her disappearance established the chronological reference for the new era, beginning in 1 A.Di. The date of her disappearance is 1 Aurelis, 1 A.Di.
 
 ## Historical background
 

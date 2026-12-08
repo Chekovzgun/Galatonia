@@ -1,5 +1,5 @@
 {
-  "configured": false,
+  "configured": true,
   "months": [
     {
       "name": "Aurelis",
@@ -59,7 +59,21 @@
     "Hearthday",
     "Restday"
   ],
-  "epoch": null,
-  "leapRule": null,
-  "yearZero": false
+  "epoch": {
+    "year": 1,
+    "month": 1,
+    "day": 1,
+    "weekday": null
+  },
+  "leapRule": {
+    "every": 4,
+    "offset": 0,
+    "month": 2,
+    "extraDays": 1,
+    "exceptEvery": 100,
+    "includeEvery": 400,
+    "basis": "adi"
+  },
+  "yearZero": false,
+  "hoursPerDay": 24
 }

@@ -1,81 +1,65 @@
 ---
 import calendar from '../data/calendar.json';
 import { articlePath } from '../lib/navigation.mjs';
-import { validateCalendar, monthLength, weekdayFor } from '../lib/calendar.mjs';
+import { validateCalendar, monthLength } from '../lib/calendar.mjs';
 validateCalendar(calendar);
-const initialYear = calendar.epoch?.year;
-const hasApprovedReference = calendar.months.every(month => month?.name && Number.isInteger(month.days)) && calendar.weekdays.length === 7;
+const initialYear = 1762;
+const initialDays = calendar.months.reduce((sum, _, i) => sum + monthLength(calendar, initialYear, i + 1), 0);
 ---
 <section id="calendar">
   <h2>Calendar and dating</h2>
-  {calendar.configured ? <div data-calendar>
-    <p>Weekday order: {calendar.weekdays.join(', ')}.</p>
+  <div data-calendar>
+    <p>The Concordant Calendar begins on 1 Aurelis, 1 A.Di. An ordinary year has 365 days; a leap year has 366. In A.Di. years, every fourth year is a leap year, except centuries not divisible by 400.</p>
+    <p>Weekday order: {calendar.weekdays.join(', ')}. Each day has 24 hours.</p>
     <div class="filters" hidden>
-      <label>Year <input type="number" step="1" value={initialYear} required /></label>
+      <label>Year (A.Di.) <input type="number" min="1" step="1" value={initialYear} required /></label>
       <button type="button">Show year</button>
     </div>
     <p data-calendar-status role="status"></p>
     <div class="table-wrap">
       <table class="calendar-table">
-        <caption>Months in year <span data-calendar-year>{initialYear}</span></caption>
-        <thead><tr><th scope="col">Month</th><th scope="col">Days</th><th scope="col">First weekday</th></tr></thead>
+        <caption>Months in <span data-calendar-year>{initialYear}</span> A.Di.</caption>
+        <thead><tr><th scope="col">Month</th><th scope="col">Days</th></tr></thead>
         <tbody>{calendar.months.map((month, index) => <tr>
           <th scope="row">{month.name}</th>
           <td>{monthLength(calendar, initialYear, index + 1)}</td>
-          <td>{weekdayFor(calendar, initialYear, index + 1, 1)}</td>
         </tr>)}</tbody>
       </table>
     </div>
-  </div> : <>
-    {hasApprovedReference && <div data-calendar-reference>
-      <p>Weekday order: {calendar.weekdays.join(', ')}.</p>
-      <div class="table-wrap">
-        <table class="calendar-table">
-          <caption>Months of an ordinary year</caption>
-          <thead><tr><th scope="col">Month</th><th scope="col">Days</th></tr></thead>
-          <tbody>{calendar.months.map(month => <tr><th scope="row">{month.name}</th><td>{month.days}</td></tr>)}</tbody>
-        </table>
-      </div>
-      <p>Ordinary year: {calendar.months.reduce((total, month) => total + month.days, 0)} days.</p>
-    </div>}
-    <ul><li><a href={articlePath('concordant-calendar')}>Concordant Calendar</a></li><li><a href={articlePath('dating-conventions')}>Dating conventions</a></li><li><a href={articlePath('months-of-the-year')}>Months of the year</a></li><li><a href={articlePath('days-of-the-week')}>Days of the week</a></li></ul></>}
+    <p>Year length: <span data-calendar-days>{initialDays}</span> days.</p>
+    <p>The weekday of the epoch and the leap-year convention for B.A. years are unknown.</p>
+  </div>
+  <ul><li><a href={articlePath('concordant-calendar')}>Concordant Calendar</a></li><li><a href={articlePath('dating-conventions')}>Dating conventions</a></li><li><a href={articlePath('months-of-the-year')}>Months of the year</a></li><li><a href={articlePath('days-of-the-week')}>Days of the week</a></li></ul>
 </section>
 <script>
   import calendar from '../data/calendar.json';
-  import { monthLength, weekdayFor, validYear } from '../lib/calendar.mjs';
-
+  import { monthLength } from '../lib/calendar.mjs';
   const container = document.querySelector('[data-calendar]');
   const filters = container?.querySelector<HTMLElement>('.filters');
   const yearInput = filters?.querySelector('input');
   const status = container?.querySelector('[data-calendar-status]');
   const label = container?.querySelector('[data-calendar-year]');
-  if (container && filters && yearInput && status && label) {
+  const total = container?.querySelector('[data-calendar-days]');
+  if (container && filters && yearInput && status && label && total) {
     const rows = [...container.querySelectorAll<HTMLTableRowElement>('tbody tr')];
     const update = () => {
       const year = yearInput.valueAsNumber;
-      if (!validYear(calendar, year)) {
-        status.textContent = 'Enter a supported whole-number year.';
+      if (!Number.isSafeInteger(year) || year < 1) {
+        status.textContent = 'Enter a positive whole-number A.Di. year.';
         return;
       }
       try {
-        const months = rows.map((_, index) => ({
-          days: monthLength(calendar, year, index + 1),
-          weekday: weekdayFor(calendar, year, index + 1, 1),
-        }));
-        rows.forEach((row, index) => {
-          row.cells[1].textContent = String(months[index].days);
-          row.cells[2].textContent = months[index].weekday;
-        });
+        const days = rows.map((_, i) => monthLength(calendar, year, i + 1));
+        rows.forEach((row, i) => {row.cells[1].textContent = String(days[i]);});
         label.textContent = String(year);
-        status.textContent = 'Showing year ' + year + '.';
+        total.textContent = String(days.reduce((sum, n) => sum + n, 0));
+        status.textContent = 'Showing ' + year + ' A.Di.';
       } catch (error) {
         status.textContent = error instanceof Error ? error.message : 'This year is outside the supported range.';
       }
     };
     filters.hidden = false;
     filters.querySelector('button')?.addEventListener('click', update);
-    yearInput.addEventListener('keydown', event => {
-      if (event.key === 'Enter') update();
-    });
+    yearInput.addEventListener('keydown', event => {if (event.key === 'Enter') update();});
   }
 </script>

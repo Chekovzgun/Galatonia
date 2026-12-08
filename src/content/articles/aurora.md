@@ -48,7 +48,7 @@ Elven racial politics, Gnomish economic interests and limited Dwarven familiarit
 
 ## Disappearance
 
-Aurora disappeared following the war and peace settlement. The circumstances and precise date of Aurora's disappearance remain unknown, as does her subsequent fate. Many Human communities returned to the previous political status quo. Aurora's disappearance established 1 A.Di. as the beginning of recorded history.
+Aurora disappeared following the war and peace settlement. Aurora's disappearance is dated to 1 Aurelis, 1 A.Di. Its circumstances and her subsequent fate remain unknown. Many Human communities returned to the previous political status quo. Aurora's disappearance established 1 A.Di. as the beginning of recorded history.
 
 ## Legacy
 

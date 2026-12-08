@@ -88,18 +88,31 @@ export async function checkReferenceTools(browser, origin, base) {
     console.log('Verified atlas reference links and unconfigured-map fallback.');
 
     await go('calendar/');
-    assert.equal(calendar.configured,false,'configured calendar needs separate calculator QA');
-    assert.equal(calendar.epoch,null);
-    assert.equal(calendar.leapRule,null);
+    assert.equal(calendar.configured,true);
+    assert.deepEqual(calendar.epoch,{year:1,month:1,day:1,weekday:null});
     assert.equal(calendar.yearZero,false);
-    assert.equal(await page.locator('#calendar [data-calendar]').count(),0);
     assert.equal(calendar.months.length,12);
     assert.equal(calendar.weekdays.length,7);
-    const rows=await page.locator('#calendar tbody tr').evaluateAll(nodes=>nodes.map(node=>Array.from(node.cells,cell=>cell.textContent.trim())));
+    const panel=page.locator('#calendar [data-calendar]');
+    const input=panel.locator('input');
+    await input.waitFor({state:'visible'});
+    assert.equal(await panel.locator('[data-calendar-year]').textContent(),'1762');
+    const rows=await panel.locator('tbody tr').evaluateAll(nodes=>nodes.map(node=>Array.from(node.cells,cell=>cell.textContent.trim())));
     assert.deepEqual(rows,calendar.months.map(month=>[month.name,String(month.days)]));
-    assert.equal(calendar.months.reduce((sum,month)=>sum+month.days,0),365);
-    assert.ok((await page.locator('#calendar [data-calendar-reference]').textContent()).includes(calendar.weekdays.join(', ')));
-    assert.match(await page.locator('#calendar [data-calendar-reference]').textContent(),/Ordinary year: 365 days/);
+    for(const [year,days] of [[4,366],[100,365],[400,366],[1700,365],[1760,366],[1762,365],[2000,366]]) {
+      await input.fill(String(year));
+      await panel.locator('button').click();
+      assert.equal(await panel.locator('[data-calendar-year]').textContent(),String(year));
+      assert.equal(await panel.locator('[data-calendar-days]').textContent(),String(days));
+      assert.equal(await panel.locator('tbody tr').nth(1).locator('td').textContent(),days===366?'29':'28');
+    }
+    for(const invalid of ['0','-1','1.5','']) {
+      await input.fill(invalid);
+      await panel.locator('button').click();
+      assert.match(await panel.locator('[data-calendar-status]').textContent(),/positive whole-number/);
+      assert.equal(await panel.locator('[data-calendar-year]').textContent(),'2000');
+    }
+    assert.equal(await panel.locator('th').filter({hasText:'First weekday'}).count(),0);
     const calendarIds=['concordant-calendar','dating-conventions','months-of-the-year','days-of-the-week'];
     assert.deepEqual(await links('#calendar a'),calendarIds.map(articleUrl));
     for(const id of calendarIds) {
@@ -107,7 +120,7 @@ export async function checkReferenceTools(browser, origin, base) {
       assert.equal(new URL(page.url()).pathname,articleUrl(id));
       await go('calendar/');
     }
-    console.log('Verified 12 approved months, seven weekdays, 365-day ordinary year, four calendar reference links and unconfigured calculator fallback.');
+    console.log('Verified approved A.Di. year lengths, leap and century boundaries, invalid input, four calendar reference links and no inferred weekdays.');
 
     await go('archives/');
     assert.equal(gallery.length,0,'recovered artwork requires separate visual validation');

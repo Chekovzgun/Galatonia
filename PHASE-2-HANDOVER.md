@@ -8,9 +8,9 @@ Draft [PR #15](https://github.com/Chekovzgun/Galatonia/pull/15), branch `refinem
 
 - All 144 migrated article records editorially reconciled. 145 article routes including history-index; 157 total public routes.
 - Warm parchment default, optional persistent warm dark reading mode, responsive portal and navigation, article fact panels, length-aware contents, local table scrolling and curated related links.
-- Public editorial and migration terminology removed from reader-visible copy; original article statuses, sections and relationship graph preserved internally. No new canon, routes or artwork.
+- Public editorial and migration terminology removed from reader-visible copy; original article statuses, sections and relationship graph preserved internally. No new routes or artwork. Calendar mechanics adopted by explicit author approval on 2026-12-09.
 - Exact 1,347 historical mappings and 2,380 reciprocal relationship references retained. The 200-event, 15-era chronology and original gallery/chronology source data are preserved.
-- Search, timeline filters and direct event links, archive associations, calendar reference pages and atlas reference links validated. Unconfigured map and calculator retain neutral reference fallbacks.
+- Search, timeline filters and direct event links, archive associations, calendar reference pages and atlas reference links validated. The map retains its neutral reference fallback; approved A.Di. year-length calculator added after the earlier validation checkpoint and awaits new CI.
 
 ## Verified evidence
 
@@ -45,7 +45,7 @@ The original Git blobs remain in the baseline. Compare these article sources at 
 - `sources/editorial/refinement-ledger.json` retains per-article source provenance, withheld or provisional details and historical references. `PHASE-2-PROGRESS.md` records incremental verification. `scripts/check-baseline.mjs` guards exact baseline data and metadata.
 - Historical claims remain bounded by available migrated source material. Original conversation transcripts were not independently recovered in full; editorial completeness does not upgrade provisional lore to confirmed canon.
 - Author-approved master map and artwork have not been recovered. Do not invent replacements; archive associations and geographical references remain available.
-- Calendar epoch and leap rule remain unset; calculator disabled. No year zero is introduced.
+- Calendar epoch is 1 Aurelis, 1 A.Di.; A.Di. leap years follow the approved four-year rule with century exception and 400-year restoration. No year zero. Epoch weekday and B.A. leap convention remain unspecified. Year-length calculator enabled for A.Di.; weekday calculation withheld. Original year-only master chronology remains byte-identical.
 - Ka12 full-name expansion/manufacturer and other withheld specifications remain subject to author verification. Existing source status values deliberately remain unchanged.
 - Original external fan-wiki reference pages were not all retrievable during the early design review; visual direction follows the author's parchment brief and available structural references.
 
@@ -53,7 +53,7 @@ The original Git blobs remain in the baseline. Compare these article sources at 
 
 - [ ] Review PR diff and representative articles against original lore.
 - [ ] Review desktop/mobile/reading-mode evidence and preferred parchment appearance.
-- [ ] Accept deferred map, artwork and calendar decisions as separate future work.
+- [ ] Accept deferred map, artwork, epoch weekday and B.A. leap convention as separate future work.
 - [ ] Confirm exact final PR head has successful CI and main remains unchanged.
 - [ ] Explicitly approve marking the PR ready and merging it. No automated merge.
 - [ ] After authorised merge, verify production workflow and live GitHub Pages site, including search and core routes.

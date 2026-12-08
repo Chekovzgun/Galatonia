@@ -5,7 +5,7 @@ section: calendar
 status: canon
 infobox:
   "Defining event": "Aurora's disappearance"
-  "Epoch year": "1 A.Di."
+  "Epoch": "1 Aurelis, 1 A.Di."
   "Preceding year": "1 B.A."
   "Year zero": "None"
   "B.A. expansion": "Before Aurora's Disappearance"
@@ -28,7 +28,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The **B.A. and A.Di. dating conventions** provide the common framework for dating historical events. Aurora's disappearance marks 1 A.Di.
+The **B.A. and A.Di. dating conventions** provide the common framework for dating historical events. Aurora's disappearance marks 1 Aurelis, 1 A.Di.
 
 ## B.A. notation
 
