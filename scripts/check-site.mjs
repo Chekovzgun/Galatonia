@@ -830,7 +830,12 @@ for (const id of [...articleIds, 'history-index']) {
   assert.ok(title >= 0 && lead > title && body > lead, 'Article reading order: ' + id);
   const contentsNav = html.match(/<nav\b[^>]*class="toc article-contents"[^>]*>([\s\S]*?)<\/nav>/);
   if (contentsNav) {
-    assert.match(contentsNav[1], /<details\b[^>]*\bopen\b/);
+    const disclosure = contentsNav[1].match(/<details\b[^>]*>/);
+    assert.ok(disclosure, 'Missing contents disclosure: ' + id);
+    const anchors = [...contentsNav[1].matchAll(/href="#([^"]+)"/g)];
+    assert.ok(anchors.length > 0, 'Empty contents: ' + id);
+    assert.equal(/\bopen\b/.test(disclosure[0]), anchors.length <= 12, 'Contents default state: ' + id);
+    assert.ok(contentsNav[1].includes('>Contents (' + anchors.length + ')</summary>'), 'Contents heading count: ' + id);
     assert.match(contentsNav[1], /<summary\b[^>]*id="contents-heading"/);
     assert.ok(contentsNav.index > lead && contentsNav.index < body, 'Contents placement: ' + id);
     for (const [, anchor] of contentsNav[1].matchAll(/href="#([^"]+)"/g)) {
@@ -845,7 +850,7 @@ for (const id of [...articleIds, 'history-index']) {
   }
   assert.doesNotMatch(html, /Editorial placeholder\. Canonical details are pending\./);
 }
-console.log('Verified shared article reading order, collapsible contents, anchor targets and fact panels.');
+console.log('Verified shared article reading order, length-aware collapsible contents, heading counts, anchor targets and fact panels.');
 
 const refinedArchon = await sourceArticle('archon-sphere');
 assert.match(refinedArchon, /representatives of Elves, Humans, Dwarves and Gnomes/);
