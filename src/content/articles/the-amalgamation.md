@@ -33,11 +33,11 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The **Amalgamation** was the primordial cosmological event through which fragments of countless previously independent realities converged into a single existence. It occurred c. 7000 B.A., approximately seven millennia before recorded history.
+The **Amalgamation** was the primordial cosmological event through which fragments of countless previously independent realities converged into a single existence. It occurred [c. 7000 B.A.](/Galatonia/history/#event-002), approximately seven millennia before recorded history.
 
 ## Origins
 
-Before the Amalgamation, the concepts contained within the Book of All Things gave rise to infinitely many separate realities. When the Book inexplicably closed, these realities collided. Surviving fragments and essences converged to form an uneven amalgamation of numerous worlds.
+Before the Amalgamation, the concepts contained within the [Book of All Things](/Galatonia/articles/book-of-all-things/) gave rise to infinitely many separate realities. When the Book inexplicably closed, these realities collided. Surviving fragments and essences converged to form an uneven amalgamation of numerous worlds.
 
 ## Geographical consequences
 
@@ -45,7 +45,7 @@ Continents, oceans, biomes and subterranean environments originated from fragmen
 
 ## Biological and cultural consequences
 
-Survival was uneven and often a matter of chance. Elven and Gnomish populations survived relatively intact, while Dwarven populations suffered particularly severe disruption. Communities experienced displacement, fragmentation and loss of knowledge.
+Survival was uneven and often a matter of chance. Elven and Gnomish populations survived relatively intact, while Dwarven populations suffered particularly severe disruption. Communities experienced displacement, fragmentation and loss of knowledge during the [Great Dispersal](/Galatonia/history/#event-003) (6950–6700 B.A.). The [Reconstruction of Civilisation](/Galatonia/history/#event-005) followed in 6500–6000 B.A.
 
 ### Elves
 
@@ -73,21 +73,8 @@ Previously separate magical phenomena and divine entities converged. Surviving d
 
 ## Historical significance
 
-Approximately seven millennia of pre-recorded history followed the Amalgamation. Aurora's disappearance established the beginning of recorded history in 1 A.Di.
+Approximately seven millennia of pre-recorded history followed the Amalgamation. [Aurora's disappearance](/Galatonia/articles/aurora/) established the beginning of recorded history in 1 A.Di.
 
 ## Cultural interpretations
 
-The objective cosmological origin must be distinguished from the inhabitants' creation myths and religious interpretations. Gnomish accounts of former realities became increasingly subject to scepticism over successive generations.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
-| 6950–6700 B.A. | [The Great Dispersal](/Galatonia/history/#event-003) |
-| 6500–6000 B.A. | [The Reconstruction of Civilisation](/Galatonia/history/#event-005) |
-| 6200–5800 B.A. | [The Emergence of Post-Amalgamation Identities](/Galatonia/history/#event-008) |
-
-## References and editorial scope
-
-Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.
+The peoples of the Known World developed [divergent cultural interpretations](/Galatonia/articles/racial-interpretations-of-the-amalgamation/) of the Amalgamation, encompassing creation myths, religious beliefs and historical traditions. Gnomish accounts of former realities became increasingly subject to scepticism over successive generations.
