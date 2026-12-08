@@ -547,7 +547,7 @@ assert.match(refinementLedger['military-transport-and-mechanisation'].withheld.j
 assert.match(militaryTransportSource, /does not establish a corresponding vehicle inventory/);
 
 const archonEquipmentSource = await sourceArticle('archon-military-equipment');
-assert.match(archonEquipmentSource, /personnel establishments alone do not establish weapon quantities/);
+assert.match(archonEquipmentSource, /[Pp]ersonnel establishments alone do not establish weapon quantities/);
 assert.match(refinementLedger['archon-military-equipment'].withheld.join(' '), /DSR remains deferred/);
 assert.match(refinementLedger['archon-military-equipment'].withheld.join(' '), /acronym expansions and styling are not independently confirmed/);
 
