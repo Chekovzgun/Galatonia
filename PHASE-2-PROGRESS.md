@@ -8,8 +8,8 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 | --- | --- |
 | R01 Work plan and ledger | Complete |
 | R02 Global design and public notices | Complete |
-| R03 Homepage and article pilot | In progress |
-| R04 Foundational and historical content | Pending |
+| R03 Homepage and article pilot | Complete |
+| R04 Foundational and historical content | In progress |
 | R05 Peoples, nations and geography | Pending |
 | R06 Religion, magic and technology | Pending |
 | R07 Military institutions and equipment | Pending |
@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 2 / 144 (Ka12 RICA and Archon Sphere; source-level editorial review complete, CI pending). Do not count template-only changes as editorial review. Add article IDs and individual source/revision notes, including original event IDs removed from reader-facing tables and reasons for withholding unverified assertions. Baseline Git commit preserves all original article files.
+Fully reviewed: 8 / 144 (Ka12 RICA, Archon Sphere and six foundational articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Add article IDs and individual source/revision notes, including original event IDs removed from reader-facing tables and reasons for withholding unverified assertions. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -86,3 +86,17 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - 7073fbd: adapt retrospective and equipment historical validation to read preserved internal mappings for refined articles while retaining date/title checks and source counts; replace unverified Ka12 name assertions with provenance/withholding and established-fact checks; add Archon facts and editorial phrase regression checks. No unrelated tests removed.
 - Independently re-read exact production-baseline source files: both baseline blob SHAs, all 29 historical row mappings and reciprocal related frontmatter lists match. No new lore, article routes or artwork. Source-level review complete for 2/144; latest CI pending. R03 remains in progress until CI confirms pilot. Browser review deferred to R09. Remaining articles may still contain unverified or editorial phrases, including references to these two articles; resolve systematically in later cohorts.
 - Next: verify exact head CI, correct failures if any; consolidate R03 and proceed R04 foundational/historical articles. Reuse ledger pattern, verify every original row and relevant content-sensitive test before moving it. Preserve genuine in-world uncertainty and useful subject-specific chronologies. Production main remains unchanged.
+
+## Manual session 06 — Foundational history cohort I
+
+- Exact previous head 49f67d28728f24d1761c8189f62cf18437f0fec4 passed workflow 47998988094 (#54). R03 validated and complete; R04 commenced.
+- 02e9f54: extend non-rendered sources/editorial/refinement-ledger.json with six articles, original baseline blob SHAs and editorial scope, withheld details and 60 historical mappings. Cumulative internal ledger: 8 articles, 89 mappings.
+- 60a5332: galatonia — Known World overview; remove storyline/reference-year framing and redundant chronology table, incorporate principal dated events in prose; preserve biographical index link and Galatonia's status as encyclopaedia title, not world name.
+- c04320e: book-of-all-things — preserve cosmology and unknown cause of Closing; omit unsupported origin, current condition and reopening details, retain historical mappings internally.
+- 1b661e5: the-amalgamation — retain cosmological, geographical, cultural and metaphysical consequences; integrate selected historical references in prose.
+- 302b71b: racial-interpretations-of-the-amalgamation — retain established traditions and comparison table, omit unsupported specific beliefs and editorial source commentary.
+- f3a6743: pre-recorded-history — retain five historical eras and all 18 selected chronology rows, remove editorial terminology.
+- 0de8596: age-of-catastrophe — retain all 15 chronology rows and established alliance, Wall and peace accounts, remove source-era commentary.
+- 6b0d9c4: extend exact expected mapping counts, editorial-language and retained chronology checks; validate key foundational facts. Existing tests retained.
+- Independently compared each of the six exact baseline blobs and historical row mappings against ledger; all match, reciprocal related metadata unchanged, no tested editorial phrase regressions in source. No changes to timeline or calendar data, routes, artwork or canon. Latest CI pending; rendered visual QA deferred to R09.
+- Next: verify latest head CI, then remaining foundational articles (aurora, beginning-of-recorded-history, age-of-gunpowder, galatonia-in-1762) and suitable historical/calendar articles; inspect Aurora-specific tests before revising. Preserve useful chronologies, exact source text requirements and genuine historical uncertainty. R01–R03 complete; R04 ongoing; 8/144 reviewed. PR #15 remains draft; production unchanged.
