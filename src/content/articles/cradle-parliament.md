@@ -166,6 +166,8 @@ The effectiveness of these arrangements depends upon cooperation and confidence 
 
 Individual communities retain their autonomy, although they generally follow the recommendations of qualified blocs in the absence of fundamental objections.
 
+The [Bushfire War](/Galatonia/history/#event-151) began in 1471 A.Di. The War Bloc coordinated defensive recommendations while other blocs addressed production and logistics. The [conclusion of the war](/Galatonia/history/#event-154) in 1476 A.Di. saw Loretician withdrawal from contested Gnomish territories and the preservation of the Cradle's political independence. The conflict reinforced parliamentary coordination without producing a centralised government.
+
 ## Comparison with other governments
 
 | Institution | Organisational principle |
