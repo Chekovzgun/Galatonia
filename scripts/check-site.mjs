@@ -171,7 +171,7 @@ function historicalRows(id, article) {
   for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
   return rows;
 }
-for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15]]) {
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0]]) {
   assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
   const publicArticle = await sourceArticle(id);
   const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
@@ -698,10 +698,10 @@ console.log('Verified ' + figureReferences + ' canonical event rows across ' + f
 const reviewedAuroraSource = await sourceArticle('aurora');
 assert.match(reviewedAuroraSource, /^section: history$/m);
 assert.match(reviewedAuroraSource, /^status: placeholder$/m);
-assert.match(reviewedAuroraSource, /they do not independently establish Aurora's personal involvement in those earlier events/);
-assert.match(reviewedAuroraSource, /does not establish a precise month or day, Aurora's death, survival or subsequent whereabouts/);
+assert.match(reviewedAuroraSource, /of 45 B\.A\. preceded the formation of Aurora's alliance/);
+assert.match(reviewedAuroraSource, /The circumstances and precise date of Aurora's disappearance remain unknown, as does her subsequent fate/);
 assert.ok(reviewedAuroraSource.includes('/Galatonia/articles/characters-and-historical-figures/'));
-const auroraReviewRows = [...reviewedAuroraSource.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+const auroraReviewRows = historicalRows('aurora', reviewedAuroraSource);
 assert.equal(auroraReviewRows.length, 12);
 assert.equal(new Set(auroraReviewRows.map(m => m[3])).size, 12);
 for (const [, date, title, eventId] of auroraReviewRows) {
@@ -851,3 +851,23 @@ assert.match(await sourceArticle('pre-recorded-history'), /no intervening year z
 assert.match(await sourceArticle('age-of-catastrophe'), /The Great Peace closes the Age of Catastrophe in 1 B\.A\./);
 assert.doesNotMatch(await sourceArticle('galatonia'), /storyline begins|Reference year/);
 console.log('Verified foundational cohort historical mappings and retained period chronologies.');
+
+// Foundational cohort II: preserve historical chronology and dating without development framing.
+const gunpowderPeriodRows = [...(await sourceArticle('age-of-gunpowder')).matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+assert.deepEqual(gunpowderPeriodRows.map(row => row[3]), refinementLedger['age-of-gunpowder'].historicalReferences.map(row => row.id));
+assert.equal(gunpowderPeriodRows.length, 10);
+const recordedHistorySource = await sourceArticle('beginning-of-recorded-history');
+assert.match(recordedHistorySource, /1–310 A\.Di\./);
+assert.match(recordedHistorySource, /There is no year zero/);
+assert.match(recordedHistorySource, /The precise month and day of her disappearance remain unknown/);
+const datingSource = await sourceArticle('dating-conventions');
+assert.match(datingSource, /add the two year numbers and subtract one/);
+assert.match(datingSource, /8,761 years/);
+assert.match(datingSource, /There is no year zero/);
+const world1762 = await sourceArticle('galatonia-in-1762');
+assert.match(world1762, /^title: "The Known World in 1762 A\.Di\."$/m);
+assert.match(world1762, /Lumos, Paradisians and Sofogos are Human ethnocultural identities, not sovereign states/);
+for (const id of ['aurora','beginning-of-recorded-history','age-of-gunpowder','galatonia-in-1762','dating-conventions','historical-eras']) {
+  assert.doesNotMatch(await sourceArticle(id), /storyline|Earth's late 1920s|source-era listing|recovered source material|editorial summaries/i);
+}
+console.log('Verified foundational cohort II chronology, historical uncertainty and dating conventions.');
