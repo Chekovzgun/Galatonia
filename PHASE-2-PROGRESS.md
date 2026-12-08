@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 40 / 144 (35 previously reviewed, plus five Dwarven and Mermaid peoples articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
+Fully reviewed: 45 / 144 (40 previously reviewed, plus five early political history articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -156,3 +156,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - Exact prior head 3f0ccd9123d5fc744d522053b8ef2ca729ac236c passed workflow 48008465389. R01–R04 complete; R05 in progress.
 - 6a41fdc17e795e4d25683b3650b6b9d362070dac: refined ozimanthus, forusins, lekoa, oceanic-mermaids and river-mermaids. Retained three distinct smithing disciplines, supporting industrial processes, marine/freshwater adaptations, independent historical trajectories, political organisations and all existing dates. Removed redundant historical tables and editorial scope, linked established events, consolidated repetitive Lekoa paragraphs, removed orphan River Mermaids table separator, retained comparative tables. The source guard caught an initial replacement affecting River Mermaids summary; no write occurred; revised to edit article bodies only. Verified all five original blobs, exact frontmatter and 61 original mappings; 351 historical mappings recorded cumulatively. No new lore, articles, artwork or routes.
 - 40/144 source-level reviewed, all 17 peoples articles reviewed, latest CI pending. Next: verify exact latest head CI, then proceed with nations-and-civilisations, daelilai, lorelei-conclaves, loretician-empire and arkos-empire. Archon Sphere already reviewed in R03; do not double-count. Continue remaining nations and geography thereafter. PR #15 remains draft; production unchanged; browser/device visual QA deferred to R09.
+
+## Manual session 13 — Nations overview and early Elven political history
+
+- Exact previous head 54e00abe71c15fb797eab1b1328306b69c064c04 passed workflow 48009202375. All 17 peoples articles validated. R01–R04 complete; R05 in progress.
+- 19483e1ff06f489e1d9e520aad6403b73d590278: refined nations-and-civilisations, daelilai, lorelei-conclaves, loretician-empire and arkos-empire. Preserved eight contemporary entities or groups, historical predecessors, imperial transitions, dates, political distinctions, Arkos racial hierarchy and three civil wars. Removed editorial terminology and redundant reference tables; restored missing headers on three historical overview tables and added heading to Arkos overview. Preserved exact source blobs, original scope, withheld details, all 60 historical mappings and unchanged frontmatter. Independently checked original and revised versions. Cumulative historical mappings retained: 411. No new lore, routes, articles or artwork.
+- 45/144 source-level reviewed; latest CI pending. Next: verify exact head CI, then refine misan-republic, cradle-parliament, league-of-principalities and algonian-tri-city-kingdom; continue remaining nations and geography. Archon Sphere already reviewed and not counted again. PR #15 draft, no production deployment; browser/device QA deferred to R09.
