@@ -7635,6 +7635,440 @@
       "withheld": [
         "Canonical synthesis and existing Thalassian/River Mermaid sources, not complete original transcript. 1 B.A. diplomatic recognition not founding of standing army or earliest leagues; Assembly negotiation not sovereign command. No universal defence obligation, military hierarchy, equipment distribution, Mesomaic institutional transfer or present conflict inferred."
       ]
+    },
+    "military-technology-and-equipment": {
+      "sourcePath": "src/content/articles/military-technology-and-equipment.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "71a3f5fabfb7a43bc2581a0d10c41f4d6bb3a858",
+      "historicalReferences": [
+        {
+          "date": "3400–3250 B.A.",
+          "title": "The Development of Living Arsenals",
+          "id": "event-021"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1143–1176 A.Di.",
+          "title": "The Dwarven Gunpowder Mining Revolution",
+          "id": "event-133"
+        },
+        {
+          "date": "1158–1230 A.Di.",
+          "title": "The Aquatic Response to Gunpowder",
+          "id": "event-134"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1254 A.Di.",
+          "title": "The Mesomaic Coastal Defence Programme",
+          "id": "event-138"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1482 A.Di.",
+          "title": "The Mesomaic Military Review",
+          "id": "event-156"
+        },
+        {
+          "date": "1501–1530 A.Di.",
+          "title": "The Development of Hybrid Coastal Defences",
+          "id": "event-157"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1656 A.Di.",
+          "title": "The Modernisation of the Mesomaic Fleet",
+          "id": "event-179"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and event titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing science, technology, national and military institution articles supply the comparative context. See [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/) for the contemporary setting.\n\nThis overview is an editorial synthesis of existing repository material, not a newly recovered original codex. The Batch 10 source inventory records provisional article titles and source-recovery requirements. Individual model introduction dates, manufacturers, specifications, equipment allocations and classified projects are not inferred. The article retains draft status.",
+      "withheld": [
+        "Original Earth technological benchmark retained in exact frontmatter and baseline; no public external comparison. Original full equipment index retained in ledger; editorial descriptions rephrased, all destination links preserved. No new designs, specifications, models, quantities, dates, or rankings. Existing source synthesis, not newly recovered original codex."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Military Technology and Equipment\"\nsummary: \"A comparative reference to the weapons, military equipment and technological traditions of the Known World, from early aquatic husbandry to the industrial and magical military systems of 1762 A.Di.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Reference year\": \"1762 A.Di.\"\n  \"Comparative technological level\": \"Late 1920s to mid-1930s Earth technology\"\n  \"Invention of gunpowder\": \"1127 A.Di.\"\n  \"Principal traditions\": \"Mechanical; magical-industrial; Golem engineering; extraordinary metallurgy; biological husbandry\"\n  \"Related collection\": \"Military Institutions of the Known World\"\nrelated:\n  - military-institutions\n  - science-and-technology\n  - age-of-gunpowder\n  - industrial-development-and-technical-exchange\n  - mermaid-biological-technology\n  - master-historical-chronology\n  - galatonia-in-1762\n  - firearms-of-the-known-world\n  - artillery-of-the-known-world\n  - military-transport-and-mechanisation\n  - archon-military-equipment\n  - ka12-rica\n  - ka279-raw\n  - ka7-rha\n  - ra9-reap\n  - ka17-b-amr\n  - ka350-c-tmfg\n  - ka36-t-pas\n  - ka48-rudmig\n  - ka10-carbine\n  - archon-standard-rifleman-equipment\n  - loretician-firearms\n  - loretician-magical-ammunition\n  - loretician-artillery-and-military-magic\n  - loretician-military-detection-systems\n  - misan-military-equipment\n  - gnomish-military-golems\n  - dwarven-defensive-equipment\n  - algonian-military-equipment\n  - mermaid-aquatic-military-equipment\n---\n",
+      "originalEquipmentTables": [
+        "| Civilisation | Documented characteristics |",
+        "| --- | --- |",
+        "| Archon Sphere | Conventional mechanical military equipment with selected applications of Inked Magic. |",
+        "| Loretician Empire | Magical-industrial firearms, specialised magical ammunition, towed artillery and equipment associated with the Mage Corps. |",
+        "| Misan Republic | Compact firearms, boat carbines, tracked transport and comparatively small self-propelled artillery platforms. |",
+        "| Gnomish civilisation | Magi-technological constructs and specialised military Golems developed within decentralised engineering institutions. |",
+        "| Dwarven city-states | Static artillery and defensive equipment supported by the three ancestral manufacturing arts. |",
+        "| Algonian Tri-City Kingdom | Varied equipment categories, foreign commissions, modification and domestic research supporting specialised military capabilities. |",
+        "| Mesomaic Matriarchy | Living military organisms, aquatic equipment and hybrid biological-mechanical coastal systems. |",
+        "| Thalassian Concord | Freshwater-adapted husbandry and uneven adoption of mechanical technology among autonomous communities; uniform military equipment allocations are not established. |",
+        "| Article | Scope |",
+        "| --- | --- |",
+        "| [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) | National traditions and historical context |",
+        "| [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) | Comparative artillery traditions |",
+        "| [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) | Documented transport, armour and aviation history; no invented models |",
+        "| [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) | National equipment overview |",
+        "| [Ka12 RICA](/Galatonia/articles/ka12-rica/) | Named fictional rifle |",
+        "| [Ka279 RAW](/Galatonia/articles/ka279-raw/) | Named fictional light machine gun |",
+        "| [Ka7 RHA](/Galatonia/articles/ka7-rha/) | Named fictional heavy machine gun |",
+        "| [Ra9 REAP](/Galatonia/articles/ra9-reap/) | Named fictional anti-armour weapon |",
+        "| [Ka17-b AMR](/Galatonia/articles/ka17-b-amr/) | Named fictional anti-materiel rifle |",
+        "| [Ka350-c TMFG](/Galatonia/articles/ka350-c-tmfg/) | Named fictional field gun; recovered Tebetlin designation |",
+        "| [Ka36 T-PAS](/Galatonia/articles/ka36-t-pas/) | Named fictional light mortar |",
+        "| [Ka48 RUDMIG](/Galatonia/articles/ka48-rudmig/) | Named fictional medium mortar |",
+        "| [Ka10 Carbine](/Galatonia/articles/ka10-carbine/) | Named fictional bolt-action carbine |",
+        "| [Archon Standard Rifleman Equipment](/Galatonia/articles/archon-standard-rifleman-equipment/) | Personal equipment and source-backed kit |",
+        "| [Loretician Firearms](/Galatonia/articles/loretician-firearms/) | Magical-industrial firearms tradition |",
+        "| [Loretician Magical Ammunition](/Galatonia/articles/loretician-magical-ammunition/) | Documented magical ammunition category |",
+        "| [Loretician Artillery and Military Magic](/Galatonia/articles/loretician-artillery-and-military-magic/) | Artillery and Mage Corps equipment distinctions |",
+        "| [Loretician Military Detection Systems](/Galatonia/articles/loretician-military-detection-systems/) | Mapping origins and magical detection; summary-level mana-net details |",
+        "| [Misan Military Equipment](/Galatonia/articles/misan-military-equipment/) | Compact firearms and riverine equipment |",
+        "| [Gnomish Military Golems](/Galatonia/articles/gnomish-military-golems/) | Military platforms distinct from general Golem article |",
+        "| [Dwarven Defensive Equipment](/Galatonia/articles/dwarven-defensive-equipment/) | Static artillery and defensive technologies |",
+        "| [Algonian Military Equipment](/Galatonia/articles/algonian-military-equipment/) | Procurement, research and documented equipment categories |",
+        "| [Mermaid Aquatic Military Equipment](/Galatonia/articles/mermaid-aquatic-military-equipment/) | Living arsenals and hybrid equipment; distinguish habitats |"
+      ]
+    },
+    "firearms-of-the-known-world": {
+      "sourcePath": "src/content/articles/firearms-of-the-known-world.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "77f927083df3970469cfd7e7cccf0b9052a6dd9e",
+      "historicalReferences": [
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1143–1176 A.Di.",
+          "title": "The Dwarven Gunpowder Mining Revolution",
+          "id": "event-133"
+        },
+        {
+          "date": "1158–1230 A.Di.",
+          "title": "The Aquatic Response to Gunpowder",
+          "id": "event-134"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1501–1530 A.Di.",
+          "title": "The Development of Hybrid Coastal Defences",
+          "id": "event-157"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Existing national and institutional references provide supplementary context. Recovered author-attributed summaries from Explore World Technology, 23 November 2026, 10:45–11:15 UTC, support the comparative national traditions and general rifle calibre convergence. They are summaries rather than complete original transcripts.\n\nThis article is part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new individual models, specifications, manufacturers, production quantities or introduction dates are assigned.",
+      "withheld": [
+        "Earlier author-attributed summaries preserve comparative traditions, historical magical transition and broad calibre convergence with variation; original complete transcripts not independently recovered. No new specifications, cartridge standard, interchangeability claim, models, manufacturers or dates. Existing national distinctions preserved."
+      ]
+    },
+    "artillery-of-the-known-world": {
+      "sourcePath": "src/content/articles/artillery-of-the-known-world.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "97c1e2ce28e20f7da0690a63e12ca880ee60769c",
+      "historicalReferences": [
+        {
+          "date": "3400–3250 B.A.",
+          "title": "The Development of Living Arsenals",
+          "id": "event-021"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1158–1230 A.Di.",
+          "title": "The Aquatic Response to Gunpowder",
+          "id": "event-134"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1254 A.Di.",
+          "title": "The Mesomaic Coastal Defence Programme",
+          "id": "event-138"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1320–1380 A.Di.",
+          "title": "The Integration of Golems and Gunpowder",
+          "id": "event-144"
+        },
+        {
+          "date": "1482 A.Di.",
+          "title": "The Mesomaic Military Review",
+          "id": "event-156"
+        },
+        {
+          "date": "1501–1530 A.Di.",
+          "title": "The Development of Hybrid Coastal Defences",
+          "id": "event-157"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1615 A.Di.",
+          "title": "The Expansion of Chemical and Artillery Warfare",
+          "id": "event-169"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Existing national, institutional and technology articles provide supplementary comparative context. Earlier project-context summaries support the provisional Archon and Gnomish platform categories; no newly recovered complete original conversation transcript is claimed.\n\nThis article retains draft status. No new model names, technical specifications, inventories, manufacturers, operational procedures or introduction dates are assigned.",
+      "withheld": [
+        "Original provisional Archon towed artillery and Gnomish self-propelled platform categories retained internally pending original-source confirmation, not rejected. No new technical details, allocations, inventories or models. Existing artillery and national traditions retained; complete original transcripts not independently recovered."
+      ],
+      "originalEquipmentTables": [
+        "| Civilisation | Documented or previously summarised characteristics |",
+        "| --- | --- |",
+        "| Archon Sphere | Conventional artillery; dedicated mortar and field gun elements within the infantry battalion. |",
+        "| Loretician Empire | Principally towed artillery, with magical-industrial integration and a distinct Mage Corps tradition. |",
+        "| Misan Republic | Comparatively small self-propelled artillery platforms. |",
+        "| Gnomish civilisation | Artillery associated with Golem engineering; self-propelled platforms identified in earlier project summaries. |",
+        "| Dwarven city-states | Static artillery associated with the defence of settlements and communal infrastructure. |",
+        "| Algonian Tri-City Kingdom | Foreign equipment commissions and domestic research; a distinct standard artillery inventory is not established. |",
+        "| Mesomaic Matriarchy | Living artillery organisms and hybrid coastal defences incorporating conventional artillery. |",
+        "| Thalassian Concord | Freshwater-adapted biological technology; a uniform artillery inventory is not established. |"
+      ]
+    },
+    "military-transport-and-mechanisation": {
+      "sourcePath": "src/content/articles/military-transport-and-mechanisation.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "6774ab655f5f8481cdf39f6a4e374b731fff409c",
+      "historicalReferences": [
+        {
+          "date": "817 A.Di.",
+          "title": "The First Powered Underground Railways",
+          "id": "event-111"
+        },
+        {
+          "date": "1321–1390 A.Di.",
+          "title": "The Expansion of Engine Power and Railways",
+          "id": "event-143"
+        },
+        {
+          "date": "1368 A.Di.",
+          "title": "The First Practical Dwarven Automobile",
+          "id": "event-146"
+        },
+        {
+          "date": "1391–1435 A.Di.",
+          "title": "The Automobile Revolution",
+          "id": "event-147"
+        },
+        {
+          "date": "1438–1460 A.Di.",
+          "title": "The Growth of Hybrid Transport",
+          "id": "event-149"
+        },
+        {
+          "date": "1551–1575 A.Di.",
+          "title": "The Emergence of Powered Aviation",
+          "id": "event-161"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1656 A.Di.",
+          "title": "The Modernisation of the Mesomaic Fleet",
+          "id": "event-179"
+        },
+        {
+          "date": "1666–1685 A.Di.",
+          "title": "The Expansion of Aviation",
+          "id": "event-180"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Existing railway, automobile, aviation, biological technology, national and military institution articles provide supplementary context. The Volume Engine's provisional internal design remains subject to the limitations documented in its dedicated article.\n\nThis article is an editorial synthesis of existing repository sources rather than a newly recovered original conversation transcript. It retains draft status. No new vehicle or aircraft models, fleet inventories, manufacturers, specifications or introduction dates are assigned.",
+      "withheld": [
+        "Original detailed internal Volume Engine proposal remains provisional, retained in ledger and dedicated article's baseline, not introduced publicly. Existing hybrid propeller description and transportation history preserved. No invented models, capacities, equipment allocations, inventories or specifications. Original source synthesis retained."
+      ]
     }
   }
 }
