@@ -775,3 +775,30 @@ assert.match(homePortal, /approximately seven millennia before recorded history/
 assert.match(homePortal, /1127 A\.Di\./);
 assert.doesNotMatch(homePortal, /editorial placeholder|awaiting recovery and verification|fictional calendar/i);
 console.log('Verified homepage portal sections and canonical featured article links.');
+
+
+// Phase II shared article template: reading order and navigable contents.
+for (const id of [...articleIds, 'history-index']) {
+  const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+  const title = html.indexOf('class="article-top"');
+  const lead = html.indexOf('class="article-lead"');
+  const body = html.indexOf('class="article-body"');
+  assert.ok(title >= 0 && lead > title && body > lead, 'Article reading order: ' + id);
+  const contentsNav = html.match(/<nav\b[^>]*class="toc article-contents"[^>]*>([\s\S]*?)<\/nav>/);
+  if (contentsNav) {
+    assert.match(contentsNav[1], /<details\b[^>]*\bopen\b/);
+    assert.match(contentsNav[1], /<summary\b[^>]*id="contents-heading"/);
+    assert.ok(contentsNav.index > lead && contentsNav.index < body, 'Contents placement: ' + id);
+    for (const [, anchor] of contentsNav[1].matchAll(/href="#([^"]+)"/g)) {
+      assert.ok(html.includes('id="' + anchor + '"'), 'Broken contents link: ' + id + '#' + anchor);
+    }
+  }
+  const side = html.indexOf('class="infobox article-side"');
+  if (side >= 0) {
+    assert.ok(side > lead && side < body, 'Fact panel placement: ' + id);
+    if (contentsNav) assert.ok(side > contentsNav.index, 'Contents must precede fact panel in reading order: ' + id);
+    assert.match(html, /<h2\b[^>]*id="article-facts"/);
+  }
+  assert.doesNotMatch(html, /Editorial placeholder\. Canonical details are pending\./);
+}
+console.log('Verified shared article reading order, collapsible contents, anchor targets and fact panels.');
