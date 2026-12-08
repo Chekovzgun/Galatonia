@@ -9,7 +9,6 @@ infobox:
   "Government": "Multiracial Matriarch Council"
   "Presiding office": "Archon (female High Elf)"
   "Represented peoples": "Elves, Humans, Dwarves and Gnomes"
-  "Reference year": "1762 A.Di."
 related:
   - nations-and-civilisations
   - arkos-empire
@@ -57,228 +56,106 @@ related:
   - archon-military-equipment
   - algonian-military-equipment
 ---
-The **Archon Sphere** is a major multiracial political entity of the Known World, established following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/) during the Third Arkos Civil War.
+The **Archon Sphere** is a major multiracial political entity of the Known World, established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/). It is governed by a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
-Its government consists of a multiracial Matriarch Council presided over by a female High Elf holding the office of Archon.
+The Sphere's political institutions arose from the struggle against the racial hierarchy of the Arkos Empire. By 1762 A.Di., it possesses advanced industrial capabilities, established military institutions and close diplomatic relations with the Algonian Tri-City Kingdom.
 
-The establishment of the Sphere represented a fundamental transformation of the racial and political institutions inherited from the Arkos Empire.
-
-By 1762 A.Di., the Archon Sphere possesses advanced industrial capabilities, established military institutions and close diplomatic relationships with the Algonian Tri-City Kingdom.
-
-## Historical origins
+## History
 
 ### Arkos Empire
 
-The Archon Sphere traces its political origins to the Arkos Empire, a civilisation organised around High Elven castles and a racial hierarchy.
+The Sphere traces its origins to the Arkos Empire, a civilisation organised around High Elven castles and a racial hierarchy. High Elves occupied the highest position in imperial society, followed by century-lived Elves, Gnomes and Dwarves, with Humans occupying the lowest position.
 
-High Elves occupied the highest position within imperial society, followed by century-lived Elves, Gnomes and Dwarves. Humans occupied the lowest position.
+The inequalities of this system contributed to three civil wars. The [First Arkos Civil War](/Galatonia/history/#event-082) occurred in 376–430 A.Di., followed by the [Second Arkos Civil War](/Galatonia/history/#event-100) in 686–720 A.Di. Resistance grew during the subsequent century.
 
-The inequalities associated with this political order contributed to three successive civil wars concerning racial politics.
+### Third Arkos Civil War and foundation
 
-### Third Arkos Civil War
+The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) involved a widespread Human uprising that culminated in the collapse of the empire. The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) supported Human resistance movements, and Algonian advisers assisted Human communities in advocating for improved political representation.
 
-The Third Arkos Civil War (843–851 A.Di.) involved a widespread Human uprising against the established imperial order.
+The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges and established broader political participation while preserving a High Elven presiding office. The [foundation of the Archon Sphere](/Galatonia/history/#event-116) followed in 852 A.Di.
 
-The conflict ultimately resulted in the collapse of the Arkos Empire.
-
-The Algonian Tri-City Kingdom supported Human resistance movements within Arkos. Algonian advisers also assisted Human communities in advocating for improved political representation within the emerging successor state.
-
-### Great Settlement
-
-The Great Settlement of 851 A.Di. abolished formal racial caste privileges and established broader political participation.
-
-The resulting arrangements provided for multiracial representation while preserving a High Elven presiding office.
-
-In 852 A.Di., the Archon Sphere formally succeeded the Arkos Empire.
-
-## Political organisation
+## Government
 
 ### Matriarch Council
 
-The Matriarch Council constitutes the principal governing institution of the Archon Sphere.
-
-Its membership encompasses representatives of four peoples:
-
-- Elves.
-- Humans.
-- Dwarves.
-- Gnomes.
-
-The council represents a departure from the exclusively High Elven political supremacy of the preceding imperial system.
-
-Its multiracial composition reflects the political transformation resulting from the Third Arkos Civil War.
-
-The precise number of council members, appointment procedures and distribution of administrative responsibilities remain reserved for further elaboration.
+The Matriarch Council is the principal governing institution of the Sphere. It comprises representatives of Elves, Humans, Dwarves and Gnomes. Its multiracial composition marks a departure from the High Elven political supremacy of the preceding imperial system.
 
 ### Office of the Archon
 
-The Archon serves as the presiding member of the Matriarch Council.
-
-The office is exclusively held by a female High Elf.
-
-This arrangement preserves an element of High Elven political continuity within the multiracial institutions established following the collapse of Arkos.
-
-The precise selection procedure, term of office and constitutional powers of the Archon have not been established in the available material.
+The Archon is the presiding member of the Matriarch Council. The office is held exclusively by a female High Elf, preserving an element of High Elven political continuity within the multiracial institutions of the successor state.
 
 ## Population and society
 
-The Archon Sphere possesses a diverse population whose historical origins reflect the migration, assimilation and political development of the Arkos Empire and its predecessor societies.
-
 ### Elves
 
-Elven populations include both century-lived Elves and High Elves.
-
-High Elves retain a significant institutional role through the office of the Archon, while Elven representatives participate in the Matriarch Council.
+The Elven population comprises both century-lived [Elves](/Galatonia/articles/elves/) and [High Elves](/Galatonia/articles/high-elves/). High Elves retain a significant institutional role through the office of the Archon, while Elven representatives participate in the council.
 
 ### Humans
 
-Human populations constitute an important component of contemporary Archon society.
-
-Many belong to the [Paradisian](/Galatonia/articles/paradisians/) ethnocultural community, whose historical origins are associated with Elven clan societies that eventually developed into the Archon Sphere.
-
-The political transformation following the Third Arkos Civil War provided Humans with representation in the government of the successor state.
+Humans constitute an important component of Archon society. Many belong to the [Paradisian](/Galatonia/articles/paradisians/) ethnocultural community, whose historical presence in the region is associated with the Elven clan societies that preceded the Sphere. The political changes following the Third Arkos Civil War secured Human representation in the government.
 
 ### Dwarves
 
-The Archon Sphere possesses a sizeable Dwarven population.
-
-Its presence reflects historical relationships between Dwarven communities and the successor societies of the Daelilai, as well as subsequent migration into the Arkos Empire.
-
-Dwarves participate in the contemporary political institutions of the Sphere.
+The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects historical relationships with the successor societies of the Daelilai and subsequent migration into the Arkos Empire. Dwarves participate in the political institutions of the Sphere.
 
 ### Gnomes
 
-Gnomish communities also form part of the Archon population and are represented within the Matriarch Council.
-
-Their inclusion distinguishes Archon political identity from the professional and economic institutions of the Gnomish Cradle.
+[Gnomish](/Galatonia/articles/gnomes/) communities are represented within the Matriarch Council. Their participation distinguishes Archon political identity from the professional and economic institutions of the Gnomish Cradle.
 
 ## Geography
 
-The Archon Sphere occupies the central region of the principal continental area depicted in the known regional geography.
+The Archon Sphere occupies the central region of the known continental area. Its territory encompasses extensive forests, rolling hills and open plains. The [Cradle](/Galatonia/articles/the-cradle/) lies to the east, the Algonian Tri-City Kingdom to the southeast and the [Misan Republic](/Galatonia/articles/misan-republic/) to the west.
 
-Its territory encompasses extensive forests, rolling hills and open plains.
+## Industry and technology
 
-The Gnomish Cradle lies to its east, while the Algonian Tri-City Kingdom is situated to its southeast.
-
-The Misan Republic lies on its western side.
-
-The precise territorial boundaries and administrative subdivisions are reserved for dedicated geographical articles.
-
-## Industrial and technological development
-
-The Archon Sphere possesses an industrial tradition combining conventional engineering with magical applications.
-
-Its technological development encompasses firearms, artillery, automobiles, aircraft and radio communications.
+Archon industry combines conventional engineering with magical applications. Its technological development encompasses firearms, artillery, automobiles, aircraft and radio communications.
 
 ### Communications
 
-[Conventional radio](/Galatonia/articles/radio-communications/) constitutes an important component of Archon communications technology.
-
-Gnomish-derived Aux systems are employed for written communications and administrative purposes rather than as substitutes for conventional voice radio.
+[Conventional radio](/Galatonia/articles/radio-communications/) is an important means of communication. Gnomish-derived [Aux systems](/Galatonia/articles/aux-communications-networks/) serve written communications and administrative purposes rather than replacing conventional voice radio.
 
 ### Aviation
 
-Archon aviation employs the [Volume Engine](/Galatonia/articles/volume-engine/), combining magical engineering with propeller-driven aircraft technology. See [Powered Aviation](/Galatonia/articles/powered-aviation/) for the comparison with Gnomish magical flight and wider aviation development.
-
-This approach reflects the broader integration of magical and conventional engineering within Archon industry.
+Archon aviation employs the [Volume Engine](/Galatonia/articles/volume-engine/), combining magical engineering with propeller-driven aircraft technology. This approach reflects the broader integration of magic and conventional engineering within Archon industry.
 
 ### Military manufacturing
 
-Archon military technology combines conventional mechanical systems with selected applications of Inked Magic.
+Archon military technology combines conventional mechanical systems with selective applications of [Inked Magic](/Galatonia/articles/inked-magic/), including material preservation, heat management and recoil mitigation.
 
-These magical applications contribute to functions including material preservation, heat management and recoil mitigation.
+## Military
 
-By 1762 A.Di., the Sphere's technological development belongs to the Modern Age, broadly comparable to Earth's late 1920s through mid-1930s.
-
-## Military institutions
-
-The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) constitute an established national defence institution incorporating land, maritime and aerial service branches.
+The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) constitute the national defence establishment, incorporating land, maritime and aerial services.
 
 ### General Headquarters
 
-[General Headquarters](/Galatonia/articles/archon-general-headquarters/) oversees national defence, institutional training, military doctrine, mobilisation, procurement and coordination between service branches.
-
-Its peacetime establishment remains comparatively lean, expanding its operational responsibilities through wartime mobilisation and the reassignment of personnel to Field Army Headquarters.
+[General Headquarters](/Galatonia/articles/archon-general-headquarters/) oversees national defence, institutional training, military doctrine, mobilisation, procurement and coordination between services. Its comparatively lean peacetime establishment supports wartime expansion through mobilisation and the reassignment of personnel to Field Army Headquarters.
 
 ### Land forces
 
-Archon land forces possess an established hierarchy of formations encompassing platoons, companies, battalions, [regiments](/Galatonia/articles/archon-regiment/), [divisions](/Galatonia/articles/archon-division/) and corps.
+The land forces are organised into platoons, companies, battalions, [regiments](/Galatonia/articles/archon-regiment/), [divisions](/Galatonia/articles/archon-division/) and corps. The [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) is the smallest formal tactical unit, with smaller teams organised according to operational requirements.
 
-The [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) constitutes the smallest formal tactical unit, with smaller teams organised according to operational requirements.
-
-[Archon infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/) emphasises sustained firepower in support of manoeuvre.
-
-Detailed military establishments, equipment classifications, [rank structures](/Galatonia/articles/archon-military-ranks-and-uniforms/) and institutional responsibilities are addressed in the dedicated Archon military articles.
+[Archon infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/) emphasises sustained firepower in support of manoeuvre. The forces maintain their own [rank structure and uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) and employ a range of [military equipment](/Galatonia/articles/archon-military-equipment/).
 
 ## International relations
 
 ### Algonian Tri-City Kingdom
 
-Algonia maintains close diplomatic relations with the Archon Sphere.
-
-Their relationship is rooted partly in Algonian support for Human resistance movements during the Arkos period and its assistance in securing improved political representation for Human communities.
-
-The relationship remains important to Algonian sovereignty.
+Algonia maintains close diplomatic relations with the Sphere. Their relationship is rooted partly in Algonian support for Human resistance movements during the Arkos period and assistance in securing improved political representation. It remains important to Algonian sovereignty.
 
 ### Loretician Empire
 
-The Archon Sphere and Loretician Empire represent distinct traditions of Elven political development.
+The Sphere and the [Loretician Empire](/Galatonia/articles/loretician-empire/) represent distinct traditions of Elven political development. Their rivalry involved [frontier disputes](/Galatonia/history/#event-126) and military competition, culminating in two wars.
 
-Their historical rivalry resulted in the First Loretician–Archon War (1274–1282 A.Di.) and Second Loretician–Archon War (1612–1620 A.Di.). Neither ended with a decisive victory.
-
-The source identifies frontier disputes, military competition, the negotiated settlement of 1282 A.Di. and the armistice of 1620 A.Di.; detailed operational histories remain reserved for dedicated articles.
+The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 A.Di.) ended in a negotiated settlement. The Second Loretician–Archon War (1612–1620 A.Di.) concluded with the [Armistice](/Galatonia/history/#event-174) of 1620 A.Di. Neither conflict ended in a decisive victory.
 
 ### Dwarven city-states
 
-Historical relationships with Dwarven communities contributed to the emergence of a sizeable Dwarven population within the Archon Sphere.
-
-The presence of Dwarven citizens should nevertheless be distinguished from the independent political identity of the Dwarven city-states.
+Historical relations with Dwarven communities contributed to the Sphere's sizeable Dwarven population. The [Dwarven city-states](/Galatonia/articles/dwarven-city-states/) retain a distinct and independent political identity.
 
 ### Misan Republic and Gnomish civilisation
 
-The Archon Sphere shares the central continental region with Misan and Gnomish civilisation.
-
-Their geographical proximity and differing political and technological traditions contribute to the broader regional political landscape.
-
-Specific contemporary diplomatic arrangements remain subject to further elaboration.
+The Sphere shares the central continental region with Misan and Gnomish civilisation. Their geographical proximity and differing political and technological traditions shape the regional political landscape.
 
 ## Contemporary civilisation
 
-The foundation in 852 A.Di. precedes the storyline year of 1762 A.Di. by 910 years.
-
-Its multiracial political institutions, High Elven presiding office, industrial capabilities and established military organisation distinguish it from both its imperial predecessor and neighbouring civilisations.
-
-The Sphere represents one of the most significant political transformations arising from the historical struggles over racial hierarchy and representation within the Known World.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 311–375 A.Di. | [The Formation of the Arkos Empire](/Galatonia/history/#event-076) |
-| 376–430 A.Di. | [The First Arkos Civil War](/Galatonia/history/#event-082) |
-| 686–720 A.Di. | [The Second Arkos Civil War](/Galatonia/history/#event-100) |
-| 790–842 A.Di. | [The Growth of Resistance in Arkos](/Galatonia/history/#event-110) |
-| 831–842 A.Di. | [The Breakdown of Arkos](/Galatonia/history/#event-113) |
-| 843–851 A.Di. | [The Third Arkos Civil War](/Galatonia/history/#event-114) |
-| 851 A.Di. | [The Great Settlement](/Galatonia/history/#event-115) |
-| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
-| 853–900 A.Di. | [The First Archonal Reforms](/Galatonia/history/#event-117) |
-| 901–950 A.Di. | [The Age of Three Continental Powers](/Galatonia/history/#event-121) |
-| 1001–1040 A.Di. | [The Loretician–Archon Frontier Disputes](/Galatonia/history/#event-126) |
-| 1251–1273 A.Di. | [The Armed Peace](/Galatonia/history/#event-139) |
-| 1274–1282 A.Di. | [The First Loretician–Archon War](/Galatonia/history/#event-140) |
-| 1601–1611 A.Di. | [The Loretician–Archon Arms Race](/Galatonia/history/#event-165) |
-| 1612 A.Di. | [The Second Loretician–Archon War](/Galatonia/history/#event-167) |
-| 1613–1614 A.Di. | [The Development of Trench Warfare](/Galatonia/history/#event-168) |
-| 1615 A.Di. | [The Expansion of Chemical and Artillery Warfare](/Galatonia/history/#event-169) |
-| 1616 A.Di. | [The Air War](/Galatonia/history/#event-170) |
-| 1617 A.Di. | [The Introduction of Tanks](/Galatonia/history/#event-171) |
-| 1618 A.Di. | [The Development of Combined-Arms Operations](/Galatonia/history/#event-172) |
-| 1619 A.Di. | [The Exhaustion of the Belligerents](/Galatonia/history/#event-173) |
-| 1620 A.Di. | [The Armistice](/Galatonia/history/#event-174) |
-| 1721–1740 A.Di. | [The Mechanised Arms Race](/Galatonia/history/#event-186) |
-| 1756–1761 A.Di. | [The Intensification of Strategic Competition](/Galatonia/history/#event-195) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier political, cultural and technical descriptions are retained where not contradicted by the master source; their original provenance remains in repository history. Detailed institutional arrangements outside the historical source remain subject to verification. No new dates or contemporary conflicts are invented.
+By 1762 A.Di., the Archon Sphere has existed for 910 years. Its multiracial government, High Elven presiding office, industrial capabilities and military establishment distinguish it from its imperial predecessor and neighbouring civilisations.
