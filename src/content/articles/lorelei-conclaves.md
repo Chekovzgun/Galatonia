@@ -36,7 +36,7 @@ The **Lorelei Conclaves** were a collection of matriarchal Elven communities tha
 
 Distinguished by their martial culture, raiding practices and territorial expansion, the Conclaves represented a fundamentally different tradition of Elven civilisation from the commercially oriented Daelilai.
 
-Their continued expansion eventually culminated in the establishment of the Loretician Empire in 567 A.Di.
+Their continued expansion culminated in the [establishment of the Loretician Empire in 567 A.Di.](/Galatonia/history/#event-092).
 
 ## Origins
 
@@ -54,9 +54,7 @@ The Lorelei Conclaves were organised around matriarchal leadership.
 
 Their constituent communities shared broadly similar martial and cultural traditions, distinguishing them from other Elven clan societies.
 
-The Conclaves preceded the establishment of a unified Loretician imperial government. Their political organisation should therefore not be regarded as identical to that of the later Empire.
-
-The precise hierarchy, succession practices and distribution of authority between individual Matriarchs remain subject to historical verification.
+The Conclaves preceded the establishment of a unified Loretician imperial government. Their political organisation was distinct from that of the later Empire.
 
 ## Raiding culture
 
@@ -127,13 +125,11 @@ Their expansion extended into regions including:
 
 These territorial developments preceded their transformation into a more extensive imperial civilisation.
 
-The precise boundaries and stages of this expansion remain reserved for dedicated geographical and historical articles.
-
 ## Establishment of the Loretician Empire
 
 In 567 A.Di., the Lorelei Conclaves developed into the Loretician Empire.
 
-This transformation marked the emergence of a hereditary imperial government under the Imperial Matriarch. The Lorelei Frontier Campaigns into the Direwolf Forests and Aglecian Mountain Range took place in 491–540 A.Di.
+This transformation marked the emergence of a hereditary imperial government under the Imperial Matriarch. The [Lorelei Frontier Campaigns](/Galatonia/history/#event-089) into the Direwolf Forests and Aglecian Mountain Range took place in 491–540 A.Di.
 
 The Empire inherited the historical traditions of the Conclaves while developing its own political, magical, industrial and military institutions.
 
@@ -149,7 +145,9 @@ Their integration of Human populations, particularly the Lumos, also contributed
 
 Although the Conclaves ceased to exist as an independent political arrangement, their matriarchal and martial traditions remain important to understanding Loretician history.
 
+## Historical overview
 
+| Period | Development |
 | --- | --- |
 | Pre-recorded Age of Clans | Emergence of the Lorelei Conclaves |
 | Pre-recorded era | Development of raiding and territorial expansion |
@@ -157,18 +155,3 @@ Although the Conclaves ceased to exist as an independent political arrangement, 
 | Age of Catastrophe | Participation in the broader resistance against the Demons |
 | Recorded era | Expansion into the Direwolf Forests and Aglecian Mountain Range |
 | 567 A.Di. | Establishment of the Loretician Empire |
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 2600–2300 B.A. | [The Exploitation of Gnomes Abroad](/Galatonia/history/#event-026) |
-| 1850–1500 B.A. | [The Expansion of the Lorelei Conclaves](/Galatonia/history/#event-035) |
-| 1500–1250 B.A. | [The Decline of Daelilai](/Galatonia/history/#event-039) |
-| 491–540 A.Di. | [The Lorelei Frontier Campaigns](/Galatonia/history/#event-089) |
-| 537–566 A.Di. | [The Consolidation of Imperial and Industrial Institutions](/Galatonia/history/#event-091) |
-| 567 A.Di. | [The Foundation of the Loretician Empire](/Galatonia/history/#event-092) |
-
-## References and editorial scope
-
-Historical dates and periodisation follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier nonchronological lore and original provenance are retained in repository history. This audit reconciles the supplied historical source without independently authenticating every other cultural, institutional or technical detail. No additional dates or political claims are invented.
