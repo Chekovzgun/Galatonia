@@ -59,10 +59,15 @@ The initial roster consists of two new reference articles and one existing-artic
 
 Historical references establish the documented events, not unrecorded biographical dates or personal participation in subsequent events.
 
+## FIG001 — Characters and Historical Figures
+
+- Existing Aurora and Algonian Tri-City Kingdom articles and the definitive master chronology establish the historical subjects and their documented actions. Nine historical rows matched exactly. Aurora's existing article is linked; Algion's dedicated biography remains pending. Contemporary character sources remain unrecovered. Offices and unnamed participants are not converted into invented characters.
+- Four reciprocal article relationships added, with a body link from the general Galatonia article. The master chronology body, active timeline and calendar are unchanged. This overview is an editorial synthesis, not a newly recovered character codex.
+
 ## Migration and acceptance
 
 Use the existing historical article convention, British spelling, placeholder status, source-backed infoboxes, reciprocal related metadata and project-base inline links. Preserve the master chronology, timeline data and active calendar. FIG002 is a review, not an additional migrated article. Link new entries only after creation; extend site checks to cover both new articles and the reviewed Aurora article without counting Aurora twice.
 
 After completing the roster, perform the structural and provenance audit, open a pull request, validate CI, obtain explicit author approval, merge and verify production deployment. No merge or deployment is authorised by this inventory.
 
-Status: source inventory established; FIG001–FIG003 pending. Contemporary character sources not recovered; roster remains provisional.
+Status: FIG001 migrated; FIG002 review and FIG003 biography pending. Contemporary character sources not recovered; roster remains provisional.
