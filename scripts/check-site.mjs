@@ -1,5 +1,6 @@
 import { access, readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import { presentHistoricalEvent, presentMasterBody } from '../src/lib/history-presentation.mjs';
 
 const root = new URL('../dist/', import.meta.url);
 const base = '/Galatonia/';
@@ -50,7 +51,8 @@ assert.match(history, /1274–1282 A\.Di\./);
 assert.match(history, /1368 A\.Di\./);
 assert.match(history, /Before 7000 B\.A\./);
 assert.match(history, /1762 A\.Di\./);
-assert.match(history, /The Beginning of the Storyline/);
+assert.match(history, /The Known World in 1762 A\.Di\./);
+assert.doesNotMatch(history, /The Beginning of the Storyline|Earth's late 1920s|enters the storyline/);
 assert.match(history, /data-chronological-view/);
 for (let i=1; i<=200; i++) {
   const id = 'event-' + String(i).padStart(3, '0');
@@ -119,7 +121,10 @@ const sourceText = (await Promise.all(canonical.sourceFiles.map(f => readFile(ne
   .map(s => s.trimEnd()).join('\n\n') + '\n';
 const expectedMasterBody = sourceText.replace(/^# The Definitive Historical Timeline of the Amalgamated World\n\n/,'').replace(/^### ([IVXLCDM]+\. The .+)$/gm,'## $1');
 const masterArticle = await sourceArticle('master-historical-chronology');
-assert.equal(masterArticle.slice(masterArticle.indexOf('\n---\n',4)+5),expectedMasterBody);
+const originalFinalEvent = canonical.events.find(event => event.id === 'event-200');
+assert.equal(originalFinalEvent.title, 'The Beginning of the Storyline');
+assert.match(originalFinalEvent.description, /Earth's late 1920s through mid-1930s/);
+assert.equal(masterArticle.slice(masterArticle.indexOf('\n---\n',4)+5), presentMasterBody(expectedMasterBody, originalFinalEvent));
 assert.equal((masterArticle.match(/^### .* — /gm)||[]).length,200);
 assert.equal((masterArticle.match(/^## [IVXLCDM]+\. The /gm)||[]).length,15);
 const eraArticle = await sourceArticle('historical-eras');
@@ -145,7 +150,8 @@ for (const [id, expectedIds] of Object.entries(racialIndex.articles)) {
   for (const eventId of expectedIds) {
     const event = canonical.events.find(e=>e.id===eventId);
     assert.ok(event, 'Unknown racial chronology source event ' + eventId);
-    const expected = '### ' + event.date.label + ' — ' + event.title + '\n\n' + event.description +
+    const presented = presentHistoricalEvent(event);
+    const expected = '### ' + presented.date.label + ' — ' + presented.title + '\n\n' + presented.description +
       '\n\n[View event in the master timeline](/Galatonia/history/#' + event.id + ')';
     assert.ok(article.includes(expected), id + ': source text differs for ' + event.id);
     seenSourceEvents.add(event.id);
@@ -171,7 +177,7 @@ function historicalRows(id, article) {
   for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
   return rows;
 }
-for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0]]) {
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0]]) {
   assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
   const publicArticle = await sourceArticle(id);
   const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
@@ -871,3 +877,20 @@ for (const id of ['aurora','beginning-of-recorded-history','age-of-gunpowder','g
   assert.doesNotMatch(await sourceArticle(id), /storyline|Earth's late 1920s|source-era listing|recovered source material|editorial summaries/i);
 }
 console.log('Verified foundational cohort II chronology, historical uncertainty and dating conventions.');
+
+// Preserve the underlying chronology while isolating the single non-diegetic final event presentation.
+assert.deepEqual(refinementLedger['master-historical-chronology'].chronologyEventIds, canonical.events.map(event => event.id));
+for (const [id, ids] of Object.entries(racialIndex.articles)) {
+  assert.deepEqual(refinementLedger[id].chronologyEventIds, ids);
+}
+const finalPresentation = presentHistoricalEvent(originalFinalEvent);
+assert.equal(finalPresentation.title, 'The Known World in 1762 A.Di.');
+assert.equal(finalPresentation.id, originalFinalEvent.id);
+assert.deepEqual(finalPresentation.date, originalFinalEvent.date);
+assert.equal(finalPresentation.era, originalFinalEvent.era);
+for (const event of canonical.events.filter(e => e.id !== 'event-200')) assert.deepEqual(presentHistoricalEvent(event), event);
+for (const id of ['master-historical-chronology', ...Object.keys(racialIndex.articles), 'history-index']) {
+  const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+  assert.doesNotMatch(html, /Source and editorial scope|editorial relevance decision|Consolidated historical canon|Earth's late 1920s|The Beginning of the Storyline|enters the storyline|author's master chronology/i);
+}
+console.log('Verified unchanged canonical records, chronology selections and reader-facing historical presentation.');
