@@ -759,3 +759,19 @@ for (const [mode, colours] of Object.entries({light: lightPalette, dark: darkPal
   }
 }
 console.log('Verified light and dark reading palette contrast and shared shell accessibility markers.');
+
+
+// Phase II homepage: preserve a navigable, content-bearing portal without new routes.
+const homePortal = await readFile(new URL('index.html', root), 'utf8');
+for (const heading of ['featured-heading','spotlight-heading','facts-heading','peoples-heading','browse-heading']) {
+  assert.ok(homePortal.includes('id="' + heading + '"'), 'Missing homepage portal heading: ' + heading);
+}
+for (const id of ['the-amalgamation','age-of-catastrophe','aurora','age-of-gunpowder','elves','humans','gnomes','dwarves','mermaids']) {
+  assert.ok(articleIds.includes(id));
+  assert.ok(homePortal.includes('href="' + base + 'articles/' + id + '/"'), 'Missing homepage article link: ' + id);
+}
+assert.ok(homePortal.includes('href="' + base + 'search/"'));
+assert.match(homePortal, /approximately seven millennia before recorded history/i);
+assert.match(homePortal, /1127 A\.Di\./);
+assert.doesNotMatch(homePortal, /editorial placeholder|awaiting recovery and verification|fictional calendar/i);
+console.log('Verified homepage portal sections and canonical featured article links.');
