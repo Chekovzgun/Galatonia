@@ -8069,6 +8069,206 @@
       "withheld": [
         "Original detailed internal Volume Engine proposal remains provisional, retained in ledger and dedicated article's baseline, not introduced publicly. Existing hybrid propeller description and transportation history preserved. No invented models, capacities, equipment allocations, inventories or specifications. Original source synthesis retained."
       ]
+    },
+    "archon-military-equipment": {
+      "sourcePath": "src/content/articles/archon-military-equipment.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "e275bf7558b536c221ae35311e1c904fef604e9b",
+      "historicalReferences": [
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and event titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Existing Archon national, military institution and general technology articles provide supplementary context. The Batch 10 source inventory retains earlier attributed summaries and the previously recovered equipment roster, including unresolved nomenclature.\n\nThis article is an editorial synthesis and index, not a newly recovered original codex or complete original conversation transcript. It retains draft status. No new model designations, manufacturers, technical specifications, equipment allocations or introduction dates are assigned.",
+      "withheld": [
+        "Original overview summary, index table and editorial footer preserved internally. DSR remains deferred; acronym expansions and styling are not independently confirmed by the index. No new models, specifications, quantities or dates. Full original transcripts not recovered."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Archon Military Equipment\"\nsummary: \"An index and overview of the conventional and magical-industrial equipment traditions of the Archon Sphere, with the documented fictional equipment categories and their institutional context.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Civilisation\": \"Archon Sphere\"\n  \"Reference year\": \"1762 A.Di.\"\n  \"Engineering tradition\": \"Conventional mechanical systems and selected Inked Magic\"\n  \"Equipment collection\": \"Small arms, support equipment and personal equipment\"\n  \"Model introduction dates\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - firearms-of-the-known-world\n  - artillery-of-the-known-world\n  - military-transport-and-mechanisation\n  - archon-sphere\n  - archon-armed-forces\n  - archon-standard-infantry-platoon\n  - archon-heavy-gun-teams\n  - archon-specialist-platoon\n  - archon-combat-support-company\n  - archon-logistics-company\n  - master-historical-chronology\n  - ka12-rica\n  - ka279-raw\n  - ka7-rha\n  - ra9-reap\n  - ka17-b-amr\n  - ka350-c-tmfg\n  - ka36-t-pas\n  - ka48-rudmig\n  - ka10-carbine\n  - archon-standard-rifleman-equipment\n---\n",
+      "originalEquipmentTables": [
+        "| Article | Scope |",
+        "| --- | --- |",
+        "| [Ka12 RICA](/Galatonia/articles/ka12-rica/) | Named fictional rifle |",
+        "| [Ka279 RAW](/Galatonia/articles/ka279-raw/) | Named fictional light machine gun |",
+        "| [Ka7 RHA](/Galatonia/articles/ka7-rha/) | Named fictional heavy machine gun |",
+        "| [Ra9 REAP](/Galatonia/articles/ra9-reap/) | Named fictional anti-armour weapon |",
+        "| [Ka17-b AMR](/Galatonia/articles/ka17-b-amr/) | Named fictional anti-materiel rifle |",
+        "| [Ka350-c TMFG](/Galatonia/articles/ka350-c-tmfg/) | Named fictional field gun; recovered Tebetlin designation |",
+        "| [Ka36 T-PAS](/Galatonia/articles/ka36-t-pas/) | Named fictional light mortar |",
+        "| [Ka48 RUDMIG](/Galatonia/articles/ka48-rudmig/) | Named fictional medium mortar |",
+        "| [Ka10 Carbine](/Galatonia/articles/ka10-carbine/) | Named fictional bolt-action carbine |",
+        "| [Archon Standard Rifleman Equipment](/Galatonia/articles/archon-standard-rifleman-equipment/) | Personal equipment and source-backed kit |"
+      ]
+    },
+    "ka279-raw": {
+      "sourcePath": "src/content/articles/ka279-raw.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "3928aff4e3d603a24bfbd3622f5afd02509bd11d",
+      "historicalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Recovered author-attributed material from Archon Military Lore on 23 November 2026 at 21:19:44 UTC establishes the full designation and general appearance. The acceptance recorded at 21:21:53 UTC concerns the earlier proposed description, including its fictional magical characteristics. The consolidated codex of 24 November 2026 at 02:47:44 UTC supplies the epithet and institutional context. These are attributed source summaries, not a complete independently authenticated transcript.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The historical references concern the wider technological tradition, not the model's introduction date.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. It records the fictional equipment at descriptive encyclopaedic level; detailed mechanical specifications and procedures are outside its scope. No new manufacturer, allocations or dates are assigned.",
+      "withheld": [
+        "Original accepted descriptive and magical characteristics retained in baseline and editorial record; public prose shortened to encyclopaedic appearance and magical identity, without elaborating engineering. No new specifications, allocations, manufacturers or dates."
+      ]
+    },
+    "ka7-rha": {
+      "sourcePath": "src/content/articles/ka7-rha.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "d3dc8bcfeeba2c374ed67db039568b6829ada566",
+      "historicalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Recovered author-attributed material from Archon Military Lore dated 23 November 2026 at 21:24:09 UTC establishes the full designation and general appearance. The subsequent acceptance at 21:28:38 UTC establishes the fictional cartridge designation. The earlier consolidated codex of 24 November 2026 at 02:49:22 UTC supplies the epithet, magical characteristics and institutional association. These are attributed source summaries, not a complete independently authenticated transcript.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Historical references provide industrial context rather than dating the Ka7 itself.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. It preserves fictional descriptive lore without reproducing detailed mechanical, ammunition-allocation or operating information. No new manufacturer, technical specification, procurement quantity or introduction date is assigned.",
+      "withheld": [
+        "Original descriptive characteristics and fictional magical details retained in baseline and internal editorial record; public prose limited to general equipment identity and magical tradition. No new specifications, allocations, manufacturers or dates."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Ka7 RHA\"\nsummary: \"The Ka7 Rothschild Heavy Automatic, an Archon heavy machine gun associated with the four-person Heavy Gun Teams and the civilisation's magical-industrial equipment tradition.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Full designation\": \"Ka7 Rothschild Heavy Automatic\"\n  \"Abbreviation\": \"Ka7 RHA\"\n  \"Origin\": \"Archon Sphere\"\n  \"Classification\": \"Heavy machine gun\"\n  \"Fictional cartridge\": \"11.5×85 mm Rothschild\"\n  \"Associated formation\": \"Heavy Gun Team\"\n  \"Manufacturer\": \"Not independently established\"\n  \"Introduction date\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - archon-military-equipment\n  - firearms-of-the-known-world\n  - ka279-raw\n  - archon-infantry-doctrine\n  - archon-standard-infantry-platoon\n  - archon-heavy-gun-teams\n  - inked-magic\n  - master-historical-chronology\n---\n"
+    },
+    "ra9-reap": {
+      "sourcePath": "src/content/articles/ra9-reap.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "0e8a813256ae9b9b955001e83741fc3dcda46a3a",
+      "historicalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Targeted source recovery from Archon Military Lore returned author-attributed statements of 23 November 2026 at 21:50:45 UTC establishing the full designation and reusable character, and at 21:51:11 UTC establishing its conventional, non-magical character. The consolidated codex of 24 November 2026 at 02:50:35 UTC supplies supplementary classification and institutional context. The author-attributed statement of 24 November 2026 at 09:01:25 UTC reconfirms the anti-armour weapon, and the acceptance at 09:02:07 UTC concerns the Archon technological distinction. These are attributed source summaries rather than a complete independently authenticated original transcript.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Historical references contextualise industrial development and are not model-specific dates.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. It preserves descriptive fictional equipment lore. Detailed engineering, operating and ammunition-allocation information is outside its scope. No new manufacturer, technical specification, procurement quantity or date is assigned.",
+      "withheld": [
+        "Original accepted conventional non-magical classification and technological history retained in baseline and internal editorial record. Public prose kept descriptive at general equipment level. No new specifications, procedures, allocations or dates."
+      ]
     }
   }
 }

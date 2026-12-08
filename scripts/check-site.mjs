@@ -182,7 +182,7 @@ function historicalRows(id, article) {
   for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
   return rows;
 }
-for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14],['ozimanthus',4],['forusins',4],['lekoa',4],['oceanic-mermaids',27],['river-mermaids',22],['nations-and-civilisations',20],['daelilai',6],['lorelei-conclaves',6],['loretician-empire',17],['arkos-empire',11],['misan-republic',13],['cradle-parliament',19],['league-of-principalities',13],['algonian-tri-city-kingdom',14],['dwarven-city-states',23],['council-of-city-elders',10],['mesomaic-matriarchy',35],['thalassian-concord',21],['geography-of-the-known-world',9],['atlas-of-the-known-world',4],['the-cradle',20],['the-wall',11],['misantha-river',14],['direwolf-forests',3],['aglecian-mountain-range',3],['archon-territories',8],['mesomaic-coastal-territories',24],['rukia',6],['sodono',5],['revitide',5],['religion-and-pantheons',8],['world-tree-worship',7],['gorgonian-faith',5],['paradisian-pantheon',6],['seleminism',9],['tidal-pantheon',7],['church-of-the-one-eyed-serpent',9],['magic-and-mana',5],['mana',2],['incantation-magic',2],['formulaic-magic',2],['inked-magic',5],['faith-magic',5],['mana-containers',2],['ley-lines',2],['science-and-technology',14],['gnomish-magi-technology',15],['golems',11],['aux-letter-sender',10],['aux-computer',8],['aux-communications-networks',8],['radio-communications',4],['dwarven-manufacturing-and-metallurgy',10],['dwarven-railways',12],['automobiles',11],['powered-aviation',9],['volume-engine',4],['mermaid-biological-technology',16],['industrial-development-and-technical-exchange',24],['military-institutions',18],['archon-armed-forces',14],['archon-general-headquarters',9],['archon-military-ranks-and-uniforms',3],['archon-infantry-doctrine',8],['archon-standard-infantry-platoon',5],['archon-heavy-gun-teams',5],['archon-infantry-company',5],['archon-company-headquarters-element',5],['archon-specialist-platoon',5],['archon-infantry-battalion',6],['archon-battalion-headquarters-company',5],['archon-combat-support-company',5],['archon-logistics-company',6],['archon-regiment',6],['archon-division',6],['archon-corps-and-field-army-headquarters',6],['archon-military-communications',5],['loretician-military-institutions',11],['misan-military-institutions',11],['gnomish-military-institutions',5],['dwarven-communal-militias',6],['algonian-military-institutions',10],['mesomaic-military-institutions',18],['thalassian-military-institutions',18],['military-technology-and-equipment',22],['firearms-of-the-known-world',12],['artillery-of-the-known-world',17],['military-transport-and-mechanisation',17]]) {
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14],['ozimanthus',4],['forusins',4],['lekoa',4],['oceanic-mermaids',27],['river-mermaids',22],['nations-and-civilisations',20],['daelilai',6],['lorelei-conclaves',6],['loretician-empire',17],['arkos-empire',11],['misan-republic',13],['cradle-parliament',19],['league-of-principalities',13],['algonian-tri-city-kingdom',14],['dwarven-city-states',23],['council-of-city-elders',10],['mesomaic-matriarchy',35],['thalassian-concord',21],['geography-of-the-known-world',9],['atlas-of-the-known-world',4],['the-cradle',20],['the-wall',11],['misantha-river',14],['direwolf-forests',3],['aglecian-mountain-range',3],['archon-territories',8],['mesomaic-coastal-territories',24],['rukia',6],['sodono',5],['revitide',5],['religion-and-pantheons',8],['world-tree-worship',7],['gorgonian-faith',5],['paradisian-pantheon',6],['seleminism',9],['tidal-pantheon',7],['church-of-the-one-eyed-serpent',9],['magic-and-mana',5],['mana',2],['incantation-magic',2],['formulaic-magic',2],['inked-magic',5],['faith-magic',5],['mana-containers',2],['ley-lines',2],['science-and-technology',14],['gnomish-magi-technology',15],['golems',11],['aux-letter-sender',10],['aux-computer',8],['aux-communications-networks',8],['radio-communications',4],['dwarven-manufacturing-and-metallurgy',10],['dwarven-railways',12],['automobiles',11],['powered-aviation',9],['volume-engine',4],['mermaid-biological-technology',16],['industrial-development-and-technical-exchange',24],['military-institutions',18],['archon-armed-forces',14],['archon-general-headquarters',9],['archon-military-ranks-and-uniforms',3],['archon-infantry-doctrine',8],['archon-standard-infantry-platoon',5],['archon-heavy-gun-teams',5],['archon-infantry-company',5],['archon-company-headquarters-element',5],['archon-specialist-platoon',5],['archon-infantry-battalion',6],['archon-battalion-headquarters-company',5],['archon-combat-support-company',5],['archon-logistics-company',6],['archon-regiment',6],['archon-division',6],['archon-corps-and-field-army-headquarters',6],['archon-military-communications',5],['loretician-military-institutions',11],['misan-military-institutions',11],['gnomish-military-institutions',5],['dwarven-communal-militias',6],['algonian-military-institutions',10],['mesomaic-military-institutions',18],['thalassian-military-institutions',18],['military-technology-and-equipment',22],['firearms-of-the-known-world',12],['artillery-of-the-known-world',17],['military-transport-and-mechanisation',17],['archon-military-equipment',12],['ka279-raw',5],['ka7-rha',5],['ra9-reap',6]]) {
   assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
   const publicArticle = await sourceArticle(id);
   const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
@@ -548,8 +548,8 @@ assert.match(militaryTransportSource, /does not establish a corresponding vehicl
 
 const archonEquipmentSource = await sourceArticle('archon-military-equipment');
 assert.match(archonEquipmentSource, /personnel establishments alone do not establish weapon quantities/);
-assert.match(archonEquipmentSource, /DSR remains deferred/);
-assert.match(archonEquipmentSource, /not independently confirm acronym expansions/);
+assert.match(refinementLedger['archon-military-equipment'].withheld.join(' '), /DSR remains deferred/);
+assert.match(refinementLedger['archon-military-equipment'].withheld.join(' '), /acronym expansions and styling are not independently confirmed/);
 
 const ka12Source = await sourceArticle('ka12-rica');
 assert.doesNotMatch(ka12Source, /Rudinsger|Introduction date|expansion unverified/);
@@ -564,19 +564,19 @@ assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka12-rica/'));
 const ka279Source = await sourceArticle('ka279-raw');
 assert.match(ka279Source, /Ka279 Rothschild Automatic Weapon/);
 assert.match(ka279Source, /does not define a separate permanent specialist appointment/);
-assert.match(ka279Source, /does not date the development, adoption or production of the Ka279 itself/);
+assert.match(ka279Source, /development, adoption and production dates of the Ka279 remain unknown/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka279-raw/'));
 
 const ka7Source = await sourceArticle('ka7-rha');
 assert.match(ka7Source, /Ka7 Rothschild Heavy Automatic/);
 assert.match(ka7Source, /four-person \[Archon Heavy Gun Teams\]/);
-assert.match(ka7Source, /does not establish the Ka7's design, adoption or introduction date/);
+assert.match(ka7Source, /Ka7's design, adoption and introduction dates remain unknown/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ka7-rha/'));
 
 const ra9Source = await sourceArticle('ra9-reap');
 assert.match(ra9Source, /Ra9 Reusable Explosive Armour Penetration System/);
 assert.match(ra9Source, /explicitly conventional and does not incorporate Inked Magic/);
-assert.match(ra9Source, /does not independently date the invention, adoption or introduction of the Ra9/);
+assert.match(ra9Source, /invention, adoption and introduction dates of the Ra9 remain unknown/);
 assert.ok(archonEquipmentSource.includes('/Galatonia/articles/ra9-reap/'));
 
 const ka17Source = await sourceArticle('ka17-b-amr');
@@ -1251,3 +1251,11 @@ for (const id of ["military-technology-and-equipment","firearms-of-the-known-wor
 assert.match(refinementLedger['military-technology-and-equipment'].originalFrontmatter, /Late 1920s to mid-1930s Earth technology/);
 assert.match(refinementLedger['artillery-of-the-known-world'].withheld.join(' '), /provisional Archon towed artillery and Gnomish self-propelled platform/);
 console.log('Verified equipment overview historical mappings and retained provisional material.');
+
+// R07 Archon equipment editorial cohort.
+for (const id of ["archon-military-equipment","ka279-raw","ka7-rha","ra9-reap"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|earlier consolidated codex|the author (established|described|subsequently)|recovered material|earlier project summaries|Batch 10|definitive chronology|fictional equipment|fictional setting|source verification|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+console.log('Verified Archon catalogue editorial refinement and retained original provenance.');
