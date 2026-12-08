@@ -1,11 +1,12 @@
 ---
 import calendar from '../data/calendar.json';
+import { articlePath } from '../lib/navigation.mjs';
 import { validateCalendar, monthLength, weekdayFor } from '../lib/calendar.mjs';
 validateCalendar(calendar);
 const initialYear = calendar.epoch?.year;
 ---
 <section id="calendar">
-  <h2>Fictional calendar</h2>
+  <h2>Calendar and dating</h2>
   {calendar.configured ? <div data-calendar>
     <p>Weekday order: {calendar.weekdays.join(', ')}.</p>
     <div class="filters" hidden>
@@ -24,7 +25,7 @@ const initialYear = calendar.epoch?.year;
         </tr>)}</tbody>
       </table>
     </div>
-  </div> : <p class="notice">Placeholder. The twelve-month calendar is awaiting its canonical month names, lengths, weekdays and rules.</p>}
+  </div> : <ul><li><a href={articlePath('concordant-calendar')}>Concordant Calendar</a></li><li><a href={articlePath('dating-conventions')}>Dating conventions</a></li><li><a href={articlePath('months-of-the-year')}>Months of the year</a></li><li><a href={articlePath('days-of-the-week')}>Days of the week</a></li></ul>}
 </section>
 <script>
   import calendar from '../data/calendar.json';
