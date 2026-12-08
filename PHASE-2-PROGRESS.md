@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 45 / 144 (40 previously reviewed, plus five early political history articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
+Fully reviewed: 49 / 144 (45 previously reviewed, plus four continental political institutions; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -162,3 +162,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - Exact previous head 54e00abe71c15fb797eab1b1328306b69c064c04 passed workflow 48009202375. All 17 peoples articles validated. R01–R04 complete; R05 in progress.
 - 19483e1ff06f489e1d9e520aad6403b73d590278: refined nations-and-civilisations, daelilai, lorelei-conclaves, loretician-empire and arkos-empire. Preserved eight contemporary entities or groups, historical predecessors, imperial transitions, dates, political distinctions, Arkos racial hierarchy and three civil wars. Removed editorial terminology and redundant reference tables; restored missing headers on three historical overview tables and added heading to Arkos overview. Preserved exact source blobs, original scope, withheld details, all 60 historical mappings and unchanged frontmatter. Independently checked original and revised versions. Cumulative historical mappings retained: 411. No new lore, routes, articles or artwork.
 - 45/144 source-level reviewed; latest CI pending. Next: verify exact head CI, then refine misan-republic, cradle-parliament, league-of-principalities and algonian-tri-city-kingdom; continue remaining nations and geography. Archon Sphere already reviewed and not counted again. PR #15 draft, no production deployment; browser/device QA deferred to R09.
+
+## Manual session 14 — Continental political institutions
+
+- Exact previous head 50c129460d68b7913c7898a3df05f99c916ffaae passed workflow 48010980645. R01–R04 complete; R05 in progress.
+- a41512a064392aa909d46318e0e6f59512de7a70: refined misan-republic, cradle-parliament, league-of-principalities and algonian-tri-city-kingdom. Preserved Misan party-based democracy and mercenary institutions, Cradle professional blocs and voluntary authority, League confederation and defeat, and Algonian sovereignty, three cities and foundation in 719 A.Di. Removed development commentary, redundant historical tables and unverified draft particulars; retained source provenance, exact frontmatter and 59 historical mappings, independently checked against baseline. Rukia's middle-hill working geography and unverified ancestral Misan threats remain in internal notes rather than presented as confirmed. Cumulative historical mappings retained: 470. No new lore, routes, articles or artwork.
+- 49/144 source-level reviewed; latest CI pending. Next: verify exact head CI, then refine dwarven-city-states, council-of-city-elders, mesomaic-matriarchy and thalassian-concord; proceed to geography. Archon Sphere already reviewed and not counted twice. PR #15 draft, production unchanged; browser/device QA deferred to R09.
