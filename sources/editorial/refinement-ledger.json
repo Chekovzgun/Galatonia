@@ -4778,6 +4778,180 @@
         "Exact three-hill arrangement and relative positions are unverified working geography from G009. No coastal, tidal or maritime connection inferred from the name. Individual foundation date, boundaries, elevations, separation, municipal functions, pre-kingdom circumstances, religious institutions, demographics, economic role, industries, military establishments and infrastructure unspecified. Kingdom-level relationships not attributed specifically to Revitide. Original frontmatter retained."
       ],
       "originalFrontmatter": "---\ntitle: \"Revitide\"\nsummary: \"One of the three constituent hill cities of the Algonian Tri-City Kingdom, alongside Rukia and Sodono.\"\nsection: geography\nstatus: placeholder\ninfobox:\n  \"Political entity\": \"Algonian Tri-City Kingdom\"\n  \"Geographical position\": \"One of the two remaining hills (working geography)\"\n  \"Other constituent cities\": \"Rukia and Sodono\"\n  \"Settlement foundation\": \"Unassigned\"\n  \"Reference year\": \"1762 A.Di.\"\nrelated:\n  - rukia\n  - sodono\n  - algonian-tri-city-kingdom\n  - league-of-principalities\n  - sofogos\n  - humans\n  - great-human-diaspora\n  - geography-of-the-known-world\n  - atlas-of-the-known-world\n  - galatonia-in-1762\n  - human-historical-chronology\n  - algion\n---\n"
+    },
+    "religion-and-pantheons": {
+      "sourcePath": "src/content/articles/religion-and-pantheons.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "0bfa7c57c933af3556c4e3b52428dc213ebba096",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "1042 A.Di.",
+          "title": "The Great Coral Restoration",
+          "id": "event-129"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "The historical dates and religious developments follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The descriptions of religious beliefs and magical practices are drawn from the existing World Tree, Lumos, Paradisians, Sofogos, Mermaids and Rukia articles. The original dedicated religious discussions and codexes have not been independently recovered; this overview retains draft status for those nonhistorical details. No distinct Gnomish or Dwarven pantheon is established by the reviewed sources, and this absence does not imply that those peoples are irreligious.",
+      "withheld": [
+        "Original dedicated religious discussions/codexes not independently recovered. No exhaustive pantheon census, Gnomish or Dwarven pantheon, World Tree doctrines, specific Gorgonian limits, Paradisian priestly powers, creation narrative or rites, tidal deity names/domains or hierarchy, precise One-Eyed Serpent emergence year or identity with Roson established. No additional divine abilities inferred."
+      ]
+    },
+    "world-tree-worship": {
+      "sourcePath": "src/content/articles/world-tree-worship.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "c3ea84ef627f43b317334e21de389d181b4a7484",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6950–6700 B.A.",
+          "title": "The Great Dispersal",
+          "id": "event-003"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5400–5000 B.A.",
+          "title": "The Consolidation of Early Political Institutions",
+          "id": "event-011"
+        },
+        {
+          "date": "626–685 A.Di.",
+          "title": "The Loretician Expansion",
+          "id": "event-096"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical developments and their dates follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing [Elves](/Galatonia/articles/elves/), High Elves and World Tree articles support the discussion of ancestral origins, longevity and druidic traditions. Retrieved excerpts from the Elves discussion of 18 November 2026 support the ancestral ceremonies, harvest festivals and associated magical effects; the complete original transcript was not independently recovered.\n\nThe article retains draft status pending review of its nonhistorical details. No deity, formal priesthood, prescribed ritual schedule or new magical mechanism is introduced.",
+      "withheld": [
+        "Complete original transcript not independently recovered. Exact Tree origin, number/location of Branches, ritual steps, priestly ranks, dates, formal hierarchy, doctrines, deity distinct from Tree and faith effects on longevity unspecified. No claim druidic magic is Faith Magic, requires worship, or ordinary Elves excluded; retain distinction of physiological dependence and spiritual reverence."
+      ]
+    },
+    "gorgonian-faith": {
+      "sourcePath": "src/content/articles/gorgonian-faith.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "fa9298420e29ff7ba460fb0188f92e85c5160f03",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and religious developments follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Lumos and Loretician Empire articles provide supplementary cultural and political context.\n\nRecovered user-authored statements from the Humans discussion of 18 November 2026 establish Gorgos as the God of Innovation, machinery and magic as two aspects of Innovation, and the two described effects of Gorgonian priestly magic. Recovered statements from the magic discussion of 22 November 2026 establish the general divine-conduit framework. These excerpts have been used without extending their effects into additional powers. The complete original conversation transcripts and dedicated codex text were not independently recovered.\n\nThe article retains draft status pending review. No new religious hierarchy, scripture, symbol, ritual, holy site, divine power or exact founding date is assigned.",
+      "withheld": [
+        "Exact origin/founding date, religious commandments, hierarchy, doctrines, initiation, rituals, scripture, holy sites, official imperial status, exclusivity, distribution and interfaith relationships unspecified. 'Acceleration of Human processes' preserved without specifying targets, organs, machinery, effects, duration, recipients, restrictions or costs. Original transcript incomplete."
+      ]
+    },
+    "paradisian-pantheon": {
+      "sourcePath": "src/content/articles/paradisian-pantheon.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "d8c35540e298263add16b31f7f811c7214d954dc",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and religious developments follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Paradisians article supplies the names, animal associations and divine domains of Urdat, Roson and Samithia, as well as the cultural context of the Paradisian population. See also [Human Historical Chronology](/Galatonia/articles/human-historical-chronology/) and [Religion and Pantheons of the Known World](/Galatonia/articles/religion-and-pantheons/).\n\nRecovered user-authored statements from the Humans discussion of 18 November 2026 also confirm the three deity names, associated animals and divine domains. The complete original discussion and dedicated codex text have not been independently recovered. This article retains draft status. The three gods are treated together because their established descriptions are brief; the article does not establish that the pantheon contains exactly three gods. No new deity, doctrine, ritual or divine ability is introduced.",
+      "withheld": [
+        "Three known gods not necessarily exhaustive. Exact origin, doctrine, priestly powers, specific meaning of Fortune, relationships among deities, rites, texts, temples and effects of diaspora on religious institutions unspecified. No Urdat resistance doctrine or divine source of Paradisian enhancement magic or Samithia-related martial achievements inferred. No identity between Roson and One-Eyed Serpent assumed. Original transcript incomplete."
+      ]
     }
   }
 }
