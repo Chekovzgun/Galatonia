@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 35 / 144 (30 previously reviewed, plus five cultural identity articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
+Fully reviewed: 40 / 144 (35 previously reviewed, plus five Dwarven and Mermaid peoples articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -150,3 +150,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - Exact prior head dbbc3c1db57baed7184988465e301ea1f8c0dee7 passed workflow 48007313248. R04 complete; separately unapproved calendar calculations remain withheld.
 - ff6e7683b97e1dc1cf814e7c58d8580d1ade7f1c: refined world-tree, great-human-diaspora, lumos, paradisians and sofogos. Removed editorial scope and redundant public historical tables, linked established events and preserved ethnocultural rather than sovereign identities. Retained original baseline blobs, scope, withheld notes and all 48 historical reference mappings. Independently verified original blobs, all mappings and exact frontmatter for all five articles. Added regression tests. No new articles, lore or routes. The initial ten-article tool operation exceeded the connector call limit before any write; split into five-article cohorts.
 - 35/144 source-level reviewed; R01–R04 complete, R05 in progress. Next: confirm exact latest head CI; refine ozimanthus, forusins, lekoa, oceanic-mermaids and river-mermaids, removing orphan table separator from river-mermaids. Then proceed to nations and geography. PR #15 remains draft, no production deployment. Browser QA deferred to R09.
+
+## Manual session 12 — Dwarven and Mermaid peoples
+
+- Exact prior head 3f0ccd9123d5fc744d522053b8ef2ca729ac236c passed workflow 48008465389. R01–R04 complete; R05 in progress.
+- 6a41fdc17e795e4d25683b3650b6b9d362070dac: refined ozimanthus, forusins, lekoa, oceanic-mermaids and river-mermaids. Retained three distinct smithing disciplines, supporting industrial processes, marine/freshwater adaptations, independent historical trajectories, political organisations and all existing dates. Removed redundant historical tables and editorial scope, linked established events, consolidated repetitive Lekoa paragraphs, removed orphan River Mermaids table separator, retained comparative tables. The source guard caught an initial replacement affecting River Mermaids summary; no write occurred; revised to edit article bodies only. Verified all five original blobs, exact frontmatter and 61 original mappings; 351 historical mappings recorded cumulatively. No new lore, articles, artwork or routes.
+- 40/144 source-level reviewed, all 17 peoples articles reviewed, latest CI pending. Next: verify exact latest head CI, then proceed with nations-and-civilisations, daelilai, lorelei-conclaves, loretician-empire and arkos-empire. Archon Sphere already reviewed in R03; do not double-count. Continue remaining nations and geography thereafter. PR #15 remains draft; production unchanged; browser/device visual QA deferred to R09.
