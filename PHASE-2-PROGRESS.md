@@ -49,3 +49,12 @@ R02 public interface copy and empty-feature presentation milestone:
 - 1d8932f: homepage tool link terminology.
 
 CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (run 47992196686); verify latest exact head after this ledger commit and fix any failures before new work. R01 complete, R02 remains in progress pending responsive accessibility/style checks and CI, R03–R10 pending. 0/144 article markdown files fully reviewed. No article source or canon changed. No visual/browser inspection performed. Next: finish R02 responsive accessibility and check rendered global navigation, then R03 homepage portal, lead/contents/infobox arrangement and Ka12 RICA / Archon Sphere pilot editorial reviews with internal provenance. Keep draft PR unmerged and production unchanged.
+
+## Manual session 02 — 2026-12-08
+
+- Automation confirmed paused; manual workflow resumed. Prior exact head 743eee73ae69d2b99086162a6ecdf0255467030a passed workflow 47992285444 (#37).
+- 1ab9d30: global leather-brown masthead, parchment reading sheet, ornamental rules, serif article body, wrapping mobile masthead and footer, minimum navigation touch targets, responsive layout constraints, focus states and reduced-motion treatment; light default and optional dark theme preserved.
+- 76b013f: keyboard-focusable skip target and progressively enabled theme toggle (no inactive button without JavaScript).
+- 6fe4777: shared shell assertions across existing routes, palette contrast regression checks and category placeholder regression checks; all prior canon/route/graph checks retained. Independent calculation of tested solid colour pairs: light text minimum 5.26:1, dark text minimum 6.91:1; header control border contrast 4.17:1 light, 4.51:1 dark. These are token checks, not full browser accessibility certification.
+- R02 implementation checkpoint reached; retain In progress until CI is confirmed. R01 complete, 0/144 articles reviewed, no article or canonical source data changed. No browser rendering or mobile/device testing performed; reserve visual QA for R09 and review against actual screenshots if available.
+- CI for 6fe47772a0869932cef22944c953378ed91e5eef not yet returned at last check. Next: confirm exact latest head CI, resolve any failures, mark R02 complete (visual QA remains R09), then implement R03 homepage portal and article layout pilot. Production main unchanged; PR #15 remains draft and unmerged.
