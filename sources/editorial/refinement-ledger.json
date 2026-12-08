@@ -6686,6 +6686,203 @@
       "withheld": [
         "Usual four-to-five-platoon description retained alongside standard five-element 140-person company including HQ; no alternative establishment calculated. HQ internal distribution unresolved. No extra command personnel, new appointments, allocations or operational procedures. Senior Lieutenant is seniority, not separate rank. Original attributed summaries preserved."
       ]
+    },
+    "archon-company-headquarters-element": {
+      "sourcePath": "src/content/articles/archon-company-headquarters-element.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "b5a828e7ade340a0c2b053527e52c14ab389ff6f",
+      "historicalReferences": [
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Previously inventoried user-attributed summaries from Archon Military Lore, 23 November 2026 at 21:38:39, 21:42:38, 21:43:26 and 21:43:59 UTC, establish the company command appointments and reinforced 32-person headquarters with additional communications and casualty-triage personnel. The previously migrated MIL008 article preserves those findings. Earlier project summaries supply the component team descriptions, executive officer's day-to-day responsibility and the Second Sergeant Heavy Gun appointment.\n\nTargeted conversation retrieval for MIL009 did not recover further matching passages. The exact individual Riflemen Team strengths and placement of command appointments remain unverified; the summary-level component description and derived remainder are explicitly distinguished from the established total. No complete original transcript is claimed.\n\nThis article retains draft status. No new individual billets, personnel allocations, equipment specifications, operational procedures or historical dates are assigned.",
+      "withheld": [
+        "32 total and three command appointments established in attributed user summaries. Day-to-day XO leadership, two rifle teams, one HG, one four-person communications team replacing second HG, four-person medical team and Second Sergeant HG lead are summary-level, not newly authenticated. Component tables and provisional status retained; 20 remainder arithmetic only, exact rifle team strengths and command distribution unconfirmed. No additional billets or operational procedures."
+      ]
+    },
+    "archon-specialist-platoon": {
+      "sourcePath": "src/content/articles/archon-specialist-platoon.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "c1eba07e4fef49ce741b77c15056df127d0c5325",
+      "historicalReferences": [
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Targeted retrieval from Archon Military Lore recovered the user-attributed statement of 23 November 2026 at 21:48:20 UTC establishing the 27-person platoon, its Lieutenant and its two four-person specialist teams with their individual role composition. The user-attributed response at 21:52:50 UTC accepts the senior Second Sergeant and junior Corporal leadership arrangement and the two broad engineering responsibilities.\n\nThe assistant's consolidated establishment of 23 November 2026 at 21:52:51 UTC records the 10/9/4/4 allocation. The 10/9 split is consistent with the user's statement that the ordinary platoon structure is retained except for replacement of the Heavy Gun Teams, but is identified as a recovered consolidation rather than a separately repeated user statement. These sources are attributed retrieval summaries, not a complete original transcript.\n\nThis article retains draft status. No new personnel appointments, equipment specifications, operational procedures or historical dates are assigned.",
+      "withheld": [
+        "27 total and specialist teams confirmed in attributed statements; 10/9 split retained from prior assistant consolidation, not independently repeated by user; exact original source-basis column and wording preserved in baseline and ledger. Leadership included; individual crew assignments unconfirmed. No new equipment, personnel or operational procedures."
+      ],
+      "originalEstablishmentTables": [
+        "| Component | Personnel | Source basis |",
+        "| --- | ---: | --- |",
+        "| HQ Riflemen Team | 10 | Earlier consolidated establishment |",
+        "| Riflemen Team | 9 | Earlier consolidated establishment |",
+        "| First Specialist Team | 4 | User-established composition |",
+        "| Second Specialist Team | 4 | User-established composition |",
+        "| **Total** | **27** | User-established strength |",
+        "| First Specialist Team | Personnel |",
+        "| --- | ---: |",
+        "| Sapper | 1 |",
+        "| Explosives technician | 1 |",
+        "| Riflemen | 2 |",
+        "| **Total** | **4** |",
+        "| Second Specialist Team | Personnel |",
+        "| --- | ---: |",
+        "| Anti-armour specialist | 1 |",
+        "| Ammunition bearer | 1 |",
+        "| Riflemen | 2 |",
+        "| **Total** | **4** |",
+        "| Appointment | Grade |",
+        "| --- | --- |",
+        "| Platoon commander | Lieutenant (LT) |",
+        "| First Specialist Team leader | Second Sergeant (2SG) |",
+        "| Second Specialist Team leader | Corporal (Cpl) |"
+      ]
+    },
+    "archon-infantry-battalion": {
+      "sourcePath": "src/content/articles/archon-infantry-battalion.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "44873c71ce76328c95a806979c2edd9252496bbe",
+      "historicalReferences": [
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Targeted retrieval from Archon Military Lore recovered user-attributed statements of 24 November 2026 at 12:29:02 UTC accepting the seven-company structure and at 12:35:31 UTC concerning independent Faith Healers, normally two to three per medical element, with secondment and exclusion from military strength accepted at approximately 12:36 UTC. Previously inventoried material at approximately 12:37 UTC establishes the distinction between organic infantry mortar support and separate specialised armour and artillery battalions.\n\nThe accepted assistant consolidation at 13:00:18 UTC records the 1,118-person establishment, the company strengths and the command appointments. Previously inventoried user-attributed material at approximately 14:04 UTC corroborates the command appointments. These are retrieved summaries rather than a complete original transcript; the individual company totals are supported by the accepted consolidation, not separately attributed as direct user quotations.\n\nThis article retains draft status. Detailed company establishments, seconded personnel allocations and equipment quantities require separate source review. No new formations, personnel totals, appointments, operational procedures or historical dates are assigned.",
+      "withheld": [
+        "Accepted seven-company 1118 total and company allocations from consolidation; command appointments corroborated by attributed summaries. Two to three independent Faith Healers per medical element excluded, not extrapolated to battalion aggregate. No new formations, dates, equipment or procedures."
+      ]
+    },
+    "archon-battalion-headquarters-company": {
+      "sourcePath": "src/content/articles/archon-battalion-headquarters-company.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "79e484234bb4e8ca96b5de14710a32150ab8fdcf",
+      "historicalReferences": [
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Targeted retrieval from Archon Military Lore recovered user-attributed acceptance of the 133-person Headquarters Company and its 36/27/30/40 element allocation on 24 November 2026 at 12:36:12 UTC. The 12:35:31 UTC user statement establishes independent religious Faith Healers, their medical attachment and their exclusion from military rank and command arrangements. Previously inventoried user-attributed material at approximately 14:04 UTC corroborates the battalion command appointments.\n\nThe assistant's Codex 14 consolidation at 13:02:30 and 13:03:51 UTC identifies D-I–D-V within Command and Administration, gives the 6/6/8/6/4 directorate allocation, and includes battalion command within the 36-person element. The exact directorate names and remaining individual billets were not recovered. The available sources are attributed summaries rather than the complete original codex or transcript; directorate allocations retain their consolidation-level provenance.\n\nThis article retains draft status. No new directorates, individual appointments, equipment allocations or historical dates are assigned.",
+      "withheld": [
+        "133 total and 36/27/30/40 confirmed in user-attributed acceptance. D-I–D-V 6/6/8/6/4 from assistant consolidation, explicitly provisional, not direct user confirmation. Six remainder arithmetic only. D-IV planning distinction preserved; formal titles, duties and individual allocations unconfirmed. Security structure not inferred from numerical equality. Faith Healers excluded; no aggregate inferred. Original source descriptions and table provenance preserved."
+      ],
+      "originalEstablishmentTables": [
+        "| Element | Military personnel |",
+        "| --- | ---: |",
+        "| Command and Administration | 36 |",
+        "| Security | 27 |",
+        "| Communications | 30 |",
+        "| Medical | 40 |",
+        "| **Total** | **133** |",
+        "| Appointment | Grade |",
+        "| --- | --- |",
+        "| Battalion Commander | Lieutenant Colonel (LTC) |",
+        "| Executive Officer | Major (MAJ) |",
+        "| Battalion Sergeant Major | Master Sergeant (M.Sgt) |",
+        "| Directorate | Personnel in recovered consolidation |",
+        "| --- | ---: |",
+        "| D-I | 6 |",
+        "| D-II | 6 |",
+        "| D-III | 8 |",
+        "| D-IV | 6 |",
+        "| D-V | 4 |",
+        "| **Directorate subtotal** | **30** |"
+      ]
     }
   }
 }

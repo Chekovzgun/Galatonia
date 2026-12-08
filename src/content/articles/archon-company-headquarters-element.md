@@ -33,15 +33,15 @@ The headquarters is an integral component of the 140-person standard company, no
 | Executive Officer (XO) | Senior Lieutenant (LT) |
 | Company Sergeant Major (CSM) | Master Sergeant (M.Sgt) |
 
-The Captain commands the company. Earlier project summaries identify the executive officer as responsible for the day-to-day leadership of the Headquarters Element. The Company Sergeant Major occupies the documented senior enlisted appointment.
+The Captain commands the company. The executive officer is responsible for the day-to-day leadership of the Headquarters Element. The Company Sergeant Major occupies the documented senior enlisted appointment.
 
-All three command appointments are included in the 32-person strength. Their precise distribution within the component teams is not independently verified. No separate command group or additional personnel allocation is inferred.
+All three command appointments are included in the 32-person strength. Their exact distribution within the component teams is unconfirmed.
 
 See [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) for the rank and appointment distinctions.
 
 ## Component organisation
 
-Earlier project summaries describe two Riflemen Teams, one Heavy Gun Team, a four-person Communications Team and a four-person Medical Team. They identify the Communications Team as replacing the second Heavy Gun Team of the ordinary infantry establishment, while the Medical Team provides an additional dedicated medical component.
+The recorded provisional component breakdown comprises two Riflemen Teams, one Heavy Gun Team, a four-person Communications Team and a four-person Medical Team. The Communications Team replaces the second Heavy Gun Team of the ordinary infantry establishment; the Medical Team forms an additional dedicated medical component.
 
 | Component | Number of teams | Personnel |
 | --- | ---: | --- |
@@ -51,9 +51,9 @@ Earlier project summaries describe two Riflemen Teams, one Heavy Gun Team, a fou
 | Medical Team | 1 | 4 |
 | **Total headquarters establishment** | | **32** |
 
-The component description and individual specialist team counts are retained from earlier project summaries, not newly authenticated original passages. The three four-person teams account for twelve personnel. The remaining twenty personnel encompass the other personnel and included command appointments, but the available material does not establish an exact distribution between the Riflemen Teams and any separately assigned command personnel.
+Under this provisional breakdown, the three four-person teams account for twelve personnel. The remaining twenty personnel encompass the other personnel and included command appointments; their exact distribution is unconfirmed.
 
-The 20-person remainder is an arithmetic consequence of the recorded establishment, not a newly confirmed team roster. The 10- and 9-person Riflemen Team strengths of the ordinary platoon are not automatically transferred to the reinforced headquarters.
+The 20-person remainder is not a confirmed team roster. The ordinary platoon's 10- and 9-person Riflemen Team strengths do not establish the corresponding headquarters team strengths.
 
 ## Relationship with the standard Infantry Platoon
 
@@ -65,9 +65,9 @@ The 20-person remainder is an arithmetic consequence of the recorded establishme
 | Dedicated Communications Team | Not part of standard team establishment | 1 |
 | Dedicated Medical Team | Not part of standard team establishment | 1 |
 
-The comparison reflects the established ordinary platoon organisation and the earlier summary-level description of the reinforced headquarters. It does not establish the absence of communications specialists or medical responsibilities within other formations.
+The headquarters component comparison remains provisional. It does not establish the absence of communications specialists or medical responsibilities within other formations.
 
-See [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) and [Archon Heavy Gun Teams](/Galatonia/articles/archon-heavy-gun-teams/) for the related personnel establishments. The earlier summary attributes leadership of the headquarters Heavy Gun Team to a Second Sergeant; no particular crew role is assigned to that appointment.
+See [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) and [Archon Heavy Gun Teams](/Galatonia/articles/archon-heavy-gun-teams/) for the related personnel establishments. The provisional breakdown identifies a Second Sergeant as leader of the headquarters Heavy Gun Team; the leader's crew role is unconfirmed.
 
 ## Administrative responsibilities
 
@@ -77,24 +77,6 @@ This element should not be confused with the separate [Battalion Headquarters Co
 
 ## Historical context
 
-The increasing importance of military communications, logistics and institutional administration in the modern industrial era provides the general historical context for the headquarters organisation. The definitive chronology does not independently establish the introduction date of the 32-person establishment or its component teams.
+The increasing importance of military communications, logistics and institutional administration following the [Second Loretician–Archon War](/Galatonia/history/#event-167) provides the general historical context for the headquarters organisation. The precise introduction date of the 32-person establishment remains unknown.
 
 See [Military Institutions of the Known World](/Galatonia/articles/military-institutions/) for the wider institutional collection.
-
-## Historical reference
-
-| Date | Event |
-| --- | --- |
-| 1576–1600 A.Di. | [The Mechanisation of Military Transport](/Galatonia/history/#event-163) |
-| 1612 A.Di. | [The Second Loretician–Archon War](/Galatonia/history/#event-167) |
-| 1686–1700 A.Di. | [The Debate over Modern Warfare](/Galatonia/history/#event-182) |
-| 1721–1740 A.Di. | [The Mechanised Arms Race](/Galatonia/history/#event-186) |
-| 1762 A.Di. | [The Beginning of the Storyline](/Galatonia/history/#event-200) |
-
-## References and editorial scope
-
-Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Previously inventoried user-attributed summaries from Archon Military Lore, 23 November 2026 at 21:38:39, 21:42:38, 21:43:26 and 21:43:59 UTC, establish the company command appointments and reinforced 32-person headquarters with additional communications and casualty-triage personnel. The previously migrated MIL008 article preserves those findings. Earlier project summaries supply the component team descriptions, executive officer's day-to-day responsibility and the Second Sergeant Heavy Gun appointment.
-
-Targeted conversation retrieval for MIL009 did not recover further matching passages. The exact individual Riflemen Team strengths and placement of command appointments remain unverified; the summary-level component description and derived remainder are explicitly distinguished from the established total. No complete original transcript is claimed.
-
-This article retains draft status. No new individual billets, personnel allocations, equipment specifications, operational procedures or historical dates are assigned.
