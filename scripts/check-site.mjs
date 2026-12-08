@@ -182,7 +182,7 @@ function historicalRows(id, article) {
   for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
   return rows;
 }
-for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14],['ozimanthus',4],['forusins',4],['lekoa',4],['oceanic-mermaids',27],['river-mermaids',22],['nations-and-civilisations',20],['daelilai',6],['lorelei-conclaves',6],['loretician-empire',17],['arkos-empire',11],['misan-republic',13],['cradle-parliament',19],['league-of-principalities',13],['algonian-tri-city-kingdom',14],['dwarven-city-states',23],['council-of-city-elders',10],['mesomaic-matriarchy',35],['thalassian-concord',21],['geography-of-the-known-world',9],['atlas-of-the-known-world',4],['the-cradle',20],['the-wall',11],['misantha-river',14],['direwolf-forests',3],['aglecian-mountain-range',3],['archon-territories',8],['mesomaic-coastal-territories',24],['rukia',6],['sodono',5],['revitide',5],['religion-and-pantheons',8],['world-tree-worship',7],['gorgonian-faith',5],['paradisian-pantheon',6],['seleminism',9],['tidal-pantheon',7],['church-of-the-one-eyed-serpent',9],['magic-and-mana',5],['mana',2],['incantation-magic',2],['formulaic-magic',2],['inked-magic',5],['faith-magic',5],['mana-containers',2],['ley-lines',2],['science-and-technology',14],['gnomish-magi-technology',15],['golems',11],['aux-letter-sender',10],['aux-computer',8],['aux-communications-networks',8],['radio-communications',4],['dwarven-manufacturing-and-metallurgy',10],['dwarven-railways',12],['automobiles',11],['powered-aviation',9],['volume-engine',4],['mermaid-biological-technology',16],['industrial-development-and-technical-exchange',24],['military-institutions',18],['archon-armed-forces',14],['archon-general-headquarters',9],['archon-military-ranks-and-uniforms',3],['archon-infantry-doctrine',8],['archon-standard-infantry-platoon',5],['archon-heavy-gun-teams',5],['archon-infantry-company',5],['archon-company-headquarters-element',5],['archon-specialist-platoon',5],['archon-infantry-battalion',6],['archon-battalion-headquarters-company',5]]) {
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14],['ozimanthus',4],['forusins',4],['lekoa',4],['oceanic-mermaids',27],['river-mermaids',22],['nations-and-civilisations',20],['daelilai',6],['lorelei-conclaves',6],['loretician-empire',17],['arkos-empire',11],['misan-republic',13],['cradle-parliament',19],['league-of-principalities',13],['algonian-tri-city-kingdom',14],['dwarven-city-states',23],['council-of-city-elders',10],['mesomaic-matriarchy',35],['thalassian-concord',21],['geography-of-the-known-world',9],['atlas-of-the-known-world',4],['the-cradle',20],['the-wall',11],['misantha-river',14],['direwolf-forests',3],['aglecian-mountain-range',3],['archon-territories',8],['mesomaic-coastal-territories',24],['rukia',6],['sodono',5],['revitide',5],['religion-and-pantheons',8],['world-tree-worship',7],['gorgonian-faith',5],['paradisian-pantheon',6],['seleminism',9],['tidal-pantheon',7],['church-of-the-one-eyed-serpent',9],['magic-and-mana',5],['mana',2],['incantation-magic',2],['formulaic-magic',2],['inked-magic',5],['faith-magic',5],['mana-containers',2],['ley-lines',2],['science-and-technology',14],['gnomish-magi-technology',15],['golems',11],['aux-letter-sender',10],['aux-computer',8],['aux-communications-networks',8],['radio-communications',4],['dwarven-manufacturing-and-metallurgy',10],['dwarven-railways',12],['automobiles',11],['powered-aviation',9],['volume-engine',4],['mermaid-biological-technology',16],['industrial-development-and-technical-exchange',24],['military-institutions',18],['archon-armed-forces',14],['archon-general-headquarters',9],['archon-military-ranks-and-uniforms',3],['archon-infantry-doctrine',8],['archon-standard-infantry-platoon',5],['archon-heavy-gun-teams',5],['archon-infantry-company',5],['archon-company-headquarters-element',5],['archon-specialist-platoon',5],['archon-infantry-battalion',6],['archon-battalion-headquarters-company',5],['archon-combat-support-company',5],['archon-logistics-company',6],['archon-regiment',6],['archon-division',6]]) {
   assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
   const publicArticle = await sourceArticle(id);
   const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
@@ -416,20 +416,22 @@ assert.match(battalionHQSource, /Seconded Faith Healers are excluded from both t
 const combatSupportSource = await sourceArticle('archon-combat-support-company');
 for (const row of ["| Headquarters Element | 29 |","| Reconnaissance Platoon | 38 |","| Light Mortar Platoon | 38 |","| Medium Mortar Platoon | 26 |","| Anti-Material Platoon | 38 |","| Field Gun Platoon | 26 |","| Combat Engineering Platoon | 36 |","| **Total** | **231** |"]) assert.ok(combatSupportSource.includes(row), 'Missing combat support row: ' + row);
 assert.equal(29 + 38 + 38 + 26 + 38 + 26 + 36, 231);
-assert.match(combatSupportSource, /consolidation-level provenance/);
+assert.match(combatSupportSource, /individual component strengths remain provisional/);
+assert.match(refinementLedger['archon-combat-support-company'].editorialRecord, /consolidation-level provenance/);
 
 // Verify the accepted logistics company establishment and preserved provenance.
 const logisticsSource = await sourceArticle('archon-logistics-company');
 for (const row of ["| Headquarters Element | 24 |","| Supply Element | 40 |","| Transportation Element | 60 |","| Maintenance and Recovery Element | 40 |","| Mana Sustainment Element | 30 |","| **Total** | **194** |"]) assert.ok(logisticsSource.includes(row), 'Missing logistics row: ' + row);
 assert.equal(24 + 40 + 60 + 40 + 30, 194);
 assert.match(logisticsSource, /planning responsibilities of D-IV/);
-assert.match(logisticsSource, /consolidation-level provenance/);
+assert.match(logisticsSource, /individual element strengths remain provisional/);
+assert.match(refinementLedger['archon-logistics-company'].editorialRecord, /consolidation-level provenance/);
 
 // Verify the typical regiment composition and preserve the limits of its establishment.
 const regimentSource = await sourceArticle('archon-regiment');
 for (const row of ['| Infantry Battalions | 3 |', '| Specialised Battalions | 2 |', '| **Typical battalion total** | **5** |']) assert.ok(regimentSource.includes(row), 'Missing regiment row: ' + row);
 assert.equal(3 + 2, 5);
-assert.match(regimentSource, /typical rather than an independently verified universal establishment/);
+assert.match(regimentSource, /typical rather than a universal establishment/);
 assert.match(regimentSource, /headquarters does not possess company status/);
 assert.match(regimentSource, /strength of a complete regiment is not established/);
 
@@ -438,7 +440,7 @@ const divisionSource = await sourceArticle('archon-division');
 assert.ok(divisionSource.includes('| Regiments | 4 |'));
 assert.match(divisionSource, /battlefront or a wide area of operations/);
 assert.match(divisionSource, /in lieu of a corps or field army/);
-assert.match(divisionSource, /does not independently establish a fixed divisional battalion count or personnel total/);
+assert.match(divisionSource, /does not establish a fixed divisional battalion count or personnel total/);
 
 // Preserve the higher-command institutional distinctions and unresolved establishments.
 const corpsSource = await sourceArticle('archon-corps-and-field-army-headquarters');
@@ -1204,3 +1206,14 @@ assert.match(await sourceArticle('archon-battalion-headquarters-company'), /Prov
 assert.ok(refinementLedger['archon-specialist-platoon'].originalEstablishmentTables.some(row=>row.includes('Earlier consolidated establishment')));
 assert.ok(refinementLedger['archon-battalion-headquarters-company'].originalEstablishmentTables.some(row=>row.includes('Personnel in recovered consolidation')));
 console.log('Verified headquarters and battalion totals, retained establishment tables and source distinctions.');
+
+// R07 support and higher formations: established totals and source boundaries.
+for (const id of ["archon-combat-support-company","archon-logistics-company","archon-regiment","archon-division"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /references and editorial scope|recovered (assistant|material|table|company|earlier|functional)|the user (accepted|established)|accepted by the user|earlier project summaries|previously inventoried|earlier Codex|definitive chronology|\bavailable (material|source material)\b|## Historical reference/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.ok(refinementLedger['archon-logistics-company'].originalEstablishmentTables.some(row=>row.includes('Documented responsibilities')));
+assert.match(await sourceArticle('archon-regiment'), /permanent land-force formation/);
+assert.match(await sourceArticle('archon-logistics-company'), /Mana Sustainment is a distinct organisational element/);
+console.log('Verified support and higher formation establishments and retained source distinctions.');
