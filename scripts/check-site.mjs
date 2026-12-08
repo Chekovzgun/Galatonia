@@ -660,3 +660,21 @@ for (const [index, id] of figures.entries()) {
   figureReferences += rows.length;
 }
 console.log('Verified ' + figureReferences + ' canonical event rows across ' + figures.length + ' new historical figures articles.');
+
+// FIG002 is an existing article review, not a new article or new historical-row count.
+const reviewedAuroraSource = await sourceArticle('aurora');
+assert.match(reviewedAuroraSource, /^section: history$/m);
+assert.match(reviewedAuroraSource, /^status: placeholder$/m);
+assert.match(reviewedAuroraSource, /they do not independently establish Aurora's personal involvement in those earlier events/);
+assert.match(reviewedAuroraSource, /does not establish a precise month or day, Aurora's death, survival or subsequent whereabouts/);
+assert.ok(reviewedAuroraSource.includes('/Galatonia/articles/characters-and-historical-figures/'));
+const auroraReviewRows = [...reviewedAuroraSource.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+assert.equal(auroraReviewRows.length, 12);
+assert.equal(new Set(auroraReviewRows.map(m => m[3])).size, 12);
+for (const [, date, title, eventId] of auroraReviewRows) {
+  const event = canonical.events.find(e => e.id === eventId);
+  assert.ok(event);
+  assert.equal(date, event.date.label);
+  assert.equal(title, event.title);
+}
+console.log('Reviewed Aurora: 12 existing canonical historical references preserved; no duplicate article or route.');

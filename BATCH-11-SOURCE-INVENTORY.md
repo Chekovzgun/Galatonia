@@ -64,10 +64,17 @@ Historical references establish the documented events, not unrecorded biographic
 - Existing Aurora and Algonian Tri-City Kingdom articles and the definitive master chronology establish the historical subjects and their documented actions. Nine historical rows matched exactly. Aurora's existing article is linked; Algion's dedicated biography remains pending. Contemporary character sources remain unrecovered. Offices and unnamed participants are not converted into invented characters.
 - Four reciprocal article relationships added, with a body link from the general Galatonia article. The master chronology body, active timeline and calendar are unchanged. This overview is an editorial synthesis, not a newly recovered character codex.
 
+## FIG002 — Aurora (existing article review)
+
+- All twelve existing canonical historical reference rows independently matched the definitive chronology, with no duplicate events. These are existing references, not new Batch 11 additions.
+- The review distinguishes regional cooperation before 30 B.A. from Aurora's documented alliance, the defeat of the principal Demonic forces in 2 B.A. from the Great Peace in 1 B.A., and the disappearance in 1 A.Di. from any unestablished claim about death or survival.
+- Earlier cultural context is retained and identified as repository-level material. The Great Peace's formal recognition of the Thalassian River Concord is supported by event-061. Aurora's ancestry beyond Elven identity, birth date, precise disappearance date and personal capabilities remain unspecified. No new original biographical transcript is claimed.
+- Existing article, related metadata and all historical rows preserved; index body cross-link and provenance qualifications added. No duplicate route or new character identity. 
+
 ## Migration and acceptance
 
 Use the existing historical article convention, British spelling, placeholder status, source-backed infoboxes, reciprocal related metadata and project-base inline links. Preserve the master chronology, timeline data and active calendar. FIG002 is a review, not an additional migrated article. Link new entries only after creation; extend site checks to cover both new articles and the reviewed Aurora article without counting Aurora twice.
 
 After completing the roster, perform the structural and provenance audit, open a pull request, validate CI, obtain explicit author approval, merge and verify production deployment. No merge or deployment is authorised by this inventory.
 
-Status: FIG001 migrated; FIG002 review and FIG003 biography pending. Contemporary character sources not recovered; roster remains provisional.
+Status: FIG001 migrated and FIG002 reviewed; FIG003 biography pending. Contemporary character sources not recovered; roster remains provisional.

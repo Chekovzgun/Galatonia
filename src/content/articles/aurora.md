@@ -34,9 +34,11 @@ related:
 
 ## Early life
 
-Aurora's precise origins, Elven ancestry, personal affiliations and magical capabilities have not been established in the recovered source material.
+Aurora's precise origins, Elven ancestry, birth date, personal affiliations and magical capabilities have not been established in the recovered source material. The historical account identifies Aurora as Elven without establishing whether the hero belonged to the High Elves or the century-lived Elven population.
 
 ## The alliance
+
+Regional defensive cooperation preceded Aurora's alliance. The formation of the Great Coalition in 100–50 B.A. and the Misantha Crisis of 45 B.A. provide the documented context for the later alliance; they do not independently establish Aurora's personal involvement in those earlier events.
 
 In 30 B.A., Aurora united Elves, Humans, Gnomes and Dwarves against the Demons. Human legions included Lumos, Paradisians and Sofogos. River Mermaids near the Misantha and other participating tributaries contributed river control, logistics and aquatic forces. Oceanic Mermaids fought independently.
 
@@ -44,16 +46,20 @@ Gnomish participants formed professional unions and an internal forum through wh
 
 ## Victory and the Great Peace
 
-The alliance drove away the Demons. Peace negotiations followed, but Human aspirations for greater autonomy were sidelined by Elven racial politics and Gnomish economic interests. Dwarves advocated Human self-determination but lacked familiarity with surface political culture.
+The coalition defeated the principal Demonic forces threatening the continent in 2 B.A. Representatives of the victorious powers negotiated the Great Peace in 1 B.A. Human demands for equality remained incompletely addressed, Dwarven advocacy for Human self-determination failed to overcome established political interests, and Gnomish indentured labour arrangements survived.
+
+The earlier cultural account associates these unresolved aspirations with Elven racial politics, Gnomish economic interests and limited Dwarven familiarity with surface political culture. These contextual descriptions are retained from earlier repository material rather than attributed solely to the definitive chronology. The Great Peace also formally recognised the Thalassian River Concord and its Confluence Assembly.
 
 ## Disappearance
 
-Aurora disappeared following the war and peace settlement. The circumstances of the disappearance are unspecified in the recovered material. Many Human communities returned to the previous political status quo. Aurora's disappearance established 1 A.Di. as the beginning of recorded history.
+Aurora disappeared following the war and peace settlement. The circumstances of the disappearance are unspecified in the recovered material. The chronology does not establish a precise month or day, Aurora's death, survival or subsequent whereabouts. Many Human communities returned to the previous political status quo. Aurora's disappearance established 1 A.Di. as the beginning of recorded history.
 
 
 ## Legacy
 
-Aurora's alliance established a precedent for inter-civilisational cooperation. Its institutional legacy included the Wall and wartime professional organisation among Gnomes. Aurora's disappearance became the chronological dividing point between pre-recorded and recorded history.
+Aurora's alliance established a precedent for inter-civilisational cooperation. Its institutional legacy included the Wall and wartime professional organisation among Gnomes. Aurora's disappearance became the chronological dividing point between pre-recorded and recorded history. The coalition's achievements did not permanently eliminate political grievances, and the disappearance of its unifying leader exposed the limitations of the Great Peace.
+
+See [Characters and Historical Figures](/Galatonia/articles/characters-and-historical-figures/) for the wider historical biographical index.
 
 ## Canonical historical reference
 
@@ -74,4 +80,4 @@ Aurora's alliance established a precedent for inter-civilisational cooperation. 
 
 ## References and editorial scope
 
-Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.
+Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Age of Catastrophe and Beginning of Recorded History articles provide supplementary cultural and institutional context. The Batch 11 review distinguishes documented coalition events from Aurora's personal biography and retains all twelve existing canonical historical rows. No newly recovered original biographical transcript is claimed. Earlier nonchronological cultural details retain their existing repository-level provenance; unspecified personal details remain unresolved. The article retains draft status.
