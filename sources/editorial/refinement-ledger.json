@@ -8269,6 +8269,157 @@
       "withheld": [
         "Original accepted conventional non-magical classification and technological history retained in baseline and internal editorial record. Public prose kept descriptive at general equipment level. No new specifications, procedures, allocations or dates."
       ]
+    },
+    "ka17-b-amr": {
+      "sourcePath": "src/content/articles/ka17-b-amr.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "c4deec40a6b26e0ff3fb30ae5f600a90570ef924",
+      "historicalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Targeted recovery from Archon Military Lore returned author-attributed statements dated 24 November 2026 at 12:54:24 UTC and 12:57:21 UTC, establishing the designation, calibre, conventional character and fictional explanation for the absence of magical integration. The earlier consolidated codex dated 24 November 2026 at 13:38:55 UTC supplies the principal institutional association and distinction from heavy-armour equipment. These are attributed source summaries, not a complete independently authenticated transcript.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Historical references contextualise industrial development rather than date this particular model.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. It records established fictional equipment at descriptive encyclopaedic level, without detailed mechanical or operating information. No new technical specifications, equipment allocations or dates are assigned.",
+      "withheld": [
+        "Original accepted descriptive material and fictional explanation retained in baseline, with source attribution in editorial record. Public body condensed to general classification, conventional character and institutional association. No new details or dates; original full transcript not independently recovered."
+      ]
+    },
+    "ka350-c-tmfg": {
+      "sourcePath": "src/content/articles/ka350-c-tmfg.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "de04af9ccb861ae0b892d3a977d087d930f6102f",
+      "historicalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "The consolidation audit retrieved the author-attributed designation Ka350-c Tebetlin Multi-Barrel Field Gun (TMFG) from 24 November 2026 at 12:46:34 UTC. The full name is therefore supported independently of the earlier recorded assistant proposal; the supplementary equipment descriptions remain at their original summary-level provenance.\n\nRecovered attributed conversation material from Archon Military Lore records the author's fixed-barrel clarification on 24 November 2026 at 12:56:50 UTC. The assistant's proposal at 12:56:52 UTC supplied the Tebetlin designation, appearance and carriage magic, followed by the author's acceptance at 12:57:21 UTC. The consolidated Codex 25 at 13:40:20 UTC supplies supplementary institutional context. These are recovered summaries of the earlier discussion, not a complete transcript. The wider Archon artillery weight-reduction tradition is corroborated by author-attributed material from 24 November 2026 at 06:41:47 and 06:43:23 UTC.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The historical references contextualise industrial development rather than establish model-specific dates.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. Detailed mechanical engineering, operating information and ammunition allocations are outside its descriptive scope. No new specifications, procurement quantities or introduction dates are assigned.",
+      "withheld": [
+        "The fixed-barrel configuration was expressly specified by the author; original accepted description, appearance and magical carriage distinction preserved in baseline and source record. Public body condensed. Original source attribution retained; no new specifications or quantities."
+      ]
+    },
+    "ka36-t-pas": {
+      "sourcePath": "src/content/articles/ka36-t-pas.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "a993dc916b1ed7ce660405f3806b8d3e7699932d",
+      "historicalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Targeted conversation retrieval from Archon Military Lore returned an author-attributed statement dated 24 November 2026 at 12:46:34 UTC explicitly specifying the designation Ka36 Tebetlin Portable Artillery System (T-PAS) LIM. Author-attributed acceptances at 12:47:05 and 12:48:29 UTC concern the associated equipment establishment. The earlier assistant codex dated 24 November 2026 at 13:18:08 UTC supplies supplementary classification, calibre, manufacturer and fictional magical characteristics. These are recovered source summaries, not a complete original transcript; codex details are distinguished from direct author statements.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Historical references contextualise industrial development rather than date the individual model.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new technical specifications, equipment quantities, manufacturing details or dates are assigned. Detailed engineering and operating information is outside the descriptive scope.",
+      "withheld": [
+        "Original supplementary descriptions remain at codex-summary provenance level, not independently confirmed direct author statements. Manufacturer retained as provisional attribution. Detailed original accepted establishment and other descriptive lore remain in baseline and source record, not reproduced or extrapolated. Full original transcript not recovered."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Ka36 T-PAS\"\nsummary: \"The Ka36 Tebetlin Portable Artillery System LIM, the Archon light infantry mortar associated with the infantry battalion's Light Mortar Platoon.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Full designation\": \"Ka36 Tebetlin Portable Artillery System (T-PAS) LIM\"\n  \"Classification\": \"Light infantry mortar\"\n  \"Origin\": \"Archon Sphere\"\n  \"Manufacturer\": \"Tebetlin (earlier codex attribution)\"\n  \"Associated formation\": \"Light Mortar Platoon\"\n  \"Introduction date\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - archon-military-equipment\n  - artillery-of-the-known-world\n  - archon-combat-support-company\n  - inked-magic\n  - formulaic-magic\n  - master-historical-chronology\n  - ka48-rudmig\n---\n"
+    },
+    "ka48-rudmig": {
+      "sourcePath": "src/content/articles/ka48-rudmig.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "8e8ae5e51b3ba72cdbd593ef85f064561ffde280",
+      "historicalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Targeted conversation recovery from Archon Military Lore returned the author statement dated 24 November 2026 at 12:46:34 UTC, explicitly supplying the designation Ka48 Rudinsger Medium Infantry Gun (RUDMIG) MIM. The subsequent assistant response at 12:46:36 UTC and consolidated Codex 20 at 13:22:39 UTC provide supplementary classification, calibre, manufacturer and fictional magical characteristics. These are recovered attributed excerpts and summaries, not a complete independently authenticated transcript. The direct author designation is distinguished from the supplementary assistant codex material.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Historical references contextualise industrial development rather than date the individual model.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new specifications, equipment quantities, manufacturing details or dates are assigned. Detailed engineering and operating information is outside its descriptive scope.",
+      "withheld": [
+        "Original supplementary descriptions remain at codex-summary provenance level, not independently confirmed direct author statements. Manufacturer retained as provisional attribution. Original descriptions and establishment references remain in baseline and source record, not reproduced or extrapolated. Full original transcript not recovered."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Ka48 RUDMIG\"\nsummary: \"The Ka48 Rudinsger Medium Infantry Gun MIM, a fictional Archon medium infantry mortar associated with the battalion's Medium Mortar Platoon.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Full designation\": \"Ka48 Rudinsger Medium Infantry Gun (RUDMIG) MIM\"\n  \"Classification\": \"Medium infantry mortar\"\n  \"Origin\": \"Archon Sphere\"\n  \"Manufacturer\": \"Rudinsger (earlier codex attribution)\"\n  \"Associated formation\": \"Medium Mortar Platoon\"\n  \"Introduction date\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - archon-military-equipment\n  - artillery-of-the-known-world\n  - archon-combat-support-company\n  - ka36-t-pas\n  - inked-magic\n  - formulaic-magic\n  - master-historical-chronology\n---\n"
     }
   }
 }
