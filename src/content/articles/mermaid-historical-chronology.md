@@ -1,6 +1,6 @@
 ---
 title: "Mermaid Historical Chronology"
-summary: "Mermaid history drawn directly from the definitive master chronology, including shared historical context."
+summary: "Mermaid history from before the Amalgamation to 1762 A.Di., including the wider history of the Known World."
 section: history
 status: canon
 infobox:
@@ -9,13 +9,12 @@ infobox:
   "Earliest common historical reference": "c. 7000 B.A."
   "Oceanic polity": "Mesomaic Matriarchy"
   "River institution": "Thalassian Concord"
-  "Reference year": "1762 A.Di."
   "First Great Oceanic Confederations": "4000–3850 B.A."
   "Concord diplomatic recognition": "1 B.A."
   "Mesomaic foundation": "318 A.Di."
   "Vote of Pursuance": "342 A.Di."
   "War of the Seas": "676 A.Di."
-  "Canonical source entries": "103"
+  "Historical entries": "103"
 related:
   - mermaids
   - oceanic-mermaids
@@ -44,11 +43,9 @@ related:
   - tidal-pantheon
   - mermaid-biological-technology
 ---
-The **Mermaid Historical Chronology** is a thematic reference drawn directly from the [Definitive Historical Timeline of the Amalgamated World](/Galatonia/articles/master-historical-chronology/). It contains 103 selected records from the 200-entry canonical chronology, including shared historical context.
+The **Mermaid Historical Chronology** traces Oceanic and River Mermaid societies, the Mesomaic Matriarchy, the Thalassian River Concord and Human communities under maritime rule. The Concord received diplomatic recognition in 1 B.A. Oceanic resistance during the Age of Catastrophe remained independent of Aurora's command.
 
-The chronology follows Oceanic and River Mermaid societies, the Mesomaic Matriarchy, the Thalassian River Concord and the experiences of Human communities under maritime rule. Recognition of the Concord in 1 B.A. is not a founding date. Oceanic resistance during the Age of Catastrophe was independent of Aurora's command. The final entry identifies the One-Eyed Serpent's emergence during the Mesomaic–Sofogos conflicts without specifying a year.
-
-The dates, event titles and full descriptions below are reproduced from the canonical records. Selections are organised under the original fifteen [historical eras](/Galatonia/articles/historical-eras/), with entries ordered by starting year within each era. Overlapping periods and source-era assignments are preserved. A record may appear in multiple peoples' histories; its inclusion is an editorial relevance decision, not a new claim of participation. The [continuous interactive timeline](/Galatonia/history/#timeline) remains the unified chronological reference.
+The entries are arranged by [historical era](/Galatonia/articles/historical-eras/), including events shared with other peoples. See the [historical timeline](/Galatonia/history/#timeline) for the broader chronology.
 
 ## I. The Age of Amalgamation
 
@@ -1274,11 +1271,9 @@ No single civilisation exercises authority over the known world.
 
 [View event in the master timeline](/Galatonia/history/#event-199)
 
-### 1762 A.Di. — The Beginning of the Storyline
+### 1762 A.Di. — The Known World in 1762 A.Di.
 
 Approximately eight thousand seven hundred and sixty years have passed since the Amalgamation.
-
-The known world possesses industrial and military technology broadly comparable to Earth's late 1920s through mid-1930s.
 
 Firearms, artillery, automobiles, railways, aircraft and radio communications coexist with magical engineering, Golems, extraordinary metallurgy and sophisticated biological technologies.
 
@@ -1300,10 +1295,6 @@ The Thalassian River Concord remains decentralised, with individual Matriarchies
 
 The religions of the known world likewise remain diverse. The World Tree, Gorgos, the Paradisian deities, Selemina and the Tidal Pantheon continue to shape their respective societies. The Church of the One-Eyed Serpent, whose deity appeared mysteriously during the long conflicts between the Mesomaic powers and the Sofogos League, maintains a presence among Human communities, including within Algonia.
 
-The world enters the storyline with the legacy of the Amalgamation still visible in its political institutions, cultures, technologies and unresolved historical grievances.
+The legacy of the Amalgamation remains visible in the political institutions, cultures, technologies and unresolved historical grievances of the Known World.
 
 [View event in the master timeline](/Galatonia/history/#event-200)
-
-## Source and editorial scope
-
-All dated entries above are taken from the author's definitive 200-entry chronology, whose reconciled dates supersede earlier conflicting racial histories. This selection does not introduce new events, dates, causal claims or exact dates for developments left undated by that source. Older article drafts remain available in repository version history; additional nonchronological lore in the related articles is subject to the separate article audit. The proposed calendar mechanics are unchanged.
