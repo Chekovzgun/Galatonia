@@ -2,10 +2,11 @@
 import timeline from '../data/timeline.json';
 import { validateCanonicalTimeline, groupCanonicalEvents, annotateCanonicalEvent } from '../lib/chronology.mjs';
 import { articlePath } from '../lib/navigation.mjs';
+import { presentHistoricalEvent } from '../lib/history-presentation.mjs';
 
 validateCanonicalTimeline(timeline);
 const eras = groupCanonicalEvents(timeline).map(era => ({
-  ...era, events: era.events.map(annotateCanonicalEvent),
+  ...era, events: era.events.map(event => presentHistoricalEvent(annotateCanonicalEvent(event))),
 }));
 const events = eras.flatMap(era => era.events);
 const filters = [
