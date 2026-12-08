@@ -83,6 +83,23 @@ export async function checkDesktopLayout(browser, origin, base) {
               assert.ok(layout.prose.top>=layout.facts.bottom-1,'stacked article body overlaps fact panel');
             }
           }
+          const toc = page.locator('.article-contents details');
+          if (await toc.count()) {
+            const links = toc.locator('a');
+            const count = await links.count();
+            assert.equal(await toc.evaluate(node=>node.open),count<=12,'long contents collapsed, short contents open');
+            assert.match(await toc.locator('summary').textContent(),new RegExp('Contents \\('+count+'\\)'));
+            const headingIds = await page.locator('.prose h2[id], .prose h3[id]').evaluateAll(nodes=>nodes.map(node=>'#'+node.id));
+            assert.deepEqual(await links.evaluateAll(nodes=>nodes.map(node=>node.getAttribute('href'))),headingIds,'all heading links retained');
+            if (count>12) {
+              await toc.locator('summary').click();
+              assert.equal(await toc.evaluate(node=>node.open),true);
+              await links.last().click();
+              assert.equal(new URL(page.url()).hash,await links.last().getAttribute('href'));
+              await toc.locator('summary').click();
+              assert.equal(await toc.evaluate(node=>node.open),false);
+            }
+          }
           assert.equal(layout.wrappedTables,layout.tableCount,'article tables must retain scroll wrappers');
           if(name==='formation') {
             assert.ok(layout.tableCount>0,'formation table sample');

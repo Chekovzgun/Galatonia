@@ -218,8 +218,9 @@ footer > div { flex-wrap: wrap; }
 .article-lead { margin: 0; max-width: 74ch; font: 1.13rem/1.65 var(--serif); }
 .article-contents { margin: 0; width: fit-content; min-width: min(100%, 14rem); max-width: 100%; padding: 0; background: var(--tint); border-color: var(--rule); }
 .article-contents summary { font: 600 1rem/1.4 var(--serif); padding: .65rem .9rem; }
-.article-contents ul { list-style: decimal; padding: .1rem 1rem .85rem 2.2rem; font-size: .88rem; line-height: 1.55; }
+.article-contents ul { list-style: none; padding: .1rem 1rem .85rem 1.2rem; font-size: .88rem; line-height: 1.55; }
 .article-contents li + li { margin-top: .22rem; }
+.article-contents li:not(.nested) > a { font-weight: 600; }
 .article-contents .nested { list-style: circle; margin-left: 1.15rem; }
 .article-side { align-self: start; max-width: 100%; padding: 0; border-color: var(--rule); background: var(--surface); }
 .article-side h2 { background: var(--binding); color: var(--binding-ink); margin: 0; padding: .6rem .75rem; border-bottom: 3px double var(--binding-line); font: 600 1.15rem/1.35 var(--serif); }

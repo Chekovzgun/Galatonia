@@ -40,8 +40,8 @@ const hasSide = Boolean(data.figure || facts.length);
   <article class:list={['article-layout', { 'with-side': hasSide }]}>
     <p class="article-lead" data-pagefind-weight="2">{data.summary}</p>
     {contents.length > 0 && <nav class="toc article-contents" aria-labelledby="contents-heading" data-pagefind-ignore>
-      <details open>
-        <summary id="contents-heading">Contents</summary>
+      <details open={contents.length <= 12}>
+        <summary id="contents-heading">Contents ({contents.length})</summary>
         <ul>{contents.map(heading => <li class:list={[{ nested: heading.depth === 3 }]}><a href={'#' + heading.slug}>{heading.text}</a></li>)}</ul>
       </details>
     </nav>}
