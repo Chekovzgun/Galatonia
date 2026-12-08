@@ -7295,6 +7295,346 @@
       "withheld": [
         "Canonical events 020, 054, 107, 108 and 196 inspected directly; early threats from River Mermaid packs and dangerous aquatic creatures explicitly recorded in event-020. Historical Paradisian mercenary influence preserved without inferring current political authority, total personnel, named companies, contract arrangements or government/contracted division. Thalassian autonomy and varied relationships retained. No new institutional or equipment specifications; original full conversation not independently recovered."
       ]
+    },
+    "gnomish-military-institutions": {
+      "sourcePath": "src/content/articles/gnomish-military-institutions.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "6845b4a70b806fac5db659903e772c1a38edad8f",
+      "historicalReferences": [
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). This editorial draft draws on the existing Cradle Parliament, Gnomish Magi-Technology and Golems references and the master chronology, particularly events 056, 151 and 154. No newly recovered original conversation transcript is claimed. No additional military authority, ranks, establishments or equipment allocations are assigned.",
+      "withheld": [
+        "Existing repository synthesis and canonical events 056, 151, 154; no newly recovered full original transcript. War Bloc coordinates recommendations, not sovereign military authority. No central standing army, unified chain of command, ranks, personnel establishment or equipment allocation inferred."
+      ]
+    },
+    "dwarven-communal-militias": {
+      "sourcePath": "src/content/articles/dwarven-communal-militias.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "0294d776e9cf94ca5c7cf210e1d1ba83f9287e61",
+      "historicalReferences": [
+        {
+          "date": "2900–2700 B.A.",
+          "title": "The First Dwarven Surface City-States",
+          "id": "event-025"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "1143–1176 A.Di.",
+          "title": "The Dwarven Gunpowder Mining Revolution",
+          "id": "event-133"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1644 A.Di.",
+          "title": "The Council of Commercial Neutrality",
+          "id": "event-178"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Dwarves, Dwarven City-States and Council of City Elders articles document the communal defensive tradition, historical coalition participation and city-state autonomy. The Batch 09 source inventory preserves a previously inventoried user-attributed summary of 23 November 2026 at approximately 10:51 UTC identifying local militias and defensive orientation rather than standing armies.\n\nNo newly recovered original conversation transcript is claimed. This article retains draft status. No personnel establishments, recruitment rules, ranks, equipment allocations or foundation dates are assigned.",
+      "withheld": [
+        "Existing Dwarven articles and attributed user summary support communal militia defence and autonomy. Council of Commercial Neutrality does not impose absolute neutrality or common military command. No universal recruiting rules, mutual-defence obligation, personnel counts or ranks invented. Complete original discussion not independently recovered."
+      ]
+    },
+    "algonian-military-institutions": {
+      "sourcePath": "src/content/articles/algonian-military-institutions.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "8d482a29c17fb0d374687e6d92f6383bacc54ff6",
+      "historicalReferences": [
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        },
+        {
+          "date": "790–842 A.Di.",
+          "title": "The Growth of Resistance in Arkos",
+          "id": "event-110"
+        },
+        {
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "id": "event-114"
+        },
+        {
+          "date": "853–900 A.Di.",
+          "title": "The First Archonal Reforms",
+          "id": "event-117"
+        },
+        {
+          "date": "890–960 A.Di.",
+          "title": "The Deepening of Algonian–Dwarven Relations",
+          "id": "event-120"
+        },
+        {
+          "date": "960–1040 A.Di.",
+          "title": "The Development of Algonian Specialised Forces",
+          "id": "event-124"
+        },
+        {
+          "date": "1734 A.Di.",
+          "title": "The Strengthening of Algonian–Dwarven Friendship",
+          "id": "event-188"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and event titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Algonian Tri-City Kingdom, Archon Sphere and Dwarven City-States articles provide supplementary political and industrial context. Event 124 expressly establishes the specialised military tradition and its historical development; the other historical references contextualise the Kingdom's sovereignty and relationships.\n\nThe acceptance-stage conversation recovery provides user-attributed summaries from 18 November 2026 at 16:33–16:38 UTC and 23 November 2026 at 11:18–11:19 UTC, supporting versatile specialised formations, centralised procurement, foreign commissions, modification and domestic research. These are attributed summaries rather than complete original transcripts. Earlier assistant descriptions of classified programmes are not treated as independent confirmation. This article therefore retains draft status. No new formations, ranks, personnel totals, classified projects or contemporary conflicts are introduced.",
+      "withheld": [
+        "Canonical event 124 and attributed user summaries support specialised forces, limited territory/population, centralised procurement and domestic research, foreign commissions and modifications. No common military command or mutual-defence treaty inferred; no new classified programmes or named institutions. Original assistant descriptions not independently confirmed; original provenance preserved."
+      ]
+    },
+    "mesomaic-military-institutions": {
+      "sourcePath": "src/content/articles/mesomaic-military-institutions.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "81f5765b977c98684c2b8ef7ab6e7308845cee75",
+      "historicalReferences": [
+        {
+          "date": "550–400 B.A.",
+          "title": "The Disturbance of the Deep",
+          "id": "event-049"
+        },
+        {
+          "date": "12–5 B.A.",
+          "title": "The Final Oceanic Campaigns",
+          "id": "event-059"
+        },
+        {
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations",
+          "id": "event-063"
+        },
+        {
+          "date": "74 A.Di.",
+          "title": "The Establishment of the Coastal Labour Legions",
+          "id": "event-066"
+        },
+        {
+          "date": "148 A.Di.",
+          "title": "The Human Arena Commands",
+          "id": "event-069"
+        },
+        {
+          "date": "318 A.Di.",
+          "title": "The Foundation of the Mesomaic Matriarchy",
+          "id": "event-077"
+        },
+        {
+          "date": "342 A.Di.",
+          "title": "The Vote of Pursuance",
+          "id": "event-078"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "947 A.Di.",
+          "title": "The Debate of the Worthy Challenger",
+          "id": "event-122"
+        },
+        {
+          "date": "1254 A.Di.",
+          "title": "The Mesomaic Coastal Defence Programme",
+          "id": "event-138"
+        },
+        {
+          "date": "1482 A.Di.",
+          "title": "The Mesomaic Military Review",
+          "id": "event-156"
+        },
+        {
+          "date": "1501–1530 A.Di.",
+          "title": "The Development of Hybrid Coastal Defences",
+          "id": "event-157"
+        },
+        {
+          "date": "1608 A.Di.",
+          "title": "The Mesomaic Coastal Settlement Reforms",
+          "id": "event-166"
+        },
+        {
+          "date": "1631 A.Di.",
+          "title": "The Question of Human Command",
+          "id": "event-176"
+        },
+        {
+          "date": "1656 A.Di.",
+          "title": "The Modernisation of the Mesomaic Fleet",
+          "id": "event-179"
+        },
+        {
+          "date": "1712 A.Di.",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "id": "event-185"
+        },
+        {
+          "date": "1760 A.Di.",
+          "title": "The Deepwater Security Assessment",
+          "id": "event-198"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and event titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Mesomaic Matriarchy, Oceanic Mermaids, Mesomaic Coastal Territories and Mermaid Biological Technology articles provide supplementary political, cultural and technological context.\n\nNo additional original user-attributed passages were recovered for this entry; the historical and institutional synthesis rests on the repository sources identified above. This article retains draft status and distinguishes the pre-318 A.Di. institutions of Oceanic predecessors from the later centralised Matriarchy. No new formations, military ranks, personnel totals, equipment allocations or contemporary conflicts are introduced.",
+      "withheld": [
+        "Historical and institutional synthesis from canonical chronology and existing Mermaid articles, no additional direct user passage recovered. Pre-318 Oceanic institutions distinguished from later Matriarchy; preserve 74 A.Di. Legions, 148 Arena Commands, delegated Human authority not political sovereignty, 1712 Established Waters and defensive emphasis. Political ranks not modern military grades. No inferred fleet/service establishments, unchanged modern Legions roster or current wars."
+      ]
+    },
+    "thalassian-military-institutions": {
+      "sourcePath": "src/content/articles/thalassian-military-institutions.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "1881710e67e8ef328c65f9bca1e2e4ebbe4f6495",
+      "historicalReferences": [
+        {
+          "date": "4800–4200 B.A.",
+          "title": "The Expansion of Regional Communities",
+          "id": "event-013"
+        },
+        {
+          "date": "1750–1550 B.A.",
+          "title": "The First Estuary Disputes",
+          "id": "event-036"
+        },
+        {
+          "date": "1100–950 B.A.",
+          "title": "The Misantha Passage Conflicts",
+          "id": "event-043"
+        },
+        {
+          "date": "45 B.A.",
+          "title": "The Misantha Crisis",
+          "id": "event-054"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "405–450 A.Di.",
+          "title": "The Riverine Alliance Period",
+          "id": "event-084"
+        },
+        {
+          "date": "503–529 A.Di.",
+          "title": "The Wars of the Broken Confluence",
+          "id": "event-090"
+        },
+        {
+          "date": "783–816 A.Di.",
+          "title": "The Republican River Skirmishes",
+          "id": "event-109"
+        },
+        {
+          "date": "829 A.Di.",
+          "title": "The Confluence Trade Agreements",
+          "id": "event-112"
+        },
+        {
+          "date": "981–1014 A.Di.",
+          "title": "The River Wars of Three Currents",
+          "id": "event-125"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1362 A.Di.",
+          "title": "The War of the Five Tributaries",
+          "id": "event-145"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1691–1703 A.Di.",
+          "title": "The Northern Tributary Conflicts",
+          "id": "event-183"
+        },
+        {
+          "date": "1738 A.Di.",
+          "title": "The Confluence Neutrality Disputes",
+          "id": "event-189"
+        },
+        {
+          "date": "1757 A.Di.",
+          "title": "The Misantha Border Incidents",
+          "id": "event-196"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and event titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Thalassian Concord, River Mermaids, Misan Military Institutions and Mermaid Biological Technology articles provide supplementary political, cultural and technological context.\n\nThis migration relies upon established repository sources and the Batch 09 source inventory rather than a newly recovered complete original conversation transcript. This article retains draft status. No new formations, ranks, military establishments, collective obligations or equipment specifications are introduced.",
+      "withheld": [
+        "Canonical synthesis and existing Thalassian/River Mermaid sources, not complete original transcript. 1 B.A. diplomatic recognition not founding of standing army or earliest leagues; Assembly negotiation not sovereign command. No universal defence obligation, military hierarchy, equipment distribution, Mesomaic institutional transfer or present conflict inferred."
+      ]
     }
   }
 }
