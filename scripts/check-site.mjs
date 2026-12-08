@@ -539,7 +539,7 @@ assert.match(firearmsSource, /Human garrisons in Mesomaic coastal territories/);
 const artillerySource = await sourceArticle('artillery-of-the-known-world');
 assert.match(artillerySource, /predating the invention of gunpowder/);
 assert.match(artillerySource, /does not establish the absence of conventional artillery/);
-assert.match(artillerySource, /a universal Gnomish artillery establishment is not established/);
+assert.match(artillerySource, /[Aa] universal Gnomish artillery establishment is not established/);
 
 const militaryTransportSource = await sourceArticle('military-transport-and-mechanisation');
 assert.match(militaryTransportSource, /rather than as a specifically military invention/);
