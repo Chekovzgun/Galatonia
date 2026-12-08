@@ -88,22 +88,27 @@ for (const [id, targets] of graph) {
 console.log('Verified ' + [...graph.values()].reduce((n, targets) => n + targets.length, 0) + ' reciprocal related-article references.');
 
 
-// Proposed calendar data must remain documentary, not active.
+// Approved calendar reference is available, but date calculation remains disabled.
 const calendar = JSON.parse(await readFile(new URL('../src/data/calendar.json', import.meta.url), 'utf8'));
-assert.deepEqual(calendar, {configured:false, months:Array(12).fill(null), weekdays:[], epoch:null, leapRule:null, yearZero:false});
+const approvedMonthNames = ["Aurelis","Vaelis","Thalen","Elaris","Sylven","Lumeris","Solanis","Avaris","Serath","Velaris","Morven","Nivaris"];
+const approvedMonthLengths = [31,28,31,30,31,30,31,31,30,31,30,31];
+const approvedWeekdays = ["Dawneday","Earthday","Forgeday","Tideday","Starday","Hearthday","Restday"];
+assert.deepEqual(calendar, {configured:false, months:approvedMonthNames.map((name,i)=>({name,days:approvedMonthLengths[i]})), weekdays:approvedWeekdays, epoch:null, leapRule:null, yearZero:false});
 const sourceArticle = id => readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
 const monthSource = await sourceArticle('months-of-the-year');
-const months = [...monthSource.matchAll(/^\| (\d+) \| ([A-Za-z]+) \| (\d+) \| (\d+) \|$/gm)]
-  .map(([, n, name, ordinary, leap]) => [Number(n),name,Number(ordinary),Number(leap)]);
+const months = [...monthSource.matchAll(/^\| (\d+) \| ([A-Za-z]+) \| (\d+) \|$/gm)].map(([,n,name,ordinary])=>[Number(n),name,Number(ordinary)]);
 assert.equal(months.length, 12);
 assert.deepEqual(months.map(m=>m[0]), Array.from({length:12}, (_,i)=>i+1));
-assert.deepEqual(months.map(m=>m[1]), ['Aurelis','Vaelis','Thalen','Elaris','Sylven','Lumeris','Solanis','Avaris','Serath','Velaris','Morven','Nivaris']);
-assert.deepEqual(months.map(m=>m[2]), [31,28,31,30,31,30,31,31,30,31,30,31]);
-assert.deepEqual(months.map(m=>m[3]), [31,29,31,30,31,30,31,31,30,31,30,31]);
+assert.deepEqual(months.map(m=>m[1]), approvedMonthNames);
+assert.deepEqual(months.map(m=>m[2]), approvedMonthLengths);
 assert.equal(months.reduce((n,m)=>n+m[2],0),365);
-assert.equal(months.reduce((n,m)=>n+m[3],0),366);
+const calendarProposalRecords = JSON.parse(await readFile(new URL('../sources/editorial/refinement-ledger.json', import.meta.url), 'utf8')).articles;
+const proposalMonths = [...calendarProposalRecords['months-of-the-year'].originalProposal.matchAll(/^\| (\d+) \| ([A-Za-z]+) \| (\d+) \| (\d+) \|$/gm)].map(([,n,name,ordinary,leap])=>[Number(n),name,Number(ordinary),Number(leap)]);
+assert.deepEqual(proposalMonths.map(m=>m.slice(0,3)), months);
+assert.deepEqual(proposalMonths.map(m=>m[3]), [31,29,31,30,31,30,31,31,30,31,30,31]);
+assert.equal(proposalMonths.reduce((n,m)=>n+m[3],0),366);
 const weekdays = [...(await sourceArticle('days-of-the-week')).matchAll(/^\| (?:First|Second|Third|Fourth|Fifth|Sixth|Seventh) \| ([A-Za-z]+) \|$/gm)].map(m=>m[1]);
-assert.deepEqual(weekdays,['Dawneday','Earthday','Forgeday','Tideday','Starday','Hearthday','Restday']);
+assert.deepEqual(weekdays,approvedWeekdays);
 assert.equal(weekdays.length*24,168);
 assert.equal(7000+1762-1,8761);
 assert.equal(1762-1127,635);
@@ -115,7 +120,7 @@ const canonical = JSON.parse(await readFile(new URL('../sources/master-timeline/
 assert.deepEqual(timeline, canonical);
 assert.equal(timeline.events.length, 200);
 assert.equal(timeline.eras.length, 15);
-console.log('Verified proposed calendar arithmetic, unchanged unconfigured calendar, all 200 canonical events and 15 eras.');
+console.log('Verified approved calendar reference, preserved proposed arithmetic, disabled date calculations, all 200 canonical events and 15 eras.');
 
 const sourceText = (await Promise.all(canonical.sourceFiles.map(f => readFile(new URL('../' + f.path, import.meta.url), 'utf8'))))
   .map(s => s.trimEnd()).join('\n\n') + '\n';
@@ -177,7 +182,7 @@ function historicalRows(id, article) {
   for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
   return rows;
 }
-for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20]]) {
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0]]) {
   assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
   const publicArticle = await sourceArticle(id);
   const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
@@ -909,3 +914,18 @@ assert.match(await sourceArticle('gnomes'), /forty to sixty years/);
 assert.match(await sourceArticle('dwarves'), /Specialised stages require qualified smiths/);
 assert.match(await sourceArticle('mermaids'), /They are not separate species/);
 console.log('Verified R05 principal peoples distinctions and preserved internal mappings.');
+
+// Approved calendar presentation and retained provenance.
+for (const id of ["concordant-calendar","months-of-the-year","days-of-the-week"]) {
+ const article = await sourceArticle(id);
+ const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+ for (const value of [article,html]) assert.doesNotMatch(value, /proposed calendar|calendar proposal|pending confirmation|editorial review|further worldbuilding|references and editorial notes|encyclopaedia implementation|1 Aurelis, 1 A\.Di\./i);
+ assert.match(refinementLedger[id].approvalRecord, /months and the days are approved/);
+ assert.ok(refinementLedger[id].originalProposal.includes('## References and editorial notes'));
+}
+const calendarPage = await readFile(new URL('calendar/index.html',root),'utf8');
+assert.match(calendarPage, /data-calendar-reference/);
+assert.match(calendarPage, /Months of an ordinary year/);
+for (const name of [...approvedMonthNames,...approvedWeekdays]) assert.ok(calendarPage.includes(name));
+assert.doesNotMatch(calendarPage, /First weekday<\/th>|data-calendar-year=/);
+console.log('Verified partial calendar presentation without year-specific calculations.');

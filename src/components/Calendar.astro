@@ -4,6 +4,7 @@ import { articlePath } from '../lib/navigation.mjs';
 import { validateCalendar, monthLength, weekdayFor } from '../lib/calendar.mjs';
 validateCalendar(calendar);
 const initialYear = calendar.epoch?.year;
+const hasApprovedReference = calendar.months.every(month => month?.name && Number.isInteger(month.days)) && calendar.weekdays.length === 7;
 ---
 <section id="calendar">
   <h2>Calendar and dating</h2>
@@ -25,7 +26,19 @@ const initialYear = calendar.epoch?.year;
         </tr>)}</tbody>
       </table>
     </div>
-  </div> : <ul><li><a href={articlePath('concordant-calendar')}>Concordant Calendar</a></li><li><a href={articlePath('dating-conventions')}>Dating conventions</a></li><li><a href={articlePath('months-of-the-year')}>Months of the year</a></li><li><a href={articlePath('days-of-the-week')}>Days of the week</a></li></ul>}
+  </div> : <>
+    {hasApprovedReference && <div data-calendar-reference>
+      <p>Weekday order: {calendar.weekdays.join(', ')}.</p>
+      <div class="table-wrap">
+        <table class="calendar-table">
+          <caption>Months of an ordinary year</caption>
+          <thead><tr><th scope="col">Month</th><th scope="col">Days</th></tr></thead>
+          <tbody>{calendar.months.map(month => <tr><th scope="row">{month.name}</th><td>{month.days}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p>Ordinary year: {calendar.months.reduce((total, month) => total + month.days, 0)} days.</p>
+    </div>}
+    <ul><li><a href={articlePath('concordant-calendar')}>Concordant Calendar</a></li><li><a href={articlePath('dating-conventions')}>Dating conventions</a></li><li><a href={articlePath('months-of-the-year')}>Months of the year</a></li><li><a href={articlePath('days-of-the-week')}>Days of the week</a></li></ul></>}
 </section>
 <script>
   import calendar from '../data/calendar.json';

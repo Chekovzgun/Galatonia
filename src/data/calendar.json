@@ -1,20 +1,64 @@
 {
   "configured": false,
   "months": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    {
+      "name": "Aurelis",
+      "days": 31
+    },
+    {
+      "name": "Vaelis",
+      "days": 28
+    },
+    {
+      "name": "Thalen",
+      "days": 31
+    },
+    {
+      "name": "Elaris",
+      "days": 30
+    },
+    {
+      "name": "Sylven",
+      "days": 31
+    },
+    {
+      "name": "Lumeris",
+      "days": 30
+    },
+    {
+      "name": "Solanis",
+      "days": 31
+    },
+    {
+      "name": "Avaris",
+      "days": 31
+    },
+    {
+      "name": "Serath",
+      "days": 30
+    },
+    {
+      "name": "Velaris",
+      "days": 31
+    },
+    {
+      "name": "Morven",
+      "days": 30
+    },
+    {
+      "name": "Nivaris",
+      "days": 31
+    }
   ],
-  "weekdays": [],
+  "weekdays": [
+    "Dawneday",
+    "Earthday",
+    "Forgeday",
+    "Tideday",
+    "Starday",
+    "Hearthday",
+    "Restday"
+  ],
   "epoch": null,
   "leapRule": null,
   "yearZero": false
