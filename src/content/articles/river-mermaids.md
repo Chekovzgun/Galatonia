@@ -29,7 +29,7 @@ related:
   - thalassian-military-institutions
   - mermaid-aquatic-military-equipment
 ---
-The **River Mermaids** are one of the two principal variants of the Mermaid species, distinguished by their adaptation to freshwater environments and comparatively decentralised political organisation. Their independent territorial communities cooperate through the Thalassian Concord.
+The **River Mermaids** are one of the two principal variants of the Mermaid species, distinguished by their adaptation to freshwater environments and comparatively decentralised political organisation. Their independent territorial communities cooperate through the [Thalassian Concord](/Galatonia/articles/thalassian-concord/).
 
 ## Origins and physiology
 
@@ -45,7 +45,7 @@ Riverine territorial leagues facilitate cooperation between communities without 
 
 ## Technology
 
-River Mermaid technological traditions include biological husbandry and the specialised use of aquatic organisms. See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for the shared tradition and its freshwater applications. Freshwater habitats influence the organisms and resources available to their communities. Interaction with surface peoples facilitates technological and cultural exchange.
+River Mermaid technological traditions include [biological husbandry](/Galatonia/articles/mermaid-biological-technology/) and the specialised use of aquatic organisms. Freshwater habitats influence the organisms and resources available to their communities. Interaction with surface peoples facilitates technological and cultural exchange.
 
 ## Age of Catastrophe
 
@@ -57,17 +57,15 @@ Oceanic Mermaids, by contrast, fought incursions at sea independently and did no
 
 ## Great Peace and the Thalassian Concord
 
-River Mermaid representatives participated in the postwar negotiations. The Great Peace of 1 B.A. formally recognised the Thalassian River Concord, whose Confluence Assembly serves as a forum for negotiation among autonomous Matriarchies.
+River Mermaid representatives participated in the postwar negotiations. The [Great Peace](/Galatonia/history/#event-061) of 1 B.A. formally recognised the Thalassian River Concord, whose Confluence Assembly serves as a forum for negotiation among autonomous Matriarchies.
 
 The Concord developed a collective political identity as a loose confederation rather than a centralised sovereign authority. Trade, exchange of ideas and cultural intermingling with other peoples increased after the war.
 
-Detailed institutions and diplomatic arrangements are reserved for the dedicated Concord article.
-
 ## Relationship with Misan
 
-River Mermaid history is associated with the Misantha River and the surrounding Misan region. In the contemporary setting, communities associated with the Thalassian Concord inhabit waterways within the Misan Republic.
+River Mermaid history is associated with the Misantha River and the surrounding Misan region. Communities associated with the Thalassian Concord inhabit waterways within the Misan Republic.
 
-Geographical overlap does not establish political subordination of the Concord to the Republic. Their precise jurisdictional arrangements remain reserved for further verification.
+Geographical overlap does not establish political subordination of the Concord to the Republic.
 
 ## Comparison with Oceanic Mermaids
 
@@ -84,42 +82,8 @@ These differences reflect geographical adaptation and political history rather t
 
 ## Religion
 
-River Mermaids share ancestral Mermaid religious traditions, in which devotion is personal and the intention behind an individual's actions is important. Specific religious differences between freshwater and maritime communities are not established here.
-
-
-| --- | --- |
+River Mermaids share ancestral Mermaid religious traditions, in which devotion is personal and the intention behind an individual's actions is important.
 
 ## Contemporary civilisation
 
 By 1762 A.Di., River Mermaids retain their freshwater culture and decentralised political organisation. The Thalassian River Concord, recognised in 1 B.A., provides a collective political identity while preserving the autonomy of its constituent communities.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 4800–4200 B.A. | [The Expansion of Regional Communities](/Galatonia/history/#event-013) |
-| 3500–2900 B.A. | [The Growth of the Misantha Settlements](/Galatonia/history/#event-020) |
-| 1900 B.A. | [The Riverine Trading Passages](/Galatonia/history/#event-034) |
-| 1750–1550 B.A. | [The First Estuary Disputes](/Galatonia/history/#event-036) |
-| 1100–950 B.A. | [The Misantha Passage Conflicts](/Galatonia/history/#event-043) |
-| 900 B.A. | [The Establishment of Mixed River Markets](/Galatonia/history/#event-044) |
-| 45 B.A. | [The Misantha Crisis](/Galatonia/history/#event-054) |
-| 30 B.A. | [The Formation of Aurora's Alliance](/Galatonia/history/#event-055) |
-| 1 B.A. | [The Great Peace](/Galatonia/history/#event-061) |
-| 405–450 A.Di. | [The Riverine Alliance Period](/Galatonia/history/#event-084) |
-| 503–529 A.Di. | [The Wars of the Broken Confluence](/Galatonia/history/#event-090) |
-| 783–816 A.Di. | [The Republican River Skirmishes](/Galatonia/history/#event-109) |
-| 829 A.Di. | [The Confluence Trade Agreements](/Galatonia/history/#event-112) |
-| 981–1014 A.Di. | [The River Wars of Three Currents](/Galatonia/history/#event-125) |
-| 1290–1340 A.Di. | [The Mechanisation of Riverine Settlements](/Galatonia/history/#event-142) |
-| 1362 A.Di. | [The War of the Five Tributaries](/Galatonia/history/#event-145) |
-| 1547 A.Di. | [The Confluence Industrial Disputes](/Galatonia/history/#event-160) |
-| 1572–1596 A.Di. | [The Riverine Mechanisation Period](/Galatonia/history/#event-162) |
-| 1674 A.Di. | [The Second Confluence Trade Expansion](/Galatonia/history/#event-181) |
-| 1691–1703 A.Di. | [The Northern Tributary Conflicts](/Galatonia/history/#event-183) |
-| 1738 A.Di. | [The Confluence Neutrality Disputes](/Galatonia/history/#event-189) |
-| 1757 A.Di. | [The Misantha Border Incidents](/Galatonia/history/#event-196) |
-
-## References and editorial scope
-
-Historical dates and periodisation follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier nonchronological lore and original provenance are retained in repository history. This audit reconciles the supplied historical source without independently authenticating every other cultural, institutional or technical detail. Recognition of the Concord is not its founding date; the source does not assign its exact founding year or a specific role in the Second Demonic Incursion. No additional dates or political claims are invented.

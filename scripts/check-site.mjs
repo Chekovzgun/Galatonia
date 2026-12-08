@@ -182,7 +182,7 @@ function historicalRows(id, article) {
   for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
   return rows;
 }
-for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14]]) {
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14],['ozimanthus',4],['forusins',4],['lekoa',4],['oceanic-mermaids',27],['river-mermaids',22]]) {
   assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
   const publicArticle = await sourceArticle(id);
   const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
@@ -942,3 +942,17 @@ assert.match(await sourceArticle('lumos'), /ethnocultural group, not an independ
 assert.match(await sourceArticle('paradisians'), /not universal racial abilities/);
 assert.match(await sourceArticle('sofogos'), /ethnocultural community rather than a sovereign nation/);
 console.log('Verified R05 cultural identities and retained historical mappings.');
+
+// R05 Dwarven and Mermaid peoples: preserve established distinctions and reference mappings.
+for (const id of ["ozimanthus","forusins","lekoa","oceanic-mermaids","river-mermaids"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Canonical historical reference|references and editorial scope|reserved for the dedicated|reserved for further|not established here|contemporary setting/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.match(await sourceArticle('ozimanthus'), /Functional runic inscriptions require direct qualified Dwarven involvement/);
+assert.match(await sourceArticle('forusins'), /finite mana capacity/);
+assert.match(await sourceArticle('lekoa'), /cannot be reduced entirely to written formulas/);
+assert.match(await sourceArticle('oceanic-mermaids'), /318 A\.Di\./);
+assert.match(await sourceArticle('river-mermaids'), /recognised in 1 B\.A\./);
+assert.doesNotMatch(await sourceArticle('river-mermaids'), /\n\n\| --- \| --- \|\n\n/);
+console.log('Verified Dwarven and Mermaid peoples distinctions and retained historical mappings.');
