@@ -32,7 +32,6 @@ const hasSide = Boolean(data.figure || facts.length);
     <h1 data-pagefind-meta="title">{data.title}</h1>
     <p>{data.summary}</p>
   </header>
-  {data.status === 'placeholder' && <p class="notice">Editorial placeholder. Canonical details are pending.</p>}
   <article class:list={['article-layout', { 'with-side': hasSide }]}>
     {hasSide && <aside class="infobox article-side" aria-labelledby="article-facts">
       <h2 id="article-facts">{data.title}</h2>
@@ -52,7 +51,7 @@ const hasSide = Boolean(data.figure || facts.length);
       <div class="prose"><Content /></div>
       {visualReferences.length > 0 && <section aria-labelledby="visual-references-heading">
         <h2 id="visual-references-heading">Visual archives</h2>
-        <p>Associated visual collections. Original illustrations may be awaiting recovery and verification.</p>
+        <p>Related collections in the visual archives.</p>
         <ul>{visualReferences.map(collection => <li><a href={sitePath('archives/#collection-' + collection.id)}>{collection.title}</a></li>)}</ul>
       </section>}
       {related.length > 0 && <section>
