@@ -10,8 +10,8 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 | R02 Global design and public notices | Complete |
 | R03 Homepage and article pilot | Complete |
 | R04 Foundational and historical content | Complete |
-| R05 Peoples, nations and geography | In progress |
-| R06 Religion, magic and technology | Pending |
+| R05 Peoples, nations and geography | Complete |
+| R06 Religion, magic and technology | In progress |
 | R07 Military institutions and equipment | Pending |
 | R08 Historical figures and remaining pages | Pending |
 | R09 Whole-site quality assurance | Pending |
@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 65 / 144 (62 previously reviewed, plus the three Algonian cities; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
+Fully reviewed: 69 / 144 (65 previously reviewed, plus four religion articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -197,3 +197,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - Exact previous head 7684d9a607a9ee51d913b7ba7dc27b4582544bac passed workflow 48040170270. R01–R04 complete.
 - 0f8db9306d60a95808c57ddd1137d5b188c6f881: refined rukia, sodono and revitide using canonical events 097, 104 and 105. Confirmed three fortified hilltop cities, Rukia as capital and holy city of Selemina, Kingdom establishment in 719 A.Di. distinct from individual settlement foundation dates. Removed working geography assertions and editorial commentary from prose and public metadata; exact original frontmatter, source provenance, withheld details, all 16 historical mappings and unchanged related lists preserved and independently verified. The middle-hill assertion from G009 is retained internally as provisional rather than presented as confirmed, consistent with the prior Algonia and League refinements. No individual city position, economic specialisation, religious institution, coastal connection or founding date invented. No new lore, map, routes or artwork. Master map remains unavailable; original geographic constraints preserved. Cumulative historical mappings retained: 671.
 - 65/144 source-level reviewed. R05 editorial cohorts complete (17 peoples, 14 nations, 12 geography); package completion subject to latest CI. Next: verify exact head CI, mark R05 complete on success and begin R06 religion with religion-and-pantheons, world-tree-worship, gorgonian-faith and paradisian-pantheon; then remaining religious articles, magic and technology. PR #15 draft, production unchanged; browser/device QA deferred to R09.
+
+## Manual session 20 — Religious traditions
+
+- Exact previous head 9631cd019d5bc83d7377662fa855936f12e3dba8 passed workflow 48055308692. Session 19 had already completed the three Algonian cities; verified progress and ledger rather than duplicating edits. R01–R05 complete; R06 in progress. Original master map recovery remains deferred.
+- 4790c208af823b44f6041f51e07470abc42cfdd4: refined religion-and-pantheons, world-tree-worship, gorgonian-faith and paradisian-pantheon. Retained the six documented traditions, World Tree physiological connection and druidic rites, Gorgos and both established priestly effects, Urdat/Eagle/Freedom, Roson/Snake/Fortune, Samithia/Boar/War. Removed editorial references and repetitive historical tables, preserved exact frontmatter and original provenance and 26 historical mappings; independently checked against baseline. Updated religion validation to check canonical mappings via historicalRows for refined and unrefined articles, retaining count, date, title, ID, status and overview link checks. No new powers, deities, doctrine, dates, artwork, routes or articles. Original complete religious discussions not independently recovered; unconfirmed claims and limitations preserved internally. Cumulative historical mappings retained: 697.
+- 69/144 source-level reviewed; latest CI pending. Religion 4/7 refined. Next: verify exact head CI, then refine seleminism, tidal-pantheon and church-of-the-one-eyed-serpent before magic and technology. PR #15 draft, production unchanged; browser/device QA deferred to R09.
