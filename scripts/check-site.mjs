@@ -182,7 +182,7 @@ function historicalRows(id, article) {
   for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
   return rows;
 }
-for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14],['ozimanthus',4],['forusins',4],['lekoa',4],['oceanic-mermaids',27],['river-mermaids',22],['nations-and-civilisations',20],['daelilai',6],['lorelei-conclaves',6],['loretician-empire',17],['arkos-empire',11],['misan-republic',13],['cradle-parliament',19],['league-of-principalities',13],['algonian-tri-city-kingdom',14],['dwarven-city-states',23],['council-of-city-elders',10],['mesomaic-matriarchy',35],['thalassian-concord',21],['geography-of-the-known-world',9],['atlas-of-the-known-world',4],['the-cradle',20],['the-wall',11],['misantha-river',14],['direwolf-forests',3],['aglecian-mountain-range',3],['archon-territories',8],['mesomaic-coastal-territories',24],['rukia',6],['sodono',5],['revitide',5],['religion-and-pantheons',8],['world-tree-worship',7],['gorgonian-faith',5],['paradisian-pantheon',6],['seleminism',9],['tidal-pantheon',7],['church-of-the-one-eyed-serpent',9],['magic-and-mana',5],['mana',2],['incantation-magic',2],['formulaic-magic',2],['inked-magic',5],['faith-magic',5],['mana-containers',2],['ley-lines',2]]) {
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15],['aurora',12],['beginning-of-recorded-history',0],['age-of-gunpowder',10],['galatonia-in-1762',14],['dating-conventions',0],['historical-eras',0],['master-historical-chronology',0],['elven-historical-chronology',0],['human-historical-chronology',0],['gnomish-historical-chronology',0],['dwarven-historical-chronology',0],['mermaid-historical-chronology',0],['races-and-peoples',7],['elves',14],['high-elves',9],['humans',20],['gnomes',24],['dwarves',23],['mermaids',20],['concordant-calendar',0],['months-of-the-year',0],['days-of-the-week',0],['world-tree',5],['great-human-diaspora',18],['lumos',4],['paradisians',7],['sofogos',14],['ozimanthus',4],['forusins',4],['lekoa',4],['oceanic-mermaids',27],['river-mermaids',22],['nations-and-civilisations',20],['daelilai',6],['lorelei-conclaves',6],['loretician-empire',17],['arkos-empire',11],['misan-republic',13],['cradle-parliament',19],['league-of-principalities',13],['algonian-tri-city-kingdom',14],['dwarven-city-states',23],['council-of-city-elders',10],['mesomaic-matriarchy',35],['thalassian-concord',21],['geography-of-the-known-world',9],['atlas-of-the-known-world',4],['the-cradle',20],['the-wall',11],['misantha-river',14],['direwolf-forests',3],['aglecian-mountain-range',3],['archon-territories',8],['mesomaic-coastal-territories',24],['rukia',6],['sodono',5],['revitide',5],['religion-and-pantheons',8],['world-tree-worship',7],['gorgonian-faith',5],['paradisian-pantheon',6],['seleminism',9],['tidal-pantheon',7],['church-of-the-one-eyed-serpent',9],['magic-and-mana',5],['mana',2],['incantation-magic',2],['formulaic-magic',2],['inked-magic',5],['faith-magic',5],['mana-containers',2],['ley-lines',2],['science-and-technology',14],['gnomish-magi-technology',15],['golems',11],['aux-letter-sender',10]]) {
   assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
   const publicArticle = await sourceArticle(id);
   const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
@@ -277,9 +277,9 @@ for (const [index, id] of technology.entries()) {
   const article = await sourceArticle(id);
   assert.match(article, /^section: magic-technology$/m);
   assert.match(article, /^status: placeholder$/m);
-  assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
+  if (!refinementLedger[id]) assert.match(article, /\/Galatonia\/articles\/master-historical-chronology\//);
   let count = 0;
-  for (const [, date, title, eventId] of article.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)) {
+  for (const [, date, title, eventId] of historicalRows(id, article)) {
     const event = canonical.events.find(e => e.id === eventId);
     assert.ok(event, id + ': unknown event ' + eventId);
     assert.equal(date, event.date.label);
@@ -300,7 +300,7 @@ const technologyOverview = await sourceArticle('science-and-technology');
 for (const id of technology.slice(1)) assert.ok(technologyOverview.includes('/Galatonia/articles/' + id + '/'), 'Missing technology overview link: ' + id);
 for (const id of technology) {
   const article = await sourceArticle(id);
-  const refs = [...article.matchAll(/\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)].map(m=>m[1]);
+  const refs = historicalRows(id, article).map(m=>m[3]);
   assert.equal(refs.length, new Set(refs).size, id + ': duplicate canonical event row');
 }
 console.log('Verified ' + technologyReferences + ' canonical event rows across ' + technology.length + ' technology articles, draft status and overview links.');
@@ -1100,3 +1100,18 @@ assert.match(await sourceArticle('mana-containers'), /most popular method/);
 assert.match(await sourceArticle('ley-lines'), /equivalent quantity of mana all at once/);
 assert.match(await sourceArticle('ley-lines'), /economically impractical/);
 console.log('Verified remaining magical mechanics and canonical historical mappings.');
+
+// R06 technology foundations and Gnomish engineering.
+for (const id of ["science-and-technology","gnomish-magi-technology","golems","aux-letter-sender"]) {
+ const source = await sourceArticle(id);
+ assert.doesNotMatch(source, /## Historical reference|references and editorial scope|reviewed material|reviewed sources|recovered source|recovered account|recovered technology|source inventory|definitive historical chronology|definitive chronology|earlier project summaries|source limits|provisional status|Earth's late/i);
+ assert.match(source, /\/Galatonia\/history\/#event-\d{3}/);
+}
+assert.doesNotMatch(await sourceArticle('science-and-technology'), /Earth technology/);
+assert.match(await sourceArticle('science-and-technology'), /cannot replace specialised smithing/);
+assert.match(await sourceArticle('gnomish-magi-technology'), /engineering tradition rather than a fifth magical discipline/);
+assert.match(await sourceArticle('golems'), /one operator to each Golem/);
+assert.match(await sourceArticle('golems'), /mana receiver is distinct from the internal mana containers/);
+assert.match(await sourceArticle('aux-letter-sender'), /two pieces of paper connected by a magical device/);
+assert.match(await sourceArticle('aux-letter-sender'), /260–340 A\.Di\./);
+console.log('Verified technology foundations, Gnomish engineering and canonical historical mappings.');

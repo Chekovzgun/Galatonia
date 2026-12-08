@@ -5323,6 +5323,301 @@
       "withheld": [
         "Fossil-fuel analogy concerns accumulation/exploitation timescales, not chemical/geological identity. Physical shape, depth, dimensions, geographic distribution, continuous networks/intersections, extraction equipment and rate, deposit quantity/depletion threshold/recovery rate, charging efficiency, pricing, ownership, trade, disputes and discovery date unspecified. Re-seeding requires simultaneous equivalent release; no gradual substitute or economically sustainable programme inferred. Original complete transcript unavailable."
       ]
+    },
+    "science-and-technology": {
+      "sourcePath": "src/content/articles/science-and-technology.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "ffc04acea7f90cdeabc0305b2fa7dc0f61ce7863",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        },
+        {
+          "date": "817 A.Di.",
+          "title": "The First Powered Underground Railways",
+          "id": "event-111"
+        },
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1368 A.Di.",
+          "title": "The First Practical Dwarven Automobile",
+          "id": "event-146"
+        },
+        {
+          "date": "1551–1575 A.Di.",
+          "title": "The Emergence of Powered Aviation",
+          "id": "event-161"
+        },
+        {
+          "date": "1641–1665 A.Di.",
+          "title": "The Expansion of Civilian Mechanisation",
+          "id": "event-177"
+        },
+        {
+          "date": "1701–1720 A.Di.",
+          "title": "The Expansion of Modern Industry",
+          "id": "event-184"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and developments follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The Batch 08 source inventory distinguishes recovered user-attributed conversation summaries, existing repository articles and provisional earlier project summaries. Existing articles on the Gnomes, Dwarves, Mermaids, magic, mana containers and the contemporary setting provide supplementary context.\n\nThe technical inventory is not a complete original transcript or verbatim codex. This article retains draft status. Its field-based organisation is editorial. The Volume Engine and other incompletely recovered engineering details are identified as provisional rather than independently authenticated mechanics. No new technological specifications, invention dates, network protocols, production quantities or geographical industrial sites are assigned.",
+      "withheld": [
+        "Original external Earth comparison (late 1920s to mid-1930s) retained as internal setting benchmark in original frontmatter and baseline, not in-world geography. Batch 08 contains attributed summaries and provisional project summaries, not full transcript/codex. Volume Engine internal proposal remains provisional; no inferred specifications, exact invention dates, network protocols, production quantities or industrial sites. Separate Aux Computer invention date and railway transition dates unknown. No equivalence between conventional supporting stages and Dwarven specialised manufacturing."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Science and Technology of the Known World\"\nsummary: \"An overview of the magical, mechanical and biological technologies of the Known World, their historical development and their coexistence in 1762 A.Di.\"\nsection: magic-technology\nstatus: placeholder\ninfobox:\n  \"Contemporary reference\": \"1762 A.Di.\"\n  \"Comparative industrial level\": \"Late 1920s to mid-1930s Earth technology\"\n  \"Major engineering traditions\": \"Gnomish magi-technology; Dwarven manufacturing; Elven magical engineering; Mermaid biological technology\"\n  \"Communications\": \"Aux systems; conventional radio\"\n  \"Transportation\": \"Railways; automobiles; powered aircraft; aquatic biological transport\"\nrelated:\n  - gnomes\n  - dwarves\n  - mermaids\n  - magic-and-mana\n  - mana-containers\n  - age-of-gunpowder\n  - galatonia-in-1762\n  - master-historical-chronology\n  - gnomish-magi-technology\n  - golems\n  - aux-letter-sender\n  - aux-computer\n  - aux-communications-networks\n  - radio-communications\n  - dwarven-manufacturing-and-metallurgy\n  - dwarven-railways\n  - automobiles\n  - powered-aviation\n  - volume-engine\n  - mermaid-biological-technology\n  - industrial-development-and-technical-exchange\n  - military-institutions\n  - archon-armed-forces\n  - archon-infantry-doctrine\n  - military-technology-and-equipment\n---\n"
+    },
+    "gnomish-magi-technology": {
+      "sourcePath": "src/content/articles/gnomish-magi-technology.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "422b049c658f8302a9d52dd67d99bb058cbc26b2",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "480–560 A.Di.",
+          "title": "The Emergence of Specialist Blocs",
+          "id": "event-088"
+        },
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1320–1380 A.Di.",
+          "title": "The Integration of Golems and Gunpowder",
+          "id": "event-144"
+        },
+        {
+          "date": "1477–1500 A.Di.",
+          "title": "The Postwar Industrial Expansion",
+          "id": "event-155"
+        },
+        {
+          "date": "1701–1720 A.Di.",
+          "title": "The Expansion of Modern Industry",
+          "id": "event-184"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and developments follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The existing Gnomes, Cradle Parliament, Inked Magic and Mana Containers articles provide the principal supplementary accounts of cultural, institutional and magical principles. The Batch 07 and Batch 08 source inventories record user-attributed summaries concerning Inked Magic, Aux mimicry and the development of computation.\n\nThis article retains draft status. Complete original technical transcripts and verbatim codex texts have not been independently recovered. Specific Golem controls are addressed in the dedicated Golems article; Aux hardware and network protocols require further source review. No new invention dates, engineering specifications, industrial institutions or magical mechanisms are introduced.",
+      "withheld": [
+        "Incomplete original technical transcripts/codexes; inventory retains source attributions. Lost/recovered technology catalogue, universal Golem interfaces, exact Aux Computer invention date, provisional hardware, memory, addressing and network protocols unspecified pending dedicated review. No assumption of physical ink cable, Gnomish invention of mana storage, all machines powered by mana, centralised industry or equal access."
+      ]
+    },
+    "golems": {
+      "sourcePath": "src/content/articles/golems.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "d5a35facdb08b4e61b1dadd58ba5d749fa3a6bfd",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "350–150 B.A.",
+          "title": "The First Demonic Incursion",
+          "id": "event-050"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "1320–1380 A.Di.",
+          "title": "The Integration of Golems and Gunpowder",
+          "id": "event-144"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and events follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Targeted recovery of user-authored statements from the Gnomes discussion of 19 November 2026 (09:13–09:28 UTC) establishes early Golem use, material and maintenance constraints and their relationship to labour arrangements. Recovered user-authored statements from the technology discussion of 23 November 2026 (11:07–11:10 UTC) establish the control station, mana receiver, haptic glove interface, limited automatic assistance, internal mana containers and the normal operator arrangement. The Batch 08 source inventory records these recovered details.\n\nThe retrieved material includes attributed excerpts and summaries rather than a complete original transcript or independently authenticated verbatim codex. The article retains draft status. No new construction mechanisms, performance specifications, autonomous intelligence, invention dates or military equipment configurations are introduced.",
+      "withheld": [
+        "Attributed excerpts/summaries, not complete original transcript/codex. Exact material composition, joint designs, payload, range, interface protocols, signal encoding, frequency, gesture vocabulary, receiver construction, capacity, endurance, consumption and actuator details unspecified. Modern military control not assumed for early or civilian constructs; no autonomous intelligence or independent judgement inferred. Receiver not power source. Human labour economics not justification for indenture."
+      ]
+    },
+    "aux-letter-sender": {
+      "sourcePath": "src/content/articles/aux-letter-sender.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "db83dd43cf57bad13ff9934e6a6f46d961994390",
+      "historicalReferences": [
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "180–260 A.Di.",
+          "title": "The Rise of Gnomish Ideological Unions",
+          "id": "event-071"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "340–400 A.Di.",
+          "title": "The Emergence of Gnomish Parties",
+          "id": "event-079"
+        },
+        {
+          "date": "400–480 A.Di.",
+          "title": "The Institutionalisation of the Cradle Parliament",
+          "id": "event-083"
+        },
+        {
+          "date": "480–560 A.Di.",
+          "title": "The Emergence of Specialist Blocs",
+          "id": "event-088"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and developments follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). A targeted retrieval during TEC004 migration recovered an attributed user statement from the Gnomes discussion of 19 November 2026 at 11:08 UTC, describing the magical telegram, its two connected pieces of paper, transmitted writing and its institutional significance. The Batch 07 and Batch 08 inventories preserve an earlier attributed technology-discussion summary of 21 November 2026 at 18:21 UTC concerning inked connections, mimicry and replies. The latter passage was not independently recovered in this migration. Existing Gnomes, Cradle Parliament, Inked Magic and Gnomish Magi-Technology articles provide supplementary context.\n\nThe recovered material consists of attributed conversation facts and summaries rather than a complete transcript or independently authenticated verbatim codex. This article retains draft status. No new technical specifications, network protocols, sound-transmission mechanisms or precise invention dates are assigned.",
+      "withheld": [
+        "Direct attributed original two-sheet magical telegram excerpt recovered; mimicry and reply details retained from Batch 08 attributed summary, not independently recovered full passage. Exact linking device, inscriptions, mana cost, range, speed, encryption, addressing, multi-sheet links, power supply, physical cable requirement and manufacture unspecified. Sound-transmission details remain unverified in this source, reserved for dedicated network review. Mimicry not fifth formal discipline; no separate Aux Computer date inferred."
+      ]
     }
   }
 }
