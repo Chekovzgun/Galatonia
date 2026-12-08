@@ -9,7 +9,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 | R01 Work plan and ledger | Complete |
 | R02 Global design and public notices | Complete |
 | R03 Homepage and article pilot | Complete |
-| R04 Foundational and historical content | Calendar approval received in part; refinement pending |
+| R04 Foundational and historical content | Editorial review complete; CI pending |
 | R05 Peoples, nations and geography | In progress |
 | R06 Religion, magic and technology | Pending |
 | R07 Military institutions and equipment | Pending |
@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 27 / 144 (20 previously reviewed, plus seven principal peoples articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Add article IDs and individual source/revision notes, including original event IDs removed from reader-facing tables and reasons for withholding unverified assertions. Baseline Git commit preserves all original article files.
+Fully reviewed: 30 / 144 (27 previously reviewed, plus three calendar articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -138,3 +138,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - Author supplied a screenshot of the last message in the previous chat: "The months and the days are approved". Record this as explicit approval of the proposed twelve months and seven weekdays, including their existing order and ordinary month durations. Exact spellings: Aurelis, Vaelis, Thalen, Elaris, Sylven, Lumeris, Solanis, Avaris, Serath, Velaris, Morven, Nivaris; Dawneday, Earthday, Forgeday, Tideday, Starday, Hearthday, Restday. No new names or dates introduced. Distinguish proposed leap-year calculation, proposed exact epoch date, unassigned epoch weekday and B.A. leap treatment from the approved month and weekday scheme; do not infer separate approval for those mechanics. Retain source proposal internally and do not assign historical month/day values. Calendar configuration remains unchanged until safe implementation is validated.
 - Workflow 48004934400 failed at test:site because the expanded reference-count roster contained one extra closing bracket; unit tests, build and 157 generated routes succeeded. cab71a5b2c4818f32fbc14cf63e9682b3cc90435 removes the extra bracket without changing assertion coverage or article data. Confirm exact latest head CI before further article changes.
 - Next: prioritise the three deferred R04 calendar articles and consider partial calendar presentation without unapproved mechanics once CI passes. Then resume R05 remaining peoples. 27/144 source-level reviewed; PR #15 draft, production unchanged. No visual QA performed.
+
+## Manual session 10 — Calendar refinement
+
+- Exact prior head efb9d9b4fe1217cd2f85ed0a4c552760fd60bab4 passed workflow 48006250495, including repaired R05 test roster.
+- 5da199628fcd51f5df89c10279a9dba870220b85: refined concordant-calendar, months-of-the-year and days-of-the-week using explicitly approved twelve month names, ordinary lengths and seven weekdays. Preserved original source blobs, full proposal text, approval and withheld details internally; retained existing status metadata and related lists. Display approved static calendar reference on calendar route; configured remains false, epoch/leapRule null, so year-specific calculations remain disabled. No historical event dates changed. Omit unapproved exact epoch date, epoch weekday, day-hour convention, leap rules, seasonal/regional claims; preserve original proposal and leap arithmetic in internal records. Independently checked source SHAs, full original proposal, relationships, 365-day sum, and unchanged timeline and canonical records blobs. New tests retain original proposal arithmetic and check static reference and disabled date calculations.
+- 30/144 source-level reviewed. R04 editorial work complete subject to CI; unapproved mechanics are recorded deferred canon decisions, not further editorial work. R05 remains in progress; next cohort world-tree, great-human-diaspora, lumos, paradisians, sofogos, ozimanthus, forusins, lekoa, oceanic-mermaids, river-mermaids, bounded according to tool limits. Verify exact latest head CI before advancing. PR #15 draft; production unchanged. Browser QA deferred to R09.
