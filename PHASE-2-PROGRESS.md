@@ -14,8 +14,8 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 | R06 Religion, magic and technology | Complete |
 | R07 Military institutions and equipment | Complete — CI passed |
 | R08 Historical figures and remaining pages | Complete — CI passed |
-| R09 Whole-site quality assurance | Complete — CI #166 passed |
-| R10 Consolidation and review handover | In progress — final handover CI pending |
+| R09 Whole-site quality assurance | Complete — calendar revalidation CI #168 passed |
+| R10 Consolidation and review handover | Complete — application and handover validated; release-head CI gate pending |
 
 ## Article tracker
 
@@ -438,3 +438,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - Handover head 5e9a5c6fe28bf704fcb0e07a3ae1461b42811764 passed CI #167 (run 48169277746). Author explicitly approved the original calendar proposals on 2026-12-09: “Just take the proposals for the calendar as canon. Continue”. Recovered proposal and retained verbatim ledger establish epoch 1 Aurelis, 1 A.Di.; 24-hour day, 365/366-day solar year, Vaelis leap day, A.Di. divisibility by 4 except centuries unless divisible by 400. Neither epoch weekday nor retrospective B.A. leap rule was specified; no additional canon inferred.
 - Updated configuration, A.Di. year-length calculator, six relevant articles, original-proposal approval records and targeted unit/static/browser assertions. Retained baseline article statuses as migration metadata, source blobs, existing relationships, 200-event master chronology and 1,347 mappings unchanged. Canonical date precision is stated in prose for Aurora; existing year-only chronology labels remain intact. Prior validation evidence remains historical; new CI must pass before R10 closure.
 - Next: verify new exact head, address any failures and present final review. PR #15 remains draft; no production deployment without explicit approval.
+
+## Manual session 79 — R10 completion and release review gate
+
+- Exact application/calendar amendment head 9a4744cb83d7dc4f35c3cc57dbde766195421ccb passed workflow 48170268820 (#168), build job 147846043164. Unit, build, static, baseline, interactive calendar, search, reference, desktop, mobile, reading-mode and whole-site browser tests succeeded. All 157 routes and 314 page visits passed; 9,163 internal link occurrences and 3,236 fragment occurrences checked. Historical preservation counts remain 144 original blobs, 1,347 historical rows, 2,380 relationships and 200 events. Deployment skipped. Earlier handover head 5e9a5c6fe28bf704fcb0e07a3ae1461b42811764 also passed CI #167.
+- Confirmed the original November 25 proposal included a solar calendar of ancient Elven origin with a Daelilaian precursor, so those approved descriptions are retained. No additional calendar canon inferred. Epoch weekday and B.A. leap rule remain unspecified.
+- Updated only the three root-level Phase II documents with final validated results and release checklist. R01–R10 deliverables complete; this documentation-only closure commit requires exact-head CI before release. No further substantive changes or repeated ledger commits merely to record CI are needed. Stop at review gate; author must explicitly approve merge and production verification. PR #15 remains draft and main unchanged.

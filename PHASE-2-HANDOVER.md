@@ -2,7 +2,7 @@
 
 ## Review status
 
-Draft [PR #15](https://github.com/Chekovzgun/Galatonia/pull/15), branch `refinement/phase-2-encyclopaedia`. Original production baseline `1ca4737195b4be92e7cf30fe0763f6002f322ea1`. R01–R09 complete. R10 documentation prepared; exact handover commit must pass CI before the branch is considered review-ready. No production changes are authorised by this document.
+Draft [PR #15](https://github.com/Chekovzgun/Galatonia/pull/15), branch `refinement/phase-2-encyclopaedia`. Original production baseline `1ca4737195b4be92e7cf30fe0763f6002f322ea1`. R01–R10 deliverables complete. The calendar amendment and prior handover passed CI. The documentation-only closure commit must pass exact-head CI before release; do not make additional documentation commits merely to record that result. No production changes are authorised by this document.
 
 ## Delivery
 
@@ -10,11 +10,11 @@ Draft [PR #15](https://github.com/Chekovzgun/Galatonia/pull/15), branch `refinem
 - Warm parchment default, optional persistent warm dark reading mode, responsive portal and navigation, article fact panels, length-aware contents, local table scrolling and curated related links.
 - Public editorial and migration terminology removed from reader-visible copy; original article statuses, sections and relationship graph preserved internally. No new routes or artwork. Calendar mechanics adopted by explicit author approval on 2026-12-09.
 - Exact 1,347 historical mappings and 2,380 reciprocal relationship references retained. The 200-event, 15-era chronology and original gallery/chronology source data are preserved.
-- Search, timeline filters and direct event links, archive associations, calendar reference pages and atlas reference links validated. The map retains its neutral reference fallback; approved A.Di. year-length calculator added after the earlier validation checkpoint and awaits new CI.
+- Search, timeline filters and direct event links, archive associations, calendar reference pages and atlas reference links validated. The map retains its neutral reference fallback; approved A.Di. year-length calculator validated, including century exceptions, invalid year handling and retained reference links.
 
 ## Verified evidence
 
-Application/test checkpoint: `4f0bb2d93fb2a15f835fbe35fd4e9ec63f068369`. [CI #166](https://github.com/Chekovzgun/Galatonia/actions/runs/48164176200), build job 147824424219: success; deployment skipped.
+Application/test checkpoint: `9a4744cb83d7dc4f35c3cc57dbde766195421ccb`. [CI #168](https://github.com/Chekovzgun/Galatonia/actions/runs/48170268820), build job 147846043164: success; deployment skipped. Prior handover [CI #167](https://github.com/Chekovzgun/Galatonia/actions/runs/48169277746) also passed.
 
 | Test | Result |
 | --- | --- |
@@ -22,13 +22,13 @@ Application/test checkpoint: `4f0bb2d93fb2a15f835fbe35fd4e9ec63f068369`. [CI #16
 | Static rendered pages | 157 |
 | Search | 145 indexed articles; six representative queries and absent exact query |
 | Timeline | 200 records, 15 eras, nine filter combinations, deep links and reset |
-| Calendar and visual archives | 12 months, seven weekdays, 365-day ordinary year; five collections and 17 associations |
+| Calendar and visual archives | 12 months, seven weekdays, 365/366-day years, interactive A.Di. year lengths and century rules; five collections and 17 associations |
 | Desktop sample | 20 configurations at 1440 and 1024 px |
 | Mobile sample | 30 configurations at 320, 390 and 768 px |
 | Reading mode | Keyboard navigation, persistent theme, disclosures, keyboard table scrolling, JS-disabled fallback |
-| Whole-site browser regression | 314 successful visits at 1440 and 390 px; 9,162 internal link occurrences, 3,235 fragment occurrences; zero failures |
+| Whole-site browser regression | 314 successful visits at 1440 and 390 px; 9,163 internal link occurrences, 3,236 fragment occurrences; zero failures |
 
-[Final regression report archive](https://github.com/Chekovzgun/Galatonia/actions/runs/48164176200/artifacts/16217528607) (JSON inspected; maximum document width equals viewport in both configurations). Screenshot evidence: [desktop](https://github.com/Chekovzgun/Galatonia/actions/runs/48164176200/artifacts/16217258816), [mobile](https://github.com/Chekovzgun/Galatonia/actions/runs/48164176200/artifacts/16217428521), [reading modes](https://github.com/Chekovzgun/Galatonia/actions/runs/48164176200/artifacts/16217378606). Artifacts are time-limited (14 days); earlier corrected screenshots reviewed in sessions 69, 73 and 74. Visual sampling is not an exhaustive screenshot review of all routes; browser checks use Chromium and do not establish universal device compatibility or comprehensive WCAG compliance.
+[Final regression report archive](https://github.com/Chekovzgun/Galatonia/actions/runs/48170268820/artifacts/16220873005) (latest counts confirmed from successful CI logs). Screenshot evidence: [desktop](https://github.com/Chekovzgun/Galatonia/actions/runs/48170268820/artifacts/16220842996), [mobile](https://github.com/Chekovzgun/Galatonia/actions/runs/48170268820/artifacts/16220927878), [reading modes](https://github.com/Chekovzgun/Galatonia/actions/runs/48170268820/artifacts/16221097644). Artifacts are time-limited (14 days); earlier corrected screenshots reviewed in sessions 69, 73 and 74. Visual sampling is not an exhaustive screenshot review of all routes; browser checks use Chromium and do not establish universal device compatibility or comprehensive WCAG compliance.
 
 ## Representative before/after review
 

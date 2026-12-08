@@ -32,7 +32,7 @@ Baseline: production commit 1ca4737195b4be92e7cf30fe0763f6002f322ea1, 144 migrat
 | R07 | Military institutions and equipment | Complete |
 | R08 | Historical figures, all remaining articles, sections, archive/search/tool copy | Complete |
 | R09 | Curated related links, historical citations, mobile and desktop QA, search/link tests, whole-site editorial audit | Complete |
-| R10 | Consolidation, final PR CI on exact head and review handover | In progress — final handover CI pending |
+| R10 | Consolidation, final PR CI on exact head and review handover | Complete — validated deliverables; release-head CI gate pending |
 
 Use the actual article roster in scripts/check-site.mjs, reconcile all 144 migrated articles exactly once in a progress ledger; also review history-index and other generated pages. Re-read each source before editing. Bounded cohorts (roughly 6–12 articles per iteration, adjusted to tool limits). Preserve original Markdown in baseline Git commit; record removed uncertain details and historical event IDs with exact original source path/commit in internal notes as each article is migrated. Never count a partial article as complete. Track blockers and next exact cohort in repository progress ledger. For existing tests dependent on editorial prose or historical row format, update assertions only with corresponding source changes: validate preserved facts, exact timeline/calendar data and retained internal event mappings, avoid weakening unrelated checks. Add rendered HTML checks for development-language regressions without catching legitimate in-world references.
 
