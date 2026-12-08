@@ -6039,6 +6039,229 @@
         "User-attributed statements 24 Nov 2026 09:12:13, 09:13:13, 09:14:26 UTC establish Archon origin, hybrid nature, propellers, greater thrust/larger operations. Assistant proposal 09:14:28 UTC: conventional internal-combustion engine mechanically driving propeller; Inked Magic augmenting airflow/thrust through atmospheric mana manipulation; dedicated mana container supplying inscriptions; separate airframe weight reduction. Explicit approval of each component not independently verified; retain proposal and original frontmatter in ledger and baseline, withhold from public article until approval. No new cycles, fuel, air volume, motor details, performance, universal installation, weight-reduction requirement, foreign availability or invention date."
       ],
       "originalFrontmatter": "---\ntitle: \"Volume Engine\"\nsummary: \"The Archon Sphere's hybrid propeller-driven aviation engine, developed to overcome the limited scalability of earlier Gnomish magical flight.\"\nsection: magic-technology\nstatus: placeholder\ninfobox:\n  \"Developer\": \"Archon Sphere\"\n  \"Classification\": \"Hybrid aircraft propulsion\"\n  \"Propulsion configuration\": \"Propeller-driven\"\n  \"Development objective\": \"Greater thrust and larger aviation operations\"\n  \"Proposed mechanism\": \"Conventional combustion with mana-assisted airflow\"\n  \"Invention date\": \"Not established\"\nrelated:\n  - science-and-technology\n  - powered-aviation\n  - archon-sphere\n  - inked-magic\n  - mana-containers\n  - gnomish-magi-technology\n  - master-historical-chronology\n  - military-transport-and-mechanisation\n---\n"
+    },
+    "mermaid-biological-technology": {
+      "sourcePath": "src/content/articles/mermaid-biological-technology.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "07f5f70ab346aeac46652a8d977cdc512055723c",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6400–5900 B.A.",
+          "title": "The Restoration of Aquatic Husbandry",
+          "id": "event-006"
+        },
+        {
+          "date": "5800 B.A.",
+          "title": "The First Great Reef Cities",
+          "id": "event-009"
+        },
+        {
+          "date": "5500–4900 B.A.",
+          "title": "The Age of Wandering Matriarchs",
+          "id": "event-010"
+        },
+        {
+          "date": "3400–3250 B.A.",
+          "title": "The Development of Living Arsenals",
+          "id": "event-021"
+        },
+        {
+          "date": "1900 B.A.",
+          "title": "The Riverine Trading Passages",
+          "id": "event-034"
+        },
+        {
+          "date": "1350–1150 B.A.",
+          "title": "The Era of Maritime Accommodation",
+          "id": "event-040"
+        },
+        {
+          "date": "829 A.Di.",
+          "title": "The Confluence Trade Agreements",
+          "id": "event-112"
+        },
+        {
+          "date": "1042 A.Di.",
+          "title": "The Great Coral Restoration",
+          "id": "event-129"
+        },
+        {
+          "date": "1158–1230 A.Di.",
+          "title": "The Aquatic Response to Gunpowder",
+          "id": "event-134"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1438–1460 A.Di.",
+          "title": "The Growth of Hybrid Transport",
+          "id": "event-149"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1656 A.Di.",
+          "title": "The Modernisation of the Mesomaic Fleet",
+          "id": "event-179"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Existing repository articles on the Mermaids, Oceanic Mermaids, River Mermaids, Mesomaic Matriarchy and Thalassian Concord provide supplementary cultural and political context.\n\nRecovered user-attributed statements from the Mermaid discussion of 20 November 2026 establish the cultivation of aquatic organisms for specialised applications, long flat stingrays bred for transportation, settlement in caves, reefs and underwater ruins, and the incorporation of selected surface technologies into biological systems. The recovered material also establishes the saltwater and freshwater distinction between the two Mermaid populations of the same species.\n\nThe recovered statements are attributed summaries rather than a complete authenticated transcript. The master chronology controls historical dates; dates proposed in earlier racial histories are not substituted for the definitive chronology.\n\nThis article retains draft status. No new organisms, species names, breeding methods, genetic mechanisms, technical specifications or industrial locations are assigned. See [Mermaid Aquatic Military Equipment](/Galatonia/articles/mermaid-aquatic-military-equipment/) for the dedicated military equipment reference.",
+      "withheld": [
+        "Original Mermaid discussion attributed summaries rather than complete authenticated transcript. No new organisms or species names, breeding procedures, artificial genetic engineering or magical modification mechanisms, carrying capacities, feeding, training, endurance, commercial ownership, universal freshwater/marine organism distribution, uniform Mesomaic practices, underwater engines, power sources, corrosion prevention, mechanical interfaces or industrial locations inferred. Stingray analogy describes transport function only. Preserve canonical dates and differentiated Oceanic/River practices; voluntary Confluence agreements and uneven adoption retained."
+      ]
+    },
+    "industrial-development-and-technical-exchange": {
+      "sourcePath": "src/content/articles/industrial-development-and-technical-exchange.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "fd4088077cf308d8e3d5ea6a67616bb6c58b6663",
+      "historicalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "480–560 A.Di.",
+          "title": "The Emergence of Specialist Blocs",
+          "id": "event-088"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        },
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1400–1470 A.Di.",
+          "title": "The Expansion of Industrial Competition",
+          "id": "event-148"
+        },
+        {
+          "date": "1477–1500 A.Di.",
+          "title": "The Postwar Industrial Expansion",
+          "id": "event-155"
+        },
+        {
+          "date": "1519–1557 A.Di.",
+          "title": "The Expansion of International Machinery Trade",
+          "id": "event-159"
+        },
+        {
+          "date": "1547 A.Di.",
+          "title": "The Confluence Industrial Disputes",
+          "id": "event-160"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1641–1665 A.Di.",
+          "title": "The Expansion of Civilian Mechanisation",
+          "id": "event-177"
+        },
+        {
+          "date": "1644 A.Di.",
+          "title": "The Council of Commercial Neutrality",
+          "id": "event-178"
+        },
+        {
+          "date": "1701–1720 A.Di.",
+          "title": "The Expansion of Modern Industry",
+          "id": "event-184"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1754 A.Di.",
+          "title": "The Council of Industrial Cooperation",
+          "id": "event-194"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). This article synthesises its industrial, commercial and technical milestones with the existing cultural and institutional references and the specialised Batch 08 technology articles.\n\nThe Batch 08 source inventory distinguishes recovered user-attributed material, repository-level supplementary accounts and provisional engineering proposals. The present synthesis does not constitute independent recovery of additional original conversation passages. The Batch 08 reconciliation preserves the three ancestral arts as the foundation of Dwarven manufacture while recognising mechanised supporting operations in the definitive chronology.\n\nThis article retains draft status. No new historical events, industrial institutions, trade agreements, manufacturing specifications, economic statistics or national industrial rankings are assigned.",
+      "withheld": [
+        "Original Earth comparison late 1920s to mid-1930s retained internally in exact original frontmatter and baseline, not public prose. Synthesis of canonical chronology and existing Batch 08 materials, not additional original transcript recovery. No new events, industrial institutions, trade agreements, specifications, economic statistics, production volumes, licensing regimes, uniform ownership, universal trade authority or ranking. Preserve three ancestral arts as ordinary Dwarven manufacture, machinery supporting stages only; separate ethnocultural groups from sovereign political industries."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Industrial Development and Technical Exchange\"\nsummary: \"The historical development of industrial production, engineering standards, machinery trade and technological cooperation among the civilisations of the Known World.\"\nsection: magic-technology\nstatus: placeholder\ninfobox:\n  \"Scope\": \"Industrial history and international technical exchange\"\n  \"Principal traditions\": \"Gnomish magi-technology; Dwarven metallurgy; Elven magical engineering; Mermaid biological husbandry; Human engineering\"\n  \"Major period of technical exchange\": \"1041–1080 A.Di.\"\n  \"Expansion of international machinery trade\": \"1519–1557 A.Di.\"\n  \"Expansion of modern industry\": \"1701–1720 A.Di.\"\n  \"Contemporary technological level\": \"Broadly comparable to Earth's late 1920s through mid-1930s\"\nrelated:\n  - science-and-technology\n  - gnomish-magi-technology\n  - dwarven-manufacturing-and-metallurgy\n  - mermaid-biological-technology\n  - dwarven-railways\n  - automobiles\n  - powered-aviation\n  - radio-communications\n  - age-of-gunpowder\n  - cradle-parliament\n  - council-of-city-elders\n  - galatonia-in-1762\n  - master-historical-chronology\n  - military-technology-and-equipment\n  - military-transport-and-mechanisation\n---\n"
     }
   }
 }
