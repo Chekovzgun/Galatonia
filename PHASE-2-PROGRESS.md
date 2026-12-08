@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 8 / 144 (Ka12 RICA, Archon Sphere and six foundational articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Add article IDs and individual source/revision notes, including original event IDs removed from reader-facing tables and reasons for withholding unverified assertions. Baseline Git commit preserves all original article files.
+Fully reviewed: 14 / 144 (two editorial pilots, ten foundational articles, dating conventions and historical eras; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Add article IDs and individual source/revision notes, including original event IDs removed from reader-facing tables and reasons for withholding unverified assertions. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -100,3 +100,18 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - 6b0d9c4: extend exact expected mapping counts, editorial-language and retained chronology checks; validate key foundational facts. Existing tests retained.
 - Independently compared each of the six exact baseline blobs and historical row mappings against ledger; all match, reciprocal related metadata unchanged, no tested editorial phrase regressions in source. No changes to timeline or calendar data, routes, artwork or canon. Latest CI pending; rendered visual QA deferred to R09.
 - Next: verify latest head CI, then remaining foundational articles (aurora, beginning-of-recorded-history, age-of-gunpowder, galatonia-in-1762) and suitable historical/calendar articles; inspect Aurora-specific tests before revising. Preserve useful chronologies, exact source text requirements and genuine historical uncertainty. R01–R03 complete; R04 ongoing; 8/144 reviewed. PR #15 remains draft; production unchanged.
+
+## Manual session 07 — Foundational history cohort II and chronology reference
+
+- Exact previous head 19b3267041088c1d3ca7f02bc79b7e695e6c5522 passed workflow 48000229510 (#59). R04 continues.
+- 6938086: preserve six more exact baseline source blobs and editorial records, including 36 original historical mappings. Cumulative ledger: 14 articles, 125 mappings.
+- 8563591: aurora — immersive biography, retains historical context without assigning personal participation in pre-alliance events; preserves unknown circumstances and fate; twelve event mappings retained internally.
+- d54d226: beginning-of-recorded-history — retain epoch, dating examples, earlier written/oral traditions and political transition; no precise epoch day or new calendar mechanics asserted.
+- 551c28a: age-of-gunpowder — preserve all ten chronological rows and era boundaries; distinguish modern technological legacy from the historical era.
+- 8aa6330: galatonia-in-1762 — retitle display to The Known World in 1762 A.Di., stable route; preserve geopolitical, technological and cultural descriptions, remove real-world comparison and storyline framing, incorporate selected late events in prose.
+- e3e1d46: dating-conventions — retain exact abbreviations, no year zero, chronological intervals and examples, remove source-administration and proposal discussion.
+- 737abdf: historical-eras — retain all 15 era names/ranges/entry counts and summaries; remove project and real-world framing.
+- 74cab92: extend historical mapping checks, adapt Aurora-specific checks to factual prose and non-rendered mappings, preserve exact period chronology and date arithmetic tests. No unrelated validations removed.
+- Independently re-read six baseline files: source blob SHAs, historical mappings and reciprocal related lists match; no tested public editorial phrase regressions. All ten foundational articles now reviewed. Latest CI pending; no visual browser verification performed.
+- Canon decision deferred: concordant-calendar, months-of-the-year and days-of-the-week explicitly document unapproved calendar proposals (12 names/lengths, seven weekday names, leap rule, proposed 1 Aurelis epoch day; epoch weekday unassigned). These three articles remain unchanged and are NOT counted as refined. Do not promote proposals to canon or alter active calendar configuration without explicit approval. Need later decision whether to approve the existing proposals or preserve them in non-rendered records and publish only established timekeeping facts. Continue independent work in the meantime.
+- Next: verify exact head CI, then review master-historical-chronology and five racial chronological articles, inspecting their full exact source material and tests before editing. Preserve every dated event and description; distinguish presentation-only wording from immutable source text. R04 remains open due to chronology work and calendar decision. PR #15 remains draft; main unchanged.
