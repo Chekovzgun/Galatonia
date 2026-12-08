@@ -8603,6 +8603,279 @@
         "Original summary-level magical enhancement and specialised equipment association retained in baseline and source record, not elaborated publicly. Fresh targeted search in original article did not recover original passages; their exact wording remains unverified. Monopoly is limited to the particular technology, not all ammunition or magical disciplines. No new specifications, quantities or dates."
       ],
       "originalFrontmatter": "---\ntitle: \"Loretician Magical Ammunition\"\nsummary: \"The specialised magical ammunition tradition of the Loretician Empire, distinguished by its combination of Inked and Formulaic Magic and its documented technological exclusivity.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Civilisation\": \"Loretician Empire\"\n  \"Classification\": \"Specialised magical ammunition\"\n  \"Magical disciplines\": \"Inked Magic and Formulaic Magic\"\n  \"Technological status\": \"Loretician monopoly (earlier source summaries)\"\n  \"Introduction date\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - loretician-firearms\n  - firearms-of-the-known-world\n  - loretician-empire\n  - loretician-military-institutions\n  - inked-magic\n  - formulaic-magic\n  - master-historical-chronology\n  - loretician-artillery-and-military-magic\n---\n"
+    },
+    "loretician-artillery-and-military-magic": {
+      "sourcePath": "src/content/articles/loretician-artillery-and-military-magic.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "952030857be34cfde6c2964f42e0017037e83fe4",
+      "historicalReferences": [
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1615 A.Di.",
+          "title": "The Expansion of Chemical and Artillery Warfare",
+          "id": "event-169"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "The initial migration recorded author-attributed source leads dated 24 November 2026 at 06:33:39 UTC, establishing magical ignition and the artillery corps as a subset of the Mage Corps; at 06:34:30 UTC, establishing conventional towed artillery and fictional earth-strut stabilisation; and at 09:00:28 UTC, establishing the Mage Corps substitution for infantry mortars and its cultural context. The earlier assistant consolidation at 09:17:05 UTC is a supplementary source lead, not independent confirmation. These are previously recorded summaries, not a complete original transcript. The precise artillery corps relationship remains provisional following the consolidation audit.\n\nThe existing national, institutional and comparative artillery articles provide supplementary context. Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/).\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new model designations, personnel establishments, manufacturers, specifications, equipment quantities or introduction dates are assigned. Detailed engineering and operating information is outside its descriptive scope.",
+      "withheld": [
+        "Precise artillery corps subordination to Mage Corps remains provisional. Original magical ignition and fictional earth-strut descriptions preserved in baseline; no model or establishment added."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Loretician Artillery and Military Magic\"\nsummary: \"The Loretician tradition of conventional towed artillery integrated with Incantation Magic, and the Mage Corps' distinct responsibilities for artillery and infantry support.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Civilisation\": \"Loretician Empire\"\n  \"Principal artillery category\": \"Conventional towed artillery\"\n  \"Magical discipline\": \"Incantation Magic\"\n  \"Institutional association\": \"Mage Corps\"\n  \"Infantry mortar tradition\": \"Mage Corps substitutes for conventional infantry mortars\"\n  \"Named artillery models\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - artillery-of-the-known-world\n  - loretician-empire\n  - loretician-military-institutions\n  - loretician-firearms\n  - loretician-magical-ammunition\n  - incantation-magic\n  - master-historical-chronology\n  - loretician-military-detection-systems\n---\n"
+    },
+    "loretician-military-detection-systems": {
+      "sourcePath": "src/content/articles/loretician-military-detection-systems.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "0fddf2187797bdb9ae4bd22debcd87372cc185ad",
+      "historicalReferences": [
+        {
+          "date": "1551–1575 A.Di.",
+          "title": "The Emergence of Powered Aviation",
+          "id": "event-161"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1666–1685 A.Di.",
+          "title": "The Expansion of Aviation",
+          "id": "event-180"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "The existing Loretician national and military institution articles establish the mapping origins, Formulaic Magic association and incorporation of Gnomish-derived Aux computing. The Batch 10 source inventory identifies the mana-net description as a provisional source lead. Earlier project-context summaries supply the radar analogy and four-mage staffing detail. The original conversation passages have not been independently recovered for this entry; the article relies on existing repository material and summaries rather than claiming fresh author testimony.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Historical references contextualise military-industrial development rather than date the detection system.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new model designations, performance characteristics, personnel establishments, operating procedures or introduction dates are assigned.",
+      "withheld": [
+        "Mana-net terminology and four-mage staffing remain provisional; radar analogy is not conventional radio-wave operation. Exact original passages not recovered."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Loretician Military Detection Systems\"\nsummary: \"The fictional Loretician detection tradition combining Formulaic Magic and Gnomish-derived Aux computing, originating in geographical mapping.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Civilisation\": \"Loretician Empire\"\n  \"Original application\": \"Geographical mapping\"\n  \"Magical discipline\": \"Formulaic Magic\"\n  \"Information processing\": \"Aux Computer\"\n  \"System description\": \"Mana-net (summary-level terminology)\"\n  \"Introduction date\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - loretician-empire\n  - loretician-military-institutions\n  - loretician-artillery-and-military-magic\n  - formulaic-magic\n  - aux-computer\n  - master-historical-chronology\n---\n"
+    },
+    "misan-military-equipment": {
+      "sourcePath": "src/content/articles/misan-military-equipment.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "de6b83d33fac7bb462dd40fb5ae1af5e74e69027",
+      "historicalReferences": [
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "762–810 A.Di.",
+          "title": "The Consolidation of the Misan Republic",
+          "id": "event-108"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1757 A.Di.",
+          "title": "The Misantha Border Incidents",
+          "id": "event-196"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "The existing Misan Republic and Misan Military Institutions articles establish the national, geographical and institutional context. The comparative firearms, artillery and military transport articles supply the established equipment categories. The Batch 10 source inventory records earlier attributed summaries from Explore World Technology on 23 November 2026 concerning Misanese mercenary-dependent equipment; earlier project-context summaries supply the more specific compact mortar-like description.\n\nThis migration relies upon the existing repository and project summaries. No newly recovered original conversation passage is claimed. The more specific equipment descriptions remain subject to verification against the original discussion.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The historical references contextualise institutional and industrial development rather than date individual equipment models.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new model names, manufacturers, technical specifications, allocations, operating procedures or introduction dates are assigned.",
+      "withheld": [
+        "Compact mortar-like description remains summary-level provenance. No universal procurement or inventory inferred; no newly recovered original conversation passage is claimed."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Misan Military Equipment\"\nsummary: \"The compact firearms, riverine equipment, tracked vehicles and comparatively small self-propelled artillery associated with the Misan Republic's mercenary military tradition.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Civilisation\": \"Misan Republic\"\n  \"Military tradition\": \"Substantial reliance upon mercenaries\"\n  \"Geographical emphasis\": \"Riverine defence\"\n  \"Firearm categories\": \"Compact rifles and boat carbines\"\n  \"Artillery tradition\": \"Comparatively small self-propelled platforms\"\n  \"Named equipment models\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - firearms-of-the-known-world\n  - artillery-of-the-known-world\n  - military-transport-and-mechanisation\n  - misan-republic\n  - misan-military-institutions\n  - misantha-river\n  - master-historical-chronology\n---\n"
+    },
+    "gnomish-military-golems": {
+      "sourcePath": "src/content/articles/gnomish-military-golems.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "5c093dad3cda089d83907509a464be9f44dbaf9a",
+      "historicalReferences": [
+        {
+          "date": "350–150 B.A.",
+          "title": "The First Demonic Incursion",
+          "id": "event-050"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1320–1380 A.Di.",
+          "title": "The Integration of Golems and Gunpowder",
+          "id": "event-144"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "The existing Golems and Gnomish Magi-Technology articles, together with their Batch 08 source inventory, record earlier author-attributed material from Explore World Technology on 23 November 2026 (11:07–11:10 UTC). This establishes the documented modern control, limited automatic assistance, internal mana supply and operator arrangement. Earlier project-context summaries supply the military heavy-weapon and tracked self-propelled artillery descriptions. The existing Gnomish Military Institutions article establishes the decentralised institutional context.\n\nThis migration relies on existing repository material and project summaries rather than newly recovered original conversation passages. The more specific military platform descriptions remain provisional pending direct-source verification.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Historical references contextualise engineering and institutional development rather than date individual models.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new model designations, manufacturers, weapon configurations, technical specifications, operational procedures, equipment allocations or introduction dates are assigned.",
+      "withheld": [
+        "Tracked artillery description remains a summary-level source lead. Original operator, receiver, interface and platform descriptions preserved in baseline; no central ownership or uniform configuration inferred."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Gnomish Military Golems\"\nsummary: \"The military constructs of the Gnomish engineering tradition, their documented operator-based control, internal mana supply and specialised military platforms.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Civilisation\": \"Gnomish civilisation\"\n  \"Engineering tradition\": \"Magi-technological constructs\"\n  \"Documented control\": \"Remote operator station and haptic gloves\"\n  \"Documented power supply\": \"Internal mana containers\"\n  \"Automatic assistance\": \"Limited balance and movement assistance\"\n  \"Institutional context\": \"Independent enterprises and specialist associations\"\n  \"Named military models\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - artillery-of-the-known-world\n  - gnomish-military-institutions\n  - golems\n  - gnomish-magi-technology\n  - mana-containers\n  - cradle-parliament\n  - master-historical-chronology\n---\n"
     }
   }
 }
