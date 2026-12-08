@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 135 / 144 (131 previously reviewed, plus four Archon and Loretician equipment articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
+Fully reviewed: 139 / 144 (135 previously reviewed, plus four Loretician, Misan and Gnomish equipment articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -316,3 +316,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - Exact previous head a3ef53848efeb5596e0dbb6bdd260b3edc085f83 passed workflow 48094894550.
 - f957c17719de95d14becae22b2749452f95ddb1d: refined ka10-carbine, archon-standard-rifleman-equipment, loretician-firearms and loretician-magical-ammunition. Preserved established identities, equipment categories, protective equipment, institutional associations and Loretician technological distinction and limited monopoly. Public descriptions condensed; original descriptions, kit discrepancy and source attributions preserved internally and in baseline. Uniform colours remain provisional pending visual reconciliation. Original full transcripts not independently recovered. All 25 historical mappings, original metadata, source blobs and body links independently verified; 13 affected direct source, ledger and link assertions passed precommit. No new specifications, quantities, artwork, dates or routes. Cumulative historical mappings retained: 1246.
 - 135/144 source-level reviewed; latest CI pending. R07 institutions 25/25; equipment 17/24, Archon catalogue 11/11. Next: verify exact head CI and refine the remaining Loretician and other equipment articles in bounded cohorts; then complete remaining article review. PR #15 draft, production unchanged; visual/device QA deferred to R09.
+
+## Manual session 40 — Loretician completion and national equipment
+
+- Exact previous head 1300388cb37a9301ee51833ac0a42de0bd9518e0 passed workflow 48095545333.
+- a35763bc3b94b3bc73b568885192fceac3888a29: refined loretician-artillery-and-military-magic, loretician-military-detection-systems, misan-military-equipment and gnomish-military-golems. Retained national technological identities, established institutional associations and distinct magical traditions. Preserved provisional artillery corps command relationship, mana-net terminology and staffing, Misan compact artillery description, and Gnomish tracked platform descriptions in the original baseline and internal records. All 45 historical mappings verified against canonical dates and titles and original baseline, all original body article links and related metadata preserved, 13 affected direct source/ledger assertions passed before commit. No new specifications, model names, staffing, introduction dates, artwork, routes or canon. Complete original conversation transcripts not independently recovered. Cumulative historical mappings retained: 1291.
+- 139/144 source-level reviewed; latest CI pending. R07 institutions 25/25; equipment 21/24, Loretician catalogue 4/4. Next: verify exact head CI, refine dwarven-defensive-equipment, algonian-military-equipment and mermaid-aquatic-military-equipment; then R08 remaining two historical figure articles. PR #15 draft, production unchanged; rendered visual/device QA deferred to R09.
