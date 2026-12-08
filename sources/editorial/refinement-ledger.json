@@ -4662,6 +4662,122 @@
       "withheld": [
         "Exact borders, inland extent, area, natural characteristics, labour organisation, legal status of particular communities, arena procedures, religious adoption, industries, agriculture, infrastructure, administration and contemporary diplomatic arrangements unspecified. No active war inferred. Preserve master map holdings and distinguish coastal from maritime domains."
       ]
+    },
+    "rukia": {
+      "sourcePath": "src/content/articles/rukia.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "eb9f8eefa615452f3aafd885e04b94836500a0f2",
+      "historicalReferences": [
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        },
+        {
+          "date": "1734 A.Di.",
+          "title": "The Strengthening of Algonian–Dwarven Friendship",
+          "id": "event-188"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical descriptions are retained where not contradicted by the source; original provenance remains in repository history. The master source confirms three fortified hilltop cities and Rukia as the capital. The precise relative hill positions are retained as working geography, not independently verified. Individual city foundation dates remain unspecified. The original master map image has not been independently inspected. Exact boundaries and other spatial details remain subject to map verification.",
+      "withheld": [
+        "The middle-hill position and exact three-hill arrangement are working geography from G009 not independently recovered or master-chronology-confirmed; preserve without public assertion, consistent with the Algonia and League articles. No orientation, elevation, separation, coordinates, boundaries, original city founding date, royal residence, municipal or religious institutions, demographic or economic specifics established. Original frontmatter retained."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Rukia\"\nsummary: \"The middle city of the Algonian Tri-City Kingdom's three-hill geographical arrangement and a holy city of Selemina.\"\nsection: geography\nstatus: placeholder\ninfobox:\n  \"Political entity\": \"Algonian Tri-City Kingdom\"\n  \"Geographical position\": \"Middle hill (working geography)\"\n  \"Religious significance\": \"Holy city of Selemina\"\n  \"Other constituent cities\": \"Sodono and Revitide\"\n  \"Capital status\": \"Capital of the Algonian Tri-City Kingdom\"\n  \"Settlement foundation\": \"Unassigned\"\n  \"Reference year\": \"1762 A.Di.\"\nrelated:\n  - algonian-tri-city-kingdom\n  - league-of-principalities\n  - sofogos\n  - humans\n  - great-human-diaspora\n  - geography-of-the-known-world\n  - atlas-of-the-known-world\n  - archon-territories\n  - galatonia-in-1762\n  - sodono\n  - revitide\n  - human-historical-chronology\n  - religion-and-pantheons\n  - seleminism\n  - algion\n---\n"
+    },
+    "sodono": {
+      "sourcePath": "src/content/articles/sodono.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "b9a26d5714c9f99dcf4ff86d2bdec4dfdfe76f26",
+      "historicalReferences": [
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical descriptions are retained where not contradicted by the source; original provenance remains in repository history. The master source confirms three fortified hilltop cities and Rukia as the capital. The precise relative hill positions are retained as working geography, not independently verified. Individual city foundation dates remain unspecified. The original master map image has not been independently inspected. Exact boundaries and other spatial details remain subject to map verification.",
+      "withheld": [
+        "Exact hill order and relative positions including the proposed middle hill for Rukia are unverified working geography from G009. Individual founding date, orientation, elevation, separation, urban boundaries, pre-kingdom political circumstances, administrative responsibilities, religious institutions, cultural practices, population, economic role, industries, military installations and infrastructure unspecified. Kingdom-level relationships not attributed specifically to Sodono. Original frontmatter retained."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Sodono\"\nsummary: \"One of the three constituent hill cities of the Algonian Tri-City Kingdom, alongside Rukia and Revitide.\"\nsection: geography\nstatus: placeholder\ninfobox:\n  \"Political entity\": \"Algonian Tri-City Kingdom\"\n  \"Geographical position\": \"One of the two remaining hills (working geography)\"\n  \"Other constituent cities\": \"Rukia and Revitide\"\n  \"Settlement foundation\": \"Unassigned\"\n  \"Reference year\": \"1762 A.Di.\"\nrelated:\n  - rukia\n  - algonian-tri-city-kingdom\n  - league-of-principalities\n  - sofogos\n  - humans\n  - great-human-diaspora\n  - geography-of-the-known-world\n  - atlas-of-the-known-world\n  - galatonia-in-1762\n  - revitide\n  - human-historical-chronology\n  - algion\n---\n"
+    },
+    "revitide": {
+      "sourcePath": "src/content/articles/revitide.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "ea8f00e153c5d150ff0dd219dd5774253ed4aecb",
+      "historicalReferences": [
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical descriptions are retained where not contradicted by the source; original provenance remains in repository history. The master source confirms three fortified hilltop cities and Rukia as the capital. The precise relative hill positions are retained as working geography, not independently verified. Individual city foundation dates remain unspecified. The original master map image has not been independently inspected. Exact boundaries and other spatial details remain subject to map verification.",
+      "withheld": [
+        "Exact three-hill arrangement and relative positions are unverified working geography from G009. No coastal, tidal or maritime connection inferred from the name. Individual foundation date, boundaries, elevations, separation, municipal functions, pre-kingdom circumstances, religious institutions, demographics, economic role, industries, military establishments and infrastructure unspecified. Kingdom-level relationships not attributed specifically to Revitide. Original frontmatter retained."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Revitide\"\nsummary: \"One of the three constituent hill cities of the Algonian Tri-City Kingdom, alongside Rukia and Sodono.\"\nsection: geography\nstatus: placeholder\ninfobox:\n  \"Political entity\": \"Algonian Tri-City Kingdom\"\n  \"Geographical position\": \"One of the two remaining hills (working geography)\"\n  \"Other constituent cities\": \"Rukia and Sodono\"\n  \"Settlement foundation\": \"Unassigned\"\n  \"Reference year\": \"1762 A.Di.\"\nrelated:\n  - rukia\n  - sodono\n  - algonian-tri-city-kingdom\n  - league-of-principalities\n  - sofogos\n  - humans\n  - great-human-diaspora\n  - geography-of-the-known-world\n  - atlas-of-the-known-world\n  - galatonia-in-1762\n  - human-historical-chronology\n  - algion\n---\n"
     }
   }
 }
