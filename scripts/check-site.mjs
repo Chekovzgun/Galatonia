@@ -171,7 +171,7 @@ function historicalRows(id, article) {
   for (const row of publicRows) assert.ok(rows.some(r => r[1]===row[1] && r[2]===row[2] && r[3]===row[3]));
   return rows;
 }
-for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24]]) {
+for (const [id, expectedCount] of [['ka12-rica',5],['archon-sphere',24],['galatonia',18],['book-of-all-things',2],['the-amalgamation',4],['racial-interpretations-of-the-amalgamation',3],['pre-recorded-history',18],['age-of-catastrophe',15]]) {
   assert.equal(refinementLedger[id].historicalReferences.length, expectedCount);
   const publicArticle = await sourceArticle(id);
   const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
@@ -837,3 +837,17 @@ assert.match(refinedArchon, /1274–1282 A\.Di\./);
 assert.match(refinedArchon, /1612–1620 A\.Di\./);
 assert.match(refinedArchon, /910 years/);
 console.log('Verified pilot article canon and preserved internal provenance.');
+
+// Foundational cohort: preserve chronology where it is intrinsically useful.
+for (const [id, count] of [['pre-recorded-history',18],['age-of-catastrophe',15]]) {
+  const source = await sourceArticle(id);
+  const rows = [...source.matchAll(/^\| ([^|\n]+) \| \[([^\]\n]+)\]\(\/Galatonia\/history\/#(event-\d{3})\) \|$/gm)];
+  assert.equal(rows.length, count);
+  assert.deepEqual(rows.map(row => row[3]), refinementLedger[id].historicalReferences.map(row => row.id));
+}
+assert.match(await sourceArticle('book-of-all-things'), /The cause of the Closing remains unknown/);
+assert.match(await sourceArticle('the-amalgamation'), /c\. 7000 B\.A\./);
+assert.match(await sourceArticle('pre-recorded-history'), /no intervening year zero between 1 B\.A\. and 1 A\.Di\./);
+assert.match(await sourceArticle('age-of-catastrophe'), /The Great Peace closes the Age of Catastrophe in 1 B\.A\./);
+assert.doesNotMatch(await sourceArticle('galatonia'), /storyline begins|Reference year/);
+console.log('Verified foundational cohort historical mappings and retained period chronologies.');
