@@ -28,3 +28,11 @@ The atlas article explicitly records that the original annotated map has not yet
 ## Acceptance and workflow
 
 Materialise candidate originals, inspect and compare against controlling references, exclude superseded or inaccurate revisions, record provenance and exact filenames, establish final roster, and integrate verified assets into archive and relevant article pages. Preserve existing chronology and calendar. Do not silently generate replacements or assert that a filename establishes approval. Verify asset transfer, image rendering, accessibility, links, build and CI before requesting explicit author approval for merge. No artwork uploaded or modified at this stage.
+
+## Infrastructure and recovery checkpoint
+
+Eight individual materialisation attempts (five cartographical files, two historical illustrations, one officer rank infographic) returned no artifacts and the same authorized raw-byte materialisation restriction. File records remain discoverable; neither original contents nor definitive versions have been verified. No images have been transferred to GitHub. An author-supplied upload of original files into the active conversation is a possible recovery route, subject to actual byte access and visual review. Do not replace originals by regeneration without author approval.
+
+The existing Gallery and Atlas components, article figure schema and archive section were inspected. The existing gallery and atlas image datasets remain empty. Added five editorial visual collections and seventeen article associations in src/data/visual-collections.json. The gallery displays collection links and an accurate empty-gallery notice; the shared article template renders backlinks to collection anchors. These 34 directed archive links are separate from the 2380 existing reciprocal article metadata references. No new article routes, historical events or calendar changes are intended. Extended scripts/check-site.mjs to check collection anchors, both directions of links, absence of irrelevant sections and gallery availability. CI execution remains pending.
+
+Infrastructure-only delivery is not equivalent to completed artwork migration. The outstanding originals, definitive map, exact insignia references and revision verification remain deferred until accessible. No final asset roster or count is asserted.
