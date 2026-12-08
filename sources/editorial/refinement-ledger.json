@@ -8420,6 +8420,189 @@
         "Original supplementary descriptions remain at codex-summary provenance level, not independently confirmed direct author statements. Manufacturer retained as provisional attribution. Original descriptions and establishment references remain in baseline and source record, not reproduced or extrapolated. Full original transcript not recovered."
       ],
       "originalFrontmatter": "---\ntitle: \"Ka48 RUDMIG\"\nsummary: \"The Ka48 Rudinsger Medium Infantry Gun MIM, a fictional Archon medium infantry mortar associated with the battalion's Medium Mortar Platoon.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Full designation\": \"Ka48 Rudinsger Medium Infantry Gun (RUDMIG) MIM\"\n  \"Classification\": \"Medium infantry mortar\"\n  \"Origin\": \"Archon Sphere\"\n  \"Manufacturer\": \"Rudinsger (earlier codex attribution)\"\n  \"Associated formation\": \"Medium Mortar Platoon\"\n  \"Introduction date\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - archon-military-equipment\n  - artillery-of-the-known-world\n  - archon-combat-support-company\n  - ka36-t-pas\n  - inked-magic\n  - formulaic-magic\n  - master-historical-chronology\n---\n"
+    },
+    "ka10-carbine": {
+      "sourcePath": "src/content/articles/ka10-carbine.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "5819934161ae44d6470e593ce2438e373f2013a8",
+      "historicalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Targeted conversation recovery from Archon Military Lore returned the author's statement dated 24 November 2026 at 12:51:27 UTC identifying the Ka10 bolt-action carbine and an external visual reference, followed by acceptance of its 5.56 mm chambering at 12:51:47 UTC. The earlier assistant Codex 22 dated 24 November 2026 at 13:32:11 UTC supplies the supplementary appearance and Reconnaissance Team association. These are recovered attributed excerpts and summaries, not a complete independently authenticated transcript. The direct author statements are distinguished from supplementary codex detail.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The historical references contextualise industrial development rather than date the individual model.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new specifications, manufacturer, equipment quantities or dates are assigned. Detailed engineering and operating information is outside its descriptive scope.",
+      "withheld": [
+        "Direct author-attributed designation and chambering distinguished from supplementary Codex 22 appearance and reconnaissance attribution. Original compact appearance details and external visual reference retained in baseline and source record, not reproduced in full; no new specifications or dates. Complete original transcript not independently recovered."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Ka10 Carbine\"\nsummary: \"The Ka10 Bolt-Action Carbine, a fictional Archon reconnaissance firearm distinguished by its compact appearance and specialised classification.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Designation\": \"Ka10 Bolt-Action Carbine\"\n  \"Origin\": \"Archon Sphere\"\n  \"Classification\": \"Bolt-action carbine\"\n  \"Calibre\": \"5.56 mm\"\n  \"Principal association\": \"Reconnaissance Teams\"\n  \"Manufacturer\": \"Not established\"\n  \"Introduction date\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - archon-military-equipment\n  - firearms-of-the-known-world\n  - ka12-rica\n  - archon-combat-support-company\n  - master-historical-chronology\n---\n"
+    },
+    "archon-standard-rifleman-equipment": {
+      "sourcePath": "src/content/articles/archon-standard-rifleman-equipment.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "bc149ab2774fba2dc3570bdd4d59b7da28566fc4",
+      "historicalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Targeted personal-context retrieval from Archon Military Lore returned the author-attributed statements of 23 November 2026 at 20:56:34 UTC (standard personal equipment) and 20:58:17 UTC (standard steel helmets, absence of body armour and stated mobility rationale). The earlier assistant codex of 24 November 2026 at 02:51:46 UTC, titled Standard Archon Rifleman — The Foundation of the Infantry, supplies supplementary firearm and uniform descriptions. These are retrieved attributed summaries, not a complete original transcript. Direct author statements take precedence over earlier summary discrepancies. The consolidation audit independently retrieved an author-attributed account from 23 November 2026 at 21:29:39 UTC confirming the four-grenade (two pairs) wording and twelve extra strips, alongside the other recorded kit categories. The earlier shorthand reference to two grenades is not used as the governing source. The uniform colours remain pending artwork verification.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Historical references contextualise industrial development rather than date individual items.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new equipment specifications, quantities, manufacturing details or dates are assigned. Detailed ammunition schedules and operating information are outside the descriptive scope.",
+      "withheld": [
+        "Original kit categories and protective equipment retained. The baseline editorial record explicitly distinguishes the later attributed equipment list from an earlier conflicting shorthand; no independent original transcript recovered. Exact quantities and prior discrepancy preserved internally, not expanded into a public equipment schedule. Original uniform colours remain provisional pending artwork verification; original table preserved. No new allocations or specifications."
+      ],
+      "originalEquipmentTables": [
+        "| Category | Documented equipment |",
+        "| --- | --- |",
+        "| Principal firearm | Ka12 RICA (earlier consolidated codex) |",
+        "| Ammunition accessories | Extra ammunition strips |",
+        "| Grenades | Hand grenades |",
+        "| Field tools | Entrenching tool and combat knife |",
+        "| Personal sustainment | Issued canteen and two pairs of socks |",
+        "| Medical equipment | Individual first aid kit (IFAK) |",
+        "| Head protection | Steel helmet |"
+      ]
+    },
+    "loretician-firearms": {
+      "sourcePath": "src/content/articles/loretician-firearms.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "d8838a87f7da12c0b5e12c6a7590d7094331321c",
+      "historicalReferences": [
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "Targeted retrieval from Explore World Technology recovered author-attributed statements of 23 November 2026 at 10:45:12 UTC concerning the transition from Incantation to Inked Magic and Dwarven metallurgy, at 10:47:34 UTC concerning ordinary-user accessibility and mana supply distinctions, and at 11:15:37 and 11:16:17 UTC concerning general rifle calibre convergence, distinct cartridge variants and the specialised Loretician magical ammunition monopoly. These are retrieved attributed summaries, not a complete original transcript.\n\nExisting Loretician national and institutional articles supply supplementary context. Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Historical events contextualise the industrial tradition rather than date specific firearm technologies or models.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new model designations, manufacturers, specifications, quantities or dates are assigned. Detailed engineering and operating information is outside its descriptive scope.",
+      "withheld": [
+        "Original source-attributed magical-industrial distinctions, historical ignition tradition and broad calibre variation retained in baseline. Public descriptions condensed to general technological identity; no new designs, specifications, allocations or dates. Complete original transcript not independently recovered."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Loretician Firearms\"\nsummary: \"The magical-industrial firearms tradition of the Loretician Empire, from incantation-based ignition to Inked Magic and the contribution of Dwarven metallurgy.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Civilisation\": \"Loretician Empire\"\n  \"Early tradition\": \"Incantation Magic\"\n  \"Later tradition\": \"Inked Magic\"\n  \"Industrial contribution\": \"Dwarven metallurgy\"\n  \"Operator requirement\": \"Not restricted to mages\"\n  \"Named firearm models\": \"Not established in reviewed sources\"\nrelated:\n  - military-technology-and-equipment\n  - firearms-of-the-known-world\n  - loretician-empire\n  - loretician-military-institutions\n  - incantation-magic\n  - inked-magic\n  - dwarves\n  - master-historical-chronology\n  - loretician-magical-ammunition\n  - loretician-artillery-and-military-magic\n---\n"
+    },
+    "loretician-magical-ammunition": {
+      "sourcePath": "src/content/articles/loretician-magical-ammunition.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "916f4e409fa592fa60a477460893895df57f83e4",
+      "historicalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "The Batch 10 source inventory and existing Loretician Firearms article record earlier author-attributed summaries from Explore World Technology on 23 November 2026, including the 11:15:37 and 11:16:17 UTC source leads, and the separate 24 November 2026, 09:02 UTC heavy anti-materiel discussion. Project-context summaries provide the fictional magical enhancement distinction. A fresh targeted personal-context search did not return the original passages about the specialised ammunition; their exact wording remains unverified. This article therefore relies on the existing repository and project summaries, rather than claiming a newly recovered transcript.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The references contextualise industrial development rather than date this technology.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new ammunition designations, manufacturers, specifications, quantified performance, allocations or dates are assigned. Detailed engineering and operating information is outside its descriptive scope.",
+      "withheld": [
+        "Original summary-level magical enhancement and specialised equipment association retained in baseline and source record, not elaborated publicly. Fresh targeted search in original article did not recover original passages; their exact wording remains unverified. Monopoly is limited to the particular technology, not all ammunition or magical disciplines. No new specifications, quantities or dates."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Loretician Magical Ammunition\"\nsummary: \"The specialised magical ammunition tradition of the Loretician Empire, distinguished by its combination of Inked and Formulaic Magic and its documented technological exclusivity.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Civilisation\": \"Loretician Empire\"\n  \"Classification\": \"Specialised magical ammunition\"\n  \"Magical disciplines\": \"Inked Magic and Formulaic Magic\"\n  \"Technological status\": \"Loretician monopoly (earlier source summaries)\"\n  \"Introduction date\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - loretician-firearms\n  - firearms-of-the-known-world\n  - loretician-empire\n  - loretician-military-institutions\n  - inked-magic\n  - formulaic-magic\n  - master-historical-chronology\n  - loretician-artillery-and-military-magic\n---\n"
     }
   }
 }
