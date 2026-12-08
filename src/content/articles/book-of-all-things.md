@@ -15,7 +15,7 @@ related:
   - magic-and-mana
   - faith-magic
 ---
-The **Book of All Things** is the primordial foundation of existence. It encapsulated everything that could possibly exist, giving rise to infinitely many distinct realities. Its inexplicable Closing precipitated the Amalgamation.
+The **Book of All Things** is the primordial foundation of existence. It encapsulated everything that could possibly exist, giving rise to infinitely many distinct realities. Its inexplicable Closing precipitated [the Amalgamation](/Galatonia/articles/the-amalgamation/).
 
 ## Primordial existence
 
@@ -31,19 +31,6 @@ The resulting universe is an uneven amalgamation of surviving elements, includin
 
 ## Religious and magical significance
 
-Surviving deities were displaced or transformed and lost varying degrees of power. Faith Magic channels surviving gods through prayer and ritual. The peoples' cultural interpretations of creation are distinct from the underlying cosmological events.
+Surviving deities were displaced or transformed and lost varying degrees of power. [Faith Magic](/Galatonia/articles/faith-magic/) channels surviving gods through prayer and ritual. The peoples' cultural interpretations of creation are distinct from the underlying cosmological events.
 
-## Unresolved questions
-
-The cause of the Closing is unknown. The origin and present condition of the Book and the possibility of reopening it have not been established in the recovered source material.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| Before 7000 B.A. | [The Age of Separate Worlds](/Galatonia/history/#event-001) |
-| c. 7000 B.A. | [The Amalgamation](/Galatonia/history/#event-002) |
-
-## References and editorial scope
-
-Historical dates and era boundaries follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The earlier article's nonchronological lore and provenance are retained in repository history; this reconciliation does not authenticate material outside the supplied chronology. Unspecified details remain unresolved.
+The cause of the Closing remains unknown.
