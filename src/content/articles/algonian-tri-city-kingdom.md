@@ -47,6 +47,8 @@ related:
   - algonian-military-institutions
   - firearms-of-the-known-world
   - algonian-military-equipment
+  - characters-and-historical-figures
+  - algion
 ---
 The **Algonian Tri-City Kingdom**, commonly referred to as Algonia, is the sole exclusively Human kingdom of the contemporary Known World. Established by the Hero Algion following the dissolution of the League of Principalities, the Kingdom comprises the cities of Rukia, Sodono and Revitide.
 
@@ -63,6 +65,8 @@ The League suffered a decisive defeat against the Mesomaic Matriarchy in the War
 The League continued to exist after its defeat, but its deteriorating political circumstances preceded the emergence of Algion.
 
 ### Hero Algion
+
+See [Algion](/Galatonia/articles/algion/) for the dedicated historical biography.
 
 Algion emerged as a Human military and political figure during the final period of the League. His victories against Gnomish Golem Formations and Elven warriors form part of his historical legacy.
 

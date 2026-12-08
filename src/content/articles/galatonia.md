@@ -19,6 +19,7 @@ related:
   - races-and-peoples
   - nations-and-civilisations
   - geography-of-the-known-world
+  - characters-and-historical-figures
 ---
 The Known World was born from the convergence of countless realities during the Amalgamation. Its geography, inhabitants, natural laws, magical phenomena and religious traditions reflect the disparate worlds from which it was formed.
 
@@ -41,6 +42,8 @@ The Known World consists of irregular continental landmasses, inland seas, strai
 ## Historical chronology
 
 Approximately seven millennia separate the Amalgamation from the beginning of recorded history. During the Age of Catastrophe, the emergence of Demons threatened the established peoples. The Elven hero Aurora united disparate civilisations in resistance. Aurora's disappearance marks 1 A.Di. The Misan Republic was established in 761 A.Di. following the Second Demonic Incursion (751–760 A.Di.). The Gnomish invention of gunpowder inaugurated the Age of Gunpowder in 1127 A.Di. The Age of Gunpowder ends in 1282 A.Di.; the storyline begins in the Modern Age (1701–1762 A.Di.).
+
+For the dedicated index of documented individuals, see [Characters and Historical Figures](/Galatonia/articles/characters-and-historical-figures/).
 
 ## Political landscape
 
