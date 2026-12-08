@@ -1,22 +1,19 @@
 :root {
   color-scheme: light;
-  --paper: #f8f7f3;
-  --surface: #fffefa;
-  --ink: #232e2d;
-  --muted: #576764;
-  --accent: #245e57;
-  --on-accent: #fff;
-  --line: #d5ded8;
-  --tint: #e7efea;
+  --paper: #ecdcba;
+  --surface: #fcf3dc;
+  --ink: #33271e;
+  --muted: #65513d;
+  --accent: #74402e;
+  --on-accent: #fff4de;
+  --line: #bda57b;
+  --tint: #e9d6b0;
   --serif: Georgia, 'Times New Roman', serif;
   --sans: system-ui, -apple-system, sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme]) { color-scheme: dark; --paper: #17201f; --surface: #202b29; --ink: #eff0e9; --muted: #b3c5be; --accent: #a2d7c7; --on-accent: #152622; --line: #40514c; --tint: #283b36; }
-}
-:root[data-theme=dark] { color-scheme: dark; --paper: #17201f; --surface: #202b29; --ink: #eff0e9; --muted: #b3c5be; --accent: #a2d7c7; --on-accent: #152622; --line: #40514c; --tint: #283b36; }
+:root[data-theme=dark] { color-scheme: dark; --paper: #211a15; --surface: #30251d; --ink: #f0e2c8; --muted: #cbb99a; --accent: #e6bc8b; --on-accent: #30251d; --line: #786348; --tint: #3b2d22; }
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.65 var(--sans); }
+body { margin: 0; color: var(--ink); background: var(--paper); background-image: radial-gradient(ellipse at 12% 8%, color-mix(in srgb, var(--surface) 56%, transparent), transparent 62%), radial-gradient(ellipse at 95% 95%, color-mix(in srgb, var(--line) 28%, transparent), transparent 64%); background-attachment: fixed; font: 1rem/1.65 var(--sans); }
 a { color: var(--accent); text-underline-offset: .18em; }
 button, select, input { font: inherit; }
 button, select, input { color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: .35rem; padding: .4rem .65rem; }
@@ -125,3 +122,12 @@ footer > div { display: flex; justify-content: space-between; gap: 1rem; padding
 }
 .atlas-layer { width: 100%; }
 [data-era] { margin-top: .75rem; }
+
+/* Phase II: preliminary parchment reading palette. */
+.masthead { border-bottom: 3px double var(--line); }
+.hero, .subject, .panel, .notice, .infobox, .toc, .gallery figure { border-radius: .15rem; }
+.article-top { border-bottom: 3px double var(--line); }
+.infobox h2 { font-family: var(--serif); font-size: 1.15rem; text-align: center; padding: .4rem; background: var(--tint); }
+.prose th, .calendar-table th { background: var(--tint); }
+.prose a:hover { text-decoration-thickness: 2px; }
+@media (max-width: 899px) { body { background-attachment: scroll; } }
