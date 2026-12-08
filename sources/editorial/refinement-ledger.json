@@ -8876,6 +8876,247 @@
         "Tracked artillery description remains a summary-level source lead. Original operator, receiver, interface and platform descriptions preserved in baseline; no central ownership or uniform configuration inferred."
       ],
       "originalFrontmatter": "---\ntitle: \"Gnomish Military Golems\"\nsummary: \"The military constructs of the Gnomish engineering tradition, their documented operator-based control, internal mana supply and specialised military platforms.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Civilisation\": \"Gnomish civilisation\"\n  \"Engineering tradition\": \"Magi-technological constructs\"\n  \"Documented control\": \"Remote operator station and haptic gloves\"\n  \"Documented power supply\": \"Internal mana containers\"\n  \"Automatic assistance\": \"Limited balance and movement assistance\"\n  \"Institutional context\": \"Independent enterprises and specialist associations\"\n  \"Named military models\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - artillery-of-the-known-world\n  - gnomish-military-institutions\n  - golems\n  - gnomish-magi-technology\n  - mana-containers\n  - cradle-parliament\n  - master-historical-chronology\n---\n"
+    },
+    "dwarven-defensive-equipment": {
+      "sourcePath": "src/content/articles/dwarven-defensive-equipment.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "6964777657249d80bcaaa54ca7adc2434028f3fc",
+      "historicalReferences": [
+        {
+          "date": "2900–2700 B.A.",
+          "title": "The First Dwarven Surface City-States",
+          "id": "event-025"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1143–1176 A.Di.",
+          "title": "The Dwarven Gunpowder Mining Revolution",
+          "id": "event-133"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1644 A.Di.",
+          "title": "The Council of Commercial Neutrality",
+          "id": "event-178"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "The existing Dwarves, Dwarven City-States, Dwarven Communal Militias and Dwarven Manufacturing and Metallurgy articles establish the communal defensive tradition and the reconciled relationship between ancestral smithing and mechanised supporting operations. The comparative firearms and artillery articles preserve earlier attributed summaries concerning defensive equipment preferences. The Batch 09 and Batch 10 source inventories record the relevant earlier source leads from 23 November 2026.\n\nThis migration relies on existing repository material rather than newly recovered original conversation passages. Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). These references contextualise institutional and industrial development rather than date individual defensive equipment.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new equipment models, manufacturers, technical specifications, magical effects, allocations, operating procedures or introduction dates are assigned.",
+      "withheld": [
+        "Dwarven ancestral arts remain integral to manufacturing; no separate arts-free tradition inferred. Foreign equipment contracts distinguished from autonomous communal militia inventories; individual disciplines and effects not assigned."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Dwarven Defensive Equipment\"\nsummary: \"The static artillery, explosive defensive equipment and firearms associated with autonomous Dwarven city-states and their ancestral smithing traditions.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Civilisation\": \"Dwarven city-states\"\n  \"Institutional context\": \"Communal militias\"\n  \"Principal artillery category\": \"Static artillery\"\n  \"Defensive infrastructure\": \"Fortified settlements\"\n  \"Manufacturing tradition\": \"Runic Smithing; Mana Imbuement; Composite Smithing\"\n  \"Named equipment models\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - firearms-of-the-known-world\n  - artillery-of-the-known-world\n  - dwarven-communal-militias\n  - dwarven-city-states\n  - dwarves\n  - dwarven-manufacturing-and-metallurgy\n  - master-historical-chronology\n---\n"
+    },
+    "algonian-military-equipment": {
+      "sourcePath": "src/content/articles/algonian-military-equipment.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "b52aeba266e5ea7cfc932d0cead941b38133a3ef",
+      "historicalReferences": [
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        },
+        {
+          "date": "890–960 A.Di.",
+          "title": "The Deepening of Algonian–Dwarven Relations",
+          "id": "event-120"
+        },
+        {
+          "date": "960–1040 A.Di.",
+          "title": "The Development of Algonian Specialised Forces",
+          "id": "event-124"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1734 A.Di.",
+          "title": "The Strengthening of Algonian–Dwarven Friendship",
+          "id": "event-188"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "The existing Algonian Tri-City Kingdom, Algonian Military Institutions and comparative firearms articles establish the equipment repertoire, foreign commissions, centralised procurement, modification and domestic research. The institutional article records previously recovered author-attributed summaries from 18 November 2026 (16:33–16:38 UTC) and 23 November 2026 (11:18–11:19 UTC). These are earlier attributed summaries, not newly recovered original passages for this entry.\n\nHistorical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The references contextualise the development of specialised military institutions and industrial relationships rather than date individual equipment.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new equipment designations, manufacturers, specifications, magical effects, classified projects, allocations, operating procedures or introduction dates are assigned.",
+      "withheld": [
+        "Earlier assistant proposals are not independent confirmation of a classified programme. Existing summary-level classified project leads retained without additional particulars; foreign suppliers and domestic research distinguished."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Algonian Military Equipment\"\nsummary: \"The diverse equipment repertoire, allied manufacturing commissions and domestic research associated with the specialised military institutions of the Algonian Tri-City Kingdom.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"State\": \"Algonian Tri-City Kingdom\"\n  \"Military tradition\": \"Specialised forces\"\n  \"Documented categories\": \"Carbines; rifles; shotguns; larger-calibre firearms; magically enhanced equipment\"\n  \"Procurement tradition\": \"Centralised procurement and foreign commissions\"\n  \"Research tradition\": \"Domestic research and modification\"\n  \"Named equipment models\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - firearms-of-the-known-world\n  - algonian-tri-city-kingdom\n  - algonian-military-institutions\n  - archon-sphere\n  - dwarven-city-states\n  - dwarven-manufacturing-and-metallurgy\n  - master-historical-chronology\n---\n"
+    },
+    "mermaid-aquatic-military-equipment": {
+      "sourcePath": "src/content/articles/mermaid-aquatic-military-equipment.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "476e5a9df2d7dcd19b9c401f345bc55d9c775936",
+      "historicalReferences": [
+        {
+          "date": "6400–5900 B.A.",
+          "title": "The Restoration of Aquatic Husbandry",
+          "id": "event-006"
+        },
+        {
+          "date": "3400–3250 B.A.",
+          "title": "The Development of Living Arsenals",
+          "id": "event-021"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "318 A.Di.",
+          "title": "The Foundation of the Mesomaic Matriarchy",
+          "id": "event-077"
+        },
+        {
+          "date": "1158–1230 A.Di.",
+          "title": "The Aquatic Response to Gunpowder",
+          "id": "event-134"
+        },
+        {
+          "date": "1254 A.Di.",
+          "title": "The Mesomaic Coastal Defence Programme",
+          "id": "event-138"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1438–1460 A.Di.",
+          "title": "The Growth of Hybrid Transport",
+          "id": "event-149"
+        },
+        {
+          "date": "1482 A.Di.",
+          "title": "The Mesomaic Military Review",
+          "id": "event-156"
+        },
+        {
+          "date": "1501–1530 A.Di.",
+          "title": "The Development of Hybrid Coastal Defences",
+          "id": "event-157"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1656 A.Di.",
+          "title": "The Modernisation of the Mesomaic Fleet",
+          "id": "event-179"
+        },
+        {
+          "date": "1712 A.Di.",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "id": "event-185"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "editorialRecord": "The existing Mermaid Biological Technology article and Batch 08 source inventory preserve earlier author-attributed material from the Mermaid discussion of 20 November 2026 concerning aquatic cultivation, transport stingrays, martial pufferfish and incorporation of surface technologies. The crossbow analogy is retained from earlier project-context summaries, not a newly recovered original passage. The Mesomaic and Thalassian military institution articles provide supplementary historical and institutional context.\n\nThis migration relies on existing repository material and project summaries; no newly recovered original conversation transcript is claimed. Historical dates and titles follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). The references contextualise biological and industrial development rather than establish individual equipment introduction dates.\n\nThis article forms part of [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and retains draft status. No new organisms, equipment designations, biological mechanisms, technical specifications, operating procedures, fleet inventories or allocations are assigned.",
+      "withheld": [
+        "Crossbow analogy remains summary-level terminology, not a verified original passage; original description retained in baseline. Civilian transport distinguished from military roles, and Mesomaic arrangements not transferred to autonomous Thalassian Matriarchies."
+      ],
+      "originalFrontmatter": "---\ntitle: \"Mermaid Aquatic Military Equipment\"\nsummary: \"The living arsenals, specialised aquatic organisms and hybrid coastal defensive equipment of Mermaid civilisations, distinguishing marine and freshwater traditions.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Principal people\": \"Mermaids\"\n  \"Technological tradition\": \"Biological husbandry and hybrid biological-mechanical systems\"\n  \"Early living arsenals\": \"3400–3250 B.A.\"\n  \"Marine context\": \"Mesomaic Matriarchy\"\n  \"Freshwater context\": \"Autonomous Thalassian Matriarchies\"\n  \"Named equipment models\": \"Not established\"\nrelated:\n  - military-technology-and-equipment\n  - artillery-of-the-known-world\n  - military-transport-and-mechanisation\n  - mermaid-biological-technology\n  - mesomaic-matriarchy\n  - thalassian-concord\n  - mesomaic-military-institutions\n  - thalassian-military-institutions\n  - oceanic-mermaids\n  - river-mermaids\n  - master-historical-chronology\n---\n"
     }
   }
 }
