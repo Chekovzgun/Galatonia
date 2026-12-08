@@ -19,7 +19,7 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 
 ## Article tracker
 
-Fully reviewed: 0 / 144. No article markdown edited yet. Do not count template-only changes as editorial review. Add article IDs and individual source/revision notes, including original event IDs removed from reader-facing tables and reasons for withholding unverified assertions. Baseline Git commit preserves all original article files.
+Fully reviewed: 2 / 144 (Ka12 RICA and Archon Sphere; source-level editorial review complete, CI pending). Do not count template-only changes as editorial review. Add article IDs and individual source/revision notes, including original event IDs removed from reader-facing tables and reasons for withholding unverified assertions. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -76,3 +76,13 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - d3ab66d: regression checks for all 144 migrated articles plus history-index, including lead/contents/fact panel order, collapsible contents and anchor targets. No existing tests removed.
 - R01/R02 complete, R03 in progress. 0/144 article markdown files fully reviewed. No source prose, chronology, calendar or gallery assets changed. Actual browser/device appearance and table overflow behaviour not yet verified; CI for latest checkpoint pending.
 - Next: verify CI against exact latest head; fix any issues. Then perform pilot editorial revisions of Ka12 RICA and Archon Sphere with exact source reads and internal provenance ledger, adapting source-sensitive tests only as necessary. Do not count template changes as article edits. PR #15 remains draft, production main unchanged.
+
+## Manual session 05 — Editorial pilot
+
+- Previous exact head 31a7cc1214c04124543912b628a2d223fd0c79c3 passed workflow 47997450828 (#49). Shared article layout CI confirmed.
+- 8b51c01: create non-rendered sources/editorial/refinement-ledger.json with exact baseline source paths, commit and blob SHAs, complete original editorial scope text, withheld details and all 29 historical mappings (Ka12: 5; Archon Sphere: 24).
+- 118e1c3: Ka12 RICA rewritten in encyclopaedic prose. Withhold unverified expanded designation and manufacturer, omit unspecified introduction date and speculative specifications; retain established classification, characteristics, role and historical context without implying adoption dates. 5 original historical rows preserved internally, four linked naturally in public prose.
+- 01f6e49: Archon Sphere rewritten with history, government, society, geography, industry, military and relations sections. Remove out-of-world Earth comparison, development commentary and redundant timeline table; retain established political and historical facts, 24 original historical rows internally, selected links in prose.
+- 7073fbd: adapt retrospective and equipment historical validation to read preserved internal mappings for refined articles while retaining date/title checks and source counts; replace unverified Ka12 name assertions with provenance/withholding and established-fact checks; add Archon facts and editorial phrase regression checks. No unrelated tests removed.
+- Independently re-read exact production-baseline source files: both baseline blob SHAs, all 29 historical row mappings and reciprocal related frontmatter lists match. No new lore, article routes or artwork. Source-level review complete for 2/144; latest CI pending. R03 remains in progress until CI confirms pilot. Browser review deferred to R09. Remaining articles may still contain unverified or editorial phrases, including references to these two articles; resolve systematically in later cohorts.
+- Next: verify exact head CI, correct failures if any; consolidate R03 and proceed R04 foundational/historical articles. Reuse ledger pattern, verify every original row and relevant content-sensitive test before moving it. Preserve genuine in-world uncertainty and useful subject-specific chronologies. Production main remains unchanged.
