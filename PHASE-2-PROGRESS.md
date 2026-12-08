@@ -31,3 +31,21 @@ Fully reviewed: 0 / 144. No article markdown edited yet. Do not count template-o
 - Rendered build/CI and visual verification pending. Further R02 work: inspect section index, homepage, timeline, atlas, calendar, gallery and search copy for immersion-breaking labels; preserve unconfigured data and working routes; update relevant tests only as needed. Then R03 homepage and article pilot. Preserve all baseline source history and document uncertainties. A draft PR will provide incremental CI; read its status before advancing.
 
 Outstanding review: actual rendered mobile/desktop appearance not inspected. The external Fandom references were not retrievable in the earlier review; Halopedia structural reference and author's aesthetic direction govern the design.
+
+## Immediate automation session 01 — 2026-12-08
+
+Previous draft PR #15 head c5f8d7fbded45a1bd8a7cc6f4131656a6debc092 passed CI run 47991584349. Main baseline unchanged; PR remains draft.
+
+R02 public interface copy and empty-feature presentation milestone:
+- 65bf9f3: section listings no longer render placeholder labels or empty development notices.
+- 264a873: neutral calendar navigation description.
+- 481ac8d: hide empty image gallery, retain archive collections and associations.
+- d9dee2f: neutral archive collection descriptions; original descriptions remain in baseline git history and source inventory.
+- 039d29f: replace obsolete empty-gallery development-notice assertions with absence of empty image frames and recovery notice; retain all existing collection, article and image integrity tests.
+- ad7e447: unconfigured calendar points to existing reference articles; configuration unchanged.
+- f5715b6: unconfigured atlas points to existing geographical references; map/markers unchanged.
+- c0c3e47: reader-facing historical timeline terminology; canonical data, era grouping and filters unchanged.
+- 6f00621: neutral search fallback.
+- 1d8932f: homepage tool link terminology.
+
+CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (run 47992196686); verify latest exact head after this ledger commit and fix any failures before new work. R01 complete, R02 remains in progress pending responsive accessibility/style checks and CI, R03–R10 pending. 0/144 article markdown files fully reviewed. No article source or canon changed. No visual/browser inspection performed. Next: finish R02 responsive accessibility and check rendered global navigation, then R03 homepage portal, lead/contents/infobox arrangement and Ka12 RICA / Archon Sphere pilot editorial reviews with internal provenance. Keep draft PR unmerged and production unchanged.
