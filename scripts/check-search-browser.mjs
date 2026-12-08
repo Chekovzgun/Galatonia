@@ -38,7 +38,9 @@ try {
       const s = await pf.search(q);
       hits[q] = (await Promise.all(s.results.slice(0,10).map(x=>x.data()))).map(d=>({url:d.url,title:d.meta?.title}));
     }
-    const absent = await pf.search('galatoniazznonexistentquery');
+    // Pagefind falls back to word prefixes for ordinary searches. Use exact
+    // phrase matching to test a genuinely absent phrase, independently of that feature.
+    const absent = await pf.search('"galatoniazznonexistentquery"');
     return {docs:docs.map(d=>({url:d.url,title:d.meta?.title,content:d.content})),hits,absent:absent.results.length};
   });
   const expected = (await readdir(new URL('../src/content/articles/',import.meta.url))).filter(n=>n.endsWith('.md')).map(n=>base+'articles/'+n.slice(0,-3)+'/').sort();
@@ -55,7 +57,8 @@ try {
     assert.ok(result.hits[query].some(d=>normalize(d.url)===target),query+': article absent from first ten results: '+JSON.stringify(result.hits[query]));
     console.log(query+': result position '+(1+result.hits[query].findIndex(d=>normalize(d.url)===target)));
   }
-  assert.equal(result.absent,0,'nonsense query should yield no results');
+  assert.equal(result.absent,0,'absent exact query should yield no results');
+  console.log('Verified zero results for an absent exact query.');
   await page.locator('.pagefind-ui__search-input').fill('Aux Letter Sender');
   const link = page.locator('#search a[href*="/articles/aux-letter-sender/"]').first();
   await link.waitFor({timeout:20000});
