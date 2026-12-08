@@ -12,14 +12,14 @@ Baseline: 1ca4737195b4be92e7cf30fe0763f6002f322ea1. Work plan: PHASE-2-WORK-PLAN
 | R04 Foundational and historical content | Complete |
 | R05 Peoples, nations and geography | Complete |
 | R06 Religion, magic and technology | Complete |
-| R07 Military institutions and equipment | In progress |
+| R07 Military institutions and equipment | Complete — source-level review; latest CI pending |
 | R08 Historical figures and remaining pages | Pending |
 | R09 Whole-site quality assurance | Pending |
 | R10 Consolidation and review handover | Pending |
 
 ## Article tracker
 
-Fully reviewed: 139 / 144 (135 previously reviewed, plus four Loretician, Misan and Gnomish equipment articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
+Fully reviewed: 142 / 144 (139 previously reviewed, plus the final three national equipment articles; latest cohort source-level review complete, CI pending). Do not count template-only changes as editorial review. Preserve original provenance, historical mappings and reciprocal metadata. Baseline Git commit preserves all original article files.
 
 ## Checkpoint 2026-12-08
 
@@ -322,3 +322,9 @@ CI for 1d8932ffc07bfe321e5b953ba5a0ae232f463a27 was in progress at last check (r
 - Exact previous head 1300388cb37a9301ee51833ac0a42de0bd9518e0 passed workflow 48095545333.
 - a35763bc3b94b3bc73b568885192fceac3888a29: refined loretician-artillery-and-military-magic, loretician-military-detection-systems, misan-military-equipment and gnomish-military-golems. Retained national technological identities, established institutional associations and distinct magical traditions. Preserved provisional artillery corps command relationship, mana-net terminology and staffing, Misan compact artillery description, and Gnomish tracked platform descriptions in the original baseline and internal records. All 45 historical mappings verified against canonical dates and titles and original baseline, all original body article links and related metadata preserved, 13 affected direct source/ledger assertions passed before commit. No new specifications, model names, staffing, introduction dates, artwork, routes or canon. Complete original conversation transcripts not independently recovered. Cumulative historical mappings retained: 1291.
 - 139/144 source-level reviewed; latest CI pending. R07 institutions 25/25; equipment 21/24, Loretician catalogue 4/4. Next: verify exact head CI, refine dwarven-defensive-equipment, algonian-military-equipment and mermaid-aquatic-military-equipment; then R08 remaining two historical figure articles. PR #15 draft, production unchanged; rendered visual/device QA deferred to R09.
+
+## Manual session 41 — R07 final national equipment
+
+- Exact previous head f2ad43d9b65c4c3cd222ec2e0968b71c212c26e2 passed workflow 48096243542.
+- 15ec27566bdc897802f2251721854f0edf3a0c4e: refined dwarven-defensive-equipment, algonian-military-equipment and mermaid-aquatic-military-equipment. Retained the ancestral smithing and communal defence traditions, distinction between foreign commissions and domestic research, and the distinct marine and freshwater equipment traditions. Original source attributions, provisional classified project leads and martial pufferfish analogy remain in the internal ledger and baseline. No new equipment specifications, project identities, organisms, dates, artwork, routes or canon. All 41 historical mappings checked against canonical dates and titles; original baseline blobs, frontmatter and body article links preserved. Six affected direct assertions passed before commit. Cumulative historical mappings retained: 1332. Complete original conversation transcripts not independently recovered.
+- 142/144 source-level reviewed. R07 editorial scope complete: institutions 25/25, equipment 24/24; latest CI pending. Next: verify exact head CI, then R08 historical figures, characters-and-historical-figures and algion (confirm remaining article IDs against repository). PR #15 draft, production unchanged; rendered visual/device QA deferred to R09.
