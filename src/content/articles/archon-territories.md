@@ -45,8 +45,6 @@ Deep forests constitute a prominent feature of the Archon landscape.
 
 These forested environments form part of the broader continental geography alongside mountainous regions, rolling hills and open plains.
 
-The names, boundaries, ecological characteristics and extent of individual Archon forests remain unspecified.
-
 ### Rolling hills
 
 Rolling hills characterise portions of the central continental region.
@@ -57,13 +55,9 @@ Together with the forests and plains, they contribute to the varied geographical
 
 Open plains constitute another significant feature of the Archon Territories.
 
-Their precise extent and relationship with agricultural settlements, industrial centres and transportation networks remain undocumented.
-
 ### Mountainous frontier
 
 The eastern geographical surroundings of the Archon Sphere are associated with the mountainous Cradle and the bottleneck upon which the Wall was constructed.
-
-The precise distribution of mountain ranges within Archon territory remains subject to verification against the master regional map.
 
 ## Historical geography
 
@@ -75,25 +69,19 @@ Following the destruction of its collective political institutions, the former c
 
 Some of these successor societies contributed to the subsequent emergence of the Arkos Empire.
 
-Their precise historical boundaries and territorial divisions remain unspecified.
-
 ### Arkos Empire
 
 The [Arkos Empire](/Galatonia/articles/arkos-empire/) developed around a system of High Elven castles.
 
 These castles constituted the foundations of its political organisation, which was characterised by an established racial hierarchy.
 
-The Empire's historical territorial extent should not be assumed to correspond exactly to the contemporary Archon Territories.
-
 ### Third Arkos Civil War
 
-The Third Arkos Civil War involved a widespread Human uprising that ultimately resulted in the collapse of the Arkos Empire.
+The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) involved a widespread Human uprising that ultimately resulted in the collapse of the Arkos Empire.
 
-The ensuing political transformation culminated in the establishment of the [Archon Sphere](/Galatonia/articles/archon-sphere/).
+The ensuing political transformation culminated in the [establishment of the Archon Sphere](/Galatonia/history/#event-116) in 852 A.Di.
 
 The successor state adopted a multiracial political identity while retaining a female High Elven Archon as the presiding authority of its Matriarch Council.
-
-The precise territorial changes resulting from the civil war remain undocumented.
 
 ## Regional geographical relationships
 
@@ -103,7 +91,7 @@ The Loretician Empire occupies the northern portion of the documented continenta
 
 The historical relationship between the Empire and the Archon Sphere includes two wars.
 
-The dates, territorial consequences and geographical extent of these conflicts remain reserved for dedicated historical articles.
+The [First Loretician–Archon War](/Galatonia/history/#event-140) occurred in 1274–1282 A.Di., and the [Second Loretician–Archon War](/Galatonia/history/#event-167) in 1612–1620 A.Di.
 
 ### Misan Republic
 
@@ -127,15 +115,11 @@ The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) 
 
 The Kingdom maintains close diplomatic relationships with the Sphere, partly reflecting its historical support for Human communities during the Arkos period.
 
-Its territorial extent must remain distinct from that of the Archon Sphere.
-
 ### Mesomaic coastal territories
 
 The Mesomaic Matriarchy maintains mainland coastal possessions south of the Archon Territories.
 
 These regions constitute part of its wider maritime sphere of influence and historical defensive buffer policy.
-
-Their presence must be reflected in the regional atlas without extending Archon territory into established Mesomaic holdings.
 
 ### Dwarven city-states
 
@@ -143,7 +127,7 @@ Independent Dwarven city-states are geographically dispersed throughout the Know
 
 A concentration of Dwarven settlements is associated with the southeastern mountainous region.
 
-The sizeable Dwarven population within the Archon Sphere should not be confused with the independent political identity of the Dwarven city-states.
+Dwarven inhabitants of the Archon Sphere are politically distinct from the independent Dwarven city-states.
 
 ## Population geography
 
@@ -173,15 +157,11 @@ Gnomish populations also inhabit Archon territory.
 
 Their participation in the Sphere's political institutions distinguishes them from communities associated with the autonomous professional and political arrangements of the Cradle.
 
-The geographical distribution and demographic proportions of these populations remain unspecified.
-
 ## Economic and industrial geography
 
 The Archon Sphere possesses established industrial capabilities encompassing conventional engineering, magical applications, transportation, communications and military manufacturing.
 
 Its contemporary technologies include automobiles, propeller-driven aircraft, conventional radio and Aux systems employed for written communication and administration.
-
-However, the locations of its industrial centres, agricultural regions, railway networks, aerodromes and major commercial settlements remain undocumented.
 
 ## The Wall
 
@@ -191,25 +171,15 @@ Constructed in 25–5 B.A. during the Age of Catastrophe, it separates the inhab
 
 Its geographical proximity to Archon territory does not establish exclusive Archon ownership or administrative responsibility.
 
-The Wall must not be represented as extending along the entire eastern boundary of the Archon Sphere.
+The Wall does not extend along the entire eastern boundary of the Archon Sphere.
 
 ## Administrative geography
 
 The Archon Territories are governed through the political institutions of the Archon Sphere.
 
-The precise arrangement of provinces, districts, municipalities and other administrative subdivisions remains unspecified.
-
-The location of the capital, the distribution of regional governmental institutions and the relationship between historical Arkos castles and contemporary administrative centres are likewise reserved for further worldbuilding.
-
-Military formations and areas of operational responsibility should not automatically be interpreted as permanent civilian administrative divisions.
-
 ## Cartographical representation
 
-The Archon Sphere is represented in blue on the original annotated regional map.
-
-Its geographical representation must preserve the established central position, relative territorial extent and relationships with neighbouring civilisations.
-
-Subsequent atlas representations must not enlarge Archon territory beyond the boundaries established by the master reference map.
+The Archon Sphere is represented in blue in the regional atlas, occupying the central continental region.
 
 ## Contemporary significance
 
@@ -218,20 +188,3 @@ By 1762 A.Di., the Archon Territories constitute a major geographical, political
 Their central continental position, varied landscape and multiracial population distinguish them from neighbouring civilisations.
 
 Their contemporary identity also reflects the historical transformation of the castle-based Arkos Empire into the political institutions of the Archon Sphere.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 311–375 A.Di. | [The Formation of the Arkos Empire](/Galatonia/history/#event-076) |
-| 376–430 A.Di. | [The First Arkos Civil War](/Galatonia/history/#event-082) |
-| 686–720 A.Di. | [The Second Arkos Civil War](/Galatonia/history/#event-100) |
-| 843–851 A.Di. | [The Third Arkos Civil War](/Galatonia/history/#event-114) |
-| 851 A.Di. | [The Great Settlement](/Galatonia/history/#event-115) |
-| 852 A.Di. | [The Foundation of the Archon Sphere](/Galatonia/history/#event-116) |
-| 853–900 A.Di. | [The First Archonal Reforms](/Galatonia/history/#event-117) |
-| 1756–1761 A.Di. | [The Intensification of Strategic Competition](/Galatonia/history/#event-195) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected. Exact boundaries and other spatial details remain subject to map verification.

@@ -4428,6 +4428,240 @@
       "withheld": [
         "Exact source, course, length, tributaries, discharge, ecology, ports, routes, infrastructure, economics, jurisdiction, fishing and access agreements, military installations and participation of specific River Mermaid communities in the second incursion unspecified. Dangerous aquatic creatures and hunting-party claims withheld consistently with Misan Republic previous refinement. No river course drawn."
       ]
+    },
+    "direwolf-forests": {
+      "sourcePath": "src/content/articles/direwolf-forests.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "9a6aae311abbb49f0695bd7372baf5789671147f",
+      "historicalReferences": [
+        {
+          "date": "1850–1500 B.A.",
+          "title": "The Expansion of the Lorelei Conclaves",
+          "id": "event-035"
+        },
+        {
+          "date": "491–540 A.Di.",
+          "title": "The Lorelei Frontier Campaigns",
+          "id": "event-089"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.",
+      "withheld": [
+        "Exact forest boundaries, terrain, climate, relationship to mountain ranges, original inhabitants, current jurisdiction, individual campaign details, wildlife (including existence of direwolves), vegetation, settlements, resources and coordinates unspecified. Preserve original master map footprint; no ecology inferred from name."
+      ]
+    },
+    "aglecian-mountain-range": {
+      "sourcePath": "src/content/articles/aglecian-mountain-range.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "47141261e716220f48cb221bec178826fc4298a9",
+      "historicalReferences": [
+        {
+          "date": "1850–1500 B.A.",
+          "title": "The Expansion of the Lorelei Conclaves",
+          "id": "event-035"
+        },
+        {
+          "date": "491–540 A.Di.",
+          "title": "The Lorelei Frontier Campaigns",
+          "id": "event-089"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical and institutional descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected in this audit. Exact geography, dimensions, positions and other spatial claims not established by the chronology remain subject to map verification. No new boundaries, dates or current conflicts are assigned.",
+      "withheld": [
+        "Exact extent, orientation, elevations, peaks, passes, boundaries, original inhabitants, jurisdiction, geology, climate, ecology, resources, settlements, industries, individual engagements and coordinates unspecified. Do not conflate range with Cradle or Wall bottleneck or infer Dwarven/Gnomish settlements."
+      ]
+    },
+    "archon-territories": {
+      "sourcePath": "src/content/articles/archon-territories.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "bb3e41725dc45673847767fdc37e3e8c1f99f470",
+      "historicalReferences": [
+        {
+          "date": "311–375 A.Di.",
+          "title": "The Formation of the Arkos Empire",
+          "id": "event-076"
+        },
+        {
+          "date": "376–430 A.Di.",
+          "title": "The First Arkos Civil War",
+          "id": "event-082"
+        },
+        {
+          "date": "686–720 A.Di.",
+          "title": "The Second Arkos Civil War",
+          "id": "event-100"
+        },
+        {
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "id": "event-114"
+        },
+        {
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "id": "event-115"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "853–900 A.Di.",
+          "title": "The First Archonal Reforms",
+          "id": "event-117"
+        },
+        {
+          "date": "1756–1761 A.Di.",
+          "title": "The Intensification of Strategic Competition",
+          "id": "event-195"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected. Exact boundaries and other spatial details remain subject to map verification.",
+      "withheld": [
+        "Exact forest ecology, terrain extent, historical and contemporary borders, wartime territorial changes, population proportions, industrial/agricultural centre locations, infrastructure, subdivisions, capital location and relationship between Arkos castles and administrative centres unspecified. No assumed identity between Arkos and Archon borders, military and civilian divisions, or exclusive Wall jurisdiction. Preserve master map boundaries and Mesomaic holdings."
+      ]
+    },
+    "mesomaic-coastal-territories": {
+      "sourcePath": "src/content/articles/mesomaic-coastal-territories.md",
+      "baselineCommit": "1ca4737195b4be92e7cf30fe0763f6002f322ea1",
+      "sourceBlob": "b5fdc2a4551ef844ebd7834e08d27f2d1c175aad",
+      "historicalReferences": [
+        {
+          "date": "550–400 B.A.",
+          "title": "The Disturbance of the Deep",
+          "id": "event-049"
+        },
+        {
+          "date": "12–5 B.A.",
+          "title": "The Final Oceanic Campaigns",
+          "id": "event-059"
+        },
+        {
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations",
+          "id": "event-063"
+        },
+        {
+          "date": "37–62 A.Di.",
+          "title": "The First Coastal Wars",
+          "id": "event-064"
+        },
+        {
+          "date": "74 A.Di.",
+          "title": "The Establishment of the Coastal Labour Legions",
+          "id": "event-066"
+        },
+        {
+          "date": "83–130 A.Di.",
+          "title": "The Growth of Mixed Communities",
+          "id": "event-067"
+        },
+        {
+          "date": "148 A.Di.",
+          "title": "The Human Arena Commands",
+          "id": "event-069"
+        },
+        {
+          "date": "175–220 A.Di.",
+          "title": "The Emergence of Mesomaic Human Identity",
+          "id": "event-070"
+        },
+        {
+          "date": "318 A.Di.",
+          "title": "The Foundation of the Mesomaic Matriarchy",
+          "id": "event-077"
+        },
+        {
+          "date": "371 A.Di.",
+          "title": "The First Great Mesomaic Census",
+          "id": "event-081"
+        },
+        {
+          "date": "472 A.Di.",
+          "title": "The Second Coastal Consolidation",
+          "id": "event-087"
+        },
+        {
+          "date": "603–669 A.Di.",
+          "title": "The Escalation of Maritime Restrictions",
+          "id": "event-095"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "886–921 A.Di.",
+          "title": "The Mesomaic Administrative Reforms",
+          "id": "event-119"
+        },
+        {
+          "date": "947 A.Di.",
+          "title": "The Debate of the Worthy Challenger",
+          "id": "event-122"
+        },
+        {
+          "date": "1254 A.Di.",
+          "title": "The Mesomaic Coastal Defence Programme",
+          "id": "event-138"
+        },
+        {
+          "date": "1438–1460 A.Di.",
+          "title": "The Growth of Hybrid Transport",
+          "id": "event-149"
+        },
+        {
+          "date": "1501–1530 A.Di.",
+          "title": "The Development of Hybrid Coastal Defences",
+          "id": "event-157"
+        },
+        {
+          "date": "1608 A.Di.",
+          "title": "The Mesomaic Coastal Settlement Reforms",
+          "id": "event-166"
+        },
+        {
+          "date": "1631 A.Di.",
+          "title": "The Question of Human Command",
+          "id": "event-176"
+        },
+        {
+          "date": "1712 A.Di.",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "id": "event-185"
+        },
+        {
+          "date": "1725 A.Di.",
+          "title": "The Growth of Mesomaic Human Communities",
+          "id": "event-187"
+        },
+        {
+          "date": "1760 A.Di.",
+          "title": "The Deepwater Security Assessment",
+          "id": "event-198"
+        }
+      ],
+      "editorialRecord": "Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected. Exact boundaries and other spatial details remain subject to map verification.",
+      "withheld": [
+        "Exact borders, inland extent, area, natural characteristics, labour organisation, legal status of particular communities, arena procedures, religious adoption, industries, agriculture, infrastructure, administration and contemporary diplomatic arrangements unspecified. No active war inferred. Preserve master map holdings and distinguish coastal from maritime domains."
+      ]
     }
   }
 }

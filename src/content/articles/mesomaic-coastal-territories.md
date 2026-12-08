@@ -44,15 +44,13 @@ The Mesomaic Coastal Territories encompass portions of the continental coastline
 
 Their geographical position connects the maritime environments inhabited by Oceanic Mermaids with terrestrial regions historically occupied by Human communities.
 
-The precise coastal boundaries, inland extent, geographical area and natural characteristics of these territories remain unspecified.
-
 ### Maritime territories
 
 The coastal possessions constitute only one component of the wider territorial domain of the Mesomaic Matriarchy.
 
 The Matriarchy's political authority principally encompasses maritime environments.
 
-Its mainland territories should therefore not be interpreted as representing the entirety of Mesomaic civilisation.
+Its mainland territories constitute only part of Mesomaic civilisation.
 
 ## Historical origins
 
@@ -66,7 +64,7 @@ Their experiences during the demonic conflict contributed to the subsequent deve
 
 ### Defensive buffer policy
 
-Following the Age of Catastrophe, Oceanic political powers increasingly regarded coastal territories as potential defensive buffers. The First Oceanic Coastal Occupations occurred in 18 A.Di., preceding the foundation of the Mesomaic Matriarchy in 318 A.Di.
+Following the Age of Catastrophe, Oceanic political powers increasingly regarded coastal territories as potential defensive buffers. The [First Oceanic Coastal Occupations](/Galatonia/history/#event-063) occurred in 18 A.Di., preceding the foundation of the Mesomaic Matriarchy in 318 A.Di.
 
 The [Mesomaic Matriarchy](/Galatonia/articles/mesomaic-matriarchy/) subsequently incorporated this approach into its territorial policies.
 
@@ -84,7 +82,7 @@ The competing territorial interests of the League and Oceanic Mermaid civilisati
 
 ### Mesomaic victory
 
-In 676 A.Di., the League of Principalities suffered a decisive defeat against the Mesomaic Matriarchy in the War of the Seas.
+In 676 A.Di., the League of Principalities suffered a decisive defeat against the Mesomaic Matriarchy in the [War of the Seas](/Galatonia/history/#event-097).
 
 The destruction of the League's naval fleet severely undermined its ability to defend its coastal possessions.
 
@@ -116,15 +114,13 @@ Conquered Humans may be subjected to enslavement under Mesomaic authority.
 
 Human labour is particularly useful within terrestrial environments, where prolonged activity is physiologically uncomfortable for Mermaids.
 
-The precise organisation of labour, settlement administration and the legal status of individual Human communities remain subject to further documentation.
+The [Coastal Labour Legions](/Galatonia/history/#event-066) were established in 74 A.Di. to administer terrestrial possessions and provide labour and military manpower.
 
 ### Arena trials
 
-The existing accounts of Mesomaic society describe arena trials through which Humans may demonstrate their martial capabilities.
+Humans may demonstrate their martial capabilities through arena trials.
 
 Recognition of exceptional martial ability does not establish political or social equality with Mermaids.
-
-The specific institutions and procedures governing such trials are addressed within the wider documentation of Mesomaic society.
 
 ### Mesomaic cultural identity
 
@@ -132,15 +128,13 @@ Over successive generations, some Human inhabitants of conquered coastal territo
 
 This cultural affiliation exists alongside their continued political and social subordination.
 
-Mesomaic cultural identity should therefore be distinguished from Oceanic Mermaid biological identity.
+Mesomaic cultural identity is distinct from Oceanic Mermaid ancestry.
 
 ## Religion
 
 ### Mermaid religious traditions
 
 The religious traditions of the Mesomaic Matriarchy are associated with the Mermaid pantheon, tidal cycles and an emphasis upon personal religious intention.
-
-The precise extent to which these traditions have been adopted by individual Human coastal communities remains unspecified.
 
 ### The One-Eyed Serpent
 
@@ -158,8 +152,6 @@ Interactions with terrestrial civilisations subsequently encouraged the incorpor
 
 Human labour within the coastal territories contributes to activities for which Mermaids are less physiologically suited.
 
-The precise industries, commercial settlements, agricultural practices and infrastructure of the coastal territories remain undocumented.
-
 ## Political geography
 
 ### Relationship with the Mesomaic Matriarchy
@@ -168,15 +160,9 @@ The coastal territories exist under the authority of the Mesomaic Matriarchy.
 
 They do not constitute an independent Human political entity or a separate maritime civilisation.
 
-Their precise administrative divisions and relationship with individual Mesomaic Matriarchs remain unspecified.
-
 ### Relationship with the Archon Sphere
 
 Mesomaic mainland possessions include coastal regions south of the [Archon Territories](/Galatonia/articles/archon-territories/).
-
-Their territorial boundaries must remain distinct from those of the Sphere in regional cartographical representations.
-
-The precise diplomatic and administrative arrangements governing their shared geographical surroundings remain undocumented.
 
 ### Relationship with Algonia
 
@@ -184,11 +170,9 @@ The historical relationship between the [Algonian Tri-City Kingdom](/Galatonia/a
 
 Algonia represents an independent Human kingdom, whereas the conquered coastal territories remain under Mesomaic authority.
 
-This historical distinction does not establish the existence of an active war in 1762 A.Di.
-
 ### Distinction from the Thalassian Concord
 
-The Mesomaic Coastal Territories should not be confused with the inland waterways inhabited by communities associated with the [Thalassian Concord](/Galatonia/articles/thalassian-concord/).
+The Mesomaic Coastal Territories are distinct from the inland waterways inhabited by communities associated with the [Thalassian Concord](/Galatonia/articles/thalassian-concord/).
 
 The former constitute mainland possessions of an Oceanic Mermaid maritime power, while the latter are associated with autonomous River Mermaid communities.
 
@@ -196,47 +180,10 @@ The former constitute mainland possessions of an Oceanic Mermaid maritime power,
 
 The Mesomaic Coastal Territories are represented in purple within the regional atlas.
 
-Their representation must preserve the established mainland holdings south of the Archon Sphere without incorrectly extending them into neighbouring terrestrial territories.
-
-The coastal possessions must also remain distinguishable from the wider maritime domain of the Mesomaic Matriarchy.
-
-Their precise borders and geographical dimensions must conform to the authoritative master reference map.
+The mainland possessions south of the Archon Sphere form part of the Matriarchy's wider maritime domain.
 
 ## Contemporary significance
 
 By 1762 A.Di., the Mesomaic Coastal Territories constitute an enduring geographical consequence of the historical conflict between Oceanic Mermaids and independent Human coastal civilisations.
 
 Their defensive function, subordinate Human populations and relationship with the wider maritime Matriarchy distinguish them from the other terrestrial political regions of the Known World.
-
-## Canonical historical reference
-
-| Date | Event |
-| --- | --- |
-| 550–400 B.A. | [The Disturbance of the Deep](/Galatonia/history/#event-049) |
-| 12–5 B.A. | [The Final Oceanic Campaigns](/Galatonia/history/#event-059) |
-| 18 A.Di. | [The First Oceanic Coastal Occupations](/Galatonia/history/#event-063) |
-| 37–62 A.Di. | [The First Coastal Wars](/Galatonia/history/#event-064) |
-| 74 A.Di. | [The Establishment of the Coastal Labour Legions](/Galatonia/history/#event-066) |
-| 83–130 A.Di. | [The Growth of Mixed Communities](/Galatonia/history/#event-067) |
-| 148 A.Di. | [The Human Arena Commands](/Galatonia/history/#event-069) |
-| 175–220 A.Di. | [The Emergence of Mesomaic Human Identity](/Galatonia/history/#event-070) |
-| 318 A.Di. | [The Foundation of the Mesomaic Matriarchy](/Galatonia/history/#event-077) |
-| 371 A.Di. | [The First Great Mesomaic Census](/Galatonia/history/#event-081) |
-| 472 A.Di. | [The Second Coastal Consolidation](/Galatonia/history/#event-087) |
-| 603–669 A.Di. | [The Escalation of Maritime Restrictions](/Galatonia/history/#event-095) |
-| 676 A.Di. | [The War of the Seas](/Galatonia/history/#event-097) |
-| 677–690 A.Di. | [The Great Coastal Displacement](/Galatonia/history/#event-098) |
-| 886–921 A.Di. | [The Mesomaic Administrative Reforms](/Galatonia/history/#event-119) |
-| 947 A.Di. | [The Debate of the Worthy Challenger](/Galatonia/history/#event-122) |
-| 1254 A.Di. | [The Mesomaic Coastal Defence Programme](/Galatonia/history/#event-138) |
-| 1438–1460 A.Di. | [The Growth of Hybrid Transport](/Galatonia/history/#event-149) |
-| 1501–1530 A.Di. | [The Development of Hybrid Coastal Defences](/Galatonia/history/#event-157) |
-| 1608 A.Di. | [The Mesomaic Coastal Settlement Reforms](/Galatonia/history/#event-166) |
-| 1631 A.Di. | [The Question of Human Command](/Galatonia/history/#event-176) |
-| 1712 A.Di. | [The Mesomaic Doctrine of Established Waters](/Galatonia/history/#event-185) |
-| 1725 A.Di. | [The Growth of Mesomaic Human Communities](/Galatonia/history/#event-187) |
-| 1760 A.Di. | [The Deepwater Security Assessment](/Galatonia/history/#event-198) |
-
-## References and editorial scope
-
-Historical dates and event references follow the [definitive master chronology](/Galatonia/articles/master-historical-chronology/). Earlier geographical descriptions are retained where not contradicted by the source; original provenance remains in repository history. The original master map image has not been independently inspected. Exact boundaries and other spatial details remain subject to map verification.
