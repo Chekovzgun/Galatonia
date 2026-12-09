@@ -11,6 +11,7 @@ infobox:
   "First mechanised production complexes": "704 A.Di."
   "Political organisation": "Independent city-states"
 related:
+  - magical-firearm-engineering
   - science-and-technology
   - dwarves
   - ozimanthus
@@ -77,7 +78,7 @@ Machinery cannot independently reproduce this intuitive ability. Direct qualifie
 
 ## Firearms and ammunition manufacturing
 
-Dwarven workshops are recognised for the quality of their firearms and ammunition. They supply both local city-state customers and foreign purchasers. The equipment manufactured for export is not limited to the shotguns, artillery and other defensive weapons favoured by local militias. See [Dwarven Defensive Equipment](/Galatonia/articles/dwarven-defensive-equipment/).
+Dwarven workshops are recognised for the quality of their firearms and ammunition. They supply both local city-state customers and foreign purchasers. The equipment manufactured for export is not limited to the shotguns, artillery and other defensive weapons favoured by local militias. See [Dwarven Defensive Equipment](/Galatonia/articles/dwarven-defensive-equipment/) and [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/) for the distinction between Dwarven metallurgy and other magical-industrial traditions.
 
 ## Training and specialisation
 

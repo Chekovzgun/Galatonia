@@ -79,6 +79,49 @@
       "withheld": [
         "Invention date, exact range, visual fidelity, delay, bandwidth, relay spacing, receptor construction, headset design, commercial availability, general-purpose visual calls and broadcasting."
       ]
+    },
+    "magical-firearm-engineering": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "firearms-of-the-known-world",
+        "loretician-firearms",
+        "loretician-magical-ammunition",
+        "archon-military-equipment",
+        "algonian-military-equipment",
+        "military-technology-and-equipment",
+        "dwarven-manufacturing-and-metallurgy"
+      ],
+      "workPackage": "T05",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:47:34",
+          "decision": "Loretician firearms usable by anyone; small cartridges draw ambient mana, higher calibres need separate power packs alongside ammunition."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:48:43",
+          "decision": "Loretician ammunition developed differently; advocates of conventional conversion exist, but industrial power dynamics and turnover problems impede change."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:03:21",
+          "decision": "Loretician magic bullets combine Inked and Formulaic Magic to enhance projectile velocity; Empire monopolises this technology."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "01:41:09",
+          "decision": "Prior assistant codex synthesis distinguishes magical ignition, thermal management, Dwarven metallurgy, Algonian integration and conventional engineering; used only as context alongside T04 and direct author decisions."
+        }
+      ],
+      "withheld": [
+        "Exact mana thresholds, cartridge specifications, performance figures, manufacturing procedures, invention dates, named companies and political factions, detailed conversion proposals."
+      ]
     }
   },
   "workPackages": {
@@ -214,6 +257,49 @@
       ],
       "withheld": [
         "Unrecovered full codex texts; exact introduction dates, national cartridge inventories, compatibility standards, manufacturers, production totals and detailed firearm mechanisms; magical engineering reserved for T05."
+      ]
+    },
+    "T05": {
+      "newArticles": [
+        "magical-firearm-engineering"
+      ],
+      "revisedArticles": [
+        "firearms-of-the-known-world",
+        "loretician-firearms",
+        "loretician-magical-ammunition",
+        "archon-military-equipment",
+        "algonian-military-equipment",
+        "military-technology-and-equipment",
+        "dwarven-manufacturing-and-metallurgy"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:47:34",
+          "decision": "Loretician firearms usable by anyone; small cartridges draw ambient mana, higher calibres need separate power packs alongside ammunition."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:48:43",
+          "decision": "Loretician ammunition developed differently; advocates of conventional conversion exist, but industrial power dynamics and turnover problems impede change."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:03:21",
+          "decision": "Loretician magic bullets combine Inked and Formulaic Magic to enhance projectile velocity; Empire monopolises this technology."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "01:41:09",
+          "decision": "Prior assistant codex synthesis distinguishes magical ignition, thermal management, Dwarven metallurgy, Algonian integration and conventional engineering; used only as context alongside T04 and direct author decisions."
+        }
+      ],
+      "withheld": [
+        "Exact mana thresholds, cartridge specifications, performance figures, manufacturing procedures, invention dates, named companies and political factions, detailed conversion proposals."
       ]
     }
   }

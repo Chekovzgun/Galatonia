@@ -11,6 +11,7 @@ infobox:
   "Research tradition": "Domestic research and modification"
   "Named equipment models": "Not established"
 related:
+  - magical-firearm-engineering
   - military-technology-and-equipment
   - firearms-of-the-known-world
   - algonian-tri-city-kingdom
@@ -24,7 +25,7 @@ related:
 
 ## Equipment repertoire
 
-Carbines, rifles, shotguns, larger-calibre firearms and magically enhanced equipment form part of the Kingdom's diverse repertoire. This diversity reflects its specialised military orientation, rather than a uniform inventory or a monopoly over any magical discipline. Named models and a distinct standard artillery or vehicle inventory remain unknown.
+Carbines, rifles, shotguns, larger-calibre firearms and magically enhanced equipment form part of the Kingdom's diverse repertoire. This diversity reflects its specialised military orientation, rather than a uniform inventory or a monopoly over any magical discipline. Magically enhanced equipment forms part of the Kingdom's wider procurement and research tradition. See [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/) for the distinction between magical integration and specialised Loretician ammunition. Named models and a distinct standard artillery or vehicle inventory remain unknown.
 
 See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) for comparative context.
 

@@ -37,7 +37,7 @@ try {
     await pf.options({baseUrl:'/Galatonia/',bundlePath:'/Galatonia/pagefind/'});
     const catalogue = await pf.search(null,{filters:{Type:'Article'}});
     const docs = await Promise.all(catalogue.results.map(x=>x.data()));
-    const queries = ['Aux Letter Sender','Concordant Calendar','Algion','Ka12 RICA','Thalassian Concord','World Tree','Communications Technology','Magical Visual Transmission'];
+    const queries = ['Aux Letter Sender','Concordant Calendar','Algion','Ka12 RICA','Thalassian Concord','World Tree','Communications Technology','Magical Visual Transmission','Magical Firearm Engineering'];
     const hits = {};
     for (const q of queries) {
       const s = await pf.search(q);
@@ -57,7 +57,7 @@ try {
     assert.ok(doc.title?.trim(),'missing result title: '+doc.url);
     assert.doesNotMatch(doc.content || '',/More related articles|Skip to content|Browse encyclopaedia/i,doc.url+': index contamination');
   }
-  const targets = {'Aux Letter Sender':'aux-letter-sender','Concordant Calendar':'concordant-calendar','Algion':'algion','Ka12 RICA':'ka12-rica','Thalassian Concord':'thalassian-concord','World Tree':'world-tree','Communications Technology':'communications-technology','Magical Visual Transmission':'magical-visual-transmission'};
+  const targets = {'Aux Letter Sender':'aux-letter-sender','Concordant Calendar':'concordant-calendar','Algion':'algion','Ka12 RICA':'ka12-rica','Thalassian Concord':'thalassian-concord','World Tree':'world-tree','Communications Technology':'communications-technology','Magical Visual Transmission':'magical-visual-transmission','Magical Firearm Engineering':'magical-firearm-engineering'};
   for (const [query,id] of Object.entries(targets)) {
     const target = base+'articles/'+id+'/';
     assert.ok(result.hits[query].some(d=>normalize(d.url)===target),query+': article absent from first ten results: '+JSON.stringify(result.hits[query]));

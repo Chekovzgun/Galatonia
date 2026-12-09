@@ -9,6 +9,7 @@ infobox:
   "Historical standardisation period": "1208–1250 A.Di."
   "Principal traditions": "Conventional firearms; magical-industrial firearms; Golem-mounted equipment"
 related:
+  - magical-firearm-engineering
   - military-technology-and-equipment
   - age-of-gunpowder
   - archon-sphere
@@ -61,7 +62,7 @@ The arms race of 1601–1611 A.Di. and the [Second Loretician–Archon War](/Gal
 | Dwarven metallurgy | Firearms and ammunition manufactured through the ancestral smithing tradition | Dwarven city-states and foreign customers |
 | Construct-mounted firearms | Weapons integrated into remotely operated constructs and mobile platforms | Gnomish military organisations |
 
-Magic does not replace conventional firearm engineering throughout the Known World. Its use varies between manufacturers and equipment categories. The Loretician Empire's approach to ignition and the Archon Sphere's use of Inked Magic for heat management illustrate two different applications.
+Magic does not replace conventional firearm engineering throughout the Known World. Its use varies between manufacturers and equipment categories. The Loretician Empire's approach to ignition and the Archon Sphere's use of Inked Magic for heat management illustrate two different applications. [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/) covers their distinction from specialised magical ammunition, extraordinary metallurgy and other applications.
 
 ## National and regional traditions
 
@@ -77,7 +78,7 @@ The [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) 
 
 The [Loretician Empire](/Galatonia/articles/loretician-empire/) developed a distinctive magical-industrial tradition. Its historical development involved the transition from Incantation Magic to Inked Magic rather than the development of percussion caps.
 
-Ordinary personnel can operate Loretician firearms without being trained mages. Dwarven metallurgy contributed to the quality of Loretician firearms and ammunition. The Empire also holds a monopoly over a particular class of specialised magical ammunition. See [Loretician Firearms](/Galatonia/articles/loretician-firearms/) and [Loretician Magical Ammunition](/Galatonia/articles/loretician-magical-ammunition/).
+Ordinary personnel can operate Loretician firearms without being trained mages. Smaller cartridges draw on ambient mana; larger-calibre equipment requires separate mana power packs. Established industrial interests and the difficulty of converting production impede proposals to adopt conventional equipment. Dwarven metallurgy contributed to the quality of Loretician firearms and ammunition. The Empire also holds a monopoly over a particular class of specialised magical ammunition. See [Loretician Firearms](/Galatonia/articles/loretician-firearms/) and [Loretician Magical Ammunition](/Galatonia/articles/loretician-magical-ammunition/).
 
 ### Misan Republic
 

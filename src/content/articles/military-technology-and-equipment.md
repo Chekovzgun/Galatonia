@@ -9,6 +9,7 @@ infobox:
   "Principal traditions": "Mechanical; magical-industrial; Golem engineering; extraordinary metallurgy; biological husbandry"
   "Related collection": "Military Institutions of the Known World"
 related:
+  - magical-firearm-engineering
   - military-institutions
   - science-and-technology
   - age-of-gunpowder
@@ -54,7 +55,7 @@ During the [standardisation of firearms and artillery](/Galatonia/history/#event
 
 ## Firearms manufacturing
 
-The principal firearms traditions combine conventional mechanical engineering with differing applications of magic and extraordinary metallurgy. Dwarven workshops manufacture firearms and ammunition for domestic and foreign customers, Gnomish enterprises favour construct-mounted equipment, and the Archon and Loretician industries follow distinct approaches to magical integration. Rifle designers commonly converge around 7.62 mm calibres, without a universal ammunition standard. See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/).
+The principal firearms traditions combine conventional mechanical engineering with differing applications of magic and extraordinary metallurgy. Dwarven workshops manufacture firearms and ammunition for domestic and foreign customers, Gnomish enterprises favour construct-mounted equipment, and the Archon and Loretician industries follow distinct approaches to magical integration. Rifle designers commonly converge around 7.62 mm calibres, without a universal ammunition standard. See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) for the international comparison and [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/) for the distinct applications of magic.
 
 ## Comparative equipment traditions
 

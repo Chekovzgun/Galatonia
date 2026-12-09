@@ -10,6 +10,7 @@ infobox:
   "Equipment collection": "Small arms, support equipment and personal equipment"
   "Model introduction dates": "Not established"
 related:
+  - magical-firearm-engineering
   - military-technology-and-equipment
   - firearms-of-the-known-world
   - artillery-of-the-known-world
@@ -45,7 +46,7 @@ The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. and the development o
 
 ## Industrial and magical engineering
 
-Conventional mechanical systems and selected applications of Inked Magic characterise Archon military technology. Bolt-action rifles and carbines are prominent within the Archon firearms industry, which pioneered the use of scoped weapons. Its machine guns are distinguished by high rates of fire and selected applications of Inked Magic for heat management. Conventional mechanical engineering remains the foundation of the industry.
+Conventional mechanical systems and selected applications of Inked Magic characterise Archon military technology. Bolt-action rifles and carbines are prominent within the Archon firearms industry, which pioneered the use of scoped weapons. Its machine guns are distinguished by high rates of fire and selected applications of Inked Magic for heat management. Conventional mechanical engineering remains the foundation of the industry. Archon magical integration differs from Loretician magical ignition and specialised ammunition; see [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/).
 
 The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) article distinguishes institutional administration from the responsibilities of individual formations. For the wider comparative context, see [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) and [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/).
 

@@ -9,8 +9,10 @@ infobox:
   "Later tradition": "Inked Magic"
   "Industrial contribution": "Dwarven metallurgy"
   "Operator requirement": "Not restricted to mages"
+  "Mana supply": "Ambient mana for smaller cartridges; separate power packs for larger calibres"
   "Named firearm models": "Unknown"
 related:
+  - magical-firearm-engineering
   - military-technology-and-equipment
   - firearms-of-the-known-world
   - loretician-empire
@@ -32,13 +34,19 @@ This transition distinguishes Loretician firearms from the principally conventio
 
 ## Magical-industrial identity
 
-Loretician firearms can be used by ordinary personnel rather than being restricted to mages. The adoption of magical ignition distinguishes the Loretician tradition from firearms using conventional ignition. The application of magic varies between equipment categories, including differences in mana supply requirements.
+Loretician firearms can be used by ordinary personnel rather than being restricted to mages. The adoption of magical ignition distinguishes the Loretician tradition from firearms using conventional ignition. Smaller cartridges draw upon ambient mana, while larger-calibre weapons require separate mana power packs carried alongside their ammunition. These differing requirements affect the supply of Loretician military equipment.
+
+See [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/) for the wider comparative engineering tradition.
 
 ## Manufacturing and standardisation
 
 Dwarven metallurgical expertise contributed to the quality of Loretician firearms and cartridges. This contribution forms part of the wider inter-civilisational industrial tradition.
 
 Broad convergence in firearm design across the Known World coexists with national variation. This does not establish a universal Loretician standard.
+
+## Industrial debate
+
+Loretician ammunition manufacturing developed along a different path from conventional ammunition industries. Advocates of conversion to conventional firearms and ammunition exist within the Empire, but established industrial interests and the difficulty of replacing existing production and equipment impede the transition.
 
 ## Specialised equipment
 

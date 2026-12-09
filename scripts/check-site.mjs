@@ -1442,3 +1442,15 @@ const provenanceT04 = JSON.parse(await readFile(new URL('../sources/editorial/ex
 assert.equal(provenanceT04.revisedArticles.length,9);
 assert.equal(provenanceT04.sources.length,6);
 console.log('Verified T04 firearms history, national distinctions, manufacturing and rifle calibre convergence.');
+
+// T05: magical firearm engineering, supply and industrial distinctions.
+const magicalFirearmsT05 = await sourceArticle('magical-firearm-engineering');
+assert.match(magicalFirearmsT05,/Smaller cartridges draw on ambient mana/);
+assert.match(magicalFirearmsT05,/separate mana power packs/);
+assert.match(magicalFirearmsT05,/Proponents of conventional firearms and ammunition exist/);
+assert.match(magicalFirearmsT05,/Inked Magic and Formulaic Magic/);
+assert.match(magicalFirearmsT05,/monopoly over this particular technology/);
+assert.match(loreticianFirearmsSource,/established industrial interests/);
+assert.match(loreticianAmmunitionSource,/Enhanced projectile velocity/);
+assert.match(firearmsSource,/magical-firearm-engineering/);
+console.log('Verified T05 magical-industrial distinctions and source-based mana requirements.');
