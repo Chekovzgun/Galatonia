@@ -634,10 +634,14 @@
         {
           "source": "Delegated creative discretion",
           "decision": "Tracked Fighting Carriage (TFC) term and postwar indigenous industry, crewed rather than remote-controlled; broad vehicle categories."
+        },
+        {
+          "source": "Author's explicit nomenclature correction, current conversation",
+          "decision": "All Archon armoured vehicles receive the F designation; the previously proposed TFC designation is superseded. No expansion of F or model numbers established."
         }
       ],
       "withheld": [
-        "Specific indigenous introduction date, manufacturers, named vehicle models, crew sizes, armour or weapon specifications, vehicle inventories, and armoured or artillery battalion personnel establishments. No master timeline changes. The TFC designation is new delegated terminology."
+        "Specific indigenous introduction date, manufacturers, named vehicle models, crew sizes, armour or weapon specifications, vehicle inventories, and armoured or artillery battalion personnel establishments. No master timeline changes. Individual F model identifiers and the meaning of F are unspecified."
       ]
     }
   },

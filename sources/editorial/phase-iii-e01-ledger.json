@@ -314,6 +314,26 @@
       "withheld": [
         "Specific indigenous introduction date, manufacturers, named vehicle models, crew sizes, armour or weapon specifications, vehicle inventories, and armoured or artillery battalion personnel establishments. No master timeline changes. The TFC designation is new delegated terminology."
       ]
+    },
+    "A09.2-armour-nomenclature": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armoured-vehicles",
+        "archon-military-equipment",
+        "military-transport-and-mechanisation",
+        "archon-armed-forces",
+        "gnomish-military-golems",
+        "anti-armour-technology"
+      ],
+      "authorDecisions": [
+        "Archon armoured vehicles receive the F designation."
+      ],
+      "superseded": [
+        "Proposed Tracked Fighting Carriage (TFC) formal nomenclature in A09.2-armour."
+      ],
+      "withheld": [
+        "Meaning of F, individual model numbers, variant suffixes, and technical specifications."
+      ]
     }
   }
 }

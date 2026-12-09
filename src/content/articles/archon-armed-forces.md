@@ -95,7 +95,7 @@ During the war, a provisional alliance with the War Munition Bloc within the Cra
 
 ### Postwar modernisation
 
-Archon subsequently developed an indigenous armoured vehicle industry drawing upon its domestic automotive engineering and wartime experience. Its [Tracked Fighting Carriages](/Galatonia/articles/archon-armoured-vehicles/) were crewed vehicles rather than remotely controlled Golems. Specialised armoured formations developed within the infantry-heavy land establishment.
+Archon subsequently developed an indigenous armoured vehicle industry drawing upon its domestic automotive engineering and wartime experience. Its [armoured vehicles](/Galatonia/articles/archon-armoured-vehicles/) receive the F designation and developed as crewed vehicles rather than remotely controlled Golems. Specialised armoured formations developed within the infantry-heavy land establishment.
 
 The war's institutional and industrial lessons informed subsequent military reform. The [debate over modern warfare](/Galatonia/history/#event-182) of 1686–1700 A.Di. examined the relative roles of infantry, fortifications, mechanisation, artillery and airpower. The [mechanised arms race](/Galatonia/history/#event-186) of 1721–1740 A.Di. further increased the importance of modern equipment, radio communications and specialised support institutions.
 

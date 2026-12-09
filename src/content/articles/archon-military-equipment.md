@@ -60,7 +60,7 @@ Archon equipment also employs [weight-reduction technology](/Galatonia/articles/
 
 ## Armoured vehicles
 
-The [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) tradition developed from wartime experience with Gnomish military constructs, Loretician Vaelthirs and domestic automotive engineering. The Sphere's crewed tracked fighting vehicles are designated Tracked Fighting Carriages (TFCs). Conventional mechanical engineering remains their industrial foundation, with selected magical engineering applications forming part of the wider Archon equipment tradition. Specialised armoured battalions are distinct from the standard Infantry Battalion and the specialised artillery battalions of principal regiments.
+The [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) tradition developed from wartime experience with Gnomish military constructs, Loretician Vaelthirs and domestic automotive engineering. Archon armoured vehicles receive the F designation under the military equipment nomenclature. Conventional mechanical engineering remains their industrial foundation, with selected magical engineering applications forming part of the wider Archon equipment tradition. Specialised armoured battalions are distinct from the standard Infantry Battalion and the specialised artillery battalions of principal regiments.
 
 ## Artillery
 

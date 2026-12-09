@@ -60,7 +60,7 @@ The Loretician designation for these vehicles is *Vaelthir*, approximately trans
 
 The [development of combined-arms operations](/Galatonia/history/#event-172) in 1618 A.Di. followed the introduction of these vehicles. Their subsequent development formed part of the wider mechanised arms race of 1721–1740 A.Di.
 
-The Archon Sphere subsequently developed its own crewed tracked armoured vehicle tradition, drawing upon domestic automotive engineering and experience of the war. Its Tracked Fighting Carriages (TFCs) differ institutionally from Gnomish remotely operated constructs and in nomenclature from Loretician Vaelthirs. See [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/).
+The Archon Sphere subsequently developed its own crewed tracked armoured vehicle tradition, drawing upon domestic automotive engineering and experience of the war. Its crewed armoured vehicles receive the F designation, differing institutionally from Gnomish remotely operated constructs and in nomenclature from Loretician Vaelthirs. See [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/).
 
 ## Magical equipment integration
 

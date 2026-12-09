@@ -1,11 +1,11 @@
 ---
 title: "Archon Armoured Vehicles"
-summary: "The indigenous tracked fighting carriage tradition of the Archon Sphere, developed from wartime experience with Gnomish constructs, Loretician armoured vehicles and domestic automotive engineering."
+summary: "The indigenous armoured vehicle tradition of the Archon Sphere, developed from wartime experience with Gnomish constructs, Loretician armoured vehicles and domestic automotive engineering."
 section: military
 status: placeholder
 infobox:
   "Civilisation": "Archon Sphere"
-  "Domestic designation": "Tracked Fighting Carriage (TFC)"
+  "Equipment designation": "F"
   "Generic classification": "Armoured fighting vehicle"
   "Historical origins": "Second Loretician–Archon War (1612–1620 A.Di.)"
   "First tracked fighting vehicle introduction": "1617 A.Di.; Loretician development"
@@ -19,7 +19,7 @@ related:
   - archon-infantry-doctrine
   - gnomish-military-golems
 ---
-**Archon armoured vehicles** comprise the indigenous armoured fighting vehicle tradition of the Archon Sphere. Tracked fighting carriages (TFCs) represent the principal tracked fighting vehicle category within this tradition. They are crewed mechanical vehicles, distinct from the remotely operated military Golems of the Cradle and from the Loretician designation *Vaelthir*.
+**Archon armoured vehicles** comprise the indigenous armoured fighting vehicle tradition of the Archon Sphere. Armoured vehicles receive the F designation under the Archon military equipment nomenclature. Tracked armoured fighting vehicles represent a principal category within this tradition. They are crewed mechanical vehicles, distinct from the remotely operated military Golems of the Cradle and from the Loretician designation *Vaelthir*.
 
 Their development reflects the infantry-first character of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), the Sphere's automotive industry and its selective integration of magical engineering with conventional machinery.
 
@@ -37,15 +37,15 @@ The armistice of 1620 A.Di. and subsequent industrial modernisation provided the
 
 The [debate over modern warfare](/Galatonia/history/#event-182) in 1686–1700 A.Di. encompassed the place of mechanisation within military institutions. In the Archon Sphere, the development of armour did not displace infantry as the principal permanent element of the land forces. Armour instead acquired a distinct professional and industrial identity within the wider establishment.
 
-During the [mechanised arms race](/Galatonia/history/#event-186) of 1721–1740 A.Di., armoured vehicles formed part of continuing military modernisation. By 1762 A.Di., the Sphere maintained a distinct tracked fighting carriage tradition alongside its other automotive and military equipment.
+During the [mechanised arms race](/Galatonia/history/#event-186) of 1721–1740 A.Di., armoured vehicles formed part of continuing military modernisation. By 1762 A.Di., the Sphere maintained a distinct tracked armoured vehicle tradition alongside its other automotive and military equipment.
 
 ## Terminology and classification
 
-The term *Tracked Fighting Carriage*, abbreviated TFC, describes the Archon tracked fighting vehicle category. It distinguishes these vehicles from ordinary motor transport and from the broader category of armoured vehicles. The Loretician term *Vaelthir* belongs to the Empire's own historical tradition; the Gnomish term Golem identifies a different class of machinery and control.
+The F designation identifies armoured vehicles within Archon military equipment nomenclature. It applies to the armoured vehicle category rather than exclusively to tracked vehicles. The Loretician term *Vaelthir* belongs to the Empire's own historical tradition; the Gnomish term Golem identifies a different class of machinery and control.
 
 | Term | Institutional or technological distinction |
 | --- | --- |
-| Tracked Fighting Carriage | Archon crewed tracked fighting vehicles |
+| F | Archon armoured vehicle designation |
 | Armoured car | Wheeled armoured vehicles |
 | Protected transport | Vehicles primarily associated with the carriage of personnel and equipment |
 | Military Golem | Gnomish remotely controlled construct tradition |

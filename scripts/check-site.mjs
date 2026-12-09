@@ -1672,7 +1672,8 @@ assert.match(await sourceArticle('gnomish-military-institutions'),/rather than c
 
 // E01 A09.2 — indigenous Archon armoured vehicle tradition.
 const archonArmourA092 = await sourceArticle('archon-armoured-vehicles');
-assert.match(archonArmourA092,/Tracked Fighting Carriage \(TFC\)/);
+assert.match(archonArmourA092,/Armoured vehicles receive the F designation/);
+assert.doesNotMatch(archonArmourA092,/\bTFCs?\b|Tracked Fighting Carriage/i);
 assert.match(archonArmourA092,/War Munition Bloc/);
 assert.match(archonArmourA092,/event-171\) in 1617 A\.Di\./);
 assert.match(archonArmourA092,/crewed mechanical vehicles/);

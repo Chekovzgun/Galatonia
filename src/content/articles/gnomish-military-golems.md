@@ -36,7 +36,7 @@ The invention of gunpowder in 1127 A.Di. and the [integration of Golems and gunp
 
 The War Munition Bloc supplied rudimentary anti-personnel Golems to the Archon Sphere during the Second Loretician–Archon War. Loretician attempts to reproduce the locomotion of such constructs preceded their distinct tracked armoured vehicle tradition. See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) for the historical relationship.
 
-The later [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition developed crewed tracked fighting carriages, institutionally and technologically distinct from remotely operated Gnomish military Golems.
+The later [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition developed crewed tracked armoured vehicles, institutionally and technologically distinct from remotely operated Gnomish military Golems.
 
 ## Control and power
 
