@@ -460,6 +460,41 @@
       "withheld": [
         "Precise bond commencement and administration rules, contract renewal lengths, bonus amounts, remuneration scales, benefit entitlements, admission ages and prerequisites, academic programme duration and degrees, academy founding date and location, reserve or compulsory mobilisation arrangements, exact grades on commissioning."
       ]
+    },
+    "archon-military-training-and-education": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-infantry-doctrine",
+        "military-institutions"
+      ],
+      "workPackage": "E01 A08",
+      "sources": [
+        {
+          "source": "A02–A07 established Archon institutional lore",
+          "decision": "GHQ institutional doctrine and training oversight, professional merit, racial equality, Richvern, direct-entry officer education, five-year service bond and additional three-year direct-entry education bond."
+        },
+        {
+          "source": "Master chronology",
+          "events": [
+            "event-116",
+            "event-140",
+            "event-167",
+            "event-170",
+            "event-182"
+          ],
+          "decision": "Historical development consistent with existing chronology."
+        },
+        {
+          "source": "Author's delegated creative discretion",
+          "decision": "Common recruit education, occupation-specific qualifications, leadership education, continuing development, professional assessment, administrative doctrinal review and service-level instructional responsibility."
+        }
+      ],
+      "withheld": [
+        "Named schools other than Richvern Military Academy, founding dates, course durations, qualification titles and entry grades, precise medical standards, training establishment personnel strengths, detailed tactical or operational training curricula, specific doctrine manuals."
+      ]
     }
   },
   "workPackages": {

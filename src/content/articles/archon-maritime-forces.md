@@ -75,7 +75,7 @@ Industrial machinery and selected magical engineering applications form part of 
 
 The Maritime Forces participate in the common [Archon military personnel and recruitment system](/Galatonia/articles/archon-military-personnel-and-recruitment/). Academy or direct-entry officer preparation is distinct from the professional qualifications required for watercraft appointments.
 
-Watercraft crews, engineering and maintenance specialists, communications personnel, administrative staff and shore establishment personnel constitute distinct professional components of the service. Qualifications for watercraft duties are separate from military grade. Technical appointments require the professional qualifications appropriate to their responsibilities.
+Watercraft crews, engineering and maintenance specialists, communications personnel, administrative staff and shore establishment personnel constitute distinct professional components of the service. Qualifications for watercraft duties are separate from military grade. Technical appointments require the professional qualifications appropriate to their responsibilities. The [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) framework provides common standards alongside the branch's own occupational instruction.
 
 The service follows the common principles of racial equality, professional assessment and institutional integration of the reconstructed Armed Forces. No racial bars restrict entry to the Maritime Forces or attainment of commissioned rank. Its professional identity is based upon waterway duties rather than racial affiliation.
 

@@ -1620,3 +1620,15 @@ assert.match(richvernA07,/bonded to the military for five years of service/);
 assert.match(richvernA07,/Direct-entry officers constitute another recruitment pathway/);
 assert.match(await sourceArticle('archon-armed-forces'),/## Personnel and recruitment/);
 console.log('Verified E01 A07 contractual personnel service, officer education and additional bond.');
+
+// E01 A08 — institutional education and training standards.
+const educationA08 = await sourceArticle('archon-military-training-and-education');
+assert.match(educationA08,/Initial recruit education/);
+assert.match(educationA08,/Occupational preparation/);
+assert.match(educationA08,/Leadership education/);
+assert.match(educationA08,/Continuing professional development/);
+assert.match(educationA08,/Richvern Military Academy/);
+assert.match(educationA08,/additional three years of bonded service/);
+assert.match(educationA08,/rather than a universal timetable/);
+assert.match(await sourceArticle('archon-armed-forces'),/## Training and education/);
+console.log('Verified E01 A08 professional education and institutional doctrinal oversight.');

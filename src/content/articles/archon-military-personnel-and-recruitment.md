@@ -56,6 +56,10 @@ The academy pathway prepares candidates for commissioned service. Completion of 
 
 Direct-entry officers may pursue further education under military sponsorship. Completion of that education adds a further three years to their service bond. The educational obligation is additional to the existing service obligation, rather than replacing it. The academy's initial educational pathway is distinguished from further education undertaken by officers through direct entry.
 
+## Professional preparation
+
+The [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) framework distinguishes initial recruit education, occupational qualifications, leadership preparation and continuing professional development. The academy and direct-entry officer pathways belong to this wider system. Completion of a professional qualification is recorded separately from military grade, appointment and bonded service obligations.
+
 ## Career progression
 
 The military distinguishes commissioned officer grades from enlisted grades and distinguishes rank from appointment. Advancement reflects professional competence, experience, qualifications and suitability for the responsibilities of the next grade or appointment. Completion of a contract or educational programme does not in itself confer promotion.

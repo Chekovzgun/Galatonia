@@ -47,6 +47,7 @@ related:
   - archon-aerial-forces
   - archon-maritime-forces
   - archon-military-personnel-and-recruitment
+  - archon-military-training-and-education
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -146,6 +147,7 @@ Their collective representation coexists with the autonomy of individual Matriar
 | [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) | Military aviation and service establishments |
 | [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) | Inland-waterway service and military watercraft |
 | [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/) | Contractual service, officer entry and personnel administration |
+| [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) | Common professional education and branch qualifications |
 | [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) | Rank hierarchy, insignia and uniform distinctions |
 | [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/) | General organisational and doctrinal principles |
 | [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) | 27-person establishment and team structure |

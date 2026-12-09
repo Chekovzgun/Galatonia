@@ -32,6 +32,8 @@ Candidates enter the academy through military selection and academic assessment.
 
 The academy combines academic study with professional military education. Its academic component develops the intellectual and administrative preparation required of officers. Professional education addresses leadership, military institutions, ethical and administrative responsibility, and the obligations associated with commissioned appointments.
 
+Richvern's academic and professional preparation forms part of the wider [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) framework. The academy provides common officer education rather than replacing the specialist instructional establishments of the three services.
+
 Assessment encompasses educational attainment and professional suitability. The academy's educational role does not supersede GHQ's wider responsibility for officer standards and appointment assessment.
 
 ## Commissioning and bonded service

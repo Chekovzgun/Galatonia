@@ -71,7 +71,7 @@ The service includes pilots, other flying personnel, engineering and maintenance
 
 Appointment to aviation duties depends on professional aptitude, medical suitability and the qualifications appropriate to the appointment. Racial bars do not restrict service or commissioned rank. The service is subject to the same GHQ professional assessment and institutional integration principles as the other branches.
 
-Aviation instruction distinguishes flying qualifications from military rank. Technical personnel pursue qualifications appropriate to their own responsibilities rather than being treated as an extension of pilot training. The service's training institutions operate within GHQ's wider standards for military education.
+Aviation instruction distinguishes flying qualifications from military rank. Technical personnel pursue qualifications appropriate to their own responsibilities rather than being treated as an extension of pilot training. The service's training institutions operate within GHQ's wider standards for military education. See [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) for common educational requirements and their distinction from branch-specific professional qualifications.
 
 ## Aircraft and aviation industry
 

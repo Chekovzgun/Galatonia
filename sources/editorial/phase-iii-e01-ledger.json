@@ -168,6 +168,33 @@
       "withheld": [
         "Precise bond commencement and administration rules, contract renewal lengths, bonus amounts, remuneration scales, benefit entitlements, admission ages and prerequisites, academic programme duration and degrees, academy founding date and location, reserve or compulsory mobilisation arrangements, exact grades on commissioning."
       ]
+    },
+    "A08": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-military-training-and-education"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-infantry-doctrine",
+        "military-institutions",
+        "richvern-military-academy",
+        "archon-military-personnel-and-recruitment",
+        "archon-aerial-forces",
+        "archon-maritime-forces"
+      ],
+      "establishedBasis": [
+        "GHQ oversees doctrine and institutional training; all branches professionally integrated and no racial bars; Richvern academy and direct-entry pathways; service bonds unchanged; infantry-first land-force tradition."
+      ],
+      "delegatedElaboration": [
+        "Common initial recruit education with occupational qualifications, leadership preparation and continuing education; assessment appropriate to occupational requirements rather than ancestry.",
+        "Richvern is common officer education alongside direct-entry preparation and branch-specific instructional institutions.",
+        "Institutional review incorporates service reports, historical experience and educational assessments; GHQ maintains standards and service authorities administer implementation. No fixed training timeline or invented detailed curricula."
+      ],
+      "withheld": [
+        "Named schools other than Richvern Military Academy, founding dates, course durations, qualification titles and entry grades, precise medical standards, training establishment personnel strengths, detailed tactical or operational training curricula, specific doctrine manuals."
+      ]
     }
   }
 }
