@@ -124,7 +124,7 @@ Archon military technology combines conventional mechanical systems with selecti
 
 ## Military
 
-The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) constitute the national defence establishment, incorporating land, maritime and aerial services.
+The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) constitute the national defence establishment, incorporating land, maritime and aerial services. They trace their heritage to the dismantled Arkos Imperial Formations. The reconstructed military integrated suitable former imperial personnel and Browncoat veterans, abolished purchased commissions and removed racial restrictions on branch eligibility and commissioned ranks.
 
 ### General Headquarters
 

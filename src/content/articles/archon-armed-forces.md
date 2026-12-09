@@ -35,15 +35,57 @@ related:
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
-The institutional structure distinguishes permanent military formations from staff headquarters responsible for wider coordination.
+The Armed Forces trace their heritage to the former Imperial Formations of the Arkos Empire. Their reconstruction following the Great Settlement established a unified multiracial institution, abolishing racial restrictions and purchased commissions. The institutional structure distinguishes permanent military formations from staff headquarters responsible for wider coordination.
 
-## Historical context
+## History
 
-The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. established the constitutional foundations of the Archon Sphere, which [replaced the Arkos Empire](/Galatonia/history/#event-116) in 852 A.Di. The subsequent Archonal reforms reorganised administration and broadened political participation.
+### Imperial heritage and the civil wars
 
-The prolonged rivalry with the Loretician Empire contributed to military development. The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di. demonstrated the importance of industrial production, logistics and fortifications.
+The Archon Armed Forces trace their institutional heritage directly to the dismantled Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/). The imperial military reflected the social order of the castle system. Positions of leadership and authority were held predominantly by Elves, while the other peoples constituted much of the lower enlisted establishment. The officer corps was closely associated with the nobility and peerage; most officers traced their lineage to the castle-based aristocracy. Appointments were frequently purchased rather than earned through professional attainment, although capable and experienced imperial officers also served within the system.
 
-The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 1612 A.Di. and ended with the [armistice](/Galatonia/history/#event-174) of 1620 A.Di. Its industrial and technological context contributed to later military modernisation.
+During the [First](/Galatonia/history/#event-082) (376–430 A.Di.) and [Second Arkos Civil Wars](/Galatonia/history/#event-100) (686–720 A.Di.), substantial portions of the enlisted establishment assisted rebel movements. Successive concessions opened selected positions provisionally to non-Elven personnel, but did not eliminate the racial and aristocratic character of the imperial military.
+
+By the [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.), disgruntled former military veterans constituted the predominant element of the rebellion, informally known as the Browncoats on account of their distinctive brown coats. Their military experience distinguished an important part of the opposition from civilian resistance movements. The collapse of the imperial political order ended the system of Imperial Formations.
+
+### Reconstruction and professionalisation
+
+The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges, and the [Archon Sphere was founded](/Galatonia/history/#event-116) in 852 A.Di. The new state reconstructed the military as a unified institution representative of its diverse population. Suitable former imperial officers and enlisted personnel were retained alongside integrated Browncoat veterans; personnel unsuitable for continued service were discharged. The reconstruction preserved professional experience without preserving the privileges of the former imperial establishment.
+
+Purchased commissions were abolished. Professional competence and merit replaced wealth and hereditary privilege as the principles governing appointments. No racial bars restrict entry into service branches or commissioned ranks. Transitional appointments drew upon demonstrated experience, while professional education and assessment became increasingly formalised over time.
+
+During the early reform period, the Archon and her Human advisor championed a committee to review military processes and practices. Initially a temporary review body, it became permanent as recurrent administrative and institutional questions required continued oversight. Its gradual development produced [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ), rather than a single founding act establishing all of its present responsibilities. GHQ increasingly assessed officer suitability and appointments, alongside its other administrative duties.
+
+### Early military tradition
+
+Before the introduction of gunpowder, Archon military organisation centred upon large formations of shield- and spear-bearing infantry. Cavalry, archers and specialist elements served as force multipliers rather than the core of the army. The multiracial establishment combined different martial, magical and engineering traditions within common military institutions, with specialisation based on aptitude and qualifications rather than racial affiliation.
+
+The [Loretician–Archon frontier disputes](/Galatonia/history/#event-126) of 1001–1040 A.Di. established the foundations of a prolonged rivalry. This competition unfolded against an evolving industrial and technological environment.
+
+### The Age of Gunpowder and the First Loretician–Archon War
+
+Following the [invention of gunpowder](/Galatonia/history/#event-131) in 1127 A.Di., the earliest Archon gunpowder equipment consisted principally of cannons and hand cannons. The Pattern 1178, a musket developed in the Cradle in 1178 A.Di., was subsequently acquired for ranged formations during the [international spread of gunpowder](/Galatonia/history/#event-135). The increasing prevalence of firearms encouraged domestic development. In 1236 A.Di., Archon introduced the Rekia Pattern Rifle, also known as the Rapier, its first indigenous rifle. The designation Ka1 was assigned retrospectively under modern military nomenclature.
+
+The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di. marked the decisive transition towards firearm-dominated infantry. Neither side secured a decisive victory, and a negotiated settlement ended the fighting in 1282. The conflict demonstrated the importance of industrial production, logistics and fortifications, without displacing infantry from its central institutional position.
+
+The war accelerated the consolidation of procurement oversight, permanent supply institutions and common equipment and training standards. These administrative developments strengthened the evolving military review institution. The [expansion of military manufacturing](/Galatonia/history/#event-141) of 1283–1320 A.Di. provided a broader industrial foundation for continuing reform.
+
+### Industrialisation and mechanisation
+
+During the intervening centuries, developments in industry, transport and communications expanded the responsibilities of the military's supporting institutions. The [emergence of powered aviation](/Galatonia/history/#event-161) in 1551–1575 A.Di. introduced a new field of military administration. [Military transport mechanisation](/Galatonia/history/#event-163) between 1576 and 1600 A.Di. increased the importance of motor vehicles and mechanised logistics. The [arms race](/Galatonia/history/#event-165) of 1601–1611 A.Di. brought artillery, machine guns, vehicles, aircraft and modern communications into increasingly prominent roles.
+
+The expansion of military functions encouraged more specialised administration and coordination across services. It reinforced GHQ's evolution into a permanent institution responsible for national defence administration and professional standards, distinct from the field formations themselves.
+
+### The Second Loretician–Archon War
+
+The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 1612 A.Di. Both powers mobilised industrial armies; production, transportation and the ability to sustain prolonged military operations became central to the conflict. The development of trench warfare in 1613–1614 A.Di. demonstrated the limits of established offensive traditions in the face of industrial firepower.
+
+The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. accelerated the development of military aviation and distinct fighter and bomber roles. The [development of combined-arms operations](/Galatonia/history/#event-172) in 1618 A.Di. reflected the increasing interdependence of infantry, supporting equipment and other military capabilities. The [armistice](/Galatonia/history/#event-174) of 1620 A.Di. ended the war without resolving the underlying rivalry.
+
+### Postwar modernisation
+
+The war's institutional and industrial lessons informed subsequent military reform. The [debate over modern warfare](/Galatonia/history/#event-182) of 1686–1700 A.Di. examined the relative roles of infantry, fortifications, mechanisation, artillery and airpower. The [mechanised arms race](/Galatonia/history/#event-186) of 1721–1740 A.Di. further increased the importance of modern equipment, radio communications and specialised support institutions.
+
+By 1762 A.Di., infantry remained the foundation of the land-force establishment, while armour, artillery, aviation and other specialist capabilities formed part of its wider military organisation. The contemporary [infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/) preserves the principle of infantry supported by specialised capabilities, despite the transformation of the equipment and institutions employed since the pre-gunpowder period.
 
 ## Service branches
 
@@ -56,6 +98,8 @@ The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 161
 ## Central military administration
 
 [General Headquarters](/Galatonia/articles/archon-general-headquarters/) oversees the military institution across all three service branches. Its established responsibilities encompass national defence, military administration, doctrine, institutional training, mobilisation, procurement and coordination between the services.
+
+GHQ assesses officer suitability and appointments. It also monitors racial representation within units, service branches and departments through discretionary personnel management rather than fixed racial quotas. Although the practice is widely understood, it is not publicly articulated by GHQ. Natural demographic concentrations are distinguished from exclusive enclaves and patronage networks.
 
 The peacetime establishment is comparatively lean. During wartime, personnel from General Headquarters may be reassigned to Field Army Headquarters.
 

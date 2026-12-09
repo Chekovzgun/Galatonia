@@ -41,7 +41,7 @@ related:
 
 ## Historical development
 
-The [international spread of gunpowder](/Galatonia/history/#event-135) between 1180 and 1220 A.Di. included its adoption by the Archon Sphere. The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di. and subsequent expansion of military manufacturing stimulated industrial development and investment in equipment.
+The earliest Archon gunpowder weapons were principally cannons and hand cannons. The Pattern 1178 musket, developed in the Cradle in 1178 A.Di., was acquired for ranged formations during the [international spread of gunpowder](/Galatonia/history/#event-135) between 1180 and 1220 A.Di. In 1236 A.Di., the Rekia Pattern Rifle (Rapier) became the first domestically developed Archon rifle. Its modern designation, Ka1, was assigned retrospectively. The First Loretician–Archon War marked the decisive transition towards firearm-dominated infantry. The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di. and subsequent expansion of military manufacturing stimulated industrial development and investment in equipment.
 
 The [mechanisation of military transport](/Galatonia/history/#event-163) between 1576 and 1600 A.Di. and the arms race of 1601–1611 A.Di. preceded further industrial modernisation during the Second Loretician–Archon War. The contemporary equipment tradition developed within this wider historical environment.
 

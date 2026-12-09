@@ -1547,3 +1547,19 @@ const ledgerT12=JSON.parse(await readFile(new URL('../sources/editorial/expansio
 assert.equal(ledgerT12.workPackages.T12.revisedArticles.length,8);
 assert.equal(ledgerT12.workPackages.T12.sources.length,6);
 console.log('Verified T12 railway propulsion, automobiles, hybrid flight and conventional airships.');
+
+// E01 A02 — historical continuity, institutional reconstruction and approved equipment dates.
+const archonHistoryA02 = await sourceArticle('archon-armed-forces');
+assert.match(archonHistoryA02,/dismantled Imperial Formations/);
+assert.match(archonHistoryA02,/Browncoats/);
+assert.match(archonHistoryA02,/Purchased commissions were abolished/);
+assert.match(archonHistoryA02,/No racial bars restrict entry into service branches or commissioned ranks/);
+assert.match(archonHistoryA02,/Pattern 1178/);
+assert.match(archonHistoryA02,/In 1236 A\.Di\., Archon introduced the Rekia Pattern Rifle/);
+assert.match(archonHistoryA02,/designation Ka1 was assigned retrospectively/);
+assert.match(await sourceArticle('archon-general-headquarters'),/committee championed by the Archon and her Human advisor/);
+assert.match(await sourceArticle('archon-general-headquarters'),/rather than through fixed racial quotas/);
+assert.match(await sourceArticle('arkos-empire'),/Browncoats/);
+assert.match(await sourceArticle('archon-infantry-doctrine'),/shield- and spear-bearing infantry/);
+assert.match(await sourceArticle('archon-military-equipment'),/first domestically developed Archon rifle/);
+console.log('Verified E01 A02 imperial heritage, Browncoats, professionalisation, GHQ origins and early firearms chronology.');

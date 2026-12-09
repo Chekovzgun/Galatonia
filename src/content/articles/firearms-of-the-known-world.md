@@ -68,6 +68,8 @@ Magic does not replace conventional firearm engineering throughout the Known Wor
 
 ### Archon Sphere
 
+Early Archon gunpowder equipment consisted principally of cannons and hand cannons. The Cradle-developed Pattern 1178 musket was subsequently acquired for ranged formations. Archon's first indigenous rifle, the Rekia Pattern Rifle (Rapier), was introduced in 1236 A.Di. and retrospectively designated Ka1. The First Loretician–Archon War marked the transition towards firearm-dominated infantry.
+
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a predominantly conventional firearms industry with selected applications of Inked Magic. Bolt-action rifles and carbines are prominent within its infantry equipment, and Archon designers pioneered the widespread use of scoped weapons.
 
 Archon machine guns are distinguished by high rates of fire and magical heat management. Their development reflects the integration of conventional machinery with Inked Magic rather than a separate system of magical firearms.

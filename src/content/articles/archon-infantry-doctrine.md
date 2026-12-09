@@ -54,6 +54,8 @@ See [Military Institutions of the Known World](/Galatonia/articles/military-inst
 
 ## Historical context
 
+The infantry-first tradition predates gunpowder. Early Archon formations centred on massed shield- and spear-bearing infantry, with cavalry, archers and other specialists providing support. The introduction of the Cradle-developed Pattern 1178 musket and the Rekia Pattern Rifle in 1236 A.Di. preceded the decisive transition towards firearm-dominated infantry during the First Loretician–Archon War. The central institutional position of infantry endured through later industrial and mechanised developments.
+
 The [First Loretician–Archon War](/Galatonia/history/#event-140) and the subsequent [Second Loretician–Archon War](/Galatonia/history/#event-167) illustrate the increasing significance of industrial firepower, logistics and military coordination. The [development of trench warfare](/Galatonia/history/#event-168) in 1613–1614 A.Di. demonstrated the limitations of traditional offensive doctrine against industrial firepower.
 
 The development of combined-arms operations in 1618 A.Di., the postwar debates over modern warfare and the mechanised arms race provide broader context for the military institutions of 1762 A.Di.

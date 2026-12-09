@@ -1,0 +1,41 @@
+{
+  "phase": "E01 — Archon Armed Forces",
+  "workPackages": {
+    "A01": {
+      "status": "audit completed with source limitations",
+      "baseline": "091fa1599febf9d3a36dc3ea931f23688f53e290",
+      "notes": [
+        "Reviewed existing Archon military and equipment articles and Phase II provenance. Specific prior-chat claims not independently verified remain in the reconciliation register rather than being promoted automatically.",
+        "Existing troop establishments, rank artwork and equipment records retained; deferred Divisional Support Regiment and Corps Sustainment Regiment remain deferred."
+      ]
+    },
+    "A02": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-equipment",
+        "arkos-empire",
+        "archon-sphere",
+        "firearms-of-the-known-world",
+        "archon-infantry-doctrine"
+      ],
+      "authorDecisions": [
+        "Direct heritage from dismantled Arkos Imperial Formations; Elven leadership, other races lower enlisted; enlisted assisted rebels in civil wars; successive provisional concessions to non-Elves; Browncoats named for coats, predominantly disgruntled veterans by Third Civil War.",
+        "Former imperial military instrument of nobility and peerage, officers usually from castle aristocracy and frequently purchased appointments; exceptions retained.",
+        "Reconciliation through retention of suitable imperial personnel, discharge of unsuitable personnel, integration of Browncoat veterans; no racial bars to branches or officer ranks; abolition of purchased commissions and merit-based professionalisation approved.",
+        "GHQ originated as military process review committee championed by Archon and her Human advisor; gradually evolved; assesses officer suitability and appointments; publicly known but not publicly communicated monitoring of racial composition; discretionary oversight, not fixed quotas.",
+        "Pre-gunpowder mass shield and spear infantry with cavalry and archers as supporting force multipliers; pragmatic integration of traditions approved.",
+        "Cannons and hand cannons first; Cradle musket Pattern 1178 and Archon Rekia Pattern Rifle (Rapier), retrospectively Ka1, introduced 1236 A.Di.; dates and decisive First War transition approved."
+      ],
+      "delegatedElaboration": [
+        "User explicitly authorised filling gaps freely provided they make sense and work. Committee began temporarily, became permanent with recurring review responsibilities; no invented formal institutional name or founding date.",
+        "First War accelerated procurement oversight, permanent supply institutions and common equipment and training standards; later mechanisation and inter-service complexity broadened GHQ remit. No new named campaigns or institutional foundation dates.",
+        "Postwar development linked to existing chronological events, not a newly dated formation establishment."
+      ],
+      "withheld": [
+        "Exact GHQ founding date, committee formal title, Human advisor identity, Browncoat command organisation, detailed procurement bodies, service founding dates, intervening rifle models and weapon specifications. Constitutional command relationship remains A03; historical equipment entries remain embedded pending substantive independent coverage."
+      ]
+    }
+  }
+}
