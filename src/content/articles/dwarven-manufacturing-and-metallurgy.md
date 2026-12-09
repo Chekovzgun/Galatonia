@@ -75,6 +75,10 @@ The practitioner possesses an intuitive understanding of material selection, pro
 
 Machinery cannot independently reproduce this intuitive ability. Direct qualified participation is required during the stages where Composite Smithing is exercised.
 
+## Firearms and ammunition manufacturing
+
+Dwarven workshops are recognised for the quality of their firearms and ammunition. They supply both local city-state customers and foreign purchasers. The equipment manufactured for export is not limited to the shotguns, artillery and other defensive weapons favoured by local militias. See [Dwarven Defensive Equipment](/Galatonia/articles/dwarven-defensive-equipment/).
+
 ## Training and specialisation
 
 Dwarves may learn a discipline other than their ancestral smithing art. The native discipline is generally the most compatible with a practitioner's natural capabilities and is more readily learned.

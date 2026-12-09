@@ -30,13 +30,13 @@ See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-worl
 
 ## Procurement and industrial relationships
 
-[Algonian Military Institutions](/Galatonia/articles/algonian-military-institutions/) are associated with centralised procurement and equipment commissions from other civilisations. The Kingdom maintains close relationships with the [Archon Sphere](/Galatonia/articles/archon-sphere/) and the [Dwarven City-States](/Galatonia/articles/dwarven-city-states/).
+[Algonian Military Institutions](/Galatonia/articles/algonian-military-institutions/) are associated with centralised procurement and equipment commissions from other civilisations. The central procurement system commissions equipment from domestic, allied and neighbouring manufacturers. The Kingdom maintains close relationships with the [Archon Sphere](/Galatonia/articles/archon-sphere/) and the [Dwarven City-States](/Galatonia/articles/dwarven-city-states/).
 
 These relationships provide context for access to foreign expertise, including [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/), without establishing a shared inventory or exclusive reliance on imported equipment. Individual manufacturers and contractual arrangements remain unknown.
 
 ## Domestic research
 
-Domestic research and development coexist with foreign commissions and modification of existing equipment. Reports of classified projects remain unconfirmed in their particulars.
+Domestic research and development coexist with foreign commissions and modification of existing equipment. A classified programme investigating modular firearms has not produced a successful design.
 
 ## Historical context
 

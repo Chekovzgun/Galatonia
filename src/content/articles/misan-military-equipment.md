@@ -24,7 +24,7 @@ related:
 
 ## Firearms
 
-Compact firearms, bolt-action rifles and carbines are characteristic Misanese equipment categories. Boat carbines are associated with the Republic's riverine environment. Individual model designations and a common procurement standard remain unknown.
+Misanese firearms manufacturing is oriented towards riverine operations. Local production includes boat carbines, bolt-action carbines, single-load bolt-action rifles and mounted weapons. Manufacturers incorporate existing technologies from other engineering traditions where applicable. Equipment used by the Republic's contracted mercenary organisations is more diverse than its locally manufactured repertoire.
 
 See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) for comparative context.
 

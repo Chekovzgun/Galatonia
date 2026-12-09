@@ -52,6 +52,10 @@ The invention of gunpowder by Gnomish inventors in 1127 A.Di. inaugurated the [A
 
 During the [standardisation of firearms and artillery](/Galatonia/history/#event-136) between 1208 and 1250 A.Di., Dwarven and Gnomish workshops developed increasingly reliable weapons and ammunition. This period of standardisation does not establish a universal calibre, common equipment inventory or identical industrial standards among all civilisations.
 
+## Firearms manufacturing
+
+The principal firearms traditions combine conventional mechanical engineering with differing applications of magic and extraordinary metallurgy. Dwarven workshops manufacture firearms and ammunition for domestic and foreign customers, Gnomish enterprises favour construct-mounted equipment, and the Archon and Loretician industries follow distinct approaches to magical integration. Rifle designers commonly converge around 7.62 mm calibres, without a universal ammunition standard. See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/).
+
 ## Comparative equipment traditions
 
 | Civilisation | Characteristics |

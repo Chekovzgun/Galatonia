@@ -161,6 +161,60 @@
       "withheld": [
         "Invention date, exact range, visual fidelity, delay, bandwidth, relay spacing, receptor construction, headset design, commercial availability, general-purpose visual calls and broadcasting."
       ]
+    },
+    "T04": {
+      "revisedArticles": [
+        "firearms-of-the-known-world",
+        "military-technology-and-equipment",
+        "archon-military-equipment",
+        "loretician-firearms",
+        "misan-military-equipment",
+        "dwarven-defensive-equipment",
+        "algonian-military-equipment",
+        "gnomish-military-golems",
+        "dwarven-manufacturing-and-metallurgy"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:42:12",
+          "decision": "Firearms resemble ordinary firearms and conventional mechanical and chemical operation forms the baseline."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:45:12; 10:47:34",
+          "decision": "Dwarven firearms and ammunition manufacturing quality, local defensive preferences, and Loretician historical magical ignition and ordinary operator access."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:53:38; 10:55:27",
+          "decision": "Archon conventional industry, bolt-action firearms, pioneering scoped weapons and magical heat management in rapid-firing machine guns."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "11:05:33",
+          "decision": "Gnomish firearms integrated into directly controlled Golems and mobile platforms; personal arms occupy a comparatively limited role."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "11:12:47",
+          "decision": "Local Misan firearms include boat carbines, mounted weapons, bolt-action carbines and single-load bolt-action rifles; incorporate existing technology where applicable."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "11:18:21",
+          "decision": "Algonian diverse firearms repertoire, central procurement and domestic research, unsuccessful classified modular firearms research; convergence around 7.62 calibre applies specifically to rifles."
+        }
+      ],
+      "withheld": [
+        "Unrecovered full codex texts; exact introduction dates, national cartridge inventories, compatibility standards, manufacturers, production totals and detailed firearm mechanisms; magical engineering reserved for T05."
+      ]
     }
   }
 }

@@ -32,7 +32,7 @@ This transition distinguishes Loretician firearms from the principally conventio
 
 ## Magical-industrial identity
 
-Loretician firearms can be used by ordinary personnel rather than being restricted to mages. Different equipment categories incorporate magic in different ways.
+Loretician firearms can be used by ordinary personnel rather than being restricted to mages. The adoption of magical ignition distinguishes the Loretician tradition from firearms using conventional ignition. The application of magic varies between equipment categories, including differences in mana supply requirements.
 
 ## Manufacturing and standardisation
 

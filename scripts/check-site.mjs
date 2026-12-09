@@ -1427,3 +1427,18 @@ assert.match(visualTransmissionT03,/Voice is transmitted separately/);
 assert.match(communications,/limited civilian applications in remote machinery/);
 assert.match(await sourceArticle('gnomish-military-golems'),/magical-visual-transmission/);
 console.log('Verified T03 visual reception, range, relays, Golem control and limited civilian applications.');
+
+// T04: comparative firearms history, industrial traditions and national distinctions.
+assert.match(firearmsSource,/predominantly mechanical weapons using conventional chemical propellants/);
+assert.match(firearmsSource,/Rifle designers commonly converge around 7\.62 mm calibres/);
+assert.match(firearmsSource,/nominal convergence concerns rifles specifically/);
+assert.match(misanEquipmentSource,/single-load bolt-action rifles/);
+assert.match(algonianEquipmentSource,/classified programme investigating modular firearms has not produced a successful design/);
+assert.match(dwarvenEquipmentSource,/ground-based defence of their surface cities/);
+assert.match(archonEquipmentSource,/pioneered the use of scoped weapons/);
+assert.match(await sourceArticle('gnomish-military-golems'),/directly controlled Golems and mobile weapon platforms/);
+assert.match(await sourceArticle('dwarven-manufacturing-and-metallurgy'),/recognised for the quality of their firearms and ammunition/);
+const provenanceT04 = JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8')).workPackages.T04;
+assert.equal(provenanceT04.revisedArticles.length,9);
+assert.equal(provenanceT04.sources.length,6);
+console.log('Verified T04 firearms history, national distinctions, manufacturing and rifle calibre convergence.');

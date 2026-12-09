@@ -24,7 +24,7 @@ related:
 
 ## Defensive traditions
 
-Dwarven communities favour artillery, explosive defensive equipment and shotguns. This preference does not imply that every city-state maintains an identical inventory. Named equipment models remain unknown.
+Dwarven communities favour shotguns, cannons, artillery and conventional bombs for the ground-based defence of their surface cities. Their equipment is maintained by local militias and varies between autonomous city-states.
 
 See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) and [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) for comparative context.
 
@@ -42,4 +42,4 @@ Mechanised supporting operations coexist with the ancestral arts; this does not 
 
 The [Dwarven Gunpowder Mining Revolution](/Galatonia/history/#event-133) of 1143–1176 A.Di. illustrates the industrial significance of gunpowder. Dwarven and Gnomish workshops subsequently contributed to the standardisation of firearms and artillery between 1208 and 1250 A.Di.
 
-Foreign military industrial contracts expanded in 1593 A.Di. The Council of Commercial Neutrality in 1644 A.Di. reaffirmed the preference for avoiding direct participation in foreign wars without prohibiting independent commercial relationships. Equipment manufactured for foreign customers is not necessarily representative of the defensive equipment used by Dwarven militias.
+Foreign military industrial contracts expanded in 1593 A.Di. The Council of Commercial Neutrality in 1644 A.Di. reaffirmed the preference for avoiding direct participation in foreign wars without prohibiting independent commercial relationships. Dwarven workshops are recognised for manufacturing high-quality firearms and ammunition, including equipment commissioned by other civilisations. Equipment manufactured for foreign customers is not necessarily representative of the defensive equipment used by Dwarven militias.

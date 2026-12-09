@@ -40,7 +40,7 @@ Operators receive live images from the construct's magical visual receptors thro
 
 ## Military equipment
 
-Military Golems are associated with heavy equipment, while individual weapon use is comparatively limited. Tracked artillery constructs are described in provisional accounts; their formal classifications and named models remain unconfirmed.
+Gnomish engineers integrate firearms into directly controlled Golems and mobile weapon platforms. Individual weapon use is comparatively limited, reflecting the physical limitations of Gnomish personnel and the prominence of remotely operated machinery. Tracked artillery constructs are described in provisional accounts; their formal classifications and named models remain unconfirmed.
 
 See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) for comparative context.
 
