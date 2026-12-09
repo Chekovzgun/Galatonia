@@ -92,7 +92,7 @@ See [Science and Technology of the Known World](/Galatonia/articles/science-and-
 
 ### Archon Sphere
 
-The Archon Sphere maintains an established national defence institution incorporating land, maritime and aerial branches. General Headquarters oversees national defence, institutional training, doctrine, mobilisation, procurement and coordination between branches.
+The Archon Sphere maintains an established national defence institution incorporating land, maritime and aerial branches. Constitutional authority rests with the Matriarch Council, presided over by the Archon. General Headquarters implements national defence policy and oversees military administration, institutional training, doctrine, mobilisation, procurement and coordination between branches. Professional service authorities administer their respective branches, distinct from constitutional authority and field command.
 
 The Archon land forces possess a hierarchy of infantry formations, specialist formations and staff headquarters. The standard infantry battalion contains seven companies, while regiment and division organisation reflects the established infantry-heavy structure.
 

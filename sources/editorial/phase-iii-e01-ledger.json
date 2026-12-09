@@ -36,6 +36,29 @@
       "withheld": [
         "Exact GHQ founding date, committee formal title, Human advisor identity, Browncoat command organisation, detailed procurement bodies, service founding dates, intervening rifle models and weapon specifications. Constitutional command relationship remains A03; historical equipment entries remain embedded pending substantive independent coverage."
       ]
+    },
+    "A03": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-sphere",
+        "archon-corps-and-field-army-headquarters",
+        "military-institutions"
+      ],
+      "establishedBasis": [
+        "Matriarch Council is principal governing institution, Archon presides and is a female High Elf; no racial bars to commissioned ranks or branches.",
+        "GHQ oversees national defence, administration, doctrine, institutional training, mobilisation, procurement, inter-service coordination, officer suitability and appointments; discretionary integration monitoring; lean peacetime institution; wartime transfers to Field Army HQ."
+      ],
+      "delegatedElaboration": [
+        "Council holds collective constitutional defence authority, authorises war, approves resources; Archon represents Council in military relations, civil office separate from military rank.",
+        "Senior coordinating officer appointed by Council on Archon's recommendation; senior branch appointments approved by Council after GHQ professional assessment; no formal titles, grades or incumbent identities assigned.",
+        "GHQ functional responsibilities include personnel, doctrine and education, readiness and mobilisation, procurement and financial administration, inspection and inter-service coordination; functional groups not fixed directorates or personnel establishments.",
+        "Service heads administer branches; field command is appointment-based; GHQ retains constitutional accountability during wartime transfers."
+      ],
+      "withheld": [
+        "Exact constitutional voting rules, emergency powers, formal appointment titles and grades, department count, headquarters strength, branch organisational structures and detailed mobilising procedures. No new chronology events or retcons."
+      ]
     }
   }
 }

@@ -40,7 +40,7 @@ Standard Field Army Headquarters personnel strength, staff directorates, command
 
 The [Archon General Headquarters](/Galatonia/articles/archon-general-headquarters/) maintains a lean peacetime establishment, limited to the personnel necessary for the upkeep of the peacetime military.
 
-When war breaks out, personnel from General Headquarters are drafted and reassigned to Field Army positions. This staffing relationship does not imply that the national institution ceases to exist during wartime or that its entire personnel establishment is transferred.
+When war breaks out, personnel from General Headquarters are drafted and reassigned to Field Army positions. This staffing relationship does not imply that the national institution ceases to exist during wartime or that its entire personnel establishment is transferred. GHQ retains accountability to the Matriarch Council through the Archon and continues national military administration. Field Army Headquarters exercise authority over assigned formations within the national defence policy established by the constitutional government; their remit does not extend to replacing GHQ or administering unrelated service institutions.
 
 The distinction between these institutions is summarised below.
 

@@ -95,13 +95,23 @@ By 1762 A.Di., infantry remained the foundation of the land-force establishment,
 | Maritime forces | Maritime service branch within the national military institution. |
 | Aerial forces | Aerial service branch within the national military institution. |
 
+## Constitutional authority
+
+The Armed Forces serve the Archon Sphere as a whole rather than an individual officeholder, noble house or racial community. This principle derives from the institutional reconstruction following the Great Settlement. Constitutional authority over national defence rests with the Matriarch Council, presided over by the Archon. The Council determines national defence policy and authorises the commitment of the Armed Forces to war, while the Archon represents the Council's authority in its dealings with the military. The Archon does not hold military rank by virtue of her civil office.
+
+The Council approves the resources allocated to the military and receives assessments of its condition and requirements from General Headquarters. Military officers advise the government on defence matters but exercise their professional authority within the constitutional order. The Council does not ordinarily determine individual postings, training arrangements or the internal administration of formations.
+
+General Headquarters implements national defence policy and maintains common military standards. The professional heads of the three service branches administer their respective services within this framework. Command appointments confer authority over the institutions or formations to which officers are assigned; military grade alone does not confer unrestricted authority throughout the Armed Forces.
+
 ## Central military administration
 
 [General Headquarters](/Galatonia/articles/archon-general-headquarters/) oversees the military institution across all three service branches. Its established responsibilities encompass national defence, military administration, doctrine, institutional training, mobilisation, procurement and coordination between the services.
 
 GHQ assesses officer suitability and appointments. It also monitors racial representation within units, service branches and departments through discretionary personnel management rather than fixed racial quotas. Although the practice is widely understood, it is not publicly articulated by GHQ. Natural demographic concentrations are distinguished from exclusive enclaves and patronage networks.
 
-The peacetime establishment is comparatively lean. During wartime, personnel from General Headquarters may be reassigned to Field Army Headquarters.
+The senior coordinating officer of GHQ is appointed by the Matriarch Council on the recommendation of the Archon. Senior service appointments are subject to Council approval following professional assessment by GHQ. The headquarters maintains functional responsibilities for personnel, doctrine and education, readiness and mobilisation, procurement, finance and administrative inspection, and inter-service coordination. These responsibilities are maintained through a comparatively lean peacetime establishment rather than a fixed wartime staff roster.
+
+During wartime, personnel from General Headquarters may be reassigned to Field Army Headquarters. GHQ retains its national administrative and coordinating responsibilities; field headquarters exercise authority over the formations assigned to them rather than assuming control of the entire military institution.
 
 ## Land-force organisation
 

@@ -1563,3 +1563,16 @@ assert.match(await sourceArticle('arkos-empire'),/Browncoats/);
 assert.match(await sourceArticle('archon-infantry-doctrine'),/shield- and spear-bearing infantry/);
 assert.match(await sourceArticle('archon-military-equipment'),/first domestically developed Archon rifle/);
 console.log('Verified E01 A02 imperial heritage, Browncoats, professionalisation, GHQ origins and early firearms chronology.');
+
+// E01 A03 — constitutional authority and GHQ responsibilities.
+const archonAuthorityA03 = await sourceArticle('archon-armed-forces');
+const ghqA03 = await sourceArticle('archon-general-headquarters');
+assert.match(archonAuthorityA03,/Constitutional authority over national defence rests with the Matriarch Council/);
+assert.match(archonAuthorityA03,/Archon does not hold military rank by virtue of her civil office/);
+assert.match(ghqA03,/appointed by the Matriarch Council on the Archon's recommendation/);
+assert.match(ghqA03,/Financial administration/);
+assert.match(ghqA03,/Administrative inspection/);
+assert.match(ghqA03,/rather than through fixed racial quotas/);
+assert.match(await sourceArticle('archon-sphere'),/Council determines defence policy, authorises war and approves military resources/);
+assert.match(await sourceArticle('archon-corps-and-field-army-headquarters'),/GHQ retains accountability to the Matriarch Council/);
+console.log('Verified E01 A03 constitutional authority, appointment distinction and GHQ administration.');

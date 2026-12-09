@@ -9,6 +9,8 @@ infobox:
   "Jurisdiction": "Land, maritime and aerial operations"
   "Peacetime establishment": "Minimum personnel necessary for military upkeep"
   "Wartime staffing": "Personnel reassigned to Field Army Headquarters"
+  "Constitutional oversight": "Matriarch Council, presided over by the Archon"
+  "Senior leadership": "Council-appointed senior coordinating officer"
   "Founding date": "Not established"
 related:
   - military-institutions
@@ -30,6 +32,14 @@ General Headquarters traces its origins to a committee championed by the Archon 
 
 The First Loretician–Archon War accelerated the expansion of administrative oversight, procurement and supply institutions. Later mechanisation and the growing complexity of land, maritime and aerial operations further broadened its remit.
 
+## Constitutional position and leadership
+
+General Headquarters is accountable to the Matriarch Council through the Archon. The Council determines national defence policy, authorises war and approves military resources; GHQ provides professional advice and implements the resulting policy. Its authority derives from the constitutional institutions of the Sphere rather than the personal following of the Archon or the independent authority of any service branch.
+
+A senior coordinating officer heads GHQ, appointed by the Matriarch Council on the Archon's recommendation. The professional heads of the land, maritime and aerial services are responsible for the administration of their respective branches and participate in inter-service coordination. Senior service appointments require Council approval following professional assessment by GHQ. Civil office and commissioned military rank are distinct: the Archon's constitutional position does not itself constitute a military commission.
+
+The leadership of GHQ provides institutional coordination without replacing the authority of officers appointed to command particular formations. The organisation distinguishes military rank from appointment, and national administration from field command.
+
 ## Institutional responsibilities
 
 | Responsibility | Scope |
@@ -42,6 +52,14 @@ The First Loretician–Archon War accelerated the expansion of administrative ov
 | Mobilisation | Oversight of the expansion and mobilisation of the military. |
 | Procurement | Oversight of military procurement. |
 | Inter-service coordination | Coordination between land, maritime and aerial service branches. |
+| Financial administration | Preparation of resource requirements and oversight of authorised expenditure. |
+| Administrative inspection | Review of compliance with institutional standards and approved personnel establishments. |
+
+## Functional administration
+
+The headquarters' work is divided by responsibility rather than by the creation of a separate permanent field formation for each function. Personnel administration encompasses officer assessment, appointments, records and professional standards. Doctrine and education encompass the review of military practices and institutional training requirements. Readiness and mobilisation concern the maintenance and expansion of the military establishment. Procurement and financial administration concern equipment requirements, contracts and expenditure within authorised resources. Administrative inspection reviews institutional compliance and reports deficiencies. Inter-service coordination reconciles the requirements of the three branches and presents common defence assessments to the government.
+
+These functions may be grouped or subdivided as institutional requirements change. They do not imply a fixed number of directorates or a prescribed peacetime personnel strength. GHQ retains responsibility for common institutional standards while service authorities administer branch-specific matters.
 
 ## Personnel integration
 
@@ -57,7 +75,7 @@ The permanent institution continues to oversee doctrine, training, administratio
 
 During wartime, personnel from General Headquarters are drafted and reassigned to Field Army positions.
 
-Field Army Headquarters are staff-based institutions, generally housed within the existing structure of one of their constituent corps. Their staffing is therefore distinct from the permanent peacetime establishment of General Headquarters.
+Field Army Headquarters are staff-based institutions, generally housed within the existing structure of one of their constituent corps. Their staffing is therefore distinct from the permanent peacetime establishment of General Headquarters. The reassignment of personnel does not transfer GHQ's national constitutional accountability or its continuing responsibilities for military administration. Field headquarters are responsible for the formations placed under their authority; they are not alternative national military administrations.
 
 [Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/) serve a distinct institutional function from General Headquarters.
 
