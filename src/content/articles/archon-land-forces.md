@@ -27,6 +27,15 @@ related:
   - fa-33-iron-hull
   - fa-42-boars
   - fa-97c
+  - fa-97a
+  - fa-18-rampart
+  - fa-97b
+  - fc-12-reed
+  - fc-24-stoneback
+  - fc-51-courier
+  - fx-08-feather
+  - fx-16-lantern
+  - fx-21-atlas
 ---
 The **Archon Land Forces** are the land warfare branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) and form the foundation of the Sphere's military power. Characterised by a longstanding emphasis on infantry, the Land Forces combine conventional infantry formations with armour, artillery, military engineering and a dedicated network of logistical and medical support.
 
@@ -129,6 +138,8 @@ Archon military equipment combines conventional mechanical engineering with sele
 Towed artillery predominates in the army's artillery tradition. Formulaic Magic appears in artillery sighting systems, and selected applications of Inked Magic assist with mechanical equipment. The army employs conventional radio for voice communications and isolated military Aux networks for written communications and administration. See [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) for the equipment collection.
 
 The army's mainstay domestic armoured vehicles are the [Fa-33 Iron Hull](/Galatonia/articles/fa-33-iron-hull/), [Fa-42 Boars](/Galatonia/articles/fa-42-boars/) and [Fa-97c](/Galatonia/articles/fa-97c/). The Fa-97c continues the lineage of the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), the first Archon tank designed by Dr. Levina Lorkurt at the Fornstein University of Science.
+
+The intermediate domestic vehicles and specialised Fc and Fx models are recorded in the [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) catalogue. Production and acquisition periods are distinct from the dates of withdrawal and do not imply a standard distribution of models to formations.
 
 ## Logistics and medical support
 

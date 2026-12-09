@@ -26,6 +26,15 @@ related:
   - fa-33-iron-hull
   - fa-42-boars
   - fa-97c
+  - fa-97a
+  - fa-18-rampart
+  - fa-97b
+  - fc-12-reed
+  - fc-24-stoneback
+  - fc-51-courier
+  - fx-08-feather
+  - fx-16-lantern
+  - fx-21-atlas
 ---
 **Archon armoured vehicles** encompass the domestically produced, foreign-procured and limited-adoption experimental vehicles of the Archon Sphere. Armoured vehicles receive the F designation under the Archon military equipment nomenclature. Tracked armoured fighting vehicles represent a principal category within this tradition. They are crewed mechanical vehicles, distinct from the remotely operated military Golems of the Cradle and from the Loretician designation *Vaelthir*.
 
@@ -83,16 +92,39 @@ Archon armoured vehicle development has retained a pronounced infantry-support c
 
 Anti-personnel field guns predominate among the armament of these vehicles. The cannons employed on cannon-equipped variants are generally short-barrelled and intended for relatively short-range work. These characteristics describe the established design tradition as a whole; armoured cars, protected transports and other F-designated vehicles need not share identical armament or appearance.
 
-## Fa-series catalogue
+## Vehicle catalogue
 
-The Fa-97 Pattern Landship is the historical origin of the domestic tank tradition. The Fa-33 Iron Hull, Fa-42 Boars and Fa-97c are the mainstay models of the Land Forces in 1762 A.Di. The Fa-97c is a direct modernisation of the original Fa-97; the other two mainstay models belong to the same domestic category without an established direct design genealogy.
+The domestic tank tradition began with the Fa-97 Pattern Landship in 1623 A.Di. Its successors, the Fa-97a and Fa-97b, link the original design to the contemporary Fa-97c. The Fa-18 Rampart represents the earlier broad-fronted design tradition continued by the Fa-42 Boars. The Fa-33 Iron Hull is a distinct domestic design. Model numbers are equipment identifiers rather than a chronological sequence.
 
-| Model | Character |
-| --- | --- |
-| [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/) | First indigenous Archon tank; historical landship |
-| [Fa-33 Iron Hull](/Galatonia/articles/fa-33-iron-hull/) | Mainstay low-profile tank with shortened main cannon |
-| [Fa-42 Boars](/Galatonia/articles/fa-42-boars/) | Mainstay stout armoured vehicle with shield-like front and side machine guns |
-| [Fa-97c](/Galatonia/articles/fa-97c/) | Mainstay modernised Pattern Landship descendant with protected engine, longer cannon and accommodation for a Riflemen Team |
+The three mainstay domestic vehicles in 1762 A.Di. are the Fa-33, Fa-42 and Fa-97c. Foreign procurement periods describe Archon acquisition rather than the production history of a foreign manufacturer; experimental production periods describe limited series. The current catalogue does not establish inventory quantities.
+
+### Domestic production (Fa)
+
+| Model | Production | Status | Character |
+| --- | --- | --- | --- |
+| [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/) | 1623–1646 A.Di. | Historical; withdrawn from regular service | The first indigenous Archon tank. Dr. Levina Lorkurt’s box-hulled design established the landship family. |
+| [Fa-97a](/Galatonia/articles/fa-97a/) | 1647–1681 A.Di. | Obsolete; withdrawn | The first substantial refinement of the Pattern Landship, with an enclosed engine and improved accommodations for its crew. |
+| [Fa-18 Rampart](/Galatonia/articles/fa-18-rampart/) | 1678–1716 A.Di. | Obsolete; withdrawn | A compact, broad-fronted domestic infantry-support vehicle and the conceptual predecessor of the Fa-42 Boars. |
+| [Fa-97b](/Galatonia/articles/fa-97b/) | 1695–1735 A.Di. | Obsolete; withdrawn from regular service | The intermediate cannon-equipped landship, retaining the protected engine of the Fa-97a. |
+| [Fa-33 Iron Hull](/Galatonia/articles/fa-33-iron-hull/) | 1732–1762 (ongoing) A.Di. | Mainstay, 1762 A.Di. | Low-profile, turreted domestic tank with a conspicuously shortened main cannon. |
+| [Fa-42 Boars](/Galatonia/articles/fa-42-boars/) | 1738–1762 (ongoing) A.Di. | Mainstay, 1762 A.Di. | Stout, shield-fronted machine-gun armoured vehicle, continuing the Rampart design tradition. |
+| [Fa-97c](/Galatonia/articles/fa-97c/) | 1744–1762 (ongoing) A.Di. | Mainstay, 1762 A.Di. | Modernised landship descendant, with protected engine and rear infantry access. |
+
+### Foreign procurement (Fc)
+
+| Model | Archon procurement | Status | Character |
+| --- | --- | --- | --- |
+| [Fc-12 Reed](/Galatonia/articles/fc-12-reed/) | 1731–1737 A.Di. | Specialised service, 1762 A.Di. | Compact Misan-procured tracked tank associated with the Republic's riverland automotive engineering. |
+| [Fc-24 Stoneback](/Galatonia/articles/fc-24-stoneback/) | 1740–1748 A.Di. | Specialised service, 1762 A.Di. | A heavy, robust tank commissioned from Dwarven manufacturers, notable for its substantial hull and industrial workmanship. |
+| [Fc-51 Courier](/Galatonia/articles/fc-51-courier/) | 1749–1755 A.Di. | Specialised service, 1762 A.Di. | A small, comparatively mobile armoured vehicle acquired through Algonian procurement channels. |
+
+### Limited-production experimental vehicles (Fx)
+
+| Model | Limited production | Status | Character |
+| --- | --- | --- | --- |
+| [Fx-08 Feather](/Galatonia/articles/fx-08-feather/) | 1742–1746 A.Di. | Limited specialised service, 1762 A.Di. | Experimental armoured vehicle associated with inscription-based weight-reduction research. |
+| [Fx-16 Lantern](/Galatonia/articles/fx-16-lantern/) | 1750–1754 A.Di. | Limited specialised service, 1762 A.Di. | An experimental armoured observation and communications vehicle distinguished by its raised compartment. |
+| [Fx-21 Atlas](/Galatonia/articles/fx-21-atlas/) | 1756–1760 A.Di. | Limited specialised service, 1762 A.Di. | A large experimental armoured engineering vehicle with a distinctive broad hull. |
 
 ## Engineering and professional identity
 

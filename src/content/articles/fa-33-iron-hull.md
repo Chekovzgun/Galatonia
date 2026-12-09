@@ -9,6 +9,11 @@ infobox:
   "Service status": "Mainstay model, 1762 A.Di."
   "Appearance": "Low-profile conventional tank"
   "Characteristic armament": "Shortened main cannon"
+  "Production": "1732–1762 (ongoing) A.Di."
+  "Reference crew": "4"
+  "Nominal mass": "26 t"
+  "Overall dimensions (L × W × H)": "5.8 × 2.9 × 2.2 m"
+  "Nominal road speed": "30 km/h"
 related:
   - archon-military-equipment
   - archon-armoured-vehicles
@@ -27,3 +32,19 @@ The Iron Hull has a recognisable conventional tank silhouette, with a relatively
 As a mainstay Fa tank, the Iron Hull forms part of the domestic armoured vehicle collection rather than the foreign-procured Fc or limited-adoption experimental Fx categories. Its presence alongside other Fa models reflects the variety of vehicle forms within the army's longstanding infantry-support tradition.
 
 See [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) for the broader history and classification of the Fa series.
+
+## Production and reference specifications
+
+The Iron Hull entered production in 1732 A.Di., during the mechanised arms race. Its lower silhouette and conventional turret distinguish it from the landship family and shield-fronted Boars. Production remained current in 1762 A.Di.
+
+| Attribute | Reference specification |
+| --- | --- |
+| Production | 1732–1762 (ongoing) A.Di. |
+| Service status | Mainstay, 1762 A.Di. |
+| Reference crew | 4 |
+| Nominal mass | 26 t |
+| Overall dimensions (L × W × H) | 5.8 × 2.9 × 2.2 m |
+| Nominal road speed | 30 km/h |
+| Armament | Short 75 mm cannon |
+
+The figures describe the nominal catalogue model and do not prescribe the crew or equipment of every variant.

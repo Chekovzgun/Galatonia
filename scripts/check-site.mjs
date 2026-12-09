@@ -1769,3 +1769,10 @@ assert.match(await sourceArticle('fa-42-boars'),/two machine guns on either side
 assert.match(await sourceArticle('fa-97c'),/a longer cannon, a protected engine and accommodation for a Riflemen Team/);
 assert.match(await sourceArticle('archon-sphere'),/"Capital": "Fornstein"/);
 for (const id of ["fa-97-pattern-landship","fa-33-iron-hull","fa-42-boars","fa-97c"]) assert.ok((await sourceArticle('archon-armoured-vehicles')).includes('/Galatonia/articles/'+id+'/'));
+
+// AF03 — expanded vehicle catalogue and documented production periods.
+const expandedCatalogueAF03=await sourceArticle('archon-armoured-vehicles');
+for (const id of ["fa-97-pattern-landship","fa-97a","fa-18-rampart","fa-97b","fa-33-iron-hull","fa-42-boars","fa-97c","fc-12-reed","fc-24-stoneback","fc-51-courier","fx-08-feather","fx-16-lantern","fx-21-atlas"]) {assert.ok(expandedCatalogueAF03.includes('/Galatonia/articles/'+id+'/')); assert.match(await sourceArticle(id),/Reference specifications|reference specifications/);}
+assert.match(await sourceArticle('fa-97-pattern-landship'),/Production began in 1623 A\.Di\./);
+assert.match(await sourceArticle('fa-97c'),/1744 A\.Di\./);
+assert.match(expandedCatalogueAF03,/Model numbers are equipment identifiers rather than a chronological sequence/);
