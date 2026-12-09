@@ -1503,3 +1503,16 @@ assert.match(await sourceArticle('formulaic-magic'),/formulaic-computation/);
 assert.match(await sourceArticle('aux-computer'),/formulaic-computation/);
 assert.match(await sourceArticle('science-and-technology'),/formulaic-computation/);
 console.log('Verified T09 formulaic computation, academic origin, limitations and Aux distinction.');
+
+// T10: remote machinery, operator control and civilian uses.
+const remoteMachineryT10 = await sourceArticle('remote-machinery-and-control');
+assert.match(remoteMachineryT10,/hazardous operations, subterranean exploration and observation/);
+assert.match(remoteMachineryT10,/haptic gloves to issue instructions/);
+assert.match(remoteMachineryT10,/receiver serves the communications function/);
+assert.match(remoteMachineryT10,/one operator to each Golem/);
+assert.match(remoteMachineryT10,/balance and step movement/);
+assert.match(gnomishMilitaryGolemsSource,/tank-like tracked platforms/);
+assert.match(gnomishMilitaryGolemsSource,/internally stored ammunition/);
+assert.match(visualTransmissionT03,/subterranean exploration/);
+assert.match(artillerySource,/remote-machinery-and-control/);
+console.log('Verified T10 remote machinery, control and power distinctions, civilian uses and Golem classifications.');

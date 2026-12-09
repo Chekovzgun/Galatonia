@@ -12,6 +12,7 @@ infobox:
   "Institutional context": "Independent enterprises and specialist associations"
   "Named military models": "Not established"
 related:
+  - remote-machinery-and-control
   - magical-visual-transmission
   - military-technology-and-equipment
   - artillery-of-the-known-world
@@ -38,9 +39,11 @@ The contemporary military tradition normally associates one operator with each G
 
 Operators receive live images from the construct's magical visual receptors through optical headsets. Haptic gloves transmit the operator's instructions to the Golem's mana receiver; the control link is distinct from the internal mana supply. Relay stations extend the finite range of mana signals. See [Magical Visual Transmission](/Galatonia/articles/magical-visual-transmission/) for the visual communications system.
 
+The operator interfaces, communications and power supply are components of the wider field of [remote machinery and control](/Galatonia/articles/remote-machinery-and-control/). Automatic mechanisms supplement direct operator control.
+
 ## Military equipment
 
-Gnomish engineers integrate firearms into directly controlled Golems and mobile weapon platforms. Individual weapon use is comparatively limited, reflecting the physical limitations of Gnomish personnel and the prominence of remotely operated machinery. Self-propelled artillery mounted on Golems is characteristic of the Gnomish artillery tradition. Its development and procurement occur within the decentralised institutions of Gnomish civilisation.
+Gnomish engineers integrate firearms into directly controlled Golems and mobile weapon platforms. Individual weapon use is comparatively limited, reflecting the physical limitations of Gnomish personnel and the prominence of remotely operated machinery. Self-propelled artillery mounted on Golems is characteristic of the Gnomish artillery tradition. These constructs include tank-like tracked platforms with automated equipment and internally stored ammunition. Its development and procurement occur within the decentralised institutions of Gnomish civilisation.
 
 See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) for comparative context.
 

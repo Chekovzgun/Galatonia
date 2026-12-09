@@ -12,6 +12,7 @@ infobox:
   "Range extension": "Relay stations"
   "Applications": "Golems; remote machinery; industrial and scientific operations"
 related:
+  - remote-machinery-and-control
   - communications-technology
   - science-and-technology
   - golems
@@ -58,7 +59,7 @@ Magical visual transmission enables military Golem operators to observe the surr
 
 ### Civilian
 
-Civilian use remains limited. Visual transmission is employed in remote machinery, industrial operations and scientific work, where visual information from a remote apparatus can be conveyed to an operator. These applications are part of the wider [Gnomish magi-technology](/Galatonia/articles/gnomish-magi-technology/) tradition.
+Civilian use remains limited. Visual transmission is employed in remote machinery, industrial operations and scientific work, where visual information from a remote apparatus can be conveyed to an operator. These applications include hazardous industrial operations, subterranean exploration and remote observation. They form part of the wider [Gnomish magi-technology](/Galatonia/articles/gnomish-magi-technology/) tradition of [remote machinery and control](/Galatonia/articles/remote-machinery-and-control/).
 
 ## Relationship with other communications systems
 

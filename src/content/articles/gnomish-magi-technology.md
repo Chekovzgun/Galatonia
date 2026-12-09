@@ -12,6 +12,7 @@ infobox:
   "Economic organisation": "Independent enterprises and specialist cooperation"
   "Contemporary reference": "1762 A.Di."
 related:
+  - remote-machinery-and-control
   - weight-reduction-technology
   - magical-visual-transmission
   - science-and-technology
@@ -78,6 +79,8 @@ The [first Cradle Diplomatic Forum](/Galatonia/history/#event-029) employed mess
 The [Great Coalition Campaigns](/Galatonia/history/#event-057) of 25–10 B.A. involved construction, logistical and military applications. The Great Wall, constructed between 25 and 5 B.A., also received Gnomish machinery, magical constructs and logistical systems.
 
 Modern military [golems](/Galatonia/articles/golems/) employ remote operator stations, mana receivers, haptic glove controls, automatic balance and step assistance, and internal mana containers.
+
+[Remote machinery and control](/Galatonia/articles/remote-machinery-and-control/) combines operator-directed machinery, visual transmission and automatic assistance. Its limited civilian applications include hazardous industrial operations, subterranean exploration and observation.
 
 ## Aux communications and computing
 

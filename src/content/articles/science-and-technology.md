@@ -9,6 +9,7 @@ infobox:
   "Communications": "Aux systems; conventional radio; Gnomish optical transmission"
   "Transportation": "Railways; automobiles; powered aircraft; aquatic biological transport"
 related:
+  - remote-machinery-and-control
   - formulaic-computation
   - weight-reduction-technology
   - magical-visual-transmission
@@ -60,6 +61,7 @@ For the comparative military equipment collection, see [Military Technology and 
 | [Formulaic Computation](/Galatonia/articles/formulaic-computation/) | Practitioner-directed mathematical processing through mana, originating in Archon academia. |
 | [Weight-Reduction Technology](/Galatonia/articles/weight-reduction-technology/) | Mana-dependent inscriptions used to reduce weight in civilian and military engineering. |
 | [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) | Integration of magic, machinery and written technical knowledge. |
+| [Remote Machinery and Control](/Galatonia/articles/remote-machinery-and-control/) | Remote operator interfaces, automatic assistance and civilian and military machinery. |
 | [Golems](/Galatonia/articles/golems/) | Magical constructs used in communications, industry and other specialised roles. |
 | [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) | Long-distance written communication through magically linked paper. |
 | [Aux Computer](/Galatonia/articles/aux-computer/) | Information storage, processing and computation through magical inscriptions. |
@@ -87,7 +89,7 @@ Mana flow from artificial containers is regulated through Inked Magic and Dwarve
 
 ### Gnomish engineering
 
-The [Gnomes](/Galatonia/articles/gnomes/) possess an established tradition of combining magic with machinery. Early Golems were constructed from wood and stone; later constructs developed into increasingly sophisticated industrial and military platforms. Messenger Golems supported communications before the development of the Aux Letter Sender.
+The [Gnomes](/Galatonia/articles/gnomes/) possess an established tradition of combining magic with machinery. Early Golems were constructed from wood and stone; later constructs developed into increasingly sophisticated industrial and military platforms. Messenger Golems supported communications before the development of the Aux Letter Sender. Contemporary [remote machinery and control](/Galatonia/articles/remote-machinery-and-control/) includes limited civilian applications in hazardous operations, subterranean exploration and remote observation.
 
 Gnomish enterprises and specialist associations contribute to technological development without constituting a unified sovereign industrial authority. Competition, professional cooperation and innovation characterise Gnomish enterprises.
 

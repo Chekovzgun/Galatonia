@@ -11,6 +11,7 @@ infobox:
   "Most popular charging method": "Ley-line extraction"
   "Exact invention date": "Unspecified"
 related:
+  - remote-machinery-and-control
   - weight-reduction-technology
   - magical-artillery-ammunition
   - magic-and-mana
@@ -81,6 +82,8 @@ The existence of artificial mana containers allows more advanced magical technol
 The [expansion of technical exchange](/Galatonia/history/#event-128) in 1041–1080 A.Di. forms part of the history of magical and industrial engineering. By 1762 A.Di., magical engineering, golems, extraordinary metallurgy and conventional industrial technologies coexist.
 
 Their military applications include [magical artillery ammunition](/Galatonia/articles/magical-artillery-ammunition/), a specialised category requiring individual mana containers. Conventional shells remain more common.
+
+Modern military Golems carry internal mana containers to supply their operating mana. This function is distinct from the reception of control signals in [remote machinery and control](/Galatonia/articles/remote-machinery-and-control/).
 
 ## Limitations
 

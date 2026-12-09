@@ -10,6 +10,7 @@ infobox:
   "Historical standardisation": "1208–1250 A.Di."
   "Principal categories": "Towed; self-propelled; static; biological"
 related:
+  - remote-machinery-and-control
   - magical-artillery-ammunition
   - military-technology-and-equipment
   - firearms-of-the-known-world
@@ -82,7 +83,7 @@ The equipment inventories of the Republic's mercenary organisations remain uncon
 
 ## Gnomish civilisation
 
-The [integration of Golems and gunpowder](/Galatonia/history/#event-144) developed between 1320 and 1380 A.Di. Gnomish constructs supported artillery and industrial activities. Contemporary Gnomish engineering favours self-propelled artillery mounted on Golems, developed by independent enterprises and specialist associations within a decentralised institutional system. A universal Gnomish artillery establishment is not established.
+The [integration of Golems and gunpowder](/Galatonia/history/#event-144) developed between 1320 and 1380 A.Di. Gnomish constructs supported artillery and industrial activities. Contemporary Gnomish engineering favours self-propelled artillery mounted on Golems, developed by independent enterprises and specialist associations within a decentralised institutional system. These platforms include tank-like tracked constructs incorporating automatic equipment and internal ammunition storage. Their operation forms part of the Gnomish tradition of [remote machinery and control](/Galatonia/articles/remote-machinery-and-control/). A universal Gnomish artillery establishment is not established.
 
 The [Gnomish military institutions](/Galatonia/articles/gnomish-military-institutions/) remain distinct from a centralised national military system.
 

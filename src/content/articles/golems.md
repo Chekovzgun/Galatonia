@@ -13,6 +13,7 @@ infobox:
   "Automatic assistance": "Balance and step movement"
   "Normal documented military arrangement": "One operator per Golem"
 related:
+  - remote-machinery-and-control
   - magical-visual-transmission
   - communications-technology
   - science-and-technology
@@ -62,6 +63,8 @@ The development of the [Cradle Parliament](/Galatonia/articles/cradle-parliament
 
 ## Modern military Golem control
 
+[Remote machinery and control](/Galatonia/articles/remote-machinery-and-control/) encompasses the operator interfaces, magical communications, automatic assistance and mana supply employed in contemporary Golem engineering.
+
 ### Operator stations and mana receivers
 
 Golems possess mana receivers. Controllers sit in a command centre, operating their constructs remotely.
@@ -78,7 +81,7 @@ The normal military arrangement assigns one operator to each Golem. An operator 
 
 ### Mana supply
 
-Modern military Golems employ internal [mana containers](/Galatonia/articles/mana-containers/) for its mana supply.
+Modern military Golems employ internal [mana containers](/Galatonia/articles/mana-containers/) for their mana supply.
 
 The mana receiver is distinct from the internal mana containers that supply the construct.
 
@@ -87,6 +90,8 @@ The mana receiver is distinct from the internal mana containers that supply the 
 Golems participated in the defence of the Known World during the Age of Catastrophe. The [Great Coalition Campaigns](/Galatonia/history/#event-057) of 25–10 B.A. involved construction, logistical and military functions, while the Great Wall received Gnomish machinery, magical constructs and logistical support.
 
 During 1320–1380 A.Di., the [integration of Golems with gunpowder-era technologies](/Galatonia/history/#event-144) expanded their applications. Constructs transported equipment, supported engineering work and performed demanding industrial tasks.
+
+Contemporary remote-control and visual technologies also have limited civilian applications in hazardous industrial operations, subterranean exploration and remote observation. These uses are distinct from the earlier messenger and labour functions of Golems.
 
 [Gnomish Military Golems](/Galatonia/articles/gnomish-military-golems/) form a specialised part of the wider engineering tradition.
 

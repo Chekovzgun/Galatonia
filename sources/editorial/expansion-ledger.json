@@ -47,7 +47,8 @@
         "golems",
         "gnomish-military-golems",
         "gnomish-magi-technology",
-        "radio-communications"
+        "radio-communications",
+        "remote-machinery-and-control"
       ],
       "workPackage": "T03",
       "sources": [
@@ -251,6 +252,48 @@
       ],
       "withheld": [
         "Precise founding date, academic institution names, algorithms, performance or mana consumption figures, unconfirmed applications, autonomous reasoning, and any claim that Aux equipment independently practises Formulaic Magic. Detection details reserved for T11. Recovered Ka36/Ka48 names and establishment decisions are outside this package; no change to individual equipment or formation articles in T09."
+      ]
+    },
+    "remote-machinery-and-control": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "golems",
+        "gnomish-military-golems",
+        "magical-visual-transmission",
+        "gnomish-magi-technology",
+        "science-and-technology",
+        "mana-containers",
+        "artillery-of-the-known-world"
+      ],
+      "workPackage": "T10",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:35",
+          "decision": "User specified automated artillery in tank-like self-propelled Golem platforms with internally stored ammunition; recorded at general equipment classification level."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:59",
+          "decision": "User selected magical visual receptors and accepted optical headsets, haptic gloves, mana receivers, internal mana containers and automatic mechanisms."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:36",
+          "decision": "Accepted finite communication range and mana relay stations; limited civilian uses include remote industrial machinery, hazardous operations, subterranean exploration and observation."
+        },
+        {
+          "repository": "Chekovzgun/Galatonia",
+          "commit": "bf9400dcac4c4e60d74f1fd2a589cf79ec183f55",
+          "decision": "Preserve existing Golems and Gnomish Military Golems descriptions of operator stations, one operator per construct, limited multiple-construct control and balance and step assistance. No newly recovered verbatim decision confirms those details; treated as previously retained lore, not newly verified user wording."
+        }
+      ],
+      "withheld": [
+        "Original Remote Machinery codex text not recovered. Exact dates, signal parameters, control mechanism internals, civilian fleet sizes, equipment designs, new limits on multiple-construct operation, and general autonomous intelligence are not established. No detailed weapon mechanisms added."
       ]
     }
   },
@@ -588,6 +631,48 @@
       ],
       "withheld": [
         "Precise founding date, academic institution names, algorithms, performance or mana consumption figures, unconfirmed applications, autonomous reasoning, and any claim that Aux equipment independently practises Formulaic Magic. Detection details reserved for T11. Recovered Ka36/Ka48 names and establishment decisions are outside this package; no change to individual equipment or formation articles in T09."
+      ]
+    },
+    "T10": {
+      "newArticles": [
+        "remote-machinery-and-control"
+      ],
+      "revisedArticles": [
+        "golems",
+        "gnomish-military-golems",
+        "magical-visual-transmission",
+        "gnomish-magi-technology",
+        "science-and-technology",
+        "mana-containers",
+        "artillery-of-the-known-world"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:35",
+          "decision": "User specified automated artillery in tank-like self-propelled Golem platforms with internally stored ammunition; recorded at general equipment classification level."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:59",
+          "decision": "User selected magical visual receptors and accepted optical headsets, haptic gloves, mana receivers, internal mana containers and automatic mechanisms."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:36",
+          "decision": "Accepted finite communication range and mana relay stations; limited civilian uses include remote industrial machinery, hazardous operations, subterranean exploration and observation."
+        },
+        {
+          "repository": "Chekovzgun/Galatonia",
+          "commit": "bf9400dcac4c4e60d74f1fd2a589cf79ec183f55",
+          "decision": "Preserve existing Golems and Gnomish Military Golems descriptions of operator stations, one operator per construct, limited multiple-construct control and balance and step assistance. No newly recovered verbatim decision confirms those details; treated as previously retained lore, not newly verified user wording."
+        }
+      ],
+      "withheld": [
+        "Original Remote Machinery codex text not recovered. Exact dates, signal parameters, control mechanism internals, civilian fleet sizes, equipment designs, new limits on multiple-construct operation, and general autonomous intelligence are not established. No detailed weapon mechanisms added."
       ]
     }
   }
