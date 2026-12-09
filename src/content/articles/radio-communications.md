@@ -11,6 +11,8 @@ infobox:
   "Invention date": "Not established"
   "Related technology": "Aux communications networks"
 related:
+  - magical-visual-transmission
+  - communications-technology
   - science-and-technology
   - aux-communications-networks
   - aux-computer
@@ -31,7 +33,7 @@ Conventional radio is the economically practical approach, while mana-powered ra
 
 Conventional radio operates through ordinary radio waves.
 
-The preference for conventional radio reflects the economic limitations of mana-powered radio.
+Mana-powered radio is economically infeasible because mana would have to power the transmission equipment and convey the signal. Conventional radio avoids this dual expenditure. Aux inscriptions are unsuitable for voice because vibrations travelling through the ink overload the inscriptions; ordinary external vibration does not produce this effect.
 
 ## Historical development
 
@@ -70,6 +72,9 @@ Conventional radio and [Aux Communications Networks](/Galatonia/articles/aux-com
 | Conventional radio | Employs ordinary radio waves; principally associated with military communications, including Archon voice radio. |
 | Aux communications | Employ magical links and written mimicry; used for the exchange of written information. |
 | [Aux Computer](/Galatonia/articles/aux-computer/) | Develops written communications into information retention, processing and computation. |
+| [Gnomish optical headsets](/Galatonia/articles/magical-visual-transmission/) | Live images for remote Golem operators and limited civilian applications; voice remains a separate medium. |
+
+See [Communications Technology](/Galatonia/articles/communications-technology/) for the comparison of transmission systems.
 
 ## Contemporary context
 

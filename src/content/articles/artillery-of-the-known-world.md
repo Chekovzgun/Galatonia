@@ -10,6 +10,8 @@ infobox:
   "Historical standardisation": "1208–1250 A.Di."
   "Principal categories": "Towed; self-propelled; static; biological"
 related:
+  - remote-machinery-and-control
+  - magical-artillery-ammunition
   - military-technology-and-equipment
   - firearms-of-the-known-world
   - age-of-gunpowder
@@ -30,7 +32,7 @@ related:
   - dwarven-defensive-equipment
   - mermaid-aquatic-military-equipment
 ---
-**Artillery of the Known World** encompasses several distinct military engineering traditions. Conventional artillery developed through gunpowder technology and industrial manufacture, while magical and biological systems reflect the specialised technologies of individual civilisations.
+**Artillery of the Known World** encompasses conventional gunpowder artillery, magically assisted artillery and cultivated biological weapons. By 1762 A.Di., terrestrial artillery includes towed, self-propelled, portable and permanently emplaced equipment. The Archon Sphere and Loretician Empire principally employ towed artillery, while Gnomish organisations favour self-propelled Golem artillery. The Misan Republic maintains a small complement of compact self-propelled pieces; Dwarven city-states employ static artillery in settlement defence. Mermaid artillery developed independently through biological husbandry.
 
 ## Historical development
 
@@ -42,22 +44,28 @@ The [Standardisation of Firearms and Artillery](/Galatonia/history/#event-136) b
 
 The Second Loretician–Archon War saw further industrialisation of artillery. The [expansion of chemical and artillery warfare](/Galatonia/history/#event-169) in 1615 A.Di. contributed to the destructive character of the conflict.
 
+## Ammunition
+
+Conventional artillery shells are more common than specialised magical shells. The latter require individual mana containers, creating a distinct supply requirement. This distinction concerns ammunition itself rather than magical assistance incorporated into artillery equipment. See [Magical Artillery Ammunition](/Galatonia/articles/magical-artillery-ammunition/).
+
 ## Comparative artillery traditions
 
 | Civilisation | Characteristics |
 | --- | --- |
-| Archon Sphere | Conventional artillery; dedicated mortar and field gun elements within the infantry battalion. |
+| Archon Sphere | Principally towed artillery; dedicated mortar and field gun elements within the infantry battalion. |
 | Loretician Empire | Principally towed artillery, with magical-industrial integration and a distinct Mage Corps tradition. |
-| Misan Republic | Comparatively small self-propelled artillery platforms. |
-| Gnomish civilisation | Artillery associated with Golem engineering. |
-| Dwarven city-states | Static artillery associated with the defence of settlements and communal infrastructure. |
-| Algonian Tri-City Kingdom | Foreign equipment commissions and domestic research; a distinct standard artillery inventory is not established. |
+| Misan Republic | A limited number of compact tracked self-propelled pieces resembling mortars. |
+| Gnomish civilisation | Self-propelled artillery integrated into Golems. |
+| Dwarven city-states | Static guns and howitzers mounted on surface-city fortifications. |
+| Algonian Tri-City Kingdom | Man-portable field guns and a small number of Dwarven-supplied wheeled towed howitzers. |
 | Mesomaic Matriarchy | Living artillery organisms and hybrid coastal defences incorporating conventional artillery. |
 | Thalassian Concord | Freshwater-adapted biological technology; a uniform artillery inventory is not established. |
 
-These traditions are not exclusive national equipment classifications.
+These categories describe the principal equipment traditions rather than exhaustive inventories. Mobility and institutional ownership differ considerably between them: permanent Archon formations employ artillery, while Dwarven communal militias defend their own city-states and independent Gnomish enterprises supply construct-mounted equipment.
 
 ## Archon Sphere
+
+The Archon land forces principally employ towed artillery. Specialised artillery battalions form part of the regimental organisation, alongside infantry battalions and other specialised formations.
 
 The [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/) documents separate light and medium mortar elements and a field gun element within the standard infantry battalion. These are distinct from specialised artillery battalions associated with the wider regimental structure.
 
@@ -65,21 +73,27 @@ The [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-co
 
 The [Loretician Empire](/Galatonia/articles/loretician-empire/) principally employs towed artillery with magical-industrial integration.
 
-Its Mage Corps provides certain forms of support associated elsewhere with conventional infantry mortars. This distinction does not establish the absence of conventional artillery in the Empire. See [Loretician Artillery and Military Magic](/Galatonia/articles/loretician-artillery-and-military-magic/) for the dedicated equipment reference.
+The artillery corps is a subdivision of the Mage Corps. Loretician artillery integrates Incantation Magic and earth-based magical support with conventional equipment. The Mage Corps also substitutes for infantry mortars in the Empire's land forces. This distinction does not establish the absence of conventional artillery in the Empire. See [Loretician Artillery and Military Magic](/Galatonia/articles/loretician-artillery-and-military-magic/) for the dedicated equipment reference.
 
 ## Misan Republic
 
-The [Misan Republic](/Galatonia/articles/misan-republic/) possesses comparatively small self-propelled artillery platforms. The national equipment description associates these developments with Misan's geographical and riverine circumstances.
+The [Misan Republic](/Galatonia/articles/misan-republic/) maintains a limited number of compact tracked self-propelled artillery platforms resembling mortars. These belong to the Republic's wider riverine and tracked-vehicle equipment tradition. See [Misan Military Equipment](/Galatonia/articles/misan-military-equipment/).
 
 The equipment inventories of the Republic's mercenary organisations remain unconfirmed.
 
-## Gnomish and Dwarven traditions
+## Gnomish civilisation
 
-The [integration of Golems and gunpowder](/Galatonia/history/#event-144) developed between 1320 and 1380 A.Di. Gnomish constructs supported artillery and industrial activities, while independent enterprises and specialist associations developed equipment within a decentralised institutional system. A universal Gnomish artillery establishment is not established.
+The [integration of Golems and gunpowder](/Galatonia/history/#event-144) developed between 1320 and 1380 A.Di. Gnomish constructs supported artillery and industrial activities. Contemporary Gnomish engineering favours self-propelled artillery mounted on Golems, developed by independent enterprises and specialist associations within a decentralised institutional system. These platforms include tank-like tracked constructs incorporating automatic equipment and internal ammunition storage. Their operation forms part of the Gnomish tradition of [remote machinery and control](/Galatonia/articles/remote-machinery-and-control/). A universal Gnomish artillery establishment is not established.
 
 The [Gnomish military institutions](/Galatonia/articles/gnomish-military-institutions/) remain distinct from a centralised national military system.
 
-[Dwarven communal militias](/Galatonia/articles/dwarven-communal-militias/) emphasise the protection of fixed settlements. Static artillery forms part of this defensive tradition. Dwarven manufacturing also contributes to the wider international military industry, and equipment produced for foreign customers is not necessarily representative of Dwarven militia equipment.
+## Dwarven city-states
+
+[Dwarven communal militias](/Galatonia/articles/dwarven-communal-militias/) emphasise the protection of fixed settlements. Their artillery is principally static: guns and howitzers are mounted on the fortified walls of surface cities. Dwarven manufacturing also contributes to the wider international military industry, and equipment produced for foreign customers is not necessarily representative of Dwarven militia equipment.
+
+## Algonian Tri-City Kingdom
+
+The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) favours man-portable field guns and possesses a small number of wheeled towed howitzers supplied by Dwarven manufacturers. These equipment categories form part of the Kingdom's specialised military tradition and international procurement relationships. See [Algonian Military Equipment](/Galatonia/articles/algonian-military-equipment/).
 
 ## Aquatic artillery
 

@@ -8,9 +8,14 @@ infobox:
   "Development": "Gnomes"
   "Predecessor": "Aux Letter Sender"
   "Associated device": "Aux Computer"
-  "Transmission medium": "Magically linked written inscriptions"
+  "Transmission medium": "Writing and diagrams conveyed through mana waves"
+  "Addressing": "Universal keys"
+  "Infrastructure": "Data centres and relay stations"
+  "Ordinary network security": "Generally unencrypted"
+  "Military networks": "Separate, localised inscriptions"
   "Network invention date": "Unknown"
 related:
+  - communications-technology
   - science-and-technology
   - gnomish-magi-technology
   - aux-letter-sender
@@ -42,22 +47,42 @@ This application is associated with [Inked Magic](/Galatonia/articles/inked-magi
 
 The Aux Computer developed additional information-processing capabilities, extending the use of written communication into organised information exchange.
 
-## Information retention
+## Addressing and routing
 
-The development of the Aux Computer introduced information storage and independent retention into the Gnomish technological tradition.
+Aux systems use universal keys to identify destinations. A user writes the destination key on the Aux Computer's paper interface. The system consults its local memory or a local data centre to retrieve the destination information. Routing inscriptions transmit mana waves through the air towards the destination server.
+
+The destination server performs a handshake with the initiating system. The exchange may update information in the initiating computer's memory or establish the requested connection.
+
+| Stage | Function |
+| --- | --- |
+| Destination entry | The user writes the destination key. |
+| Address resolution | Destination information is obtained from local memory or a data centre. |
+| Routing | Routing inscriptions convey the signal through airborne mana waves. |
+| Handshake | The destination server exchanges connection information with the initiating device. |
+| Connection or memory update | The systems establish communication or update the initiating device's stored information. |
+
+## Network infrastructure
+
+Data centres supply destination information that individual Aux Computers may not already retain. Relay stations extend the reach of mana transmission and are typically necessary when distance or information volume exceeds the capabilities of direct transmission.
+
+The storage of destination information on an Aux Computer uses the same written inscription medium as its other retained information. See [Aux Computer](/Galatonia/articles/aux-computer/) for the construction and memory architecture of these devices.
+
+## Civilian and military networks
+
+The ordinary Aux network is widely used as civilian infrastructure. Its communications are generally unencrypted, and security provisions are usually limited.
+
+Military Aux networks are separated from the wider network. Localised inscriptions restrict their connectivity, rather than relying on the security of the ordinary interconnected network. The military use of Aux systems for written and administrative communications is described in [Archon Military Communications](/Galatonia/articles/archon-military-communications/).
 
 ## Relationship with conventional radio
 
-The principal medium of Aux communications is writing.
+The principal medium of Aux communications is writing and diagrammatic information. Vibrations travelling through the ink overload the inscriptions, preventing voice transmission by this method. External vibrations alone do not cause this effect. Voice is transmitted separately by conventional radio. See [Communications Technology](/Galatonia/articles/communications-technology/).
 
 [Conventional radio](/Galatonia/articles/radio-communications/) employs ordinary radio waves, since mana-powered radio is economically infeasible. Radio is principally associated with military communications, though it also serves civilian applications.
 
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) employs Gnomish-derived Aux systems for written and administrative communications, distinct from conventional voice radio. Aux and radio are thus complementary technologies rather than interchangeable transmission systems.
 
-## Contemporary context
+## Applications
 
-By 1762 A.Di., Aux systems form part of a wider landscape of Gnomish magical engineering, industrial technology and conventional communications.
-
-Their significance lies in the extension of magical written transmission into organised information exchange.
+Aux systems support written correspondence, information retrieval and administration. Their origins in the Gnomish forums account for the importance of consultation and information management in their development. Civilian systems and separately inscribed military systems use the same general written communications technology, but differ in their connectivity.
 
 For related cultural and engineering context, see [Gnomes](/Galatonia/articles/gnomes/), [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) and [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/).

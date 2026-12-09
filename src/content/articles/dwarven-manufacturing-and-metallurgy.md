@@ -11,6 +11,8 @@ infobox:
   "First mechanised production complexes": "704 A.Di."
   "Political organisation": "Independent city-states"
 related:
+  - weight-reduction-technology
+  - magical-firearm-engineering
   - science-and-technology
   - dwarves
   - ozimanthus
@@ -75,6 +77,14 @@ The practitioner possesses an intuitive understanding of material selection, pro
 
 Machinery cannot independently reproduce this intuitive ability. Direct qualified participation is required during the stages where Composite Smithing is exercised.
 
+## Firearms and ammunition manufacturing
+
+Dwarven workshops are recognised for the quality of their firearms and ammunition. They supply both local city-state customers and foreign purchasers. The equipment manufactured for export is not limited to the shotguns, artillery and other defensive weapons favoured by local militias. See [Dwarven Defensive Equipment](/Galatonia/articles/dwarven-defensive-equipment/) and [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/) for the distinction between Dwarven metallurgy and other magical-industrial traditions.
+
+## Mana regulation
+
+Dwarven-made mechanical systems are used alongside Inked Magic to regulate mana flow from artificial containers. These systems support the wider use of magical equipment, including continuous mana-dependent applications such as [weight-reduction technology](/Galatonia/articles/weight-reduction-technology/). This mechanical contribution is distinct from the specialised abilities of the three ancestral smithing arts.
+
 ## Training and specialisation
 
 Dwarves may learn a discipline other than their ancestral smithing art. The native discipline is generally the most compatible with a practitioner's natural capabilities and is more readily learned.
@@ -99,7 +109,7 @@ The limitation concerns the inability of machinery to independently exercise a D
 
 The [revival of Dwarven excavation and manufacturing](/Galatonia/history/#event-072) between 231 and 289 A.Di. brought new mineral deposits into use and expanded workshops employing craftsmen from different traditions.
 
-Between 426 and 481 A.Di., the [Mechanical Workshop Movement](/Galatonia/history/#event-085) introduced improvements in pumps, lifting machinery and rail-guided transportation. These developments increased industrial mechanisation and contributed to later [railway engineering](/Galatonia/articles/dwarven-railways/).
+Between 426 and 481 A.Di., the [Mechanical Workshop Movement](/Galatonia/history/#event-085) introduced improvements in pumps, lifting machinery and rail-guided transportation. These developments increased industrial mechanisation and contributed to later [railway engineering](/Galatonia/articles/dwarven-railways/). Dwarven railway engineering subsequently included Runic Conduction Railways, in which externally supplied mana powers rail inscriptions that provide electricity to train motors. Miniaturisation of locomotive engines also contributed to the emergence of automobiles.
 
 Between 592 and 648 A.Di., Dwarven workshops developed common measurements and manufacturing standards. Ozimanthus runesmiths supported standardisation because variations in materials could interfere with reliable inscriptions.
 

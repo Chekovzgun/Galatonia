@@ -7,12 +7,13 @@ const git = (...args) => execFileSync('git', args, { encoding: 'utf8', maxBuffer
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const original = path => git('show', baseline + ':' + path);
 const ledger = JSON.parse(read('sources/editorial/refinement-ledger.json')).articles;
+const expansion = JSON.parse(read('sources/editorial/expansion-ledger.json')).articles;
 const canonical = JSON.parse(read('sources/master-timeline/records.json'));
 const byEvent = new Map(canonical.events.map(event => [event.id, event]));
 const pathFor = id => 'src/content/articles/' + id + '.md';
 const list = git('ls-tree', '-r', '--name-only', baseline, 'src/content/articles/').trim().split('\n').filter(path => path.endsWith('.md'));
 const current = readdirSync(new URL('../src/content/articles/', import.meta.url)).filter(name => name.endsWith('.md')).map(name => 'src/content/articles/' + name);
-assert.deepEqual(current.sort(), list.sort(), 'Article file roster must match baseline');
+assert.deepEqual(current.sort(), [...list, ...Object.keys(expansion).map(pathFor)].sort(), 'Article file roster must match baseline plus registered additions');
 assert.deepEqual(Object.keys(ledger).map(pathFor).sort(), list.filter(path => path !== pathFor('history-index')).sort());
 assert.equal(Object.keys(ledger).length, 144);
 const frontmatter = source => {
@@ -49,8 +50,18 @@ for (const [id, record] of Object.entries(ledger)) {
   assert.equal(scalar(before,'section'), scalar(after,'section'), id + ': section');
   assert.equal(scalar(before,'status'), scalar(after,'status'), id + ': internal status');
   const baselineRelated = related(before);
-  assert.deepEqual(related(after), baselineRelated, id + ': exact related-article set');
+  const added = Object.entries(expansion).filter(([,record]) => record.related.includes(id)).map(([newId])=>newId);
+  assert.deepEqual(related(after), [...baselineRelated,...added].sort(), id + ': original links plus registered additions');
   relationships += baselineRelated.length;
+}
+for (const [id, record] of Object.entries(expansion)) {
+  assert.ok(!list.includes(pathFor(id)), id + ': addition cannot replace baseline');
+  const article = read(pathFor(id));
+  assert.equal(scalar(article,'section'), 'section: '+record.section);
+  assert.equal(scalar(article,'status'), 'status: '+record.status);
+  assert.deepEqual(related(article), [...record.related].sort());
+  assert.ok(record.sources.length && record.withheld.length, id + ': missing expansion provenance');
+  for (const target of record.related) assert.ok(related(read(pathFor(target))).includes(id));
 }
 assert.equal(references, 1347);
 assert.equal(relationships, 2380);
@@ -59,4 +70,4 @@ assert.equal(canonical.eras.length, 15);
 for (const path of ['sources/master-timeline/records.json','src/data/timeline.json','src/data/gallery.json']) {
   assert.equal(read(path), original(path), path + ': unchanged baseline bytes');
 }
-console.log('Verified 144 original blobs, 1347 exact historical rows, 2380 unchanged relationship references, article roster, sections and statuses, and original chronology/gallery data.');
+console.log('Verified 144 original blobs, 1347 exact historical rows, 2380 unchanged relationship references, article roster plus registered expansions, sections and statuses, and original chronology/gallery data.');

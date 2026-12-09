@@ -10,6 +10,10 @@ infobox:
   "Equipment collection": "Small arms, support equipment and personal equipment"
   "Model introduction dates": "Not established"
 related:
+  - formulaic-computation
+  - weight-reduction-technology
+  - anti-armour-technology
+  - magical-firearm-engineering
   - military-technology-and-equipment
   - firearms-of-the-known-world
   - artillery-of-the-known-world
@@ -45,9 +49,17 @@ The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. and the development o
 
 ## Industrial and magical engineering
 
-Conventional mechanical systems and selected applications of Inked Magic characterise Archon military technology. The presence of magical enhancements does not establish that every item of military equipment employs magic or depends upon identical magical systems.
+Conventional mechanical systems and selected applications of Inked Magic characterise Archon military technology. Bolt-action rifles and carbines are prominent within the Archon firearms industry, which pioneered the use of scoped weapons. Its machine guns are distinguished by high rates of fire and selected applications of Inked Magic for heat management. Conventional mechanical engineering remains the foundation of the industry. Archon magical integration differs from Loretician magical ignition and specialised ammunition; see [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/).
 
 The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) article distinguishes institutional administration from the responsibilities of individual formations. For the wider comparative context, see [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) and [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/).
+
+Archon equipment also employs [weight-reduction technology](/Galatonia/articles/weight-reduction-technology/), a widespread inscription-based technology requiring continuous mana input.
+
+## Artillery
+
+Formulaic Magic is used in Archon artillery sighting systems, while selected inscription-based systems assist with weight reduction. These applications reflect the wider integration of magical and conventional engineering. [Formulaic Computation](/Galatonia/articles/formulaic-computation/) is a distinct academic application of Formulaic Magic.
+
+Towed artillery is the principal artillery category of the Archon land forces. Specialised artillery battalions form part of the regimental organisation, while infantry battalions possess their own support elements. These formations are organisationally distinct.
 
 ## Infantry and support equipment
 
@@ -56,6 +68,10 @@ The established infantry organisation distinguishes Riflemen Teams, Heavy Gun Te
 The [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/) includes reconnaissance, mortar, anti-materiel, field gun and engineering elements. Personnel establishments alone do not establish weapon quantities or equipment allocation.
 
 Personal equipment is distinct from rank insignia and formation establishments.
+
+## Specialist equipment categories
+
+The Ra9 REAP belongs to the company-level Specialist Platoon, while the Ka17-b AMR and Ka350-c TMFG are associated with separate platoons of the battalion's Combat Support Company. See [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/) for the comparative reference.
 
 ## Transport, communications and sustainment
 

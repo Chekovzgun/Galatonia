@@ -11,6 +11,7 @@ infobox:
   "Research tradition": "Domestic research and modification"
   "Named equipment models": "Not established"
 related:
+  - magical-firearm-engineering
   - military-technology-and-equipment
   - firearms-of-the-known-world
   - algonian-tri-city-kingdom
@@ -24,19 +25,23 @@ related:
 
 ## Equipment repertoire
 
-Carbines, rifles, shotguns, larger-calibre firearms and magically enhanced equipment form part of the Kingdom's diverse repertoire. This diversity reflects its specialised military orientation, rather than a uniform inventory or a monopoly over any magical discipline. Named models and a distinct standard artillery or vehicle inventory remain unknown.
+Carbines, rifles, shotguns, larger-calibre firearms and magically enhanced equipment form part of the Kingdom's diverse repertoire. This diversity reflects its specialised military orientation, rather than a uniform inventory or a monopoly over any magical discipline. Magically enhanced equipment forms part of the Kingdom's wider procurement and research tradition. See [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/) for the distinction between magical integration and specialised Loretician ammunition. 
+
+## Artillery
+
+The Kingdom favours man-portable field guns. It also possesses a small number of wheeled towed howitzers supplied by Dwarven manufacturers. These purchases reflect the wider Algonian tradition of foreign equipment commissions.
 
 See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) for comparative context.
 
 ## Procurement and industrial relationships
 
-[Algonian Military Institutions](/Galatonia/articles/algonian-military-institutions/) are associated with centralised procurement and equipment commissions from other civilisations. The Kingdom maintains close relationships with the [Archon Sphere](/Galatonia/articles/archon-sphere/) and the [Dwarven City-States](/Galatonia/articles/dwarven-city-states/).
+[Algonian Military Institutions](/Galatonia/articles/algonian-military-institutions/) are associated with centralised procurement and equipment commissions from other civilisations. The central procurement system commissions equipment from domestic, allied and neighbouring manufacturers. The Kingdom maintains close relationships with the [Archon Sphere](/Galatonia/articles/archon-sphere/) and the [Dwarven City-States](/Galatonia/articles/dwarven-city-states/).
 
 These relationships provide context for access to foreign expertise, including [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/), without establishing a shared inventory or exclusive reliance on imported equipment. Individual manufacturers and contractual arrangements remain unknown.
 
 ## Domestic research
 
-Domestic research and development coexist with foreign commissions and modification of existing equipment. Reports of classified projects remain unconfirmed in their particulars.
+Domestic research and development coexist with foreign commissions and modification of existing equipment. A classified programme investigating modular firearms has not produced a successful design.
 
 ## Historical context
 

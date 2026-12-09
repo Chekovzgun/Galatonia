@@ -8,10 +8,14 @@ infobox:
   "Principal engineering tradition": "Gnomish magi-technology"
   "Early materials": "Wood and stone"
   "Documented modern control": "Remote operator station; haptic gloves; mana receiver"
+  "Visual interface": "Magical visual receptor and optical headset"
   "Documented modern power source": "Internal mana containers"
   "Automatic assistance": "Balance and step movement"
   "Normal documented military arrangement": "One operator per Golem"
 related:
+  - remote-machinery-and-control
+  - magical-visual-transmission
+  - communications-technology
   - science-and-technology
   - gnomish-magi-technology
   - gnomes
@@ -59,9 +63,13 @@ The development of the [Cradle Parliament](/Galatonia/articles/cradle-parliament
 
 ## Modern military Golem control
 
+[Remote machinery and control](/Galatonia/articles/remote-machinery-and-control/) encompasses the operator interfaces, magical communications, automatic assistance and mana supply employed in contemporary Golem engineering.
+
 ### Operator stations and mana receivers
 
 Golems possess mana receivers. Controllers sit in a command centre, operating their constructs remotely.
+
+Magical visual receptors on the remote construct transmit live images to Gnomish operators through optical headsets. [Magical visual transmission](/Galatonia/articles/magical-visual-transmission/) provides the visual interface, separate from the operator's control instructions. Mana transmission has a finite range, which relay stations can extend. Voice communication uses conventional radio. These media are described in [Communications Technology](/Galatonia/articles/communications-technology/).
 
 The control interface is distinct from the Aux systems. Operators use haptic gloves, making gestures described by analogy with sign language to send instructions to the Golem.
 
@@ -73,7 +81,7 @@ The normal military arrangement assigns one operator to each Golem. An operator 
 
 ### Mana supply
 
-Modern military Golems employ internal [mana containers](/Galatonia/articles/mana-containers/) for its mana supply.
+Modern military Golems employ internal [mana containers](/Galatonia/articles/mana-containers/) for their mana supply.
 
 The mana receiver is distinct from the internal mana containers that supply the construct.
 
@@ -82,6 +90,8 @@ The mana receiver is distinct from the internal mana containers that supply the 
 Golems participated in the defence of the Known World during the Age of Catastrophe. The [Great Coalition Campaigns](/Galatonia/history/#event-057) of 25–10 B.A. involved construction, logistical and military functions, while the Great Wall received Gnomish machinery, magical constructs and logistical support.
 
 During 1320–1380 A.Di., the [integration of Golems with gunpowder-era technologies](/Galatonia/history/#event-144) expanded their applications. Constructs transported equipment, supported engineering work and performed demanding industrial tasks.
+
+Contemporary remote-control and visual technologies also have limited civilian applications in hazardous industrial operations, subterranean exploration and remote observation. These uses are distinct from the earlier messenger and labour functions of Golems.
 
 [Gnomish Military Golems](/Galatonia/articles/gnomish-military-golems/) form a specialised part of the wider engineering tradition.
 

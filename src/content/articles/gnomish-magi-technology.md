@@ -12,6 +12,9 @@ infobox:
   "Economic organisation": "Independent enterprises and specialist cooperation"
   "Contemporary reference": "1762 A.Di."
 related:
+  - remote-machinery-and-control
+  - weight-reduction-technology
+  - magical-visual-transmission
   - science-and-technology
   - gnomes
   - cradle-parliament
@@ -43,13 +46,17 @@ During the [reconstruction of civilisation](/Galatonia/history/#event-005) in 65
 
 The preservation of technical knowledge did not therefore imply the immediate restoration of every ancestral technology.
 
+## Visual transmission
+
+Gnomish engineers employ [magical visual transmission](/Galatonia/articles/magical-visual-transmission/) to convey live images to remote operators. Optical headsets are used in Golem control, while limited civilian applications include remote machinery, industrial operations and scientific work. Relay stations extend the finite range of mana signals.
+
 ## Magical engineering
 
 The Gnomes developed [Inked Magic](/Galatonia/articles/inked-magic/), a discipline in which written words are imbued with mana. Prepared ink retains the memory, attributes and precise mana manipulation associated with a magical effect. Supplying mana to the prepared word recreates that effect, with expenditure described as roughly equivalent to Incantation Magic.
 
 The discipline provides an example of the integration of magical knowledge with written technical methods. Its principles are associated with the mimicry employed by the Aux Letter Sender.
 
-Artificial [mana containers](/Galatonia/articles/mana-containers/) also enable advanced magical technologies by providing stored mana for subsequent use.
+Artificial [mana containers](/Galatonia/articles/mana-containers/) also enable advanced magical technologies by providing stored mana for subsequent use. Mana flow from containers is regulated through Inked Magic and Dwarven-made mechanical systems. [Weight-reduction technology](/Galatonia/articles/weight-reduction-technology/) is a widespread application of inscriptions requiring continuous mana input.
 
 Magi-technology is an engineering tradition rather than a fifth magical discipline. The existence of magical engineering does not imply that every Gnomish invention relies exclusively upon magic.
 
@@ -72,6 +79,8 @@ The [first Cradle Diplomatic Forum](/Galatonia/history/#event-029) employed mess
 The [Great Coalition Campaigns](/Galatonia/history/#event-057) of 25–10 B.A. involved construction, logistical and military applications. The Great Wall, constructed between 25 and 5 B.A., also received Gnomish machinery, magical constructs and logistical systems.
 
 Modern military [golems](/Galatonia/articles/golems/) employ remote operator stations, mana receivers, haptic glove controls, automatic balance and step assistance, and internal mana containers.
+
+[Remote machinery and control](/Galatonia/articles/remote-machinery-and-control/) combines operator-directed machinery, visual transmission and automatic assistance. Its limited civilian applications include hazardous industrial operations, subterranean exploration and observation.
 
 ## Aux communications and computing
 

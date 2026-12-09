@@ -34,6 +34,10 @@ related:
 
 [Aux Communications Networks](/Galatonia/articles/aux-communications-networks/) employ magical written inscriptions and derive from Gnomish linked-paper communications. Archon adoption of Aux systems supports written communications and administrative information exchange, rather than replacing conventional voice radio.
 
+## Military Aux networks
+
+Military Aux networks are isolated from the ordinary interconnected Aux network by means of localised inscriptions. This separation prevents military communications from depending upon the generally unencrypted civilian network. The distinction concerns written Aux communications; conventional radio remains the means of voice communication.
+
 ## Communications personnel
 
 Communications responsibilities occur at several organisational levels, from individual specialists to dedicated teams and institutional elements.

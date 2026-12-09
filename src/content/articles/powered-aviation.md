@@ -8,9 +8,11 @@ infobox:
   "Pioneers": "Gnomish magical and aerodynamic engineering; Dwarven engine technology"
   "Gnomish approach": "Weightlessness inscriptions and mana propulsion"
   "Archon approach": "Hybrid propeller-driven Volume Engine"
-  "Civilian passenger capacity": "Approximately twenty passengers in the described luxury aircraft"
+  "Civilian passenger capacity": "Approximately twenty passengers at the upper end of the described luxury aircraft"
+  "Other aviation technology": "Airships using conventional lifting gases"
   "Contemporary applications": "Commercial transport; specialised civilian work; military aviation"
 related:
+  - weight-reduction-technology
   - science-and-technology
   - gnomish-magi-technology
   - gnomes
@@ -41,7 +43,7 @@ During the [mechanisation of military transport](/Galatonia/history/#event-163) 
 
 The [Gnomes](/Galatonia/articles/gnomes/) invented magical flight through the combination of weightlessness inscriptions and mana propulsion.
 
-These inscriptions address the weight of an aircraft, while the propulsion arrangement provides movement. The combination enables flight without relying exclusively on conventional fuel-burning engines.
+These inscriptions address the weight of an aircraft, while the propulsion arrangement provides movement. [Weight-reduction technology](/Galatonia/articles/weight-reduction-technology/) requires continuous mana input, and its effectiveness varies between civilisations. The combination enables flight without relying exclusively on conventional fuel-burning engines.
 
 The Gnomish approach scales poorly. Its limitations motivated the search for alternative systems capable of greater thrust and larger operations.
 
@@ -71,7 +73,7 @@ See [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufactu
 
 Civilian flight is expensive and remains a luxury means of travel.
 
-Civilian airlines employ small passenger aircraft accommodating approximately twenty passengers.
+Civilian airlines employ small passenger aircraft accommodating up to approximately twenty passengers.
 
 Between 1666 and 1685 A.Di., the [expansion of aviation](/Galatonia/history/#event-180) increased the usefulness of aircraft for commercial transportation. Improvements in engines, manufacture and aerodynamic knowledge contributed to reliability and performance, while the growth of aviation created new industries.
 
@@ -86,6 +88,10 @@ Agricultural crop dusting is a potential application of the Gnomish approach bec
 Other civilian applications may employ either propulsion tradition or a combination of their principles.
 
 A fuel-free magical arrangement is not an energy-free arrangement: it remains dependent upon its mana supply.
+
+## Airships
+
+Airships coexist with powered aircraft in the Known World. Unlike the weightlessness-based approach to Gnomish magical flight, airships use conventional lifting gases. Both lighter-than-air and powered-aircraft traditions therefore form part of the contemporary aviation landscape.
 
 ## Military and industrial context
 

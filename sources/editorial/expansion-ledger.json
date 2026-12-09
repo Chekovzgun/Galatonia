@@ -1,0 +1,807 @@
+{
+  "articles": {
+    "communications-technology": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "science-and-technology",
+        "aux-letter-sender",
+        "aux-computer",
+        "aux-communications-networks",
+        "radio-communications",
+        "golems",
+        "magical-visual-transmission"
+      ],
+      "workPackage": "T01",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-22",
+          "utc": "15:57:58",
+          "decision": "Conventional radio is economically preferred because mana-powered radio consumes mana to power transmission and send the signal."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "02:46:36; 02:48:30",
+          "decision": "Aux addressing, local data centre or stored memory, routing inscriptions, airborne mana waves, handshake and relays for distance or information volume."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:15; 06:49:36; 06:50:29; 06:51:25",
+          "decision": "Optical headsets for Golem operators; finite-range mana transmission and relays; radio for voice; only vibrations travelling through ink overload Aux inscriptions."
+        }
+      ],
+      "withheld": [
+        "General-purpose visual calls or broadcasting; headset engineering, bandwidth, exact ranges, relay spacing and invention dates. Detailed Aux terminal and security source decisions are now recorded under T02.",
+        "Limited civilian visual applications are recorded under T03; no general-purpose visual calling or broadcasting is inferred."
+      ]
+    },
+    "magical-visual-transmission": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "communications-technology",
+        "science-and-technology",
+        "golems",
+        "gnomish-military-golems",
+        "gnomish-magi-technology",
+        "radio-communications",
+        "remote-machinery-and-control"
+      ],
+      "workPackage": "T03",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:59; 06:49:15",
+          "decision": "Accepted magical visual receptors transmitting images to operators and optical headsets."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:36",
+          "decision": "Accepted finite mana-signal range and relay stations."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:50:29; 06:51:25",
+          "decision": "Voice uses radio; only sound or vibration travelling through ink overloads Aux inscriptions."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:51:44",
+          "decision": "Accepted limited civilian visual transmission, including remote machinery, industrial and scientific uses; not exclusively military Golems."
+        }
+      ],
+      "withheld": [
+        "Invention date, exact range, visual fidelity, delay, bandwidth, relay spacing, receptor construction, headset design, commercial availability, general-purpose visual calls and broadcasting."
+      ]
+    },
+    "magical-firearm-engineering": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "firearms-of-the-known-world",
+        "loretician-firearms",
+        "loretician-magical-ammunition",
+        "archon-military-equipment",
+        "algonian-military-equipment",
+        "military-technology-and-equipment",
+        "dwarven-manufacturing-and-metallurgy"
+      ],
+      "workPackage": "T05",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:47:34",
+          "decision": "Loretician firearms usable by anyone; small cartridges draw ambient mana, higher calibres need separate power packs alongside ammunition."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:48:43",
+          "decision": "Loretician ammunition developed differently; advocates of conventional conversion exist, but industrial power dynamics and turnover problems impede change."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:03:21",
+          "decision": "Loretician magic bullets combine Inked and Formulaic Magic to enhance projectile velocity; Empire monopolises this technology."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "01:41:09",
+          "decision": "Prior assistant codex synthesis distinguishes magical ignition, thermal management, Dwarven metallurgy, Algonian integration and conventional engineering; used only as context alongside T04 and direct author decisions."
+        }
+      ],
+      "withheld": [
+        "Exact mana thresholds, cartridge specifications, performance figures, manufacturing procedures, invention dates, named companies and political factions, detailed conversion proposals."
+      ]
+    },
+    "magical-artillery-ammunition": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "artillery-of-the-known-world",
+        "loretician-artillery-and-military-magic",
+        "loretician-magical-ammunition",
+        "mana-containers",
+        "military-technology-and-equipment"
+      ],
+      "workPackage": "T07",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:32:11",
+          "decision": "Conventional shells are more common; practical magical shells require individual mana containers."
+        }
+      ],
+      "withheld": [
+        "Detailed equipment engineering, performance characteristics, exact inventories, introduction dates, manufacturing processes and unconfirmed national equipment categories."
+      ]
+    },
+    "anti-armour-technology": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "loretician-artillery-and-military-magic",
+        "loretician-magical-ammunition",
+        "military-technology-and-equipment",
+        "ra9-reap",
+        "ka17-b-amr",
+        "ka350-c-tmfg"
+      ],
+      "workPackage": "T07",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:01:25; 09:02:30",
+          "decision": "Archon anti-armour equipment had already been established; Loretician anti-armour magic and heavy two-person anti-materiel rifles."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:03:21; 09:03:46",
+          "decision": "Specialised Loretician magic bullets and monopoly, already documented in T05."
+        },
+        {
+          "conversation": "Archon Military Lore",
+          "decision": "Existing repository articles preserve the conventional Ra9 REAP, conventional Ka17-b AMR and Ka350-c field gun, with separate institutional associations."
+        }
+      ],
+      "withheld": [
+        "Detailed equipment engineering, performance characteristics, exact inventories, introduction dates, manufacturing processes and unconfirmed national equipment categories."
+      ]
+    },
+    "weight-reduction-technology": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "science-and-technology",
+        "gnomish-magi-technology",
+        "mana-containers",
+        "inked-magic",
+        "powered-aviation",
+        "military-transport-and-mechanisation",
+        "dwarven-manufacturing-and-metallurgy",
+        "archon-military-equipment"
+      ],
+      "workPackage": "T08",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-22",
+          "utc": "15:56:16",
+          "decision": "Inked Magic and Dwarven-made mechanical systems control mana flow from containers."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:41:47; 06:43:23; 06:44:08",
+          "decision": "Weight-reduction inscriptions have military and civilian applications, are widely used worldwide, vary in efficacy by civilisation and require constant mana input."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "decision": "Gnomish aviation combines weightlessness inscriptions and mana propulsion; scalability is limited. Retains existing approved aviation article wording."
+        }
+      ],
+      "withheld": [
+        "The proposed effective-weight versus mass/inertia distinction lacks explicit recovered approval. Exact reduction ratios, mana consumption, regulator construction, inscription geometry, industrial sector-specific adoption, and unverified Volume Engine internals remain unspecified. Formulaic computation is reserved for T09."
+      ]
+    },
+    "formulaic-computation": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "formulaic-magic",
+        "aux-computer",
+        "science-and-technology",
+        "magic-and-mana",
+        "archon-military-equipment",
+        "loretician-military-detection-systems",
+        "mana-density-mapping"
+      ],
+      "workPackage": "T09",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:44:42; 06:46:45; 06:46:46",
+          "decision": "User accepted advanced Formulaic Computation proposal; accompanying accepted synthesis establishes mana as computational medium, practitioner problem understanding, supplied information and interpretation, erroneous inputs, increasing expertise and mana expenditure, lack of independent knowledge, reasoning and judgement, and distinction from permanent inscription-based Aux computing."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:47:27",
+          "decision": "User accepted Archon academic origin and subsequent dissemination."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:41:47",
+          "decision": "Formulaic Magic used in Archon artillery sighting and targeting; inscription magic used for weight reduction. Recorded at broad engineering level, not equated with Formulaic Computation."
+        }
+      ],
+      "withheld": [
+        "Precise founding date, academic institution names, algorithms, performance or mana consumption figures, unconfirmed applications, autonomous reasoning, and any claim that Aux equipment independently practises Formulaic Magic. Detection details reserved for T11. Recovered Ka36/Ka48 names and establishment decisions are outside this package; no change to individual equipment or formation articles in T09."
+      ]
+    },
+    "remote-machinery-and-control": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "golems",
+        "gnomish-military-golems",
+        "magical-visual-transmission",
+        "gnomish-magi-technology",
+        "science-and-technology",
+        "mana-containers",
+        "artillery-of-the-known-world"
+      ],
+      "workPackage": "T10",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:35",
+          "decision": "User specified automated artillery in tank-like self-propelled Golem platforms with internally stored ammunition; recorded at general equipment classification level."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:59",
+          "decision": "User selected magical visual receptors and accepted optical headsets, haptic gloves, mana receivers, internal mana containers and automatic mechanisms."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:36",
+          "decision": "Accepted finite communication range and mana relay stations; limited civilian uses include remote industrial machinery, hazardous operations, subterranean exploration and observation."
+        },
+        {
+          "repository": "Chekovzgun/Galatonia",
+          "commit": "bf9400dcac4c4e60d74f1fd2a589cf79ec183f55",
+          "decision": "Preserve existing Golems and Gnomish Military Golems descriptions of operator stations, one operator per construct, limited multiple-construct control and balance and step assistance. No newly recovered verbatim decision confirms those details; treated as previously retained lore, not newly verified user wording."
+        }
+      ],
+      "withheld": [
+        "Original Remote Machinery codex text not recovered. Exact dates, signal parameters, control mechanism internals, civilian fleet sizes, equipment designs, new limits on multiple-construct operation, and general autonomous intelligence are not established. No detailed weapon mechanisms added."
+      ]
+    },
+    "mana-density-mapping": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "loretician-military-detection-systems",
+        "formulaic-magic",
+        "aux-computer",
+        "science-and-technology",
+        "mana",
+        "formulaic-computation"
+      ],
+      "workPackage": "T11",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:06:48",
+          "decision": "Loreticians pioneered magical radar; Formulaic Magic casts a net detecting ambient mana signatures; inked-inscription military Aux Computer filters data into readable text; mapping origin and military adaptation."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:07:50",
+          "decision": "Air and ground have different mana densities; net consolidates density to map locations; mana in metal moves through atmospheric mana, allowing detection of inorganic objects."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:09:58",
+          "decision": "Inscription-based replacement of mages would require an impractically large apparatus; four mages perform the spell and Aux Computer interprets data."
+        }
+      ],
+      "withheld": [
+        "Original full codices not recovered; formal system designation, invention and deployment dates, precise administrative relationship with Mage Corps, surveyed range, resolution, signal behaviour and equipment specifications remain unspecified. The four-mage arrangement is confirmed for the military system, not all civilian surveying operations."
+      ]
+    }
+  },
+  "workPackages": {
+    "T02": {
+      "revisedArticles": [
+        "aux-computer",
+        "aux-communications-networks",
+        "aux-letter-sender",
+        "archon-military-communications",
+        "communications-technology"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-22",
+          "utc": "16:33:45",
+          "decision": "Metal table with fixed paper, written or drawn interface, long sentence-like inscriptions continuously connected to metal, sophisticated units can require truck-sized slabs."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-22",
+          "utc": "16:39:10",
+          "decision": "Physically written condensed paragraphs in ink; smaller writing increases storage density; not binary."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "02:46:36; 02:48:30",
+          "decision": "Universal keys, local memory or data centre lookup, routing inscription transmits mana waves, destination server handshake, memory update or connection, relays for volume and distance."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "09:03:20; 09:05:05",
+          "decision": "Pervasive ordinary Aux infrastructure generally unencrypted and poorly secured; military networks isolated with localised inscriptions."
+        }
+      ],
+      "withheld": [
+        "Specific computing speeds, inscription dimensions, storage capacity, bandwidth, network coverage, security exceptions, manufacture details, exact invention dates and protocols beyond described handshake."
+      ]
+    },
+    "T03": {
+      "newArticles": [
+        "magical-visual-transmission"
+      ],
+      "revisedArticles": [
+        "communications-technology",
+        "science-and-technology",
+        "golems",
+        "gnomish-military-golems",
+        "gnomish-magi-technology",
+        "radio-communications"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:59; 06:49:15",
+          "decision": "Accepted magical visual receptors transmitting images to operators and optical headsets."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:36",
+          "decision": "Accepted finite mana-signal range and relay stations."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:50:29; 06:51:25",
+          "decision": "Voice uses radio; only sound or vibration travelling through ink overloads Aux inscriptions."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:51:44",
+          "decision": "Accepted limited civilian visual transmission, including remote machinery, industrial and scientific uses; not exclusively military Golems."
+        }
+      ],
+      "withheld": [
+        "Invention date, exact range, visual fidelity, delay, bandwidth, relay spacing, receptor construction, headset design, commercial availability, general-purpose visual calls and broadcasting."
+      ]
+    },
+    "T04": {
+      "revisedArticles": [
+        "firearms-of-the-known-world",
+        "military-technology-and-equipment",
+        "archon-military-equipment",
+        "loretician-firearms",
+        "misan-military-equipment",
+        "dwarven-defensive-equipment",
+        "algonian-military-equipment",
+        "gnomish-military-golems",
+        "dwarven-manufacturing-and-metallurgy"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:42:12",
+          "decision": "Firearms resemble ordinary firearms and conventional mechanical and chemical operation forms the baseline."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:45:12; 10:47:34",
+          "decision": "Dwarven firearms and ammunition manufacturing quality, local defensive preferences, and Loretician historical magical ignition and ordinary operator access."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:53:38; 10:55:27",
+          "decision": "Archon conventional industry, bolt-action firearms, pioneering scoped weapons and magical heat management in rapid-firing machine guns."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "11:05:33",
+          "decision": "Gnomish firearms integrated into directly controlled Golems and mobile platforms; personal arms occupy a comparatively limited role."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "11:12:47",
+          "decision": "Local Misan firearms include boat carbines, mounted weapons, bolt-action carbines and single-load bolt-action rifles; incorporate existing technology where applicable."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "11:18:21",
+          "decision": "Algonian diverse firearms repertoire, central procurement and domestic research, unsuccessful classified modular firearms research; convergence around 7.62 calibre applies specifically to rifles."
+        }
+      ],
+      "withheld": [
+        "Unrecovered full codex texts; exact introduction dates, national cartridge inventories, compatibility standards, manufacturers, production totals and detailed firearm mechanisms; magical engineering reserved for T05."
+      ]
+    },
+    "T05": {
+      "newArticles": [
+        "magical-firearm-engineering"
+      ],
+      "revisedArticles": [
+        "firearms-of-the-known-world",
+        "loretician-firearms",
+        "loretician-magical-ammunition",
+        "archon-military-equipment",
+        "algonian-military-equipment",
+        "military-technology-and-equipment",
+        "dwarven-manufacturing-and-metallurgy"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:47:34",
+          "decision": "Loretician firearms usable by anyone; small cartridges draw ambient mana, higher calibres need separate power packs alongside ammunition."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:48:43",
+          "decision": "Loretician ammunition developed differently; advocates of conventional conversion exist, but industrial power dynamics and turnover problems impede change."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:03:21",
+          "decision": "Loretician magic bullets combine Inked and Formulaic Magic to enhance projectile velocity; Empire monopolises this technology."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "01:41:09",
+          "decision": "Prior assistant codex synthesis distinguishes magical ignition, thermal management, Dwarven metallurgy, Algonian integration and conventional engineering; used only as context alongside T04 and direct author decisions."
+        }
+      ],
+      "withheld": [
+        "Exact mana thresholds, cartridge specifications, performance figures, manufacturing procedures, invention dates, named companies and political factions, detailed conversion proposals."
+      ]
+    },
+    "T06": {
+      "revisedArticles": [
+        "artillery-of-the-known-world",
+        "loretician-artillery-and-military-magic",
+        "loretician-military-institutions",
+        "misan-military-equipment",
+        "gnomish-military-golems",
+        "dwarven-defensive-equipment",
+        "algonian-military-equipment",
+        "archon-military-equipment",
+        "military-technology-and-equipment"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:36:02",
+          "decision": "Loretician and Archon towed artillery, limited compact tracked Misan self-propelled mortar-like pieces, Gnomish Golem-mounted self-propelled artillery."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:37:43",
+          "decision": "Dwarven static guns and howitzers on surface-city castle walls; communal defence rather than conventional standing military."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:39:32",
+          "decision": "Algonian man-portable field guns and a few wheeled towed howitzers supplied by Dwarves."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:00:28",
+          "decision": "Loretician artillery corps is part of Mage Corps; Mage Corps substitutes for infantry mortars; Incantation Magic and earth-based magical assistance."
+        }
+      ],
+      "withheld": [
+        "Model names, weapon specifications, manufacturing procedures, performance characteristics, exact inventories, establishment sizes and dates. Original Phase II withholding records remain as historical provenance; T06 resolves the towed and self-propelled categories and the Mage Corps relationship."
+      ]
+    },
+    "T07": {
+      "newArticles": [
+        "magical-artillery-ammunition",
+        "anti-armour-technology"
+      ],
+      "revisedArticles": [
+        "artillery-of-the-known-world",
+        "loretician-artillery-and-military-magic",
+        "loretician-magical-ammunition",
+        "mana-containers",
+        "military-technology-and-equipment",
+        "archon-military-equipment",
+        "ra9-reap",
+        "ka17-b-amr",
+        "ka350-c-tmfg"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:32:11",
+          "decision": "Conventional shells are more common; practical magical shells require individual mana containers."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:01:25; 09:02:30",
+          "decision": "Archon anti-armour equipment had already been established; Loretician anti-armour magic and heavy two-person anti-materiel rifles."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:03:21; 09:03:46",
+          "decision": "Specialised Loretician magic bullets and monopoly, already documented in T05."
+        },
+        {
+          "conversation": "Archon Military Lore",
+          "decision": "Existing repository articles preserve the conventional Ra9 REAP, conventional Ka17-b AMR and Ka350-c field gun, with separate institutional associations."
+        }
+      ],
+      "withheld": [
+        "Detailed equipment engineering, performance characteristics, exact inventories, introduction dates, manufacturing processes and unconfirmed national equipment categories."
+      ]
+    },
+    "T08": {
+      "newArticles": [
+        "weight-reduction-technology"
+      ],
+      "revisedArticles": [
+        "science-and-technology",
+        "gnomish-magi-technology",
+        "mana-containers",
+        "inked-magic",
+        "powered-aviation",
+        "military-transport-and-mechanisation",
+        "dwarven-manufacturing-and-metallurgy",
+        "archon-military-equipment"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-22",
+          "utc": "15:56:16",
+          "decision": "Inked Magic and Dwarven-made mechanical systems control mana flow from containers."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:41:47; 06:43:23; 06:44:08",
+          "decision": "Weight-reduction inscriptions have military and civilian applications, are widely used worldwide, vary in efficacy by civilisation and require constant mana input."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "decision": "Gnomish aviation combines weightlessness inscriptions and mana propulsion; scalability is limited. Retains existing approved aviation article wording."
+        }
+      ],
+      "withheld": [
+        "The proposed effective-weight versus mass/inertia distinction lacks explicit recovered approval. Exact reduction ratios, mana consumption, regulator construction, inscription geometry, industrial sector-specific adoption, and unverified Volume Engine internals remain unspecified. Formulaic computation is reserved for T09."
+      ]
+    },
+    "T09": {
+      "newArticles": [
+        "formulaic-computation"
+      ],
+      "revisedArticles": [
+        "formulaic-magic",
+        "aux-computer",
+        "science-and-technology",
+        "magic-and-mana",
+        "archon-military-equipment",
+        "loretician-military-detection-systems"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:44:42; 06:46:45; 06:46:46",
+          "decision": "User accepted advanced Formulaic Computation proposal; accompanying accepted synthesis establishes mana as computational medium, practitioner problem understanding, supplied information and interpretation, erroneous inputs, increasing expertise and mana expenditure, lack of independent knowledge, reasoning and judgement, and distinction from permanent inscription-based Aux computing."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:47:27",
+          "decision": "User accepted Archon academic origin and subsequent dissemination."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:41:47",
+          "decision": "Formulaic Magic used in Archon artillery sighting and targeting; inscription magic used for weight reduction. Recorded at broad engineering level, not equated with Formulaic Computation."
+        }
+      ],
+      "withheld": [
+        "Precise founding date, academic institution names, algorithms, performance or mana consumption figures, unconfirmed applications, autonomous reasoning, and any claim that Aux equipment independently practises Formulaic Magic. Detection details reserved for T11. Recovered Ka36/Ka48 names and establishment decisions are outside this package; no change to individual equipment or formation articles in T09."
+      ]
+    },
+    "T10": {
+      "newArticles": [
+        "remote-machinery-and-control"
+      ],
+      "revisedArticles": [
+        "golems",
+        "gnomish-military-golems",
+        "magical-visual-transmission",
+        "gnomish-magi-technology",
+        "science-and-technology",
+        "mana-containers",
+        "artillery-of-the-known-world"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:35",
+          "decision": "User specified automated artillery in tank-like self-propelled Golem platforms with internally stored ammunition; recorded at general equipment classification level."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:59",
+          "decision": "User selected magical visual receptors and accepted optical headsets, haptic gloves, mana receivers, internal mana containers and automatic mechanisms."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:36",
+          "decision": "Accepted finite communication range and mana relay stations; limited civilian uses include remote industrial machinery, hazardous operations, subterranean exploration and observation."
+        },
+        {
+          "repository": "Chekovzgun/Galatonia",
+          "commit": "bf9400dcac4c4e60d74f1fd2a589cf79ec183f55",
+          "decision": "Preserve existing Golems and Gnomish Military Golems descriptions of operator stations, one operator per construct, limited multiple-construct control and balance and step assistance. No newly recovered verbatim decision confirms those details; treated as previously retained lore, not newly verified user wording."
+        }
+      ],
+      "withheld": [
+        "Original Remote Machinery codex text not recovered. Exact dates, signal parameters, control mechanism internals, civilian fleet sizes, equipment designs, new limits on multiple-construct operation, and general autonomous intelligence are not established. No detailed weapon mechanisms added."
+      ]
+    },
+    "T11": {
+      "newArticles": [
+        "mana-density-mapping"
+      ],
+      "revisedArticles": [
+        "loretician-military-detection-systems",
+        "formulaic-magic",
+        "aux-computer",
+        "science-and-technology",
+        "mana",
+        "formulaic-computation",
+        "loretician-military-institutions",
+        "military-technology-and-equipment"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:06:48",
+          "decision": "Loreticians pioneered magical radar; Formulaic Magic casts a net detecting ambient mana signatures; inked-inscription military Aux Computer filters data into readable text; mapping origin and military adaptation."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:07:50",
+          "decision": "Air and ground have different mana densities; net consolidates density to map locations; mana in metal moves through atmospheric mana, allowing detection of inorganic objects."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:09:58",
+          "decision": "Inscription-based replacement of mages would require an impractically large apparatus; four mages perform the spell and Aux Computer interprets data."
+        }
+      ],
+      "withheld": [
+        "Original full codices not recovered; formal system designation, invention and deployment dates, precise administrative relationship with Mage Corps, surveyed range, resolution, signal behaviour and equipment specifications remain unspecified. The four-mage arrangement is confirmed for the military system, not all civilian surveying operations."
+      ]
+    },
+    "T12": {
+      "revisedArticles": [
+        "dwarven-railways",
+        "automobiles",
+        "powered-aviation",
+        "volume-engine",
+        "science-and-technology",
+        "military-transport-and-mechanisation",
+        "dwarven-manufacturing-and-metallurgy",
+        "industrial-development-and-technical-exchange"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "08:51:19",
+          "decision": "Initial steam boilers; newer trains may use Inked Magic for heat and stored mana as a premium alternative; ordinary trains employ combustion engines; underground pollution motivates alternatives."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "08:52:56",
+          "decision": "Accepted externally powered Runic Conduction Railways: wheels activate rail inscriptions; external mana containers supply power converted or channelled to electricity for train motors; not self-generating."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "08:54:46",
+          "decision": "Automobiles arose from miniaturised locomotive engines for short-distance surface travel; mature underground railways were safer; three smithing arts integral to Dwarven manufacture; Dwarven automobiles most robust; other nations have their own industries."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:12:13; 09:13:13; 09:14:26",
+          "decision": "Gnomish weightlessness and stored-mana propulsion scale poorly; Archon Volume Engine developed for larger operations, is hybrid and uses propellers."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:15:05; 09:15:58",
+          "decision": "Expensive civilian passenger aviation, luxury aircraft accommodating maybe up to twenty passengers; potential Gnomish-style crop dusters powered solely by mana containers; other civilian applications mix approaches."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:16:24; 09:16:40",
+          "decision": "User agreed airships coexist with aircraft and use conventional lifting gases."
+        }
+      ],
+      "withheld": [
+        "Detailed Volume Engine internals (combustion engine, airflow augmentation, dedicated mana supply and separate airframe weight reduction) were proposed by the assistant; explicit approval of the complete mechanism could not be recovered. Exact airship gas identities, configurations, payloads, routes, operators and military uses are not established. No new dates assigned; existing master chronology retained. Civilian crop dusting remains a potential application, not an established fleet."
+      ]
+    }
+  }
+}

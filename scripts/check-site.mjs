@@ -20,8 +20,10 @@ const magic = ['magic-and-mana', 'mana', 'incantation-magic', 'formulaic-magic',
 const technology = ['science-and-technology', 'gnomish-magi-technology', 'golems', 'aux-letter-sender', 'aux-computer', 'aux-communications-networks', 'radio-communications', 'dwarven-manufacturing-and-metallurgy', 'dwarven-railways', 'automobiles', 'powered-aviation', 'volume-engine', 'mermaid-biological-technology', 'industrial-development-and-technical-exchange'];
 const military = ['military-institutions', 'archon-armed-forces', 'archon-general-headquarters', 'archon-military-ranks-and-uniforms', 'archon-infantry-doctrine', 'archon-standard-infantry-platoon', 'archon-heavy-gun-teams', 'archon-infantry-company', 'archon-company-headquarters-element', 'archon-specialist-platoon', 'archon-infantry-battalion', 'archon-battalion-headquarters-company', 'archon-combat-support-company', 'archon-logistics-company', 'archon-regiment', 'archon-division', 'archon-corps-and-field-army-headquarters', 'archon-military-communications', 'loretician-military-institutions', 'misan-military-institutions', 'gnomish-military-institutions', 'dwarven-communal-militias', 'algonian-military-institutions', 'mesomaic-military-institutions', 'thalassian-military-institutions'];
 const equipment = ['military-technology-and-equipment', 'firearms-of-the-known-world', 'artillery-of-the-known-world', 'military-transport-and-mechanisation', 'archon-military-equipment', 'ka12-rica', 'ka279-raw', 'ka7-rha', 'ra9-reap', 'ka17-b-amr', 'ka350-c-tmfg', 'ka36-t-pas', 'ka48-rudmig', 'ka10-carbine', 'archon-standard-rifleman-equipment', 'loretician-firearms', 'loretician-magical-ammunition', 'loretician-artillery-and-military-magic', 'loretician-military-detection-systems', 'misan-military-equipment', 'gnomish-military-golems', 'dwarven-defensive-equipment', 'algonian-military-equipment', 'mermaid-aquatic-military-equipment'];
+const expansion = JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json', import.meta.url),'utf8')).articles;
+const addedArticles = Object.keys(expansion);
 const figures = ['characters-and-historical-figures', 'algion'];
-routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment, ...figures].map(id => 'articles/' + id + '/'));
+routes.push(...[...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment, ...figures, ...addedArticles].map(id => 'articles/' + id + '/'));
 for (const route of routes) {
   const html = await readFile(new URL(route + 'index.html', root), 'utf8');
   assert.match(html, /<h1[\s>]/);
@@ -65,8 +67,8 @@ console.log('Verified ' + routes.length + ' static routes, project-site links, a
 
 
 // Validate the reciprocal relationship graph for all migrated batches.
-const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment, ...figures];
-assert.equal(articleIds.length, 144);
+const articleIds = [...foundational, ...peoples, ...nations, ...geography, ...chronology, ...religion, ...magic, ...technology, ...military, ...equipment, ...figures, ...addedArticles];
+assert.equal(articleIds.length, 144 + addedArticles.length);
 const graph = new Map();
 for (const id of articleIds) {
   const source = await readFile(new URL('../src/content/articles/' + id + '.md', import.meta.url), 'utf8');
@@ -634,7 +636,7 @@ assert.ok(loreticianFirearmsSource.includes('/Galatonia/articles/loretician-magi
 
 const loreticianArtillerySource = await sourceArticle('loretician-artillery-and-military-magic');
 assert.match(refinementLedger['loretician-artillery-and-military-magic'].editorialRecord, /artillery corps as a subset of the Mage Corps/);
-assert.match(loreticianArtillerySource, /precise command relationship between the artillery corps and the Mage Corps remains unconfirmed/);
+assert.match(loreticianArtillerySource, /artillery corps is a subdivision of the Mage Corps/);
 assert.match(loreticianArtillerySource, /in place of conventional infantry mortars/);
 assert.match(loreticianArtillerySource, /conventional towed equipment/);
 assert.ok(loreticianMilitarySource.includes('/Galatonia/articles/loretician-artillery-and-military-magic/'));
@@ -643,7 +645,8 @@ assert.ok(artillerySource.includes('/Galatonia/articles/loretician-artillery-and
 const loreticianDetectionSource = await sourceArticle('loretician-military-detection-systems');
 assert.match(loreticianDetectionSource, /Geographical mapping was the original application/);
 assert.match(loreticianDetectionSource, /distinct from conventional radio-wave technology/);
-assert.match(loreticianDetectionSource, /precise staffing and administrative relationship with the Mage Corps remain unconfirmed/);
+assert.match(loreticianDetectionSource, /four-mage operating arrangement/);
+assert.match(loreticianDetectionSource, /precise relationship with the Mage Corps remains unconfirmed/);
 for (const id of equipment.slice(15, 19)) {
   assert.ok(equipmentOverview.includes('/Galatonia/articles/' + id + '/'), 'Loretician equipment index: ' + id);
 }
@@ -684,7 +687,7 @@ for (const id of equipment.slice(1)) {
 }
 
 assert.equal(equipmentReferences, 233);
-assert.equal(routes.length, 157);
+assert.equal(routes.length, 157 + addedArticles.length);
 assert.equal(new Set(articleIds).size, articleIds.length);
 
 const figuresOverview = await sourceArticle('characters-and-historical-figures');
@@ -1356,7 +1359,7 @@ for (const route of routes) {
   if (terms.length) editorialCandidates.push({route, terms});
   auditedRoutes++;
 }
-assert.equal(auditedRoutes, 157);
+assert.equal(auditedRoutes, 157 + addedArticles.length);
 console.log('Verified reader-visible text, titles and description metadata across ' + auditedRoutes + ' routes.');
 console.log('R09 contextual language review candidates: ' + JSON.stringify(editorialCandidates));
 
@@ -1383,5 +1386,164 @@ for (const id of articleIds) {
   }
   renderedRelatedCount += allIds.length;
 }
-assert.equal(renderedRelatedCount, 2380);
+assert.equal(renderedRelatedCount, 2380 + Object.entries(expansion).reduce((n,[id,r])=>n+r.related.length+r.related.filter(target=>!Object.hasOwn(expansion,target)).length,0));
 console.log('Verified all ' + renderedRelatedCount + ' rendered related links; ' + compactRelatedCount + ' article lists use compact disclosure.');
+
+// T01: distinguish voice, written and remote visual transmission.
+const communications = await sourceArticle('communications-technology');
+assert.match(communications,/Sound transmitted as vibrations through the ink overloads/);
+assert.match(communications,/Ordinary external vibration does not/);
+assert.match(communications,/Gnomish remote-control equipment includes optical headsets/);
+assert.match(communications,/mana would be consumed both to power transmission and to convey the signal/);
+assert.match(communications,/handshake with the destination server/);
+assert.match(technologyOverview,/\/Galatonia\/articles\/communications-technology\//);
+console.log('Verified T01 communications distinctions and overview link.');
+
+// T02: recovered Aux construction, storage, routing and network separation.
+const auxComputerT02 = await sourceArticle('aux-computer');
+const auxNetworkT02 = await sourceArticle('aux-communications-networks');
+assert.match(auxComputerT02,/metal table with a fixed sheet of paper/);
+assert.match(auxComputerT02,/remain connected to the metal continuously/);
+assert.match(auxComputerT02,/written rather than represented by binary digits/);
+assert.match(auxComputerT02,/Reducing the size of the writing allows more information/);
+assert.match(auxNetworkT02,/universal keys to identify destinations/);
+assert.match(auxNetworkT02,/destination server performs a handshake/);
+assert.match(auxNetworkT02,/distance or information volume/);
+assert.match(auxNetworkT02,/generally unencrypted/);
+assert.match(auxNetworkT02,/Military Aux networks are separated from the wider network/);
+assert.match(await sourceArticle('archon-military-communications'),/isolated from the ordinary interconnected Aux network/);
+const expansionProvenanceT02 = JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8')).workPackages.T02;
+assert.equal(expansionProvenanceT02.sources.length,4);
+assert.equal(expansionProvenanceT02.revisedArticles.length,5);
+console.log('Verified T02 Aux hardware, memory, routing, security and expansion provenance.');
+
+// T03: magical visual transmission and the limited civilian scope.
+const visualTransmissionT03 = await sourceArticle('magical-visual-transmission');
+assert.match(visualTransmissionT03,/Magical visual receptors capture images/);
+assert.match(visualTransmissionT03,/optical headset/);
+assert.match(visualTransmissionT03,/Mana signals have a finite transmission range/);
+assert.match(visualTransmissionT03,/Civilian use remains limited/);
+assert.match(visualTransmissionT03,/remote machinery, industrial operations and scientific work/);
+assert.match(visualTransmissionT03,/Voice is transmitted separately/);
+assert.match(communications,/limited civilian applications in remote machinery/);
+assert.match(await sourceArticle('gnomish-military-golems'),/magical-visual-transmission/);
+console.log('Verified T03 visual reception, range, relays, Golem control and limited civilian applications.');
+
+// T04: comparative firearms history, industrial traditions and national distinctions.
+assert.match(firearmsSource,/predominantly mechanical weapons using conventional chemical propellants/);
+assert.match(firearmsSource,/Rifle designers commonly converge around 7\.62 mm calibres/);
+assert.match(firearmsSource,/nominal convergence concerns rifles specifically/);
+assert.match(misanEquipmentSource,/single-load bolt-action rifles/);
+assert.match(algonianEquipmentSource,/classified programme investigating modular firearms has not produced a successful design/);
+assert.match(dwarvenEquipmentSource,/ground-based defence of their surface cities/);
+assert.match(archonEquipmentSource,/pioneered the use of scoped weapons/);
+assert.match(await sourceArticle('gnomish-military-golems'),/directly controlled Golems and mobile weapon platforms/);
+assert.match(await sourceArticle('dwarven-manufacturing-and-metallurgy'),/recognised for the quality of their firearms and ammunition/);
+const provenanceT04 = JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8')).workPackages.T04;
+assert.equal(provenanceT04.revisedArticles.length,9);
+assert.equal(provenanceT04.sources.length,6);
+console.log('Verified T04 firearms history, national distinctions, manufacturing and rifle calibre convergence.');
+
+// T05: magical firearm engineering, supply and industrial distinctions.
+const magicalFirearmsT05 = await sourceArticle('magical-firearm-engineering');
+assert.match(magicalFirearmsT05,/Smaller cartridges draw on ambient mana/);
+assert.match(magicalFirearmsT05,/separate mana power packs/);
+assert.match(magicalFirearmsT05,/Proponents of conventional firearms and ammunition exist/);
+assert.match(magicalFirearmsT05,/Inked Magic and Formulaic Magic/);
+assert.match(magicalFirearmsT05,/monopoly over this particular technology/);
+assert.match(loreticianFirearmsSource,/established industrial interests/);
+assert.match(loreticianAmmunitionSource,/Enhanced projectile velocity/);
+assert.match(firearmsSource,/magical-firearm-engineering/);
+console.log('Verified T05 magical-industrial distinctions and source-based mana requirements.');
+
+// T06: recovered artillery classifications and Loretician institutional relationship.
+assert.match(artillerySource,/Archon land forces principally employ towed artillery/);
+assert.match(artillerySource,/limited number of compact tracked self-propelled artillery platforms resembling mortars/);
+assert.match(artillerySource,/self-propelled artillery mounted on Golems/);
+assert.match(artillerySource,/guns and howitzers are mounted on the fortified walls of surface cities/);
+assert.match(artillerySource,/small number of wheeled towed howitzers supplied by Dwarven manufacturers/);
+assert.match(loreticianMilitarySource,/artillery corps forms part of the Mage Corps/);
+assert.match(gnomishMilitaryGolemsSource,/Self-propelled artillery mounted on Golems/);
+assert.match(algonianEquipmentSource,/favours man-portable field guns/);
+const provenanceT06 = JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8')).workPackages.T06;
+assert.equal(provenanceT06.revisedArticles.length,9);
+assert.equal(provenanceT06.sources.length,4);
+console.log('Verified T06 national artillery traditions and Mage Corps relationship.');
+
+// T07: distinguish magical ammunition supply and specialist institutions.
+const shellsT07 = await sourceArticle('magical-artillery-ammunition');
+const armourT07 = await sourceArticle('anti-armour-technology');
+assert.match(shellsT07,/conventional artillery shells remain more common/);
+assert.match(shellsT07,/individual \[mana containers\]/);
+assert.match(armourT07,/anti-armour magic and heavy anti-materiel rifles operated by two personnel/);
+assert.match(armourT07,/Anti-Material Platoon/);
+assert.match(armourT07,/Field Gun Platoon/);
+assert.match(artillerySource,/magical-artillery-ammunition/);
+assert.match(archonEquipmentSource,/anti-armour-technology/);
+console.log('Verified T07 ammunition distinctions and specialist equipment associations.');
+
+// T08: continuous mana supply and regulation.
+const weightReductionT08 = await sourceArticle('weight-reduction-technology');
+assert.match(weightReductionT08,/widely used throughout the Known World/);
+assert.match(weightReductionT08,/require constant mana input/);
+assert.match(weightReductionT08,/effectiveness varies between civilisations/);
+assert.match(weightReductionT08,/Inked Magic and Dwarven-made mechanical systems/);
+assert.match(await sourceArticle('mana-containers'),/Mana flow from containers is controlled through Inked Magic and Dwarven-made mechanical systems/);
+assert.match(await sourceArticle('powered-aviation'),/Weight-reduction technology/);
+assert.match(await sourceArticle('science-and-technology'),/weight-reduction-technology/);
+console.log('Verified T08 weight reduction, continuous mana requirement and mana flow regulation.');
+
+// T09: distinguish practitioner-directed computation from Aux information processing.
+const formulaicComputationT09 = await sourceArticle('formulaic-computation');
+assert.match(formulaicComputationT09,/mana serves as a computational medium/);
+assert.match(formulaicComputationT09,/originated in the academic institutions of the Archon Sphere/);
+assert.match(formulaicComputationT09,/Incorrect information supplied to the computational process can produce incorrect results/);
+assert.match(formulaicComputationT09,/does not independently know facts, reason about questions or exercise judgement/);
+assert.match(formulaicComputationT09,/permanent magical inscriptions/);
+assert.match(await sourceArticle('formulaic-magic'),/formulaic-computation/);
+assert.match(await sourceArticle('aux-computer'),/formulaic-computation/);
+assert.match(await sourceArticle('science-and-technology'),/formulaic-computation/);
+console.log('Verified T09 formulaic computation, academic origin, limitations and Aux distinction.');
+
+// T10: remote machinery, operator control and civilian uses.
+const remoteMachineryT10 = await sourceArticle('remote-machinery-and-control');
+assert.match(remoteMachineryT10,/hazardous operations, subterranean exploration and observation/);
+assert.match(remoteMachineryT10,/haptic gloves to issue instructions/);
+assert.match(remoteMachineryT10,/receiver serves the communications function/);
+assert.match(remoteMachineryT10,/one operator to each Golem/);
+assert.match(remoteMachineryT10,/balance and step movement/);
+assert.match(gnomishMilitaryGolemsSource,/tank-like tracked platforms/);
+assert.match(gnomishMilitaryGolemsSource,/internally stored ammunition/);
+assert.match(visualTransmissionT03,/subterranean exploration/);
+assert.match(artillerySource,/remote-machinery-and-control/);
+console.log('Verified T10 remote machinery, control and power distinctions, civilian uses and Golem classifications.');
+
+// T11: mana density mapping and confirmed Loretician military operating arrangement.
+const mappingT11 = await sourceArticle('mana-density-mapping');
+assert.match(mappingT11,/Mana density|mana density/);
+assert.match(mappingT11,/density varies between these environments/);
+assert.match(mappingT11,/four Formulaic Magic practitioners/);
+assert.match(loreticianDetectionSource,/Four Formulaic Magic practitioners operate the detection spell/);
+assert.match(loreticianDetectionSource,/filters it into readable text/);
+assert.match(loreticianDetectionSource,/impractically large apparatus/);
+assert.match(loreticianDetectionSource,/rather than independently casting the detection spell/);
+assert.match(await sourceArticle('mana'),/Mana density differs between the air and ground/);
+assert.match(await sourceArticle('aux-computer'),/mana-density-mapping/);
+console.log('Verified T11 mapping origin, environmental mana, four-mage staffing and separate Aux interpretation.');
+
+// T12: transportation propulsion, coexistence and confirmed airship lore.
+const railT12 = await sourceArticle('dwarven-railways');
+const carsT12 = await sourceArticle('automobiles');
+const aviationT12 = await sourceArticle('powered-aviation');
+assert.match(railT12,/Ordinary trains continue to employ combustion engines/);
+assert.match(railT12,/mana-powered locomotives represent a more expensive alternative/);
+assert.match(railT12,/Runic Conduction Railways/);
+assert.match(railT12,/electricity for the train motors/);
+assert.match(carsT12,/miniaturised locomotive engines/);
+assert.match(aviationT12,/up to approximately twenty passengers/);
+assert.match(aviationT12,/Airships coexist with powered aircraft/);
+assert.match(aviationT12,/airships use conventional lifting gases/);
+const ledgerT12=JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8'));
+assert.equal(ledgerT12.workPackages.T12.revisedArticles.length,8);
+assert.equal(ledgerT12.workPackages.T12.sources.length,6);
+console.log('Verified T12 railway propulsion, automobiles, hybrid flight and conventional airships.');

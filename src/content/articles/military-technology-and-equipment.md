@@ -9,6 +9,9 @@ infobox:
   "Principal traditions": "Mechanical; magical-industrial; Golem engineering; extraordinary metallurgy; biological husbandry"
   "Related collection": "Military Institutions of the Known World"
 related:
+  - anti-armour-technology
+  - magical-artillery-ammunition
+  - magical-firearm-engineering
   - military-institutions
   - science-and-technology
   - age-of-gunpowder
@@ -51,6 +54,22 @@ Military technologies existed long before the introduction of gunpowder. Mermaid
 The invention of gunpowder by Gnomish inventors in 1127 A.Di. inaugurated the [Age of Gunpowder](/Galatonia/articles/age-of-gunpowder/). Its applications extended beyond warfare to mining, construction and excavation. Dwarven workshops subsequently contributed metallurgical expertise to the development of industrial equipment.
 
 During the [standardisation of firearms and artillery](/Galatonia/history/#event-136) between 1208 and 1250 A.Di., Dwarven and Gnomish workshops developed increasingly reliable weapons and ammunition. This period of standardisation does not establish a universal calibre, common equipment inventory or identical industrial standards among all civilisations.
+
+## Firearms manufacturing
+
+The principal firearms traditions combine conventional mechanical engineering with differing applications of magic and extraordinary metallurgy. Dwarven workshops manufacture firearms and ammunition for domestic and foreign customers, Gnomish enterprises favour construct-mounted equipment, and the Archon and Loretician industries follow distinct approaches to magical integration. Rifle designers commonly converge around 7.62 mm calibres, without a universal ammunition standard. See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) for the international comparison and [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/) for the distinct applications of magic.
+
+## Artillery traditions
+
+The Archon Sphere and Loretician Empire principally employ towed artillery. Gnomish organisations favour Golem-mounted self-propelled artillery, while the Misan Republic possesses a limited number of compact tracked platforms. Dwarven militias employ static guns and howitzers on their city walls; Algonia favours portable field guns and also commissions Dwarven towed howitzers. Mermaid biological artillery predates gunpowder. See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/).
+
+## Specialised ammunition and anti-armour equipment
+
+Conventional artillery ammunition is more prevalent than [Magical Artillery Ammunition](/Galatonia/articles/magical-artillery-ammunition/), which requires individual mana containers. [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/) encompasses separate conventional equipment and magical traditions, with distinct institutional associations in the Archon and Loretician armed forces.
+
+## Magical detection
+
+Loretician military detection developed from geographical mapping. Four Formulaic Magic practitioners perform the detection spell and a specialised military Aux Computer interprets the resulting information. See [Loretician Military Detection Systems](/Galatonia/articles/loretician-military-detection-systems/).
 
 ## Comparative equipment traditions
 

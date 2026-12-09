@@ -11,6 +11,7 @@ infobox:
   "Mechanisation of military transport": "1576–1600 A.Di."
   "Principal transport traditions": "Railway; road; aerial; aquatic biological and hybrid systems"
 related:
+  - weight-reduction-technology
   - military-technology-and-equipment
   - automobiles
   - dwarven-railways
@@ -34,7 +35,7 @@ Dwarven engineers developed [practical powered underground railways](/Galatonia/
 
 Between 1321 and 1390 A.Di., improvements in engine technology and the expansion of surface railway networks transformed commerce, industry and military logistics. These developments involved both international technological exchange and domestic engineering.
 
-See [Dwarven Railways](/Galatonia/articles/dwarven-railways/) for the established history of railway engineering.
+The wider railway industry includes ordinary combustion-powered trains and more expensive mana-powered locomotives, alongside externally powered Runic Conduction Railways. See [Dwarven Railways](/Galatonia/articles/dwarven-railways/) for the established history of railway engineering.
 
 ## Road transport and motor vehicles
 
@@ -45,6 +46,10 @@ The [Automobile Revolution](/Galatonia/history/#event-147) between 1391 and 1435
 During the [Mechanisation of Military Transport](/Galatonia/history/#event-163) (1576–1600 A.Di.), military trucks, armoured cars and aircraft became increasingly important to continental military establishments. Dwarven engines and machinery contributed to this development through commercial arrangements, while Gnomish engineers developed specialised equipment.
 
 The [Automobiles](/Galatonia/articles/automobiles/) article documents the wider engineering tradition. The Misan Republic employs tracked vehicles as part of its military equipment tradition, reflecting its riverine geography.
+
+## Magical equipment integration
+
+[Weight-reduction technology](/Galatonia/articles/weight-reduction-technology/) is used in military as well as civilian engineering. Its continuous mana requirement forms part of the wider resource considerations of magical equipment and mechanisation.
 
 ## Aviation
 

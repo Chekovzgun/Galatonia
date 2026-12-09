@@ -1,6 +1,6 @@
 // R09: visit every public route, including all articles, in the generated site.
 import assert from 'node:assert/strict';
-import { mkdir, readdir, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 export async function checkWholeSite(browser,origin,base) {
   const directory=resolve('qa-final');
@@ -8,8 +8,9 @@ export async function checkWholeSite(browser,origin,base) {
   const sections=['','history/','peoples/','nations/','geography/','military/','magic-technology/','religion/','calendar/','organisations/','archives/','search/'];
   const articles=(await readdir(new URL('../src/content/articles/',import.meta.url))).filter(n=>n.endsWith('.md')).sort().map(n=>'articles/'+n.slice(0,-3)+'/');
   const routes=[...sections,...articles];
-  assert.equal(articles.length,145);
-  assert.equal(routes.length,157);
+  const expansion = JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8')).articles;
+  assert.equal(articles.length,145+Object.keys(expansion).length);
+  assert.equal(routes.length,157+Object.keys(expansion).length);
   const known=new Set(routes.map(route=>base+route));
   const anchors=new Map(),links=[],results=[],failures=[];
   for(const viewport of [{width:1440,height:1000},{width:390,height:844}]) {
@@ -86,6 +87,6 @@ export async function checkWholeSite(browser,origin,base) {
   }
   await writeFile(resolve(directory,'regression-report.json'),JSON.stringify({routeCount:routes.length,results,internalLinks:links.length,checkedFragments,failures},null,2)+'\n');
   assert.deepEqual(failures,[],'whole-site browser regression');
-  assert.equal(results.length,314);
-  console.log('Verified all 157 public routes at desktop and phone widths (314 page visits), '+links.length+' internal links and '+checkedFragments+' rendered fragment targets.');
+  assert.equal(results.length,routes.length*2);
+  console.log('Verified all '+routes.length+' public routes at desktop and phone widths ('+results.length+' page visits), '+links.length+' internal links and '+checkedFragments+' rendered fragment targets.');
 }

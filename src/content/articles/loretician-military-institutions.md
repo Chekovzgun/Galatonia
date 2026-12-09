@@ -39,6 +39,8 @@ The Mage Corps provides magical support within the Loretician military. Mages pe
 
 The Empire employs the Mage Corps in lieu of infantry mortars. This distinction concerns infantry support; it does not establish the absence of conventional artillery throughout the Empire.
 
+The artillery corps forms part of the Mage Corps and is responsible for the Empire's artillery tradition. The Mage Corps therefore encompasses both artillery personnel and magical infantry support.
+
 The institutional importance of the Mage Corps reflects the respected position of mages and the predominantly Elven magical tradition of Loretician society. Its personnel strength, formal subdivisions, command grades, recruitment arrangements and precise relationship to conventional formations remain unconfirmed.
 
 ## Magical and conventional technology
@@ -53,7 +55,7 @@ Loretician military technology developed through the combination of conventional
 
 See [Incantation Magic](/Galatonia/articles/incantation-magic/), [Inked Magic](/Galatonia/articles/inked-magic/) and [Formulaic Magic](/Galatonia/articles/formulaic-magic/) for the wider magical traditions.
 
-The Empire employs conventional firearms and principally towed artillery, with magical systems contributing to their operation. Loretician detection technology also incorporates Formulaic Magic and Gnomish-derived Aux computing. Its earlier mapping application precedes its military use.
+The Empire employs conventional firearms and principally towed artillery, with magical systems contributing to their operation. Loretician detection technology also incorporates Formulaic Magic and Gnomish-derived Aux computing. Its earlier mapping application precedes its military use. Four Formulaic Magic practitioners perform the detection spell, while a military Aux Computer interprets the data. This operating arrangement does not establish the administrative structure of detection units.
 
 [Loretician artillery and military magic](/Galatonia/articles/loretician-artillery-and-military-magic/) form a distinctive military-industrial tradition.
 

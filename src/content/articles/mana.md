@@ -11,6 +11,7 @@ infobox:
   "Artificial storage": "Mana containers"
   "Concentrated natural deposits": "Ley lines"
 related:
+  - mana-density-mapping
   - magic-and-mana
   - elves
   - forusins
@@ -52,6 +53,10 @@ These symptoms do not necessarily occur in a fixed sequence.
 Mana naturally exists in the surrounding air. Formulaic Magic allows a practitioner to employ personal mana to manipulate surrounding mana through mathematical equations.
 
 Ambient mana can also be converted for the charging of artificial mana containers. This process takes a long time compared with direct charging by mages. The continued presence of ambient mana does not imply that every location contains a sufficiently concentrated supply for rapid technological charging.
+
+### Environmental density
+
+Mana density differs between the air and ground. Inorganic materials, including metal, also possess mana signatures that can be distinguished from surrounding atmospheric mana. These properties form the basis of [mana density mapping](/Galatonia/articles/mana-density-mapping/), a Loretician geographical surveying technique.
 
 ## Concentrated natural deposits
 

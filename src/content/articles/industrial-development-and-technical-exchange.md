@@ -102,7 +102,7 @@ Purchase, trade, negotiated arrangements and the participation of migrant Dwarve
 
 The spread of machinery did not require other civilisations to adopt every element of the originating manufacturing tradition. Domestic engineering and magical adaptations contributed to the emergence of distinct industries.
 
-See [Dwarven Railways](/Galatonia/articles/dwarven-railways/) and [Automobiles](/Galatonia/articles/automobiles/) for the development and international adoption of these transportation technologies.
+Dwarven automotive technology spread through purchase, trade and negotiated agreements. Other civilisations developed their own automotive industries, while Dwarven vehicles remained distinguished by their robustness. See [Dwarven Railways](/Galatonia/articles/dwarven-railways/) and [Automobiles](/Galatonia/articles/automobiles/) for the development and international adoption of these transportation technologies.
 
 ## Biological and mechanical integration
 

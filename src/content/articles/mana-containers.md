@@ -11,6 +11,9 @@ infobox:
   "Most popular charging method": "Ley-line extraction"
   "Exact invention date": "Unspecified"
 related:
+  - remote-machinery-and-control
+  - weight-reduction-technology
+  - magical-artillery-ammunition
   - magic-and-mana
   - mana
   - master-historical-chronology
@@ -66,11 +69,21 @@ Tapping natural ley lines is the most popular method of charging mana containers
 
 Extraction reduces the density of mana available for charging even though ambient mana continues to exist in the surrounding air. Re-seeding a depleted deposit would require releasing an equivalent quantity of mana all at once, making the process financially impractical under the established conditions.
 
+## Mana flow regulation
+
+Mana flow from containers is controlled through Inked Magic and Dwarven-made mechanical systems. The regulation of stored mana is distinct from charging the container and from the magical effect supplied by the container.
+
+Applications such as [weight-reduction technology](/Galatonia/articles/weight-reduction-technology/) require a continuous mana input, making the availability of stored mana relevant to their operation.
+
 ## Technological significance
 
 The existence of artificial mana containers allows more advanced magical technologies to be developed. Stored mana provides a resource for subsequent use.
 
 The [expansion of technical exchange](/Galatonia/history/#event-128) in 1041–1080 A.Di. forms part of the history of magical and industrial engineering. By 1762 A.Di., magical engineering, golems, extraordinary metallurgy and conventional industrial technologies coexist.
+
+Their military applications include [magical artillery ammunition](/Galatonia/articles/magical-artillery-ammunition/), a specialised category requiring individual mana containers. Conventional shells remain more common.
+
+Modern military Golems carry internal mana containers to supply their operating mana. This function is distinct from the reception of control signals in [remote machinery and control](/Galatonia/articles/remote-machinery-and-control/).
 
 ## Limitations
 

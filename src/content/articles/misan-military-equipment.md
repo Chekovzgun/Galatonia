@@ -8,7 +8,7 @@ infobox:
   "Military tradition": "Substantial reliance upon mercenaries"
   "Geographical emphasis": "Riverine defence"
   "Firearm categories": "Compact rifles and boat carbines"
-  "Artillery tradition": "Comparatively small self-propelled platforms"
+  "Artillery tradition": "Limited numbers of compact tracked self-propelled mortar-like pieces"
   "Named equipment models": "Not established"
 related:
   - military-technology-and-equipment
@@ -24,13 +24,13 @@ related:
 
 ## Firearms
 
-Compact firearms, bolt-action rifles and carbines are characteristic Misanese equipment categories. Boat carbines are associated with the Republic's riverine environment. Individual model designations and a common procurement standard remain unknown.
+Misanese firearms manufacturing is oriented towards riverine operations. Local production includes boat carbines, bolt-action carbines, single-load bolt-action rifles and mounted weapons. Manufacturers incorporate existing technologies from other engineering traditions where applicable. Equipment used by the Republic's contracted mercenary organisations is more diverse than its locally manufactured repertoire.
 
 See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) for comparative context.
 
 ## Vehicles and artillery
 
-Tracked vehicles reflect the Republic's geographical circumstances. Its artillery tradition includes comparatively small self-propelled platforms, whose precise classifications remain unconfirmed.
+Tracked vehicles reflect the Republic's geographical circumstances. The Republic maintains a limited number of compact tracked self-propelled artillery platforms resembling mortars. These reflect the Republic's preference for compact tracked equipment in its riverine environment.
 
 See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) and [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/).
 

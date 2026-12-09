@@ -11,6 +11,7 @@ infobox:
   "Magical principle": "Mimicry Magic and inked connections"
   "Documented successor": "Aux Computer"
 related:
+  - communications-technology
   - science-and-technology
   - gnomish-magi-technology
   - gnomes
@@ -70,7 +71,7 @@ The device thus contributed to political consultation and institutional developm
 
 Later improvements to Aux technology developed beyond the original transmission of writing. Gnomish forums developed the subdivision, search, sorting, storage, independent retention and verification of information, eventually leading to computation.
 
-The resulting [Aux Computer](/Galatonia/articles/aux-computer/) represents a more advanced development of the Aux Letter Sender tradition.
+The resulting [Aux Computer](/Galatonia/articles/aux-computer/) retains the written interface of the Aux Letter Sender, mounting a fixed paper surface on a metal table and using surrounding inscriptions for processing and memory. Networks of these devices extend written communications beyond a single pair of linked sheets.
 
 ## Written communications
 

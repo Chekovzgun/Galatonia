@@ -13,6 +13,7 @@ infobox:
   "Associated formation": "Anti-Material Platoon"
   "Introduction date": "Not established"
 related:
+  - anti-armour-technology
   - military-technology-and-equipment
   - archon-military-equipment
   - firearms-of-the-known-world
@@ -39,6 +40,8 @@ The Ka17-b is principally associated with the Anti-Material Platoon of the [Arch
 This battalion-level institutional association differs from the company-level specialist association of the [Ra9 REAP](/Galatonia/articles/ra9-reap/). Personnel establishments do not independently establish a corresponding inventory of weapons.
 
 See [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) for the wider equipment collection.
+
+For the wider equipment classification, see [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/).
 
 ## Historical context
 

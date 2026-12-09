@@ -13,6 +13,7 @@ infobox:
   "Manufacturer": "Not established"
   "Introduction date": "Not established"
 related:
+  - anti-armour-technology
   - military-technology-and-equipment
   - archon-military-equipment
   - archon-specialist-platoon
@@ -38,6 +39,8 @@ Its manufacturer, production total and introduction date remain unknown.
 The Ra9 is associated with the anti-armour element of the [Archon Specialist Platoon](/Galatonia/articles/archon-specialist-platoon/), a constituent formation of the [Archon Infantry Company](/Galatonia/articles/archon-infantry-company/).
 
 The platoon's second specialist team has documented anti-armour responsibilities. Its institutional identity is distinct from the dedicated anti-materiel and field gun elements documented in the [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/).
+
+For the wider equipment classification, see [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/).
 
 ## Historical context
 

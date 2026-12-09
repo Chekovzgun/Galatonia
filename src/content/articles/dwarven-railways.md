@@ -8,7 +8,7 @@ infobox:
   "First practical powered railways": "817 A.Di."
   "Passenger railway expansion": "864–913 A.Di."
   "Original application": "Subterranean industrial freight"
-  "Propulsion traditions": "Steam; ink-assisted heating; rune-based electrical rail systems"
+  "Propulsion traditions": "Steam; combustion; ink-assisted heating; mana-powered locomotives; Runic Conduction Railways"
   "Rune-rail power source": "Externally supplied mana"
   "Associated technology": "Automobiles and industrial engines"
 related:
@@ -30,7 +30,7 @@ related:
 
 The first practical powered underground railways were developed in 817 A.Di. Subsequent development expanded railway use into passenger transportation, inter-city travel and surface networks.
 
-Dwarven railway technology encompasses conventional steam propulsion, magical assistance to heating and rune-based electrical rail systems. The propulsion traditions reflect both conventional engineering and the application of the ancestral Dwarven manufacturing arts.
+Dwarven railway technology encompasses conventional steam and combustion propulsion, magical assistance to heating, mana-powered locomotives and Runic Conduction Railways. The propulsion traditions reflect both conventional engineering and the application of the ancestral Dwarven manufacturing arts.
 
 ## Origins and early industrial transport
 
@@ -48,28 +48,29 @@ Between 864 and 913 A.Di., powered railway systems were [adapted for civilian tr
 
 Neighbouring city-states negotiated common specifications to facilitate inter-city travel. These agreements illustrate the ability of independent Dwarven communities to coordinate major infrastructure without establishing a centralised government.
 
-Mature underground railway infrastructure met the transportation requirements that might otherwise have encouraged extensive road development. This explains why the later development of automobiles was principally directed towards surface travel.
+Mature underground railway infrastructure provided a safer means of transportation within subterranean settlements and met the requirements that might otherwise have encouraged extensive road development. This explains why the later development of automobiles was principally directed towards surface travel.
 
 ## Propulsion development
 
-The Dwarven peoples developed railway technology through conventional engineering and the application of their established manufacturing disciplines. Propulsion developed from steam boilers assisted by Inked Magic towards more sustainable heating arrangements and rune-based electrical systems.
+The Dwarven peoples developed railway technology through conventional engineering and the application of their established manufacturing disciplines. Early trains employed steam boilers. Later developments included Inked Magic to supply heat for steam generation, mana-powered locomotives and rune-based electrical systems. Ordinary trains continue to employ combustion engines, while mana-powered locomotives represent a more expensive alternative.
 
 | Propulsion approach | Characteristics |
 | --- | --- |
-| Steam propulsion | Early powered trains employed steam boilers, with magical assistance to heating. |
+| Steam propulsion | Early powered trains employed steam boilers. |
 | Ink-assisted heating | Prepared Inked Magic could assist in providing heat for steam generation. Later development investigated alternative heating arrangements and mana-based power. |
-| Rune-based electrical rails | Externally supplied mana powers inscriptions in the rails, which activate as wheels pass. |
+| Mana-powered locomotives | Relatively expensive trains powered by stored mana. |
+| Runic Conduction Railways | Externally supplied mana powers rail inscriptions that activate as wheels pass, supplying electricity to train motors. |
 | Conventional engines | Conventional combustion-based trains remain in use. |
 
 ### Steam and ink-assisted heating
 
-Early Dwarven trains employed steam boilers. Early locomotives employed [Inked Magic](/Galatonia/articles/inked-magic/) to assist these systems.
+Early Dwarven trains employed steam boilers. Later trains employed [Inked Magic](/Galatonia/articles/inked-magic/) to provide heat for steam generation.
 
-The difficulties associated with underground pollution motivated the consideration of more sustainable heating and propulsion arrangements, including mana-based power. Conventional combustion-based propulsion nevertheless remains part of the technological landscape.
+The difficulties associated with underground pollution motivated the consideration of more sustainable heating and propulsion arrangements, including mana-based power. Conventional combustion engines remain the ordinary choice, while locomotives using mana containers offer a relatively expensive alternative.
 
-### Rune-based electrical rail systems
+### Runic Conduction Railways
 
-The later rune-based electrical rail arrangement employs inscriptions within the railway infrastructure. Wheel movement activates the rail inscriptions, while power is supplied externally through mana containers.
+Runic Conduction Railways employ inscriptions within the railway infrastructure. Wheel movement activates the rail inscriptions, while power is supplied externally through mana containers. The inscriptions convert or channel the supplied mana into electricity for the train motors.
 
 The motion of the wheels is therefore an activation condition, not an independent means of producing the energy required by the system.
 

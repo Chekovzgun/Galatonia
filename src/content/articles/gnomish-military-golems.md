@@ -12,6 +12,8 @@ infobox:
   "Institutional context": "Independent enterprises and specialist associations"
   "Named military models": "Not established"
 related:
+  - remote-machinery-and-control
+  - magical-visual-transmission
   - military-technology-and-equipment
   - artillery-of-the-known-world
   - gnomish-military-institutions
@@ -35,9 +37,13 @@ The invention of gunpowder in 1127 A.Di. and the [integration of Golems and gunp
 
 The contemporary military tradition normally associates one operator with each Golem. Limited automatic assistance is distinct from autonomous tactical intelligence. Modern constructs incorporate internal [mana containers](/Galatonia/articles/mana-containers/).
 
+Operators receive live images from the construct's magical visual receptors through optical headsets. Haptic gloves transmit the operator's instructions to the Golem's mana receiver; the control link is distinct from the internal mana supply. Relay stations extend the finite range of mana signals. See [Magical Visual Transmission](/Galatonia/articles/magical-visual-transmission/) for the visual communications system.
+
+The operator interfaces, communications and power supply are components of the wider field of [remote machinery and control](/Galatonia/articles/remote-machinery-and-control/). Automatic mechanisms supplement direct operator control.
+
 ## Military equipment
 
-Military Golems are associated with heavy equipment, while individual weapon use is comparatively limited. Tracked artillery constructs are described in provisional accounts; their formal classifications and named models remain unconfirmed.
+Gnomish engineers integrate firearms into directly controlled Golems and mobile weapon platforms. Individual weapon use is comparatively limited, reflecting the physical limitations of Gnomish personnel and the prominence of remotely operated machinery. Self-propelled artillery mounted on Golems is characteristic of the Gnomish artillery tradition. These constructs include tank-like tracked platforms with automated equipment and internally stored ammunition. Its development and procurement occur within the decentralised institutions of Gnomish civilisation.
 
 See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) for comparative context.
 
