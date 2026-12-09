@@ -37,6 +37,7 @@ related:
   - archon-military-personnel-and-recruitment
   - richvern-military-academy
   - archon-military-training-and-education
+  - archon-military-support-institutions
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -181,6 +182,12 @@ GHQ oversees common personnel standards and officer suitability, while service a
 The Armed Forces maintain a common framework of initial recruit education, occupational qualifications, leadership preparation and continuing professional development. GHQ oversees institutional training and doctrine, while service authorities administer their own professional instructional requirements. Initial education establishes common military obligations and standards; specialist preparation reflects the requirements of individual occupations and services.
 
 Richvern Military Academy is a principal institution of officer education alongside direct-entry professional preparation. Commissioned and enlisted personnel continue developing professional qualifications throughout their careers. Military grade, qualification and suitability for appointment remain distinct. See [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) for the institutional framework.
+
+## Military support institutions
+
+The [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/) encompass logistical, engineering, medical, communications and technical establishments across the three branches. GHQ oversees national administration and common standards, while service authorities and formation headquarters administer their respective responsibilities. The standard Infantry Battalion's dedicated Headquarters, Combat Support and Logistics Companies exemplify the distinction between administration and implementation.
+
+Conventional maintenance and mana sustainment are distinct professional functions. Medical establishments employ conventional medical personnel alongside independently seconded Faith Healers, usually two to three per medical element, who are excluded from military personnel totals. Maritime and aerial support establishments possess branch-specific responsibilities rather than replicating land-force personnel establishments.
 
 ## Military administration and technology
 

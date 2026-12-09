@@ -1632,3 +1632,15 @@ assert.match(educationA08,/additional three years of bonded service/);
 assert.match(educationA08,/rather than a universal timetable/);
 assert.match(await sourceArticle('archon-armed-forces'),/## Training and education/);
 console.log('Verified E01 A08 professional education and institutional doctrinal oversight.');
+
+// E01 A09 — common support institutions and existing establishments.
+const supportA09 = await sourceArticle('archon-military-support-institutions');
+assert.match(supportA09,/194-person component/);
+assert.match(supportA09,/40-person Medical Element/);
+assert.match(supportA09,/30 military personnel/);
+assert.match(supportA09,/two to three Faith Healers per medical element/);
+assert.match(supportA09,/excluded from the military personnel establishment/);
+assert.match(supportA09,/conventional voice radio from written Aux communications/);
+assert.match(supportA09,/rather than constituting additional independent service branches/);
+assert.match(await sourceArticle('archon-armed-forces'),/## Military support institutions/);
+console.log('Verified E01 A09 institutional support and retained personnel and communications distinctions.');

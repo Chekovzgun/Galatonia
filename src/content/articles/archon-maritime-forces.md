@@ -79,6 +79,8 @@ Watercraft crews, engineering and maintenance specialists, communications person
 
 The service follows the common principles of racial equality, professional assessment and institutional integration of the reconstructed Armed Forces. No racial bars restrict entry to the Maritime Forces or attainment of commissioned rank. Its professional identity is based upon waterway duties rather than racial affiliation.
 
+The inland shore establishments form part of the wider [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). Their professional responsibilities reflect the service's watercraft and facilities rather than the personnel structure of a land-force support company.
+
 ## Relationship with General Headquarters and other services
 
 The service's professional leadership administers military watercraft and inland-waterway establishments under the common constitutional and administrative framework. GHQ coordinates its requirements with those of the land and aerial branches and retains responsibility for national defence administration, procurement oversight, training standards and mobilisation.

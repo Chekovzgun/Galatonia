@@ -195,6 +195,38 @@
       "withheld": [
         "Named schools other than Richvern Military Academy, founding dates, course durations, qualification titles and entry grades, precise medical standards, training establishment personnel strengths, detailed tactical or operational training curricula, specific doctrine manuals."
       ]
+    },
+    "A09": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-military-support-institutions"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-logistics-company",
+        "archon-battalion-headquarters-company",
+        "archon-combat-support-company",
+        "archon-military-communications",
+        "faith-magic",
+        "military-institutions",
+        "archon-aerial-forces",
+        "archon-maritime-forces",
+        "archon-military-training-and-education"
+      ],
+      "establishedBasis": [
+        "194-person Logistics Company; 133-person Battalion Headquarters Company with 40-person Medical Element and 30-person Communications Element; 231-person Combat Support Company; established provisional allocations retained.",
+        "Usually two to three seconded Faith Healers per medical element; excluded from military strength and outside military rank structure; assist conventional surgeons.",
+        "Conventional voice radio and written military Aux networks; isolated military Aux; conventional maintenance and mana sustainment distinct."
+      ],
+      "delegatedElaboration": [
+        "Common support framework across the three branches, national GHQ oversight and branch-specific establishments, technical qualification and administrative relationships; no fourth branch or universal support establishment."
+      ],
+      "withheld": [
+        "Divisional Support Regiment and Corps Sustainment Regiment remain deferred; no new higher-level formation tables or personnel totals.",
+        "Existing provisional company and battalion internal allocations are not promoted to confirmed status.",
+        "No new religious healing effects, named medical institutions, technical procedures, equipment specifications, precise inventories or support service command titles."
+      ]
     }
   }
 }

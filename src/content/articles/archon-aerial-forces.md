@@ -87,6 +87,8 @@ Military aviation depends upon airfields, workshops, storage and administrative 
 
 Aviation facilities also require communications, medical services and training infrastructure. Conventional radio and written Aux communications serve distinct functions within the wider Archon military communication system. The existence of magical propulsion does not remove the requirement for material and mana sustainment.
 
+The aviation establishments form part of the wider [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). Their professional and technical requirements remain distinct from the standard infantry battalion establishment.
+
 ## Relationship with General Headquarters
 
 The service's professional leadership administers aviation establishments and advises GHQ on aviation requirements. GHQ retains national responsibility for defence policy implementation, procurement oversight, institutional training, mobilisation and coordination between branches. Senior appointments follow the military's common assessment and constitutional approval arrangements.

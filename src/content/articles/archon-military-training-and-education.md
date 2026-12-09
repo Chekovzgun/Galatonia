@@ -78,6 +78,8 @@ Doctrine provides common principles and terminology across the Armed Forces, whi
 
 The infantry-first tradition remains a defining feature of the land forces. [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/) describes its established emphasis on infantry supported by specialised capabilities. This tradition does not require the maritime and aerial services to adopt identical professional organisations or qualifications.
 
+The professional qualifications of logistical, engineering, medical and communications personnel correspond to the institutional responsibilities described in [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). These qualifications remain distinct from commissioned rank and appointment.
+
 ## Institutional accountability
 
 The educational system operates within the constitutional and professional framework of the Armed Forces. GHQ oversees common standards, officer suitability and inter-service coordination. The service authorities administer their own instructional establishments and report professional requirements through the national military institution.

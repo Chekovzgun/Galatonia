@@ -19,6 +19,7 @@ related:
   - archon-military-communications
   - military-transport-and-mechanisation
   - archon-military-equipment
+  - archon-military-support-institutions
 ---
 The **Archon Logistics Company** is one of the seven companies of the standard [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/). Its standard establishment contains 194 military personnel divided between five independent elements. The company is responsible for the administrative implementation of battalion logistics and is distinct from the battalion's Headquarters Company.
 
@@ -64,6 +65,8 @@ The support of magical equipment and military Aux systems reflects the wider tec
 The Logistics Company accounts for 194 of the 1,118 military personnel of the standard Infantry Battalion. Its personnel are counted separately from the 133-person Headquarters Company, the four Infantry Companies and the Combat Support Company. The battalion total excludes seconded Faith Healers.
 
 The company is an independent component within the battalion establishment, not an independent national logistics authority. Its organisational separation from headquarters does not imply the absence of logistical planning responsibilities within the latter.
+
+The company's separate conventional maintenance and mana sustainment functions belong to the wider [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). The standard infantry battalion allocation does not establish the composition of support organisations in other services or higher formations.
 
 ## Historical context
 

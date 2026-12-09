@@ -495,6 +495,40 @@
       "withheld": [
         "Named schools other than Richvern Military Academy, founding dates, course durations, qualification titles and entry grades, precise medical standards, training establishment personnel strengths, detailed tactical or operational training curricula, specific doctrine manuals."
       ]
+    },
+    "archon-military-support-institutions": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-logistics-company",
+        "archon-battalion-headquarters-company",
+        "archon-combat-support-company",
+        "archon-military-communications",
+        "faith-magic",
+        "military-institutions"
+      ],
+      "workPackage": "E01 A09",
+      "sources": [
+        {
+          "source": "Existing Archon Logistics Company, Battalion Headquarters Company, Combat Support Company, Military Communications and Faith Magic articles",
+          "decision": "Preserve confirmed totals, provisional breakdowns, seconded Faith Healers and radio/Aux distinction."
+        },
+        {
+          "source": "A02–A08 institutional development and master chronology",
+          "decision": "GHQ national administration, branch-specific support, professional qualifications and historical context."
+        },
+        {
+          "source": "Author's delegated creative discretion",
+          "decision": "Consolidated common support framework across three existing branches; distinct planning and implementation roles; no additional service branches."
+        }
+      ],
+      "withheld": [
+        "Divisional Support Regiment and Corps Sustainment Regiment remain deferred; no new higher-level formation tables or personnel totals.",
+        "Existing provisional company and battalion internal allocations are not promoted to confirmed status.",
+        "No new religious healing effects, named medical institutions, technical procedures, equipment specifications, precise inventories or support service command titles."
+      ]
     }
   },
   "workPackages": {
