@@ -235,6 +235,33 @@
           "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
         ]
       }
+    },
+    "AF04": {
+      "status": "supplementary artillery catalogue implemented",
+      "newArticles": [
+        "ka63-fornstein-pattern",
+        "ka81-tebetlin-field-howitzer",
+        "ka116-rudinsger-field-gun",
+        "ka204-stonebell"
+      ],
+      "revisedArticles": [
+        "archon-military-equipment",
+        "artillery-of-the-known-world",
+        "archon-artillery-battalion",
+        "archon-land-forces",
+        "archon-armed-forces",
+        "archon-regiment",
+        "archon-combat-support-company"
+      ],
+      "authorDecisions": [
+        "Artillery is developed or procured as additive equipment; permanent Mortar Teams already exist; dedicated artillery not a doctrinal necessity."
+      ],
+      "delegatedElaboration": [
+        "Ka63 historical domestic model; Ka81 and Ka116 current domestic pieces; Ka204 limited Dwarven procurement. Dates and names newly assigned, Ka designation consistent with established equipment convention; no additional nomenclature prefix."
+      ],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ]
     }
   }
 }

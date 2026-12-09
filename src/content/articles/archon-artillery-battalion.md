@@ -19,10 +19,27 @@ related:
   - archon-infantry-battalion
   - military-institutions
   - archon-armoured-battalion
+  - ka63-fornstein-pattern
+  - ka81-tebetlin-field-howitzer
+  - ka116-rudinsger-field-gun
+  - ka204-stonebell
 ---
 The **Archon Artillery Battalion** is a specialised formation of a principal [Archon Regiment](/Galatonia/articles/archon-regiment/). It administers the permanent artillery establishment of the regiment, distinct from the mortar and field gun elements of the standard Infantry Battalion's Combat Support Company.
 
 Archon artillery is principally towed. Conventional mechanical engineering, selected weight-reduction inscriptions and Formulaic Magic in sighting systems characterise its established technological tradition.
+
+Dedicated artillery supplements the permanent mortar and field gun elements of infantry battalions. The Land Forces develop or procure larger artillery pieces for additional requirements rather than treating a dedicated artillery battalion as a doctrinal necessity in every principal regiment. The infantry battalion retains its own organic support irrespective of the specialised composition of its regiment.
+
+## Equipment catalogue
+
+| Model | Origin | Production or procurement | Service status |
+| --- | --- | --- | --- |
+| [Ka63 Fornstein Pattern](/Galatonia/articles/ka63-fornstein-pattern/) | Archon Sphere | 1608–1642 A.Di. | Historical; withdrawn from regular service |
+| [Ka81 Tebetlin Field Howitzer](/Galatonia/articles/ka81-tebetlin-field-howitzer/) | Archon Sphere; Tebetlin | 1698–1762 A.Di. (ongoing) | Supplementary service |
+| [Ka116 Rudinsger Field Gun](/Galatonia/articles/ka116-rudinsger-field-gun/) | Archon Sphere; Rudinsger | 1734–1762 A.Di. (ongoing) | Supplementary service |
+| [Ka204 Stonebell](/Galatonia/articles/ka204-stonebell/) | Dwarven city-state workshops | 1742–1751 A.Di. | Foreign-procured; supplementary service |
+
+The catalogue does not imply uniform equipment allocations to every artillery battalion. The reference personnel establishment remains equipment-dependent.
 
 ## Institutional organisation
 

@@ -51,6 +51,10 @@ related:
   - fx-08-feather
   - fx-16-lantern
   - fx-21-atlas
+  - ka63-fornstein-pattern
+  - ka81-tebetlin-field-howitzer
+  - ka116-rudinsger-field-gun
+  - ka204-stonebell
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
@@ -113,6 +117,19 @@ Formulaic Magic is used in Archon artillery sighting systems, while selected ins
 Towed artillery is the principal artillery category of the Archon land forces. Specialised artillery battalions form part of the regimental organisation, while infantry battalions possess their own support elements. These formations are organisationally distinct; see [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) and [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/).
 
 The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) are the principal service associated with the infantry, armour and towed artillery equipment collection.
+
+Dedicated artillery supplements the permanent mortar and field gun elements of infantry battalions. The Land Forces develop or procure larger artillery pieces for additional requirements rather than treating a dedicated artillery battalion as a doctrinal necessity in every principal regiment. The infantry battalion retains its own organic support irrespective of the specialised composition of its regiment.
+
+### Supplementary artillery catalogue
+
+| Model | Origin | Production or procurement | Service status |
+| --- | --- | --- | --- |
+| [Ka63 Fornstein Pattern](/Galatonia/articles/ka63-fornstein-pattern/) | Archon Sphere | 1608–1642 A.Di. | Historical; withdrawn from regular service |
+| [Ka81 Tebetlin Field Howitzer](/Galatonia/articles/ka81-tebetlin-field-howitzer/) | Archon Sphere; Tebetlin | 1698–1762 A.Di. (ongoing) | Supplementary service |
+| [Ka116 Rudinsger Field Gun](/Galatonia/articles/ka116-rudinsger-field-gun/) | Archon Sphere; Rudinsger | 1734–1762 A.Di. (ongoing) | Supplementary service |
+| [Ka204 Stonebell](/Galatonia/articles/ka204-stonebell/) | Dwarven city-state workshops | 1742–1751 A.Di. | Foreign-procured; supplementary service |
+
+The Ka36 T-PAS, Ka48 RUDMIG and Ka350-c TMFG remain the established organic infantry support equipment, not substitutes for the additional catalogue above.
 
 ## Infantry and support equipment
 

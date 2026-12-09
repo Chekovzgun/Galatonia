@@ -709,7 +709,11 @@
         "archon-armed-forces",
         "archon-infantry-battalion",
         "military-institutions",
-        "archon-armoured-battalion"
+        "archon-armoured-battalion",
+        "ka63-fornstein-pattern",
+        "ka81-tebetlin-field-howitzer",
+        "ka116-rudinsger-field-gun",
+        "ka204-stonebell"
       ],
       "workPackage": "E01 A09.2-battalion-framework",
       "sources": [
@@ -1130,6 +1134,98 @@
       ],
       "withheld": [
         "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "ka63-fornstein-pattern": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "artillery-of-the-known-world",
+        "archon-artillery-battalion"
+      ],
+      "workPackage": "AF04 — supplementary artillery",
+      "sources": [
+        {
+          "source": "Current author direction",
+          "decision": "Dedicated artillery is additive to established organic mortar and field gun teams, not a doctrinal necessity."
+        },
+        {
+          "source": "Delegated model creation",
+          "decision": "New fictional Ka63 Fornstein Pattern, Towed field gun, 1608–1642 A.Di.; Archon Sphere. Broad historical and visual characteristics only."
+        }
+      ],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ]
+    },
+    "ka81-tebetlin-field-howitzer": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "artillery-of-the-known-world",
+        "archon-artillery-battalion"
+      ],
+      "workPackage": "AF04 — supplementary artillery",
+      "sources": [
+        {
+          "source": "Current author direction",
+          "decision": "Dedicated artillery is additive to established organic mortar and field gun teams, not a doctrinal necessity."
+        },
+        {
+          "source": "Delegated model creation",
+          "decision": "New fictional Ka81 Tebetlin Field Howitzer, Towed field howitzer, 1698–1762 A.Di. (ongoing); Archon Sphere; Tebetlin. Broad historical and visual characteristics only."
+        }
+      ],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ]
+    },
+    "ka116-rudinsger-field-gun": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "artillery-of-the-known-world",
+        "archon-artillery-battalion"
+      ],
+      "workPackage": "AF04 — supplementary artillery",
+      "sources": [
+        {
+          "source": "Current author direction",
+          "decision": "Dedicated artillery is additive to established organic mortar and field gun teams, not a doctrinal necessity."
+        },
+        {
+          "source": "Delegated model creation",
+          "decision": "New fictional Ka116 Rudinsger Field Gun, Towed heavy field gun, 1734–1762 A.Di. (ongoing); Archon Sphere; Rudinsger. Broad historical and visual characteristics only."
+        }
+      ],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ]
+    },
+    "ka204-stonebell": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "artillery-of-the-known-world",
+        "archon-artillery-battalion"
+      ],
+      "workPackage": "AF04 — supplementary artillery",
+      "sources": [
+        {
+          "source": "Current author direction",
+          "decision": "Dedicated artillery is additive to established organic mortar and field gun teams, not a doctrinal necessity."
+        },
+        {
+          "source": "Delegated model creation",
+          "decision": "New fictional Ka204 Stonebell, Towed heavy howitzer, 1742–1751 A.Di.; Dwarven city-state workshops. Broad historical and visual characteristics only."
+        }
+      ],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
       ]
     }
   },

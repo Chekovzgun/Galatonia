@@ -1776,3 +1776,9 @@ for (const id of ["fa-97-pattern-landship","fa-97a","fa-18-rampart","fa-97b","fa
 assert.match(await sourceArticle('fa-97-pattern-landship'),/Production began in 1623 A\.Di\./);
 assert.match(await sourceArticle('fa-97c'),/1744 A\.Di\./);
 assert.match(expandedCatalogueAF03,/Model numbers are equipment identifiers rather than a chronological sequence/);
+
+// AF04 — supplementary artillery, independent of organic infantry support.
+const artilleryAF04=await sourceArticle('archon-artillery-battalion');
+assert.match(artilleryAF04,/rather than treating a dedicated artillery battalion as a doctrinal necessity/);
+for(const id of ["ka63-fornstein-pattern","ka81-tebetlin-field-howitzer","ka116-rudinsger-field-gun","ka204-stonebell"]) { assert.ok(artilleryAF04.includes('/Galatonia/articles/'+id+'/')); assert.match(await sourceArticle(id),/Dedicated artillery supplements the permanent mortar and field gun elements/); }
+assert.match(await sourceArticle('archon-combat-support-company'),/remain permanent even where the parent regiment has no dedicated artillery battalion/);

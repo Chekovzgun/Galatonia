@@ -102,7 +102,7 @@ The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) 
 
 The armoured vehicle platoon follows the established rule of three: two vehicle teams of three vehicles each, with at least one accompanying Riflemen Team per vehicle team. The Lieutenant is assigned to the leading vehicle; the Platoon Sergeant or Executive Officer is assigned to the riflemen. The number of crew members varies by vehicle model.
 
-The armoured battalion has a reference personnel establishment of 750, and the artillery battalion a reference establishment of 676. These are planning figures rather than universal equipment-specific strengths. The army principally employs towed artillery, whose personnel and equipment arrangements are distinct from those of armoured vehicle platoons.
+The armoured battalion has a reference personnel establishment of 750, and the artillery battalion a reference establishment of 676. These are planning figures rather than universal equipment-specific strengths. The army principally employs towed artillery, whose personnel and equipment arrangements are distinct from those of armoured vehicle platoons. Dedicated artillery supplements the permanent mortar and field gun elements of infantry battalions. The Land Forces develop or procure larger artillery pieces for additional requirements rather than treating a dedicated artillery battalion as a doctrinal necessity in every principal regiment. The infantry battalion retains its own organic support irrespective of the specialised composition of its regiment.
 
 ### Regiments, divisions and corps
 
