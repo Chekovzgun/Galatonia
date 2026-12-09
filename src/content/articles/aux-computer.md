@@ -10,6 +10,7 @@ infobox:
   "Principal functions": "Search, sorting, information retention, verification and computation"
   "Invention date": "Unknown"
 related:
+  - communications-technology
   - science-and-technology
   - gnomish-magi-technology
   - aux-letter-sender

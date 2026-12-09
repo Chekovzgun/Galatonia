@@ -11,6 +11,7 @@ infobox:
   "Magical principle": "Mimicry Magic and inked connections"
   "Documented successor": "Aux Computer"
 related:
+  - communications-technology
   - science-and-technology
   - gnomish-magi-technology
   - gnomes

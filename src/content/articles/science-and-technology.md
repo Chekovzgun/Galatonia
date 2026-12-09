@@ -6,9 +6,10 @@ status: placeholder
 infobox:
   "Contemporary reference": "1762 A.Di."
   "Major engineering traditions": "Gnomish magi-technology; Dwarven manufacturing; Elven magical engineering; Mermaid biological technology"
-  "Communications": "Aux systems; conventional radio"
+  "Communications": "Aux systems; conventional radio; Gnomish optical transmission"
   "Transportation": "Railways; automobiles; powered aircraft; aquatic biological transport"
 related:
+  - communications-technology
   - gnomes
   - dwarves
   - mermaids
@@ -94,6 +95,8 @@ The [first Dwarven mechanised production complexes](/Galatonia/history/#event-10
 Later Mermaid societies integrate selected mechanical and industrial technologies into their biological systems. These hybrid practices complement rather than replace biological technology.
 
 ## Communications and computing
+
+[Communications technology](/Galatonia/articles/communications-technology/) encompasses written Aux transmission, conventional radio for voice and magical visual transmission for Gnomish remote Golem operation. These systems use distinct interfaces and transmission media.
 
 The [Aux Letter Sender was developed](/Galatonia/history/#event-074) by Gnomish engineers between 260 and 340 A.Di. It magically links sheets of paper across distance and transformed communication within the Cradle.
 

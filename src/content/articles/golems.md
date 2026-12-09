@@ -12,6 +12,7 @@ infobox:
   "Automatic assistance": "Balance and step movement"
   "Normal documented military arrangement": "One operator per Golem"
 related:
+  - communications-technology
   - science-and-technology
   - gnomish-magi-technology
   - gnomes
@@ -62,6 +63,8 @@ The development of the [Cradle Parliament](/Galatonia/articles/cradle-parliament
 ### Operator stations and mana receivers
 
 Golems possess mana receivers. Controllers sit in a command centre, operating their constructs remotely.
+
+Gnomish operators receive live visual information through optical headsets. Mana transmission has a finite range, which relay stations can extend. Voice communication uses conventional radio. These media are described in [Communications Technology](/Galatonia/articles/communications-technology/).
 
 The control interface is distinct from the Aux systems. Operators use haptic gloves, making gestures described by analogy with sign language to send instructions to the Golem.
 

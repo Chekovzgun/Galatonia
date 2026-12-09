@@ -37,7 +37,7 @@ try {
     await pf.options({baseUrl:'/Galatonia/',bundlePath:'/Galatonia/pagefind/'});
     const catalogue = await pf.search(null,{filters:{Type:'Article'}});
     const docs = await Promise.all(catalogue.results.map(x=>x.data()));
-    const queries = ['Aux Letter Sender','Concordant Calendar','Algion','Ka12 RICA','Thalassian Concord','World Tree'];
+    const queries = ['Aux Letter Sender','Concordant Calendar','Algion','Ka12 RICA','Thalassian Concord','World Tree','Communications Technology'];
     const hits = {};
     for (const q of queries) {
       const s = await pf.search(q);
@@ -50,13 +50,14 @@ try {
   });
   const expected = (await readdir(new URL('../src/content/articles/',import.meta.url))).filter(n=>n.endsWith('.md')).map(n=>base+'articles/'+n.slice(0,-3)+'/').sort();
   const normalize = url => new URL(url,origin).pathname.replace(/index\.html$/,'').replace(/\/?$/,'/');
-  assert.equal(expected.length,145);
+  const expansion = JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8')).articles;
+  assert.equal(expected.length,145+Object.keys(expansion).length);
   assert.deepEqual(result.docs.map(d=>normalize(d.url)).sort(),expected,'exact indexed article roster');
   for(const doc of result.docs) {
     assert.ok(doc.title?.trim(),'missing result title: '+doc.url);
     assert.doesNotMatch(doc.content || '',/More related articles|Skip to content|Browse encyclopaedia/i,doc.url+': index contamination');
   }
-  const targets = {'Aux Letter Sender':'aux-letter-sender','Concordant Calendar':'concordant-calendar','Algion':'algion','Ka12 RICA':'ka12-rica','Thalassian Concord':'thalassian-concord','World Tree':'world-tree'};
+  const targets = {'Aux Letter Sender':'aux-letter-sender','Concordant Calendar':'concordant-calendar','Algion':'algion','Ka12 RICA':'ka12-rica','Thalassian Concord':'thalassian-concord','World Tree':'world-tree','Communications Technology':'communications-technology'};
   for (const [query,id] of Object.entries(targets)) {
     const target = base+'articles/'+id+'/';
     assert.ok(result.hits[query].some(d=>normalize(d.url)===target),query+': article absent from first ten results: '+JSON.stringify(result.hits[query]));
@@ -70,7 +71,7 @@ try {
   await link.click();
   await page.waitForURL(url=>normalize(url.href)===base+'articles/aux-letter-sender/');
   assert.match(await page.locator('h1').textContent(),/Aux Letter Sender/);
-  console.log('Verified 145 indexed article pages, six representative search queries, no-result behaviour, and actual UI navigation at the project base URL.');
+  console.log('Verified '+expected.length+' indexed article pages, representative search queries, no-result behaviour, and actual UI navigation at the project base URL.');
   await checkReferenceTools(browser, origin, base);
   await checkDesktopLayout(browser, origin, base);
   await checkMobileLayout(browser, origin, base);

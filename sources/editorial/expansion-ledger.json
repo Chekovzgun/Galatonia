@@ -1,0 +1,40 @@
+{
+  "articles": {
+    "communications-technology": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "science-and-technology",
+        "aux-letter-sender",
+        "aux-computer",
+        "aux-communications-networks",
+        "radio-communications",
+        "golems"
+      ],
+      "workPackage": "T01",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-22",
+          "utc": "15:57:58",
+          "decision": "Conventional radio is economically preferred because mana-powered radio consumes mana to power transmission and send the signal."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "02:46:36; 02:48:30",
+          "decision": "Aux addressing, local data centre or stored memory, routing inscriptions, airborne mana waves, handshake and relays for distance or information volume."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:15; 06:49:36; 06:50:29; 06:51:25",
+          "decision": "Optical headsets for Golem operators; finite-range mana transmission and relays; radio for voice; only vibrations travelling through ink overload Aux inscriptions."
+        }
+      ],
+      "withheld": [
+        "General-purpose visual calls or broadcasting; headset engineering, bandwidth, exact ranges, relay spacing and invention dates; unresolved detailed Aux terminal and security specifications."
+      ]
+    }
+  }
+}

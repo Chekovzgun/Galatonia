@@ -11,6 +11,7 @@ infobox:
   "Transmission medium": "Magically linked written inscriptions"
   "Network invention date": "Unknown"
 related:
+  - communications-technology
   - science-and-technology
   - gnomish-magi-technology
   - aux-letter-sender
@@ -48,7 +49,7 @@ The development of the Aux Computer introduced information storage and independe
 
 ## Relationship with conventional radio
 
-The principal medium of Aux communications is writing.
+The principal medium of Aux communications is writing and diagrammatic information. Vibrations travelling through the ink overload the inscriptions, preventing voice transmission by this method. External vibrations alone do not cause this effect. Voice is transmitted separately by conventional radio. See [Communications Technology](/Galatonia/articles/communications-technology/).
 
 [Conventional radio](/Galatonia/articles/radio-communications/) employs ordinary radio waves, since mana-powered radio is economically infeasible. Radio is principally associated with military communications, though it also serves civilian applications.
 
