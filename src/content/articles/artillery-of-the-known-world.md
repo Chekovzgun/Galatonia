@@ -69,6 +69,8 @@ The Archon land forces principally employ towed artillery. Specialised artillery
 
 The [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/) documents separate light and medium mortar elements and a field gun element within the standard infantry battalion. These are distinct from specialised artillery battalions associated with the wider regimental structure.
 
+Archon specialised vehicle-based weapon-platform platoons generally follow a three-vehicle team organisation with an accompanying Riflemen Team. This institutional principle does not establish a standard number of artillery pieces or personnel for a towed artillery platoon. See [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
+
 ## Loretician Empire
 
 The [Loretician Empire](/Galatonia/articles/loretician-empire/) principally employs towed artillery with magical-industrial integration.

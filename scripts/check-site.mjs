@@ -1679,3 +1679,10 @@ assert.match(archonArmourA092,/event-171\) in 1617 A\.Di\./);
 assert.match(archonArmourA092,/crewed mechanical vehicles/);
 assert.match(archonArmourA092,/did not displace infantry/);
 assert.match(await sourceArticle('archon-military-equipment'),/## Armoured vehicles/);
+
+// A09.2 — author-established specialised weapon-platform organisation.
+const platformsA092=await sourceArticle('archon-armoured-vehicles');
+assert.match(platformsA092,/Three vehicles constitute one vehicle team, accompanied by at least one Riflemen Team/);
+assert.match(platformsA092,/Lieutenant \(LT\), is always assigned to the leading vehicle/);
+assert.match(platformsA092,/Platoon Sergeant or Executive Officer \(XO\), as applicable, is always assigned to the Riflemen Team/);
+assert.match(await sourceArticle('archon-specialist-platoon'),/vehicle-based specialised weapon-platform platoons/);

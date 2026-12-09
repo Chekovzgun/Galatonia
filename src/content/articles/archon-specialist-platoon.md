@@ -74,6 +74,8 @@ See [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ran
 
 ## Institutional relationship
 
+The infantry-company Specialist Platoon is distinct from the vehicle-based specialised weapon-platform platoons of the wider land forces. The latter generally use three-vehicle teams accompanied by riflemen and do not inherit the 27-person infantry-company establishment.
+
 The Specialist Platoon accounts for 27 of the 140 personnel in the standard Infantry Company. Unlike the variable Assault and Reserve designations, it has a dedicated specialist establishment.
 
 Its distinction from the standard infantry formation lies in the composition of its two specialist teams, not an increase in overall personnel strength.

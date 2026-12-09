@@ -334,6 +334,26 @@
       "withheld": [
         "Meaning of F, individual model numbers, variant suffixes, and technical specifications."
       ]
+    },
+    "A09.2-platform-platoons": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armoured-vehicles",
+        "archon-armed-forces",
+        "archon-regiment",
+        "archon-infantry-doctrine",
+        "archon-specialist-platoon",
+        "artillery-of-the-known-world"
+      ],
+      "authorDecisions": [
+        "Specialised weapon-platform platoons usually follow a rule of three; three vehicles make one team; each has at least one rifleman team; Lieutenant always in leading vehicle; Platoon Sergeant or XO always with rifleman team."
+      ],
+      "interpretation": [
+        "Each three-vehicle team has at least one accompanying Riflemen Team; no fixed number of such teams per platoon inferred. Applied to vehicle-based specialised weapon platforms without converting the established infantry-company Specialist Platoon or towed artillery piece counts."
+      ],
+      "withheld": [
+        "Number of vehicle teams per platoon, number of riflemen beyond the minimum team, rifleman team headcount, vehicle crew strength, whether the Lieutenant occupies an existing crew billet, deputy grade, total platoon strength, towed artillery establishments."
+      ]
     }
   }
 }
