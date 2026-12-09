@@ -29,6 +29,7 @@ related:
   - human-historical-chronology
   - mermaid-historical-chronology
   - mesomaic-military-institutions
+  - archon-maritime-forces
 ---
 The **Mesomaic Coastal Territories** comprise mainland coastal regions brought under the authority of the Mesomaic Matriarchy through its territorial expansion and historical conflicts with the League of Principalities.
 
@@ -162,7 +163,7 @@ They do not constitute an independent Human political entity or a separate marit
 
 ### Relationship with the Archon Sphere
 
-Mesomaic mainland possessions include coastal regions south of the [Archon Territories](/Galatonia/articles/archon-territories/).
+Mesomaic mainland possessions include coastal regions south of the [Archon Territories](/Galatonia/articles/archon-territories/). Together with the Mesomaic buffer zone, they separate the landlocked Archon Sphere from the ocean. The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) are consequently oriented towards inland waterways; their existence does not establish rights of access to Mesomaic ports or waters.
 
 ### Relationship with Algonia
 

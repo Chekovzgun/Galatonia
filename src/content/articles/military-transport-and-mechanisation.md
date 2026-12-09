@@ -26,6 +26,7 @@ related:
   - ka350-c-tmfg
   - misan-military-equipment
   - mermaid-aquatic-military-equipment
+  - archon-armoured-vehicles
 ---
 **Military transport and mechanisation** encompass the development of powered transportation and industrial machinery within the military institutions of the Known World. Railways, motor vehicles, aircraft and cultivated aquatic transport systems coexist in 1762 A.Di., reflecting the distinct engineering traditions and geographical circumstances of the major civilisations.
 
@@ -46,6 +47,20 @@ The [Automobile Revolution](/Galatonia/history/#event-147) between 1391 and 1435
 During the [Mechanisation of Military Transport](/Galatonia/history/#event-163) (1576–1600 A.Di.), military trucks, armoured cars and aircraft became increasingly important to continental military establishments. Dwarven engines and machinery contributed to this development through commercial arrangements, while Gnomish engineers developed specialised equipment.
 
 The [Automobiles](/Galatonia/articles/automobiles/) article documents the wider engineering tradition. The Misan Republic employs tracked vehicles as part of its military equipment tradition, reflecting its riverine geography.
+
+## Origins of tracked armoured fighting vehicles
+
+The first tanks appeared during the Second Loretician–Archon War, with the [introduction of tanks](/Galatonia/history/#event-171) in 1617 A.Di. Their development arose partly from the encounter between Gnomish construct engineering and Loretician mechanisation.
+
+During the war, the Archon Sphere entered into a provisional alliance with the War Munition Bloc within the Cradle, which supplied rudimentary anti-personnel Golems. This arrangement did not make the Cradle as a whole a principal belligerent.
+
+Loretician engineers attempted to emulate these constructs, but their experiments with bipedal and quadrupedal locomotion proved inefficient. The emergence of tracked vehicles provided an alternative to articulated locomotion. Loretician development subsequently produced armed, tracked vehicles incorporating artillery and machine guns.
+
+The Loretician designation for these vehicles is *Vaelthir*, approximately translated as Iron Beast. The designation reflects the connection with the earlier attempts to reproduce Gnomish military constructs. It remains distinct from the generic classification of armoured fighting vehicles and does not imply that the vehicles are themselves Golems.
+
+The [development of combined-arms operations](/Galatonia/history/#event-172) in 1618 A.Di. followed the introduction of these vehicles. Their subsequent development formed part of the wider mechanised arms race of 1721–1740 A.Di.
+
+The Archon Sphere subsequently developed its own crewed tracked armoured vehicle tradition, drawing upon domestic automotive engineering and experience of the war. Its crewed armoured vehicles receive the F designation, differing institutionally from Gnomish remotely operated constructs and in nomenclature from Loretician Vaelthirs. See [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/).
 
 ## Magical equipment integration
 

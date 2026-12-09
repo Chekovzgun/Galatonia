@@ -1,0 +1,71 @@
+---
+title: "Archon Armoured Vehicles"
+summary: "The indigenous armoured vehicle tradition of the Archon Sphere, developed from wartime experience with Gnomish constructs, Loretician armoured vehicles and domestic automotive engineering."
+section: military
+status: placeholder
+infobox:
+  "Civilisation": "Archon Sphere"
+  "Equipment designation": "F"
+  "Generic classification": "Armoured fighting vehicle"
+  "Historical origins": "Second Loretician–Archon War (1612–1620 A.Di.)"
+  "First tracked fighting vehicle introduction": "1617 A.Di.; Loretician development"
+  "Institutional character": "Crewed vehicles within specialised land-force formations"
+  "Reference year": "1762 A.Di."
+related:
+  - archon-military-equipment
+  - military-transport-and-mechanisation
+  - archon-armed-forces
+  - archon-regiment
+  - archon-infantry-doctrine
+  - gnomish-military-golems
+  - archon-armoured-battalion
+---
+**Archon armoured vehicles** comprise the indigenous armoured fighting vehicle tradition of the Archon Sphere. Armoured vehicles receive the F designation under the Archon military equipment nomenclature. Tracked armoured fighting vehicles represent a principal category within this tradition. They are crewed mechanical vehicles, distinct from the remotely operated military Golems of the Cradle and from the Loretician designation *Vaelthir*.
+
+Their development reflects the infantry-first character of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), the Sphere's automotive industry and its selective integration of magical engineering with conventional machinery.
+
+## Historical origins
+
+During the [Second Loretician–Archon War](/Galatonia/history/#event-167) of 1612–1620 A.Di., the Archon Sphere received rudimentary anti-personnel Golems through a provisional alliance with the War Munition Bloc within the Cradle. The arrangement concerned a particular Gnomish Bloc rather than the entry of the Cradle as a whole into the war.
+
+Loretician attempts to emulate the articulated locomotion of these constructs proved inefficient. The subsequent development of tracked armed vehicles produced the Loretician Vaelthir tradition. The [introduction of tanks](/Galatonia/history/#event-171) in 1617 A.Di. marks the emergence of this vehicle category during the war.
+
+Archon experience with Gnomish constructs and Loretician armoured vehicles subsequently informed domestic vehicle development. The Sphere's established automotive and industrial engineering capabilities provided a separate manufacturing foundation. Rather than developing its indigenous tracked vehicles as imitations of articulated Golems, Archon pursued crewed mechanical vehicles suitable for its existing land-force institutions.
+
+## Postwar development
+
+The armistice of 1620 A.Di. and subsequent industrial modernisation provided the setting for the consolidation of an indigenous armoured vehicle industry. Domestic development drew upon experience with mechanical transport, conventional manufacturing and the wider international exchange of engineering expertise.
+
+The [debate over modern warfare](/Galatonia/history/#event-182) in 1686–1700 A.Di. encompassed the place of mechanisation within military institutions. In the Archon Sphere, the development of armour did not displace infantry as the principal permanent element of the land forces. Armour instead acquired a distinct professional and industrial identity within the wider establishment.
+
+During the [mechanised arms race](/Galatonia/history/#event-186) of 1721–1740 A.Di., armoured vehicles formed part of continuing military modernisation. By 1762 A.Di., the Sphere maintained a distinct tracked armoured vehicle tradition alongside its other automotive and military equipment.
+
+## Terminology and classification
+
+The F designation identifies armoured vehicles within Archon military equipment nomenclature. It applies to the armoured vehicle category rather than exclusively to tracked vehicles. The Loretician term *Vaelthir* belongs to the Empire's own historical tradition; the Gnomish term Golem identifies a different class of machinery and control.
+
+| Term | Institutional or technological distinction |
+| --- | --- |
+| F | Archon armoured vehicle designation |
+| Armoured car | Wheeled armoured vehicles |
+| Protected transport | Vehicles primarily associated with the carriage of personnel and equipment |
+| Military Golem | Gnomish remotely controlled construct tradition |
+| Vaelthir | Loretician armoured fighting vehicle designation |
+
+These categories describe distinct vehicle traditions rather than a fixed inventory of individual models.
+
+## Engineering and professional identity
+
+Conventional mechanical engineering forms the foundation of Archon tracked vehicle development. Magical engineering is employed selectively within the broader industrial tradition rather than defining every vehicle as a Golem or requiring an independent magical propulsion system.
+
+The manufacture and administration of these vehicles depend upon professional engineering, maintenance, inspection and personnel qualifications. Their crewed character distinguishes them from the Gnomish arrangement of a remote operator and a separate construct. Domestic vehicle development does not imply that Archon abandoned every earlier application of Gnomish technology.
+
+## Institutional organisation
+
+Specialised weapon-platform platoons generally follow a three-vehicle team organisation. Three vehicles constitute one vehicle team, accompanied by at least one Riflemen Team. The standard platoon comprises two vehicle teams, for a total of six vehicles. The platoon commander, a Lieutenant (LT), is always assigned to the leading vehicle. The Platoon Sergeant or Executive Officer (XO), as applicable, is always assigned to the Riflemen Team. This arrangement is distinct from the standard 27-person infantry platoon and its infantry-company Specialist Platoon.
+
+The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) provides the dedicated formation reference for the vehicle tradition. Its administrative reference establishment does not prescribe a universal crew complement for every F-designated model. Specialised armoured battalions form part of the variable specialised component of principal Archon regiments. They remain distinct from the standard Infantry Battalion, its Combat Support Company and the sustainment battalions of the Divisional Support Regiment and Corps Sustainment Regiment.
+
+The presence of armoured formations complements the infantry-heavy regimental organisation rather than creating a universal armoured establishment for every regiment. Armoured vehicle personnel and maintenance specialists enter the same professional personnel system as the other land-force occupations.
+
+See [Archon Regiment](/Galatonia/articles/archon-regiment/) and [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) for the institutional and technical context.

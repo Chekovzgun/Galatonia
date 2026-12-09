@@ -93,7 +93,7 @@ These coastal territories form part of the Matriarchy's historical policy of est
 
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) occupies the central portion of the documented continent.
 
-Its geographical environment encompasses deep forests, rolling hills and open plains.
+Its geographical environment encompasses deep forests, rolling hills, open plains and inland waterways. It is landlocked, with the Mesomaic buffer zone and coastal possessions separating it from the southern ocean.
 
 Its central location places it between several major civilisations, including the Misan Republic to the west, the Cradle to the east and the Algonian Tri-City Kingdom to the southeast.
 

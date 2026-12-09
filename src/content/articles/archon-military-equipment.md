@@ -36,16 +36,19 @@ related:
   - ka48-rudmig
   - ka10-carbine
   - archon-standard-rifleman-equipment
+  - archon-armoured-vehicles
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
 ## Historical development
 
-The [international spread of gunpowder](/Galatonia/history/#event-135) between 1180 and 1220 A.Di. included its adoption by the Archon Sphere. The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di. and subsequent expansion of military manufacturing stimulated industrial development and investment in equipment.
+The earliest Archon gunpowder weapons were principally cannons and hand cannons. The Pattern 1178 musket, developed in the Cradle in 1178 A.Di., was acquired for ranged formations during the [international spread of gunpowder](/Galatonia/history/#event-135) between 1180 and 1220 A.Di. In 1236 A.Di., the Rekia Pattern Rifle (Rapier) became the first domestically developed Archon rifle. Its modern designation, Ka1, was assigned retrospectively. The First Loretician–Archon War marked the decisive transition towards firearm-dominated infantry. The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di. and subsequent expansion of military manufacturing stimulated industrial development and investment in equipment.
 
 The [mechanisation of military transport](/Galatonia/history/#event-163) between 1576 and 1600 A.Di. and the arms race of 1601–1611 A.Di. preceded further industrial modernisation during the Second Loretician–Archon War. The contemporary equipment tradition developed within this wider historical environment.
 
 The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. and the development of combined-arms operations in 1618 A.Di. marked important stages of military modernisation. Postwar debate and subsequent industrial development continued after the armistice in 1620 A.Di.
+
+During the Second Loretician–Archon War, the Archon Sphere obtained rudimentary anti-personnel Golems through a provisional alliance with the War Munition Bloc within the Cradle. The Loretician response contributed to the emergence of tracked armoured fighting vehicles in 1617 A.Di. See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) for their distinct technological development.
 
 ## Industrial and magical engineering
 
@@ -55,11 +58,15 @@ The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) article dist
 
 Archon equipment also employs [weight-reduction technology](/Galatonia/articles/weight-reduction-technology/), a widespread inscription-based technology requiring continuous mana input.
 
+## Armoured vehicles
+
+The [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) tradition developed from wartime experience with Gnomish military constructs, Loretician Vaelthirs and domestic automotive engineering. Archon armoured vehicles receive the F designation under the military equipment nomenclature. Conventional mechanical engineering remains their industrial foundation, with selected magical engineering applications forming part of the wider Archon equipment tradition. Specialised armoured battalions are distinct from the standard Infantry Battalion and the specialised artillery battalions of principal regiments.
+
 ## Artillery
 
 Formulaic Magic is used in Archon artillery sighting systems, while selected inscription-based systems assist with weight reduction. These applications reflect the wider integration of magical and conventional engineering. [Formulaic Computation](/Galatonia/articles/formulaic-computation/) is a distinct academic application of Formulaic Magic.
 
-Towed artillery is the principal artillery category of the Archon land forces. Specialised artillery battalions form part of the regimental organisation, while infantry battalions possess their own support elements. These formations are organisationally distinct.
+Towed artillery is the principal artillery category of the Archon land forces. Specialised artillery battalions form part of the regimental organisation, while infantry battalions possess their own support elements. These formations are organisationally distinct; see [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) and [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/).
 
 ## Infantry and support equipment
 

@@ -435,11 +435,12 @@ for (const row of ['| Infantry Battalions | 3 |', '| Specialised Battalions | 2 
 assert.equal(3 + 2, 5);
 assert.match(regimentSource, /typical rather than a universal establishment/);
 assert.match(regimentSource, /headquarters does not possess company status/);
-assert.match(regimentSource, /strength of a complete regiment is not established/);
+assert.match(regimentSource, /No single strength applies to all complete regiments/);
 
 // Verify the established division structure and limits of its documented establishment.
 const divisionSource = await sourceArticle('archon-division');
-assert.ok(divisionSource.includes('| Regiments | 4 |'));
+assert.ok(divisionSource.includes('| Principal regiments | 4 |'));
+assert.ok(divisionSource.includes('| Divisional Support Regiment | 1 |'));
 assert.match(divisionSource, /battlefront or a wide area of operations/);
 assert.match(divisionSource, /in lieu of a corps or field army/);
 assert.match(divisionSource, /does not establish a fixed divisional battalion count or personnel total/);
@@ -1547,3 +1548,186 @@ const ledgerT12=JSON.parse(await readFile(new URL('../sources/editorial/expansio
 assert.equal(ledgerT12.workPackages.T12.revisedArticles.length,8);
 assert.equal(ledgerT12.workPackages.T12.sources.length,6);
 console.log('Verified T12 railway propulsion, automobiles, hybrid flight and conventional airships.');
+
+// E01 A02 — historical continuity, institutional reconstruction and approved equipment dates.
+const archonHistoryA02 = await sourceArticle('archon-armed-forces');
+assert.match(archonHistoryA02,/dismantled Imperial Formations/);
+assert.match(archonHistoryA02,/Browncoats/);
+assert.match(archonHistoryA02,/Purchased commissions were abolished/);
+assert.match(archonHistoryA02,/No racial bars restrict entry into service branches or commissioned ranks/);
+assert.match(archonHistoryA02,/Pattern 1178/);
+assert.match(archonHistoryA02,/In 1236 A\.Di\., Archon introduced the Rekia Pattern Rifle/);
+assert.match(archonHistoryA02,/designation Ka1 was assigned retrospectively/);
+assert.match(await sourceArticle('archon-general-headquarters'),/committee championed by the Archon and her Human advisor/);
+assert.match(await sourceArticle('archon-general-headquarters'),/rather than through fixed racial quotas/);
+assert.match(await sourceArticle('arkos-empire'),/Browncoats/);
+assert.match(await sourceArticle('archon-infantry-doctrine'),/shield- and spear-bearing infantry/);
+assert.match(await sourceArticle('archon-military-equipment'),/first domestically developed Archon rifle/);
+console.log('Verified E01 A02 imperial heritage, Browncoats, professionalisation, GHQ origins and early firearms chronology.');
+
+// E01 A03 — constitutional authority and GHQ responsibilities.
+const archonAuthorityA03 = await sourceArticle('archon-armed-forces');
+const ghqA03 = await sourceArticle('archon-general-headquarters');
+assert.match(archonAuthorityA03,/Constitutional authority over national defence rests with the Matriarch Council/);
+assert.match(archonAuthorityA03,/Archon does not hold military rank by virtue of her civil office/);
+assert.match(ghqA03,/appointed by the Matriarch Council on the Archon's recommendation/);
+assert.match(ghqA03,/Financial administration/);
+assert.match(ghqA03,/Administrative inspection/);
+assert.match(ghqA03,/rather than through fixed racial quotas/);
+assert.match(await sourceArticle('archon-sphere'),/Council determines defence policy, authorises war and approves military resources/);
+assert.match(await sourceArticle('archon-corps-and-field-army-headquarters'),/GHQ retains accountability to the Matriarch Council/);
+console.log('Verified E01 A03 constitutional authority, appointment distinction and GHQ administration.');
+
+// E01 A04 — land-force institutional hierarchy and conditional establishment arithmetic.
+const archonLandA04 = await sourceArticle('archon-armed-forces');
+assert.match(archonLandA04,/\| Infantry Platoon \| Two Riflemen Teams and two Heavy Gun Teams \| 27 \|/);
+assert.match(archonLandA04,/\| Infantry Company \| Headquarters Element and four subordinate platoons \| 140 \|/);
+assert.match(archonLandA04,/\| Infantry Battalion \| Headquarters, four Infantry, Combat Support and Logistics Companies \| 1,118 \|/);
+assert.match(await sourceArticle('archon-regiment'),/3,354 military personnel, excluding seconded Faith Healers/);
+assert.match(await sourceArticle('archon-division'),/13,416 military personnel, excluding seconded Faith Healers/);
+assert.match(archonLandA04,/conditional arithmetic subtotals, not standard regimental or divisional strengths/);
+assert.match(await sourceArticle('archon-infantry-battalion'),/three other companies account for 558/);
+console.log('Verified E01 A04 land-force hierarchy and conditional establishment subtotals.');
+
+// E01 A05 — aerial-service institutional scope and chronological continuity.
+const aerialA05 = await sourceArticle('archon-aerial-forces');
+assert.match(aerialA05,/Air War.*1616 A\.Di\./);
+assert.match(aerialA05,/Squadrons constitute the principal flying formations/);
+assert.match(aerialA05,/distinct service rather than a collection of aircraft/);
+assert.match(aerialA05,/Racial bars do not restrict service or commissioned rank/);
+assert.match(aerialA05,/hybrid propeller-driven/);
+assert.match(await sourceArticle('archon-armed-forces'),/## Aerial forces/);
+console.log('Verified E01 A05 aerial-service history and institutional organisation.');
+
+// E01 A06 — inland maritime service and geographic reconciliation.
+const maritimeA06 = await sourceArticle('archon-maritime-forces');
+assert.match(maritimeA06,/The Sphere has no sovereign coastline/);
+assert.match(maritimeA06,/inland-waterway service branch/);
+assert.match(maritimeA06,/Mesomaic buffer zone/);
+assert.match(maritimeA06,/Any foreign port access or passage through foreign waters depends upon the arrangements/);
+assert.match(maritimeA06,/No racial bars restrict entry to the Maritime Forces/);
+assert.match(await sourceArticle('archon-armed-forces'),/## Maritime forces/);
+for (const id of ['archon-sphere','archon-territories','atlas-of-the-known-world','geography-of-the-known-world','mesomaic-coastal-territories']) assert.match(await sourceArticle(id),/landlocked/);
+console.log('Verified E01 A06 inland maritime service and landlocked geographical consistency.');
+
+// E01 A07 — contractual recruitment and Richvern officer education.
+const personnelA07 = await sourceArticle('archon-military-personnel-and-recruitment');
+const richvernA07 = await sourceArticle('richvern-military-academy');
+assert.match(personnelA07,/Enlisted personnel sign an initial five-year service contract/);
+assert.match(personnelA07,/apply to recontract for further service/);
+assert.match(personnelA07,/Signing bonuses, educational opportunities and welfare benefits/);
+assert.match(personnelA07,/Completion of that education adds a further three years to their service bond/);
+assert.match(richvernA07,/bonded to the military for five years of service/);
+assert.match(richvernA07,/Direct-entry officers constitute another recruitment pathway/);
+assert.match(await sourceArticle('archon-armed-forces'),/## Personnel and recruitment/);
+console.log('Verified E01 A07 contractual personnel service, officer education and additional bond.');
+
+// E01 A08 — institutional education and training standards.
+const educationA08 = await sourceArticle('archon-military-training-and-education');
+assert.match(educationA08,/Initial recruit education/);
+assert.match(educationA08,/Occupational preparation/);
+assert.match(educationA08,/Leadership education/);
+assert.match(educationA08,/Continuing professional development/);
+assert.match(educationA08,/Richvern Military Academy/);
+assert.match(educationA08,/additional three years of bonded service/);
+assert.match(educationA08,/rather than a universal timetable/);
+assert.match(await sourceArticle('archon-armed-forces'),/## Training and education/);
+console.log('Verified E01 A08 professional education and institutional doctrinal oversight.');
+
+// E01 A09 — common support institutions and existing establishments.
+const supportA09 = await sourceArticle('archon-military-support-institutions');
+assert.match(supportA09,/194-person component/);
+assert.match(supportA09,/40-person Medical Element/);
+assert.match(supportA09,/30 military personnel/);
+assert.match(supportA09,/two to three Faith Healers per medical element/);
+assert.match(supportA09,/excluded from the military personnel establishment/);
+assert.match(supportA09,/conventional voice radio from written Aux communications/);
+assert.match(supportA09,/rather than constituting additional independent service branches/);
+assert.match(await sourceArticle('archon-armed-forces'),/## Military support institutions/);
+console.log('Verified E01 A09 institutional support and retained personnel and communications distinctions.');
+
+// E01 A09.1 — support establishments.
+const dsrA091 = await sourceArticle('archon-divisional-support-regiment');
+const csrA091 = await sourceArticle('archon-corps-sustainment-regiment');
+const sbA091 = await sourceArticle('archon-specialised-support-battalions');
+assert.match(dsrA091,/\*\*2,300\*\*/);
+assert.match(csrA091,/\*\*3,160\*\*/);
+assert.match(sbA091,/\*\*2,140\*\*/);
+assert.match(sbA091,/\*\*3,000\*\*/);
+assert.equal(160+420+620+440+360+300,2300);
+assert.equal(160+600+800+600+500+500,3160);
+assert.equal(3+12+12+16+12+8+27+40+30,160);
+assert.equal(3+96+96+128+96+64+140+240+137,1000);
+assert.equal(13416+4*160+600+2300,16956);
+assert.match(await sourceArticle('archon-division'),/16,956 military personnel/);
+assert.match(await sourceArticle('archon-corps-and-field-army-headquarters'),/45 peacetime staff appointments and 963 wartime staff appointments/);
+
+// A09.2 historical groundwork: armoured-vehicle genealogy and Loretician terminology.
+const armourHistoryA092=await sourceArticle('military-transport-and-mechanisation');
+assert.match(armourHistoryA092,/War Munition Bloc/);
+assert.match(armourHistoryA092,/bipedal and quadrupedal locomotion proved inefficient/);
+assert.match(armourHistoryA092,/Vaelthir/);
+assert.match(armourHistoryA092,/event-171\) in 1617 A\.Di\./);
+assert.match(await sourceArticle('gnomish-military-institutions'),/rather than constituting the entry of the entire Cradle/);
+
+// E01 A09.2 — indigenous Archon armoured vehicle tradition.
+const archonArmourA092 = await sourceArticle('archon-armoured-vehicles');
+assert.match(archonArmourA092,/Armoured vehicles receive the F designation/);
+assert.doesNotMatch(archonArmourA092,/\bTFCs?\b|Tracked Fighting Carriage/i);
+assert.match(archonArmourA092,/War Munition Bloc/);
+assert.match(archonArmourA092,/event-171\) in 1617 A\.Di\./);
+assert.match(archonArmourA092,/crewed mechanical vehicles/);
+assert.match(archonArmourA092,/did not displace infantry/);
+assert.match(await sourceArticle('archon-military-equipment'),/## Armoured vehicles/);
+
+// A09.2 — author-established specialised weapon-platform organisation.
+const platformsA092=await sourceArticle('archon-armoured-vehicles');
+assert.match(platformsA092,/Three vehicles constitute one vehicle team, accompanied by at least one Riflemen Team/);
+assert.match(platformsA092,/Lieutenant \(LT\), is always assigned to the leading vehicle/);
+assert.match(platformsA092,/Platoon Sergeant or Executive Officer \(XO\), as applicable, is always assigned to the Riflemen Team/);
+assert.match(await sourceArticle('archon-specialist-platoon'),/vehicle-based specialised weapon-platform platoons/);
+
+// A09.2 — author-confirmed team count.
+assert.match(await sourceArticle('archon-armoured-vehicles'),/two vehicle teams, for a total of six vehicles/);
+assert.match(await sourceArticle('archon-armed-forces'),/two vehicle teams, for a total of six vehicles/);
+
+// A09.2 specialised formation frameworks.
+const armourBattalionA092 = await sourceArticle('archon-armoured-battalion');
+const artilleryBattalionA092 = await sourceArticle('archon-artillery-battalion');
+assert.match(armourBattalionA092,/three armoured platoons/);
+assert.match(armourBattalionA092,/two vehicle teams, with three vehicles per team/);
+assert.match(artilleryBattalionA092,/principally towed/);
+assert.match(artilleryBattalionA092,/does not establish a universal count of artillery pieces/);
+for (const source of [armourBattalionA092,artilleryBattalionA092]) assert.match(source,/\| \*\*Total companies\*\* \| \*\*5\*\* \|/);
+
+// A09.2 conditional reference personnel establishments.
+assert.equal(6*4+2*9,42);
+assert.equal(24+3*42,150);
+assert.equal(100+3*150+200,750);
+assert.equal(24+3*36,132);
+assert.equal(100+3*132+180,676);
+assert.equal(3*1118+160+750+676,4940);
+assert.equal(4*4940+600+2300,22660);
+assert.match(await sourceArticle('archon-armoured-battalion'),/\*\*Reference battalion\*\* \| \*\*750\*\*/);
+assert.match(await sourceArticle('archon-artillery-battalion'),/\*\*Reference battalion\*\* \| \*\*676\*\*/);
+assert.match(await sourceArticle('archon-division'),/illustrative divisional strength of 22,660/);
+
+// E01 A10 — common identity and established material culture.
+const identityA10 = await sourceArticle('archon-military-identity-and-traditions');
+assert.match(identityA10,/Browncoat veterans/);
+assert.match(identityA10,/two crossed swords beneath a golden shield bearing an oak wreath and a central star/);
+assert.match(identityA10,/No racial bars to entry/);
+assert.match(identityA10,/Recognition of service, professional accomplishment and individual distinction/);
+assert.match(await sourceArticle('archon-military-ranks-and-uniforms'),/Enlisted infantry field uniform \| Steel helmet/);
+assert.match(await sourceArticle('archon-armed-forces'),/## Military identity and traditions/);
+
+// E01 A11 — flagship consolidation and scope safeguards.
+const flagshipA11 = await sourceArticle('archon-armed-forces');
+for (const heading of ['History','Service branches','Constitutional authority','Central military administration','Land forces','Maritime forces','Aerial forces','Personnel and recruitment','Training and education','Military support institutions','Military administration and technology','Military identity and traditions']) assert.ok(flagshipA11.includes('## '+heading), 'Missing flagship section '+heading);
+assert.match(flagshipA11,/\| Richvern Military Academy \| Five-year military service bond \|/);
+assert.match(flagshipA11,/\| Field Army Headquarters \| 45 peacetime; 963 wartime \| General \|/);
+assert.match(flagshipA11,/illustrative 22,660 military personnel/);
+assert.match(flagshipA11,/Military Aux networks are isolated/);
+assert.match(flagshipA11,/Vaelthirs/);
+assert.match(flagshipA11,/receive the F designation/);
+assert.match(flagshipA11,/neither national personnel totals nor universal equipment inventories/);

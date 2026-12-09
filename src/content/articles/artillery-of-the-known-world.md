@@ -31,6 +31,7 @@ related:
   - gnomish-military-golems
   - dwarven-defensive-equipment
   - mermaid-aquatic-military-equipment
+  - archon-artillery-battalion
 ---
 **Artillery of the Known World** encompasses conventional gunpowder artillery, magically assisted artillery and cultivated biological weapons. By 1762 A.Di., terrestrial artillery includes towed, self-propelled, portable and permanently emplaced equipment. The Archon Sphere and Loretician Empire principally employ towed artillery, while Gnomish organisations favour self-propelled Golem artillery. The Misan Republic maintains a small complement of compact self-propelled pieces; Dwarven city-states employ static artillery in settlement defence. Mermaid artillery developed independently through biological husbandry.
 
@@ -65,9 +66,11 @@ These categories describe the principal equipment traditions rather than exhaust
 
 ## Archon Sphere
 
-The Archon land forces principally employ towed artillery. Specialised artillery battalions form part of the regimental organisation, alongside infantry battalions and other specialised formations.
+The Archon land forces principally employ towed artillery. Specialised artillery battalions form part of the regimental organisation, alongside infantry battalions and other specialised formations. The [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) is distinct from the standard infantry battalion's organic support.
 
 The [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/) documents separate light and medium mortar elements and a field gun element within the standard infantry battalion. These are distinct from specialised artillery battalions associated with the wider regimental structure.
+
+Archon specialised vehicle-based weapon-platform platoons generally comprise two three-vehicle teams, for a total of six vehicles, with accompanying Riflemen Teams. This institutional principle does not establish a standard number of artillery pieces or personnel for a towed artillery platoon. See [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
 
 ## Loretician Empire
 

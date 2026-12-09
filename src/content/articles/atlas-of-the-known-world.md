@@ -64,7 +64,7 @@ Demonic territory denotes unknown continental geography, distinct from the grey 
 
 ### Archon Sphere
 
-The Archon Sphere occupies the central continental region.
+The Archon Sphere occupies the central continental region and is landlocked. The Mesomaic buffer zone and mainland coastal possessions lie between the Sphere and the southern ocean.
 
 ### Algonian Tri-City Kingdom
 

@@ -20,6 +20,7 @@ related:
   - archon-battalion-headquarters-company
   - archon-logistics-company
   - master-historical-chronology
+  - archon-military-support-institutions
 ---
 **Archon military communications** employ two complementary technological traditions: conventional radio and Gnomish-derived Aux systems. The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) distinguish voice communications from written and administrative information exchange. These technologies coexist within the military institution rather than constituting interchangeable transmission systems.
 
@@ -62,6 +63,8 @@ The [Archon Logistics Company](/Galatonia/articles/archon-logistics-company/) in
 The communications establishment forms part of the wider military organisation. The existence of communications personnel at platoon, company and battalion levels does not establish a universal communications establishment for higher formations or a separate military communications service.
 
 Detailed communications equipment allocations remain unconfirmed.
+
+Communications administration and the related technical support of Aux equipment belong to the wider [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). Their institutional relationship does not make the entire Mana Sustainment Element a communications establishment.
 
 ## Historical context
 

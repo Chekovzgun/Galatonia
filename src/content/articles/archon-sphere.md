@@ -55,6 +55,10 @@ related:
   - firearms-of-the-known-world
   - archon-military-equipment
   - algonian-military-equipment
+  - archon-aerial-forces
+  - archon-maritime-forces
+  - archon-military-personnel-and-recruitment
+  - archon-military-identity-and-traditions
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/). It is governed by a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -104,7 +108,7 @@ The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects histori
 
 ## Geography
 
-The Archon Sphere occupies the central region of the known continental area. Its territory encompasses extensive forests, rolling hills and open plains. The [Cradle](/Galatonia/articles/the-cradle/) lies to the east, the Algonian Tri-City Kingdom to the southeast and the [Misan Republic](/Galatonia/articles/misan-republic/) to the west.
+The Archon Sphere occupies the central region of the known continental area. It is landlocked: the Mesomaic buffer zone and mainland coastal possessions separate its territory from the southern ocean. Its territory encompasses extensive forests, rolling hills and open plains. The [Cradle](/Galatonia/articles/the-cradle/) lies to the east, the Algonian Tri-City Kingdom to the southeast and the [Misan Republic](/Galatonia/articles/misan-republic/) to the west.
 
 ## Industry and technology
 
@@ -124,7 +128,17 @@ Archon military technology combines conventional mechanical systems with selecti
 
 ## Military
 
-The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) constitute the national defence establishment, incorporating land, maritime and aerial services.
+Constitutional authority over national defence rests with the Matriarch Council, presided over by the Archon. The Council determines defence policy, authorises war and approves military resources. The Archon represents its authority in relations with General Headquarters; the office does not itself constitute a military commission. Professional military administration is entrusted to General Headquarters and the service authorities.
+
+The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) constitute the national defence establishment, incorporating land, maritime and aerial services. They trace their heritage to the dismantled Arkos Imperial Formations. The reconstructed military integrated suitable former imperial personnel and Browncoat veterans, abolished purchased commissions and removed racial restrictions on branch eligibility and commissioned ranks.
+
+### Military identity
+
+The common military identity reflects the integration of former imperial personnel and Browncoat veterans after the foundation of the Sphere. Unity, racial equality, professional merit, institutional integration and continuity underpin its professional culture. See [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) for the emblem, uniform traditions and institutional heritage.
+
+### Personnel and recruitment
+
+Regular military recruitment is based upon voluntary contractual service, with five-year initial bonds and opportunities for further service. Signing bonuses, educational support and welfare benefits encourage recruitment. The officer establishment recruits through the Richvern Military Academy and direct entry; direct-entry officers completing military-sponsored education incur an additional three-year bond. See [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/).
 
 ### General Headquarters
 
@@ -134,7 +148,17 @@ The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) constitute t
 
 The land forces are organised into platoons, companies, battalions, [regiments](/Galatonia/articles/archon-regiment/), [divisions](/Galatonia/articles/archon-division/) and corps. The [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) is the smallest formal tactical unit, with smaller teams organised according to operational requirements.
 
+The standard infantry company comprises 140 military personnel and the standard infantry battalion comprises 1,118, excluding seconded Faith Healers. A typical regiment comprises three infantry and two specialised battalions, while each division contains four principal regiments and a separate fifth Divisional Support Regiment. Higher formation strengths vary; Field Army Headquarters are staff-based institutions rather than a further permanent standardised formation.
+
 [Archon infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/) emphasises sustained firepower in support of manoeuvre. The forces maintain their own [rank structure and uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) and employ a range of [military equipment](/Galatonia/articles/archon-military-equipment/).
+
+### Maritime forces
+
+The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) are an inland-waterway service rather than a conventional ocean-going navy. They administer military watercraft, riverine security and waterborne transportation, with supporting technical and shore establishments. The Sphere has no sovereign coastline or ocean ports.
+
+### Aerial forces
+
+The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) administer military aviation as a distinct service, drawing upon the Sphere's hybrid propeller-driven aviation industry. Its historical development was accelerated by the Air War of 1616 A.Di. The service encompasses flying formations and the associated technical, airfield and training establishments under GHQ coordination.
 
 ## International relations
 

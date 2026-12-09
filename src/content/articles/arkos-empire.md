@@ -30,6 +30,7 @@ related:
   - human-historical-chronology
   - dwarven-historical-chronology
   - master-historical-chronology
+  - archon-military-identity-and-traditions
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -58,6 +59,10 @@ Arkos society maintained a hierarchy in which racial identity determined social 
 
 Human communities occupied the lowest position within the imperial order. Their political circumstances reflected the broader history of the [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/), during which many Human populations became subordinate to other peoples.
 
+## Imperial Formations
+
+The Imperial Formations were closely associated with the nobility and peerage of the castle system. Leadership positions were predominantly held by Elves, while other peoples generally served in the lower enlisted ranks. Most officers traced their lineage to the aristocracy, and purchased appointments were common, although the system also produced capable and experienced officers. Enlisted personnel assisted rebel movements during the civil wars, prompting successive concessions that provisionally opened selected appointments to non-Elves.
+
 ## The Arkos Civil Wars
 
 The Empire experienced three civil wars concerning racial politics.
@@ -72,7 +77,7 @@ The [Second Arkos Civil War](/Galatonia/history/#event-100) (686–720 A.Di.) re
 
 ### Third Arkos Civil War
 
-The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) involved a widespread Human revolt supported by Gnomish, Dwarven and Elven reformist interests. It destroyed the imperial political order.
+The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) involved a widespread Human revolt supported by Gnomish, Dwarven and Elven reformist interests. The rebels were informally known as the Browncoats for their distinctive brown coats. By the Third Civil War, disgruntled former military veterans constituted the predominant element of the rebellion. It destroyed the imperial political order.
 
 Algonian support for resistance movements within Arkos formed part of the wider history of Human self-determination. Algonian advisers also assisted Human enclaves in advocating for an improved political position within the emerging Archon Sphere.
 
@@ -86,9 +91,11 @@ Dwarven populations also established themselves within Arkos territories, follow
 
 The collapse of Arkos following the Third Civil War culminated in the establishment of the Archon Sphere.
 
-The successor polity adopted a multiracial political identity and a council of matriarchs presided over by a female High Elven Archon.
+The successor polity adopted a multiracial political identity and a council of matriarchs presided over by a female High Elven Archon. The dismantled Imperial Formations provided the institutional heritage of the reconstructed [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), which integrated suitable former imperial personnel and Browncoat veterans while abolishing racial restrictions and purchased commissions.
 
 Although High Elves retained an important governing role, the new political arrangement represented a departure from the earlier imperial racial order. The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges and recognised broader political participation, reserving the highest office for a female High Elf. The [Archon Sphere](/Galatonia/articles/archon-sphere/) was founded in 852 A.Di.
+
+The legacy of the Browncoats and the professional inheritance of the Imperial Formations are distinct components of the modern [Archon military identity](/Galatonia/articles/archon-military-identity-and-traditions/). Neither historical descent nor membership of the former imperial establishment determines eligibility for contemporary military rank.
 
 ## Historical overview
 

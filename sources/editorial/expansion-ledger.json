@@ -332,6 +332,417 @@
       "withheld": [
         "Original full codices not recovered; formal system designation, invention and deployment dates, precise administrative relationship with Mage Corps, surveyed range, resolution, signal behaviour and equipment specifications remain unspecified. The four-mage arrangement is confirmed for the military system, not all civilian surveying operations."
       ]
+    },
+    "archon-aerial-forces": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-sphere",
+        "powered-aviation",
+        "volume-engine",
+        "military-institutions"
+      ],
+      "workPackage": "E01 A05",
+      "sources": [
+        {
+          "source": "Master chronology",
+          "events": [
+            "event-161",
+            "event-163",
+            "event-165",
+            "event-170",
+            "event-174",
+            "event-180",
+            "event-182",
+            "event-186"
+          ],
+          "decision": "Preserved dated aviation and industrial development."
+        },
+        {
+          "source": "Existing Powered Aviation, Volume Engine and GHQ articles",
+          "decision": "Hybrid propeller engineering, separate service branches, common national military administration."
+        },
+        {
+          "source": "Author's delegated creative discretion in A02 and continuation instruction",
+          "decision": "Distinct service history, broad flying and ground establishment organisation, professional personnel and support functions."
+        }
+      ],
+      "withheld": [
+        "Precise service founding date, appointment titles and ranks, personnel and aircraft inventories, squadron sizes, aircraft models and specifications, named airfields, detailed operational doctrine."
+      ]
+    },
+    "archon-maritime-forces": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-sphere",
+        "archon-territories",
+        "mesomaic-coastal-territories",
+        "military-institutions"
+      ],
+      "workPackage": "E01 A06",
+      "sources": [
+        {
+          "source": "Author-provided regional map, current conversation",
+          "decision": "Author explicitly confirms Archon is landlocked; map depicts blue Archon territory separated from ocean by Mesomaic buffer zone and coastal territory, Misan to west, Thalassian waterways within Misan."
+        },
+        {
+          "source": "A06 author-approved continuation and A02 delegated creative discretion",
+          "decision": "Inland-waterway military service; inherited waterborne support, riverine security, transport, inspection, engineering support and professional liaison; variable watercraft detachments/flotillas and shore establishments."
+        },
+        {
+          "source": "Existing master chronology and GHQ articles",
+          "decision": "Preserved reconstruction and industrialisation milestones; constitutional accountability, racial equality and professional assessment retained."
+        }
+      ],
+      "withheld": [
+        "Exact founding date, vessel classes and specifications, inventories, crew and establishment strengths, named rivers or bases not established by map, foreign port access or naval agreements, overseas deployments, civil policing powers, senior command titles. Map scale and legend reconciliation outside landlocked geography deferred to E08."
+      ]
+    },
+    "archon-military-personnel-and-recruitment": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-ranks-and-uniforms",
+        "archon-sphere",
+        "military-institutions",
+        "richvern-military-academy"
+      ],
+      "workPackage": "E01 A07",
+      "sources": [
+        {
+          "source": "Author's A07 recruitment and Richvern Military Academy instruction, current conversation",
+          "decision": "Regular recruitment comparable to developed nations; enlisted five-year bonded contract and voluntary recontracting; signing bonuses, education and welfare benefits; Richvern Military Academy officer education and five-year bond; direct-entry officer sponsored education adds three years on completion."
+        },
+        {
+          "source": "Author's continuing delegated creative discretion",
+          "decision": "Voluntary professional regular service; direct-entry initial five-year bond inferred from same-with-officers instruction; merit-based selection, qualifications, career development, records and service completion; academy education and commissioning distinguished from branch-specific qualifications."
+        },
+        {
+          "source": "Existing A02–A06 articles and master chronology",
+          "decision": "Professional merit, abolition of purchased commissions, racial equality and GHQ personnel oversight preserved."
+        }
+      ],
+      "withheld": [
+        "Precise bond commencement and administration rules, contract renewal lengths, bonus amounts, remuneration scales, benefit entitlements, admission ages and prerequisites, academic programme duration and degrees, academy founding date and location, reserve or compulsory mobilisation arrangements, exact grades on commissioning."
+      ]
+    },
+    "richvern-military-academy": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-ranks-and-uniforms",
+        "archon-military-personnel-and-recruitment"
+      ],
+      "workPackage": "E01 A07",
+      "sources": [
+        {
+          "source": "Author's A07 recruitment and Richvern Military Academy instruction, current conversation",
+          "decision": "Regular recruitment comparable to developed nations; enlisted five-year bonded contract and voluntary recontracting; signing bonuses, education and welfare benefits; Richvern Military Academy officer education and five-year bond; direct-entry officer sponsored education adds three years on completion."
+        },
+        {
+          "source": "Author's continuing delegated creative discretion",
+          "decision": "Voluntary professional regular service; direct-entry initial five-year bond inferred from same-with-officers instruction; merit-based selection, qualifications, career development, records and service completion; academy education and commissioning distinguished from branch-specific qualifications."
+        },
+        {
+          "source": "Existing A02–A06 articles and master chronology",
+          "decision": "Professional merit, abolition of purchased commissions, racial equality and GHQ personnel oversight preserved."
+        }
+      ],
+      "withheld": [
+        "Precise bond commencement and administration rules, contract renewal lengths, bonus amounts, remuneration scales, benefit entitlements, admission ages and prerequisites, academic programme duration and degrees, academy founding date and location, reserve or compulsory mobilisation arrangements, exact grades on commissioning."
+      ]
+    },
+    "archon-military-training-and-education": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-infantry-doctrine",
+        "military-institutions"
+      ],
+      "workPackage": "E01 A08",
+      "sources": [
+        {
+          "source": "A02–A07 established Archon institutional lore",
+          "decision": "GHQ institutional doctrine and training oversight, professional merit, racial equality, Richvern, direct-entry officer education, five-year service bond and additional three-year direct-entry education bond."
+        },
+        {
+          "source": "Master chronology",
+          "events": [
+            "event-116",
+            "event-140",
+            "event-167",
+            "event-170",
+            "event-182"
+          ],
+          "decision": "Historical development consistent with existing chronology."
+        },
+        {
+          "source": "Author's delegated creative discretion",
+          "decision": "Common recruit education, occupation-specific qualifications, leadership education, continuing development, professional assessment, administrative doctrinal review and service-level instructional responsibility."
+        }
+      ],
+      "withheld": [
+        "Named schools other than Richvern Military Academy, founding dates, course durations, qualification titles and entry grades, precise medical standards, training establishment personnel strengths, detailed tactical or operational training curricula, specific doctrine manuals."
+      ]
+    },
+    "archon-military-support-institutions": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-logistics-company",
+        "archon-battalion-headquarters-company",
+        "archon-combat-support-company",
+        "archon-military-communications",
+        "faith-magic",
+        "military-institutions"
+      ],
+      "workPackage": "E01 A09",
+      "sources": [
+        {
+          "source": "Existing Archon Logistics Company, Battalion Headquarters Company, Combat Support Company, Military Communications and Faith Magic articles",
+          "decision": "Preserve confirmed totals, provisional breakdowns, seconded Faith Healers and radio/Aux distinction."
+        },
+        {
+          "source": "A02–A08 institutional development and master chronology",
+          "decision": "GHQ national administration, branch-specific support, professional qualifications and historical context."
+        },
+        {
+          "source": "Author's delegated creative discretion",
+          "decision": "Consolidated common support framework across three existing branches; distinct planning and implementation roles; no additional service branches."
+        }
+      ],
+      "withheld": [
+        "Divisional Support Regiment and Corps Sustainment Regiment remain deferred; no new higher-level formation tables or personnel totals.",
+        "Existing provisional company and battalion internal allocations are not promoted to confirmed status.",
+        "No new religious healing effects, named medical institutions, technical procedures, equipment specifications, precise inventories or support service command titles."
+      ]
+    },
+    "archon-divisional-support-regiment": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-division",
+        "archon-regiment",
+        "archon-logistics-company",
+        "archon-armed-forces",
+        "military-institutions",
+        "archon-corps-sustainment-regiment",
+        "archon-specialised-support-battalions"
+      ],
+      "workPackage": "E01 A09.1",
+      "sources": [
+        {
+          "source": "Recovered Archon Military Lore conversation, 2026-11-24",
+          "decision": "DSR fifth separate regiment, five permanent battalions; CSR permanent formation and support remit; manpower previously deferred."
+        },
+        {
+          "source": "Current author instruction to complete deferred institutions and delegated discretion",
+          "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+        }
+      ],
+      "withheld": [
+        "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
+      ]
+    },
+    "archon-corps-sustainment-regiment": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-corps-and-field-army-headquarters",
+        "archon-general-headquarters",
+        "archon-armed-forces",
+        "military-institutions",
+        "archon-divisional-support-regiment",
+        "archon-specialised-support-battalions"
+      ],
+      "workPackage": "E01 A09.1",
+      "sources": [
+        {
+          "source": "Recovered Archon Military Lore conversation, 2026-11-24",
+          "decision": "DSR fifth separate regiment, five permanent battalions; CSR permanent formation and support remit; manpower previously deferred."
+        },
+        {
+          "source": "Current author instruction to complete deferred institutions and delegated discretion",
+          "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+        }
+      ],
+      "withheld": [
+        "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
+      ]
+    },
+    "archon-specialised-support-battalions": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-logistics-company",
+        "archon-battalion-headquarters-company",
+        "archon-combat-support-company",
+        "archon-armed-forces",
+        "military-institutions",
+        "archon-divisional-support-regiment",
+        "archon-corps-sustainment-regiment"
+      ],
+      "workPackage": "E01 A09.1",
+      "sources": [
+        {
+          "source": "Recovered Archon Military Lore conversation, 2026-11-24",
+          "decision": "DSR fifth separate regiment, five permanent battalions; CSR permanent formation and support remit; manpower previously deferred."
+        },
+        {
+          "source": "Current author instruction to complete deferred institutions and delegated discretion",
+          "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+        }
+      ],
+      "withheld": [
+        "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
+      ]
+    },
+    "archon-armoured-vehicles": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "military-transport-and-mechanisation",
+        "archon-armed-forces",
+        "archon-regiment",
+        "archon-infantry-doctrine",
+        "gnomish-military-golems",
+        "archon-armoured-battalion"
+      ],
+      "workPackage": "E01 A09.2-armour",
+      "sources": [
+        {
+          "source": "Author's A09.2 account and continuation",
+          "decision": "Loretician Vaelthirs develop from failed Golem imitation and tracked vehicles; Archon provisionally allied with War Munition Bloc; proceed with indigenous conventional tracked vehicles consistent with infantry-first tradition."
+        },
+        {
+          "source": "Master chronology and existing Archon engineering articles",
+          "decision": "Preserve 1617 introduction, 1620 armistice, 1686–1700 debates, 1721–1740 modernisation; conventional engineering and selective magical integration."
+        },
+        {
+          "source": "Delegated creative discretion",
+          "decision": "Tracked Fighting Carriage (TFC) term and postwar indigenous industry, crewed rather than remote-controlled; broad vehicle categories."
+        },
+        {
+          "source": "Author's explicit nomenclature correction, current conversation",
+          "decision": "All Archon armoured vehicles receive the F designation; the previously proposed TFC designation is superseded. No expansion of F or model numbers established."
+        }
+      ],
+      "withheld": [
+        "Specific indigenous introduction date, manufacturers, named vehicle models, crew sizes, armour or weapon specifications, vehicle inventories, and armoured or artillery battalion personnel establishments. No master timeline changes. Individual F model identifiers and the meaning of F are unspecified."
+      ]
+    },
+    "archon-armoured-battalion": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armoured-vehicles",
+        "archon-regiment",
+        "archon-armed-forces",
+        "archon-infantry-battalion",
+        "military-institutions",
+        "archon-artillery-battalion"
+      ],
+      "workPackage": "E01 A09.2-battalion-framework",
+      "sources": [
+        {
+          "source": "Current author-defined F designation and specialised platoon structure",
+          "decision": "Two vehicle teams, three vehicles per team; at least one Riflemen Team per vehicle team; LT in leading vehicle and PSG/XO with riflemen."
+        },
+        {
+          "source": "Existing Archon artillery, infantry, regiment and support articles",
+          "decision": "Predominantly towed artillery, variable specialised battalions, distinct infantry and sustainment establishments."
+        },
+        {
+          "source": "Author's delegated creative discretion",
+          "decision": "Common five-company administrative framework, three specialist companies, three platoons per Armoured Company, standard command appointments; artillery organisation kept equipment-dependent."
+        },
+        {
+          "source": "A09.2 personnel planning under delegated author discretion",
+          "decision": "Reference administrative personnel establishments: armoured 750, artillery 676. These are conditional planning complements and not vehicle/gun-specific requirements."
+        }
+      ],
+      "withheld": [
+        "Individual model crew complements and equipment inventories, exact weapon-specific artillery establishments, universal formation strengths, and seconded Faith Healer numbers."
+      ]
+    },
+    "archon-artillery-battalion": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "artillery-of-the-known-world",
+        "archon-regiment",
+        "archon-armed-forces",
+        "archon-infantry-battalion",
+        "military-institutions",
+        "archon-armoured-battalion"
+      ],
+      "workPackage": "E01 A09.2-battalion-framework",
+      "sources": [
+        {
+          "source": "Current author-defined F designation and specialised platoon structure",
+          "decision": "Two vehicle teams, three vehicles per team; at least one Riflemen Team per vehicle team; LT in leading vehicle and PSG/XO with riflemen."
+        },
+        {
+          "source": "Existing Archon artillery, infantry, regiment and support articles",
+          "decision": "Predominantly towed artillery, variable specialised battalions, distinct infantry and sustainment establishments."
+        },
+        {
+          "source": "Author's delegated creative discretion",
+          "decision": "Common five-company administrative framework, three specialist companies, three platoons per Armoured Company, standard command appointments; artillery organisation kept equipment-dependent."
+        },
+        {
+          "source": "A09.2 personnel planning under delegated author discretion",
+          "decision": "Reference administrative personnel establishments: armoured 750, artillery 676. These are conditional planning complements and not vehicle/gun-specific requirements."
+        }
+      ],
+      "withheld": [
+        "Individual model crew complements and equipment inventories, exact weapon-specific artillery establishments, universal formation strengths, and seconded Faith Healer numbers."
+      ]
+    },
+    "archon-military-identity-and-traditions": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-ranks-and-uniforms",
+        "archon-standard-rifleman-equipment",
+        "archon-sphere",
+        "arkos-empire",
+        "archon-general-headquarters",
+        "military-institutions"
+      ],
+      "workPackage": "E01 A10",
+      "sources": [
+        {
+          "source": "A02 military reconstruction and existing Arkos Empire / Archon Armed Forces articles",
+          "decision": "Retain imperial inheritance, Browncoat veterans, abolition of purchased commissions, equality and integration."
+        },
+        {
+          "source": "Original Phase II refinement ledger, archon-military-ranks-and-uniforms and archon-standard-rifleman-equipment",
+          "decision": "Preserve ten enlisted entries and eleven commissioned officer grades; use established steel helmet, officer cap, shoulder placement and CSM pin; emblem textual description taken from prior attributed author-summary, original artwork not accessible."
+        },
+        {
+          "source": "Author's delegated creative discretion",
+          "decision": "Common professional identity, general institutional remembrance and recognition of service; no named medal, ritual, holiday or uniform design invented."
+        }
+      ],
+      "withheld": [
+        "Original approved insignia and uniform artwork not present as image files in repository; no visual reproduction or gallery alteration. Exact uniform colours beyond established officer shoulder boards, fabric patterns, ceremonial dress, formal honours and medals, named ceremonies, oaths, march music, heraldic colour specifications and individual insignia geometry not established. Emblem description retained from prior attributed author-summary record, not independently verified against original image."
+      ]
     }
   },
   "workPackages": {

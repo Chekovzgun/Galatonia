@@ -44,6 +44,17 @@ related:
   - mesomaic-military-institutions
   - thalassian-military-institutions
   - military-technology-and-equipment
+  - archon-aerial-forces
+  - archon-maritime-forces
+  - archon-military-personnel-and-recruitment
+  - archon-military-training-and-education
+  - archon-military-support-institutions
+  - archon-divisional-support-regiment
+  - archon-corps-sustainment-regiment
+  - archon-specialised-support-battalions
+  - archon-armoured-battalion
+  - archon-artillery-battalion
+  - archon-military-identity-and-traditions
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -92,9 +103,11 @@ See [Science and Technology of the Known World](/Galatonia/articles/science-and-
 
 ### Archon Sphere
 
-The Archon Sphere maintains an established national defence institution incorporating land, maritime and aerial branches. General Headquarters oversees national defence, institutional training, doctrine, mobilisation, procurement and coordination between branches.
+The Archon Sphere maintains an established national defence institution incorporating land, maritime and aerial branches. Constitutional authority rests with the Matriarch Council, presided over by the Archon. General Headquarters implements national defence policy and oversees military administration, institutional training, doctrine, mobilisation, procurement and coordination between branches. Professional service authorities administer their respective branches, distinct from constitutional authority and field command.
 
-The Archon land forces possess a hierarchy of infantry formations, specialist formations and staff headquarters. The standard infantry battalion contains seven companies, while regiment and division organisation reflects the established infantry-heavy structure.
+The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) constitute an inland-waterway service reflecting the Sphere's landlocked geography, distinct from the oceanic institutions of the Mesomaic Matriarchy. The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) constitute a distinct aviation service with flying, airfield, technical and training establishments, coordinated with other branches through GHQ. The Archon land forces possess a hierarchy of infantry formations, specialist formations and staff headquarters. The standard infantry battalion contains seven companies, while regiment and division organisation reflects the established infantry-heavy structure.
+
+The regular Archon military recruits through five-year contractual service, with signing bonuses, educational opportunities and welfare benefits. The [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/) system distinguishes enlisted service, academy-based officer education and direct officer entry.
 
 ### Loretician Empire
 
@@ -138,7 +151,16 @@ Their collective representation coexists with the autonomy of individual Matriar
 | --- | --- |
 | [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) | Service branches and institutional hierarchy |
 | [Archon General Headquarters](/Galatonia/articles/archon-general-headquarters/) | National defence, service coordination and mobilisation |
+| [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) | Military aviation and service establishments |
+| [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) | Inland-waterway service and military watercraft |
+| [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/) | Contractual service, officer entry and personnel administration |
+| [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) | Common professional education and branch qualifications |
+| [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/) | Logistical, engineering, medical, communications and technical administration |
+| [Archon Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/) | Fifth divisional regiment; 2,300 military personnel |
+| [Archon Corps Sustainment Regiment](/Galatonia/articles/archon-corps-sustainment-regiment/) | Permanent corps support regiment; 3,160 military personnel |
+| [Archon Specialised Support Battalions](/Galatonia/articles/archon-specialised-support-battalions/) | Divisional and corps battalion establishments |
 | [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) | Rank hierarchy, insignia and uniform distinctions |
+| [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) | Professional identity, emblem and historical heritage |
 | [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/) | General organisational and doctrinal principles |
 | [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) | 27-person establishment and team structure |
 | [Archon Heavy Gun Teams](/Galatonia/articles/archon-heavy-gun-teams/) | Institutional team roles |
@@ -162,6 +184,9 @@ Their collective representation coexists with the autonomy of individual Matriar
 | [Thalassian Military Institutions](/Galatonia/articles/thalassian-military-institutions/) | Independent Matriarchies and riverine defence |
 
 Individual weapons and equipment are addressed in [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/).
+
+| [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) | Specialised armoured formation |
+| [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) | Specialised towed artillery formation |
 
 ## Contemporary context
 

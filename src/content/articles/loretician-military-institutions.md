@@ -59,6 +59,12 @@ The Empire employs conventional firearms and principally towed artillery, with m
 
 [Loretician artillery and military magic](/Galatonia/articles/loretician-artillery-and-military-magic/) form a distinctive military-industrial tradition.
 
+## Armoured vehicle tradition
+
+The Loretician armoured vehicle tradition arose during the Second Loretician–Archon War. The supply of rudimentary Gnomish anti-personnel Golems to the Archon Sphere by the War Munition Bloc prompted Loretician attempts to emulate military constructs. Bipedal and quadrupedal experiments proved inefficient, and the development of tracked vehicles provided a different basis for mechanised military equipment.
+
+Loretician armoured fighting vehicles became known as *Vaelthirs*, approximately translated as Iron Beasts. The [introduction of tanks](/Galatonia/history/#event-171) in 1617 A.Di. marks the emergence of the wider armoured fighting vehicle category. See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) for its technological history.
+
 ## Historical development
 
 The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 A.Di.) demonstrated the importance of industrial production, military supply and fortifications. The conflict concluded through a negotiated settlement.

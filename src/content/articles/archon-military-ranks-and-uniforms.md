@@ -27,6 +27,9 @@ related:
   - archon-battalion-headquarters-company
   - archon-combat-support-company
   - archon-standard-rifleman-equipment
+  - archon-military-personnel-and-recruitment
+  - richvern-military-academy
+  - archon-military-identity-and-traditions
 ---
 **Archon military ranks and uniforms** identify grades and appointments within the military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Enlisted personnel and commissioned officers use distinct insignia systems, with ranks displayed upon shoulder epaulettes.
 
@@ -77,12 +80,21 @@ Field uniforms distinguish enlisted personnel from commissioned officers.
 
 | Uniform category | Distinction |
 | --- | --- |
+| Enlisted infantry field uniform | Steel helmet. |
 | Officer field uniform | Folded field cap without a visor. |
 | Rank placement | Standard-length shoulder epaulettes positioned upon the shoulders, not hanging from them. |
 | CSM appointment | Separate pin worn on the tunic, not incorporated into the shoulder rank. |
+
+## Common emblem and appointment distinctions
+
+The common emblem incorporates two crossed swords beneath a golden shield bearing an oak wreath and central star. Its identifying function is distinct from the shoulder insignia of a particular grade and the separate tunic pin of the Company Sergeant Major. The [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) article describes the broader institutional context.
+
+## Entry and professional advancement
+
+Enlisted and commissioned personnel follow distinct professional recruitment pathways within the same military grade system. The [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/) provides an educational pathway into commissioned service alongside direct-entry recruitment. Eligibility for rank and appointment depends upon professional assessment rather than purchased commissions, ancestry or the mere completion of a service bond. See [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/).
 
 ## Institutional context
 
 Rank and appointment must be distinguished from the organisational structures of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The CSM tunic distinction is an example of an appointment marker that does not alter the underlying shoulder rank insignia.
 
-The rank system operates within the institutions of the Archon military, whose national constitutional foundations date from the [foundation of the Archon Sphere](/Galatonia/history/#event-116) in 852 A.Di. The introduction date of the rank system is unknown.
+Higher land-force command appointments include the Colonel commanding a regiment, Major General commanding a division, Lieutenant General commanding a corps and General commanding a Field Army Headquarters. The rank system operates within the institutions of the Archon military, whose national constitutional foundations date from the [foundation of the Archon Sphere](/Galatonia/history/#event-116) in 852 A.Di. The introduction date of the rank system is unknown.

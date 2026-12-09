@@ -37,6 +37,8 @@ The Loretician Empire employs anti-armour magic and heavy anti-materiel rifles o
 
 The Empire also possesses a distinct class of specialised magical ammunition, described in [Loretician Magical Ammunition](/Galatonia/articles/loretician-magical-ammunition/). Its monopoly over that technology does not amount to a monopoly over anti-armour equipment or military magic in general.
 
+The emergence of Loretician Vaelthirs in 1617 A.Di. and subsequent domestic [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) development provided a new category of military equipment within this historical context. Archon tracked armoured vehicles remain distinct from Gnomish military Golems.
+
 ## Historical context
 
 The [mechanisation of military transport](/Galatonia/history/#event-163) between 1576 and 1600 A.Di., the Loretician–Archon arms race of 1601–1611 A.Di. and the subsequent Second Loretician–Archon War form part of the historical setting of modern mechanised warfare. The mechanised arms race of 1721–1740 A.Di. continued military modernisation.

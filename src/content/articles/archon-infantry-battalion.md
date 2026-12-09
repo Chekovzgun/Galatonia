@@ -23,6 +23,8 @@ related:
   - archon-combat-support-company
   - archon-logistics-company
   - archon-regiment
+  - archon-armoured-battalion
+  - archon-artillery-battalion
 ---
 The **Archon Infantry Battalion** is a standard infantry formation of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). Its standard establishment comprises seven companies and 1,118 military personnel, excluding independently seconded Faith Healers.
 
@@ -62,6 +64,12 @@ The Combat Support Company constitutes the separate battalion-level supporting f
 
 The Logistics Company is a distinct company rather than a subdivision of the Headquarters Company. Its 194-person establishment forms part of the battalion total. See [Archon Logistics Company](/Galatonia/articles/archon-logistics-company/).
 
+## Administrative organisation
+
+The battalion is the lowest standard infantry formation in this hierarchy with separate headquarters, combat support and logistics companies. The four Infantry Companies account for 560 military personnel; the three other companies account for 558, including command and administrative personnel. These figures describe company establishments, not a division between combatants and non-combatants. Personnel of the support companies remain members of the battalion's military establishment, while independently seconded Faith Healers are counted separately.
+
+The battalion headquarters retains responsibility for administration and planning, while its separate companies implement the corresponding institutional functions. This distinction is particularly evident in logistical planning within the Headquarters Company and the implementation responsibilities of the Logistics Company.
+
 ## Seconded Faith Healers
 
 Faith Healers are independent religious practitioners rather than members of the military establishment solely by virtue of their secondment. The normal allocation of two to three Faith Healers per medical element is subject to their exclusion from the military personnel count.
@@ -72,7 +80,7 @@ See [Faith Magic](/Galatonia/articles/faith-magic/) for the wider religious and 
 
 ## Relationship to specialised formations
 
-The standard Infantry Battalion does not incorporate specialised armour or artillery battalions as organic formations. These are separate battalion-level formations within the wider military hierarchy. The presence of infantry mortar support does not contradict this distinction.
+The standard Infantry Battalion does not incorporate specialised armour or artillery battalions as organic formations. These are separate battalion-level formations within the wider military hierarchy, documented in [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) and [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/). The presence of infantry mortar support does not contradict this distinction.
 
 The [Archon Regiment](/Galatonia/articles/archon-regiment/) and higher formations are addressed separately.
 

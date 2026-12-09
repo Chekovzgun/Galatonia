@@ -9,6 +9,8 @@ infobox:
   "Jurisdiction": "Land, maritime and aerial operations"
   "Peacetime establishment": "Minimum personnel necessary for military upkeep"
   "Wartime staffing": "Personnel reassigned to Field Army Headquarters"
+  "Constitutional oversight": "Matriarch Council, presided over by the Archon"
+  "Senior leadership": "Council-appointed senior coordinating officer"
   "Founding date": "Not established"
 related:
   - military-institutions
@@ -19,10 +21,32 @@ related:
   - archon-military-ranks-and-uniforms
   - archon-infantry-doctrine
   - archon-corps-and-field-army-headquarters
+  - archon-aerial-forces
+  - archon-maritime-forces
+  - archon-military-personnel-and-recruitment
+  - richvern-military-academy
+  - archon-military-training-and-education
+  - archon-military-support-institutions
+  - archon-corps-sustainment-regiment
+  - archon-military-identity-and-traditions
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
 Its responsibilities extend beyond the management of the land forces. General Headquarters serves as a point of coordination between the different service branches of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
+
+## Origins and institutional development
+
+General Headquarters traces its origins to a committee championed by the Archon and her Human advisor to review military processes after the reconstruction of the former Imperial Formations. Initially a temporary review body, it developed into a permanent institution as continuing reform and administrative oversight became necessary. Its responsibilities gradually expanded from military review to the contemporary administration and coordination of the Armed Forces. The precise date at which the General Headquarters designation was adopted is not known.
+
+The First Loretician–Archon War accelerated the expansion of administrative oversight, procurement and supply institutions. Later mechanisation and the growing complexity of land, maritime and aerial operations further broadened its remit.
+
+## Constitutional position and leadership
+
+General Headquarters is accountable to the Matriarch Council through the Archon. The Council determines national defence policy, authorises war and approves military resources; GHQ provides professional advice and implements the resulting policy. Its authority derives from the constitutional institutions of the Sphere rather than the personal following of the Archon or the independent authority of any service branch.
+
+A senior coordinating officer heads GHQ, appointed by the Matriarch Council on the Archon's recommendation. The professional heads of the land, maritime and aerial services are responsible for the administration of their respective branches and participate in inter-service coordination. Senior service appointments require Council approval following professional assessment by GHQ. Civil office and commissioned military rank are distinct: the Archon's constitutional position does not itself constitute a military commission.
+
+The leadership of GHQ provides institutional coordination without replacing the authority of officers appointed to command particular formations. The organisation distinguishes military rank from appointment, and national administration from field command.
 
 ## Institutional responsibilities
 
@@ -30,11 +54,38 @@ Its responsibilities extend beyond the management of the land forces. General He
 | --- | --- |
 | National defence | Oversight of the military's national defence responsibilities. |
 | Military administration | Continuing management and upkeep of the military institution. |
+| Officer suitability and appointments | Assessment of professional suitability for positions of responsibility. |
 | Doctrine | Oversight of military doctrine. |
 | Institutional training | Responsibility for training at the institutional level. |
 | Mobilisation | Oversight of the expansion and mobilisation of the military. |
 | Procurement | Oversight of military procurement. |
 | Inter-service coordination | Coordination between land, maritime and aerial service branches. |
+| Financial administration | Preparation of resource requirements and oversight of authorised expenditure. |
+| Administrative inspection | Review of compliance with institutional standards and approved personnel establishments. |
+
+## Functional administration
+
+The headquarters' work is divided by responsibility rather than by the creation of a separate permanent field formation for each function. Personnel administration encompasses officer assessment, appointments, records and professional standards. Doctrine and education encompass the review of military practices and institutional training requirements. Readiness and mobilisation concern the maintenance and expansion of the military establishment. Procurement and financial administration concern equipment requirements, contracts and expenditure within authorised resources. Administrative inspection reviews institutional compliance and reports deficiencies. Inter-service coordination reconciles the requirements of the three branches and presents common defence assessments to the government.
+
+These functions may be grouped or subdivided as institutional requirements change. They do not imply a fixed number of directorates or a prescribed peacetime personnel strength. GHQ retains responsibility for common institutional standards while service authorities administer branch-specific matters.
+
+## Recruitment and officer education
+
+The regular Armed Forces recruit through voluntary contractual service. Enlisted personnel and officers undertake initial five-year bonds; enlisted personnel may seek further contracts after completing their obligations. Military-sponsored education completed by direct-entry officers adds three years to their service bond. GHQ maintains common personnel and institutional training standards, including those governing the [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/), while service authorities administer branch-specific requirements. See [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/) for the associated service and welfare arrangements.
+
+## Institutional education and doctrinal review
+
+GHQ maintains common standards of recruit education, professional qualifications, leadership preparation and continuing military education. Branch authorities administer their own instructional establishments and identify occupational requirements. GHQ reviews institutional experience and educational deficiencies, coordinating revisions to common standards and doctrine with the services. The [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) system distinguishes professional preparation from military grade and appointment.
+
+## Personnel integration
+
+The reconstruction of the Armed Forces abolished purchased commissions and racial restrictions on service and officer ranks. GHQ developed an important role in assessing officer suitability and appointments. The institution also monitors the racial composition of units, branches and departments to prevent exclusive enclaves from forming. Although widely understood within the Sphere, this practice is not publicly communicated by GHQ. Representation is managed at its discretion rather than through fixed racial quotas; concentrations arising from professional aptitude, recruitment patterns or physiological characteristics are not in themselves treated as enclaves.
+
+## Support administration
+
+GHQ maintains common standards and procurement oversight for [military support institutions](/Galatonia/articles/archon-military-support-institutions/) across the three services. Individual service authorities administer their professional support requirements, and formation headquarters retain administrative responsibilities distinct from the implementation functions of subordinate support establishments. This national remit does not prescribe identical technical or personnel establishments for the land, maritime and aerial branches.
+
+GHQ's personnel and institutional education responsibilities also maintain the common professional principles of the Armed Forces. The [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) distinguish the military's shared institutional heritage from the professional identity of its individual service branches.
 
 ## Peacetime establishment
 
@@ -44,15 +95,15 @@ The permanent institution continues to oversee doctrine, training, administratio
 
 ## Wartime mobilisation
 
-During wartime, personnel from General Headquarters are drafted and reassigned to Field Army positions.
+During wartime, personnel from General Headquarters are drafted and reassigned to Field Army positions. The Field Army Headquarters staff establishment expands from 45 peacetime appointments to 963 wartime appointments.
 
-Field Army Headquarters are staff-based institutions, generally housed within the existing structure of one of their constituent corps. Their staffing is therefore distinct from the permanent peacetime establishment of General Headquarters.
+Field Army Headquarters are staff-based institutions, generally housed within the existing structure of one of their constituent corps. Their staffing is therefore distinct from the permanent peacetime establishment of General Headquarters. The reassignment of personnel does not transfer GHQ's national constitutional accountability or its continuing responsibilities for military administration. Field headquarters are responsible for the formations placed under their authority; they are not alternative national military administrations.
 
 [Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/) serve a distinct institutional function from General Headquarters.
 
 ## Inter-service responsibilities
 
-General Headquarters oversees the land, maritime and aerial branches of the Archon military. Its role as a point of inter-service coordination is an explicit part of the established institutional remit.
+General Headquarters oversees the land, maritime and aerial branches of the Archon military. Its role as a point of inter-service coordination is an explicit part of the established institutional remit. The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) administer their own aviation establishments and professional qualifications within the common military framework. GHQ coordinates aviation requirements with national defence policy and the requirements of the other branches. The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) administer inland military watercraft, shore establishments and associated professional qualifications. GHQ coordinates their waterborne support and security responsibilities within the national defence framework; the Sphere's landlocked geography limits the service's domestic remit to inland waterways.
 
 ## Historical context
 

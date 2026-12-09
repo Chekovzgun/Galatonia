@@ -1,0 +1,483 @@
+{
+  "phase": "E01 — Archon Armed Forces",
+  "workPackages": {
+    "A01": {
+      "status": "audit completed with source limitations",
+      "baseline": "091fa1599febf9d3a36dc3ea931f23688f53e290",
+      "notes": [
+        "Reviewed existing Archon military and equipment articles and Phase II provenance. Specific prior-chat claims not independently verified remain in the reconciliation register rather than being promoted automatically.",
+        "Existing troop establishments, rank artwork and equipment records retained; deferred Divisional Support Regiment and Corps Sustainment Regiment remain deferred."
+      ]
+    },
+    "A02": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-equipment",
+        "arkos-empire",
+        "archon-sphere",
+        "firearms-of-the-known-world",
+        "archon-infantry-doctrine"
+      ],
+      "authorDecisions": [
+        "Direct heritage from dismantled Arkos Imperial Formations; Elven leadership, other races lower enlisted; enlisted assisted rebels in civil wars; successive provisional concessions to non-Elves; Browncoats named for coats, predominantly disgruntled veterans by Third Civil War.",
+        "Former imperial military instrument of nobility and peerage, officers usually from castle aristocracy and frequently purchased appointments; exceptions retained.",
+        "Reconciliation through retention of suitable imperial personnel, discharge of unsuitable personnel, integration of Browncoat veterans; no racial bars to branches or officer ranks; abolition of purchased commissions and merit-based professionalisation approved.",
+        "GHQ originated as military process review committee championed by Archon and her Human advisor; gradually evolved; assesses officer suitability and appointments; publicly known but not publicly communicated monitoring of racial composition; discretionary oversight, not fixed quotas.",
+        "Pre-gunpowder mass shield and spear infantry with cavalry and archers as supporting force multipliers; pragmatic integration of traditions approved.",
+        "Cannons and hand cannons first; Cradle musket Pattern 1178 and Archon Rekia Pattern Rifle (Rapier), retrospectively Ka1, introduced 1236 A.Di.; dates and decisive First War transition approved."
+      ],
+      "delegatedElaboration": [
+        "User explicitly authorised filling gaps freely provided they make sense and work. Committee began temporarily, became permanent with recurring review responsibilities; no invented formal institutional name or founding date.",
+        "First War accelerated procurement oversight, permanent supply institutions and common equipment and training standards; later mechanisation and inter-service complexity broadened GHQ remit. No new named campaigns or institutional foundation dates.",
+        "Postwar development linked to existing chronological events, not a newly dated formation establishment."
+      ],
+      "withheld": [
+        "Exact GHQ founding date, committee formal title, Human advisor identity, Browncoat command organisation, detailed procurement bodies, service founding dates, intervening rifle models and weapon specifications. Constitutional command relationship remains A03; historical equipment entries remain embedded pending substantive independent coverage."
+      ]
+    },
+    "A03": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-sphere",
+        "archon-corps-and-field-army-headquarters",
+        "military-institutions"
+      ],
+      "establishedBasis": [
+        "Matriarch Council is principal governing institution, Archon presides and is a female High Elf; no racial bars to commissioned ranks or branches.",
+        "GHQ oversees national defence, administration, doctrine, institutional training, mobilisation, procurement, inter-service coordination, officer suitability and appointments; discretionary integration monitoring; lean peacetime institution; wartime transfers to Field Army HQ."
+      ],
+      "delegatedElaboration": [
+        "Council holds collective constitutional defence authority, authorises war, approves resources; Archon represents Council in military relations, civil office separate from military rank.",
+        "Senior coordinating officer appointed by Council on Archon's recommendation; senior branch appointments approved by Council after GHQ professional assessment; no formal titles, grades or incumbent identities assigned.",
+        "GHQ functional responsibilities include personnel, doctrine and education, readiness and mobilisation, procurement and financial administration, inspection and inter-service coordination; functional groups not fixed directorates or personnel establishments.",
+        "Service heads administer branches; field command is appointment-based; GHQ retains constitutional accountability during wartime transfers."
+      ],
+      "withheld": [
+        "Exact constitutional voting rules, emergency powers, formal appointment titles and grades, department count, headquarters strength, branch organisational structures and detailed mobilising procedures. No new chronology events or retcons."
+      ]
+    },
+    "A04": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-infantry-company",
+        "archon-infantry-battalion",
+        "archon-regiment",
+        "archon-division",
+        "archon-corps-and-field-army-headquarters",
+        "archon-sphere"
+      ],
+      "establishedBasis": [
+        "Standard 27-person infantry platoon, 140-person company, 1,118-person seven-company infantry battalion, typical three infantry and two specialised battalions per regiment, four regiments per division, multiple divisions per corps, staff-only Field Army HQ.",
+        "Company and battalion command personnel included in their headquarters establishments; seconded Faith Healers excluded from military establishment.",
+        "Infantry-first tradition and distinction between permanent formations, service administration and field staff institutions."
+      ],
+      "derivedArithmetic": [
+        "3 × 1,118 = 3,354 military personnel within the infantry battalion component of a typical regiment only.",
+        "Four typical regiments contain twelve infantry and eight specialised battalions; 12 × 1,118 = 13,416 military personnel within infantry battalions alone; conditional illustration, not a universal division total.",
+        "Four infantry companies total 560, remaining three companies total 558; not a combatant versus non-combatant distinction."
+      ],
+      "delegatedElaboration": [
+        "Regimental headquarters provides command and administrative continuity distinct from subordinate battalion headquarters companies; corps composition does not prescribe a standard divisional allocation.",
+        "Land-service authorities administer branch-specific affairs under GHQ common standards; existing establishment and role boundaries maintained."
+      ],
+      "withheld": [
+        "Divisional Support Regiment and Corps Sustainment Regiment remain deferred at author's direction. No new establishment tables for specialised battalions or higher headquarters, no fixed strength for regiment, division, corps or field army.",
+        "Provisional individual staff/team allocations in company headquarters, battalion directorates, combat support and logistics remain provisional; not promoted based on unverified prior-chat summaries. Higher command titles and ranks remain open."
+      ]
+    },
+    "A05": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-aerial-forces"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-sphere",
+        "powered-aviation",
+        "volume-engine",
+        "military-institutions"
+      ],
+      "establishedBasis": [
+        "Aerial branch under GHQ; Volume Engine hybrid propeller propulsion; emergence of powered flight 1551–1575; Air War 1616; postwar aviation development; universal racial eligibility."
+      ],
+      "delegatedElaboration": [
+        "Early aviation as experimental and technical activity; post-1620 consolidation of aviation into distinct service without assigning founding date.",
+        "Squadrons as principal flying formations, groups for higher administration, distinct airfield, technical and training establishments; variable sizes.",
+        "Air defence, reconnaissance, aerial support, transport and aviation administration; flying and ground professional roles; branch qualifications within GHQ standards."
+      ],
+      "withheld": [
+        "Precise service founding date, appointment titles and ranks, personnel and aircraft inventories, squadron sizes, aircraft models and specifications, named airfields, detailed operational doctrine."
+      ]
+    },
+    "A06": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-maritime-forces"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-sphere",
+        "archon-territories",
+        "mesomaic-coastal-territories",
+        "military-institutions",
+        "atlas-of-the-known-world",
+        "geography-of-the-known-world"
+      ],
+      "establishedBasis": [
+        "Author explicitly confirmed landlocked Archon Sphere with supplied map. Mesomaic buffer and coastal territory separate Sphere from ocean; Misan west, Thalassian waterways within Misan.",
+        "Three service branches under GHQ; inherited Arkos institutions; industrialisation and merit-based multiracial service."
+      ],
+      "delegatedElaboration": [
+        "Inherited watercraft transportation and military administration gradually developed into inland maritime service; no exact foundation date.",
+        "Variable detachments or flotillas; patrol, transport, barge and engineering craft categories; inland shore establishments, maintenance and professional qualifications.",
+        "Waterway security, inspection within assigned authority, waterborne support and foreign liaison through authorised arrangements; no presumed foreign access."
+      ],
+      "withheld": [
+        "Exact founding date, vessel classes and specifications, inventories, crew and establishment strengths, named rivers or bases not established by map, foreign port access or naval agreements, overseas deployments, civil policing powers, senior command titles. Map scale and legend reconciliation outside landlocked geography deferred to E08."
+      ]
+    },
+    "A07": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-military-personnel-and-recruitment",
+        "richvern-military-academy"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-ranks-and-uniforms",
+        "archon-sphere",
+        "military-institutions",
+        "archon-aerial-forces",
+        "archon-maritime-forces"
+      ],
+      "authorDecisions": [
+        "Regular recruitment comparable to developed nations; enlisted five-year bonded contract and voluntary recontracting; signing bonuses, education and welfare benefits; Richvern Military Academy officer education and five-year bond; direct-entry officer sponsored education adds three years on completion."
+      ],
+      "delegatedElaboration": [
+        "Voluntary professional regular service; direct-entry initial five-year bond inferred from same-with-officers instruction; merit-based selection, qualifications, career development, records and service completion; academy education and commissioning distinguished from branch-specific qualifications.",
+        "Interpret enlisted officers as enlisted personnel, distinct from commissioned officer grades. Five-year initial direct-entry officer bond follows author analogy; additional three years cumulative, not a replacement. Enlisted-to-officer pathway subject to ordinary selection, no automatic promotion. No invented benefit amounts or reserve obligations."
+      ],
+      "withheld": [
+        "Precise bond commencement and administration rules, contract renewal lengths, bonus amounts, remuneration scales, benefit entitlements, admission ages and prerequisites, academic programme duration and degrees, academy founding date and location, reserve or compulsory mobilisation arrangements, exact grades on commissioning."
+      ]
+    },
+    "A08": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-military-training-and-education"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-infantry-doctrine",
+        "military-institutions",
+        "richvern-military-academy",
+        "archon-military-personnel-and-recruitment",
+        "archon-aerial-forces",
+        "archon-maritime-forces"
+      ],
+      "establishedBasis": [
+        "GHQ oversees doctrine and institutional training; all branches professionally integrated and no racial bars; Richvern academy and direct-entry pathways; service bonds unchanged; infantry-first land-force tradition."
+      ],
+      "delegatedElaboration": [
+        "Common initial recruit education with occupational qualifications, leadership preparation and continuing education; assessment appropriate to occupational requirements rather than ancestry.",
+        "Richvern is common officer education alongside direct-entry preparation and branch-specific instructional institutions.",
+        "Institutional review incorporates service reports, historical experience and educational assessments; GHQ maintains standards and service authorities administer implementation. No fixed training timeline or invented detailed curricula."
+      ],
+      "withheld": [
+        "Named schools other than Richvern Military Academy, founding dates, course durations, qualification titles and entry grades, precise medical standards, training establishment personnel strengths, detailed tactical or operational training curricula, specific doctrine manuals."
+      ]
+    },
+    "A09": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-military-support-institutions"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-logistics-company",
+        "archon-battalion-headquarters-company",
+        "archon-combat-support-company",
+        "archon-military-communications",
+        "faith-magic",
+        "military-institutions",
+        "archon-aerial-forces",
+        "archon-maritime-forces",
+        "archon-military-training-and-education"
+      ],
+      "establishedBasis": [
+        "194-person Logistics Company; 133-person Battalion Headquarters Company with 40-person Medical Element and 30-person Communications Element; 231-person Combat Support Company; established provisional allocations retained.",
+        "Usually two to three seconded Faith Healers per medical element; excluded from military strength and outside military rank structure; assist conventional surgeons.",
+        "Conventional voice radio and written military Aux networks; isolated military Aux; conventional maintenance and mana sustainment distinct."
+      ],
+      "delegatedElaboration": [
+        "Common support framework across the three branches, national GHQ oversight and branch-specific establishments, technical qualification and administrative relationships; no fourth branch or universal support establishment."
+      ],
+      "withheld": [
+        "Divisional Support Regiment and Corps Sustainment Regiment remain deferred; no new higher-level formation tables or personnel totals.",
+        "Existing provisional company and battalion internal allocations are not promoted to confirmed status.",
+        "No new religious healing effects, named medical institutions, technical procedures, equipment specifications, precise inventories or support service command titles."
+      ]
+    },
+    "A09.1": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-divisional-support-regiment",
+        "archon-corps-sustainment-regiment",
+        "archon-specialised-support-battalions"
+      ],
+      "revisedArticles": [
+        "archon-division",
+        "archon-regiment",
+        "archon-logistics-company",
+        "archon-armed-forces",
+        "military-institutions",
+        "archon-corps-and-field-army-headquarters",
+        "archon-general-headquarters",
+        "archon-battalion-headquarters-company",
+        "archon-combat-support-company",
+        "archon-military-support-institutions",
+        "archon-sphere",
+        "archon-military-ranks-and-uniforms"
+      ],
+      "recoveredDecisions": [
+        "Prior chat retrieval identifies approval 2026-11-24 21:04:39 UTC: RHQ 160, COL/LTC/M.Sgt, five Major-led directorates 12/12/16/12/8, security 27, communications 40, general support 30.",
+        "Prior chat retrieval identifies approval 21:10:49 and 21:13:03 UTC: DSR fifth separate regiment; Supply, Transportation, Maintenance and Recovery, Medical, Mana Sustainment; manpower deferred.",
+        "Prior chat retrieval identifies approval 21:11:22 UTC: DHQ 600, MGEN/BGEN/M.Sgt and five Colonel-led directorates.",
+        "Prior chat retrieval identifies approval 21:15:03–21:15:14 UTC: permanent CSR; CHQ 1,000, LTGEN/MGEN/M.Sgt, five BGEN-led directorates 96/96/128/96/64, security 140, communications 240, general support 137; FAHQ 45/963, GEN/LTGEN/M.Sgt and five MGEN-led directorates. Retrieval summaries rather than transcript quotations."
+      ],
+      "delegatedElaboration": [
+        "DSR 2,300 and CSR 3,160 personnel, each 160 RHQ and five specialist battalions; new functional company establishments.",
+        "Conditional division subtotal 13,416 + 640 + 600 + 2,300 = 16,956, excluding eight principal-regiment specialised battalions and seconded Faith Healers."
+      ],
+      "withheld": [
+        "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments.",
+        "DHQ and FAHQ internal staff distributions not recovered; no purported prior approval invented."
+      ]
+    },
+    "A09.2-history": {
+      "status": "draft historical groundwork implemented",
+      "revisedArticles": [
+        "military-transport-and-mechanisation",
+        "loretician-military-institutions",
+        "archon-armed-forces",
+        "gnomish-military-institutions",
+        "gnomish-military-golems",
+        "archon-military-equipment"
+      ],
+      "authorDecisions": [
+        "First tanks invented during Second Loretician–Archon War; provisional Archon alliance with War Munition Bloc within Cradle, supplying rudimentary anti-personnel Golems; Loretician efforts to emulate bipedal/quadrupedal locomotion inefficient; tracked vehicles enabled armed vehicle development; Loreticians coined their own designation."
+      ],
+      "chronology": [
+        "event-167: war begins 1612; Cradle not principal belligerent",
+        "event-171: introduction of tanks 1617",
+        "event-172: combined-arms development 1618",
+        "event-186: mechanised arms race 1721–1740"
+      ],
+      "delegatedElaboration": [
+        "Vaelthir, approximate translated sense Iron Beast; newly coined draft term, not recovered linguistic canon. Common-language plural Vaelthirs."
+      ],
+      "withheld": [
+        "Whether War Munition Bloc is synonymous with, a subdivision of, or distinct from the existing War Bloc; exact alliance terms, Golem and vehicle models, vehicle specifications, nationality of the underlying tracked-vehicle invention, precise date of individual prototypes, Archon indigenous armoured-vehicle designation and specialised battalion establishments. Master chronology unchanged."
+      ]
+    },
+    "A09.2-armour": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-armoured-vehicles"
+      ],
+      "revisedArticles": [
+        "archon-military-equipment",
+        "military-transport-and-mechanisation",
+        "archon-armed-forces",
+        "archon-regiment",
+        "archon-infantry-doctrine",
+        "gnomish-military-golems",
+        "anti-armour-technology"
+      ],
+      "establishedBasis": [
+        "Author-defined Loretician armour genealogy and Gnomish alliance; master chronology event-171; existing domestic automotive and infantry-first military tradition."
+      ],
+      "delegatedElaboration": [
+        "Archon develops indigenous crewed tracked vehicle tradition after wartime experience; formal designation Tracked Fighting Carriage (TFC); distinct from Vaelthir and Golem nomenclature.",
+        "Postwar development without exact dates or unsupported model specifications; specialised armoured battalions remain variable within principal regiments."
+      ],
+      "withheld": [
+        "Specific indigenous introduction date, manufacturers, named vehicle models, crew sizes, armour or weapon specifications, vehicle inventories, and armoured or artillery battalion personnel establishments. No master timeline changes. The TFC designation is new delegated terminology."
+      ]
+    },
+    "A09.2-armour-nomenclature": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armoured-vehicles",
+        "archon-military-equipment",
+        "military-transport-and-mechanisation",
+        "archon-armed-forces",
+        "gnomish-military-golems",
+        "anti-armour-technology"
+      ],
+      "authorDecisions": [
+        "Archon armoured vehicles receive the F designation."
+      ],
+      "superseded": [
+        "Proposed Tracked Fighting Carriage (TFC) formal nomenclature in A09.2-armour."
+      ],
+      "withheld": [
+        "Meaning of F, individual model numbers, variant suffixes, and technical specifications."
+      ]
+    },
+    "A09.2-platform-platoons": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armoured-vehicles",
+        "archon-armed-forces",
+        "archon-regiment",
+        "archon-infantry-doctrine",
+        "archon-specialist-platoon",
+        "artillery-of-the-known-world"
+      ],
+      "authorDecisions": [
+        "Specialised weapon-platform platoons usually follow a rule of three; three vehicles make one team; each has at least one rifleman team; Lieutenant always in leading vehicle; Platoon Sergeant or XO always with rifleman team."
+      ],
+      "interpretation": [
+        "Each three-vehicle team has at least one accompanying Riflemen Team; no fixed number of such teams per platoon inferred. Applied to vehicle-based specialised weapon platforms without converting the established infantry-company Specialist Platoon or towed artillery piece counts."
+      ],
+      "withheld": [
+        "Number of vehicle teams per platoon, number of riflemen beyond the minimum team, rifleman team headcount, vehicle crew strength, whether the Lieutenant occupies an existing crew billet, deputy grade, total platoon strength, towed artillery establishments."
+      ]
+    },
+    "A09.2-platform-platoon-count": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armoured-vehicles",
+        "archon-armed-forces",
+        "archon-regiment",
+        "archon-infantry-doctrine",
+        "archon-specialist-platoon",
+        "artillery-of-the-known-world"
+      ],
+      "authorDecisions": [
+        "Two vehicle teams per platoon; three vehicles per team as previously established."
+      ],
+      "derived": [
+        "Six vehicles per platoon; minimum accompanying Riflemen Teams follows prior team-level interpretation."
+      ],
+      "withheld": [
+        "Vehicle crew strengths, Riflemen Team strength, precise deputy/team leader appointments, total platoon personnel, towed artillery piece counts."
+      ]
+    },
+    "A09.2-battalion-framework": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-armoured-battalion",
+        "archon-artillery-battalion"
+      ],
+      "revisedArticles": [
+        "archon-armoured-vehicles",
+        "archon-regiment",
+        "archon-armed-forces",
+        "archon-infantry-battalion",
+        "military-institutions",
+        "artillery-of-the-known-world",
+        "archon-division",
+        "archon-military-equipment",
+        "archon-military-support-institutions"
+      ],
+      "establishedBasis": [
+        "F designation; author-defined six-vehicle platoon and riflemen/command assignments; primarily towed artillery; variable regimental specialisations."
+      ],
+      "delegatedElaboration": [
+        "Five-company institutional model for both battalion types; three armoured platoons per Armoured Company; company and battalion command grades follow established infantry appointment pattern."
+      ],
+      "withheld": [
+        "Exact vehicle and gun crew sizes, artillery platoon structure and piece count, riflemen team strength for specialised vehicles, support company numerical strengths, universal battalion or division totals. No equipment specifications or named models introduced."
+      ]
+    },
+    "A09.2-reference-personnel": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armoured-battalion",
+        "archon-artillery-battalion",
+        "archon-armoured-vehicles",
+        "archon-regiment",
+        "archon-division",
+        "archon-armed-forces",
+        "archon-military-support-institutions"
+      ],
+      "establishedBasis": [
+        "Author-established two teams of three vehicles and accompanying riflemen, command assignments; existing nine-person riflemen reference; A09.2 five-company battalion frameworks."
+      ],
+      "delegatedElaboration": [
+        "Reference four vehicle personnel per vehicle inclusive of leading LT, two nine-person Riflemen Teams inclusive of deputy; 42-person reference armoured platoon; 24-person company HQ; reference Armoured Company 150 and Battalion 750.",
+        "Reference 36-person artillery platoon as administrative planning number independent of equipment count; three per company; 24-person company HQ; reference Artillery Company 132 and Battalion 676.",
+        "Reference HQ company 100 in both; technical support company 200 armoured, 180 artillery; allocations and calculations documented.",
+        "Conditional principal regiment 4,940 and division 22,660, excluding seconded Faith Healers. No universal establishment implied."
+      ],
+      "validationRepair": [
+        "Registered previously missing reciprocal expansion relationship from archon-armoured-vehicles to archon-armoured-battalion; preserve all public related links."
+      ],
+      "withheld": [
+        "Individual F models and equipment-specific crew complements, artillery gun counts and crew sizes, model specifications, exact inventories."
+      ]
+    },
+    "A10": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-military-identity-and-traditions"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-military-ranks-and-uniforms",
+        "archon-standard-rifleman-equipment",
+        "archon-sphere",
+        "arkos-empire",
+        "archon-general-headquarters",
+        "military-institutions",
+        "richvern-military-academy",
+        "archon-military-personnel-and-recruitment"
+      ],
+      "establishedBasis": [
+        "A02 professional reconstruction and five principles; Browncoat name and veteran heritage; established ten enlisted entries and eleven commissioned grades, downward chevrons, upper rockers, golden circle exception for SMA, CSM tunic pin; steel helmet and visorless officer cap.",
+        "Prior attributed summary of common emblem: crossed swords beneath golden shield with oak wreath and central star. Original visual reference not independently accessed."
+      ],
+      "delegatedElaboration": [
+        "General institutional education, remembrance and recognition of service; no formal medal hierarchy, ceremonial practices by name or new insignia introduced.",
+        "Steel helmet and mobility rationale already documented in rifleman source ledger; no new personal equipment allocations."
+      ],
+      "withheld": [
+        "Original approved insignia and uniform artwork not present as image files in repository; no visual reproduction or gallery alteration. Exact uniform colours beyond established officer shoulder boards, fabric patterns, ceremonial dress, formal honours and medals, named ceremonies, oaths, march music, heraldic colour specifications and individual insignia geometry not established. Emblem description retained from prior attributed author-summary record, not independently verified against original image."
+      ]
+    },
+    "A11": {
+      "status": "implemented",
+      "newArticles": [],
+      "revisedArticles": [
+        "archon-armed-forces"
+      ],
+      "establishedBasis": [
+        "A02–A10 article corpus and supplementary A09.1/A09.2 establishments; existing flagship narrative, historical events, grade conventions and author-defined service terms.",
+        "Directly inspected supporting articles for authority, recruitment, formation, personnel, communication, service and material culture statements."
+      ],
+      "editorialActions": [
+        "Strengthened opening and infobox; reordered wartime history around 1616–1620 dates; incorporated existing formation and command summaries, branch functions, service obligation table, support institutions, equipment and rank descriptions; preserved related article graph and source chronology.",
+        "Retained conditional reference strengths rather than representing these as universal; no new lore or model specifications introduced."
+      ],
+      "withheld": [
+        "Original emblem/uniform artwork remains unverified; total national military strength, named formations, exact model complements and undisclosed service or mobilisation details remain unspecified."
+      ],
+      "bodyWordCounts": {
+        "before": 3255,
+        "after": 4071
+      }
+    }
+  }
+}
