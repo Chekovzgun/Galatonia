@@ -636,7 +636,7 @@ assert.ok(loreticianFirearmsSource.includes('/Galatonia/articles/loretician-magi
 
 const loreticianArtillerySource = await sourceArticle('loretician-artillery-and-military-magic');
 assert.match(refinementLedger['loretician-artillery-and-military-magic'].editorialRecord, /artillery corps as a subset of the Mage Corps/);
-assert.match(loreticianArtillerySource, /precise command relationship between the artillery corps and the Mage Corps remains unconfirmed/);
+assert.match(loreticianArtillerySource, /artillery corps is a subdivision of the Mage Corps/);
 assert.match(loreticianArtillerySource, /in place of conventional infantry mortars/);
 assert.match(loreticianArtillerySource, /conventional towed equipment/);
 assert.ok(loreticianMilitarySource.includes('/Galatonia/articles/loretician-artillery-and-military-magic/'));
@@ -1454,3 +1454,17 @@ assert.match(loreticianFirearmsSource,/established industrial interests/);
 assert.match(loreticianAmmunitionSource,/Enhanced projectile velocity/);
 assert.match(firearmsSource,/magical-firearm-engineering/);
 console.log('Verified T05 magical-industrial distinctions and source-based mana requirements.');
+
+// T06: recovered artillery classifications and Loretician institutional relationship.
+assert.match(artillerySource,/Archon land forces principally employ towed artillery/);
+assert.match(artillerySource,/limited number of compact tracked self-propelled artillery platforms resembling mortars/);
+assert.match(artillerySource,/self-propelled artillery mounted on Golems/);
+assert.match(artillerySource,/guns and howitzers are mounted on the fortified walls of surface cities/);
+assert.match(artillerySource,/small number of wheeled towed howitzers supplied by Dwarven manufacturers/);
+assert.match(loreticianMilitarySource,/artillery corps forms part of the Mage Corps/);
+assert.match(gnomishMilitaryGolemsSource,/Self-propelled artillery mounted on Golems/);
+assert.match(algonianEquipmentSource,/favours man-portable field guns/);
+const provenanceT06 = JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8')).workPackages.T06;
+assert.equal(provenanceT06.revisedArticles.length,9);
+assert.equal(provenanceT06.sources.length,4);
+console.log('Verified T06 national artillery traditions and Mage Corps relationship.');

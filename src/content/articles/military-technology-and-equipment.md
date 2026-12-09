@@ -57,6 +57,10 @@ During the [standardisation of firearms and artillery](/Galatonia/history/#event
 
 The principal firearms traditions combine conventional mechanical engineering with differing applications of magic and extraordinary metallurgy. Dwarven workshops manufacture firearms and ammunition for domestic and foreign customers, Gnomish enterprises favour construct-mounted equipment, and the Archon and Loretician industries follow distinct approaches to magical integration. Rifle designers commonly converge around 7.62 mm calibres, without a universal ammunition standard. See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) for the international comparison and [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/) for the distinct applications of magic.
 
+## Artillery traditions
+
+The Archon Sphere and Loretician Empire principally employ towed artillery. Gnomish organisations favour Golem-mounted self-propelled artillery, while the Misan Republic possesses a limited number of compact tracked platforms. Dwarven militias employ static guns and howitzers on their city walls; Algonia favours portable field guns and also commissions Dwarven towed howitzers. Mermaid biological artillery predates gunpowder. See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/).
+
 ## Comparative equipment traditions
 
 | Civilisation | Characteristics |

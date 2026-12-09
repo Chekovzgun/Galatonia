@@ -7,7 +7,7 @@ infobox:
   "Civilisation": "Loretician Empire"
   "Principal artillery category": "Conventional towed artillery"
   "Magical discipline": "Incantation Magic"
-  "Institutional association": "Mage Corps"
+  "Institutional association": "Artillery corps within the Mage Corps"
   "Infantry mortar tradition": "Mage Corps substitutes for conventional infantry mortars"
   "Named artillery models": "Not established"
 related:
@@ -27,11 +27,11 @@ related:
 
 Loretician artillery consists principally of conventional towed equipment incorporating [Incantation Magic](/Galatonia/articles/incantation-magic/). Magical ignition and earth-based magical support distinguish this tradition from conventional artillery elsewhere in the Known World.
 
-Named models and introduction dates remain unknown.
+The equipment combines conventional artillery with magical functions performed by the Empire's military specialists.
 
 ## Artillery and the Mage Corps
 
-The Mage Corps provides infantry support in place of conventional infantry mortars. The precise command relationship between the artillery corps and the Mage Corps remains unconfirmed.
+The Mage Corps provides infantry support in place of conventional infantry mortars. The artillery corps is a subdivision of the Mage Corps. Its personnel operate the Empire's artillery equipment, while the Mage Corps also provides magical infantry support. The two responsibilities are distinct.
 
 The integration of magical specialists reflects the established social position of mages in the Empire's predominantly Elven society. See [Loretician Military Institutions and Mage Corps](/Galatonia/articles/loretician-military-institutions/) for the institutional context.
 

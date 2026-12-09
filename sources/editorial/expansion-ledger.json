@@ -301,6 +301,48 @@
       "withheld": [
         "Exact mana thresholds, cartridge specifications, performance figures, manufacturing procedures, invention dates, named companies and political factions, detailed conversion proposals."
       ]
+    },
+    "T06": {
+      "revisedArticles": [
+        "artillery-of-the-known-world",
+        "loretician-artillery-and-military-magic",
+        "loretician-military-institutions",
+        "misan-military-equipment",
+        "gnomish-military-golems",
+        "dwarven-defensive-equipment",
+        "algonian-military-equipment",
+        "archon-military-equipment",
+        "military-technology-and-equipment"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:36:02",
+          "decision": "Loretician and Archon towed artillery, limited compact tracked Misan self-propelled mortar-like pieces, Gnomish Golem-mounted self-propelled artillery."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:37:43",
+          "decision": "Dwarven static guns and howitzers on surface-city castle walls; communal defence rather than conventional standing military."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:39:32",
+          "decision": "Algonian man-portable field guns and a few wheeled towed howitzers supplied by Dwarves."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:00:28",
+          "decision": "Loretician artillery corps is part of Mage Corps; Mage Corps substitutes for infantry mortars; Incantation Magic and earth-based magical assistance."
+        }
+      ],
+      "withheld": [
+        "Model names, weapon specifications, manufacturing procedures, performance characteristics, exact inventories, establishment sizes and dates. Original Phase II withholding records remain as historical provenance; T06 resolves the towed and self-propelled categories and the Mage Corps relationship."
+      ]
     }
   }
 }

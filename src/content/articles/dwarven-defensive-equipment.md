@@ -24,7 +24,7 @@ related:
 
 ## Defensive traditions
 
-Dwarven communities favour shotguns, cannons, artillery and conventional bombs for the ground-based defence of their surface cities. Their equipment is maintained by local militias and varies between autonomous city-states.
+Dwarven communities favour shotguns, cannons, artillery and conventional bombs for the ground-based defence of their surface cities. Their equipment is maintained by local militias and varies between autonomous city-states. Static guns and howitzers are mounted on the fortified walls of surface cities, in keeping with the communal defensive orientation of Dwarven military institutions.
 
 See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) and [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) for comparative context.
 

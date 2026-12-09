@@ -50,6 +50,10 @@ Conventional mechanical systems and selected applications of Inked Magic charact
 
 The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) article distinguishes institutional administration from the responsibilities of individual formations. For the wider comparative context, see [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) and [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/).
 
+## Artillery
+
+Towed artillery is the principal artillery category of the Archon land forces. Specialised artillery battalions form part of the regimental organisation, while infantry battalions possess their own support elements. These formations are organisationally distinct.
+
 ## Infantry and support equipment
 
 The established infantry organisation distinguishes Riflemen Teams, Heavy Gun Teams and specialist teams. The [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/), [Archon Heavy Gun Teams](/Galatonia/articles/archon-heavy-gun-teams/) and [Archon Specialist Platoon](/Galatonia/articles/archon-specialist-platoon/) record these institutions independently of the individual equipment references.

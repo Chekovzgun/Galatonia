@@ -40,7 +40,7 @@ Operators receive live images from the construct's magical visual receptors thro
 
 ## Military equipment
 
-Gnomish engineers integrate firearms into directly controlled Golems and mobile weapon platforms. Individual weapon use is comparatively limited, reflecting the physical limitations of Gnomish personnel and the prominence of remotely operated machinery. Tracked artillery constructs are described in provisional accounts; their formal classifications and named models remain unconfirmed.
+Gnomish engineers integrate firearms into directly controlled Golems and mobile weapon platforms. Individual weapon use is comparatively limited, reflecting the physical limitations of Gnomish personnel and the prominence of remotely operated machinery. Self-propelled artillery mounted on Golems is characteristic of the Gnomish artillery tradition. Its development and procurement occur within the decentralised institutions of Gnomish civilisation.
 
 See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) for comparative context.
 

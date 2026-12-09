@@ -39,6 +39,8 @@ The Mage Corps provides magical support within the Loretician military. Mages pe
 
 The Empire employs the Mage Corps in lieu of infantry mortars. This distinction concerns infantry support; it does not establish the absence of conventional artillery throughout the Empire.
 
+The artillery corps forms part of the Mage Corps and is responsible for the Empire's artillery tradition. The Mage Corps therefore encompasses both artillery personnel and magical infantry support.
+
 The institutional importance of the Mage Corps reflects the respected position of mages and the predominantly Elven magical tradition of Loretician society. Its personnel strength, formal subdivisions, command grades, recruitment arrangements and precise relationship to conventional formations remain unconfirmed.
 
 ## Magical and conventional technology
