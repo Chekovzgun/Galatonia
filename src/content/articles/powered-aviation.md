@@ -26,6 +26,7 @@ related:
   - industrial-development-and-technical-exchange
   - archon-armed-forces
   - military-transport-and-mechanisation
+  - archon-aerial-forces
 ---
 **Powered aviation** comprises the technologies developed to sustain and propel aircraft within the Known World. Its emergence is dated to 1551–1575 A.Di., when Gnomish aerodynamic experimentation and Dwarven engine technology contributed to the development of powered aircraft.
 
@@ -99,7 +100,7 @@ Aircraft became an increasingly important element of continental military modern
 
 The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. accelerated the development of aircraft performance, communications and aviation doctrine. This period saw the emergence of specialised fighter and bomber roles and the use of aircraft in reconnaissance, interception and bombing.
 
-Subsequent combined-arms development and mechanisation increased the importance of aircraft within military institutions. Aviation development continued during the mechanised arms race of 1721–1740 A.Di.
+The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) developed as a distinct service through the gradual consolidation of military aviation administration. Subsequent combined-arms development and mechanisation increased the importance of aircraft within military institutions. Aviation development continued during the mechanised arms race of 1721–1740 A.Di.
 
 ## Contemporary significance
 

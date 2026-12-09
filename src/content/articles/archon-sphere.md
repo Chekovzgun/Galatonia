@@ -55,6 +55,7 @@ related:
   - firearms-of-the-known-world
   - archon-military-equipment
   - algonian-military-equipment
+  - archon-aerial-forces
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/). It is governed by a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -139,6 +140,10 @@ The land forces are organised into platoons, companies, battalions, [regiments](
 The standard infantry company comprises 140 military personnel and the standard infantry battalion comprises 1,118, excluding seconded Faith Healers. A typical regiment comprises three infantry and two specialised battalions, while each division contains four regiments. Higher formation strengths vary; Field Army Headquarters are staff-based institutions rather than a further permanent standardised formation.
 
 [Archon infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/) emphasises sustained firepower in support of manoeuvre. The forces maintain their own [rank structure and uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) and employ a range of [military equipment](/Galatonia/articles/archon-military-equipment/).
+
+### Aerial forces
+
+The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) administer military aviation as a distinct service, drawing upon the Sphere's hybrid propeller-driven aviation industry. Its historical development was accelerated by the Air War of 1616 A.Di. The service encompasses flying formations and the associated technical, airfield and training establishments under GHQ coordination.
 
 ## International relations
 

@@ -89,6 +89,31 @@
         "Divisional Support Regiment and Corps Sustainment Regiment remain deferred at author's direction. No new establishment tables for specialised battalions or higher headquarters, no fixed strength for regiment, division, corps or field army.",
         "Provisional individual staff/team allocations in company headquarters, battalion directorates, combat support and logistics remain provisional; not promoted based on unverified prior-chat summaries. Higher command titles and ranks remain open."
       ]
+    },
+    "A05": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-aerial-forces"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-sphere",
+        "powered-aviation",
+        "volume-engine",
+        "military-institutions"
+      ],
+      "establishedBasis": [
+        "Aerial branch under GHQ; Volume Engine hybrid propeller propulsion; emergence of powered flight 1551–1575; Air War 1616; postwar aviation development; universal racial eligibility."
+      ],
+      "delegatedElaboration": [
+        "Early aviation as experimental and technical activity; post-1620 consolidation of aviation into distinct service without assigning founding date.",
+        "Squadrons as principal flying formations, groups for higher administration, distinct airfield, technical and training establishments; variable sizes.",
+        "Air defence, reconnaissance, aerial support, transport and aviation administration; flying and ground professional roles; branch qualifications within GHQ standards."
+      ],
+      "withheld": [
+        "Precise service founding date, appointment titles and ranks, personnel and aircraft inventories, squadron sizes, aircraft models and specifications, named airfields, detailed operational doctrine."
+      ]
     }
   }
 }

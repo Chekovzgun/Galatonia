@@ -37,7 +37,7 @@ try {
     await pf.options({baseUrl:'/Galatonia/',bundlePath:'/Galatonia/pagefind/'});
     const catalogue = await pf.search(null,{filters:{Type:'Article'}});
     const docs = await Promise.all(catalogue.results.map(x=>x.data()));
-    const queries = ['Aux Letter Sender','Concordant Calendar','Algion','Ka12 RICA','Thalassian Concord','World Tree','Communications Technology','Magical Visual Transmission','Magical Firearm Engineering','Magical Artillery Ammunition','Anti-Armour Technology','Weight-Reduction Technology','Formulaic Computation','Remote Machinery and Control','Mana Density Mapping'];
+    const queries = ['Aux Letter Sender','Concordant Calendar','Algion','Ka12 RICA','Thalassian Concord','World Tree','Communications Technology','Magical Visual Transmission','Magical Firearm Engineering','Magical Artillery Ammunition','Anti-Armour Technology','Weight-Reduction Technology','Formulaic Computation','Remote Machinery and Control','Mana Density Mapping','Archon Aerial Forces'];
     const hits = {};
     for (const q of queries) {
       const s = await pf.search(q);

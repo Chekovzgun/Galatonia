@@ -44,6 +44,7 @@ related:
   - mesomaic-military-institutions
   - thalassian-military-institutions
   - military-technology-and-equipment
+  - archon-aerial-forces
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -94,7 +95,7 @@ See [Science and Technology of the Known World](/Galatonia/articles/science-and-
 
 The Archon Sphere maintains an established national defence institution incorporating land, maritime and aerial branches. Constitutional authority rests with the Matriarch Council, presided over by the Archon. General Headquarters implements national defence policy and oversees military administration, institutional training, doctrine, mobilisation, procurement and coordination between branches. Professional service authorities administer their respective branches, distinct from constitutional authority and field command.
 
-The Archon land forces possess a hierarchy of infantry formations, specialist formations and staff headquarters. The standard infantry battalion contains seven companies, while regiment and division organisation reflects the established infantry-heavy structure.
+The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) constitute a distinct aviation service with flying, airfield, technical and training establishments, coordinated with other branches through GHQ. The Archon land forces possess a hierarchy of infantry formations, specialist formations and staff headquarters. The standard infantry battalion contains seven companies, while regiment and division organisation reflects the established infantry-heavy structure.
 
 ### Loretician Empire
 
@@ -138,6 +139,7 @@ Their collective representation coexists with the autonomy of individual Matriar
 | --- | --- |
 | [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) | Service branches and institutional hierarchy |
 | [Archon General Headquarters](/Galatonia/articles/archon-general-headquarters/) | National defence, service coordination and mobilisation |
+| [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) | Military aviation and service establishments |
 | [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) | Rank hierarchy, insignia and uniform distinctions |
 | [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/) | General organisational and doctrinal principles |
 | [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) | 27-person establishment and team structure |

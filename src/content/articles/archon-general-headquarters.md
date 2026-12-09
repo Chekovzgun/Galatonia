@@ -21,6 +21,7 @@ related:
   - archon-military-ranks-and-uniforms
   - archon-infantry-doctrine
   - archon-corps-and-field-army-headquarters
+  - archon-aerial-forces
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -81,7 +82,7 @@ Field Army Headquarters are staff-based institutions, generally housed within th
 
 ## Inter-service responsibilities
 
-General Headquarters oversees the land, maritime and aerial branches of the Archon military. Its role as a point of inter-service coordination is an explicit part of the established institutional remit.
+General Headquarters oversees the land, maritime and aerial branches of the Archon military. Its role as a point of inter-service coordination is an explicit part of the established institutional remit. The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) administer their own aviation establishments and professional qualifications within the common military framework. GHQ coordinates aviation requirements with national defence policy and the requirements of the other branches.
 
 ## Historical context
 

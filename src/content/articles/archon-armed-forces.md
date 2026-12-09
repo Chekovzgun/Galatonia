@@ -32,6 +32,7 @@ related:
   - archon-corps-and-field-army-headquarters
   - archon-military-communications
   - archon-military-equipment
+  - archon-aerial-forces
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -93,7 +94,7 @@ By 1762 A.Di., infantry remained the foundation of the land-force establishment,
 | --- | --- |
 | Land forces | Infantry and specialised formations, from platoons through corps. |
 | Maritime forces | Maritime service branch within the national military institution. |
-| Aerial forces | Aerial service branch within the national military institution. |
+| [Aerial forces](/Galatonia/articles/archon-aerial-forces/) | Military aviation, air defence, aerial support and aviation establishments. |
 
 ## Constitutional authority
 
@@ -150,6 +151,12 @@ The standard [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/
 A typical regiment incorporates three standard Infantry Battalions, together accounting for 3,354 military personnel in its infantry battalion component alone. Its two specialised battalions and separate Regimental Headquarters are additional to that subtotal. A division containing four regiments of this typical composition would consequently contain twelve standard Infantry Battalions and eight specialised battalions, with 13,416 military personnel in the infantry battalion component alone. These are conditional arithmetic subtotals, not standard regimental or divisional strengths; the specialised composition and headquarters establishments vary.
 
 A division ordinarily has responsibility for a battlefront or broad area of operations and may undertake major assignments in lieu of a corps or field army. Corps comprise multiple divisions without a universal number. [Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/) are staff institutions, usually accommodated within an existing constituent corps structure. Their relationship with General Headquarters reflects the distinction between wartime field command and continuing national administration.
+
+## Aerial forces
+
+The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) constitute the distinct aviation service of the Sphere. Their historical development followed the emergence of powered aviation in 1551–1575 A.Di., the Air War of 1616 A.Di. and the subsequent consolidation of military aviation administration. The service draws on the Archon hybrid propeller-driven Volume Engine tradition.
+
+Flying formations are distinguished from airfield, technical and training establishments. Squadrons constitute the principal flying formations, with groups providing higher administrative coordination. The service includes flying personnel and the professional ground personnel necessary to administer and sustain aviation. Its administrative identity remains distinct from that of the land forces, while GHQ coordinates its responsibilities with the other services.
 
 ## Military administration and technology
 

@@ -1587,3 +1587,13 @@ assert.match(await sourceArticle('archon-division'),/13,416 military personnel, 
 assert.match(archonLandA04,/conditional arithmetic subtotals, not standard regimental or divisional strengths/);
 assert.match(await sourceArticle('archon-infantry-battalion'),/three other companies account for 558/);
 console.log('Verified E01 A04 land-force hierarchy and conditional establishment subtotals.');
+
+// E01 A05 — aerial-service institutional scope and chronological continuity.
+const aerialA05 = await sourceArticle('archon-aerial-forces');
+assert.match(aerialA05,/Air War.*1616 A\.Di\./);
+assert.match(aerialA05,/Squadrons constitute the principal flying formations/);
+assert.match(aerialA05,/distinct service rather than a collection of aircraft/);
+assert.match(aerialA05,/Racial bars do not restrict service or commissioned rank/);
+assert.match(aerialA05,/hybrid propeller-driven/);
+assert.match(await sourceArticle('archon-armed-forces'),/## Aerial forces/);
+console.log('Verified E01 A05 aerial-service history and institutional organisation.');

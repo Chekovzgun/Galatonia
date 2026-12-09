@@ -1,0 +1,92 @@
+---
+title: "Archon Aerial Forces"
+summary: "The aerial service branch of the Archon Armed Forces, responsible for military aviation, air defence, aerial support and the administration of aviation establishments."
+section: military
+status: placeholder
+infobox:
+  "Civilisation": "Archon Sphere"
+  "Parent institution": "Archon Armed Forces"
+  "National coordination": "General Headquarters"
+  "Historical origins": "Early powered aviation, late sixteenth century A.Di."
+  "Major historical development": "Air War of 1616 A.Di."
+  "Aviation tradition": "Hybrid propeller-driven Volume Engine"
+  "Reference year": "1762 A.Di."
+related:
+  - archon-armed-forces
+  - archon-general-headquarters
+  - archon-sphere
+  - powered-aviation
+  - volume-engine
+  - military-institutions
+---
+The **Archon Aerial Forces** constitute the aerial service branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The service provides military aviation and administers its associated flying and ground establishments. Its responsibilities include air defence, reconnaissance, aerial support and military transportation. It combines the Sphere's aviation engineering tradition with the professional and multiracial character of the wider military institution.
+
+The Aerial Forces are a distinct service rather than a collection of aircraft owned exclusively by the land forces. They operate within the national defence policy of the Matriarch Council and the common institutional framework of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).
+
+## History
+
+### Origins of military aviation
+
+The [emergence of powered aviation](/Galatonia/history/#event-161) in 1551–1575 A.Di. created a new field of military activity. Gnomish experimentation and Dwarven engine technology contributed to early aircraft development. The original Gnomish approach combined weightlessness inscriptions and mana propulsion but faced limitations of scale. Archon developed the hybrid propeller-driven [Volume Engine](/Galatonia/articles/volume-engine/) to support greater thrust and larger operations.
+
+Military interest in aviation increased during the [mechanisation of military transport](/Galatonia/history/#event-163) of 1576–1600 A.Di. Early military aviation developed as an experimental and technical activity before acquiring a distinct administrative identity. The [Loretician–Archon arms race](/Galatonia/history/#event-165) of 1601–1611 A.Di. accelerated investment in aircraft and their supporting establishments.
+
+### Second Loretician–Archon War
+
+The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. established reconnaissance, interception and bombing as important military aviation roles. The emergence of specialised fighter and bomber roles increased the need for trained aviation personnel, dedicated maintenance and an institutional approach to aircraft administration.
+
+The experience of the Second Loretician–Archon War and the subsequent armistice of 1620 A.Di. encouraged the consolidation of the aviation establishment into a distinct service. Its independent administrative identity developed alongside its continuing responsibilities to the other branches. This development did not displace the infantry-first character of the land forces.
+
+### Postwar development
+
+The [expansion of aviation](/Galatonia/history/#event-180) in 1666–1685 A.Di. improved aircraft reliability and performance and expanded the industrial base supporting flight. The [debate over modern warfare](/Galatonia/history/#event-182) of 1686–1700 A.Di. encompassed the place of airpower within the military. During the [mechanised arms race](/Galatonia/history/#event-186) of 1721–1740 A.Di., aircraft and modern communications became increasingly important to military establishments.
+
+By 1762 A.Di., the Aerial Forces possess a distinct service identity under the coordination of GHQ.
+
+## Institutional responsibilities
+
+| Function | Institutional scope |
+| --- | --- |
+| Air defence | Defence of the Sphere against hostile aviation |
+| Reconnaissance | Provision of aerial observation and information to the military |
+| Aerial support | Military aviation capabilities supporting the wider Armed Forces |
+| Military transportation | Movement of personnel, correspondence and suitable supplies by air |
+| Aviation administration | Management of flying personnel, airfields, aircraft, instruction and technical support |
+
+The service maintains its own professional aviation standards within the common military framework. Cooperation with the land and maritime services is coordinated through GHQ. The assignment of aerial support to another service does not in itself transfer responsibility for the administration of aviation personnel or aircraft.
+
+## Organisation
+
+The Aerial Forces distinguish flying formations from the ground establishments necessary to administer and sustain military aviation. Squadrons constitute the principal flying formations; groups provide higher administrative coordination where several squadrons share an institutional responsibility. The size and composition of flying formations vary according to their aircraft and personnel requirements.
+
+Airfield establishments are responsible for the administration of aviation facilities and the provision of supporting services. Their personnel are not necessarily counted within a flying squadron. Training establishments maintain aviation instruction and professional qualifications. Technical establishments are concerned with aircraft maintenance, inspection and the continued suitability of equipment for service.
+
+The service authority oversees these establishments under national military policy. It does not reproduce the land forces' platoon-to-corps hierarchy as a universal flying organisation. The same military grades may be used in different professional appointments without implying identical establishment sizes or duties.
+
+## Personnel and professional qualifications
+
+The service includes pilots, other flying personnel, engineering and maintenance specialists, communications personnel, administrative staff, medical personnel and personnel responsible for the upkeep of aviation facilities. Flying personnel are only one component of the service's professional establishment.
+
+Appointment to aviation duties depends on professional aptitude, medical suitability and the qualifications appropriate to the appointment. Racial bars do not restrict service or commissioned rank. The service is subject to the same GHQ professional assessment and institutional integration principles as the other branches.
+
+Aviation instruction distinguishes flying qualifications from military rank. Technical personnel pursue qualifications appropriate to their own responsibilities rather than being treated as an extension of pilot training. The service's training institutions operate within GHQ's wider standards for military education.
+
+## Aircraft and aviation industry
+
+Archon military aviation draws upon the [Volume Engine](/Galatonia/articles/volume-engine/) tradition of hybrid propeller-driven propulsion. Gnomish magical engineering and Dwarven mechanical expertise form part of the wider industrial background of the Sphere's aviation capabilities. Aircraft design and manufacture are distinct from the administration of the service that employs them.
+
+Fighter, bomber, reconnaissance and transport roles represent differing aviation requirements. These categories do not establish a universal aircraft configuration, crew size or formation strength. The expense and limited passenger capacity of civilian aircraft do not establish military aircraft specifications.
+
+The [Powered Aviation](/Galatonia/articles/powered-aviation/) article describes the broader technical history and civilian applications of flight.
+
+## Ground establishments and sustainment
+
+Military aviation depends upon airfields, workshops, storage and administrative facilities. Aircraft inspection and maintenance are specialised professional responsibilities, supported by industrial manufacturers and the military's logistical institutions. Conventional materials, mechanical components and the requirements of magical engineering belong to the same sustainment establishment.
+
+Aviation facilities also require communications, medical services and training infrastructure. Conventional radio and written Aux communications serve distinct functions within the wider Archon military communication system. The existence of magical propulsion does not remove the requirement for material and mana sustainment.
+
+## Relationship with General Headquarters
+
+The service's professional leadership administers aviation establishments and advises GHQ on aviation requirements. GHQ retains national responsibility for defence policy implementation, procurement oversight, institutional training, mobilisation and coordination between branches. Senior appointments follow the military's common assessment and constitutional approval arrangements.
+
+The Aerial Forces retain their distinct professional identity within a unified multiracial armed institution. They contribute to national defence without constituting a separate constitutional authority.

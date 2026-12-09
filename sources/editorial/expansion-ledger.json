@@ -332,6 +332,46 @@
       "withheld": [
         "Original full codices not recovered; formal system designation, invention and deployment dates, precise administrative relationship with Mage Corps, surveyed range, resolution, signal behaviour and equipment specifications remain unspecified. The four-mage arrangement is confirmed for the military system, not all civilian surveying operations."
       ]
+    },
+    "archon-aerial-forces": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-sphere",
+        "powered-aviation",
+        "volume-engine",
+        "military-institutions"
+      ],
+      "workPackage": "E01 A05",
+      "sources": [
+        {
+          "source": "Master chronology",
+          "events": [
+            "event-161",
+            "event-163",
+            "event-165",
+            "event-170",
+            "event-174",
+            "event-180",
+            "event-182",
+            "event-186"
+          ],
+          "decision": "Preserved dated aviation and industrial development."
+        },
+        {
+          "source": "Existing Powered Aviation, Volume Engine and GHQ articles",
+          "decision": "Hybrid propeller engineering, separate service branches, common national military administration."
+        },
+        {
+          "source": "Author's delegated creative discretion in A02 and continuation instruction",
+          "decision": "Distinct service history, broad flying and ground establishment organisation, professional personnel and support functions."
+        }
+      ],
+      "withheld": [
+        "Precise service founding date, appointment titles and ranks, personnel and aircraft inventories, squadron sizes, aircraft models and specifications, named airfields, detailed operational doctrine."
+      ]
     }
   },
   "workPackages": {
