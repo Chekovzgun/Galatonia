@@ -6,7 +6,9 @@ status: placeholder
 infobox:
   "Civilisation": "Archon Sphere"
   "Organisational level": "Division"
-  "Constituent regiments": "4"
+  "Principal regiments": "4"
+  "Additional support regiment": "1 Divisional Support Regiment"
+  "Divisional headquarters": "600 military personnel"
   "Superior formation": "Corps"
   "Institutional responsibility": "Battlefront or broad area of operations"
   "Personnel establishment": "Not established"
@@ -17,8 +19,9 @@ related:
   - archon-sphere
   - master-historical-chronology
   - archon-corps-and-field-army-headquarters
+  - archon-divisional-support-regiment
 ---
-The **Archon Division** is a land-force formation of the [Archon Sphere](/Galatonia/articles/archon-sphere/) comprising four regiments. It occupies the organisational level between the regiment and corps within the hierarchy of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
+The **Archon Division** is a land-force formation of the [Archon Sphere](/Galatonia/articles/archon-sphere/) comprising four principal regiments and a separate fifth Divisional Support Regiment. It occupies the organisational level between the regiment and corps within the hierarchy of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
 
 The division is ordinarily assigned to a battlefront and is expected to exercise responsibility over a broad area of operations. The organisation also allows a division to be assigned major missions in lieu of a corps or field army.
 
@@ -26,11 +29,13 @@ The division is ordinarily assigned to a battlefront and is expected to exercise
 
 | Component | Established count |
 | --- | ---: |
-| Regiments | 4 |
+| Principal regiments | 4 |
+| Divisional Support Regiment | 1 |
+| Divisional Headquarters | 1 |
 
 The four constituent regiments follow the institutional model described in [Archon Regiment](/Galatonia/articles/archon-regiment/). A typical regiment comprises three infantry battalions and two specialised battalions, but its particular specialised composition may vary.
 
-If all four regiments follow the typical five-battalion arrangement, the division contains twelve infantry and eight specialised battalions. Twelve standard Infantry Battalions account for 13,416 military personnel, excluding seconded Faith Healers. This conditional subtotal does not include specialised battalions, regimental headquarters or other divisional personnel. The four-regiment arrangement does not establish a fixed divisional battalion count or personnel total. Regimental composition varies, and the strength of specialised battalions remains unconfirmed.
+If all four regiments follow the typical five-battalion arrangement, the division contains twelve infantry and eight specialised battalions. Twelve standard Infantry Battalions account for 13,416 military personnel, excluding seconded Faith Healers. This conditional subtotal does not include specialised battalions, regimental headquarters or other divisional personnel. The four principal regiments include four 160-person Regimental Headquarters. Together with the 600-person Divisional Headquarters and the 2,300-person [Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/), the conditional subtotal is 16,956 military personnel before the eight specialised battalions of the four principal regiments. The four-regiment arrangement does not establish a fixed divisional battalion count or personnel total; principal regimental composition varies.
 
 ## Institutional responsibilities
 
@@ -40,7 +45,7 @@ A division may be employed in lieu of a corps or field army for major missions. 
 
 ## Command and headquarters
 
-Detailed divisional command appointments, headquarters establishment and subordinate staff arrangements remain unconfirmed.
+Divisional Headquarters is an independent 600-person staff and support establishment. The Division Commander holds the rank of Major General (MGEN), the Executive Officer is a Brigadier General (BGEN), and the Division Sergeant Major is a Master Sergeant (M.Sgt). Five directorates, D-I through D-V, are each led by a Colonel. Their staffing is administered within the headquarters establishment alongside command and support functions. The headquarters does not form part of the Divisional Support Regiment.
 
 The corps remains the superior formal formation in the established hierarchy. Corps organisation and Field Army Headquarters are treated in [Archon Corps and Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/).
 

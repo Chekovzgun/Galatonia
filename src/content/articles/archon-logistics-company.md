@@ -20,6 +20,8 @@ related:
   - military-transport-and-mechanisation
   - archon-military-equipment
   - archon-military-support-institutions
+  - archon-divisional-support-regiment
+  - archon-specialised-support-battalions
 ---
 The **Archon Logistics Company** is one of the seven companies of the standard [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/). Its standard establishment contains 194 military personnel divided between five independent elements. The company is responsible for the administrative implementation of battalion logistics and is distinct from the battalion's Headquarters Company.
 
@@ -66,7 +68,7 @@ The Logistics Company accounts for 194 of the 1,118 military personnel of the st
 
 The company is an independent component within the battalion establishment, not an independent national logistics authority. Its organisational separation from headquarters does not imply the absence of logistical planning responsibilities within the latter.
 
-The company's separate conventional maintenance and mana sustainment functions belong to the wider [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). The standard infantry battalion allocation does not establish the composition of support organisations in other services or higher formations.
+The company's separate conventional maintenance and mana sustainment functions belong to the wider [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). The standard infantry battalion allocation does not establish the composition of support organisations in other services or higher formations. The permanent [Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/) complements the battalion's support establishment.
 
 ## Historical context
 

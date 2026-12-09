@@ -91,4 +91,4 @@ Enlisted and commissioned personnel follow distinct professional recruitment pat
 
 Rank and appointment must be distinguished from the organisational structures of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The CSM tunic distinction is an example of an appointment marker that does not alter the underlying shoulder rank insignia.
 
-The rank system operates within the institutions of the Archon military, whose national constitutional foundations date from the [foundation of the Archon Sphere](/Galatonia/history/#event-116) in 852 A.Di. The introduction date of the rank system is unknown.
+Higher land-force command appointments include the Colonel commanding a regiment, Major General commanding a division, Lieutenant General commanding a corps and General commanding a Field Army Headquarters. The rank system operates within the institutions of the Archon military, whose national constitutional foundations date from the [foundation of the Archon Sphere](/Galatonia/history/#event-116) in 852 A.Di. The introduction date of the rank system is unknown.

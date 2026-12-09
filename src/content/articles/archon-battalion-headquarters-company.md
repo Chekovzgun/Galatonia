@@ -22,6 +22,7 @@ related:
   - archon-logistics-company
   - archon-military-communications
   - archon-military-support-institutions
+  - archon-specialised-support-battalions
 ---
 The **Archon Battalion Headquarters Company** is the headquarters formation of the standard [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/). Its standard establishment comprises 133 military personnel, distributed between four elements. It incorporates the battalion's principal command appointments and administrative, security, communications and medical personnel.
 
@@ -90,7 +91,7 @@ The total number of attached Faith Healers is unconfirmed. The military establis
 
 See [Faith Magic](/Galatonia/articles/faith-magic/) for the religious and magical context.
 
-The Headquarters Company's administrative, communications and medical responsibilities form part of the broader [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). Its personnel establishment and the separate status of attached Faith Healers apply to the standard Infantry Battalion.
+The Headquarters Company's administrative, communications and medical responsibilities form part of the broader [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). Its personnel establishment and the separate status of attached Faith Healers apply to the standard Infantry Battalion. Higher [specialised support battalions](/Galatonia/articles/archon-specialised-support-battalions/) maintain distinct medical establishments.
 
 ## Historical context
 

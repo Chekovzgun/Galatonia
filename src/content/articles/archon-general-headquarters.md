@@ -27,6 +27,7 @@ related:
   - richvern-military-academy
   - archon-military-training-and-education
   - archon-military-support-institutions
+  - archon-corps-sustainment-regiment
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -91,7 +92,7 @@ The permanent institution continues to oversee doctrine, training, administratio
 
 ## Wartime mobilisation
 
-During wartime, personnel from General Headquarters are drafted and reassigned to Field Army positions.
+During wartime, personnel from General Headquarters are drafted and reassigned to Field Army positions. The Field Army Headquarters staff establishment expands from 45 peacetime appointments to 963 wartime appointments.
 
 Field Army Headquarters are staff-based institutions, generally housed within the existing structure of one of their constituent corps. Their staffing is therefore distinct from the permanent peacetime establishment of General Headquarters. The reassignment of personnel does not transfer GHQ's national constitutional accountability or its continuing responsibilities for military administration. Field headquarters are responsible for the formations placed under their authority; they are not alternative national military administrations.
 

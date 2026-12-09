@@ -143,7 +143,7 @@ Regular military recruitment is based upon voluntary contractual service, with f
 
 The land forces are organised into platoons, companies, battalions, [regiments](/Galatonia/articles/archon-regiment/), [divisions](/Galatonia/articles/archon-division/) and corps. The [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) is the smallest formal tactical unit, with smaller teams organised according to operational requirements.
 
-The standard infantry company comprises 140 military personnel and the standard infantry battalion comprises 1,118, excluding seconded Faith Healers. A typical regiment comprises three infantry and two specialised battalions, while each division contains four regiments. Higher formation strengths vary; Field Army Headquarters are staff-based institutions rather than a further permanent standardised formation.
+The standard infantry company comprises 140 military personnel and the standard infantry battalion comprises 1,118, excluding seconded Faith Healers. A typical regiment comprises three infantry and two specialised battalions, while each division contains four principal regiments and a separate fifth Divisional Support Regiment. Higher formation strengths vary; Field Army Headquarters are staff-based institutions rather than a further permanent standardised formation.
 
 [Archon infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/) emphasises sustained firepower in support of manoeuvre. The forces maintain their own [rank structure and uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) and employ a range of [military equipment](/Galatonia/articles/archon-military-equipment/).
 

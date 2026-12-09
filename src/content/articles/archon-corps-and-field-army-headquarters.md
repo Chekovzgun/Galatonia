@@ -6,7 +6,10 @@ status: placeholder
 infobox:
   "Civilisation": "Archon Sphere"
   "Corps composition": "Multiple divisions"
-  "Standard number of divisions": "Not established"
+  "Standard number of divisions": "Variable"
+  "Corps Headquarters": "1,000 military personnel"
+  "Corps Sustainment Regiment": "3,160 military personnel"
+  "Field Army Headquarters establishment": "45 peacetime; 963 wartime"
   "Field Army Headquarters": "Staff appointments"
   "Headquarters location": "Usually within an existing constituent corps structure"
   "Wartime staffing": "Personnel reassigned from General Headquarters"
@@ -17,6 +20,7 @@ related:
   - archon-general-headquarters
   - archon-sphere
   - master-historical-chronology
+  - archon-corps-sustainment-regiment
 ---
 The **Archon Corps and Field Army Headquarters** represent distinct aspects of higher land-force organisation in the [Archon Sphere](/Galatonia/articles/archon-sphere/). The corps is a formal formation comprising multiple divisions, whereas Field Army Headquarters are large staff-based institutions.
 
@@ -26,7 +30,24 @@ The distinction is significant within the hierarchy of the [Archon Armed Forces]
 
 A corps comprises multiple divisions. Each [Archon Division](/Galatonia/articles/archon-division/) contains four regiments, but the institutional arrangement does not establish a standard number of divisions per corps.
 
-The corps occupies the organisational level above the division. Its constituent divisions retain their own permanent organisation; the assignment of a division to a corps does not establish a universal corps composition or personnel strength. Its precise establishment, headquarters composition, command appointments and personnel strength remain unconfirmed.
+The corps occupies the organisational level above the division. Its constituent divisions retain their own permanent organisation; the assignment of a division to a corps does not establish a universal corps composition or personnel strength. The permanent corps organisation includes a 1,000-person Corps Headquarters and separate 3,160-person [Corps Sustainment Regiment](/Galatonia/articles/archon-corps-sustainment-regiment/). The number of divisions varies.
+
+## Corps Headquarters
+
+| Component | Military personnel | Leadership |
+| --- | ---: | --- |
+| Command appointments | 3 | LTGEN commander; MGEN executive; M.Sgt Corps Sergeant Major |
+| D-I | 96 | Brigadier General |
+| D-II | 96 | Brigadier General |
+| D-III | 128 | Brigadier General |
+| D-IV | 96 | Brigadier General |
+| D-V | 64 | Brigadier General |
+| Security | 140 | — |
+| Communications | 240 | — |
+| General Support | 137 | — |
+| **Total** | **1,000** | — |
+
+The five directorates account for 480 personnel including their leaders. The headquarters remains distinct from the support regiment and its constituent divisions.
 
 ## Field Army Headquarters
 
@@ -34,7 +55,7 @@ Field Army Headquarters are large institutions composed of staff appointments. T
 
 A Field Army Headquarters is usually housed within the existing structure of one of its constituent corps. This arrangement distinguishes the field staff institution from the corps formation that accommodates it. It does not establish a separate permanent headquarters for every corps.
 
-Standard Field Army Headquarters personnel strength, staff directorates, command grades and the number of constituent corps remain unconfirmed.
+The Field Army Headquarters establishment comprises 45 peacetime staff appointments and 963 wartime staff appointments. Its command appointments are a General (GEN) as commander, a Lieutenant General (LTGEN) as executive officer and a Master Sergeant (M.Sgt) as Sergeant Major. Five directorates are led by Major Generals. These figures describe staff appointments rather than a permanent independent field formation. The number of assigned corps varies.
 
 ## Peacetime and wartime staffing
 

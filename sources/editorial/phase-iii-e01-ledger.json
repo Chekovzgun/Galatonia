@@ -227,6 +227,42 @@
         "Existing provisional company and battalion internal allocations are not promoted to confirmed status.",
         "No new religious healing effects, named medical institutions, technical procedures, equipment specifications, precise inventories or support service command titles."
       ]
+    },
+    "A09.1": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-divisional-support-regiment",
+        "archon-corps-sustainment-regiment",
+        "archon-specialised-support-battalions"
+      ],
+      "revisedArticles": [
+        "archon-division",
+        "archon-regiment",
+        "archon-logistics-company",
+        "archon-armed-forces",
+        "military-institutions",
+        "archon-corps-and-field-army-headquarters",
+        "archon-general-headquarters",
+        "archon-battalion-headquarters-company",
+        "archon-combat-support-company",
+        "archon-military-support-institutions",
+        "archon-sphere",
+        "archon-military-ranks-and-uniforms"
+      ],
+      "recoveredDecisions": [
+        "Prior chat retrieval identifies approval 2026-11-24 21:04:39 UTC: RHQ 160, COL/LTC/M.Sgt, five Major-led directorates 12/12/16/12/8, security 27, communications 40, general support 30.",
+        "Prior chat retrieval identifies approval 21:10:49 and 21:13:03 UTC: DSR fifth separate regiment; Supply, Transportation, Maintenance and Recovery, Medical, Mana Sustainment; manpower deferred.",
+        "Prior chat retrieval identifies approval 21:11:22 UTC: DHQ 600, MGEN/BGEN/M.Sgt and five Colonel-led directorates.",
+        "Prior chat retrieval identifies approval 21:15:03–21:15:14 UTC: permanent CSR; CHQ 1,000, LTGEN/MGEN/M.Sgt, five BGEN-led directorates 96/96/128/96/64, security 140, communications 240, general support 137; FAHQ 45/963, GEN/LTGEN/M.Sgt and five MGEN-led directorates. Retrieval summaries rather than transcript quotations."
+      ],
+      "delegatedElaboration": [
+        "DSR 2,300 and CSR 3,160 personnel, each 160 RHQ and five specialist battalions; new functional company establishments.",
+        "Conditional division subtotal 13,416 + 640 + 600 + 2,300 = 16,956, excluding eight principal-regiment specialised battalions and seconded Faith Healers."
+      ],
+      "withheld": [
+        "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments.",
+        "DHQ and FAHQ internal staff distributions not recovered; no purported prior approval invented."
+      ]
     }
   }
 }

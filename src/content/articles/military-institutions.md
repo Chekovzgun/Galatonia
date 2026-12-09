@@ -49,6 +49,9 @@ related:
   - archon-military-personnel-and-recruitment
   - archon-military-training-and-education
   - archon-military-support-institutions
+  - archon-divisional-support-regiment
+  - archon-corps-sustainment-regiment
+  - archon-specialised-support-battalions
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -150,6 +153,9 @@ Their collective representation coexists with the autonomy of individual Matriar
 | [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/) | Contractual service, officer entry and personnel administration |
 | [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) | Common professional education and branch qualifications |
 | [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/) | Logistical, engineering, medical, communications and technical administration |
+| [Archon Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/) | Fifth divisional regiment; 2,300 military personnel |
+| [Archon Corps Sustainment Regiment](/Galatonia/articles/archon-corps-sustainment-regiment/) | Permanent corps support regiment; 3,160 military personnel |
+| [Archon Specialised Support Battalions](/Galatonia/articles/archon-specialised-support-battalions/) | Divisional and corps battalion establishments |
 | [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) | Rank hierarchy, insignia and uniform distinctions |
 | [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/) | General organisational and doctrinal principles |
 | [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) | 27-person establishment and team structure |

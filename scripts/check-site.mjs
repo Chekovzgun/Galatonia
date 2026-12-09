@@ -1644,3 +1644,19 @@ assert.match(supportA09,/conventional voice radio from written Aux communication
 assert.match(supportA09,/rather than constituting additional independent service branches/);
 assert.match(await sourceArticle('archon-armed-forces'),/## Military support institutions/);
 console.log('Verified E01 A09 institutional support and retained personnel and communications distinctions.');
+
+// E01 A09.1 — support establishments.
+const dsrA091 = await sourceArticle('archon-divisional-support-regiment');
+const csrA091 = await sourceArticle('archon-corps-sustainment-regiment');
+const sbA091 = await sourceArticle('archon-specialised-support-battalions');
+assert.match(dsrA091,/\*\*2,300\*\*/);
+assert.match(csrA091,/\*\*3,160\*\*/);
+assert.match(sbA091,/\*\*2,140\*\*/);
+assert.match(sbA091,/\*\*3,000\*\*/);
+assert.equal(160+420+620+440+360+300,2300);
+assert.equal(160+600+800+600+500+500,3160);
+assert.equal(3+12+12+16+12+8+27+40+30,160);
+assert.equal(3+96+96+128+96+64+140+240+137,1000);
+assert.equal(13416+4*160+600+2300,16956);
+assert.match(await sourceArticle('archon-division'),/16,956 military personnel/);
+assert.match(await sourceArticle('archon-corps-and-field-army-headquarters'),/45 peacetime staff appointments and 963 wartime staff appointments/);

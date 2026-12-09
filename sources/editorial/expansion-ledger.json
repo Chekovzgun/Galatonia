@@ -529,6 +529,86 @@
         "Existing provisional company and battalion internal allocations are not promoted to confirmed status.",
         "No new religious healing effects, named medical institutions, technical procedures, equipment specifications, precise inventories or support service command titles."
       ]
+    },
+    "archon-divisional-support-regiment": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-division",
+        "archon-regiment",
+        "archon-logistics-company",
+        "archon-armed-forces",
+        "military-institutions",
+        "archon-corps-sustainment-regiment",
+        "archon-specialised-support-battalions"
+      ],
+      "workPackage": "E01 A09.1",
+      "sources": [
+        {
+          "source": "Recovered Archon Military Lore conversation, 2026-11-24",
+          "decision": "DSR fifth separate regiment, five permanent battalions; CSR permanent formation and support remit; manpower previously deferred."
+        },
+        {
+          "source": "Current author instruction to complete deferred institutions and delegated discretion",
+          "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+        }
+      ],
+      "withheld": [
+        "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
+      ]
+    },
+    "archon-corps-sustainment-regiment": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-corps-and-field-army-headquarters",
+        "archon-general-headquarters",
+        "archon-armed-forces",
+        "military-institutions",
+        "archon-divisional-support-regiment",
+        "archon-specialised-support-battalions"
+      ],
+      "workPackage": "E01 A09.1",
+      "sources": [
+        {
+          "source": "Recovered Archon Military Lore conversation, 2026-11-24",
+          "decision": "DSR fifth separate regiment, five permanent battalions; CSR permanent formation and support remit; manpower previously deferred."
+        },
+        {
+          "source": "Current author instruction to complete deferred institutions and delegated discretion",
+          "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+        }
+      ],
+      "withheld": [
+        "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
+      ]
+    },
+    "archon-specialised-support-battalions": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-logistics-company",
+        "archon-battalion-headquarters-company",
+        "archon-combat-support-company",
+        "archon-armed-forces",
+        "military-institutions",
+        "archon-divisional-support-regiment",
+        "archon-corps-sustainment-regiment"
+      ],
+      "workPackage": "E01 A09.1",
+      "sources": [
+        {
+          "source": "Recovered Archon Military Lore conversation, 2026-11-24",
+          "decision": "DSR fifth separate regiment, five permanent battalions; CSR permanent formation and support remit; manpower previously deferred."
+        },
+        {
+          "source": "Current author instruction to complete deferred institutions and delegated discretion",
+          "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+        }
+      ],
+      "withheld": [
+        "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
+      ]
     }
   },
   "workPackages": {

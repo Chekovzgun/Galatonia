@@ -38,6 +38,9 @@ related:
   - richvern-military-academy
   - archon-military-training-and-education
   - archon-military-support-institutions
+  - archon-divisional-support-regiment
+  - archon-corps-sustainment-regiment
+  - archon-specialised-support-battalions
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -139,9 +142,9 @@ The [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-pla
 | Infantry Company | Headquarters Element and four subordinate platoons | 140 |
 | Infantry Battalion | Headquarters, four Infantry, Combat Support and Logistics Companies | 1,118 |
 | Regiment | Typically three infantry and two specialised battalions; separate headquarters | Varies |
-| Division | Four regiments | Varies |
-| Corps | Multiple divisions | Varies |
-| Field Army Headquarters | Staff institution rather than a permanent standardised formation | Varies |
+| Division | Four principal regiments; separate Divisional Support Regiment and headquarters | Varies |
+| Corps | Multiple divisions; Corps Headquarters and Corps Sustainment Regiment | Varies |
+| Field Army Headquarters | Staff institution rather than a permanent standardised formation | 45 peacetime; 963 wartime |
 
 The standard personnel figures describe military establishments and exclude independently seconded Faith Healers. The company establishment includes its headquarters appointments; the battalion establishment includes all seven companies and its principal command appointments. Higher formations do not have a universal personnel total derived from these figures.
 
@@ -153,9 +156,9 @@ The standard [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/
 
 ### Higher formations
 
-A typical regiment incorporates three standard Infantry Battalions, together accounting for 3,354 military personnel in its infantry battalion component alone. Its two specialised battalions and separate Regimental Headquarters are additional to that subtotal. A division containing four regiments of this typical composition would consequently contain twelve standard Infantry Battalions and eight specialised battalions, with 13,416 military personnel in the infantry battalion component alone. These are conditional arithmetic subtotals, not standard regimental or divisional strengths; the specialised composition and headquarters establishments vary.
+A typical regiment incorporates three standard Infantry Battalions, together accounting for 3,354 military personnel in its infantry battalion component alone. Its two specialised battalions and separate Regimental Headquarters are additional to that subtotal. A division containing four regiments of this typical composition would consequently contain twelve standard Infantry Battalions and eight specialised battalions, with 13,416 military personnel in the infantry battalion component alone. These are conditional arithmetic subtotals, not standard regimental or divisional strengths; the specialised composition varies. Each principal regimental headquarters comprises 160 personnel. The independent 600-person Divisional Headquarters and separate fifth [Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/) of 2,300 personnel bring the conditional subtotal to 16,956 before the eight specialised battalions of the four principal regiments.
 
-A division ordinarily has responsibility for a battlefront or broad area of operations and may undertake major assignments in lieu of a corps or field army. Corps comprise multiple divisions without a universal number. [Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/) are staff institutions, usually accommodated within an existing constituent corps structure. Their relationship with General Headquarters reflects the distinction between wartime field command and continuing national administration.
+A division ordinarily has responsibility for a battlefront or broad area of operations and may undertake major assignments in lieu of a corps or field army. Corps comprise multiple divisions without a universal number, with a permanent 1,000-person Corps Headquarters and a 3,160-person [Corps Sustainment Regiment](/Galatonia/articles/archon-corps-sustainment-regiment/). [Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/) are staff institutions, usually accommodated within an existing constituent corps structure. Their relationship with General Headquarters reflects the distinction between wartime field command and continuing national administration.
 
 ## Maritime forces
 
@@ -185,7 +188,7 @@ Richvern Military Academy is a principal institution of officer education alongs
 
 ## Military support institutions
 
-The [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/) encompass logistical, engineering, medical, communications and technical establishments across the three branches. GHQ oversees national administration and common standards, while service authorities and formation headquarters administer their respective responsibilities. The standard Infantry Battalion's dedicated Headquarters, Combat Support and Logistics Companies exemplify the distinction between administration and implementation.
+The [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/) encompass logistical, engineering, medical, communications and technical establishments across the three branches. GHQ oversees national administration and common standards, while service authorities and formation headquarters administer their respective responsibilities. The standard Infantry Battalion's dedicated Headquarters, Combat Support and Logistics Companies exemplify the distinction between administration and implementation. The Divisional Support Regiment and Corps Sustainment Regiment each contain five permanent [specialised support battalions](/Galatonia/articles/archon-specialised-support-battalions/), distinct from the specialised armour or artillery battalions of the principal regiments.
 
 Conventional maintenance and mana sustainment are distinct professional functions. Medical establishments employ conventional medical personnel alongside independently seconded Faith Healers, usually two to three per medical element, who are excluded from military personnel totals. Maritime and aerial support establishments possess branch-specific responsibilities rather than replicating land-force personnel establishments.
 
