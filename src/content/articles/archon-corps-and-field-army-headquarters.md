@@ -21,10 +21,13 @@ related:
   - archon-sphere
   - master-historical-chronology
   - archon-corps-sustainment-regiment
+  - archon-land-forces
 ---
 The **Archon Corps and Field Army Headquarters** represent distinct aspects of higher land-force organisation in the [Archon Sphere](/Galatonia/articles/archon-sphere/). The corps is a formal formation comprising multiple divisions, whereas Field Army Headquarters are large staff-based institutions.
 
 The distinction is significant within the hierarchy of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). Field Army Headquarters are staff institutions rather than another permanent formation with a universal personnel establishment.
+
+The corps and Field Army Headquarters belong to the wider command structure of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/).
 
 ## Corps organisation
 

@@ -25,10 +25,13 @@ related:
   - archon-standard-rifleman-equipment
   - archon-military-training-and-education
   - archon-armoured-vehicles
+  - archon-land-forces
 ---
 **Archon infantry doctrine** is the established infantry tradition of the [Archon Sphere](/Galatonia/articles/archon-sphere/), characterised by the complementary principles of sustained firepower and manoeuvre. Its organisational identity rests upon the platoon as the smallest formal tactical unit and the division of responsibilities between Riflemen Teams and Heavy Gun Teams.
 
 The doctrine emphasises volume of fire and movement.
+
+The doctrine reflects the historical development of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/) and their enduring emphasis on infantry.
 
 ## Organisational principles
 

@@ -37,6 +37,7 @@ related:
   - ka10-carbine
   - archon-standard-rifleman-equipment
   - archon-armoured-vehicles
+  - archon-land-forces
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
@@ -67,6 +68,8 @@ The [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) tr
 Formulaic Magic is used in Archon artillery sighting systems, while selected inscription-based systems assist with weight reduction. These applications reflect the wider integration of magical and conventional engineering. [Formulaic Computation](/Galatonia/articles/formulaic-computation/) is a distinct academic application of Formulaic Magic.
 
 Towed artillery is the principal artillery category of the Archon land forces. Specialised artillery battalions form part of the regimental organisation, while infantry battalions possess their own support elements. These formations are organisationally distinct; see [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) and [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/).
+
+The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) are the principal service associated with the infantry, armour and towed artillery equipment collection.
 
 ## Infantry and support equipment
 

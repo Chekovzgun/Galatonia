@@ -59,6 +59,7 @@ related:
   - archon-maritime-forces
   - archon-military-personnel-and-recruitment
   - archon-military-identity-and-traditions
+  - archon-land-forces
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/). It is governed by a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -146,7 +147,7 @@ Regular military recruitment is based upon voluntary contractual service, with f
 
 ### Land forces
 
-The land forces are organised into platoons, companies, battalions, [regiments](/Galatonia/articles/archon-regiment/), [divisions](/Galatonia/articles/archon-division/) and corps. The [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) is the smallest formal tactical unit, with smaller teams organised according to operational requirements.
+The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) are organised into platoons, companies, battalions, [regiments](/Galatonia/articles/archon-regiment/), [divisions](/Galatonia/articles/archon-division/) and corps. The [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) is the smallest formal tactical unit, with smaller teams organised according to operational requirements.
 
 The standard infantry company comprises 140 military personnel and the standard infantry battalion comprises 1,118, excluding seconded Faith Healers. A typical regiment comprises three infantry and two specialised battalions, while each division contains four principal regiments and a separate fifth Divisional Support Regiment. Higher formation strengths vary; Field Army Headquarters are staff-based institutions rather than a further permanent standardised formation.
 

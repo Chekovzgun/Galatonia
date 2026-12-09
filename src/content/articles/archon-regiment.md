@@ -23,10 +23,13 @@ related:
   - archon-armoured-vehicles
   - archon-armoured-battalion
   - archon-artillery-battalion
+  - archon-land-forces
 ---
 The **Archon Regiment** is a permanent land-force formation of the [Archon Sphere](/Galatonia/articles/archon-sphere/). The typical regiment comprises three infantry battalions and two specialised battalions, with the specialised formations augmenting the infantry-heavy regimental structure.
 
 The regiment occupies the organisational level between the battalion and division in the established hierarchy of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
+
+The regiment forms the principal permanent regimental echelon of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/).
 
 ## Typical organisation
 

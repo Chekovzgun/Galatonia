@@ -20,10 +20,13 @@ related:
   - master-historical-chronology
   - archon-corps-and-field-army-headquarters
   - archon-divisional-support-regiment
+  - archon-land-forces
 ---
 The **Archon Division** is a land-force formation of the [Archon Sphere](/Galatonia/articles/archon-sphere/) comprising four principal regiments and a separate fifth Divisional Support Regiment. It occupies the organisational level between the regiment and corps within the hierarchy of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
 
 The division is ordinarily assigned to a battlefront and is expected to exercise responsibility over a broad area of operations. The organisation also allows a division to be assigned major missions in lieu of a corps or field army.
+
+Divisions belong to the [Archon Land Forces](/Galatonia/articles/archon-land-forces/) and bring together principal regiments and their separate supporting establishments.
 
 ## Constituent organisation
 

@@ -82,3 +82,5 @@ These appointments are incorporated within the respective headquarters and plato
 Vehicle and technical qualifications remain distinct from military grade. Battalion headquarters and technical support personnel maintain the records, professional standards and administrative requirements appropriate to equipment in service. The battalion personnel establishment varies with its authorised vehicle crew complements, accompanying riflemen and support establishments; it does not inherit the 1,118-person infantry battalion establishment.
 
 The regiment may incorporate an Armoured Battalion alongside an [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) or other specialised formations. The combination varies between principal regiments.
+
+The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.

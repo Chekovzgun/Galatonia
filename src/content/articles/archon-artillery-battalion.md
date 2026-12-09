@@ -85,3 +85,5 @@ The artillery battalion complements the infantry battalions' permanent mortar an
 The artillery battalion's personnel strength varies with its equipment and associated professional establishments, rather than inheriting the standard infantry battalion strength. The two specialised battalions of a typical principal regiment need not always comprise one armoured and one artillery battalion.
 
 See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) for the comparative and technological context.
+
+The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.

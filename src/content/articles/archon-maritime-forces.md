@@ -86,3 +86,5 @@ The inland shore establishments form part of the wider [Archon Military Support 
 The service's professional leadership administers military watercraft and inland-waterway establishments under the common constitutional and administrative framework. GHQ coordinates its requirements with those of the land and aerial branches and retains responsibility for national defence administration, procurement oversight, training standards and mobilisation.
 
 The Maritime Forces maintain a distinct institutional identity while supporting the wider Armed Forces. Their geographical remit reflects the continental position of the Archon Sphere and the separate political authority of neighbouring riverine and maritime civilisations.
+
+The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.

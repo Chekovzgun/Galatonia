@@ -743,6 +743,35 @@
       "withheld": [
         "Original approved insignia and uniform artwork not present as image files in repository; no visual reproduction or gallery alteration. Exact uniform colours beyond established officer shoulder boards, fabric patterns, ceremonial dress, formal honours and medals, named ceremonies, oaths, march music, heraldic colour specifications and individual insignia geometry not established. Emblem description retained from prior attributed author-summary record, not independently verified against original image."
       ]
+    },
+    "archon-land-forces": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-sphere",
+        "archon-general-headquarters",
+        "archon-infantry-doctrine",
+        "archon-regiment",
+        "archon-division",
+        "archon-corps-and-field-army-headquarters",
+        "archon-military-equipment",
+        "military-institutions"
+      ],
+      "workPackage": "AF02",
+      "sources": [
+        {
+          "source": "E01 flagship and supporting articles",
+          "decision": "Consolidate existing army history, command, infantry organisation, conditional reference establishments, equipment nomenclature and common personnel standards. Preserve the author-established specialised platoon structure and DSR/CSR distinction."
+        },
+        {
+          "source": "Author-approved AF editorial direction and continuation",
+          "decision": "Original historical encyclopaedic lead, clear section headings and readable narrative. No new personnel totals or military equipment models assigned."
+        }
+      ],
+      "withheld": [
+        "Exact independent branch founding date, branch commander title and grade, total service strength, named formations, individual equipment models and inventories, detailed equipment-specific personnel complements and original artwork."
+      ]
     }
   },
   "workPackages": {

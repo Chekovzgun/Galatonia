@@ -94,3 +94,5 @@ The aviation establishments form part of the wider [Archon Military Support Inst
 The service's professional leadership administers aviation establishments and advises GHQ on aviation requirements. GHQ retains national responsibility for defence policy implementation, procurement oversight, institutional training, mobilisation and coordination between branches. Senior appointments follow the military's common assessment and constitutional approval arrangements.
 
 The Aerial Forces retain their distinct professional identity within a unified multiracial armed institution. They contribute to national defence without constituting a separate constitutional authority.
+
+The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.

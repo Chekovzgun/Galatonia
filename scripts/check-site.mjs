@@ -1731,3 +1731,15 @@ assert.match(flagshipA11,/Military Aux networks are isolated/);
 assert.match(flagshipA11,/Vaelthirs/);
 assert.match(flagshipA11,/receive the F designation/);
 assert.match(flagshipA11,/neither national personnel totals nor universal equipment inventories/);
+
+// AF02 — dedicated Land Forces flagship and approved editorial lead.
+const landAF02=await sourceArticle('archon-land-forces');
+assert.match(landAF02,/The \*\*Archon Land Forces\*\* are the land warfare branch/);
+for (const h of ['History','Role and command','Organisation','Doctrine and military culture','Personnel and training','Equipment','Logistics and medical support']) assert.ok(landAF02.includes('## '+h));
+assert.match(landAF02,/two vehicle teams of three vehicles each/);
+assert.match(landAF02,/separate \[Divisional Support Regiment\]/);
+assert.match(landAF02,/illustrative military strength of 4,940/);
+assert.match(landAF02,/combined divisional strength of 22,660/);
+assert.match(landAF02,/45 and a wartime establishment of 963/);
+assert.match(await sourceArticle('archon-armed-forces'),/The \*\*Archon Armed Forces\*\* \(AAF\) are the national military forces/);
+assert.match(await sourceArticle('archon-armed-forces'),/\[Land Forces\]\(\/Galatonia\/articles\/archon-land-forces\/\)/);

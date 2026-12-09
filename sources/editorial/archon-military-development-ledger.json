@@ -1,0 +1,43 @@
+{
+  "project": "Focused Archon Armed Forces development",
+  "scope": "Archon Armed Forces and directly related articles; wider Phase III deferred",
+  "baseRelease": "18fa3530965131f5c1bac1b3c4ce277dd6d376fc",
+  "workPackages": {
+    "AF01": {
+      "status": "published institutional foundation; approved lead refinement staged",
+      "revisedArticles": [
+        "archon-armed-forces"
+      ],
+      "editorialGuide": "sources/editorial/archon-military-editorial-direction.md"
+    },
+    "AF02": {
+      "status": "land forces flagship implemented",
+      "newArticles": [
+        "archon-land-forces"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-sphere",
+        "archon-general-headquarters",
+        "archon-infantry-doctrine",
+        "archon-regiment",
+        "archon-division",
+        "archon-corps-and-field-army-headquarters",
+        "archon-military-equipment",
+        "military-institutions",
+        "archon-aerial-forces",
+        "archon-maritime-forces",
+        "archon-military-support-institutions",
+        "archon-armoured-battalion",
+        "archon-artillery-battalion"
+      ],
+      "sourceBasis": "E01 published army organisation and history; existing supporting articles",
+      "editorialActions": [
+        "Dedicated branch flagship with narrative lead, history, command, organisation, doctrine, personnel, equipment and support. Reciprocal links to baseline articles; inline links to other new articles."
+      ],
+      "withheld": [
+        "Exact independent branch founding date, branch commander title and grade, total service strength, named formations, individual equipment models and inventories, detailed equipment-specific personnel complements and original artwork."
+      ]
+    }
+  }
+}

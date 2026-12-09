@@ -50,8 +50,9 @@ related:
   - archon-armoured-battalion
   - archon-artillery-battalion
   - archon-military-identity-and-traditions
+  - archon-land-forces
 ---
-The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/), responsible for the defence of its territory, sovereignty and national interests. Comprising the Land Forces, [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/), the Armed Forces operate under the constitutional authority of the Matriarch Council, with [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) overseeing military administration, mobilisation and coordination between the three services.
+The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/), responsible for the defence of its territory, sovereignty and national interests. Comprising the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/), the Armed Forces operate under the constitutional authority of the Matriarch Council, with [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) overseeing military administration, mobilisation and coordination between the three services.
 
 Tracing their lineage to the Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the modern Armed Forces emerged in the aftermath of the Third Arkos Civil War and the establishment of the Archon Sphere in 852 A.Di. The integration of former imperial servicemen and Browncoat veterans laid the foundations of a unified, multiracial military, replacing the aristocratic and racial privileges of the imperial officer corps with a system of professional advancement based on merit.
 
@@ -119,7 +120,7 @@ By 1762 A.Di., infantry remained the foundation of the land-force establishment,
 
 | Branch | Institutional scope |
 | --- | --- |
-| Land forces | Infantry and specialised formations, from platoons through corps. |
+| [Land Forces](/Galatonia/articles/archon-land-forces/) | Infantry and specialised formations, from platoons through corps. |
 | [Maritime forces](/Galatonia/articles/archon-maritime-forces/) | Inland-waterway security, military watercraft and waterborne support. |
 | [Aerial forces](/Galatonia/articles/archon-aerial-forces/) | Military aviation, air defence, aerial support and aviation establishments. |
 

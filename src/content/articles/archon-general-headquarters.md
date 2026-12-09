@@ -29,6 +29,7 @@ related:
   - archon-military-support-institutions
   - archon-corps-sustainment-regiment
   - archon-military-identity-and-traditions
+  - archon-land-forces
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -100,6 +101,8 @@ During wartime, personnel from General Headquarters are drafted and reassigned t
 Field Army Headquarters are staff-based institutions, generally housed within the existing structure of one of their constituent corps. Their staffing is therefore distinct from the permanent peacetime establishment of General Headquarters. The reassignment of personnel does not transfer GHQ's national constitutional accountability or its continuing responsibilities for military administration. Field headquarters are responsible for the formations placed under their authority; they are not alternative national military administrations.
 
 [Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/) serve a distinct institutional function from General Headquarters.
+
+The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) maintain their own land warfare formations under the common national administration of GHQ.
 
 ## Inter-service responsibilities
 
