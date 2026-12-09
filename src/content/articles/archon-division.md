@@ -37,6 +37,10 @@ The four constituent regiments follow the institutional model described in [Arch
 
 If all four regiments follow the typical five-battalion arrangement, the division contains twelve infantry and eight specialised battalions. Twelve standard Infantry Battalions account for 13,416 military personnel, excluding seconded Faith Healers. This conditional subtotal does not include specialised battalions, regimental headquarters or other divisional personnel. The four principal regiments include four 160-person Regimental Headquarters. Together with the 600-person Divisional Headquarters and the 2,300-person [Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/), the conditional subtotal is 16,956 military personnel before the eight specialised battalions of the four principal regiments. The four-regiment arrangement does not establish a fixed divisional battalion count or personnel total; principal regimental composition varies. The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) and [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) possess distinct professional and equipment establishments; their personnel cannot be inferred from the infantry battalion subtotal.
 
+## Illustrative combined establishment
+
+If each of the four principal regiments has one reference Armoured Battalion and one reference Artillery Battalion in addition to three standard infantry battalions, their illustrative combined strength is 19,760 military personnel. The addition of the 600-person Divisional Headquarters and the 2,300-person Divisional Support Regiment produces an illustrative divisional strength of 22,660 military personnel. This conditional calculation excludes seconded Faith Healers and does not establish a universal division strength.
+
 ## Institutional responsibilities
 
 Divisions are typically assigned responsibility for a battlefront or a wide area of operations. This distinguishes their institutional remit from that of subordinate regiments.

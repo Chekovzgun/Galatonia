@@ -10,7 +10,7 @@ infobox:
   "Principal companies": "3 Armoured Companies"
   "Supporting companies": "Headquarters; Logistics and Technical Support"
   "Standard vehicle platoon": "2 teams; 3 vehicles per team"
-  "Personnel establishment": "Varies with equipment and crew complements"
+  "Reference military establishment": "750; equipment-dependent"
   "Reference year": "1762 A.Di."
 related:
   - archon-armoured-vehicles
@@ -38,6 +38,30 @@ The headquarters company administers command, personnel records, communications 
 Each Armoured Company comprises a Headquarters Element and three armoured platoons. The headquarters administers company personnel, qualifications and equipment. The platoons retain the established specialised vehicle-team organisation: two vehicle teams, with three vehicles per team, and at least one accompanying Riflemen Team per vehicle team.
 
 The platoon Lieutenant is assigned to the leading vehicle. The Platoon Sergeant or Executive Officer is assigned to the Riflemen Team. The other Riflemen Team maintains its own leadership appointment. Vehicle crew complements depend upon the equipment employed, and vehicle crew personnel remain distinct from the accompanying riflemen. The standard nine-person infantry Riflemen Team provides a reference for personnel administration, but does not prescribe a universal riflemen complement for specialised vehicle platoons.
+
+## Reference personnel establishment
+
+A reference establishment provides a common administrative model for personnel planning. The actual authorised establishment varies according to vehicle type and occupational requirements. The reference vehicle complement assumes four personnel per vehicle, including the Lieutenant within the leading vehicle's complement, and two nine-person Riflemen Teams with the Platoon Sergeant or Executive Officer included. It does not define the crew arrangement of any particular F-designated vehicle.
+
+| Component | Military personnel |
+| --- | ---: |
+| Vehicle personnel in reference platoon | 24 |
+| Two accompanying Riflemen Teams | 18 |
+| **Reference platoon** | **42** |
+| Company Headquarters Element | 24 |
+| Three reference platoons | 126 |
+| **Reference Armoured Company** | **150** |
+
+| Battalion component | Military personnel |
+| --- | ---: |
+| Headquarters Company | 100 |
+| Three Armoured Companies | 450 |
+| Logistics and Technical Support Company | 200 |
+| **Reference battalion** | **750** |
+
+The headquarters company includes 30 command and administrative personnel, 20 security personnel, 20 communications personnel and 30 medical personnel. The company headquarters element includes 8 command and administrative personnel, 4 communications personnel, 4 medical personnel and 8 general support personnel.
+
+The Logistics and Technical Support Company comprises 24 headquarters personnel, 36 supply personnel, 60 transportation personnel, 50 maintenance and recovery personnel and 30 mana sustainment personnel. These are reference administrative allocations, not additional personnel above the company total. Independently seconded Faith Healers are excluded.
 
 ## Command appointments
 

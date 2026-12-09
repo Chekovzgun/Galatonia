@@ -10,7 +10,7 @@ infobox:
   "Principal companies": "3 Artillery Companies"
   "Supporting companies": "Headquarters; Logistics and Technical Support"
   "Principal equipment tradition": "Towed artillery"
-  "Personnel establishment": "Varies with artillery equipment and professional establishments"
+  "Reference military establishment": "676; equipment-dependent"
   "Reference year": "1762 A.Di."
 related:
   - artillery-of-the-known-world
@@ -42,6 +42,27 @@ Artillery Companies comprise headquarters elements and subordinate artillery pla
 Artillery personnel possess qualifications suited to their equipment and responsibilities. Conventional equipment and magical components require distinct technical qualifications, while the common military personnel, medical and educational standards apply throughout the battalion.
 
 The three-vehicle team principle for vehicle-based weapon platforms is distinct from the establishment of towed artillery formations. Towing vehicles and artillery pieces are separate equipment categories; the vehicle team rule does not establish a universal count of artillery pieces or gun crews. Artillery company and platoon establishments depend upon their authorised equipment.
+
+## Reference personnel establishment
+
+The reference personnel establishment provides an administrative planning model for the predominantly towed artillery battalion. A reference artillery platoon contains 36 military personnel, inclusive of its command and specialist appointments. This planning figure does not define a particular artillery piece, gun crew complement or equipment inventory.
+
+| Company component | Military personnel |
+| --- | ---: |
+| Headquarters Element | 24 |
+| Three reference artillery platoons | 108 |
+| **Reference Artillery Company** | **132** |
+
+| Battalion component | Military personnel |
+| --- | ---: |
+| Headquarters Company | 100 |
+| Three Artillery Companies | 396 |
+| Logistics and Technical Support Company | 180 |
+| **Reference battalion** | **676** |
+
+The headquarters company includes 30 command and administrative personnel, 20 security personnel, 20 communications personnel and 30 medical personnel. Company headquarters elements include 8 command and administrative personnel, 4 communications personnel, 4 medical personnel and 8 general support personnel.
+
+The Logistics and Technical Support Company includes 24 headquarters personnel, 36 supply personnel, 50 transportation personnel, 40 maintenance personnel and 30 mana sustainment personnel. These allocations constitute reference administrative establishments; actual professional complements depend upon the equipment employed. Independently seconded Faith Healers are excluded.
 
 ## Command appointments
 

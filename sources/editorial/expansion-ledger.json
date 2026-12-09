@@ -619,7 +619,8 @@
         "archon-armed-forces",
         "archon-regiment",
         "archon-infantry-doctrine",
-        "gnomish-military-golems"
+        "gnomish-military-golems",
+        "archon-armoured-battalion"
       ],
       "workPackage": "E01 A09.2-armour",
       "sources": [
@@ -668,10 +669,14 @@
         {
           "source": "Author's delegated creative discretion",
           "decision": "Common five-company administrative framework, three specialist companies, three platoons per Armoured Company, standard command appointments; artillery organisation kept equipment-dependent."
+        },
+        {
+          "source": "A09.2 personnel planning under delegated author discretion",
+          "decision": "Reference administrative personnel establishments: armoured 750, artillery 676. These are conditional planning complements and not vehicle/gun-specific requirements."
         }
       ],
       "withheld": [
-        "Exact vehicle and gun crew sizes, artillery platoon structure and piece count, riflemen team strength for specialised vehicles, support company numerical strengths, universal battalion or division totals. No equipment specifications or named models introduced."
+        "Individual model crew complements and equipment inventories, exact weapon-specific artillery establishments, universal formation strengths, and seconded Faith Healer numbers."
       ]
     },
     "archon-artillery-battalion": {
@@ -698,10 +703,14 @@
         {
           "source": "Author's delegated creative discretion",
           "decision": "Common five-company administrative framework, three specialist companies, three platoons per Armoured Company, standard command appointments; artillery organisation kept equipment-dependent."
+        },
+        {
+          "source": "A09.2 personnel planning under delegated author discretion",
+          "decision": "Reference administrative personnel establishments: armoured 750, artillery 676. These are conditional planning complements and not vehicle/gun-specific requirements."
         }
       ],
       "withheld": [
-        "Exact vehicle and gun crew sizes, artillery platoon structure and piece count, riflemen team strength for specialised vehicles, support company numerical strengths, universal battalion or division totals. No equipment specifications or named models introduced."
+        "Individual model crew complements and equipment inventories, exact weapon-specific artillery establishments, universal formation strengths, and seconded Faith Healer numbers."
       ]
     }
   },

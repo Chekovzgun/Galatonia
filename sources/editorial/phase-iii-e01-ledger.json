@@ -401,6 +401,33 @@
       "withheld": [
         "Exact vehicle and gun crew sizes, artillery platoon structure and piece count, riflemen team strength for specialised vehicles, support company numerical strengths, universal battalion or division totals. No equipment specifications or named models introduced."
       ]
+    },
+    "A09.2-reference-personnel": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armoured-battalion",
+        "archon-artillery-battalion",
+        "archon-armoured-vehicles",
+        "archon-regiment",
+        "archon-division",
+        "archon-armed-forces",
+        "archon-military-support-institutions"
+      ],
+      "establishedBasis": [
+        "Author-established two teams of three vehicles and accompanying riflemen, command assignments; existing nine-person riflemen reference; A09.2 five-company battalion frameworks."
+      ],
+      "delegatedElaboration": [
+        "Reference four vehicle personnel per vehicle inclusive of leading LT, two nine-person Riflemen Teams inclusive of deputy; 42-person reference armoured platoon; 24-person company HQ; reference Armoured Company 150 and Battalion 750.",
+        "Reference 36-person artillery platoon as administrative planning number independent of equipment count; three per company; 24-person company HQ; reference Artillery Company 132 and Battalion 676.",
+        "Reference HQ company 100 in both; technical support company 200 armoured, 180 artillery; allocations and calculations documented.",
+        "Conditional principal regiment 4,940 and division 22,660, excluding seconded Faith Healers. No universal establishment implied."
+      ],
+      "validationRepair": [
+        "Registered previously missing reciprocal expansion relationship from archon-armoured-vehicles to archon-armoured-battalion; preserve all public related links."
+      ],
+      "withheld": [
+        "Individual F models and equipment-specific crew complements, artillery gun counts and crew sizes, model specifications, exact inventories."
+      ]
     }
   }
 }

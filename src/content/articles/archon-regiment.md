@@ -46,7 +46,21 @@ Specialised weapon-platform platoons comprise two three-vehicle teams, for a tot
 
 Each standard [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) comprises seven companies and 1,118 military personnel, excluding seconded Faith Healers. This figure describes the standard infantry battalion, not the specialised battalions.
 
-Three standard Infantry Battalions therefore account for 3,354 military personnel, excluding seconded Faith Healers. This is a subtotal for the infantry battalion component, not the strength of the complete regiment. The strength of a complete regiment is not established. The Regimental Headquarters adds 160 military personnel to that subtotal; specialised battalion strengths depend upon their type.
+Three standard Infantry Battalions therefore account for 3,354 military personnel, excluding seconded Faith Healers. This is a subtotal for the infantry battalion component, not the strength of the complete regiment. No single strength applies to all complete regiments. The Regimental Headquarters adds 160 military personnel to that subtotal; specialised battalion strengths depend upon their type.
+
+## Illustrative combined establishment
+
+A principal regiment comprising three standard infantry battalions, one reference Armoured Battalion and one reference Artillery Battalion has the following illustrative establishment.
+
+| Component | Military personnel |
+| --- | ---: |
+| Three Infantry Battalions | 3,354 |
+| Regimental Headquarters | 160 |
+| Reference Armoured Battalion | 750 |
+| Reference Artillery Battalion | 676 |
+| **Illustrative total** | **4,940** |
+
+This is a conditional planning figure, not a universal regimental establishment. Independently seconded Faith Healers are excluded.
 
 ## Regimental headquarters
 

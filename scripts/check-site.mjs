@@ -435,7 +435,7 @@ for (const row of ['| Infantry Battalions | 3 |', '| Specialised Battalions | 2 
 assert.equal(3 + 2, 5);
 assert.match(regimentSource, /typical rather than a universal establishment/);
 assert.match(regimentSource, /headquarters does not possess company status/);
-assert.match(regimentSource, /strength of a complete regiment is not established/);
+assert.match(regimentSource, /No single strength applies to all complete regiments/);
 
 // Verify the established division structure and limits of its documented establishment.
 const divisionSource = await sourceArticle('archon-division');
@@ -1699,3 +1699,15 @@ assert.match(armourBattalionA092,/two vehicle teams, with three vehicles per tea
 assert.match(artilleryBattalionA092,/principally towed/);
 assert.match(artilleryBattalionA092,/does not establish a universal count of artillery pieces/);
 for (const source of [armourBattalionA092,artilleryBattalionA092]) assert.match(source,/\| \*\*Total companies\*\* \| \*\*5\*\* \|/);
+
+// A09.2 conditional reference personnel establishments.
+assert.equal(6*4+2*9,42);
+assert.equal(24+3*42,150);
+assert.equal(100+3*150+200,750);
+assert.equal(24+3*36,132);
+assert.equal(100+3*132+180,676);
+assert.equal(3*1118+160+750+676,4940);
+assert.equal(4*4940+600+2300,22660);
+assert.match(await sourceArticle('archon-armoured-battalion'),/\*\*Reference battalion\*\* \| \*\*750\*\*/);
+assert.match(await sourceArticle('archon-artillery-battalion'),/\*\*Reference battalion\*\* \| \*\*676\*\*/);
+assert.match(await sourceArticle('archon-division'),/illustrative divisional strength of 22,660/);

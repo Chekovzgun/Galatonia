@@ -73,7 +73,7 @@ The established battalion headquarters Communications Element comprises 30 milit
 
 Communications personnel and technical maintenance personnel possess related but distinct professional responsibilities.
 
-The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) and [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) each retain a dedicated Logistics and Technical Support Company. These companies' equipment-specific establishments are distinct from the standard infantry Logistics Company.
+The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) and [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) each retain a dedicated Logistics and Technical Support Company. These companies' equipment-specific establishments are distinct from the standard infantry Logistics Company. Reference personnel allocations are 200 for the armoured battalion support company and 180 for the artillery battalion support company, with conventional maintenance and mana sustainment retained as distinct responsibilities.
 
 ## Professional standards
 
