@@ -1720,3 +1720,14 @@ assert.match(identityA10,/No racial bars to entry/);
 assert.match(identityA10,/Recognition of service, professional accomplishment and individual distinction/);
 assert.match(await sourceArticle('archon-military-ranks-and-uniforms'),/Enlisted infantry field uniform \| Steel helmet/);
 assert.match(await sourceArticle('archon-armed-forces'),/## Military identity and traditions/);
+
+// E01 A11 — flagship consolidation and scope safeguards.
+const flagshipA11 = await sourceArticle('archon-armed-forces');
+for (const heading of ['History','Service branches','Constitutional authority','Central military administration','Land forces','Maritime forces','Aerial forces','Personnel and recruitment','Training and education','Military support institutions','Military administration and technology','Military identity and traditions']) assert.ok(flagshipA11.includes('## '+heading), 'Missing flagship section '+heading);
+assert.match(flagshipA11,/\| Richvern Military Academy \| Five-year military service bond \|/);
+assert.match(flagshipA11,/\| Field Army Headquarters \| 45 peacetime; 963 wartime \| General \|/);
+assert.match(flagshipA11,/illustrative 22,660 military personnel/);
+assert.match(flagshipA11,/Military Aux networks are isolated/);
+assert.match(flagshipA11,/Vaelthirs/);
+assert.match(flagshipA11,/receive the F designation/);
+assert.match(flagshipA11,/neither national personnel totals nor universal equipment inventories/);

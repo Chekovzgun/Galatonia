@@ -456,6 +456,28 @@
       "withheld": [
         "Original approved insignia and uniform artwork not present as image files in repository; no visual reproduction or gallery alteration. Exact uniform colours beyond established officer shoulder boards, fabric patterns, ceremonial dress, formal honours and medals, named ceremonies, oaths, march music, heraldic colour specifications and individual insignia geometry not established. Emblem description retained from prior attributed author-summary record, not independently verified against original image."
       ]
+    },
+    "A11": {
+      "status": "implemented",
+      "newArticles": [],
+      "revisedArticles": [
+        "archon-armed-forces"
+      ],
+      "establishedBasis": [
+        "A02–A10 article corpus and supplementary A09.1/A09.2 establishments; existing flagship narrative, historical events, grade conventions and author-defined service terms.",
+        "Directly inspected supporting articles for authority, recruitment, formation, personnel, communication, service and material culture statements."
+      ],
+      "editorialActions": [
+        "Strengthened opening and infobox; reordered wartime history around 1616–1620 dates; incorporated existing formation and command summaries, branch functions, service obligation table, support institutions, equipment and rank descriptions; preserved related article graph and source chronology.",
+        "Retained conditional reference strengths rather than representing these as universal; no new lore or model specifications introduced."
+      ],
+      "withheld": [
+        "Original emblem/uniform artwork remains unverified; total national military strength, named formations, exact model complements and undisclosed service or mobilisation details remain unspecified."
+      ],
+      "bodyWordCounts": {
+        "before": 3255,
+        "after": 4071
+      }
     }
   }
 }
