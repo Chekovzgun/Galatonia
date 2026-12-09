@@ -1661,3 +1661,11 @@ assert.equal(3+96+96+128+96+64+140+240+137,1000);
 assert.equal(13416+4*160+600+2300,16956);
 assert.match(await sourceArticle('archon-division'),/16,956 military personnel/);
 assert.match(await sourceArticle('archon-corps-and-field-army-headquarters'),/45 peacetime staff appointments and 963 wartime staff appointments/);
+
+// A09.2 historical groundwork: armoured-vehicle genealogy and Loretician terminology.
+const armourHistoryA092=await sourceArticle('military-transport-and-mechanisation');
+assert.match(armourHistoryA092,/War Munition Bloc/);
+assert.match(armourHistoryA092,/bipedal and quadrupedal locomotion proved inefficient/);
+assert.match(armourHistoryA092,/Vaelthir/);
+assert.match(armourHistoryA092,/event-171\) in 1617 A\.Di\./);
+assert.match(await sourceArticle('gnomish-military-institutions'),/rather than constituting the entry of the entire Cradle/);

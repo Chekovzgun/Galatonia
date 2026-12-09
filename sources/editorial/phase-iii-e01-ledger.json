@@ -263,6 +263,32 @@
         "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments.",
         "DHQ and FAHQ internal staff distributions not recovered; no purported prior approval invented."
       ]
+    },
+    "A09.2-history": {
+      "status": "draft historical groundwork implemented",
+      "revisedArticles": [
+        "military-transport-and-mechanisation",
+        "loretician-military-institutions",
+        "archon-armed-forces",
+        "gnomish-military-institutions",
+        "gnomish-military-golems",
+        "archon-military-equipment"
+      ],
+      "authorDecisions": [
+        "First tanks invented during Second Loretician–Archon War; provisional Archon alliance with War Munition Bloc within Cradle, supplying rudimentary anti-personnel Golems; Loretician efforts to emulate bipedal/quadrupedal locomotion inefficient; tracked vehicles enabled armed vehicle development; Loreticians coined their own designation."
+      ],
+      "chronology": [
+        "event-167: war begins 1612; Cradle not principal belligerent",
+        "event-171: introduction of tanks 1617",
+        "event-172: combined-arms development 1618",
+        "event-186: mechanised arms race 1721–1740"
+      ],
+      "delegatedElaboration": [
+        "Vaelthir, approximate translated sense Iron Beast; newly coined draft term, not recovered linguistic canon. Common-language plural Vaelthirs."
+      ],
+      "withheld": [
+        "Whether War Munition Bloc is synonymous with, a subdivision of, or distinct from the existing War Bloc; exact alliance terms, Golem and vehicle models, vehicle specifications, nationality of the underlying tracked-vehicle invention, precise date of individual prototypes, Archon indigenous armoured-vehicle designation and specialised battalion establishments. Master chronology unchanged."
+      ]
     }
   }
 }

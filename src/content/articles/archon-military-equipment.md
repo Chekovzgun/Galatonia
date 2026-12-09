@@ -47,6 +47,8 @@ The [mechanisation of military transport](/Galatonia/history/#event-163) between
 
 The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. and the development of combined-arms operations in 1618 A.Di. marked important stages of military modernisation. Postwar debate and subsequent industrial development continued after the armistice in 1620 A.Di.
 
+During the Second Loretician–Archon War, the Archon Sphere obtained rudimentary anti-personnel Golems through a provisional alliance with the War Munition Bloc within the Cradle. The Loretician response contributed to the emergence of tracked armoured fighting vehicles in 1617 A.Di. See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) for their distinct technological development.
+
 ## Industrial and magical engineering
 
 Conventional mechanical systems and selected applications of Inked Magic characterise Archon military technology. Bolt-action rifles and carbines are prominent within the Archon firearms industry, which pioneered the use of scoped weapons. Its machine guns are distinguished by high rates of fire and selected applications of Inked Magic for heat management. Conventional mechanical engineering remains the foundation of the industry. Archon magical integration differs from Loretician magical ignition and specialised ammunition; see [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/).

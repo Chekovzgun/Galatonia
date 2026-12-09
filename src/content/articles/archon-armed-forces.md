@@ -90,6 +90,8 @@ The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 161
 
 The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. accelerated the development of military aviation and distinct fighter and bomber roles. The [development of combined-arms operations](/Galatonia/history/#event-172) in 1618 A.Di. reflected the increasing interdependence of infantry, supporting equipment and other military capabilities. The [armistice](/Galatonia/history/#event-174) of 1620 A.Di. ended the war without resolving the underlying rivalry.
 
+During the war, a provisional alliance with the War Munition Bloc within the Cradle brought rudimentary anti-personnel Golems into Archon service. Loretician attempts to emulate these constructs contributed to the emergence of an alternative tracked armoured vehicle tradition, associated with the [introduction of tanks](/Galatonia/history/#event-171) in 1617 A.Di. The arrangement with the Bloc was distinct from the participation of the Cradle as a whole in the war. See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/).
+
 ### Postwar modernisation
 
 The war's institutional and industrial lessons informed subsequent military reform. The [debate over modern warfare](/Galatonia/history/#event-182) of 1686–1700 A.Di. examined the relative roles of infantry, fortifications, mechanisation, artillery and airpower. The [mechanised arms race](/Galatonia/history/#event-186) of 1721–1740 A.Di. further increased the importance of modern equipment, radio communications and specialised support institutions.

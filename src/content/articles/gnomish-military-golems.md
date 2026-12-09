@@ -33,6 +33,8 @@ During the Age of Catastrophe, Gnomish engineering contributed constructs, machi
 
 The invention of gunpowder in 1127 A.Di. and the [integration of Golems and gunpowder](/Galatonia/history/#event-144) between 1320 and 1380 A.Di. expanded their military, industrial and transport applications.
 
+The War Munition Bloc supplied rudimentary anti-personnel Golems to the Archon Sphere during the Second Loretician–Archon War. Loretician attempts to reproduce the locomotion of such constructs preceded their distinct tracked armoured vehicle tradition. See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) for the historical relationship.
+
 ## Control and power
 
 The contemporary military tradition normally associates one operator with each Golem. Limited automatic assistance is distinct from autonomous tactical intelligence. Modern constructs incorporate internal [mana containers](/Galatonia/articles/mana-containers/).
