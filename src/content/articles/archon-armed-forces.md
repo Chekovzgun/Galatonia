@@ -1,6 +1,6 @@
 ---
 title: "Archon Armed Forces"
-summary: "The unified national military of the Archon Sphere: its imperial and Browncoat heritage, constitutional administration, land, inland maritime and aerial services, professional personnel and industrial support institutions."
+summary: "The national armed forces of the Archon Sphere, tracing their heritage to the Arkos Imperial Formations and comprising the Land, Maritime and Aerial Forces."
 section: military
 status: placeholder
 infobox:
@@ -51,11 +51,13 @@ related:
   - archon-artillery-battalion
   - archon-military-identity-and-traditions
 ---
-The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
+The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/), responsible for the defence of its territory, sovereignty and national interests. Comprising the Land Forces, [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/), the Armed Forces operate under the constitutional authority of the Matriarch Council, with [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) overseeing military administration, mobilisation and coordination between the three services.
 
-The Armed Forces trace their heritage to the former Imperial Formations of the Arkos Empire. Their reconstruction following the Great Settlement established a unified multiracial institution, abolishing racial restrictions and purchased commissions. The institutional structure distinguishes permanent military formations from staff headquarters responsible for wider coordination.
+Tracing their lineage to the Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the modern Armed Forces emerged in the aftermath of the Third Arkos Civil War and the establishment of the Archon Sphere in 852 A.Di. The integration of former imperial servicemen and Browncoat veterans laid the foundations of a unified, multiracial military, replacing the aristocratic and racial privileges of the imperial officer corps with a system of professional advancement based on merit.
 
-The land forces retain an infantry-first institutional character; the maritime branch administers inland watercraft in a landlocked state, and the aerial branch maintains a distinct aviation establishment. Regular personnel enter through voluntary contractual recruitment, with five-year initial service bonds and professional education. General Headquarters (GHQ) coordinates these institutions under the constitutional authority of the Matriarch Council. In 1762 A.Di., the Armed Forces combine industrial machinery, conventional communications and selected magical engineering with common personnel standards across the three services.
+Throughout their history, the Armed Forces have undergone several periods of substantial military reform, most notably during and following the First (1274–1282 A.Di.) and Second (1612–1620 A.Di.) Loretician–Archon Wars. Once built around massed formations of shield- and spear-bearing infantry, the Archon military has since developed into a modern industrial fighting force, incorporating armoured formations, artillery, powered aviation and magical engineering into its longstanding infantry-first military tradition.
+
+As of 1762 A.Di., the Armed Forces maintain a professional volunteer establishment, drawing personnel from the Elven, Human, Dwarven and Gnomish populations of the Sphere. All service branches and military ranks are open to its constituent peoples, with recruitment, education and career advancement administered through a common system of professional military service.
 
 ## History
 
