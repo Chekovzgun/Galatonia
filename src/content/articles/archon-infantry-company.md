@@ -63,6 +63,8 @@ The company commander may reassign the Assault and Reserve designations. Consequ
 
 ## Institutional context
 
+The company combines its infantry and specialist establishments with a permanent reinforced headquarters. Its command appointments belong to that headquarters rather than a separate company-level staff establishment. Assault and Reserve allocations may change without changing the permanent identity of the underlying platoons. In the standard battalion, four companies of this type are counted once within the seven-company establishment.
+
 The company is part of the wider land-force hierarchy and reflects the organisational principles discussed in [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/). Four standard Infantry Companies account for 560 military personnel within the [standard Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) establishment. Battalion headquarters, combat support and logistics companies are separate establishments.
 
 See [Military Institutions of the Known World](/Galatonia/articles/military-institutions/) for the wider collection.

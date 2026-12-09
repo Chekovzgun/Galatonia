@@ -113,13 +113,43 @@ The senior coordinating officer of GHQ is appointed by the Matriarch Council on 
 
 During wartime, personnel from General Headquarters may be reassigned to Field Army Headquarters. GHQ retains its national administrative and coordinating responsibilities; field headquarters exercise authority over the formations assigned to them rather than assuming control of the entire military institution.
 
-## Land-force organisation
+## Land forces
+
+### Institutional character
+
+The land forces embody the infantry-first tradition that predates the Age of Gunpowder. Infantry formations constitute the central permanent component of the land establishment, supported by specialised battalions and dedicated administrative and logistical institutions. The land service authorities administer branch-specific matters within the common standards of General Headquarters. Command appointments within formations remain distinct from national military administration.
+
+### Formation hierarchy
 
 The land forces possess a formal hierarchy of platoons, companies, battalions, regiments, divisions and corps. Field Army Headquarters constitute staff-based institutions rather than a further permanent standardised formation. The platoon is the smallest formal tactical unit; smaller teams exist within the organisation without constituting a separate universal squad echelon.
 
 The land forces distinguish infantry formations from specialised battalions, with [regiments](/Galatonia/articles/archon-regiment/) and [divisions](/Galatonia/articles/archon-division/) constituting permanent organisational levels.
 
 The [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) comprises 27 personnel under the command of a Lieutenant (LT), reflecting the organisational principles of [Archon infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/).
+
+| Organisational level | Standard or typical constitution | Military personnel |
+| --- | --- | ---: |
+| Infantry Platoon | Two Riflemen Teams and two Heavy Gun Teams | 27 |
+| Infantry Company | Headquarters Element and four subordinate platoons | 140 |
+| Infantry Battalion | Headquarters, four Infantry, Combat Support and Logistics Companies | 1,118 |
+| Regiment | Typically three infantry and two specialised battalions; separate headquarters | Varies |
+| Division | Four regiments | Varies |
+| Corps | Multiple divisions | Varies |
+| Field Army Headquarters | Staff institution rather than a permanent standardised formation | Varies |
+
+The standard personnel figures describe military establishments and exclude independently seconded Faith Healers. The company establishment includes its headquarters appointments; the battalion establishment includes all seven companies and its principal command appointments. Higher formations do not have a universal personnel total derived from these figures.
+
+### Infantry and supporting institutions
+
+The standard [Infantry Company](/Galatonia/articles/archon-infantry-company/) includes a 32-person Headquarters Element and four subordinate 27-person platoons. Its standard allocation comprises two Assault platoons, one Specialist Platoon and one Reserve platoon. The Assault and Reserve designations are assignments rather than separate permanent platoon types.
+
+The standard [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) has a 133-person Headquarters Company, four Infantry Companies accounting for 560 personnel, a 231-person Combat Support Company and a 194-person Logistics Company. Headquarters, communications, medical, specialist support and sustainment responsibilities are represented within this permanent establishment. The Combat Support Company is not equivalent to an independent specialised artillery battalion, and the Logistics Company is distinct from the headquarters' logistical planning responsibilities.
+
+### Higher formations
+
+A typical regiment incorporates three standard Infantry Battalions, together accounting for 3,354 military personnel in its infantry battalion component alone. Its two specialised battalions and separate Regimental Headquarters are additional to that subtotal. A division containing four regiments of this typical composition would consequently contain twelve standard Infantry Battalions and eight specialised battalions, with 13,416 military personnel in the infantry battalion component alone. These are conditional arithmetic subtotals, not standard regimental or divisional strengths; the specialised composition and headquarters establishments vary.
+
+A division ordinarily has responsibility for a battlefront or broad area of operations and may undertake major assignments in lieu of a corps or field army. Corps comprise multiple divisions without a universal number. [Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/) are staff institutions, usually accommodated within an existing constituent corps structure. Their relationship with General Headquarters reflects the distinction between wartime field command and continuing national administration.
 
 ## Military administration and technology
 

@@ -30,7 +30,7 @@ The division is ordinarily assigned to a battlefront and is expected to exercise
 
 The four constituent regiments follow the institutional model described in [Archon Regiment](/Galatonia/articles/archon-regiment/). A typical regiment comprises three infantry battalions and two specialised battalions, but its particular specialised composition may vary.
 
-The four-regiment arrangement does not establish a fixed divisional battalion count or personnel total. Regimental composition varies, and the strength of specialised battalions remains unconfirmed.
+If all four regiments follow the typical five-battalion arrangement, the division contains twelve infantry and eight specialised battalions. Twelve standard Infantry Battalions account for 13,416 military personnel, excluding seconded Faith Healers. This conditional subtotal does not include specialised battalions, regimental headquarters or other divisional personnel. The four-regiment arrangement does not establish a fixed divisional battalion count or personnel total. Regimental composition varies, and the strength of specialised battalions remains unconfirmed.
 
 ## Institutional responsibilities
 

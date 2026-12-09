@@ -1576,3 +1576,14 @@ assert.match(ghqA03,/rather than through fixed racial quotas/);
 assert.match(await sourceArticle('archon-sphere'),/Council determines defence policy, authorises war and approves military resources/);
 assert.match(await sourceArticle('archon-corps-and-field-army-headquarters'),/GHQ retains accountability to the Matriarch Council/);
 console.log('Verified E01 A03 constitutional authority, appointment distinction and GHQ administration.');
+
+// E01 A04 — land-force institutional hierarchy and conditional establishment arithmetic.
+const archonLandA04 = await sourceArticle('archon-armed-forces');
+assert.match(archonLandA04,/\| Infantry Platoon \| Two Riflemen Teams and two Heavy Gun Teams \| 27 \|/);
+assert.match(archonLandA04,/\| Infantry Company \| Headquarters Element and four subordinate platoons \| 140 \|/);
+assert.match(archonLandA04,/\| Infantry Battalion \| Headquarters, four Infantry, Combat Support and Logistics Companies \| 1,118 \|/);
+assert.match(await sourceArticle('archon-regiment'),/3,354 military personnel, excluding seconded Faith Healers/);
+assert.match(await sourceArticle('archon-division'),/13,416 military personnel, excluding seconded Faith Healers/);
+assert.match(archonLandA04,/conditional arithmetic subtotals, not standard regimental or divisional strengths/);
+assert.match(await sourceArticle('archon-infantry-battalion'),/three other companies account for 558/);
+console.log('Verified E01 A04 land-force hierarchy and conditional establishment subtotals.');

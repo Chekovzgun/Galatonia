@@ -59,6 +59,36 @@
       "withheld": [
         "Exact constitutional voting rules, emergency powers, formal appointment titles and grades, department count, headquarters strength, branch organisational structures and detailed mobilising procedures. No new chronology events or retcons."
       ]
+    },
+    "A04": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-infantry-company",
+        "archon-infantry-battalion",
+        "archon-regiment",
+        "archon-division",
+        "archon-corps-and-field-army-headquarters",
+        "archon-sphere"
+      ],
+      "establishedBasis": [
+        "Standard 27-person infantry platoon, 140-person company, 1,118-person seven-company infantry battalion, typical three infantry and two specialised battalions per regiment, four regiments per division, multiple divisions per corps, staff-only Field Army HQ.",
+        "Company and battalion command personnel included in their headquarters establishments; seconded Faith Healers excluded from military establishment.",
+        "Infantry-first tradition and distinction between permanent formations, service administration and field staff institutions."
+      ],
+      "derivedArithmetic": [
+        "3 × 1,118 = 3,354 military personnel within the infantry battalion component of a typical regiment only.",
+        "Four typical regiments contain twelve infantry and eight specialised battalions; 12 × 1,118 = 13,416 military personnel within infantry battalions alone; conditional illustration, not a universal division total.",
+        "Four infantry companies total 560, remaining three companies total 558; not a combatant versus non-combatant distinction."
+      ],
+      "delegatedElaboration": [
+        "Regimental headquarters provides command and administrative continuity distinct from subordinate battalion headquarters companies; corps composition does not prescribe a standard divisional allocation.",
+        "Land-service authorities administer branch-specific affairs under GHQ common standards; existing establishment and role boundaries maintained."
+      ],
+      "withheld": [
+        "Divisional Support Regiment and Corps Sustainment Regiment remain deferred at author's direction. No new establishment tables for specialised battalions or higher headquarters, no fixed strength for regiment, division, corps or field army.",
+        "Provisional individual staff/team allocations in company headquarters, battalion directorates, combat support and logistics remain provisional; not promoted based on unverified prior-chat summaries. Higher command titles and ranks remain open."
+      ]
     }
   }
 }

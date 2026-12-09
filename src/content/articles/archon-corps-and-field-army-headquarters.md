@@ -26,7 +26,7 @@ The distinction is significant within the hierarchy of the [Archon Armed Forces]
 
 A corps comprises multiple divisions. Each [Archon Division](/Galatonia/articles/archon-division/) contains four regiments, but the institutional arrangement does not establish a standard number of divisions per corps.
 
-The corps occupies the organisational level above the division. Its precise establishment, headquarters composition, command appointments and personnel strength remain unconfirmed.
+The corps occupies the organisational level above the division. Its constituent divisions retain their own permanent organisation; the assignment of a division to a corps does not establish a universal corps composition or personnel strength. Its precise establishment, headquarters composition, command appointments and personnel strength remain unconfirmed.
 
 ## Field Army Headquarters
 

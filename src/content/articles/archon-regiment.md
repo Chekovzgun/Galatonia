@@ -40,11 +40,11 @@ The five-battalion arrangement is typical rather than a universal establishment.
 
 Each standard [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) comprises seven companies and 1,118 military personnel, excluding seconded Faith Healers. This figure describes the standard infantry battalion, not the specialised battalions.
 
-The strength of a complete regiment is not established. Specialised battalion and regimental headquarters strengths remain unconfirmed.
+Three standard Infantry Battalions therefore account for 3,354 military personnel, excluding seconded Faith Healers. This is a subtotal for the infantry battalion component, not the strength of the complete regiment. The strength of a complete regiment is not established. Specialised battalion and regimental headquarters strengths remain unconfirmed.
 
 ## Regimental headquarters
 
-Regimental Headquarters forms part of the permanent regimental organisation. The headquarters does not possess company status.
+Regimental Headquarters forms part of the permanent regimental organisation. The headquarters does not possess company status. It provides the regiment's command and administrative continuity across its infantry and specialised battalions. Its establishment is distinct from the headquarters companies of subordinate battalions.
 
 Its personnel strength, command appointments, staff directorates and internal organisation remain unverified.
 
