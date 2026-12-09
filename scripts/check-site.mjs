@@ -1757,3 +1757,15 @@ assert.match(nomenclatureAF03,/\| Fa \| Standard domestically produced tanks \|/
 assert.match(nomenclatureAF03,/\| Fc \| Tanks procured from other nations \|/);
 assert.match(nomenclatureAF03,/\| Fx \| Experimental armoured vehicles not adopted on a widespread basis \|/);
 assert.match(await sourceArticle('archon-armed-forces'),/core domestic Fa tanks, foreign-procured Fc tanks and limited-adoption experimental Fx vehicles/);
+
+// AF03 — author-established domestic armoured catalogue.
+const landshipAF03=await sourceArticle('fa-97-pattern-landship');
+assert.match(landshipAF03,/first domestically produced tank/);
+assert.match(landshipAF03,/Dr\. Levina Lorkurt/);
+assert.match(landshipAF03,/Fornstein University of Science/);
+assert.match(landshipAF03,/exposed at the rear/);
+assert.match(await sourceArticle('fa-33-iron-hull'),/heavily shortened main cannon/);
+assert.match(await sourceArticle('fa-42-boars'),/two machine guns on either side/);
+assert.match(await sourceArticle('fa-97c'),/a longer cannon, a protected engine and accommodation for a Riflemen Team/);
+assert.match(await sourceArticle('archon-sphere'),/"Capital": "Fornstein"/);
+for (const id of ["fa-97-pattern-landship","fa-33-iron-hull","fa-42-boars","fa-97c"]) assert.ok((await sourceArticle('archon-armoured-vehicles')).includes('/Galatonia/articles/'+id+'/'));

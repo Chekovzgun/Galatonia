@@ -1,0 +1,29 @@
+---
+title: "Fa-33 Iron Hull"
+summary: "A low-profile, cannon-equipped mainstay tank of the Archon Land Forces."
+section: military
+status: placeholder
+infobox:
+  "Civilisation": "Archon Sphere"
+  "Designation category": "Fa — domestically produced"
+  "Service status": "Mainstay model, 1762 A.Di."
+  "Appearance": "Low-profile conventional tank"
+  "Characteristic armament": "Shortened main cannon"
+related:
+  - archon-military-equipment
+  - archon-armoured-vehicles
+  - archon-land-forces
+---
+The **Fa-33 Iron Hull** is one of the mainstay domestically produced tanks of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). Distinguished by its low silhouette and conspicuously shortened main cannon, the Iron Hull exemplifies Archon's continuing preference for infantry-support armour over a vehicle tradition centred principally upon engagements with other tanks.
+
+The Fa-33 belongs to the core Fa series alongside the Fa-42 Boars and Fa-97c. Its comparatively conventional appearance distinguishes it from the shield-like Boars and the older landship-derived Fa-97 family.
+
+## Appearance
+
+The Iron Hull has a recognisable conventional tank silhouette, with a relatively low overall height. Its heavily shortened main cannon is a defining visual characteristic. The design belongs to the wider Archon tradition of short-barrelled cannon-equipped armour, while maintaining its own distinctive profile.
+
+## Service identity
+
+As a mainstay Fa tank, the Iron Hull forms part of the domestic armoured vehicle collection rather than the foreign-procured Fc or limited-adoption experimental Fx categories. Its presence alongside other Fa models reflects the variety of vehicle forms within the army's longstanding infantry-support tradition.
+
+See [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) for the broader history and classification of the Fa series.

@@ -5,6 +5,7 @@ section: nations
 status: placeholder
 infobox:
   "Established": "852 A.Di."
+  "Capital": "Fornstein"
   "Predecessor": "Arkos Empire"
   "Government": "Multiracial Matriarch Council"
   "Presiding office": "Archon (female High Elf)"
@@ -111,7 +112,11 @@ The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects histori
 
 The Archon Sphere occupies the central region of the known continental area. It is landlocked: the Mesomaic buffer zone and mainland coastal possessions separate its territory from the southern ocean. Its territory encompasses extensive forests, rolling hills and open plains. The [Cradle](/Galatonia/articles/the-cradle/) lies to the east, the Algonian Tri-City Kingdom to the southeast and the [Misan Republic](/Galatonia/articles/misan-republic/) to the west.
 
+Fornstein is the capital of the Archon Sphere.
+
 ## Industry and technology
+
+The Fornstein University of Science is associated with the development of the Sphere's first domestic tank, the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), designed by the Elven Matriarch Dr. Levina Lorkurt.
 
 Archon industry combines conventional engineering with magical applications. Its technological development encompasses firearms, artillery, automobiles, aircraft and radio communications.
 

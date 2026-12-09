@@ -73,6 +73,40 @@
           "archon-armed-forces"
         ],
         "editorialBoundary": "No model numbers, foreign suppliers, etymological expansions, additional F prefixes, or individual vehicle specifications inferred."
+      },
+      "domesticCatalogue": {
+        "status": "implemented",
+        "newArticles": [
+          "fa-97-pattern-landship",
+          "fa-33-iron-hull",
+          "fa-42-boars",
+          "fa-97c"
+        ],
+        "revisedArticles": [
+          "archon-armoured-vehicles",
+          "archon-military-equipment",
+          "archon-land-forces",
+          "archon-sphere",
+          "archon-armoured-battalion",
+          "military-transport-and-mechanisation",
+          "characters-and-historical-figures"
+        ],
+        "authorDecisions": [
+          "First Archon tank; designer Dr. Levina Lorkurt, Elven Matriarch at Fornstein University of Science; Fornstein capital; two tracks, central box hull, front and side machine guns, sloped armour, exposed rear engine.",
+          "Mainstay Fa-33 Iron Hull; Sherman-like visual character, heavily shortened main cannon and lower overall height. Real-world visual comparison paraphrased in public in-universe prose.",
+          "Mainstay Fa-42 Boars; stout vehicle, two machine guns on either side and flat shield-like front. Exact phrase preserved; no total weapon count inferred.",
+          "Mainstay modernised Fa-97 variant, longer cannon, protected engine, accommodation to deploy a Riflemen Team from rear; no unapproved nickname or original-model cannon inferred."
+        ],
+        "additionalCanon": [
+          "Fornstein is the capital; Fornstein University of Science; Dr. Levina Lorkurt is an Elven Matriarch and designer of the Fa-97."
+        ],
+        "interpretation": [
+          "First Archon tank, not first tank worldwide, consistent with established Loretician introduction in 1617 A.Di.",
+          "No introduction date or number-based chronological order; Fa-97c explicit direct descendant. No assumption that original Fa-97 mounted a cannon. No separate city, biography or university article yet."
+        ],
+        "withheld": [
+          "Exact introduction or production dates, manufacturer, crew complement, production figures, technical measurements, weapon specifications, combat service record and artwork."
+        ]
       }
     }
   }

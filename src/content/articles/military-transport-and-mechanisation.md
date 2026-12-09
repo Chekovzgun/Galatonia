@@ -62,6 +62,8 @@ The [development of combined-arms operations](/Galatonia/history/#event-172) in 
 
 The Archon Sphere subsequently developed its own crewed tracked armoured vehicle tradition, drawing upon domestic automotive engineering and experience of the war. Its crewed armoured vehicles receive the F designation, differing institutionally from Gnomish remotely operated constructs and in nomenclature from Loretician Vaelthirs. The Archon infantry-first tradition is reflected in the continued prevalence of early industrial-war vehicle forms, anti-personnel field guns and short-barrelled cannons. See [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/).
 
+The first domestic Archon tank was the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), designed by Dr. Levina Lorkurt at the Fornstein University of Science.
+
 ## Magical equipment integration
 
 [Weight-reduction technology](/Galatonia/articles/weight-reduction-technology/) is used in military as well as civilian engineering. Its continuous mana requirement forms part of the wider resource considerations of magical equipment and mechanisation.

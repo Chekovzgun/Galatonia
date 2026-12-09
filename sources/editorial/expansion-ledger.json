@@ -620,7 +620,11 @@
         "archon-regiment",
         "archon-infantry-doctrine",
         "gnomish-military-golems",
-        "archon-armoured-battalion"
+        "archon-armoured-battalion",
+        "fa-97-pattern-landship",
+        "fa-33-iron-hull",
+        "fa-42-boars",
+        "fa-97c"
       ],
       "workPackage": "E01 A09.2-armour",
       "sources": [
@@ -764,7 +768,11 @@
         "archon-division",
         "archon-corps-and-field-army-headquarters",
         "archon-military-equipment",
-        "military-institutions"
+        "military-institutions",
+        "fa-97-pattern-landship",
+        "fa-33-iron-hull",
+        "fa-42-boars",
+        "fa-97c"
       ],
       "workPackage": "AF02",
       "sources": [
@@ -779,6 +787,100 @@
       ],
       "withheld": [
         "Exact independent branch founding date, branch commander title and grade, total service strength, named formations, individual equipment models and inventories, detailed equipment-specific personnel complements and original artwork."
+      ]
+    },
+    "fa-97-pattern-landship": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "archon-armoured-vehicles",
+        "archon-land-forces",
+        "fa-97c"
+      ],
+      "workPackage": "AF03 — domestic vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's explicit vehicle descriptions, current conversation",
+          "decision": "First Archon tank; designer Dr. Levina Lorkurt, Elven Matriarch at Fornstein University of Science; Fornstein capital; two tracks, central box hull, front and side machine guns, sloped armour, exposed rear engine."
+        },
+        {
+          "source": "Established AF03 designation system and historical chronology",
+          "decision": "First tank means first indigenous Archon tank, consistent with earlier Loretician first in 1617. Fa-97c direct modernisation; no sequence or shared design ancestry inferred for Fa-33 and Fa-42."
+        }
+      ],
+      "withheld": [
+        "Exact introduction or production dates, manufacturer, crew complement, production figures, technical measurements, weapon specifications, combat service record and artwork."
+      ]
+    },
+    "fa-33-iron-hull": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "archon-armoured-vehicles",
+        "archon-land-forces"
+      ],
+      "workPackage": "AF03 — domestic vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's explicit vehicle descriptions, current conversation",
+          "decision": "Mainstay Fa-33 Iron Hull; Sherman-like visual character, heavily shortened main cannon and lower overall height. Real-world visual comparison paraphrased in public in-universe prose."
+        },
+        {
+          "source": "Established AF03 designation system and historical chronology",
+          "decision": "First tank means first indigenous Archon tank, consistent with earlier Loretician first in 1617. Fa-97c direct modernisation; no sequence or shared design ancestry inferred for Fa-33 and Fa-42."
+        }
+      ],
+      "withheld": [
+        "Exact introduction or production dates, manufacturer, crew complement, production figures, technical measurements, weapon specifications, combat service record and artwork."
+      ]
+    },
+    "fa-42-boars": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "archon-armoured-vehicles",
+        "archon-land-forces"
+      ],
+      "workPackage": "AF03 — domestic vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's explicit vehicle descriptions, current conversation",
+          "decision": "Mainstay Fa-42 Boars; stout vehicle, two machine guns on either side and flat shield-like front. Exact phrase preserved; no total weapon count inferred."
+        },
+        {
+          "source": "Established AF03 designation system and historical chronology",
+          "decision": "First tank means first indigenous Archon tank, consistent with earlier Loretician first in 1617. Fa-97c direct modernisation; no sequence or shared design ancestry inferred for Fa-33 and Fa-42."
+        }
+      ],
+      "withheld": [
+        "Exact introduction or production dates, manufacturer, crew complement, production figures, technical measurements, weapon specifications, combat service record and artwork."
+      ]
+    },
+    "fa-97c": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "archon-armoured-vehicles",
+        "archon-land-forces",
+        "fa-97-pattern-landship"
+      ],
+      "workPackage": "AF03 — domestic vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's explicit vehicle descriptions, current conversation",
+          "decision": "Mainstay modernised Fa-97 variant, longer cannon, protected engine, accommodation to deploy a Riflemen Team from rear; no unapproved nickname or original-model cannon inferred."
+        },
+        {
+          "source": "Established AF03 designation system and historical chronology",
+          "decision": "First tank means first indigenous Archon tank, consistent with earlier Loretician first in 1617. Fa-97c direct modernisation; no sequence or shared design ancestry inferred for Fa-33 and Fa-42."
+        }
+      ],
+      "withheld": [
+        "Exact introduction or production dates, manufacturer, crew complement, production figures, technical measurements, weapon specifications, combat service record and artwork."
       ]
     }
   },

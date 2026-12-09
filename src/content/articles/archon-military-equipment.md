@@ -38,6 +38,10 @@ related:
   - archon-standard-rifleman-equipment
   - archon-armoured-vehicles
   - archon-land-forces
+  - fa-97-pattern-landship
+  - fa-33-iron-hull
+  - fa-42-boars
+  - fa-97c
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
@@ -62,6 +66,15 @@ Archon equipment also employs [weight-reduction technology](/Galatonia/articles/
 ## Armoured vehicles
 
 The [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) tradition developed from wartime experience with Gnomish military constructs, Loretician Vaelthirs and domestic automotive engineering. Archon armoured vehicles receive the F designation under the military equipment nomenclature. Fa identifies the standard domestically produced tanks; Fc identifies foreign-procured tanks acquired for particular requirements or specialised formations; and Fx identifies experimental armoured vehicles retained in specialised service without widespread adoption. Many tracked fighting vehicles retain the appearance and armament traditions of early industrial-war armour, reflecting their infantry-support role. Anti-personnel field guns predominate, while cannon-equipped variants generally employ short-barrelled, short-range cannons. Conventional mechanical engineering remains their industrial foundation, with selected magical engineering applications forming part of the wider Archon equipment tradition. Specialised armoured battalions are distinct from the standard Infantry Battalion and the specialised artillery battalions of principal regiments.
+
+The domestic tank catalogue includes the historically foundational Fa-97 Pattern Landship and three contemporary mainstay models.
+
+| Model | Character |
+| --- | --- |
+| [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/) | First indigenous Archon tank; historical landship |
+| [Fa-33 Iron Hull](/Galatonia/articles/fa-33-iron-hull/) | Mainstay low-profile tank with shortened main cannon |
+| [Fa-42 Boars](/Galatonia/articles/fa-42-boars/) | Mainstay stout armoured vehicle with shield-like front and side machine guns |
+| [Fa-97c](/Galatonia/articles/fa-97c/) | Mainstay modernised Pattern Landship descendant with protected engine, longer cannon and accommodation for a Riflemen Team |
 
 ## Artillery
 

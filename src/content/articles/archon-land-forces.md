@@ -23,6 +23,10 @@ related:
   - archon-corps-and-field-army-headquarters
   - archon-military-equipment
   - military-institutions
+  - fa-97-pattern-landship
+  - fa-33-iron-hull
+  - fa-42-boars
+  - fa-97c
 ---
 The **Archon Land Forces** are the land warfare branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) and form the foundation of the Sphere's military power. Characterised by a longstanding emphasis on infantry, the Land Forces combine conventional infantry formations with armour, artillery, military engineering and a dedicated network of logistical and medical support.
 
@@ -123,6 +127,8 @@ The Land Forces maintain occupational qualifications appropriate to infantry, en
 Archon military equipment combines conventional mechanical engineering with selective magical applications. The Ka12 RICA rifle and Ka279 RAW and Ka7 RHA machine guns belong to the army's infantry equipment tradition. Armoured vehicles receive the F designation. Fa tanks are the core domestically produced models, Fc tanks are procured from foreign nations for particular requirements, and Fx vehicles are experimental designs retained in specialised service without widespread adoption. These crewed vehicles are distinct from Gnomish remotely operated military Golems; the Loretician designation Vaelthir belongs to a separate national equipment tradition. Many retain the character of early industrial-war armour, reflecting the army's infantry-support tradition. Anti-personnel field guns predominate in their armament, and cannon-equipped variants generally employ short-barrelled cannons intended for short-range work.
 
 Towed artillery predominates in the army's artillery tradition. Formulaic Magic appears in artillery sighting systems, and selected applications of Inked Magic assist with mechanical equipment. The army employs conventional radio for voice communications and isolated military Aux networks for written communications and administration. See [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) for the equipment collection.
+
+The army's mainstay domestic armoured vehicles are the [Fa-33 Iron Hull](/Galatonia/articles/fa-33-iron-hull/), [Fa-42 Boars](/Galatonia/articles/fa-42-boars/) and [Fa-97c](/Galatonia/articles/fa-97c/). The Fa-97c continues the lineage of the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), the first Archon tank designed by Dr. Levina Lorkurt at the Fornstein University of Science.
 
 ## Logistics and medical support
 

@@ -22,6 +22,10 @@ related:
   - archon-infantry-doctrine
   - gnomish-military-golems
   - archon-armoured-battalion
+  - fa-97-pattern-landship
+  - fa-33-iron-hull
+  - fa-42-boars
+  - fa-97c
 ---
 **Archon armoured vehicles** encompass the domestically produced, foreign-procured and limited-adoption experimental vehicles of the Archon Sphere. Armoured vehicles receive the F designation under the Archon military equipment nomenclature. Tracked armoured fighting vehicles represent a principal category within this tradition. They are crewed mechanical vehicles, distinct from the remotely operated military Golems of the Cradle and from the Loretician designation *Vaelthir*.
 
@@ -34,6 +38,8 @@ During the [Second Loretician–Archon War](/Galatonia/history/#event-167) of 16
 Loretician attempts to emulate the articulated locomotion of these constructs proved inefficient. The subsequent development of tracked armed vehicles produced the Loretician Vaelthir tradition. The [introduction of tanks](/Galatonia/history/#event-171) in 1617 A.Di. marks the emergence of this vehicle category during the war.
 
 Archon experience with Gnomish constructs and Loretician armoured vehicles subsequently informed domestic vehicle development. The Sphere's established automotive and industrial engineering capabilities provided a separate manufacturing foundation. Rather than developing its indigenous tracked vehicles as imitations of articulated Golems, Archon pursued crewed mechanical vehicles suitable for its existing land-force institutions.
+
+The first domestically produced Archon tank was the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), designed by Dr. Levina Lorkurt, an Elven Matriarch working at the Fornstein University of Science in the capital. Its box-like hull, front and side machine guns, sloped armour and exposed rear engine characterised the first generation of Archon armour.
 
 ## Postwar development
 
@@ -76,6 +82,17 @@ The F designation remains the general armoured vehicle equipment category.
 Archon armoured vehicle development has retained a pronounced infantry-support character. Many vehicles preserve the general appearance of the tracked fighting vehicles developed during the early period of industrial warfare. Their continued presence in the contemporary army reflects the longstanding importance of infantry within the Land Forces, rather than establishing a uniform technical standard for every F-designated model.
 
 Anti-personnel field guns predominate among the armament of these vehicles. The cannons employed on cannon-equipped variants are generally short-barrelled and intended for relatively short-range work. These characteristics describe the established design tradition as a whole; armoured cars, protected transports and other F-designated vehicles need not share identical armament or appearance.
+
+## Fa-series catalogue
+
+The Fa-97 Pattern Landship is the historical origin of the domestic tank tradition. The Fa-33 Iron Hull, Fa-42 Boars and Fa-97c are the mainstay models of the Land Forces in 1762 A.Di. The Fa-97c is a direct modernisation of the original Fa-97; the other two mainstay models belong to the same domestic category without an established direct design genealogy.
+
+| Model | Character |
+| --- | --- |
+| [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/) | First indigenous Archon tank; historical landship |
+| [Fa-33 Iron Hull](/Galatonia/articles/fa-33-iron-hull/) | Mainstay low-profile tank with shortened main cannon |
+| [Fa-42 Boars](/Galatonia/articles/fa-42-boars/) | Mainstay stout armoured vehicle with shield-like front and side machine guns |
+| [Fa-97c](/Galatonia/articles/fa-97c/) | Mainstay modernised Pattern Landship descendant with protected engine, longer cannon and accommodation for a Riflemen Team |
 
 ## Engineering and professional identity
 
