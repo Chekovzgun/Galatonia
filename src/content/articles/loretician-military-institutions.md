@@ -55,7 +55,7 @@ Loretician military technology developed through the combination of conventional
 
 See [Incantation Magic](/Galatonia/articles/incantation-magic/), [Inked Magic](/Galatonia/articles/inked-magic/) and [Formulaic Magic](/Galatonia/articles/formulaic-magic/) for the wider magical traditions.
 
-The Empire employs conventional firearms and principally towed artillery, with magical systems contributing to their operation. Loretician detection technology also incorporates Formulaic Magic and Gnomish-derived Aux computing. Its earlier mapping application precedes its military use.
+The Empire employs conventional firearms and principally towed artillery, with magical systems contributing to their operation. Loretician detection technology also incorporates Formulaic Magic and Gnomish-derived Aux computing. Its earlier mapping application precedes its military use. Four Formulaic Magic practitioners perform the detection spell, while a military Aux Computer interprets the data. This operating arrangement does not establish the administrative structure of detection units.
 
 [Loretician artillery and military magic](/Galatonia/articles/loretician-artillery-and-military-magic/) form a distinctive military-industrial tradition.
 

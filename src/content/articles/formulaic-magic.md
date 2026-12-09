@@ -11,6 +11,7 @@ infobox:
   "Principal requirement": "Advanced mathematics and precise mana control"
   "Documented comparison": "A formulaic fireball is less taxing but considerably more complex than an incantation fireball"
 related:
+  - mana-density-mapping
   - formulaic-computation
   - magic-and-mana
   - mana
@@ -51,6 +52,10 @@ The practitioner must be able to express an intended outcome through mathematica
 ## Formulaic Computation
 
 [Formulaic Computation](/Galatonia/articles/formulaic-computation/) is an advanced application of this discipline in which mana serves as a computational medium. It originated in Archon academic institutions and subsequently spread to other civilisations. Practitioners must understand the problem, supply accurate information and interpret the result. Increasing complexity requires greater expertise and mana expenditure. The practice does not confer independent knowledge or judgement.
+
+## Geographical surveying
+
+[Mana density mapping](/Galatonia/articles/mana-density-mapping/) employs Formulaic Magic to detect environmental mana signatures. Differences in mana density permit geographical mapping, with Aux computing interpreting the collected information. The Loretician military subsequently adapted this technology for detection.
 
 ## Comparison with Incantation Magic
 

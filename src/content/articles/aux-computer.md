@@ -14,6 +14,7 @@ infobox:
   "Network connection": "Aux communications networks"
   "Invention date": "Unknown"
 related:
+  - mana-density-mapping
   - formulaic-computation
   - communications-technology
   - science-and-technology
@@ -83,6 +84,10 @@ The Aux Computer belongs to a technological tradition originating in written com
 ## Relationship with Formulaic Computation
 
 [Formulaic Computation](/Galatonia/articles/formulaic-computation/) uses practitioner-directed mana manipulation for flexible mathematical processing. It differs from the Aux Computer, which employs permanent inscriptions and a written interface accessible to ordinary users. Aux computing provides information-processing and storage functions, while Formulaic Computation depends on the practitioner's understanding, input and interpretation. Neither system exercises independent judgement.
+
+## Surveying and detection
+
+[Mana density mapping](/Galatonia/articles/mana-density-mapping/) employs the Aux Computer to interpret information collected through Formulaic Magic. In the Loretician military system, four practitioners perform the detection spell, while a specialised Aux Computer filters the data into readable text. The computer does not independently perform the spell.
 
 ## Networked computing
 

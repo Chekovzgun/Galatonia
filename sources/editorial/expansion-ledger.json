@@ -227,7 +227,8 @@
         "science-and-technology",
         "magic-and-mana",
         "archon-military-equipment",
-        "loretician-military-detection-systems"
+        "loretician-military-detection-systems",
+        "mana-density-mapping"
       ],
       "workPackage": "T09",
       "sources": [
@@ -294,6 +295,42 @@
       ],
       "withheld": [
         "Original Remote Machinery codex text not recovered. Exact dates, signal parameters, control mechanism internals, civilian fleet sizes, equipment designs, new limits on multiple-construct operation, and general autonomous intelligence are not established. No detailed weapon mechanisms added."
+      ]
+    },
+    "mana-density-mapping": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "loretician-military-detection-systems",
+        "formulaic-magic",
+        "aux-computer",
+        "science-and-technology",
+        "mana",
+        "formulaic-computation"
+      ],
+      "workPackage": "T11",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:06:48",
+          "decision": "Loreticians pioneered magical radar; Formulaic Magic casts a net detecting ambient mana signatures; inked-inscription military Aux Computer filters data into readable text; mapping origin and military adaptation."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:07:50",
+          "decision": "Air and ground have different mana densities; net consolidates density to map locations; mana in metal moves through atmospheric mana, allowing detection of inorganic objects."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:09:58",
+          "decision": "Inscription-based replacement of mages would require an impractically large apparatus; four mages perform the spell and Aux Computer interprets data."
+        }
+      ],
+      "withheld": [
+        "Original full codices not recovered; formal system designation, invention and deployment dates, precise administrative relationship with Mage Corps, surveyed range, resolution, signal behaviour and equipment specifications remain unspecified. The four-mage arrangement is confirmed for the military system, not all civilian surveying operations."
       ]
     }
   },
@@ -673,6 +710,44 @@
       ],
       "withheld": [
         "Original Remote Machinery codex text not recovered. Exact dates, signal parameters, control mechanism internals, civilian fleet sizes, equipment designs, new limits on multiple-construct operation, and general autonomous intelligence are not established. No detailed weapon mechanisms added."
+      ]
+    },
+    "T11": {
+      "newArticles": [
+        "mana-density-mapping"
+      ],
+      "revisedArticles": [
+        "loretician-military-detection-systems",
+        "formulaic-magic",
+        "aux-computer",
+        "science-and-technology",
+        "mana",
+        "formulaic-computation",
+        "loretician-military-institutions",
+        "military-technology-and-equipment"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:06:48",
+          "decision": "Loreticians pioneered magical radar; Formulaic Magic casts a net detecting ambient mana signatures; inked-inscription military Aux Computer filters data into readable text; mapping origin and military adaptation."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:07:50",
+          "decision": "Air and ground have different mana densities; net consolidates density to map locations; mana in metal moves through atmospheric mana, allowing detection of inorganic objects."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:09:58",
+          "decision": "Inscription-based replacement of mages would require an impractically large apparatus; four mages perform the spell and Aux Computer interprets data."
+        }
+      ],
+      "withheld": [
+        "Original full codices not recovered; formal system designation, invention and deployment dates, precise administrative relationship with Mage Corps, surveyed range, resolution, signal behaviour and equipment specifications remain unspecified. The four-mage arrangement is confirmed for the military system, not all civilian surveying operations."
       ]
     }
   }

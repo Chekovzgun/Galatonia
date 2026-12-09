@@ -645,7 +645,8 @@ assert.ok(artillerySource.includes('/Galatonia/articles/loretician-artillery-and
 const loreticianDetectionSource = await sourceArticle('loretician-military-detection-systems');
 assert.match(loreticianDetectionSource, /Geographical mapping was the original application/);
 assert.match(loreticianDetectionSource, /distinct from conventional radio-wave technology/);
-assert.match(loreticianDetectionSource, /precise staffing and administrative relationship with the Mage Corps remain unconfirmed/);
+assert.match(loreticianDetectionSource, /four-mage operating arrangement/);
+assert.match(loreticianDetectionSource, /precise relationship with the Mage Corps remains unconfirmed/);
 for (const id of equipment.slice(15, 19)) {
   assert.ok(equipmentOverview.includes('/Galatonia/articles/' + id + '/'), 'Loretician equipment index: ' + id);
 }
@@ -1516,3 +1517,16 @@ assert.match(gnomishMilitaryGolemsSource,/internally stored ammunition/);
 assert.match(visualTransmissionT03,/subterranean exploration/);
 assert.match(artillerySource,/remote-machinery-and-control/);
 console.log('Verified T10 remote machinery, control and power distinctions, civilian uses and Golem classifications.');
+
+// T11: mana density mapping and confirmed Loretician military operating arrangement.
+const mappingT11 = await sourceArticle('mana-density-mapping');
+assert.match(mappingT11,/Mana density|mana density/);
+assert.match(mappingT11,/density varies between these environments/);
+assert.match(mappingT11,/four Formulaic Magic practitioners/);
+assert.match(loreticianDetectionSource,/Four Formulaic Magic practitioners operate the detection spell/);
+assert.match(loreticianDetectionSource,/filters it into readable text/);
+assert.match(loreticianDetectionSource,/impractically large apparatus/);
+assert.match(loreticianDetectionSource,/rather than independently casting the detection spell/);
+assert.match(await sourceArticle('mana'),/Mana density differs between the air and ground/);
+assert.match(await sourceArticle('aux-computer'),/mana-density-mapping/);
+console.log('Verified T11 mapping origin, environmental mana, four-mage staffing and separate Aux interpretation.');

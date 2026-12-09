@@ -9,6 +9,7 @@ infobox:
   "Communications": "Aux systems; conventional radio; Gnomish optical transmission"
   "Transportation": "Railways; automobiles; powered aircraft; aquatic biological transport"
 related:
+  - mana-density-mapping
   - remote-machinery-and-control
   - formulaic-computation
   - weight-reduction-technology
@@ -58,6 +59,7 @@ For the comparative military equipment collection, see [Military Technology and 
 
 | Field | Established scope |
 | --- | --- |
+| [Mana Density Mapping](/Galatonia/articles/mana-density-mapping/) | Geographical surveying through environmental mana signatures and Aux interpretation. |
 | [Formulaic Computation](/Galatonia/articles/formulaic-computation/) | Practitioner-directed mathematical processing through mana, originating in Archon academia. |
 | [Weight-Reduction Technology](/Galatonia/articles/weight-reduction-technology/) | Mana-dependent inscriptions used to reduce weight in civilian and military engineering. |
 | [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) | Integration of magic, machinery and written technical knowledge. |
@@ -116,6 +118,10 @@ The Aux Computer developed from Gnomish communication and information-management
 [Formulaic Computation](/Galatonia/articles/formulaic-computation/) developed in Archon academia as a flexible form of mathematical processing using mana. Its practitioner-directed approach is distinct from the permanent inscription-based information processing of the Aux Computer. Both require their users to interpret the resulting information.
 
 Conventional radio employs ordinary radio waves. Mana-powered radio is economically infeasible, while conventional radio is particularly important in military communications. Radio communications became increasingly prevalent during the [expansion of civilian mechanisation](/Galatonia/history/#event-177) in 1641–1665 A.Di.
+
+## Surveying and detection
+
+[Mana density mapping](/Galatonia/articles/mana-density-mapping/) originated as a Loretician geographical surveying technology. Formulaic Magic detects differences in environmental mana, while Aux computing interprets the information. The Empire subsequently adapted the technique for military detection, employing four mages alongside a specialised military Aux Computer.
 
 ## Transportation and propulsion
 

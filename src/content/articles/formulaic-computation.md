@@ -11,6 +11,7 @@ infobox:
   "Related technology": "Aux Computer"
   "Principal limitation": "Requires practitioner-supplied information and interpretation"
 related:
+  - mana-density-mapping
   - formulaic-magic
   - aux-computer
   - science-and-technology
@@ -59,7 +60,7 @@ Neither approach constitutes independent intelligence or replaces the judgement 
 
 Formulaic Computation is associated with advanced mathematical and academic work. Formulaic Magic also has applications in scientific and military engineering. Archon artillery incorporates formulaic sighting systems, while Loretician geographical mapping and detection combine Formulaic Magic with Aux-based interpretation.
 
-These equipment traditions illustrate the broader technological applications of Formulaic Magic. They do not establish that every such system operates as a Formulaic Computation device. See [Loretician Military Detection Systems](/Galatonia/articles/loretician-military-detection-systems/) and [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/).
+[Mana density mapping](/Galatonia/articles/mana-density-mapping/) demonstrates a separate combination of formulaic sensing and inscription-based information processing: the practitioners collect data and the Aux Computer interprets it. These equipment traditions illustrate the broader technological applications of Formulaic Magic. They do not establish that every such system operates as a Formulaic Computation device. See [Loretician Military Detection Systems](/Galatonia/articles/loretician-military-detection-systems/) and [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/).
 
 ## Limitations
 

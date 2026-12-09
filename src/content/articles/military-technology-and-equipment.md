@@ -67,6 +67,10 @@ The Archon Sphere and Loretician Empire principally employ towed artillery. Gnom
 
 Conventional artillery ammunition is more prevalent than [Magical Artillery Ammunition](/Galatonia/articles/magical-artillery-ammunition/), which requires individual mana containers. [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/) encompasses separate conventional equipment and magical traditions, with distinct institutional associations in the Archon and Loretician armed forces.
 
+## Magical detection
+
+Loretician military detection developed from geographical mapping. Four Formulaic Magic practitioners perform the detection spell and a specialised military Aux Computer interprets the resulting information. See [Loretician Military Detection Systems](/Galatonia/articles/loretician-military-detection-systems/).
+
 ## Comparative equipment traditions
 
 | Civilisation | Characteristics |
