@@ -38,7 +38,7 @@ The three infantry battalions form the infantry component of the typical regimen
 
 The five-battalion arrangement is typical rather than a universal establishment. Specialised armoured battalions employ the indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition, while specialised artillery battalions reflect the separate towed artillery tradition. Neither type is a mandatory component of every principal regiment.
 
-Specialised weapon-platform platoons generally organise vehicles into three-vehicle teams with at least one accompanying Riflemen Team. The platoon Lieutenant is assigned to the leading vehicle and the Platoon Sergeant or Executive Officer to the riflemen. See [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) for the vehicle tradition and [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) for the common organisational principle.
+Specialised weapon-platform platoons comprise two three-vehicle teams, for a total of six vehicles, with at least one accompanying Riflemen Team per vehicle team. The platoon Lieutenant is assigned to the leading vehicle and the Platoon Sergeant or Executive Officer to the riflemen. See [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) for the vehicle tradition and [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) for the common organisational principle.
 
 ## Infantry establishment
 

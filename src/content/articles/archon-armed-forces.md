@@ -161,7 +161,7 @@ The standard [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/
 
 ### Specialised weapon-platform platoons
 
-Specialised weapon-platform platoons generally follow a three-vehicle team organisation. Three vehicles constitute one vehicle team, accompanied by at least one Riflemen Team. The platoon commander, a Lieutenant (LT), is always assigned to the leading vehicle. The Platoon Sergeant or Executive Officer (XO), as applicable, is always assigned to the Riflemen Team. This arrangement is distinct from the standard 27-person infantry platoon and its infantry-company Specialist Platoon.
+Specialised weapon-platform platoons generally follow a three-vehicle team organisation. Three vehicles constitute one vehicle team, accompanied by at least one Riflemen Team. The standard platoon comprises two vehicle teams, for a total of six vehicles. The platoon commander, a Lieutenant (LT), is always assigned to the leading vehicle. The Platoon Sergeant or Executive Officer (XO), as applicable, is always assigned to the Riflemen Team. This arrangement is distinct from the standard 27-person infantry platoon and its infantry-company Specialist Platoon.
 
 ### Higher formations
 

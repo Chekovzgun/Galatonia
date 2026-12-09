@@ -354,6 +354,26 @@
       "withheld": [
         "Number of vehicle teams per platoon, number of riflemen beyond the minimum team, rifleman team headcount, vehicle crew strength, whether the Lieutenant occupies an existing crew billet, deputy grade, total platoon strength, towed artillery establishments."
       ]
+    },
+    "A09.2-platform-platoon-count": {
+      "status": "implemented",
+      "revisedArticles": [
+        "archon-armoured-vehicles",
+        "archon-armed-forces",
+        "archon-regiment",
+        "archon-infantry-doctrine",
+        "archon-specialist-platoon",
+        "artillery-of-the-known-world"
+      ],
+      "authorDecisions": [
+        "Two vehicle teams per platoon; three vehicles per team as previously established."
+      ],
+      "derived": [
+        "Six vehicles per platoon; minimum accompanying Riflemen Teams follows prior team-level interpretation."
+      ],
+      "withheld": [
+        "Vehicle crew strengths, Riflemen Team strength, precise deputy/team leader appointments, total platoon personnel, towed artillery piece counts."
+      ]
     }
   }
 }

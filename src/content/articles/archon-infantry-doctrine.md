@@ -50,7 +50,7 @@ The Archon military combines conventional engineering with selected magical appl
 
 The indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition belongs to the wider specialised land-force establishment. Its institutional development preserved infantry as the principal permanent element of the typical regiment.
 
-Specialised weapon-platform platoons retain a Riflemen Team component alongside their vehicle organisation. Their typical vehicle team comprises three vehicles. Their Lieutenant is assigned to the leading vehicle, while their Platoon Sergeant or Executive Officer is assigned to the Riflemen Team. This organisation is distinct from that of a standard infantry platoon.
+Specialised weapon-platform platoons retain a Riflemen Team component alongside their vehicle organisation. Their typical platoon comprises two vehicle teams of three vehicles each, for a total of six vehicles. Their Lieutenant is assigned to the leading vehicle, while their Platoon Sergeant or Executive Officer is assigned to the Riflemen Team. This organisation is distinct from that of a standard infantry platoon.
 
 ## Institutional context
 

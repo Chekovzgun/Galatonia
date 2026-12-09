@@ -1686,3 +1686,7 @@ assert.match(platformsA092,/Three vehicles constitute one vehicle team, accompan
 assert.match(platformsA092,/Lieutenant \(LT\), is always assigned to the leading vehicle/);
 assert.match(platformsA092,/Platoon Sergeant or Executive Officer \(XO\), as applicable, is always assigned to the Riflemen Team/);
 assert.match(await sourceArticle('archon-specialist-platoon'),/vehicle-based specialised weapon-platform platoons/);
+
+// A09.2 — author-confirmed team count.
+assert.match(await sourceArticle('archon-armoured-vehicles'),/two vehicle teams, for a total of six vehicles/);
+assert.match(await sourceArticle('archon-armed-forces'),/two vehicle teams, for a total of six vehicles/);
