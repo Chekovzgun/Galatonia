@@ -1480,3 +1480,14 @@ assert.match(armourT07,/Field Gun Platoon/);
 assert.match(artillerySource,/magical-artillery-ammunition/);
 assert.match(archonEquipmentSource,/anti-armour-technology/);
 console.log('Verified T07 ammunition distinctions and specialist equipment associations.');
+
+// T08: continuous mana supply and regulation.
+const weightReductionT08 = await sourceArticle('weight-reduction-technology');
+assert.match(weightReductionT08,/widely used throughout the Known World/);
+assert.match(weightReductionT08,/require constant mana input/);
+assert.match(weightReductionT08,/effectiveness varies between civilisations/);
+assert.match(weightReductionT08,/Inked Magic and Dwarven-made mechanical systems/);
+assert.match(await sourceArticle('mana-containers'),/Mana flow from containers is controlled through Inked Magic and Dwarven-made mechanical systems/);
+assert.match(await sourceArticle('powered-aviation'),/Weight-reduction technology/);
+assert.match(await sourceArticle('science-and-technology'),/weight-reduction-technology/);
+console.log('Verified T08 weight reduction, continuous mana requirement and mana flow regulation.');

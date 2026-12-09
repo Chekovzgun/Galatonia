@@ -11,6 +11,7 @@ infobox:
   "First mechanised production complexes": "704 A.Di."
   "Political organisation": "Independent city-states"
 related:
+  - weight-reduction-technology
   - magical-firearm-engineering
   - science-and-technology
   - dwarves
@@ -79,6 +80,10 @@ Machinery cannot independently reproduce this intuitive ability. Direct qualifie
 ## Firearms and ammunition manufacturing
 
 Dwarven workshops are recognised for the quality of their firearms and ammunition. They supply both local city-state customers and foreign purchasers. The equipment manufactured for export is not limited to the shotguns, artillery and other defensive weapons favoured by local militias. See [Dwarven Defensive Equipment](/Galatonia/articles/dwarven-defensive-equipment/) and [Magical Firearm Engineering](/Galatonia/articles/magical-firearm-engineering/) for the distinction between Dwarven metallurgy and other magical-industrial traditions.
+
+## Mana regulation
+
+Dwarven-made mechanical systems are used alongside Inked Magic to regulate mana flow from artificial containers. These systems support the wider use of magical equipment, including continuous mana-dependent applications such as [weight-reduction technology](/Galatonia/articles/weight-reduction-technology/). This mechanical contribution is distinct from the specialised abilities of the three ancestral smithing arts.
 
 ## Training and specialisation
 

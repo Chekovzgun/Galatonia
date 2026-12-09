@@ -11,6 +11,7 @@ infobox:
   "Civilian passenger capacity": "Approximately twenty passengers in the described luxury aircraft"
   "Contemporary applications": "Commercial transport; specialised civilian work; military aviation"
 related:
+  - weight-reduction-technology
   - science-and-technology
   - gnomish-magi-technology
   - gnomes
@@ -41,7 +42,7 @@ During the [mechanisation of military transport](/Galatonia/history/#event-163) 
 
 The [Gnomes](/Galatonia/articles/gnomes/) invented magical flight through the combination of weightlessness inscriptions and mana propulsion.
 
-These inscriptions address the weight of an aircraft, while the propulsion arrangement provides movement. The combination enables flight without relying exclusively on conventional fuel-burning engines.
+These inscriptions address the weight of an aircraft, while the propulsion arrangement provides movement. [Weight-reduction technology](/Galatonia/articles/weight-reduction-technology/) requires continuous mana input, and its effectiveness varies between civilisations. The combination enables flight without relying exclusively on conventional fuel-burning engines.
 
 The Gnomish approach scales poorly. Its limitations motivated the search for alternative systems capable of greater thrust and larger operations.
 

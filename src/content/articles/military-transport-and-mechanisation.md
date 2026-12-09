@@ -11,6 +11,7 @@ infobox:
   "Mechanisation of military transport": "1576–1600 A.Di."
   "Principal transport traditions": "Railway; road; aerial; aquatic biological and hybrid systems"
 related:
+  - weight-reduction-technology
   - military-technology-and-equipment
   - automobiles
   - dwarven-railways
@@ -45,6 +46,10 @@ The [Automobile Revolution](/Galatonia/history/#event-147) between 1391 and 1435
 During the [Mechanisation of Military Transport](/Galatonia/history/#event-163) (1576–1600 A.Di.), military trucks, armoured cars and aircraft became increasingly important to continental military establishments. Dwarven engines and machinery contributed to this development through commercial arrangements, while Gnomish engineers developed specialised equipment.
 
 The [Automobiles](/Galatonia/articles/automobiles/) article documents the wider engineering tradition. The Misan Republic employs tracked vehicles as part of its military equipment tradition, reflecting its riverine geography.
+
+## Magical equipment integration
+
+[Weight-reduction technology](/Galatonia/articles/weight-reduction-technology/) is used in military as well as civilian engineering. Its continuous mana requirement forms part of the wider resource considerations of magical equipment and mechanisation.
 
 ## Aviation
 

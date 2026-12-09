@@ -12,6 +12,7 @@ infobox:
   "Economic organisation": "Independent enterprises and specialist cooperation"
   "Contemporary reference": "1762 A.Di."
 related:
+  - weight-reduction-technology
   - magical-visual-transmission
   - science-and-technology
   - gnomes
@@ -54,7 +55,7 @@ The Gnomes developed [Inked Magic](/Galatonia/articles/inked-magic/), a discipli
 
 The discipline provides an example of the integration of magical knowledge with written technical methods. Its principles are associated with the mimicry employed by the Aux Letter Sender.
 
-Artificial [mana containers](/Galatonia/articles/mana-containers/) also enable advanced magical technologies by providing stored mana for subsequent use.
+Artificial [mana containers](/Galatonia/articles/mana-containers/) also enable advanced magical technologies by providing stored mana for subsequent use. Mana flow from containers is regulated through Inked Magic and Dwarven-made mechanical systems. [Weight-reduction technology](/Galatonia/articles/weight-reduction-technology/) is a widespread application of inscriptions requiring continuous mana input.
 
 Magi-technology is an engineering tradition rather than a fifth magical discipline. The existence of magical engineering does not imply that every Gnomish invention relies exclusively upon magic.
 

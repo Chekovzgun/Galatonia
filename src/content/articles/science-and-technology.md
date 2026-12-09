@@ -9,6 +9,7 @@ infobox:
   "Communications": "Aux systems; conventional radio; Gnomish optical transmission"
   "Transportation": "Railways; automobiles; powered aircraft; aquatic biological transport"
 related:
+  - weight-reduction-technology
   - magical-visual-transmission
   - communications-technology
   - gnomes
@@ -55,6 +56,7 @@ For the comparative military equipment collection, see [Military Technology and 
 
 | Field | Established scope |
 | --- | --- |
+| [Weight-Reduction Technology](/Galatonia/articles/weight-reduction-technology/) | Mana-dependent inscriptions used to reduce weight in civilian and military engineering. |
 | [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) | Integration of magic, machinery and written technical knowledge. |
 | [Golems](/Galatonia/articles/golems/) | Magical constructs used in communications, industry and other specialised roles. |
 | [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) | Long-distance written communication through magically linked paper. |
@@ -76,6 +78,10 @@ The four magical disciplines are Incantation Magic, Formulaic Magic, Inked Magic
 Artificial [mana containers](/Galatonia/articles/mana-containers/) enable more advanced technological applications by allowing mana to be stored for later use. Direct mage charging, conversion of natural mana and ley-line extraction are the three documented charging methods.
 
 The presence of magic does not establish that all machinery is magically powered. Both conventional and magical approaches are employed.
+
+### Mana regulation and weight reduction
+
+Mana flow from artificial containers is regulated through Inked Magic and Dwarven-made mechanical systems. [Weight-reduction technology](/Galatonia/articles/weight-reduction-technology/) employs inscriptions requiring continuous mana input. It is widespread in civilian and military engineering, although its effectiveness varies between civilisations.
 
 ### Gnomish engineering
 

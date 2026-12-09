@@ -13,6 +13,7 @@ infobox:
   "Related technology": "Aux Letter Sender"
   "Exact invention date": "Unspecified"
 related:
+  - weight-reduction-technology
   - magic-and-mana
   - mana
   - incantation-magic
@@ -79,6 +80,10 @@ The [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) and subsequent [
 ### The Aux Computer
 
 The [Aux Computer](/Galatonia/articles/aux-computer/) processes, stores and transmits written information through magical inscriptions and network infrastructure.
+
+### Mana regulation and continuous effects
+
+Inked Magic, together with Dwarven-made mechanical systems, is used to regulate mana flow from artificial containers. Some inscription-based applications require a continuous mana supply rather than a single activation. [Weight-reduction technology](/Galatonia/articles/weight-reduction-technology/) is a widespread example.
 
 ## Distinction from Dwarven Runic Smithing
 

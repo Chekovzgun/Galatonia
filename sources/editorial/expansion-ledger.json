@@ -180,6 +180,42 @@
       "withheld": [
         "Detailed equipment engineering, performance characteristics, exact inventories, introduction dates, manufacturing processes and unconfirmed national equipment categories."
       ]
+    },
+    "weight-reduction-technology": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "science-and-technology",
+        "gnomish-magi-technology",
+        "mana-containers",
+        "inked-magic",
+        "powered-aviation",
+        "military-transport-and-mechanisation",
+        "dwarven-manufacturing-and-metallurgy",
+        "archon-military-equipment"
+      ],
+      "workPackage": "T08",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-22",
+          "utc": "15:56:16",
+          "decision": "Inked Magic and Dwarven-made mechanical systems control mana flow from containers."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:41:47; 06:43:23; 06:44:08",
+          "decision": "Weight-reduction inscriptions have military and civilian applications, are widely used worldwide, vary in efficacy by civilisation and require constant mana input."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "decision": "Gnomish aviation combines weightlessness inscriptions and mana propulsion; scalability is limited. Retains existing approved aviation article wording."
+        }
+      ],
+      "withheld": [
+        "The proposed effective-weight versus mass/inertia distinction lacks explicit recovered approval. Exact reduction ratios, mana consumption, regulator construction, inscription geometry, industrial sector-specific adoption, and unverified Volume Engine internals remain unspecified. Formulaic computation is reserved for T09."
+      ]
     }
   },
   "workPackages": {
@@ -444,6 +480,42 @@
       ],
       "withheld": [
         "Detailed equipment engineering, performance characteristics, exact inventories, introduction dates, manufacturing processes and unconfirmed national equipment categories."
+      ]
+    },
+    "T08": {
+      "newArticles": [
+        "weight-reduction-technology"
+      ],
+      "revisedArticles": [
+        "science-and-technology",
+        "gnomish-magi-technology",
+        "mana-containers",
+        "inked-magic",
+        "powered-aviation",
+        "military-transport-and-mechanisation",
+        "dwarven-manufacturing-and-metallurgy",
+        "archon-military-equipment"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-22",
+          "utc": "15:56:16",
+          "decision": "Inked Magic and Dwarven-made mechanical systems control mana flow from containers."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:41:47; 06:43:23; 06:44:08",
+          "decision": "Weight-reduction inscriptions have military and civilian applications, are widely used worldwide, vary in efficacy by civilisation and require constant mana input."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "decision": "Gnomish aviation combines weightlessness inscriptions and mana propulsion; scalability is limited. Retains existing approved aviation article wording."
+        }
+      ],
+      "withheld": [
+        "The proposed effective-weight versus mass/inertia distinction lacks explicit recovered approval. Exact reduction ratios, mana consumption, regulator construction, inscription geometry, industrial sector-specific adoption, and unverified Volume Engine internals remain unspecified. Formulaic computation is reserved for T09."
       ]
     }
   }

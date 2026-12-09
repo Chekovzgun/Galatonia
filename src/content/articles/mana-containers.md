@@ -11,6 +11,7 @@ infobox:
   "Most popular charging method": "Ley-line extraction"
   "Exact invention date": "Unspecified"
 related:
+  - weight-reduction-technology
   - magical-artillery-ammunition
   - magic-and-mana
   - mana
@@ -66,6 +67,12 @@ Tapping natural ley lines is the most popular method of charging mana containers
 [Ley lines](/Galatonia/articles/ley-lines/) are concentrated deposits of mana accumulated through dense mana activity over long periods. These deposits supply a concentration of mana useful for filling artificial containers.
 
 Extraction reduces the density of mana available for charging even though ambient mana continues to exist in the surrounding air. Re-seeding a depleted deposit would require releasing an equivalent quantity of mana all at once, making the process financially impractical under the established conditions.
+
+## Mana flow regulation
+
+Mana flow from containers is controlled through Inked Magic and Dwarven-made mechanical systems. The regulation of stored mana is distinct from charging the container and from the magical effect supplied by the container.
+
+Applications such as [weight-reduction technology](/Galatonia/articles/weight-reduction-technology/) require a continuous mana input, making the availability of stored mana relevant to their operation.
 
 ## Technological significance
 
