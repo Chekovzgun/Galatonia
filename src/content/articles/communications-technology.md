@@ -7,9 +7,10 @@ infobox:
   "Principal media": "Writing; diagrams; voice; visual information"
   "Written communications": "Aux Letter Sender and Aux networks"
   "Wireless voice communications": "Conventional radio"
-  "Visual transmission": "Gnomish Golem operator headsets"
+  "Visual transmission": "Gnomish optical headsets; limited civilian remote visual systems"
   "Magical infrastructure": "Mana transmission and relay stations"
 related:
+  - magical-visual-transmission
   - science-and-technology
   - aux-letter-sender
   - aux-computer
@@ -17,7 +18,7 @@ related:
   - radio-communications
   - golems
 ---
-**Communications technology** in the Known World encompasses the transmission of written information, voice and visual information. Long-distance written communication originated in Gnomish linked-paper systems and developed into the Aux communications network. Conventional radio transmits voice by means of radio waves, while Gnomish optical equipment supplies visual information to remote Golem operators.
+**Communications technology** in the Known World encompasses the transmission of written information, voice and visual information. Long-distance written communication originated in Gnomish linked-paper systems and developed into the Aux communications network. Conventional radio transmits voice by means of radio waves, while Gnomish optical equipment supplies live visual information to remote operators in military and limited civilian applications.
 
 These systems differ in the information they carry, the equipment they require and the economics of transmission. They coexist in 1762 A.Di. rather than forming a single universal communications system.
 
@@ -44,7 +45,7 @@ During the [Loretician–Archon arms race](/Galatonia/history/#event-165) of 160
 | Aux Letter Sender | Writing | Magical reproduction across linked paper | Written correspondence |
 | Aux networks | Writing and diagrams | Mana transmission governed by inscriptions | Information exchange and administration |
 | Radio | Voice | Conventional radio waves | Military and civilian communications |
-| Gnomish optical headsets | Live visual information | Magical visual transmission | Remote Golem operation |
+| Gnomish optical headsets | Live visual information | Magical visual transmission | Remote Golem operation; limited civilian remote operations |
 
 ## Aux communications
 
@@ -62,7 +63,7 @@ Radio serves military voice communications as well as civilian applications. The
 
 ## Magical visual transmission
 
-Gnomish remote-control equipment includes optical headsets through which operators receive live visual information from their Golems. The headsets complement the haptic-glove control interface, which is distinct from Aux written communications.
+Gnomish remote-control equipment includes optical headsets through which operators receive live visual information from their Golems. The headsets complement the haptic-glove control interface, which is distinct from Aux written communications. [Magical visual transmission](/Galatonia/articles/magical-visual-transmission/) also has limited civilian applications in remote machinery, industry and scientific work.
 
 Mana transmission has a finite range. Relay stations extend the distance over which signals can be conveyed. Voice communication remains a separate function served by radio.
 

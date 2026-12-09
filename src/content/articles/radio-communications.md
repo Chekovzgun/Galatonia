@@ -11,6 +11,7 @@ infobox:
   "Invention date": "Not established"
   "Related technology": "Aux communications networks"
 related:
+  - magical-visual-transmission
   - communications-technology
   - science-and-technology
   - aux-communications-networks
@@ -71,7 +72,7 @@ Conventional radio and [Aux Communications Networks](/Galatonia/articles/aux-com
 | Conventional radio | Employs ordinary radio waves; principally associated with military communications, including Archon voice radio. |
 | Aux communications | Employ magical links and written mimicry; used for the exchange of written information. |
 | [Aux Computer](/Galatonia/articles/aux-computer/) | Develops written communications into information retention, processing and computation. |
-| Gnomish optical headsets | Magical visual transmission for remote Golem operators; voice remains a separate medium. |
+| [Gnomish optical headsets](/Galatonia/articles/magical-visual-transmission/) | Live images for remote Golem operators and limited civilian applications; voice remains a separate medium. |
 
 See [Communications Technology](/Galatonia/articles/communications-technology/) for the comparison of transmission systems.
 

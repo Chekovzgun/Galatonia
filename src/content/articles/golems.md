@@ -8,10 +8,12 @@ infobox:
   "Principal engineering tradition": "Gnomish magi-technology"
   "Early materials": "Wood and stone"
   "Documented modern control": "Remote operator station; haptic gloves; mana receiver"
+  "Visual interface": "Magical visual receptor and optical headset"
   "Documented modern power source": "Internal mana containers"
   "Automatic assistance": "Balance and step movement"
   "Normal documented military arrangement": "One operator per Golem"
 related:
+  - magical-visual-transmission
   - communications-technology
   - science-and-technology
   - gnomish-magi-technology
@@ -64,7 +66,7 @@ The development of the [Cradle Parliament](/Galatonia/articles/cradle-parliament
 
 Golems possess mana receivers. Controllers sit in a command centre, operating their constructs remotely.
 
-Gnomish operators receive live visual information through optical headsets. Mana transmission has a finite range, which relay stations can extend. Voice communication uses conventional radio. These media are described in [Communications Technology](/Galatonia/articles/communications-technology/).
+Magical visual receptors on the remote construct transmit live images to Gnomish operators through optical headsets. [Magical visual transmission](/Galatonia/articles/magical-visual-transmission/) provides the visual interface, separate from the operator's control instructions. Mana transmission has a finite range, which relay stations can extend. Voice communication uses conventional radio. These media are described in [Communications Technology](/Galatonia/articles/communications-technology/).
 
 The control interface is distinct from the Aux systems. Operators use haptic gloves, making gestures described by analogy with sign language to send instructions to the Golem.
 

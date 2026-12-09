@@ -12,6 +12,7 @@ infobox:
   "Economic organisation": "Independent enterprises and specialist cooperation"
   "Contemporary reference": "1762 A.Di."
 related:
+  - magical-visual-transmission
   - science-and-technology
   - gnomes
   - cradle-parliament
@@ -42,6 +43,10 @@ Before the Amalgamation, Gnomish civilisations possessed advanced constructs, ma
 During the [reconstruction of civilisation](/Galatonia/history/#event-005) in 6500–6000 B.A., Gnomish engineers preserved technical records while encountering difficulties reproducing technologies that required unavailable materials or infrastructure.
 
 The preservation of technical knowledge did not therefore imply the immediate restoration of every ancestral technology.
+
+## Visual transmission
+
+Gnomish engineers employ [magical visual transmission](/Galatonia/articles/magical-visual-transmission/) to convey live images to remote operators. Optical headsets are used in Golem control, while limited civilian applications include remote machinery, industrial operations and scientific work. Relay stations extend the finite range of mana signals.
 
 ## Magical engineering
 

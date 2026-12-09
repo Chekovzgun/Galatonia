@@ -9,7 +9,8 @@
         "aux-computer",
         "aux-communications-networks",
         "radio-communications",
-        "golems"
+        "golems",
+        "magical-visual-transmission"
       ],
       "workPackage": "T01",
       "sources": [
@@ -33,7 +34,50 @@
         }
       ],
       "withheld": [
-        "General-purpose visual calls or broadcasting; headset engineering, bandwidth, exact ranges, relay spacing and invention dates. Detailed Aux terminal and security source decisions are now recorded under T02."
+        "General-purpose visual calls or broadcasting; headset engineering, bandwidth, exact ranges, relay spacing and invention dates. Detailed Aux terminal and security source decisions are now recorded under T02.",
+        "Limited civilian visual applications are recorded under T03; no general-purpose visual calling or broadcasting is inferred."
+      ]
+    },
+    "magical-visual-transmission": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "communications-technology",
+        "science-and-technology",
+        "golems",
+        "gnomish-military-golems",
+        "gnomish-magi-technology",
+        "radio-communications"
+      ],
+      "workPackage": "T03",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:59; 06:49:15",
+          "decision": "Accepted magical visual receptors transmitting images to operators and optical headsets."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:36",
+          "decision": "Accepted finite mana-signal range and relay stations."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:50:29; 06:51:25",
+          "decision": "Voice uses radio; only sound or vibration travelling through ink overloads Aux inscriptions."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:51:44",
+          "decision": "Accepted limited civilian visual transmission, including remote machinery, industrial and scientific uses; not exclusively military Golems."
+        }
+      ],
+      "withheld": [
+        "Invention date, exact range, visual fidelity, delay, bandwidth, relay spacing, receptor construction, headset design, commercial availability, general-purpose visual calls and broadcasting."
       ]
     }
   },
@@ -74,6 +118,48 @@
       ],
       "withheld": [
         "Specific computing speeds, inscription dimensions, storage capacity, bandwidth, network coverage, security exceptions, manufacture details, exact invention dates and protocols beyond described handshake."
+      ]
+    },
+    "T03": {
+      "newArticles": [
+        "magical-visual-transmission"
+      ],
+      "revisedArticles": [
+        "communications-technology",
+        "science-and-technology",
+        "golems",
+        "gnomish-military-golems",
+        "gnomish-magi-technology",
+        "radio-communications"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:59; 06:49:15",
+          "decision": "Accepted magical visual receptors transmitting images to operators and optical headsets."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:36",
+          "decision": "Accepted finite mana-signal range and relay stations."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:50:29; 06:51:25",
+          "decision": "Voice uses radio; only sound or vibration travelling through ink overloads Aux inscriptions."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:51:44",
+          "decision": "Accepted limited civilian visual transmission, including remote machinery, industrial and scientific uses; not exclusively military Golems."
+        }
+      ],
+      "withheld": [
+        "Invention date, exact range, visual fidelity, delay, bandwidth, relay spacing, receptor construction, headset design, commercial availability, general-purpose visual calls and broadcasting."
       ]
     }
   }

@@ -12,6 +12,7 @@ infobox:
   "Institutional context": "Independent enterprises and specialist associations"
   "Named military models": "Not established"
 related:
+  - magical-visual-transmission
   - military-technology-and-equipment
   - artillery-of-the-known-world
   - gnomish-military-institutions
@@ -34,6 +35,8 @@ The invention of gunpowder in 1127 A.Di. and the [integration of Golems and gunp
 ## Control and power
 
 The contemporary military tradition normally associates one operator with each Golem. Limited automatic assistance is distinct from autonomous tactical intelligence. Modern constructs incorporate internal [mana containers](/Galatonia/articles/mana-containers/).
+
+Operators receive live images from the construct's magical visual receptors through optical headsets. Haptic gloves transmit the operator's instructions to the Golem's mana receiver; the control link is distinct from the internal mana supply. Relay stations extend the finite range of mana signals. See [Magical Visual Transmission](/Galatonia/articles/magical-visual-transmission/) for the visual communications system.
 
 ## Military equipment
 

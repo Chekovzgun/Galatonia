@@ -9,6 +9,7 @@ infobox:
   "Communications": "Aux systems; conventional radio; Gnomish optical transmission"
   "Transportation": "Railways; automobiles; powered aircraft; aquatic biological transport"
 related:
+  - magical-visual-transmission
   - communications-technology
   - gnomes
   - dwarves
@@ -96,7 +97,7 @@ Later Mermaid societies integrate selected mechanical and industrial technologie
 
 ## Communications and computing
 
-[Communications technology](/Galatonia/articles/communications-technology/) encompasses written Aux transmission, conventional radio for voice and magical visual transmission for Gnomish remote Golem operation. These systems use distinct interfaces and transmission media.
+[Communications technology](/Galatonia/articles/communications-technology/) encompasses written Aux transmission, conventional radio for voice and [magical visual transmission](/Galatonia/articles/magical-visual-transmission/) for Gnomish remote Golem operation and limited civilian industrial and scientific applications. These systems use distinct interfaces and transmission media.
 
 The [Aux Letter Sender was developed](/Galatonia/history/#event-074) by Gnomish engineers between 260 and 340 A.Di. It magically links sheets of paper across distance and transformed communication within the Cradle.
 

@@ -1415,3 +1415,15 @@ const expansionProvenanceT02 = JSON.parse(await readFile(new URL('../sources/edi
 assert.equal(expansionProvenanceT02.sources.length,4);
 assert.equal(expansionProvenanceT02.revisedArticles.length,5);
 console.log('Verified T02 Aux hardware, memory, routing, security and expansion provenance.');
+
+// T03: magical visual transmission and the limited civilian scope.
+const visualTransmissionT03 = await sourceArticle('magical-visual-transmission');
+assert.match(visualTransmissionT03,/Magical visual receptors capture images/);
+assert.match(visualTransmissionT03,/optical headset/);
+assert.match(visualTransmissionT03,/Mana signals have a finite transmission range/);
+assert.match(visualTransmissionT03,/Civilian use remains limited/);
+assert.match(visualTransmissionT03,/remote machinery, industrial operations and scientific work/);
+assert.match(visualTransmissionT03,/Voice is transmitted separately/);
+assert.match(communications,/limited civilian applications in remote machinery/);
+assert.match(await sourceArticle('gnomish-military-golems'),/magical-visual-transmission/);
+console.log('Verified T03 visual reception, range, relays, Golem control and limited civilian applications.');
