@@ -50,6 +50,8 @@ This distinction allows the military to recruit candidates through a dedicated e
 
 ## Professional identity
 
+Institutional history and the obligations of commissioned service connect the academy to the wider [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/). The heritage of the reconstructed Armed Forces distinguishes professional merit from the hereditary privileges of imperial appointments.
+
 The academy contributes to the common institutional identity of the officer corps. It provides an educational setting in which professional standards take precedence over the racial and aristocratic distinctions of the former Imperial Formations. Its graduates remain subject to the same military grade system, appointment requirements and institutional accountability as other commissioned officers.
 
 See [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) for the distinction between officer grades and appointments.

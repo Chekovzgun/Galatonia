@@ -712,6 +712,37 @@
       "withheld": [
         "Individual model crew complements and equipment inventories, exact weapon-specific artillery establishments, universal formation strengths, and seconded Faith Healer numbers."
       ]
+    },
+    "archon-military-identity-and-traditions": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-ranks-and-uniforms",
+        "archon-standard-rifleman-equipment",
+        "archon-sphere",
+        "arkos-empire",
+        "archon-general-headquarters",
+        "military-institutions"
+      ],
+      "workPackage": "E01 A10",
+      "sources": [
+        {
+          "source": "A02 military reconstruction and existing Arkos Empire / Archon Armed Forces articles",
+          "decision": "Retain imperial inheritance, Browncoat veterans, abolition of purchased commissions, equality and integration."
+        },
+        {
+          "source": "Original Phase II refinement ledger, archon-military-ranks-and-uniforms and archon-standard-rifleman-equipment",
+          "decision": "Preserve ten enlisted entries and eleven commissioned officer grades; use established steel helmet, officer cap, shoulder placement and CSM pin; emblem textual description taken from prior attributed author-summary, original artwork not accessible."
+        },
+        {
+          "source": "Author's delegated creative discretion",
+          "decision": "Common professional identity, general institutional remembrance and recognition of service; no named medal, ritual, holiday or uniform design invented."
+        }
+      ],
+      "withheld": [
+        "Original approved insignia and uniform artwork not present as image files in repository; no visual reproduction or gallery alteration. Exact uniform colours beyond established officer shoulder boards, fabric patterns, ceremonial dress, formal honours and medals, named ceremonies, oaths, march music, heraldic colour specifications and individual insignia geometry not established. Emblem description retained from prior attributed author-summary record, not independently verified against original image."
+      ]
     }
   },
   "workPackages": {

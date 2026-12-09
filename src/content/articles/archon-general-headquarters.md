@@ -28,6 +28,7 @@ related:
   - archon-military-training-and-education
   - archon-military-support-institutions
   - archon-corps-sustainment-regiment
+  - archon-military-identity-and-traditions
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -83,6 +84,8 @@ The reconstruction of the Armed Forces abolished purchased commissions and racia
 ## Support administration
 
 GHQ maintains common standards and procurement oversight for [military support institutions](/Galatonia/articles/archon-military-support-institutions/) across the three services. Individual service authorities administer their professional support requirements, and formation headquarters retain administrative responsibilities distinct from the implementation functions of subordinate support establishments. This national remit does not prescribe identical technical or personnel establishments for the land, maritime and aerial branches.
+
+GHQ's personnel and institutional education responsibilities also maintain the common professional principles of the Armed Forces. The [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) distinguish the military's shared institutional heritage from the professional identity of its individual service branches.
 
 ## Peacetime establishment
 

@@ -428,6 +428,34 @@
       "withheld": [
         "Individual F models and equipment-specific crew complements, artillery gun counts and crew sizes, model specifications, exact inventories."
       ]
+    },
+    "A10": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-military-identity-and-traditions"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-military-ranks-and-uniforms",
+        "archon-standard-rifleman-equipment",
+        "archon-sphere",
+        "arkos-empire",
+        "archon-general-headquarters",
+        "military-institutions",
+        "richvern-military-academy",
+        "archon-military-personnel-and-recruitment"
+      ],
+      "establishedBasis": [
+        "A02 professional reconstruction and five principles; Browncoat name and veteran heritage; established ten enlisted entries and eleven commissioned grades, downward chevrons, upper rockers, golden circle exception for SMA, CSM tunic pin; steel helmet and visorless officer cap.",
+        "Prior attributed summary of common emblem: crossed swords beneath golden shield with oak wreath and central star. Original visual reference not independently accessed."
+      ],
+      "delegatedElaboration": [
+        "General institutional education, remembrance and recognition of service; no formal medal hierarchy, ceremonial practices by name or new insignia introduced.",
+        "Steel helmet and mobility rationale already documented in rifleman source ledger; no new personal equipment allocations."
+      ],
+      "withheld": [
+        "Original approved insignia and uniform artwork not present as image files in repository; no visual reproduction or gallery alteration. Exact uniform colours beyond established officer shoulder boards, fabric patterns, ceremonial dress, formal honours and medals, named ceremonies, oaths, march music, heraldic colour specifications and individual insignia geometry not established. Emblem description retained from prior attributed author-summary record, not independently verified against original image."
+      ]
     }
   }
 }

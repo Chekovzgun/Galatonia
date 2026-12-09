@@ -19,6 +19,7 @@ related:
   - ka12-rica
   - ka279-raw
   - master-historical-chronology
+  - archon-military-identity-and-traditions
 ---
 **Archon Standard Rifleman Equipment** describes the personal equipment of the ordinary infantry rifleman of the Archon Sphere.
 
@@ -42,7 +43,7 @@ The [Ka12 RICA](/Galatonia/articles/ka12-rica/) forms part of the ordinary rifle
 
 ## Protective equipment and uniform
 
-Steel helmets are standard issue. Body armour is not part of the standard rifleman equipment.
+Steel helmets are standard issue. Body armour is not part of the standard rifleman equipment, reflecting the established preference for mobility in the ordinary infantry role. The field equipment and uniform traditions belong to the wider [Archon military identity](/Galatonia/articles/archon-military-identity-and-traditions/).
 
 The institutional distinctions between enlisted and officer field uniforms, shoulder insignia and rank appointments are documented in [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/).
 

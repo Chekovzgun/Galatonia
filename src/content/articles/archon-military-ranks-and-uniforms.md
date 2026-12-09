@@ -29,6 +29,7 @@ related:
   - archon-standard-rifleman-equipment
   - archon-military-personnel-and-recruitment
   - richvern-military-academy
+  - archon-military-identity-and-traditions
 ---
 **Archon military ranks and uniforms** identify grades and appointments within the military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Enlisted personnel and commissioned officers use distinct insignia systems, with ranks displayed upon shoulder epaulettes.
 
@@ -79,9 +80,14 @@ Field uniforms distinguish enlisted personnel from commissioned officers.
 
 | Uniform category | Distinction |
 | --- | --- |
+| Enlisted infantry field uniform | Steel helmet. |
 | Officer field uniform | Folded field cap without a visor. |
 | Rank placement | Standard-length shoulder epaulettes positioned upon the shoulders, not hanging from them. |
 | CSM appointment | Separate pin worn on the tunic, not incorporated into the shoulder rank. |
+
+## Common emblem and appointment distinctions
+
+The common emblem incorporates two crossed swords beneath a golden shield bearing an oak wreath and central star. Its identifying function is distinct from the shoulder insignia of a particular grade and the separate tunic pin of the Company Sergeant Major. The [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) article describes the broader institutional context.
 
 ## Entry and professional advancement
 

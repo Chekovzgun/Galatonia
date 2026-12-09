@@ -54,6 +54,7 @@ related:
   - archon-specialised-support-battalions
   - archon-armoured-battalion
   - archon-artillery-battalion
+  - archon-military-identity-and-traditions
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -159,6 +160,7 @@ Their collective representation coexists with the autonomy of individual Matriar
 | [Archon Corps Sustainment Regiment](/Galatonia/articles/archon-corps-sustainment-regiment/) | Permanent corps support regiment; 3,160 military personnel |
 | [Archon Specialised Support Battalions](/Galatonia/articles/archon-specialised-support-battalions/) | Divisional and corps battalion establishments |
 | [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) | Rank hierarchy, insignia and uniform distinctions |
+| [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) | Professional identity, emblem and historical heritage |
 | [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/) | General organisational and doctrinal principles |
 | [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) | 27-person establishment and team structure |
 | [Archon Heavy Gun Teams](/Galatonia/articles/archon-heavy-gun-teams/) | Institutional team roles |

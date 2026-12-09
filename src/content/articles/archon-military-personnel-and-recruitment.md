@@ -78,6 +78,8 @@ The availability of particular benefits depends upon the terms of service and th
 
 The military's contractual structure also distinguishes the completion of a service bond from the end of an individual's professional relationship with the institution. Personnel who complete their obligations may seek further service or return to civilian life. Their qualifications and service records assist in documenting their previous military experience.
 
+The common [Archon military identity](/Galatonia/articles/archon-military-identity-and-traditions/) reflects professional service rather than hereditary affiliation with either former imperial personnel or the Browncoats.
+
 ## Personnel administration and integration
 
 GHQ establishes common personnel standards, assesses officer suitability and oversees appointments within the military's constitutional framework. The service authorities administer recruitment and occupational qualifications appropriate to their branches. Personnel records distinguish military grade, professional qualifications, appointments and contractual obligations.

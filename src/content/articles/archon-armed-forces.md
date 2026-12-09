@@ -44,6 +44,7 @@ related:
   - archon-armoured-vehicles
   - archon-armoured-battalion
   - archon-artillery-battalion
+  - archon-military-identity-and-traditions
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -216,6 +217,12 @@ Archon military institutions operate within the industrial and magical context o
 The Archon Sphere also possesses an established aviation tradition, discussed in [Powered Aviation](/Galatonia/articles/powered-aviation/).
 
 For the general industrial context, see [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/).
+
+## Military identity and traditions
+
+The [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) reflect the reconstruction of the Imperial Formations and integration of Browncoat veterans. Professional merit, racial equality, institutional integration, unity and continuity define the common identity of the three service branches. The military emblem incorporates crossed swords beneath a golden shield bearing an oak wreath and central star. Rank and appointment insignia are distinct from the common emblem.
+
+Enlisted and commissioned personnel maintain separate shoulder insignia within the common grade system. The historical inheritance is preserved through institutional education and remembrance rather than hereditary military privilege. Recognition of service and professional distinction is separate from promotion or appointment.
 
 ## Institutional scope
 

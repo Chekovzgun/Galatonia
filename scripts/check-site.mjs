@@ -1711,3 +1711,12 @@ assert.equal(4*4940+600+2300,22660);
 assert.match(await sourceArticle('archon-armoured-battalion'),/\*\*Reference battalion\*\* \| \*\*750\*\*/);
 assert.match(await sourceArticle('archon-artillery-battalion'),/\*\*Reference battalion\*\* \| \*\*676\*\*/);
 assert.match(await sourceArticle('archon-division'),/illustrative divisional strength of 22,660/);
+
+// E01 A10 — common identity and established material culture.
+const identityA10 = await sourceArticle('archon-military-identity-and-traditions');
+assert.match(identityA10,/Browncoat veterans/);
+assert.match(identityA10,/two crossed swords beneath a golden shield bearing an oak wreath and a central star/);
+assert.match(identityA10,/No racial bars to entry/);
+assert.match(identityA10,/Recognition of service, professional accomplishment and individual distinction/);
+assert.match(await sourceArticle('archon-military-ranks-and-uniforms'),/Enlisted infantry field uniform \| Steel helmet/);
+assert.match(await sourceArticle('archon-armed-forces'),/## Military identity and traditions/);

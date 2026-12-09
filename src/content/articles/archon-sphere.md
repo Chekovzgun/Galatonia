@@ -58,6 +58,7 @@ related:
   - archon-aerial-forces
   - archon-maritime-forces
   - archon-military-personnel-and-recruitment
+  - archon-military-identity-and-traditions
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/). It is governed by a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -130,6 +131,10 @@ Archon military technology combines conventional mechanical systems with selecti
 Constitutional authority over national defence rests with the Matriarch Council, presided over by the Archon. The Council determines defence policy, authorises war and approves military resources. The Archon represents its authority in relations with General Headquarters; the office does not itself constitute a military commission. Professional military administration is entrusted to General Headquarters and the service authorities.
 
 The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) constitute the national defence establishment, incorporating land, maritime and aerial services. They trace their heritage to the dismantled Arkos Imperial Formations. The reconstructed military integrated suitable former imperial personnel and Browncoat veterans, abolished purchased commissions and removed racial restrictions on branch eligibility and commissioned ranks.
+
+### Military identity
+
+The common military identity reflects the integration of former imperial personnel and Browncoat veterans after the foundation of the Sphere. Unity, racial equality, professional merit, institutional integration and continuity underpin its professional culture. See [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) for the emblem, uniform traditions and institutional heritage.
 
 ### Personnel and recruitment
 
