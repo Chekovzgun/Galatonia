@@ -9,6 +9,7 @@ infobox:
   "Communications": "Aux systems; conventional radio; Gnomish optical transmission"
   "Transportation": "Railways; automobiles; powered aircraft; aquatic biological transport"
 related:
+  - formulaic-computation
   - weight-reduction-technology
   - magical-visual-transmission
   - communications-technology
@@ -56,6 +57,7 @@ For the comparative military equipment collection, see [Military Technology and 
 
 | Field | Established scope |
 | --- | --- |
+| [Formulaic Computation](/Galatonia/articles/formulaic-computation/) | Practitioner-directed mathematical processing through mana, originating in Archon academia. |
 | [Weight-Reduction Technology](/Galatonia/articles/weight-reduction-technology/) | Mana-dependent inscriptions used to reduce weight in civilian and military engineering. |
 | [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) | Integration of magic, machinery and written technical knowledge. |
 | [Golems](/Galatonia/articles/golems/) | Magical constructs used in communications, industry and other specialised roles. |
@@ -108,6 +110,8 @@ Later Mermaid societies integrate selected mechanical and industrial technologie
 The [Aux Letter Sender was developed](/Galatonia/history/#event-074) by Gnomish engineers between 260 and 340 A.Di. It magically links sheets of paper across distance and transformed communication within the Cradle.
 
 The Aux Computer developed from Gnomish communication and information-management practices. Its development encompassed the subdivision, search, sorting, storage, independent retention and verification of information, leading ultimately to computation.
+
+[Formulaic Computation](/Galatonia/articles/formulaic-computation/) developed in Archon academia as a flexible form of mathematical processing using mana. Its practitioner-directed approach is distinct from the permanent inscription-based information processing of the Aux Computer. Both require their users to interpret the resulting information.
 
 Conventional radio employs ordinary radio waves. Mana-powered radio is economically infeasible, while conventional radio is particularly important in military communications. Radio communications became increasingly prevalent during the [expansion of civilian mechanisation](/Galatonia/history/#event-177) in 1641–1665 A.Di.
 

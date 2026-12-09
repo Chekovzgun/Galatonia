@@ -11,6 +11,7 @@ infobox:
   "Principal requirement": "Advanced mathematics and precise mana control"
   "Documented comparison": "A formulaic fireball is less taxing but considerably more complex than an incantation fireball"
 related:
+  - formulaic-computation
   - magic-and-mana
   - mana
   - incantation-magic
@@ -46,6 +47,10 @@ For the established properties of internal and ambient mana, see [Mana](/Galaton
 The discipline requires precise mana manipulation and control, together with what is effectively high-level mathematics.
 
 The practitioner must be able to express an intended outcome through mathematical operations and interact with surrounding mana accordingly.
+
+## Formulaic Computation
+
+[Formulaic Computation](/Galatonia/articles/formulaic-computation/) is an advanced application of this discipline in which mana serves as a computational medium. It originated in Archon academic institutions and subsequently spread to other civilisations. Practitioners must understand the problem, supply accurate information and interpret the result. Increasing complexity requires greater expertise and mana expenditure. The practice does not confer independent knowledge or judgement.
 
 ## Comparison with Incantation Magic
 

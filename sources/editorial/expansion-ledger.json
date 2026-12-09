@@ -216,6 +216,42 @@
       "withheld": [
         "The proposed effective-weight versus mass/inertia distinction lacks explicit recovered approval. Exact reduction ratios, mana consumption, regulator construction, inscription geometry, industrial sector-specific adoption, and unverified Volume Engine internals remain unspecified. Formulaic computation is reserved for T09."
       ]
+    },
+    "formulaic-computation": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "formulaic-magic",
+        "aux-computer",
+        "science-and-technology",
+        "magic-and-mana",
+        "archon-military-equipment",
+        "loretician-military-detection-systems"
+      ],
+      "workPackage": "T09",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:44:42; 06:46:45; 06:46:46",
+          "decision": "User accepted advanced Formulaic Computation proposal; accompanying accepted synthesis establishes mana as computational medium, practitioner problem understanding, supplied information and interpretation, erroneous inputs, increasing expertise and mana expenditure, lack of independent knowledge, reasoning and judgement, and distinction from permanent inscription-based Aux computing."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:47:27",
+          "decision": "User accepted Archon academic origin and subsequent dissemination."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:41:47",
+          "decision": "Formulaic Magic used in Archon artillery sighting and targeting; inscription magic used for weight reduction. Recorded at broad engineering level, not equated with Formulaic Computation."
+        }
+      ],
+      "withheld": [
+        "Precise founding date, academic institution names, algorithms, performance or mana consumption figures, unconfirmed applications, autonomous reasoning, and any claim that Aux equipment independently practises Formulaic Magic. Detection details reserved for T11. Recovered Ka36/Ka48 names and establishment decisions are outside this package; no change to individual equipment or formation articles in T09."
+      ]
     }
   },
   "workPackages": {
@@ -516,6 +552,42 @@
       ],
       "withheld": [
         "The proposed effective-weight versus mass/inertia distinction lacks explicit recovered approval. Exact reduction ratios, mana consumption, regulator construction, inscription geometry, industrial sector-specific adoption, and unverified Volume Engine internals remain unspecified. Formulaic computation is reserved for T09."
+      ]
+    },
+    "T09": {
+      "newArticles": [
+        "formulaic-computation"
+      ],
+      "revisedArticles": [
+        "formulaic-magic",
+        "aux-computer",
+        "science-and-technology",
+        "magic-and-mana",
+        "archon-military-equipment",
+        "loretician-military-detection-systems"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:44:42; 06:46:45; 06:46:46",
+          "decision": "User accepted advanced Formulaic Computation proposal; accompanying accepted synthesis establishes mana as computational medium, practitioner problem understanding, supplied information and interpretation, erroneous inputs, increasing expertise and mana expenditure, lack of independent knowledge, reasoning and judgement, and distinction from permanent inscription-based Aux computing."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:47:27",
+          "decision": "User accepted Archon academic origin and subsequent dissemination."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:41:47",
+          "decision": "Formulaic Magic used in Archon artillery sighting and targeting; inscription magic used for weight reduction. Recorded at broad engineering level, not equated with Formulaic Computation."
+        }
+      ],
+      "withheld": [
+        "Precise founding date, academic institution names, algorithms, performance or mana consumption figures, unconfirmed applications, autonomous reasoning, and any claim that Aux equipment independently practises Formulaic Magic. Detection details reserved for T11. Recovered Ka36/Ka48 names and establishment decisions are outside this package; no change to individual equipment or formation articles in T09."
       ]
     }
   }

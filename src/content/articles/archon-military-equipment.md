@@ -10,6 +10,7 @@ infobox:
   "Equipment collection": "Small arms, support equipment and personal equipment"
   "Model introduction dates": "Not established"
 related:
+  - formulaic-computation
   - weight-reduction-technology
   - anti-armour-technology
   - magical-firearm-engineering
@@ -55,6 +56,8 @@ The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) article dist
 Archon equipment also employs [weight-reduction technology](/Galatonia/articles/weight-reduction-technology/), a widespread inscription-based technology requiring continuous mana input.
 
 ## Artillery
+
+Formulaic Magic is used in Archon artillery sighting systems, while selected inscription-based systems assist with weight reduction. These applications reflect the wider integration of magical and conventional engineering. [Formulaic Computation](/Galatonia/articles/formulaic-computation/) is a distinct academic application of Formulaic Magic.
 
 Towed artillery is the principal artillery category of the Archon land forces. Specialised artillery battalions form part of the regimental organisation, while infantry battalions possess their own support elements. These formations are organisationally distinct.
 

@@ -14,6 +14,7 @@ infobox:
   "Network connection": "Aux communications networks"
   "Invention date": "Unknown"
 related:
+  - formulaic-computation
   - communications-technology
   - science-and-technology
   - gnomish-magi-technology
@@ -78,6 +79,10 @@ Inked Magic retains the mana manipulation associated with prepared written words
 The Aux Computer belongs to a technological tradition originating in written communications rather than an isolated form of calculation. [Aux communications networks](/Galatonia/articles/aux-communications-networks/) extend this tradition into organised information exchange.
 
 [Conventional radio](/Galatonia/articles/radio-communications/) primarily serves military communications. Aux computing and conventional radio are distinct technological developments.
+
+## Relationship with Formulaic Computation
+
+[Formulaic Computation](/Galatonia/articles/formulaic-computation/) uses practitioner-directed mana manipulation for flexible mathematical processing. It differs from the Aux Computer, which employs permanent inscriptions and a written interface accessible to ordinary users. Aux computing provides information-processing and storage functions, while Formulaic Computation depends on the practitioner's understanding, input and interpretation. Neither system exercises independent judgement.
 
 ## Networked computing
 

@@ -1491,3 +1491,15 @@ assert.match(await sourceArticle('mana-containers'),/Mana flow from containers i
 assert.match(await sourceArticle('powered-aviation'),/Weight-reduction technology/);
 assert.match(await sourceArticle('science-and-technology'),/weight-reduction-technology/);
 console.log('Verified T08 weight reduction, continuous mana requirement and mana flow regulation.');
+
+// T09: distinguish practitioner-directed computation from Aux information processing.
+const formulaicComputationT09 = await sourceArticle('formulaic-computation');
+assert.match(formulaicComputationT09,/mana serves as a computational medium/);
+assert.match(formulaicComputationT09,/originated in the academic institutions of the Archon Sphere/);
+assert.match(formulaicComputationT09,/Incorrect information supplied to the computational process can produce incorrect results/);
+assert.match(formulaicComputationT09,/does not independently know facts, reason about questions or exercise judgement/);
+assert.match(formulaicComputationT09,/permanent magical inscriptions/);
+assert.match(await sourceArticle('formulaic-magic'),/formulaic-computation/);
+assert.match(await sourceArticle('aux-computer'),/formulaic-computation/);
+assert.match(await sourceArticle('science-and-technology'),/formulaic-computation/);
+console.log('Verified T09 formulaic computation, academic origin, limitations and Aux distinction.');

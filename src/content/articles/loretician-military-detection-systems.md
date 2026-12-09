@@ -11,6 +11,7 @@ infobox:
   "System description": "Mana-net (provisional description)"
   "Introduction date": "Not established"
 related:
+  - formulaic-computation
   - military-technology-and-equipment
   - loretician-empire
   - loretician-military-institutions
@@ -23,7 +24,7 @@ related:
 
 ## Origins and technology
 
-Geographical mapping was the original application of the detection tradition. The [Aux Computer](/Galatonia/articles/aux-computer/) interprets information associated with the magical system. Its detection function is distinct from conventional radio-wave technology.
+Geographical mapping was the original application of the detection tradition. The [Aux Computer](/Galatonia/articles/aux-computer/) interprets information associated with the magical system. Its detection function is distinct from conventional radio-wave technology. Formulaic Magic and Aux information processing perform complementary functions in the mapping and detection tradition. [Formulaic Computation](/Galatonia/articles/formulaic-computation/) is a related but distinct practitioner-directed mathematical application of Formulaic Magic.
 
 The term *mana-net* is a provisional description rather than a confirmed formal designation. Its inventors and original development date remain unknown.
 

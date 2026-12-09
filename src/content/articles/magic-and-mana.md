@@ -10,6 +10,7 @@ infobox:
   "Storage technology": "Artificial mana containers"
   "Contemporary reference": "1762 A.Di."
 related:
+  - formulaic-computation
   - elves
   - high-elves
   - gnomes
@@ -56,6 +57,8 @@ The ordinary Elves possessed traditions of incantation magic before the Amalgama
 Developed after the Amalgamation, Formulaic Magic expresses the world through mathematical equations that practitioners can manipulate. Personal mana is used to influence surrounding mana, enabling an effect without relying entirely upon the practitioner's internal reserves.
 
 A fireball cast through Formulaic Magic can be less taxing than one cast through Incantation Magic, but the formulaic method is considerably more complex.
+
+An advanced application, [Formulaic Computation](/Galatonia/articles/formulaic-computation/), uses mana as a computational medium. Originating in Archon academia, it requires practitioners to understand mathematical problems, supply information and interpret results. It remains an application of Formulaic Magic rather than a separate magical discipline.
 
 ### Inked Magic
 
