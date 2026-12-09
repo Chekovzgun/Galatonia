@@ -48,3 +48,7 @@ The Iron Hull entered production in 1732 A.Di., during the mechanised arms race.
 | Armament | Short 75 mm cannon |
 
 The figures describe the nominal catalogue model and do not prescribe the crew or equipment of every variant.
+
+## Industrial association
+
+The model is associated with [Kesselmann Motor Works](/Galatonia/articles/kesselmann-motor-works/) within the Archon military industry. The company is the principal domestic manufacturing contractor for the model.

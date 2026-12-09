@@ -46,3 +46,7 @@ For the wider equipment classification, see [Anti-Armour Technology](/Galatonia/
 The [standardisation of firearms and artillery](/Galatonia/history/#event-136), expansion of military manufacturing and subsequent industrial modernisation provide the broader context for the Ka350-c. The development of mechanised warfare also contextualises the relationship between field equipment and military transport.
 
 See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) and [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) for the comparative technological history. The design, adoption and introduction dates of this model remain unknown.
+
+## Industrial association
+
+The model is associated with [Tebetlin Engineering Company](/Galatonia/articles/tebetlin-engineering-company/) within the Archon military industry.

@@ -52,3 +52,7 @@ Universal service-wide allocation and procurement totals remain unconfirmed.
 The [standardisation of firearms](/Galatonia/history/#event-136) and expansion of military manufacturing form part of the wider historical context of Archon equipment. The Loretician–Archon arms race and subsequent mechanised arms race further contextualise its industrial development.
 
 The Ka7's design, adoption and introduction dates remain unknown. See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) for the comparative development of firearms.
+
+## Industrial association
+
+The model is associated with [Rothschild Arms Company](/Galatonia/articles/rothschild-arms-company/) within the Archon military industry.

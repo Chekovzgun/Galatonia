@@ -38,3 +38,7 @@ The Rampart represented a departure from the long landship silhouette. Its broad
 | Armament | Machine-gun armament |
 
 The figures describe the nominal catalogue model rather than every vehicle or individual variant. See [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) for its wider context.
+
+## Industrial association
+
+The model is associated with [Varnholt Industrial Company](/Galatonia/articles/varnholt-industrial-company/) within the Archon military industry. The company is the principal domestic manufacturing contractor for the model.

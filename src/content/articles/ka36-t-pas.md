@@ -43,3 +43,7 @@ The [Ka48 RUDMIG](/Galatonia/articles/ka48-rudmig/) is the medium infantry morta
 The [standardisation of firearms and artillery](/Galatonia/history/#event-136), expansion of military manufacturing and subsequent Archon industrial modernisation provide historical context for the Ka36's equipment tradition.
 
 See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) for the comparative history. The design, adoption and introduction dates of the Ka36 remain unknown.
+
+## Industrial association
+
+The model is associated with [Tebetlin Engineering Company](/Galatonia/articles/tebetlin-engineering-company/) within the Archon military industry.

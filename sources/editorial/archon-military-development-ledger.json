@@ -278,7 +278,7 @@
       }
     },
     "AF04.2": {
-      "status": "manufacturer catalogue implemented; individual equipment backlinks pending",
+      "status": "manufacturer catalogue and individual equipment backlinks implemented",
       "newArticles": [
         "archon-military-manufacturers",
         "yukon-artillery-works",
@@ -294,7 +294,23 @@
         "archon-sphere",
         "industrial-development-and-technical-exchange",
         "archon-armoured-vehicles",
-        "archon-general-headquarters"
+        "archon-general-headquarters",
+        "ka63-yukon-field-artillery-pattern-1608",
+        "ka279-raw",
+        "ka7-rha",
+        "ka36-t-pas",
+        "ka350-c-tmfg",
+        "ka81-tebetlin-heavy-field-gun",
+        "ka17-b-amr",
+        "ka48-rudmig",
+        "ka116-swindon-long-range-artillery-platform",
+        "fa-33-iron-hull",
+        "fa-97-pattern-landship",
+        "fa-97a",
+        "fa-97b",
+        "fa-97c",
+        "fa-18-rampart",
+        "fa-42-boars"
       ],
       "decisions": [
         {

@@ -62,3 +62,7 @@ Production began in 1623 A.Di., in the postwar reconstruction period. Manufactur
 | Armament | Front and side machine guns |
 
 The figures describe the nominal catalogue model and do not prescribe the crew or equipment of every variant.
+
+## Industrial association
+
+The model is associated with [Varnholt Industrial Company](/Galatonia/articles/varnholt-industrial-company/) within the Archon military industry. The company is the principal domestic manufacturing contractor for the model.

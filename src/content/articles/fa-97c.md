@@ -55,3 +55,7 @@ The Fa-97c entered production in 1744 A.Di. following the mechanised arms race. 
 | Armament | Longer 57 mm cannon |
 
 The figures describe the nominal catalogue model and do not prescribe the crew or equipment of every variant.
+
+## Industrial association
+
+The model is associated with [Varnholt Industrial Company](/Galatonia/articles/varnholt-industrial-company/) within the Archon military industry. The company is the principal domestic manufacturing contractor for the model.

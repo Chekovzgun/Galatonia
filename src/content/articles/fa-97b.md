@@ -39,3 +39,7 @@ Production began in 1695 A.Di. during the debates over modern warfare. The Fa-97
 | Armament | Short 57 mm cannon; machine-gun armament |
 
 The figures describe the nominal catalogue model rather than every vehicle or individual variant. See [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) for its wider context.
+
+## Industrial association
+
+The model is associated with [Varnholt Industrial Company](/Galatonia/articles/varnholt-industrial-company/) within the Archon military industry. The company is the principal domestic manufacturing contractor for the model.
