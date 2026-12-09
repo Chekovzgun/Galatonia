@@ -56,6 +56,7 @@ related:
   - archon-military-equipment
   - algonian-military-equipment
   - archon-aerial-forces
+  - archon-maritime-forces
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/). It is governed by a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -105,7 +106,7 @@ The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects histori
 
 ## Geography
 
-The Archon Sphere occupies the central region of the known continental area. Its territory encompasses extensive forests, rolling hills and open plains. The [Cradle](/Galatonia/articles/the-cradle/) lies to the east, the Algonian Tri-City Kingdom to the southeast and the [Misan Republic](/Galatonia/articles/misan-republic/) to the west.
+The Archon Sphere occupies the central region of the known continental area. It is landlocked: the Mesomaic buffer zone and mainland coastal possessions separate its territory from the southern ocean. Its territory encompasses extensive forests, rolling hills and open plains. The [Cradle](/Galatonia/articles/the-cradle/) lies to the east, the Algonian Tri-City Kingdom to the southeast and the [Misan Republic](/Galatonia/articles/misan-republic/) to the west.
 
 ## Industry and technology
 
@@ -140,6 +141,10 @@ The land forces are organised into platoons, companies, battalions, [regiments](
 The standard infantry company comprises 140 military personnel and the standard infantry battalion comprises 1,118, excluding seconded Faith Healers. A typical regiment comprises three infantry and two specialised battalions, while each division contains four regiments. Higher formation strengths vary; Field Army Headquarters are staff-based institutions rather than a further permanent standardised formation.
 
 [Archon infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/) emphasises sustained firepower in support of manoeuvre. The forces maintain their own [rank structure and uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) and employ a range of [military equipment](/Galatonia/articles/archon-military-equipment/).
+
+### Maritime forces
+
+The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) are an inland-waterway service rather than a conventional ocean-going navy. They administer military watercraft, riverine security and waterborne transportation, with supporting technical and shore establishments. The Sphere has no sovereign coastline or ocean ports.
 
 ### Aerial forces
 

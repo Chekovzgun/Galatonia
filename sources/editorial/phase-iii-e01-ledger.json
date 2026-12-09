@@ -114,6 +114,34 @@
       "withheld": [
         "Precise service founding date, appointment titles and ranks, personnel and aircraft inventories, squadron sizes, aircraft models and specifications, named airfields, detailed operational doctrine."
       ]
+    },
+    "A06": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-maritime-forces"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-sphere",
+        "archon-territories",
+        "mesomaic-coastal-territories",
+        "military-institutions",
+        "atlas-of-the-known-world",
+        "geography-of-the-known-world"
+      ],
+      "establishedBasis": [
+        "Author explicitly confirmed landlocked Archon Sphere with supplied map. Mesomaic buffer and coastal territory separate Sphere from ocean; Misan west, Thalassian waterways within Misan.",
+        "Three service branches under GHQ; inherited Arkos institutions; industrialisation and merit-based multiracial service."
+      ],
+      "delegatedElaboration": [
+        "Inherited watercraft transportation and military administration gradually developed into inland maritime service; no exact foundation date.",
+        "Variable detachments or flotillas; patrol, transport, barge and engineering craft categories; inland shore establishments, maintenance and professional qualifications.",
+        "Waterway security, inspection within assigned authority, waterborne support and foreign liaison through authorised arrangements; no presumed foreign access."
+      ],
+      "withheld": [
+        "Exact founding date, vessel classes and specifications, inventories, crew and establishment strengths, named rivers or bases not established by map, foreign port access or naval agreements, overseas deployments, civil policing powers, senior command titles. Map scale and legend reconciliation outside landlocked geography deferred to E08."
+      ]
     }
   }
 }

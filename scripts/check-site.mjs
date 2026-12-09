@@ -1597,3 +1597,14 @@ assert.match(aerialA05,/Racial bars do not restrict service or commissioned rank
 assert.match(aerialA05,/hybrid propeller-driven/);
 assert.match(await sourceArticle('archon-armed-forces'),/## Aerial forces/);
 console.log('Verified E01 A05 aerial-service history and institutional organisation.');
+
+// E01 A06 — inland maritime service and geographic reconciliation.
+const maritimeA06 = await sourceArticle('archon-maritime-forces');
+assert.match(maritimeA06,/The Sphere has no sovereign coastline/);
+assert.match(maritimeA06,/inland-waterway service branch/);
+assert.match(maritimeA06,/Mesomaic buffer zone/);
+assert.match(maritimeA06,/Any foreign port access or passage through foreign waters depends upon the arrangements/);
+assert.match(maritimeA06,/No racial bars restrict entry to the Maritime Forces/);
+assert.match(await sourceArticle('archon-armed-forces'),/## Maritime forces/);
+for (const id of ['archon-sphere','archon-territories','atlas-of-the-known-world','geography-of-the-known-world','mesomaic-coastal-territories']) assert.match(await sourceArticle(id),/landlocked/);
+console.log('Verified E01 A06 inland maritime service and landlocked geographical consistency.');

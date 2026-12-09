@@ -372,6 +372,36 @@
       "withheld": [
         "Precise service founding date, appointment titles and ranks, personnel and aircraft inventories, squadron sizes, aircraft models and specifications, named airfields, detailed operational doctrine."
       ]
+    },
+    "archon-maritime-forces": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-sphere",
+        "archon-territories",
+        "mesomaic-coastal-territories",
+        "military-institutions"
+      ],
+      "workPackage": "E01 A06",
+      "sources": [
+        {
+          "source": "Author-provided regional map, current conversation",
+          "decision": "Author explicitly confirms Archon is landlocked; map depicts blue Archon territory separated from ocean by Mesomaic buffer zone and coastal territory, Misan to west, Thalassian waterways within Misan."
+        },
+        {
+          "source": "A06 author-approved continuation and A02 delegated creative discretion",
+          "decision": "Inland-waterway military service; inherited waterborne support, riverine security, transport, inspection, engineering support and professional liaison; variable watercraft detachments/flotillas and shore establishments."
+        },
+        {
+          "source": "Existing master chronology and GHQ articles",
+          "decision": "Preserved reconstruction and industrialisation milestones; constitutional accountability, racial equality and professional assessment retained."
+        }
+      ],
+      "withheld": [
+        "Exact founding date, vessel classes and specifications, inventories, crew and establishment strengths, named rivers or bases not established by map, foreign port access or naval agreements, overseas deployments, civil policing powers, senior command titles. Map scale and legend reconciliation outside landlocked geography deferred to E08."
+      ]
     }
   },
   "workPackages": {

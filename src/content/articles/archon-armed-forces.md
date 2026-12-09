@@ -33,6 +33,7 @@ related:
   - archon-military-communications
   - archon-military-equipment
   - archon-aerial-forces
+  - archon-maritime-forces
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -93,7 +94,7 @@ By 1762 A.Di., infantry remained the foundation of the land-force establishment,
 | Branch | Institutional scope |
 | --- | --- |
 | Land forces | Infantry and specialised formations, from platoons through corps. |
-| Maritime forces | Maritime service branch within the national military institution. |
+| [Maritime forces](/Galatonia/articles/archon-maritime-forces/) | Inland-waterway security, military watercraft and waterborne support. |
 | [Aerial forces](/Galatonia/articles/archon-aerial-forces/) | Military aviation, air defence, aerial support and aviation establishments. |
 
 ## Constitutional authority
@@ -151,6 +152,12 @@ The standard [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/
 A typical regiment incorporates three standard Infantry Battalions, together accounting for 3,354 military personnel in its infantry battalion component alone. Its two specialised battalions and separate Regimental Headquarters are additional to that subtotal. A division containing four regiments of this typical composition would consequently contain twelve standard Infantry Battalions and eight specialised battalions, with 13,416 military personnel in the infantry battalion component alone. These are conditional arithmetic subtotals, not standard regimental or divisional strengths; the specialised composition and headquarters establishments vary.
 
 A division ordinarily has responsibility for a battlefront or broad area of operations and may undertake major assignments in lieu of a corps or field army. Corps comprise multiple divisions without a universal number. [Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/) are staff institutions, usually accommodated within an existing constituent corps structure. Their relationship with General Headquarters reflects the distinction between wartime field command and continuing national administration.
+
+## Maritime forces
+
+The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) constitute the inland-waterway service of the landlocked Archon Sphere. The Mesomaic buffer zone and coastal possessions separate the Sphere from the ocean. Its maritime branch therefore administers river patrol craft, transports, barges and engineering vessels rather than an ocean-going fleet based in sovereign coastal ports.
+
+The service maintains watercraft formations, inland shore establishments, technical personnel and professional qualifications. Its responsibilities include inland-waterway security, waterborne military transportation, inspection within assigned authority and support for land-force river crossings. GHQ coordinates these responsibilities with the other service branches. Foreign maritime access depends on arrangements with the relevant territorial authorities.
 
 ## Aerial forces
 

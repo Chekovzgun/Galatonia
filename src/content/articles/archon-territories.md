@@ -30,6 +30,7 @@ related:
   - galatonia-in-1762
   - rukia
   - mesomaic-coastal-territories
+  - archon-maritime-forces
 ---
 The **Archon Territories** encompass the central continental region administered by the Archon Sphere.
 
@@ -38,6 +39,8 @@ Characterised by extensive forests, rolling hills and open plains, the region co
 Its contemporary political identity developed following the collapse of the Arkos Empire and the establishment of the multiracial Archon Sphere after the Third Arkos Civil War.
 
 ## Physical geography
+
+The Archon Territories are landlocked. The Mesomaic buffer zone and mainland coastal territories separate the Sphere from the ocean. Inland waterways form part of the central continental landscape and provide the geographical basis for the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/).
 
 ### Forests
 
@@ -119,7 +122,7 @@ The Kingdom maintains close diplomatic relationships with the Sphere, partly ref
 
 The Mesomaic Matriarchy maintains mainland coastal possessions south of the Archon Territories.
 
-These regions constitute part of its wider maritime sphere of influence and historical defensive buffer policy.
+These regions constitute part of its wider maritime sphere of influence and historical defensive buffer policy. The intervening buffer zone and coastal possessions prevent the Archon Territories from possessing a sovereign coastline.
 
 ### Dwarven city-states
 
