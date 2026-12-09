@@ -1,11 +1,12 @@
 ---
-title: "Ka63 Fornstein Pattern"
+title: "Ka63 Yukon Field Artillery Pattern 1608"
 summary: "An early industrial field gun associated with the Second Loretician–Archon War."
 section: military
 status: placeholder
 infobox:
   "Civilisation": "Archon Sphere"
   "Origin": "Archon Sphere"
+  "Manufacturer": "Yukon (defunct)"
   "Classification": "Towed field gun"
   "Production": "1608–1642 A.Di."
   "Service status": "Historical; withdrawn from regular service"
@@ -14,11 +15,11 @@ related:
   - artillery-of-the-known-world
   - archon-artillery-battalion
 ---
-The **Ka63 Fornstein Pattern** is a historical artillery model of the Archon Land Forces. An early industrial field gun associated with the Second Loretician–Archon War. It belongs to the wider [Archon military equipment](/Galatonia/articles/archon-military-equipment/) collection, distinct from the permanent infantry mortar and field gun equipment.
+The **Ka63 Yukon Field Artillery Pattern 1608** was an early industrial field artillery piece of the Archon Land Forces, produced by the now-defunct Yukon company and associated with the Second Loretician–Archon War. It belongs to the wider [Archon military equipment](/Galatonia/articles/archon-military-equipment/) collection, distinct from the permanent infantry mortar and field gun equipment.
 
 ## Development and service
 
-The Fornstein Pattern entered production in 1608 A.Di., during the arms race preceding the Second Loretician–Archon War. Its conventional wheeled carriage and early industrial appearance belong to the generation of equipment that preceded the modern Archon artillery catalogue. Production continued into the postwar period before the model was superseded. Its historical importance does not imply that artillery became a mandatory element of every regiment.
+The Yukon Field Artillery Pattern 1608 entered production in 1608 A.Di., during the arms race preceding the Second Loretician–Archon War. Its conventional wheeled carriage and early industrial appearance belong to the generation of equipment that preceded the modern Archon artillery catalogue. Production continued into the postwar period before the model was superseded. Yukon is no longer in business. Its historical importance does not imply that artillery became a mandatory element of every regiment.
 
 ## Place in the artillery catalogue
 

@@ -32,9 +32,9 @@ related:
   - dwarven-defensive-equipment
   - mermaid-aquatic-military-equipment
   - archon-artillery-battalion
-  - ka63-fornstein-pattern
-  - ka81-tebetlin-field-howitzer
-  - ka116-rudinsger-field-gun
+  - ka63-yukon-field-artillery-pattern-1608
+  - ka81-tebetlin-heavy-field-gun
+  - ka116-swindon-long-range-artillery-platform
   - ka204-stonebell
 ---
 **Artillery of the Known World** encompasses conventional gunpowder artillery, magically assisted artillery and cultivated biological weapons. By 1762 A.Di., terrestrial artillery includes towed, self-propelled, portable and permanently emplaced equipment. The Archon Sphere and Loretician Empire principally employ towed artillery, while Gnomish organisations favour self-propelled Golem artillery. The Misan Republic maintains a small complement of compact self-propelled pieces; Dwarven city-states employ static artillery in settlement defence. Mermaid artillery developed independently through biological husbandry.
@@ -78,7 +78,7 @@ Archon specialised vehicle-based weapon-platform platoons generally comprise two
 
 Dedicated artillery supplements the permanent mortar and field gun elements of infantry battalions. The Land Forces develop or procure larger artillery pieces for additional requirements rather than treating a dedicated artillery battalion as a doctrinal necessity in every principal regiment. The infantry battalion retains its own organic support irrespective of the specialised composition of its regiment.
 
-The supplementary catalogue includes the historical Ka63 Fornstein Pattern, the domestically produced Ka81 Tebetlin Field Howitzer and Ka116 Rudinsger Field Gun, and the Dwarven-procured Ka204 Stonebell. See [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) for the individual model records.
+The supplementary catalogue includes the historical Ka63 Yukon Field Artillery Pattern 1608, produced by the now-defunct Yukon company, the domestically produced Ka81 Tebetlin Heavy Field Gun and Ka116 Swindon Long Range Artillery Platform, and the Dwarven-procured Ka204 Stonebell. See [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) for the individual model records.
 
 ## Loretician Empire
 

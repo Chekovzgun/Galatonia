@@ -19,9 +19,9 @@ related:
   - archon-infantry-battalion
   - military-institutions
   - archon-armoured-battalion
-  - ka63-fornstein-pattern
-  - ka81-tebetlin-field-howitzer
-  - ka116-rudinsger-field-gun
+  - ka63-yukon-field-artillery-pattern-1608
+  - ka81-tebetlin-heavy-field-gun
+  - ka116-swindon-long-range-artillery-platform
   - ka204-stonebell
 ---
 The **Archon Artillery Battalion** is a specialised formation of a principal [Archon Regiment](/Galatonia/articles/archon-regiment/). It administers the permanent artillery establishment of the regiment, distinct from the mortar and field gun elements of the standard Infantry Battalion's Combat Support Company.
@@ -34,9 +34,9 @@ Dedicated artillery supplements the permanent mortar and field gun elements of i
 
 | Model | Origin | Production or procurement | Service status |
 | --- | --- | --- | --- |
-| [Ka63 Fornstein Pattern](/Galatonia/articles/ka63-fornstein-pattern/) | Archon Sphere | 1608–1642 A.Di. | Historical; withdrawn from regular service |
-| [Ka81 Tebetlin Field Howitzer](/Galatonia/articles/ka81-tebetlin-field-howitzer/) | Archon Sphere; Tebetlin | 1698–1762 A.Di. (ongoing) | Supplementary service |
-| [Ka116 Rudinsger Field Gun](/Galatonia/articles/ka116-rudinsger-field-gun/) | Archon Sphere; Rudinsger | 1734–1762 A.Di. (ongoing) | Supplementary service |
+| [Ka63 Yukon Field Artillery Pattern 1608](/Galatonia/articles/ka63-yukon-field-artillery-pattern-1608/) | Archon Sphere; Yukon (defunct) | 1608–1642 A.Di. | Historical; withdrawn from regular service |
+| [Ka81 Tebetlin Heavy Field Gun](/Galatonia/articles/ka81-tebetlin-heavy-field-gun/) | Archon Sphere; Tebetlin | 1698–1762 A.Di. (ongoing) | Supplementary service |
+| [Ka116 Swindon Long Range Artillery Platform](/Galatonia/articles/ka116-swindon-long-range-artillery-platform/) | Archon Sphere; Swindon | 1734–1762 A.Di. (ongoing) | Supplementary service |
 | [Ka204 Stonebell](/Galatonia/articles/ka204-stonebell/) | Dwarven city-state workshops | 1742–1751 A.Di. | Foreign-procured; supplementary service |
 
 The catalogue does not imply uniform equipment allocations to every artillery battalion. The reference personnel establishment remains equipment-dependent.

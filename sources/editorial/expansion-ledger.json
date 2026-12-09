@@ -710,9 +710,9 @@
         "archon-infantry-battalion",
         "military-institutions",
         "archon-armoured-battalion",
-        "ka63-fornstein-pattern",
-        "ka81-tebetlin-field-howitzer",
-        "ka116-rudinsger-field-gun",
+        "ka63-yukon-field-artillery-pattern-1608",
+        "ka81-tebetlin-heavy-field-gun",
+        "ka116-swindon-long-range-artillery-platform",
         "ka204-stonebell"
       ],
       "workPackage": "E01 A09.2-battalion-framework",
@@ -1136,7 +1136,7 @@
         "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
       ]
     },
-    "ka63-fornstein-pattern": {
+    "ka63-yukon-field-artillery-pattern-1608": {
       "section": "military",
       "status": "placeholder",
       "related": [
@@ -1152,14 +1152,18 @@
         },
         {
           "source": "Delegated model creation",
-          "decision": "New fictional Ka63 Fornstein Pattern, Towed field gun, 1608–1642 A.Di.; Archon Sphere. Broad historical and visual characteristics only."
+          "decision": "New fictional Ka63 Yukon Field Artillery Pattern 1608, Towed field gun, 1608–1642 A.Di.; Archon Sphere. Broad historical and visual characteristics only."
+        },
+        {
+          "source": "Author's explicit AF04 naming corrections",
+          "decision": "Replaces provisional Ka63 Fornstein Pattern with Ka63 Yukon Field Artillery Pattern 1608. Yukon is defunct; founding and dissolution dates unspecified."
         }
       ],
       "withheld": [
         "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
       ]
     },
-    "ka81-tebetlin-field-howitzer": {
+    "ka81-tebetlin-heavy-field-gun": {
       "section": "military",
       "status": "placeholder",
       "related": [
@@ -1175,14 +1179,18 @@
         },
         {
           "source": "Delegated model creation",
-          "decision": "New fictional Ka81 Tebetlin Field Howitzer, Towed field howitzer, 1698–1762 A.Di. (ongoing); Archon Sphere; Tebetlin. Broad historical and visual characteristics only."
+          "decision": "New fictional Ka81 Tebetlin Heavy Field Gun, Towed field howitzer, 1698–1762 A.Di. (ongoing); Archon Sphere; Tebetlin. Broad historical and visual characteristics only."
+        },
+        {
+          "source": "Author's explicit AF04 naming corrections",
+          "decision": "Replaces provisional Ka81 Tebetlin Field Howitzer with Ka81 Tebetlin Heavy Field Gun. Use Heavy Field Gun, interpreting the user's 'Fun' as Gun."
         }
       ],
       "withheld": [
         "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
       ]
     },
-    "ka116-rudinsger-field-gun": {
+    "ka116-swindon-long-range-artillery-platform": {
       "section": "military",
       "status": "placeholder",
       "related": [
@@ -1198,7 +1206,11 @@
         },
         {
           "source": "Delegated model creation",
-          "decision": "New fictional Ka116 Rudinsger Field Gun, Towed heavy field gun, 1734–1762 A.Di. (ongoing); Archon Sphere; Rudinsger. Broad historical and visual characteristics only."
+          "decision": "New fictional Ka116 Swindon Long Range Artillery Platform, Towed heavy field gun, 1734–1762 A.Di. (ongoing); Archon Sphere; Rudinsger. Broad historical and visual characteristics only."
+        },
+        {
+          "source": "Author's explicit AF04 naming corrections",
+          "decision": "Replaces provisional Ka116 Rudinsger Field Gun with Ka116 Swindon Long Range Artillery Platform. Swindon replaces Rudinsger for this model."
         }
       ],
       "withheld": [
@@ -1222,6 +1234,10 @@
         {
           "source": "Delegated model creation",
           "decision": "New fictional Ka204 Stonebell, Towed heavy howitzer, 1742–1751 A.Di.; Dwarven city-state workshops. Broad historical and visual characteristics only."
+        },
+        {
+          "source": "AF04 author terminology preference",
+          "decision": "Use heavy artillery piece instead of howitzer in Archon-specific equipment terminology; no change to name or foreign origin."
         }
       ],
       "withheld": [

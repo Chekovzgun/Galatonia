@@ -6,7 +6,7 @@ status: placeholder
 infobox:
   "Civilisation": "Archon Sphere"
   "Origin": "Dwarven city-state workshops"
-  "Classification": "Towed heavy howitzer"
+  "Classification": "Towed heavy artillery piece"
   "Archon procurement": "1742–1751 A.Di."
   "Service status": "Foreign-procured; supplementary service"
 related:
@@ -14,7 +14,7 @@ related:
   - artillery-of-the-known-world
   - archon-artillery-battalion
 ---
-The **Ka204 Stonebell** is a supplementary artillery model of the Archon Land Forces. A limited foreign procurement distinguished by its substantial Dwarven metalwork and broad carriage. It belongs to the wider [Archon military equipment](/Galatonia/articles/archon-military-equipment/) collection, distinct from the permanent infantry mortar and field gun equipment.
+The **Ka204 Stonebell** is a supplementary artillery piece of the Archon Land Forces, procured from Dwarven workshops and distinguished by its substantial metalwork and broad carriage. It belongs to the wider [Archon military equipment](/Galatonia/articles/archon-military-equipment/) collection, distinct from the permanent infantry mortar and field gun equipment.
 
 ## Development and service
 

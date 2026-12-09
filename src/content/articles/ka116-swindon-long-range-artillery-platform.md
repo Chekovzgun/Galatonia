@@ -1,12 +1,12 @@
 ---
-title: "Ka116 Rudinsger Field Gun"
+title: "Ka116 Swindon Long Range Artillery Platform"
 summary: "A later domestic artillery model with a more substantial carriage and elongated barrel silhouette."
 section: military
 status: placeholder
 infobox:
   "Civilisation": "Archon Sphere"
-  "Origin": "Archon Sphere; Rudinsger"
-  "Classification": "Towed heavy field gun"
+  "Origin": "Archon Sphere; Swindon"
+  "Classification": "Towed long-range artillery platform"
   "Production": "1734–1762 A.Di. (ongoing)"
   "Service status": "Supplementary service"
 related:
@@ -14,7 +14,7 @@ related:
   - artillery-of-the-known-world
   - archon-artillery-battalion
 ---
-The **Ka116 Rudinsger Field Gun** is a supplementary artillery model of the Archon Land Forces. A later domestic artillery model with a more substantial carriage and elongated barrel silhouette. It belongs to the wider [Archon military equipment](/Galatonia/articles/archon-military-equipment/) collection, distinct from the permanent infantry mortar and field gun equipment.
+The **Ka116 Swindon Long Range Artillery Platform** is a domestically produced artillery model of the Archon Land Forces, distinguished by its substantial carriage and elongated barrel silhouette. It belongs to the wider [Archon military equipment](/Galatonia/articles/archon-military-equipment/) collection, distinct from the permanent infantry mortar and field gun equipment.
 
 ## Development and service
 

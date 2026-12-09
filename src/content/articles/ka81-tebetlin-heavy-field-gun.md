@@ -1,12 +1,12 @@
 ---
-title: "Ka81 Tebetlin Field Howitzer"
+title: "Ka81 Tebetlin Heavy Field Gun"
 summary: "A domestically produced general-purpose artillery piece retained by specialised formations."
 section: military
 status: placeholder
 infobox:
   "Civilisation": "Archon Sphere"
   "Origin": "Archon Sphere; Tebetlin"
-  "Classification": "Towed field howitzer"
+  "Classification": "Towed heavy field gun"
   "Production": "1698–1762 A.Di. (ongoing)"
   "Service status": "Supplementary service"
 related:
@@ -14,11 +14,11 @@ related:
   - artillery-of-the-known-world
   - archon-artillery-battalion
 ---
-The **Ka81 Tebetlin Field Howitzer** is a supplementary artillery model of the Archon Land Forces. A domestically produced general-purpose artillery piece retained by specialised formations. It belongs to the wider [Archon military equipment](/Galatonia/articles/archon-military-equipment/) collection, distinct from the permanent infantry mortar and field gun equipment.
+The **Ka81 Tebetlin Heavy Field Gun** is a domestically produced artillery piece retained by specialised formations of the Archon Land Forces. It belongs to the wider [Archon military equipment](/Galatonia/articles/archon-military-equipment/) collection, distinct from the permanent infantry mortar and field gun equipment.
 
 ## Development and service
 
-The Ka81 entered production in 1698 A.Di., towards the end of the debates over modern warfare. It represents the more conventional side of Archon's artillery industry: a low, wheeled field howitzer whose identity is distinct from the portable Ka36 mortar and the Ka350-c field gun. Its long production history reflects incremental industrial continuity rather than the establishment of a universal artillery requirement.
+The Ka81 entered production in 1698 A.Di., towards the end of the debates over modern warfare. It represents the more conventional side of Archon's artillery industry: a low, wheeled heavy field gun whose identity is distinct from the portable Ka36 mortar and the Ka350-c field gun. Its long production history reflects incremental industrial continuity rather than the establishment of a universal artillery requirement.
 
 ## Place in the artillery catalogue
 
