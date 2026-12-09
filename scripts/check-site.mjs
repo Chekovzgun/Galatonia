@@ -1530,3 +1530,20 @@ assert.match(loreticianDetectionSource,/rather than independently casting the de
 assert.match(await sourceArticle('mana'),/Mana density differs between the air and ground/);
 assert.match(await sourceArticle('aux-computer'),/mana-density-mapping/);
 console.log('Verified T11 mapping origin, environmental mana, four-mage staffing and separate Aux interpretation.');
+
+// T12: transportation propulsion, coexistence and confirmed airship lore.
+const railT12 = await sourceArticle('dwarven-railways');
+const carsT12 = await sourceArticle('automobiles');
+const aviationT12 = await sourceArticle('powered-aviation');
+assert.match(railT12,/Ordinary trains continue to employ combustion engines/);
+assert.match(railT12,/mana-powered locomotives represent a more expensive alternative/);
+assert.match(railT12,/Runic Conduction Railways/);
+assert.match(railT12,/electricity for the train motors/);
+assert.match(carsT12,/miniaturised locomotive engines/);
+assert.match(aviationT12,/up to approximately twenty passengers/);
+assert.match(aviationT12,/Airships coexist with powered aircraft/);
+assert.match(aviationT12,/airships use conventional lifting gases/);
+const ledgerT12=JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8'));
+assert.equal(ledgerT12.workPackages.T12.revisedArticles.length,8);
+assert.equal(ledgerT12.workPackages.T12.sources.length,6);
+console.log('Verified T12 railway propulsion, automobiles, hybrid flight and conventional airships.');

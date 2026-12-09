@@ -33,11 +33,11 @@ By 1762 A.Di., automobiles form part of the wider industrial transportation syst
 
 ## Origins in railway engineering
 
-The [Dwarves](/Galatonia/articles/dwarves/) developed powered railway transportation to serve their extensive subterranean settlements. Mature underground railway infrastructure met transportation requirements that might otherwise have encouraged the development of road vehicles.
+The [Dwarves](/Galatonia/articles/dwarves/) developed powered railway transportation to serve their extensive subterranean settlements. Mature underground railway infrastructure provided safer transportation within subterranean cities and met the requirements that might otherwise have encouraged the development of road vehicles.
 
 Surface settlements presented different circumstances. The Dwarves had relatively few, closely situated surface cities and developed automobiles for convenient short-distance travel between them.
 
-The development of smaller locomotive engines provided the technological basis for self-propelled road vehicles. See [Dwarven Railways](/Galatonia/articles/dwarven-railways/) for the preceding development of powered transport.
+Dwarven engineers miniaturised locomotive engines to provide the technological basis for self-propelled road vehicles. See [Dwarven Railways](/Galatonia/articles/dwarven-railways/) for the preceding development of powered transport.
 
 During the [first Dwarven road vehicle experiments](/Galatonia/history/#event-127) of 1012–1067 A.Di., engineers investigated vehicles capable of operating independently of railway networks. Early experimental machines demonstrated the potential of mechanical road transportation but remained unreliable.
 

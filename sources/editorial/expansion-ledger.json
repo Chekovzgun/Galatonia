@@ -749,6 +749,59 @@
       "withheld": [
         "Original full codices not recovered; formal system designation, invention and deployment dates, precise administrative relationship with Mage Corps, surveyed range, resolution, signal behaviour and equipment specifications remain unspecified. The four-mage arrangement is confirmed for the military system, not all civilian surveying operations."
       ]
+    },
+    "T12": {
+      "revisedArticles": [
+        "dwarven-railways",
+        "automobiles",
+        "powered-aviation",
+        "volume-engine",
+        "science-and-technology",
+        "military-transport-and-mechanisation",
+        "dwarven-manufacturing-and-metallurgy",
+        "industrial-development-and-technical-exchange"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "08:51:19",
+          "decision": "Initial steam boilers; newer trains may use Inked Magic for heat and stored mana as a premium alternative; ordinary trains employ combustion engines; underground pollution motivates alternatives."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "08:52:56",
+          "decision": "Accepted externally powered Runic Conduction Railways: wheels activate rail inscriptions; external mana containers supply power converted or channelled to electricity for train motors; not self-generating."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "08:54:46",
+          "decision": "Automobiles arose from miniaturised locomotive engines for short-distance surface travel; mature underground railways were safer; three smithing arts integral to Dwarven manufacture; Dwarven automobiles most robust; other nations have their own industries."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:12:13; 09:13:13; 09:14:26",
+          "decision": "Gnomish weightlessness and stored-mana propulsion scale poorly; Archon Volume Engine developed for larger operations, is hybrid and uses propellers."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:15:05; 09:15:58",
+          "decision": "Expensive civilian passenger aviation, luxury aircraft accommodating maybe up to twenty passengers; potential Gnomish-style crop dusters powered solely by mana containers; other civilian applications mix approaches."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:16:24; 09:16:40",
+          "decision": "User agreed airships coexist with aircraft and use conventional lifting gases."
+        }
+      ],
+      "withheld": [
+        "Detailed Volume Engine internals (combustion engine, airflow augmentation, dedicated mana supply and separate airframe weight reduction) were proposed by the assistant; explicit approval of the complete mechanism could not be recovered. Exact airship gas identities, configurations, payloads, routes, operators and military uses are not established. No new dates assigned; existing master chronology retained. Civilian crop dusting remains a potential application, not an established fleet."
+      ]
     }
   }
 }

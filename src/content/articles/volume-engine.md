@@ -44,6 +44,6 @@ See [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) for 
 
 ## Applications and limitations
 
-The Volume Engine was developed to support greater aviation scale and thrust than the original Gnomish approach.
+The Volume Engine was developed to support greater aviation scale and thrust than the original Gnomish approach. Its propeller configuration distinguishes its development from the stored-mana propulsion arrangement of earlier Gnomish flight, although both belong to a wider aviation tradition that employs magical engineering.
 
-Different civilian industries may employ Gnomish propulsion, Archon hybrid propulsion or combinations suited to their requirements. Passenger flight remains expensive, while particular applications such as crop dusting may favour mana-powered Gnomish systems.
+Different civilian industries may employ Gnomish propulsion, Archon hybrid propulsion or combinations suited to their requirements. Passenger flight remains expensive, while particular applications such as crop dusting may favour mana-powered Gnomish systems. Airships using conventional lifting gases coexist with these aircraft traditions; see [Powered Aviation](/Galatonia/articles/powered-aviation/).

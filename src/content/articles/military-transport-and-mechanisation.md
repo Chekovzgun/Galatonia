@@ -35,7 +35,7 @@ Dwarven engineers developed [practical powered underground railways](/Galatonia/
 
 Between 1321 and 1390 A.Di., improvements in engine technology and the expansion of surface railway networks transformed commerce, industry and military logistics. These developments involved both international technological exchange and domestic engineering.
 
-See [Dwarven Railways](/Galatonia/articles/dwarven-railways/) for the established history of railway engineering.
+The wider railway industry includes ordinary combustion-powered trains and more expensive mana-powered locomotives, alongside externally powered Runic Conduction Railways. See [Dwarven Railways](/Galatonia/articles/dwarven-railways/) for the established history of railway engineering.
 
 ## Road transport and motor vehicles
 

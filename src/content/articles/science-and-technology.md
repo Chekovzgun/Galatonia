@@ -7,7 +7,7 @@ infobox:
   "Contemporary reference": "1762 A.Di."
   "Major engineering traditions": "Gnomish magi-technology; Dwarven manufacturing; Elven magical engineering; Mermaid biological technology"
   "Communications": "Aux systems; conventional radio; Gnomish optical transmission"
-  "Transportation": "Railways; automobiles; powered aircraft; aquatic biological transport"
+  "Transportation": "Railways; automobiles; powered aircraft; airships; aquatic biological transport"
 related:
   - mana-density-mapping
   - remote-machinery-and-control
@@ -129,19 +129,19 @@ Conventional radio employs ordinary radio waves. Mana-powered radio is economica
 
 Dwarven engineers developed rail-guided transport and subsequently practical powered underground railways. The [first powered railway systems](/Galatonia/history/#event-111) were established in 817 A.Di. and initially connected mines, workshops and manufacturing districts. Passenger transport developed thereafter.
 
-Dwarven railway propulsion progressed from steam through ink-based heating to rune-based electrical rail systems.
+Dwarven railway propulsion developed from steam boilers to include ink-assisted heating, ordinary combustion engines, premium mana-powered locomotives and externally powered Runic Conduction Railways. These approaches coexist; wheel movement activates rail inscriptions, but the power is supplied by external mana containers.
 
 ### Automobiles
 
 Dwarven experiments with self-propelled road vehicles preceded the [first practical Dwarven automobile](/Galatonia/history/#event-146) in 1368 A.Di. Automobiles were developed for surface transport and subsequently adopted by other civilisations.
 
-Their development drew upon earlier engine technology associated with Dwarven trains.
+Their development drew upon the miniaturisation of Dwarven locomotive engines. The safety and maturity of underground railway networks encouraged automobile development for short-distance surface transport. Other civilisations subsequently established their own automotive industries.
 
 ### Aviation
 
 [Powered aviation emerged](/Galatonia/history/#event-161) in 1551–1575 A.Di. Gnomish aerodynamic experimentation and Dwarven engine technology contributed to the development of early aircraft.
 
-Gnomish magical flight employs weightlessness inscriptions and mana propulsion, while the Archon hybrid propeller-driven Volume Engine was developed for greater thrust and larger operations. Civilian flight remains expensive, with luxury passenger aircraft accommodating approximately twenty passengers. The choice of propulsion depends upon the industry, including possible mana-powered crop dusting. These distinct approaches form part of [powered aviation](/Galatonia/articles/powered-aviation/) in the Known World.
+Gnomish magical flight employs weightlessness inscriptions and mana propulsion, while the Archon hybrid propeller-driven Volume Engine was developed for greater thrust and larger operations. Civilian flight remains expensive, with luxury passenger aircraft accommodating approximately twenty passengers. The choice of propulsion depends upon the industry, including possible mana-powered crop dusting. These distinct approaches form part of [powered aviation](/Galatonia/articles/powered-aviation/) in the Known World. Airships using conventional lifting gases coexist with these aircraft.
 
 ## Industrial development
 
