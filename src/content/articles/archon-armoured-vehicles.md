@@ -6,6 +6,7 @@ status: placeholder
 infobox:
   "Civilisation": "Archon Sphere"
   "Equipment designation": "F"
+  "Established categories": "Fa; Fc; Fx"
   "Generic classification": "Armoured fighting vehicle"
   "Historical origins": "Second Loretician–Archon War (1612–1620 A.Di.)"
   "First tracked fighting vehicle introduction": "1617 A.Di.; Loretician development"
@@ -22,7 +23,7 @@ related:
   - gnomish-military-golems
   - archon-armoured-battalion
 ---
-**Archon armoured vehicles** comprise the indigenous armoured fighting vehicle tradition of the Archon Sphere. Armoured vehicles receive the F designation under the Archon military equipment nomenclature. Tracked armoured fighting vehicles represent a principal category within this tradition. They are crewed mechanical vehicles, distinct from the remotely operated military Golems of the Cradle and from the Loretician designation *Vaelthir*.
+**Archon armoured vehicles** encompass the domestically produced, foreign-procured and limited-adoption experimental vehicles of the Archon Sphere. Armoured vehicles receive the F designation under the Archon military equipment nomenclature. Tracked armoured fighting vehicles represent a principal category within this tradition. They are crewed mechanical vehicles, distinct from the remotely operated military Golems of the Cradle and from the Loretician designation *Vaelthir*.
 
 Their development reflects the infantry-first character of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), the Sphere's automotive industry and its selective integration of magical engineering with conventional machinery. Many of the tracked vehicles in service retain the character of early industrial-war armour, with anti-personnel field guns forming the principal armament tradition and short-barrelled, short-range cannons employed on cannon-equipped variants. This emphasis reflects the role of armour in supporting the infantry rather than a requirement for every vehicle to serve primarily as an anti-armour platform.
 
@@ -55,6 +56,20 @@ The F designation identifies armoured vehicles within Archon military equipment 
 | Vaelthir | Loretician armoured fighting vehicle designation |
 
 These categories describe distinct vehicle traditions rather than a fixed inventory of individual models.
+
+### F-series designations
+
+Archon distinguishes its core domestic tanks from tanks acquired through international procurement and experimental armoured vehicles retained in specialised service. The three established designations identify the origin and adoption status of the vehicles rather than their weight or armament.
+
+| Designation | Classification | Place in service |
+| --- | --- | --- |
+| Fa | Standard domestically produced tanks | Core armoured vehicle establishment |
+| Fc | Tanks procured from other nations | Particular equipment requirements and specialised formations |
+| Fx | Experimental armoured vehicles not adopted on a widespread basis | Limited service in specialised roles |
+
+Fa tanks form the core of the Archon armoured tradition. Fc tanks supplement domestic equipment where foreign vehicles meet particular requirements or are procured for specialised formations. Fx vehicles retain their experimental designation despite being fielded in specialised roles; their limited adoption does not necessarily imply that they were unsuccessful.
+
+The F designation remains the general armoured vehicle equipment category.
 
 ## Design tradition
 

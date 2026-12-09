@@ -1750,3 +1750,10 @@ assert.match(armourAF03,/## Design tradition/);
 assert.match(armourAF03,/Anti-personnel field guns predominate/);
 assert.match(armourAF03,/short-barrelled and intended for relatively short-range work/);
 assert.match(await sourceArticle('archon-land-forces'),/character of early industrial-war armour/);
+
+// AF03 — author-defined Fa, Fc and Fx nomenclature.
+const nomenclatureAF03 = await sourceArticle('archon-armoured-vehicles');
+assert.match(nomenclatureAF03,/\| Fa \| Standard domestically produced tanks \|/);
+assert.match(nomenclatureAF03,/\| Fc \| Tanks procured from other nations \|/);
+assert.match(nomenclatureAF03,/\| Fx \| Experimental armoured vehicles not adopted on a widespread basis \|/);
+assert.match(await sourceArticle('archon-armed-forces'),/core domestic Fa tanks, foreign-procured Fc tanks and limited-adoption experimental Fx vehicles/);

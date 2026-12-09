@@ -643,6 +643,10 @@
         {
           "source": "Author's AF03 armoured vehicle design direction, current conversation",
           "decision": "Many Archon tanks resemble late Great War era vehicles, reflecting infantry-focused approach; most vehicle field guns for anti-personnel work, cannon-equipped variants short-range and short-barrelled. Real-world visual comparison translated into in-universe early industrial-war terminology. No specific models, calibre, range figures or mechanical designs inferred."
+        },
+        {
+          "source": "Author's explicit AF03 designation system, current conversation",
+          "decision": "Fa standard core domestically produced tanks; Fc foreign-procured tanks filling niches or specialised formations; Fx experimental armoured vehicles not widely adopted but still fielded in specialised roles. Preserve exact case and distinctions; no letter etymologies or unapproved codes assigned."
         }
       ],
       "withheld": [

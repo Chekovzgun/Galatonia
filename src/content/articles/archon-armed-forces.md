@@ -258,7 +258,7 @@ Military Aux networks are isolated from the generally unencrypted civilian netwo
 
 ### Equipment traditions
 
-The land forces employ conventional firearms and machinery alongside selected applications of Inked Magic and Formulaic Magic. The ordinary infantry rifle is the Ka12 RICA; the Ka279 RAW and Ka7 RHA represent the light and heavy machine gun traditions. Specialised armoured vehicles receive the F designation, and artillery is principally towed, with Formulaic Magic incorporated into sighting systems and selected weight-reduction applications. These equipment traditions are documented in [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/).
+The land forces employ conventional firearms and machinery alongside selected applications of Inked Magic and Formulaic Magic. The ordinary infantry rifle is the Ka12 RICA; the Ka279 RAW and Ka7 RHA represent the light and heavy machine gun traditions. Armoured vehicles receive the F designation, distinguishing core domestic Fa tanks, foreign-procured Fc tanks and limited-adoption experimental Fx vehicles. Artillery is principally towed, with Formulaic Magic incorporated into sighting systems and selected weight-reduction applications. These equipment traditions are documented in [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/).
 
 The Archon Sphere also possesses an established aviation tradition, discussed in [Powered Aviation](/Galatonia/articles/powered-aviation/). The hybrid propeller-driven Volume Engine differs from Gnomish magical flight. The maritime branch administers conventional and selected magically assisted watercraft appropriate to inland waters.
 

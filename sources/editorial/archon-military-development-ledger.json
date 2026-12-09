@@ -57,7 +57,23 @@
       ],
       "withheld": [
         "Individual F models, manufacturers, introduction dates, vehicle dimensions, technical specifications and classification of particular variants."
-      ]
+      ],
+      "designationSystem": {
+        "status": "author-established; implemented",
+        "authorDecisions": [
+          "Fa: standard core armoured tanks, home produced.",
+          "Fc: tanks gained through procurement with other nations that fill other niches or specialised formations.",
+          "Fx: experimental armoured vehicles that did not see wholesale adoption but remain fielded in specialised roles."
+        ],
+        "revisedArticles": [
+          "archon-armoured-vehicles",
+          "archon-military-equipment",
+          "archon-land-forces",
+          "archon-armoured-battalion",
+          "archon-armed-forces"
+        ],
+        "editorialBoundary": "No model numbers, foreign suppliers, etymological expansions, additional F prefixes, or individual vehicle specifications inferred."
+      }
     }
   }
 }
