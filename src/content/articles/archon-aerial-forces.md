@@ -18,8 +18,16 @@ related:
   - powered-aviation
   - volume-engine
   - military-institutions
+  - archon-military-aircraft
+  - a-06-larkspur
+  - a-19-glasswing
+  - a-38-morrow
+  - a-44-stormglass
+  - a-31-vigil
+  - a-52-longwake
+  - a-61-wayfarer
 ---
-The **Archon Aerial Forces** constitute the aerial service branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The service provides military aviation and administers its associated flying and ground establishments. Its responsibilities include air defence, reconnaissance, aerial support and military transportation. It combines the Sphere's aviation engineering tradition with the professional and multiracial character of the wider military institution.
+The **Archon Aerial Forces** are the aerial warfare branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for air defence, reconnaissance, aerial support and military transportation. Emerging from the early aviation experiments of the late sixteenth century A.Di., the service took shape during the Second Loretician–Archon War, particularly the Air War of 1616 A.Di. By 1762 A.Di., it operates a distinct fleet of propeller-driven aircraft drawing on the Sphere's hybrid Volume Engine tradition, supported by professional flying, engineering and ground personnel.
 
 The Aerial Forces are a distinct service rather than a collection of aircraft owned exclusively by the land forces. They operate within the national defence policy of the Matriarch Council and the common institutional framework of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).
 
@@ -80,6 +88,20 @@ Archon military aviation draws upon the [Volume Engine](/Galatonia/articles/volu
 Fighter, bomber, reconnaissance and transport roles represent differing aviation requirements. These categories do not establish a universal aircraft configuration, crew size or formation strength. The expense and limited passenger capacity of civilian aircraft do not establish military aircraft specifications.
 
 The [Powered Aviation](/Galatonia/articles/powered-aviation/) article describes the broader technical history and civilian applications of flight.
+
+### Aircraft catalogue
+
+| Model | Production (A.Di.) | Role | Status |
+| --- | --- | --- | --- |
+| [A-06 Larkspur](/Galatonia/articles/a-06-larkspur/) | 1607–1634 | Early observation aircraft | Historical; retired |
+| [A-19 Glasswing](/Galatonia/articles/a-19-glasswing/) | 1669–1712 | General-purpose aircraft | Historical; retired |
+| [A-38 Morrow](/Galatonia/articles/a-38-morrow/) | 1725–1762 (ongoing) | Training aircraft | Current service |
+| [A-44 Stormglass](/Galatonia/articles/a-44-stormglass/) | 1734–1762 (ongoing) | Fighter aircraft | Current service |
+| [A-31 Vigil](/Galatonia/articles/a-31-vigil/) | 1738–1762 (ongoing) | Reconnaissance aircraft | Current service |
+| [A-52 Longwake](/Galatonia/articles/a-52-longwake/) | 1746–1762 (ongoing) | Bomber aircraft | Current service |
+| [A-61 Wayfarer](/Galatonia/articles/a-61-wayfarer/) | 1752–1762 (ongoing) | Military transport aircraft | Current service |
+
+The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue describes the individual aircraft and their manufacturers. Aircraft model numbers do not establish chronological order or squadron strength.
 
 ## Ground establishments and sustainment
 

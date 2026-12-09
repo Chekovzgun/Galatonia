@@ -382,6 +382,90 @@
       "withheld": [
         "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
       ]
+    },
+    "AF05": {
+      "status": "aircraft catalogue and aviation industry developed",
+      "newArticles": [
+        "archon-military-aircraft",
+        "avren-aeronautical-works",
+        "nessel-and-vale-aviation",
+        "a-06-larkspur",
+        "a-19-glasswing",
+        "a-38-morrow",
+        "a-44-stormglass",
+        "a-31-vigil",
+        "a-52-longwake",
+        "a-61-wayfarer"
+      ],
+      "revisedArticles": [
+        "archon-aerial-forces",
+        "archon-military-equipment",
+        "powered-aviation",
+        "volume-engine",
+        "archon-military-manufacturers",
+        "archon-armed-forces",
+        "archon-sphere"
+      ],
+      "models": [
+        {
+          "id": "a-06-larkspur",
+          "production": "1607–1634",
+          "role": "Early observation aircraft",
+          "status": "Historical; retired"
+        },
+        {
+          "id": "a-19-glasswing",
+          "production": "1669–1712",
+          "role": "General-purpose aircraft",
+          "status": "Historical; retired"
+        },
+        {
+          "id": "a-38-morrow",
+          "production": "1725–1762 (ongoing)",
+          "role": "Training aircraft",
+          "status": "Current service"
+        },
+        {
+          "id": "a-44-stormglass",
+          "production": "1734–1762 (ongoing)",
+          "role": "Fighter aircraft",
+          "status": "Current service"
+        },
+        {
+          "id": "a-31-vigil",
+          "production": "1738–1762 (ongoing)",
+          "role": "Reconnaissance aircraft",
+          "status": "Current service"
+        },
+        {
+          "id": "a-52-longwake",
+          "production": "1746–1762 (ongoing)",
+          "role": "Bomber aircraft",
+          "status": "Current service"
+        },
+        {
+          "id": "a-61-wayfarer",
+          "production": "1752–1762 (ongoing)",
+          "role": "Military transport aircraft",
+          "status": "Current service"
+        }
+      ],
+      "manufacturers": [
+        {
+          "name": "Avren Aeronautical Works",
+          "founded": "1590"
+        },
+        {
+          "name": "Nessel & Vale Aviation",
+          "founded": "1672"
+        }
+      ],
+      "decisions": [
+        "A designation newly proposed; numeric identifiers not chronological. Two retired historical aircraft and five current models. Reference crew and appearance invented under delegated discretion; sixteen passengers on Wayfarer consistent with established small aircraft scale."
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
     }
   }
 }

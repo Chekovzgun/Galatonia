@@ -342,7 +342,15 @@
         "archon-sphere",
         "powered-aviation",
         "volume-engine",
-        "military-institutions"
+        "military-institutions",
+        "archon-military-aircraft",
+        "a-06-larkspur",
+        "a-19-glasswing",
+        "a-38-morrow",
+        "a-44-stormglass",
+        "a-31-vigil",
+        "a-52-longwake",
+        "a-61-wayfarer"
       ],
       "workPackage": "E01 A05",
       "sources": [
@@ -1260,7 +1268,10 @@
         "rudinsger-precision-industries",
         "swindon-mechanical-works",
         "kesselmann-motor-works",
-        "varnholt-industrial-company"
+        "varnholt-industrial-company",
+        "archon-military-aircraft",
+        "avren-aeronautical-works",
+        "nessel-and-vale-aviation"
       ],
       "workPackage": "AF04.2 — military manufacturers",
       "sources": [
@@ -1397,6 +1408,238 @@
       ],
       "withheld": [
         "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "archon-military-aircraft": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-aerial-forces",
+        "archon-military-equipment",
+        "powered-aviation",
+        "volume-engine",
+        "archon-military-manufacturers",
+        "a-06-larkspur",
+        "a-19-glasswing",
+        "a-38-morrow",
+        "a-44-stormglass",
+        "a-31-vigil",
+        "a-52-longwake",
+        "a-61-wayfarer",
+        "avren-aeronautical-works",
+        "nessel-and-vale-aviation"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "avren-aeronautical-works": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-military-manufacturers"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "nessel-and-vale-aviation": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-military-manufacturers"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-06-larkspur": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-19-glasswing": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-38-morrow": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-44-stormglass": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-31-vigil": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-52-longwake": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-61-wayfarer": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
       ]
     }
   },

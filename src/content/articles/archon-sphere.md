@@ -192,3 +192,5 @@ The Sphere shares the central continental region with Misan and Gnomish civilisa
 ## Contemporary civilisation
 
 By 1762 A.Di., the Archon Sphere has existed for 910 years. Its multiracial government, High Elven presiding office, industrial capabilities and military establishment distinguish it from its imperial predecessor and neighbouring civilisations.
+
+The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue records the historical and contemporary aircraft associated with the Sphere's military aviation tradition.

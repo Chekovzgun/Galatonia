@@ -63,6 +63,7 @@ related:
   - swindon-mechanical-works
   - kesselmann-motor-works
   - varnholt-industrial-company
+  - archon-military-aircraft
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
@@ -164,6 +165,20 @@ Personal equipment is distinct from rank insignia and formation establishments.
 ## Specialist equipment categories
 
 The Ra9 REAP belongs to the company-level Specialist Platoon, while the Ka17-b AMR and Ka350-c TMFG are associated with separate platoons of the battalion's Combat Support Company. See [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/) for the comparative reference.
+
+## Military aircraft
+
+The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) collection distinguishes early historical aircraft from the contemporary training, fighter, reconnaissance, bomber and transport models of the Aerial Forces.
+
+| Model | Production (A.Di.) | Role | Status |
+| --- | --- | --- | --- |
+| [A-06 Larkspur](/Galatonia/articles/a-06-larkspur/) | 1607–1634 | Early observation aircraft | Historical; retired |
+| [A-19 Glasswing](/Galatonia/articles/a-19-glasswing/) | 1669–1712 | General-purpose aircraft | Historical; retired |
+| [A-38 Morrow](/Galatonia/articles/a-38-morrow/) | 1725–1762 (ongoing) | Training aircraft | Current service |
+| [A-44 Stormglass](/Galatonia/articles/a-44-stormglass/) | 1734–1762 (ongoing) | Fighter aircraft | Current service |
+| [A-31 Vigil](/Galatonia/articles/a-31-vigil/) | 1738–1762 (ongoing) | Reconnaissance aircraft | Current service |
+| [A-52 Longwake](/Galatonia/articles/a-52-longwake/) | 1746–1762 (ongoing) | Bomber aircraft | Current service |
+| [A-61 Wayfarer](/Galatonia/articles/a-61-wayfarer/) | 1752–1762 (ongoing) | Military transport aircraft | Current service |
 
 ## Transport, communications and sustainment
 

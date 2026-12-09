@@ -1793,3 +1793,9 @@ const manufacturerAF04=await sourceArticle('archon-military-manufacturers');
 for(const id of ["yukon-artillery-works","rothschild-arms-company","tebetlin-engineering-company","rudinsger-precision-industries","swindon-mechanical-works","kesselmann-motor-works","varnholt-industrial-company"]) assert.ok(manufacturerAF04.includes('/Galatonia/articles/'+id+'/'));
 assert.match(await sourceArticle('yukon-artillery-works'),/ceased trading in 1684 A\.Di\./);
 assert.match(await sourceArticle('varnholt-industrial-company'),/Dr\. Levina Lorkurt/);
+
+// AF05 — aircraft catalogue and aviation manufacturers.
+const aircraftAF05=await sourceArticle('archon-military-aircraft');
+assert.match(aircraftAF05,/Military aircraft receive the A designation/);
+for(const id of ["a-06-larkspur","a-19-glasswing","a-38-morrow","a-44-stormglass","a-31-vigil","a-52-longwake","a-61-wayfarer"]) assert.ok(aircraftAF05.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('a-61-wayfarer'),/sixteen passengers/);

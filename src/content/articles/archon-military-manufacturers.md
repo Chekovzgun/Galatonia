@@ -21,6 +21,9 @@ related:
   - swindon-mechanical-works
   - kesselmann-motor-works
   - varnholt-industrial-company
+  - archon-military-aircraft
+  - avren-aeronautical-works
+  - nessel-and-vale-aviation
 ---
 The **military manufacturers of the Archon Sphere** comprise a diverse collection of industrial firms whose products range from infantry equipment to armoured vehicles and supplementary artillery. Many began in civilian manufacturing and subsequently entered military production. Others established reputations through specialised equipment associated with the infantry-first tradition of the Land Forces.
 
@@ -43,6 +46,13 @@ The development of the Fa-97 Pattern Landship illustrates the distinction betwee
 | [Swindon Mechanical Works](/Galatonia/articles/swindon-mechanical-works/) | 1687 | Heavy industrial machinery and artillery platforms | Active |
 | [Kesselmann Motor Works](/Galatonia/articles/kesselmann-motor-works/) | 1596 | Civilian automobiles and armoured vehicles | Active |
 | [Varnholt Industrial Company](/Galatonia/articles/varnholt-industrial-company/) | 1619 | Tracked machinery and armoured landships | Active |
+
+## Aviation manufacturers
+
+| Company | Founded (A.Di.) | Industrial identity |
+| --- | --- | --- |
+| [Avren Aeronautical Works](/Galatonia/articles/avren-aeronautical-works/) | 1590 | Early aircraft, training and observation aircraft |
+| [Nessel & Vale Aviation](/Galatonia/articles/nessel-and-vale-aviation/) | 1672 | Civil aviation, modern fighters and larger aircraft |
 
 ## Procurement and industrial relationships
 

@@ -281,3 +281,5 @@ Enlisted infantry wear steel helmets, while officers' field uniform includes a f
 The Archon military distinguishes institutional administration, service branches, field formations, ranks and uniforms, and communications. Its common identity is institutional rather than hereditary, and neither national personnel totals nor universal equipment inventories follow from the reference establishments of individual formations.
 
 The contemporary institutional reference year is 1762 A.Di. See [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/) for the wider political and technological setting.
+
+The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue records the historical and contemporary aircraft associated with the Sphere's military aviation tradition.
