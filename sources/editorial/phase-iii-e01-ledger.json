@@ -142,6 +142,32 @@
       "withheld": [
         "Exact founding date, vessel classes and specifications, inventories, crew and establishment strengths, named rivers or bases not established by map, foreign port access or naval agreements, overseas deployments, civil policing powers, senior command titles. Map scale and legend reconciliation outside landlocked geography deferred to E08."
       ]
+    },
+    "A07": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-military-personnel-and-recruitment",
+        "richvern-military-academy"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-ranks-and-uniforms",
+        "archon-sphere",
+        "military-institutions",
+        "archon-aerial-forces",
+        "archon-maritime-forces"
+      ],
+      "authorDecisions": [
+        "Regular recruitment comparable to developed nations; enlisted five-year bonded contract and voluntary recontracting; signing bonuses, education and welfare benefits; Richvern Military Academy officer education and five-year bond; direct-entry officer sponsored education adds three years on completion."
+      ],
+      "delegatedElaboration": [
+        "Voluntary professional regular service; direct-entry initial five-year bond inferred from same-with-officers instruction; merit-based selection, qualifications, career development, records and service completion; academy education and commissioning distinguished from branch-specific qualifications.",
+        "Interpret enlisted officers as enlisted personnel, distinct from commissioned officer grades. Five-year initial direct-entry officer bond follows author analogy; additional three years cumulative, not a replacement. Enlisted-to-officer pathway subject to ordinary selection, no automatic promotion. No invented benefit amounts or reserve obligations."
+      ],
+      "withheld": [
+        "Precise bond commencement and administration rules, contract renewal lengths, bonus amounts, remuneration scales, benefit entitlements, admission ages and prerequisites, academic programme duration and degrees, academy founding date and location, reserve or compulsory mobilisation arrangements, exact grades on commissioning."
+      ]
     }
   }
 }

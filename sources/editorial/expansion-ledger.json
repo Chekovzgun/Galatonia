@@ -402,6 +402,64 @@
       "withheld": [
         "Exact founding date, vessel classes and specifications, inventories, crew and establishment strengths, named rivers or bases not established by map, foreign port access or naval agreements, overseas deployments, civil policing powers, senior command titles. Map scale and legend reconciliation outside landlocked geography deferred to E08."
       ]
+    },
+    "archon-military-personnel-and-recruitment": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-ranks-and-uniforms",
+        "archon-sphere",
+        "military-institutions",
+        "richvern-military-academy"
+      ],
+      "workPackage": "E01 A07",
+      "sources": [
+        {
+          "source": "Author's A07 recruitment and Richvern Military Academy instruction, current conversation",
+          "decision": "Regular recruitment comparable to developed nations; enlisted five-year bonded contract and voluntary recontracting; signing bonuses, education and welfare benefits; Richvern Military Academy officer education and five-year bond; direct-entry officer sponsored education adds three years on completion."
+        },
+        {
+          "source": "Author's continuing delegated creative discretion",
+          "decision": "Voluntary professional regular service; direct-entry initial five-year bond inferred from same-with-officers instruction; merit-based selection, qualifications, career development, records and service completion; academy education and commissioning distinguished from branch-specific qualifications."
+        },
+        {
+          "source": "Existing A02–A06 articles and master chronology",
+          "decision": "Professional merit, abolition of purchased commissions, racial equality and GHQ personnel oversight preserved."
+        }
+      ],
+      "withheld": [
+        "Precise bond commencement and administration rules, contract renewal lengths, bonus amounts, remuneration scales, benefit entitlements, admission ages and prerequisites, academic programme duration and degrees, academy founding date and location, reserve or compulsory mobilisation arrangements, exact grades on commissioning."
+      ]
+    },
+    "richvern-military-academy": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-ranks-and-uniforms",
+        "archon-military-personnel-and-recruitment"
+      ],
+      "workPackage": "E01 A07",
+      "sources": [
+        {
+          "source": "Author's A07 recruitment and Richvern Military Academy instruction, current conversation",
+          "decision": "Regular recruitment comparable to developed nations; enlisted five-year bonded contract and voluntary recontracting; signing bonuses, education and welfare benefits; Richvern Military Academy officer education and five-year bond; direct-entry officer sponsored education adds three years on completion."
+        },
+        {
+          "source": "Author's continuing delegated creative discretion",
+          "decision": "Voluntary professional regular service; direct-entry initial five-year bond inferred from same-with-officers instruction; merit-based selection, qualifications, career development, records and service completion; academy education and commissioning distinguished from branch-specific qualifications."
+        },
+        {
+          "source": "Existing A02–A06 articles and master chronology",
+          "decision": "Professional merit, abolition of purchased commissions, racial equality and GHQ personnel oversight preserved."
+        }
+      ],
+      "withheld": [
+        "Precise bond commencement and administration rules, contract renewal lengths, bonus amounts, remuneration scales, benefit entitlements, admission ages and prerequisites, academic programme duration and degrees, academy founding date and location, reserve or compulsory mobilisation arrangements, exact grades on commissioning."
+      ]
     }
   },
   "workPackages": {

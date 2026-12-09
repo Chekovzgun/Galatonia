@@ -34,6 +34,8 @@ related:
   - archon-military-equipment
   - archon-aerial-forces
   - archon-maritime-forces
+  - archon-military-personnel-and-recruitment
+  - richvern-military-academy
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -164,6 +166,14 @@ The service maintains watercraft formations, inland shore establishments, techni
 The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) constitute the distinct aviation service of the Sphere. Their historical development followed the emergence of powered aviation in 1551–1575 A.Di., the Air War of 1616 A.Di. and the subsequent consolidation of military aviation administration. The service draws on the Archon hybrid propeller-driven Volume Engine tradition.
 
 Flying formations are distinguished from airfield, technical and training establishments. Squadrons constitute the principal flying formations, with groups providing higher administrative coordination. The service includes flying personnel and the professional ground personnel necessary to administer and sustain aviation. Its administrative identity remains distinct from that of the land forces, while GHQ coordinates its responsibilities with the other services.
+
+## Personnel and recruitment
+
+The regular military establishment recruits volunteers through contractual service. Enlisted personnel undertake an initial five-year service bond, after which they may choose to recontract or leave regular service. Signing bonuses, educational opportunities and welfare benefits encourage recruitment and retention.
+
+Commissioned officers enter through the [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/) or through direct-entry recruitment. The academy pathway carries a five-year military service bond. Direct-entry officers undertake an initial five-year contract and may pursue military-sponsored education; completion adds a further three years to their existing bond. Professional assessment and education distinguish entry into commissioned service from the former imperial practice of purchasing appointments.
+
+GHQ oversees common personnel standards and officer suitability, while service authorities administer branch-specific requirements. No racial bars restrict service or commissioned rank. Professional qualifications, military grade and contractual obligations remain distinct. See [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/) for the detailed institutional arrangements.
 
 ## Military administration and technology
 

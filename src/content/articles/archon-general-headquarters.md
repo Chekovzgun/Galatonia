@@ -23,6 +23,8 @@ related:
   - archon-corps-and-field-army-headquarters
   - archon-aerial-forces
   - archon-maritime-forces
+  - archon-military-personnel-and-recruitment
+  - richvern-military-academy
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -62,6 +64,10 @@ The leadership of GHQ provides institutional coordination without replacing the 
 The headquarters' work is divided by responsibility rather than by the creation of a separate permanent field formation for each function. Personnel administration encompasses officer assessment, appointments, records and professional standards. Doctrine and education encompass the review of military practices and institutional training requirements. Readiness and mobilisation concern the maintenance and expansion of the military establishment. Procurement and financial administration concern equipment requirements, contracts and expenditure within authorised resources. Administrative inspection reviews institutional compliance and reports deficiencies. Inter-service coordination reconciles the requirements of the three branches and presents common defence assessments to the government.
 
 These functions may be grouped or subdivided as institutional requirements change. They do not imply a fixed number of directorates or a prescribed peacetime personnel strength. GHQ retains responsibility for common institutional standards while service authorities administer branch-specific matters.
+
+## Recruitment and officer education
+
+The regular Armed Forces recruit through voluntary contractual service. Enlisted personnel and officers undertake initial five-year bonds; enlisted personnel may seek further contracts after completing their obligations. Military-sponsored education completed by direct-entry officers adds three years to their service bond. GHQ maintains common personnel and institutional training standards, including those governing the [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/), while service authorities administer branch-specific requirements. See [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/) for the associated service and welfare arrangements.
 
 ## Personnel integration
 

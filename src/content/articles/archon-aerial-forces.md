@@ -65,6 +65,8 @@ The service authority oversees these establishments under national military poli
 
 ## Personnel and professional qualifications
 
+The Aerial Forces recruit within the common [Archon military personnel system](/Galatonia/articles/archon-military-personnel-and-recruitment/). Officer education through Richvern Military Academy or direct-entry preparation is distinct from the additional professional qualifications required for aviation appointments.
+
 The service includes pilots, other flying personnel, engineering and maintenance specialists, communications personnel, administrative staff, medical personnel and personnel responsible for the upkeep of aviation facilities. Flying personnel are only one component of the service's professional establishment.
 
 Appointment to aviation duties depends on professional aptitude, medical suitability and the qualifications appropriate to the appointment. Racial bars do not restrict service or commissioned rank. The service is subject to the same GHQ professional assessment and institutional integration principles as the other branches.

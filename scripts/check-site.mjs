@@ -1608,3 +1608,15 @@ assert.match(maritimeA06,/No racial bars restrict entry to the Maritime Forces/)
 assert.match(await sourceArticle('archon-armed-forces'),/## Maritime forces/);
 for (const id of ['archon-sphere','archon-territories','atlas-of-the-known-world','geography-of-the-known-world','mesomaic-coastal-territories']) assert.match(await sourceArticle(id),/landlocked/);
 console.log('Verified E01 A06 inland maritime service and landlocked geographical consistency.');
+
+// E01 A07 — contractual recruitment and Richvern officer education.
+const personnelA07 = await sourceArticle('archon-military-personnel-and-recruitment');
+const richvernA07 = await sourceArticle('richvern-military-academy');
+assert.match(personnelA07,/Enlisted personnel sign an initial five-year service contract/);
+assert.match(personnelA07,/apply to recontract for further service/);
+assert.match(personnelA07,/Signing bonuses, educational opportunities and welfare benefits/);
+assert.match(personnelA07,/Completion of that education adds a further three years to their service bond/);
+assert.match(richvernA07,/bonded to the military for five years of service/);
+assert.match(richvernA07,/Direct-entry officers constitute another recruitment pathway/);
+assert.match(await sourceArticle('archon-armed-forces'),/## Personnel and recruitment/);
+console.log('Verified E01 A07 contractual personnel service, officer education and additional bond.');

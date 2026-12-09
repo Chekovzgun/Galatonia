@@ -27,6 +27,8 @@ related:
   - archon-battalion-headquarters-company
   - archon-combat-support-company
   - archon-standard-rifleman-equipment
+  - archon-military-personnel-and-recruitment
+  - richvern-military-academy
 ---
 **Archon military ranks and uniforms** identify grades and appointments within the military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Enlisted personnel and commissioned officers use distinct insignia systems, with ranks displayed upon shoulder epaulettes.
 
@@ -80,6 +82,10 @@ Field uniforms distinguish enlisted personnel from commissioned officers.
 | Officer field uniform | Folded field cap without a visor. |
 | Rank placement | Standard-length shoulder epaulettes positioned upon the shoulders, not hanging from them. |
 | CSM appointment | Separate pin worn on the tunic, not incorporated into the shoulder rank. |
+
+## Entry and professional advancement
+
+Enlisted and commissioned personnel follow distinct professional recruitment pathways within the same military grade system. The [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/) provides an educational pathway into commissioned service alongside direct-entry recruitment. Eligibility for rank and appointment depends upon professional assessment rather than purchased commissions, ancestry or the mere completion of a service bond. See [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/).
 
 ## Institutional context
 
