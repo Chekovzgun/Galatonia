@@ -609,6 +609,36 @@
       "withheld": [
         "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
       ]
+    },
+    "archon-armoured-vehicles": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "military-transport-and-mechanisation",
+        "archon-armed-forces",
+        "archon-regiment",
+        "archon-infantry-doctrine",
+        "gnomish-military-golems"
+      ],
+      "workPackage": "E01 A09.2-armour",
+      "sources": [
+        {
+          "source": "Author's A09.2 account and continuation",
+          "decision": "Loretician Vaelthirs develop from failed Golem imitation and tracked vehicles; Archon provisionally allied with War Munition Bloc; proceed with indigenous conventional tracked vehicles consistent with infantry-first tradition."
+        },
+        {
+          "source": "Master chronology and existing Archon engineering articles",
+          "decision": "Preserve 1617 introduction, 1620 armistice, 1686–1700 debates, 1721–1740 modernisation; conventional engineering and selective magical integration."
+        },
+        {
+          "source": "Delegated creative discretion",
+          "decision": "Tracked Fighting Carriage (TFC) term and postwar indigenous industry, crewed rather than remote-controlled; broad vehicle categories."
+        }
+      ],
+      "withheld": [
+        "Specific indigenous introduction date, manufacturers, named vehicle models, crew sizes, armour or weapon specifications, vehicle inventories, and armoured or artillery battalion personnel establishments. No master timeline changes. The TFC designation is new delegated terminology."
+      ]
     }
   },
   "workPackages": {

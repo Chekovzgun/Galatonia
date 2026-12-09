@@ -22,6 +22,7 @@ related:
   - mana-containers
   - cradle-parliament
   - master-historical-chronology
+  - archon-armoured-vehicles
 ---
 **Gnomish military Golems** are constructs associated with the military applications of [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/). They reflect a wider engineering tradition encompassing industrial, logistical and military machinery.
 
@@ -34,6 +35,8 @@ During the Age of Catastrophe, Gnomish engineering contributed constructs, machi
 The invention of gunpowder in 1127 A.Di. and the [integration of Golems and gunpowder](/Galatonia/history/#event-144) between 1320 and 1380 A.Di. expanded their military, industrial and transport applications.
 
 The War Munition Bloc supplied rudimentary anti-personnel Golems to the Archon Sphere during the Second Loretician–Archon War. Loretician attempts to reproduce the locomotion of such constructs preceded their distinct tracked armoured vehicle tradition. See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) for the historical relationship.
+
+The later [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition developed crewed tracked fighting carriages, institutionally and technologically distinct from remotely operated Gnomish military Golems.
 
 ## Control and power
 

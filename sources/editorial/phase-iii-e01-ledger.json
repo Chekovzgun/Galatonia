@@ -289,6 +289,31 @@
       "withheld": [
         "Whether War Munition Bloc is synonymous with, a subdivision of, or distinct from the existing War Bloc; exact alliance terms, Golem and vehicle models, vehicle specifications, nationality of the underlying tracked-vehicle invention, precise date of individual prototypes, Archon indigenous armoured-vehicle designation and specialised battalion establishments. Master chronology unchanged."
       ]
+    },
+    "A09.2-armour": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-armoured-vehicles"
+      ],
+      "revisedArticles": [
+        "archon-military-equipment",
+        "military-transport-and-mechanisation",
+        "archon-armed-forces",
+        "archon-regiment",
+        "archon-infantry-doctrine",
+        "gnomish-military-golems",
+        "anti-armour-technology"
+      ],
+      "establishedBasis": [
+        "Author-defined Loretician armour genealogy and Gnomish alliance; master chronology event-171; existing domestic automotive and infantry-first military tradition."
+      ],
+      "delegatedElaboration": [
+        "Archon develops indigenous crewed tracked vehicle tradition after wartime experience; formal designation Tracked Fighting Carriage (TFC); distinct from Vaelthir and Golem nomenclature.",
+        "Postwar development without exact dates or unsupported model specifications; specialised armoured battalions remain variable within principal regiments."
+      ],
+      "withheld": [
+        "Specific indigenous introduction date, manufacturers, named vehicle models, crew sizes, armour or weapon specifications, vehicle inventories, and armoured or artillery battalion personnel establishments. No master timeline changes. The TFC designation is new delegated terminology."
+      ]
     }
   }
 }

@@ -26,6 +26,7 @@ related:
   - ka350-c-tmfg
   - misan-military-equipment
   - mermaid-aquatic-military-equipment
+  - archon-armoured-vehicles
 ---
 **Military transport and mechanisation** encompass the development of powered transportation and industrial machinery within the military institutions of the Known World. Railways, motor vehicles, aircraft and cultivated aquatic transport systems coexist in 1762 A.Di., reflecting the distinct engineering traditions and geographical circumstances of the major civilisations.
 
@@ -58,6 +59,8 @@ Loretician engineers attempted to emulate these constructs, but their experiment
 The Loretician designation for these vehicles is *Vaelthir*, approximately translated as Iron Beast. The designation reflects the connection with the earlier attempts to reproduce Gnomish military constructs. It remains distinct from the generic classification of armoured fighting vehicles and does not imply that the vehicles are themselves Golems.
 
 The [development of combined-arms operations](/Galatonia/history/#event-172) in 1618 A.Di. followed the introduction of these vehicles. Their subsequent development formed part of the wider mechanised arms race of 1721–1740 A.Di.
+
+The Archon Sphere subsequently developed its own crewed tracked armoured vehicle tradition, drawing upon domestic automotive engineering and experience of the war. Its Tracked Fighting Carriages (TFCs) differ institutionally from Gnomish remotely operated constructs and in nomenclature from Loretician Vaelthirs. See [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/).
 
 ## Magical equipment integration
 

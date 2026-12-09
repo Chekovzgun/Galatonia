@@ -20,6 +20,7 @@ related:
   - master-historical-chronology
   - archon-division
   - archon-divisional-support-regiment
+  - archon-armoured-vehicles
 ---
 The **Archon Regiment** is a permanent land-force formation of the [Archon Sphere](/Galatonia/articles/archon-sphere/). The typical regiment comprises three infantry battalions and two specialised battalions, with the specialised formations augmenting the infantry-heavy regimental structure.
 
@@ -35,7 +36,7 @@ The regiment occupies the organisational level between the battalion and divisio
 
 The three infantry battalions form the infantry component of the typical regiment. The two specialised battalions are augmentative formations, which may include armour, artillery or other specialisations. The specialised composition varies between regiments.
 
-The five-battalion arrangement is typical rather than a universal establishment.
+The five-battalion arrangement is typical rather than a universal establishment. Specialised armoured battalions employ the indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition, while specialised artillery battalions reflect the separate towed artillery tradition. Neither type is a mandatory component of every principal regiment.
 
 ## Infantry establishment
 

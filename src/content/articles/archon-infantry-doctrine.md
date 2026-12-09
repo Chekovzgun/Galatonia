@@ -24,6 +24,7 @@ related:
   - ka7-rha
   - archon-standard-rifleman-equipment
   - archon-military-training-and-education
+  - archon-armoured-vehicles
 ---
 **Archon infantry doctrine** is the established infantry tradition of the [Archon Sphere](/Galatonia/articles/archon-sphere/), characterised by the complementary principles of sustained firepower and manoeuvre. Its organisational identity rests upon the platoon as the smallest formal tactical unit and the division of responsibilities between Riflemen Teams and Heavy Gun Teams.
 
@@ -46,6 +47,8 @@ The doctrinal emphasis on volume of fire and movement establishes sustained fire
 ## Infantry and technological traditions
 
 The Archon military combines conventional engineering with selected magical applications. Inked Magic supplements conventional military technology rather than replacing it, consistent with the broader [technological traditions of the Known World](/Galatonia/articles/science-and-technology/).
+
+The indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition belongs to the wider specialised land-force establishment. Its institutional development preserved infantry as the principal permanent element of the typical regiment.
 
 ## Institutional context
 

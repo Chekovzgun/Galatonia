@@ -36,6 +36,7 @@ related:
   - ka48-rudmig
   - ka10-carbine
   - archon-standard-rifleman-equipment
+  - archon-armoured-vehicles
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
@@ -56,6 +57,10 @@ Conventional mechanical systems and selected applications of Inked Magic charact
 The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) article distinguishes institutional administration from the responsibilities of individual formations. For the wider comparative context, see [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) and [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/).
 
 Archon equipment also employs [weight-reduction technology](/Galatonia/articles/weight-reduction-technology/), a widespread inscription-based technology requiring continuous mana input.
+
+## Armoured vehicles
+
+The [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) tradition developed from wartime experience with Gnomish military constructs, Loretician Vaelthirs and domestic automotive engineering. The Sphere's crewed tracked fighting vehicles are designated Tracked Fighting Carriages (TFCs). Conventional mechanical engineering remains their industrial foundation, with selected magical engineering applications forming part of the wider Archon equipment tradition. Specialised armoured battalions are distinct from the standard Infantry Battalion and the specialised artillery battalions of principal regiments.
 
 ## Artillery
 

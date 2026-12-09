@@ -41,6 +41,7 @@ related:
   - archon-divisional-support-regiment
   - archon-corps-sustainment-regiment
   - archon-specialised-support-battalions
+  - archon-armoured-vehicles
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -93,6 +94,8 @@ The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. accelerated the devel
 During the war, a provisional alliance with the War Munition Bloc within the Cradle brought rudimentary anti-personnel Golems into Archon service. Loretician attempts to emulate these constructs contributed to the emergence of an alternative tracked armoured vehicle tradition, associated with the [introduction of tanks](/Galatonia/history/#event-171) in 1617 A.Di. The arrangement with the Bloc was distinct from the participation of the Cradle as a whole in the war. See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/).
 
 ### Postwar modernisation
+
+Archon subsequently developed an indigenous armoured vehicle industry drawing upon its domestic automotive engineering and wartime experience. Its [Tracked Fighting Carriages](/Galatonia/articles/archon-armoured-vehicles/) were crewed vehicles rather than remotely controlled Golems. Specialised armoured formations developed within the infantry-heavy land establishment.
 
 The war's institutional and industrial lessons informed subsequent military reform. The [debate over modern warfare](/Galatonia/history/#event-182) of 1686–1700 A.Di. examined the relative roles of infantry, fortifications, mechanisation, artillery and airpower. The [mechanised arms race](/Galatonia/history/#event-186) of 1721–1740 A.Di. further increased the importance of modern equipment, radio communications and specialised support institutions.
 
