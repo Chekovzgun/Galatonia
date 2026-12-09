@@ -1,6 +1,6 @@
 ---
 title: "Archon Division"
-summary: "The four-regiment land-force formation of the Archon Sphere, ordinarily assigned responsibility for a battlefront or a broad area of operations."
+summary: "The Archon land-force formation comprising four principal regiments, a separate Divisional Support Regiment and independent headquarters."
 section: military
 status: placeholder
 infobox:

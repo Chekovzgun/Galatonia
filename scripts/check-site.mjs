@@ -439,7 +439,8 @@ assert.match(regimentSource, /strength of a complete regiment is not established
 
 // Verify the established division structure and limits of its documented establishment.
 const divisionSource = await sourceArticle('archon-division');
-assert.ok(divisionSource.includes('| Regiments | 4 |'));
+assert.ok(divisionSource.includes('| Principal regiments | 4 |'));
+assert.ok(divisionSource.includes('| Divisional Support Regiment | 1 |'));
 assert.match(divisionSource, /battlefront or a wide area of operations/);
 assert.match(divisionSource, /in lieu of a corps or field army/);
 assert.match(divisionSource, /does not establish a fixed divisional battalion count or personnel total/);
