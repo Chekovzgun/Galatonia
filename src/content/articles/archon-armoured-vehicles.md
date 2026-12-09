@@ -35,6 +35,7 @@ related:
   - fx-08-feather
   - fx-16-lantern
   - fx-21-atlas
+  - archon-military-manufacturers
 ---
 **Archon armoured vehicles** encompass the domestically produced, foreign-procured and limited-adoption experimental vehicles of the Archon Sphere. Armoured vehicles receive the F designation under the Archon military equipment nomenclature. Tracked armoured fighting vehicles represent a principal category within this tradition. They are crewed mechanical vehicles, distinct from the remotely operated military Golems of the Cradle and from the Loretician designation *Vaelthir*.
 
@@ -125,6 +126,10 @@ The three mainstay domestic vehicles in 1762 A.Di. are the Fa-33, Fa-42 and Fa-9
 | [Fx-08 Feather](/Galatonia/articles/fx-08-feather/) | 1742–1746 A.Di. | Limited specialised service, 1762 A.Di. | Experimental armoured vehicle associated with inscription-based weight-reduction research. |
 | [Fx-16 Lantern](/Galatonia/articles/fx-16-lantern/) | 1750–1754 A.Di. | Limited specialised service, 1762 A.Di. | An experimental armoured observation and communications vehicle distinguished by its raised compartment. |
 | [Fx-21 Atlas](/Galatonia/articles/fx-21-atlas/) | 1756–1760 A.Di. | Limited specialised service, 1762 A.Di. | A large experimental armoured engineering vehicle with a distinctive broad hull. |
+
+## Industrial manufacture
+
+[Varnholt Industrial Company](/Galatonia/articles/varnholt-industrial-company/) is associated with the Fa-97 landship family and the broad-fronted Rampart and Boars tradition. [Kesselmann Motor Works](/Galatonia/articles/kesselmann-motor-works/) is the principal contractor associated with the Fa-33 Iron Hull. The original Fa-97 remains the design of Dr. Levina Lorkurt at the Fornstein University of Science.
 
 ## Engineering and professional identity
 

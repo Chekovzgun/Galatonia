@@ -61,6 +61,7 @@ related:
   - archon-military-personnel-and-recruitment
   - archon-military-identity-and-traditions
   - archon-land-forces
+  - archon-military-manufacturers
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/). It is governed by a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -129,6 +130,8 @@ Archon industry combines conventional engineering with magical applications. Its
 Archon aviation employs the [Volume Engine](/Galatonia/articles/volume-engine/), combining magical engineering with propeller-driven aircraft technology. This approach reflects the broader integration of magic and conventional engineering within Archon industry.
 
 ### Military manufacturing
+
+The [Archon military manufacturers](/Galatonia/articles/archon-military-manufacturers/) include firms originating in civilian machinery, precision metalworking and specialised military production. Academic research, domestic contractors and international procurement contribute to the Armed Forces' equipment.
 
 Archon military technology combines conventional mechanical systems with selective applications of [Inked Magic](/Galatonia/articles/inked-magic/), including material preservation, heat management and recoil mitigation.
 

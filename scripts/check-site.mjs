@@ -1787,3 +1787,9 @@ assert.match(await sourceArticle('archon-combat-support-company'),/remain perman
 assert.match(await sourceArticle('ka63-yukon-field-artillery-pattern-1608'),/Yukon \(defunct\)/);
 assert.match(await sourceArticle('ka81-tebetlin-heavy-field-gun'),/Ka81 Tebetlin Heavy Field Gun/);
 assert.match(await sourceArticle('ka116-swindon-long-range-artillery-platform'),/Ka116 Swindon Long Range Artillery Platform/);
+
+// AF04.2 — manufacturer catalogue.
+const manufacturerAF04=await sourceArticle('archon-military-manufacturers');
+for(const id of ["yukon-artillery-works","rothschild-arms-company","tebetlin-engineering-company","rudinsger-precision-industries","swindon-mechanical-works","kesselmann-motor-works","varnholt-industrial-company"]) assert.ok(manufacturerAF04.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('yukon-artillery-works'),/ceased trading in 1684 A\.Di\./);
+assert.match(await sourceArticle('varnholt-industrial-company'),/Dr\. Levina Lorkurt/);

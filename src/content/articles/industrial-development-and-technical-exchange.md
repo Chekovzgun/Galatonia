@@ -25,6 +25,7 @@ related:
   - master-historical-chronology
   - military-technology-and-equipment
   - military-transport-and-mechanisation
+  - archon-military-manufacturers
 ---
 **Industrial development and technical exchange** describe the historical transformation of production and engineering in the Known World through the recovery of ancestral knowledge, mechanisation, professional cooperation and the exchange of technologies between civilisations.
 
@@ -143,3 +144,5 @@ Between 1751 and 1755 A.Di., Gnomish enterprises continued developing industrial
 By 1762 A.Di., the Known World is increasingly interconnected, but technological development remains uneven. Political independence, geographical conditions, existing technological traditions and access to resources influence the adoption of machinery and specialised engineering.
 
 For the broader technological and contemporary setting, see [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/) and [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/).
+
+The [Archon military manufacturers](/Galatonia/articles/archon-military-manufacturers/) illustrate the relationship between civilian engineering, academic research, procurement and international technical exchange.

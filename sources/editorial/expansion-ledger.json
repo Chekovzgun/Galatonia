@@ -633,7 +633,8 @@
         "fc-51-courier",
         "fx-08-feather",
         "fx-16-lantern",
-        "fx-21-atlas"
+        "fx-21-atlas",
+        "archon-military-manufacturers"
       ],
       "workPackage": "E01 A09.2-armour",
       "sources": [
@@ -1242,6 +1243,160 @@
       ],
       "withheld": [
         "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ]
+    },
+    "archon-military-manufacturers": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "archon-sphere",
+        "industrial-development-and-technical-exchange",
+        "archon-armoured-vehicles",
+        "archon-general-headquarters",
+        "yukon-artillery-works",
+        "rothschild-arms-company",
+        "tebetlin-engineering-company",
+        "rudinsger-precision-industries",
+        "swindon-mechanical-works",
+        "kesselmann-motor-works",
+        "varnholt-industrial-company"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "yukon-artillery-works": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "rothschild-arms-company": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "tebetlin-engineering-company": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "rudinsger-precision-industries": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "swindon-mechanical-works": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "kesselmann-motor-works": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "varnholt-industrial-company": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
       ]
     }
   },

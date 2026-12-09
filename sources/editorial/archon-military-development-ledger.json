@@ -276,6 +276,96 @@
           "Preserve production and procurement periods; rename unpublished article slugs and reciprocal references."
         ]
       }
+    },
+    "AF04.2": {
+      "status": "manufacturer catalogue implemented; individual equipment backlinks pending",
+      "newArticles": [
+        "archon-military-manufacturers",
+        "yukon-artillery-works",
+        "rothschild-arms-company",
+        "tebetlin-engineering-company",
+        "rudinsger-precision-industries",
+        "swindon-mechanical-works",
+        "kesselmann-motor-works",
+        "varnholt-industrial-company"
+      ],
+      "revisedArticles": [
+        "archon-military-equipment",
+        "archon-sphere",
+        "industrial-development-and-technical-exchange",
+        "archon-armoured-vehicles",
+        "archon-general-headquarters"
+      ],
+      "decisions": [
+        {
+          "name": "Yukon Artillery Works",
+          "founded": "1539",
+          "status": "Defunct (1684 A.Di.)",
+          "models": [
+            "ka63-yukon-field-artillery-pattern-1608"
+          ]
+        },
+        {
+          "name": "Rothschild Arms Company",
+          "founded": "1568",
+          "status": "Active",
+          "models": [
+            "ka279-raw",
+            "ka7-rha"
+          ]
+        },
+        {
+          "name": "Tebetlin Engineering Company",
+          "founded": "1584",
+          "status": "Active",
+          "models": [
+            "ka36-t-pas",
+            "ka350-c-tmfg",
+            "ka81-tebetlin-heavy-field-gun"
+          ]
+        },
+        {
+          "name": "Rudinsger Precision Industries",
+          "founded": "1661",
+          "status": "Active",
+          "models": [
+            "ka17-b-amr",
+            "ka48-rudmig"
+          ]
+        },
+        {
+          "name": "Swindon Mechanical Works",
+          "founded": "1687",
+          "status": "Active",
+          "models": [
+            "ka116-swindon-long-range-artillery-platform"
+          ]
+        },
+        {
+          "name": "Kesselmann Motor Works",
+          "founded": "1596",
+          "status": "Active",
+          "models": [
+            "fa-33-iron-hull"
+          ]
+        },
+        {
+          "name": "Varnholt Industrial Company",
+          "founded": "1619",
+          "status": "Active",
+          "models": [
+            "fa-97-pattern-landship",
+            "fa-97a",
+            "fa-97b",
+            "fa-97c",
+            "fa-18-rampart",
+            "fa-42-boars"
+          ]
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
     }
   }
 }

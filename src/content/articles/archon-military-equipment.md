@@ -55,6 +55,14 @@ related:
   - ka81-tebetlin-heavy-field-gun
   - ka116-swindon-long-range-artillery-platform
   - ka204-stonebell
+  - archon-military-manufacturers
+  - yukon-artillery-works
+  - rothschild-arms-company
+  - tebetlin-engineering-company
+  - rudinsger-precision-industries
+  - swindon-mechanical-works
+  - kesselmann-motor-works
+  - varnholt-industrial-company
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
@@ -67,6 +75,20 @@ The [mechanisation of military transport](/Galatonia/history/#event-163) between
 The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. and the development of combined-arms operations in 1618 A.Di. marked important stages of military modernisation. Postwar debate and subsequent industrial development continued after the armistice in 1620 A.Di.
 
 During the Second Loretician–Archon War, the Archon Sphere obtained rudimentary anti-personnel Golems through a provisional alliance with the War Munition Bloc within the Cradle. The Loretician response contributed to the emergence of tracked armoured fighting vehicles in 1617 A.Di. See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) for their distinct technological development.
+
+## Military manufacturers
+
+| Company | Founded (A.Di.) | Industrial identity | Status |
+| --- | --- | --- | --- |
+| [Yukon Artillery Works](/Galatonia/articles/yukon-artillery-works/) | 1539 | Early industrial artillery | Defunct (1684 A.Di.) |
+| [Rothschild Arms Company](/Galatonia/articles/rothschild-arms-company/) | 1568 | Automatic firearms | Active |
+| [Tebetlin Engineering Company](/Galatonia/articles/tebetlin-engineering-company/) | 1584 | Infantry support equipment and field artillery | Active |
+| [Rudinsger Precision Industries](/Galatonia/articles/rudinsger-precision-industries/) | 1661 | Precision instruments and specialist firearms | Active |
+| [Swindon Mechanical Works](/Galatonia/articles/swindon-mechanical-works/) | 1687 | Heavy industrial machinery and artillery platforms | Active |
+| [Kesselmann Motor Works](/Galatonia/articles/kesselmann-motor-works/) | 1596 | Civilian automobiles and armoured vehicles | Active |
+| [Varnholt Industrial Company](/Galatonia/articles/varnholt-industrial-company/) | 1619 | Tracked machinery and armoured landships | Active |
+
+See [Archon Military Manufacturers](/Galatonia/articles/archon-military-manufacturers/) for the industrial histories and equipment associations.
 
 ## Industrial and magical engineering
 
