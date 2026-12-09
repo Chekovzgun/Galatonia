@@ -9,6 +9,8 @@ infobox:
   "Generic classification": "Armoured fighting vehicle"
   "Historical origins": "Second Loretician–Archon War (1612–1620 A.Di.)"
   "First tracked fighting vehicle introduction": "1617 A.Di.; Loretician development"
+  "Principal role": "Infantry support"
+  "Characteristic armament": "Anti-personnel field guns and short-barrelled cannons"
   "Institutional character": "Crewed vehicles within specialised land-force formations"
   "Reference year": "1762 A.Di."
 related:
@@ -22,7 +24,7 @@ related:
 ---
 **Archon armoured vehicles** comprise the indigenous armoured fighting vehicle tradition of the Archon Sphere. Armoured vehicles receive the F designation under the Archon military equipment nomenclature. Tracked armoured fighting vehicles represent a principal category within this tradition. They are crewed mechanical vehicles, distinct from the remotely operated military Golems of the Cradle and from the Loretician designation *Vaelthir*.
 
-Their development reflects the infantry-first character of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), the Sphere's automotive industry and its selective integration of magical engineering with conventional machinery.
+Their development reflects the infantry-first character of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), the Sphere's automotive industry and its selective integration of magical engineering with conventional machinery. Many of the tracked vehicles in service retain the character of early industrial-war armour, with anti-personnel field guns forming the principal armament tradition and short-barrelled, short-range cannons employed on cannon-equipped variants. This emphasis reflects the role of armour in supporting the infantry rather than a requirement for every vehicle to serve primarily as an anti-armour platform.
 
 ## Historical origins
 
@@ -53,6 +55,12 @@ The F designation identifies armoured vehicles within Archon military equipment 
 | Vaelthir | Loretician armoured fighting vehicle designation |
 
 These categories describe distinct vehicle traditions rather than a fixed inventory of individual models.
+
+## Design tradition
+
+Archon armoured vehicle development has retained a pronounced infantry-support character. Many vehicles preserve the general appearance of the tracked fighting vehicles developed during the early period of industrial warfare. Their continued presence in the contemporary army reflects the longstanding importance of infantry within the Land Forces, rather than establishing a uniform technical standard for every F-designated model.
+
+Anti-personnel field guns predominate among the armament of these vehicles. The cannons employed on cannon-equipped variants are generally short-barrelled and intended for relatively short-range work. These characteristics describe the established design tradition as a whole; armoured cars, protected transports and other F-designated vehicles need not share identical armament or appearance.
 
 ## Engineering and professional identity
 

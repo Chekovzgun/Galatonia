@@ -1743,3 +1743,10 @@ assert.match(landAF02,/combined divisional strength of 22,660/);
 assert.match(landAF02,/45 and a wartime establishment of 963/);
 assert.match(await sourceArticle('archon-armed-forces'),/The \*\*Archon Armed Forces\*\* \(AAF\) are the national military forces/);
 assert.match(await sourceArticle('archon-armed-forces'),/\[Land Forces\]\(\/Galatonia\/articles\/archon-land-forces\/\)/);
+
+// AF03 — author-defined infantry-support armour tradition.
+const armourAF03=await sourceArticle('archon-armoured-vehicles');
+assert.match(armourAF03,/## Design tradition/);
+assert.match(armourAF03,/Anti-personnel field guns predominate/);
+assert.match(armourAF03,/short-barrelled and intended for relatively short-range work/);
+assert.match(await sourceArticle('archon-land-forces'),/character of early industrial-war armour/);

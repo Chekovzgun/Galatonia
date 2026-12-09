@@ -120,7 +120,7 @@ The Land Forces maintain occupational qualifications appropriate to infantry, en
 
 ## Equipment
 
-Archon military equipment combines conventional mechanical engineering with selective magical applications. The Ka12 RICA rifle and Ka279 RAW and Ka7 RHA machine guns belong to the army's infantry equipment tradition. Armoured vehicles receive the F designation and are crewed vehicles, distinct from Gnomish remotely operated military Golems and Loretician Vaelthirs.
+Archon military equipment combines conventional mechanical engineering with selective magical applications. The Ka12 RICA rifle and Ka279 RAW and Ka7 RHA machine guns belong to the army's infantry equipment tradition. Armoured vehicles receive the F designation and are crewed vehicles, distinct from Gnomish remotely operated military Golems and Loretician Vaelthirs. Many retain the character of early industrial-war armour, reflecting the army's infantry-support tradition. Anti-personnel field guns predominate in their armament, and cannon-equipped variants generally employ short-barrelled cannons intended for short-range work.
 
 Towed artillery predominates in the army's artillery tradition. Formulaic Magic appears in artillery sighting systems, and selected applications of Inked Magic assist with mechanical equipment. The army employs conventional radio for voice communications and isolated military Aux networks for written communications and administration. See [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) for the equipment collection.
 

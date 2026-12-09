@@ -20,7 +20,7 @@ related:
   - military-institutions
   - archon-artillery-battalion
 ---
-The **Archon Armoured Battalion** is a specialised formation of a principal [Archon Regiment](/Galatonia/articles/archon-regiment/). It administers the indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition within the infantry-heavy land establishment. Its permanent organisation distinguishes vehicle personnel, accompanying riflemen and supporting technical personnel. Its equipment belongs to the F designation of Archon military nomenclature.
+The **Archon Armoured Battalion** is a specialised formation of a principal [Archon Regiment](/Galatonia/articles/archon-regiment/). It administers the indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition within the infantry-heavy land establishment. Its permanent organisation distinguishes vehicle personnel, accompanying riflemen and supporting technical personnel. Its equipment belongs to the F designation of Archon military nomenclature. The prevalent infantry-support character of Archon armour is reflected in the widespread use of anti-personnel field guns and short-barrelled, short-range cannons on its fighting vehicles.
 
 ## Institutional organisation
 

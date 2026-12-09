@@ -38,6 +38,26 @@
       "withheld": [
         "Exact independent branch founding date, branch commander title and grade, total service strength, named formations, individual equipment models and inventories, detailed equipment-specific personnel complements and original artwork."
       ]
+    },
+    "AF03": {
+      "status": "design tradition recorded",
+      "revisedArticles": [
+        "archon-armoured-vehicles",
+        "archon-armoured-battalion",
+        "archon-military-equipment",
+        "archon-land-forces",
+        "archon-armed-forces",
+        "military-transport-and-mechanisation"
+      ],
+      "authorDecisions": [
+        "Many Archon tanks resemble late Great War era tanks because of infantry-focused approach; most field guns for anti-personnel work; cannons short-range and stubby."
+      ],
+      "editorialActions": [
+        "Use early industrial-war armour in public prose rather than real-world Great War terminology; preserve qualifiers many, most, generally. Interpret field guns in context as armament of armoured fighting vehicles, not a revision of all Archon artillery."
+      ],
+      "withheld": [
+        "Individual F models, manufacturers, introduction dates, vehicle dimensions, technical specifications and classification of particular variants."
+      ]
     }
   }
 }
