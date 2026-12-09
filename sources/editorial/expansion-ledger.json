@@ -643,6 +643,66 @@
       "withheld": [
         "Specific indigenous introduction date, manufacturers, named vehicle models, crew sizes, armour or weapon specifications, vehicle inventories, and armoured or artillery battalion personnel establishments. No master timeline changes. Individual F model identifiers and the meaning of F are unspecified."
       ]
+    },
+    "archon-armoured-battalion": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armoured-vehicles",
+        "archon-regiment",
+        "archon-armed-forces",
+        "archon-infantry-battalion",
+        "military-institutions",
+        "archon-artillery-battalion"
+      ],
+      "workPackage": "E01 A09.2-battalion-framework",
+      "sources": [
+        {
+          "source": "Current author-defined F designation and specialised platoon structure",
+          "decision": "Two vehicle teams, three vehicles per team; at least one Riflemen Team per vehicle team; LT in leading vehicle and PSG/XO with riflemen."
+        },
+        {
+          "source": "Existing Archon artillery, infantry, regiment and support articles",
+          "decision": "Predominantly towed artillery, variable specialised battalions, distinct infantry and sustainment establishments."
+        },
+        {
+          "source": "Author's delegated creative discretion",
+          "decision": "Common five-company administrative framework, three specialist companies, three platoons per Armoured Company, standard command appointments; artillery organisation kept equipment-dependent."
+        }
+      ],
+      "withheld": [
+        "Exact vehicle and gun crew sizes, artillery platoon structure and piece count, riflemen team strength for specialised vehicles, support company numerical strengths, universal battalion or division totals. No equipment specifications or named models introduced."
+      ]
+    },
+    "archon-artillery-battalion": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "artillery-of-the-known-world",
+        "archon-regiment",
+        "archon-armed-forces",
+        "archon-infantry-battalion",
+        "military-institutions",
+        "archon-armoured-battalion"
+      ],
+      "workPackage": "E01 A09.2-battalion-framework",
+      "sources": [
+        {
+          "source": "Current author-defined F designation and specialised platoon structure",
+          "decision": "Two vehicle teams, three vehicles per team; at least one Riflemen Team per vehicle team; LT in leading vehicle and PSG/XO with riflemen."
+        },
+        {
+          "source": "Existing Archon artillery, infantry, regiment and support articles",
+          "decision": "Predominantly towed artillery, variable specialised battalions, distinct infantry and sustainment establishments."
+        },
+        {
+          "source": "Author's delegated creative discretion",
+          "decision": "Common five-company administrative framework, three specialist companies, three platoons per Armoured Company, standard command appointments; artillery organisation kept equipment-dependent."
+        }
+      ],
+      "withheld": [
+        "Exact vehicle and gun crew sizes, artillery platoon structure and piece count, riflemen team strength for specialised vehicles, support company numerical strengths, universal battalion or division totals. No equipment specifications or named models introduced."
+      ]
     }
   },
   "workPackages": {

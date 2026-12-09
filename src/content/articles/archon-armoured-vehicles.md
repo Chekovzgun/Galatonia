@@ -18,6 +18,7 @@ related:
   - archon-regiment
   - archon-infantry-doctrine
   - gnomish-military-golems
+  - archon-armoured-battalion
 ---
 **Archon armoured vehicles** comprise the indigenous armoured fighting vehicle tradition of the Archon Sphere. Armoured vehicles receive the F designation under the Archon military equipment nomenclature. Tracked armoured fighting vehicles represent a principal category within this tradition. They are crewed mechanical vehicles, distinct from the remotely operated military Golems of the Cradle and from the Loretician designation *Vaelthir*.
 
@@ -63,7 +64,7 @@ The manufacture and administration of these vehicles depend upon professional en
 
 Specialised weapon-platform platoons generally follow a three-vehicle team organisation. Three vehicles constitute one vehicle team, accompanied by at least one Riflemen Team. The standard platoon comprises two vehicle teams, for a total of six vehicles. The platoon commander, a Lieutenant (LT), is always assigned to the leading vehicle. The Platoon Sergeant or Executive Officer (XO), as applicable, is always assigned to the Riflemen Team. This arrangement is distinct from the standard 27-person infantry platoon and its infantry-company Specialist Platoon.
 
-Specialised armoured battalions form part of the variable specialised component of principal Archon regiments. They remain distinct from the standard Infantry Battalion, its Combat Support Company and the sustainment battalions of the Divisional Support Regiment and Corps Sustainment Regiment.
+The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) provides the dedicated formation reference for the vehicle tradition. Specialised armoured battalions form part of the variable specialised component of principal Archon regiments. They remain distinct from the standard Infantry Battalion, its Combat Support Company and the sustainment battalions of the Divisional Support Regiment and Corps Sustainment Regiment.
 
 The presence of armoured formations complements the infantry-heavy regimental organisation rather than creating a universal armoured establishment for every regiment. Armoured vehicle personnel and maintenance specialists enter the same professional personnel system as the other land-force occupations.
 

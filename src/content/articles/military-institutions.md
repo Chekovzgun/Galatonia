@@ -52,6 +52,8 @@ related:
   - archon-divisional-support-regiment
   - archon-corps-sustainment-regiment
   - archon-specialised-support-battalions
+  - archon-armoured-battalion
+  - archon-artillery-battalion
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -180,6 +182,9 @@ Their collective representation coexists with the autonomy of individual Matriar
 | [Thalassian Military Institutions](/Galatonia/articles/thalassian-military-institutions/) | Independent Matriarchies and riverine defence |
 
 Individual weapons and equipment are addressed in [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/).
+
+| [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) | Specialised armoured formation |
+| [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) | Specialised towed artillery formation |
 
 ## Contemporary context
 

@@ -42,6 +42,8 @@ related:
   - archon-corps-sustainment-regiment
   - archon-specialised-support-battalions
   - archon-armoured-vehicles
+  - archon-armoured-battalion
+  - archon-artillery-battalion
 ---
 The **Archon Armed Forces** comprise the national military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They encompass land, maritime and aerial service branches, with General Headquarters responsible for defence administration, institutional development and coordination between services.
 
@@ -162,6 +164,8 @@ The standard [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/
 ### Specialised weapon-platform platoons
 
 Specialised weapon-platform platoons generally follow a three-vehicle team organisation. Three vehicles constitute one vehicle team, accompanied by at least one Riflemen Team. The standard platoon comprises two vehicle teams, for a total of six vehicles. The platoon commander, a Lieutenant (LT), is always assigned to the leading vehicle. The Platoon Sergeant or Executive Officer (XO), as applicable, is always assigned to the Riflemen Team. This arrangement is distinct from the standard 27-person infantry platoon and its infantry-company Specialist Platoon.
+
+The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) and [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) form part of the variable specialist component of principal regiments. Each follows a five-company administrative model, including three specialist companies, a Headquarters Company and a Logistics and Technical Support Company. The Armoured Battalion's companies comprise three armoured platoons each; towed artillery establishments are determined separately. Their personnel totals depend upon equipment and authorised professional complements.
 
 ### Higher formations
 

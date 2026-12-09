@@ -1690,3 +1690,12 @@ assert.match(await sourceArticle('archon-specialist-platoon'),/vehicle-based spe
 // A09.2 — author-confirmed team count.
 assert.match(await sourceArticle('archon-armoured-vehicles'),/two vehicle teams, for a total of six vehicles/);
 assert.match(await sourceArticle('archon-armed-forces'),/two vehicle teams, for a total of six vehicles/);
+
+// A09.2 specialised formation frameworks.
+const armourBattalionA092 = await sourceArticle('archon-armoured-battalion');
+const artilleryBattalionA092 = await sourceArticle('archon-artillery-battalion');
+assert.match(armourBattalionA092,/three armoured platoons/);
+assert.match(armourBattalionA092,/two vehicle teams, with three vehicles per team/);
+assert.match(artilleryBattalionA092,/principally towed/);
+assert.match(artilleryBattalionA092,/does not establish a universal count of artillery pieces/);
+for (const source of [armourBattalionA092,artilleryBattalionA092]) assert.match(source,/\| \*\*Total companies\*\* \| \*\*5\*\* \|/);

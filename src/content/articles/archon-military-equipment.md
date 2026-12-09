@@ -66,7 +66,7 @@ The [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) tr
 
 Formulaic Magic is used in Archon artillery sighting systems, while selected inscription-based systems assist with weight reduction. These applications reflect the wider integration of magical and conventional engineering. [Formulaic Computation](/Galatonia/articles/formulaic-computation/) is a distinct academic application of Formulaic Magic.
 
-Towed artillery is the principal artillery category of the Archon land forces. Specialised artillery battalions form part of the regimental organisation, while infantry battalions possess their own support elements. These formations are organisationally distinct.
+Towed artillery is the principal artillery category of the Archon land forces. Specialised artillery battalions form part of the regimental organisation, while infantry battalions possess their own support elements. These formations are organisationally distinct; see [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) and [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/).
 
 ## Infantry and support equipment
 

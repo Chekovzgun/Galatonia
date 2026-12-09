@@ -374,6 +374,33 @@
       "withheld": [
         "Vehicle crew strengths, Riflemen Team strength, precise deputy/team leader appointments, total platoon personnel, towed artillery piece counts."
       ]
+    },
+    "A09.2-battalion-framework": {
+      "status": "implemented",
+      "newArticles": [
+        "archon-armoured-battalion",
+        "archon-artillery-battalion"
+      ],
+      "revisedArticles": [
+        "archon-armoured-vehicles",
+        "archon-regiment",
+        "archon-armed-forces",
+        "archon-infantry-battalion",
+        "military-institutions",
+        "artillery-of-the-known-world",
+        "archon-division",
+        "archon-military-equipment",
+        "archon-military-support-institutions"
+      ],
+      "establishedBasis": [
+        "F designation; author-defined six-vehicle platoon and riflemen/command assignments; primarily towed artillery; variable regimental specialisations."
+      ],
+      "delegatedElaboration": [
+        "Five-company institutional model for both battalion types; three armoured platoons per Armoured Company; company and battalion command grades follow established infantry appointment pattern."
+      ],
+      "withheld": [
+        "Exact vehicle and gun crew sizes, artillery platoon structure and piece count, riflemen team strength for specialised vehicles, support company numerical strengths, universal battalion or division totals. No equipment specifications or named models introduced."
+      ]
     }
   }
 }

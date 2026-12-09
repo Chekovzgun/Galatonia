@@ -73,6 +73,8 @@ The established battalion headquarters Communications Element comprises 30 milit
 
 Communications personnel and technical maintenance personnel possess related but distinct professional responsibilities.
 
+The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) and [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) each retain a dedicated Logistics and Technical Support Company. These companies' equipment-specific establishments are distinct from the standard infantry Logistics Company.
+
 ## Professional standards
 
 Support personnel are recruited and educated within the common contractual and professional military framework. Engineering, medical, logistical and communications occupations require qualifications appropriate to their professional responsibilities. Military grade, technical qualification and appointment remain distinct. Seconded religious practitioners retain their separate institutional identity.
