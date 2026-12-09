@@ -10,6 +10,7 @@ infobox:
   "Equipment collection": "Small arms, support equipment and personal equipment"
   "Model introduction dates": "Not established"
 related:
+  - anti-armour-technology
   - magical-firearm-engineering
   - military-technology-and-equipment
   - firearms-of-the-known-world
@@ -61,6 +62,10 @@ The established infantry organisation distinguishes Riflemen Teams, Heavy Gun Te
 The [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/) includes reconnaissance, mortar, anti-materiel, field gun and engineering elements. Personnel establishments alone do not establish weapon quantities or equipment allocation.
 
 Personal equipment is distinct from rank insignia and formation establishments.
+
+## Specialist equipment categories
+
+The Ra9 REAP belongs to the company-level Specialist Platoon, while the Ka17-b AMR and Ka350-c TMFG are associated with separate platoons of the battalion's Combat Support Company. See [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/) for the comparative reference.
 
 ## Transport, communications and sustainment
 

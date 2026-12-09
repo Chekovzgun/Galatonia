@@ -9,6 +9,8 @@ infobox:
   "Principal traditions": "Mechanical; magical-industrial; Golem engineering; extraordinary metallurgy; biological husbandry"
   "Related collection": "Military Institutions of the Known World"
 related:
+  - anti-armour-technology
+  - magical-artillery-ammunition
   - magical-firearm-engineering
   - military-institutions
   - science-and-technology
@@ -60,6 +62,10 @@ The principal firearms traditions combine conventional mechanical engineering wi
 ## Artillery traditions
 
 The Archon Sphere and Loretician Empire principally employ towed artillery. Gnomish organisations favour Golem-mounted self-propelled artillery, while the Misan Republic possesses a limited number of compact tracked platforms. Dwarven militias employ static guns and howitzers on their city walls; Algonia favours portable field guns and also commissions Dwarven towed howitzers. Mermaid biological artillery predates gunpowder. See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/).
+
+## Specialised ammunition and anti-armour equipment
+
+Conventional artillery ammunition is more prevalent than [Magical Artillery Ammunition](/Galatonia/articles/magical-artillery-ammunition/), which requires individual mana containers. [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/) encompasses separate conventional equipment and magical traditions, with distinct institutional associations in the Archon and Loretician armed forces.
 
 ## Comparative equipment traditions
 

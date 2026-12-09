@@ -122,6 +122,64 @@
       "withheld": [
         "Exact mana thresholds, cartridge specifications, performance figures, manufacturing procedures, invention dates, named companies and political factions, detailed conversion proposals."
       ]
+    },
+    "magical-artillery-ammunition": {
+      "section": "magic-technology",
+      "status": "placeholder",
+      "related": [
+        "artillery-of-the-known-world",
+        "loretician-artillery-and-military-magic",
+        "loretician-magical-ammunition",
+        "mana-containers",
+        "military-technology-and-equipment"
+      ],
+      "workPackage": "T07",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:32:11",
+          "decision": "Conventional shells are more common; practical magical shells require individual mana containers."
+        }
+      ],
+      "withheld": [
+        "Detailed equipment engineering, performance characteristics, exact inventories, introduction dates, manufacturing processes and unconfirmed national equipment categories."
+      ]
+    },
+    "anti-armour-technology": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "loretician-artillery-and-military-magic",
+        "loretician-magical-ammunition",
+        "military-technology-and-equipment",
+        "ra9-reap",
+        "ka17-b-amr",
+        "ka350-c-tmfg"
+      ],
+      "workPackage": "T07",
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:01:25; 09:02:30",
+          "decision": "Archon anti-armour equipment had already been established; Loretician anti-armour magic and heavy two-person anti-materiel rifles."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:03:21; 09:03:46",
+          "decision": "Specialised Loretician magic bullets and monopoly, already documented in T05."
+        },
+        {
+          "conversation": "Archon Military Lore",
+          "decision": "Existing repository articles preserve the conventional Ra9 REAP, conventional Ka17-b AMR and Ka350-c field gun, with separate institutional associations."
+        }
+      ],
+      "withheld": [
+        "Detailed equipment engineering, performance characteristics, exact inventories, introduction dates, manufacturing processes and unconfirmed national equipment categories."
+      ]
     }
   },
   "workPackages": {
@@ -342,6 +400,50 @@
       ],
       "withheld": [
         "Model names, weapon specifications, manufacturing procedures, performance characteristics, exact inventories, establishment sizes and dates. Original Phase II withholding records remain as historical provenance; T06 resolves the towed and self-propelled categories and the Mage Corps relationship."
+      ]
+    },
+    "T07": {
+      "newArticles": [
+        "magical-artillery-ammunition",
+        "anti-armour-technology"
+      ],
+      "revisedArticles": [
+        "artillery-of-the-known-world",
+        "loretician-artillery-and-military-magic",
+        "loretician-magical-ammunition",
+        "mana-containers",
+        "military-technology-and-equipment",
+        "archon-military-equipment",
+        "ra9-reap",
+        "ka17-b-amr",
+        "ka350-c-tmfg"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:32:11",
+          "decision": "Conventional shells are more common; practical magical shells require individual mana containers."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:01:25; 09:02:30",
+          "decision": "Archon anti-armour equipment had already been established; Loretician anti-armour magic and heavy two-person anti-materiel rifles."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:03:21; 09:03:46",
+          "decision": "Specialised Loretician magic bullets and monopoly, already documented in T05."
+        },
+        {
+          "conversation": "Archon Military Lore",
+          "decision": "Existing repository articles preserve the conventional Ra9 REAP, conventional Ka17-b AMR and Ka350-c field gun, with separate institutional associations."
+        }
+      ],
+      "withheld": [
+        "Detailed equipment engineering, performance characteristics, exact inventories, introduction dates, manufacturing processes and unconfirmed national equipment categories."
       ]
     }
   }

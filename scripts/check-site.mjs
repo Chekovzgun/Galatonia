@@ -1468,3 +1468,15 @@ const provenanceT06 = JSON.parse(await readFile(new URL('../sources/editorial/ex
 assert.equal(provenanceT06.revisedArticles.length,9);
 assert.equal(provenanceT06.sources.length,4);
 console.log('Verified T06 national artillery traditions and Mage Corps relationship.');
+
+// T07: distinguish magical ammunition supply and specialist institutions.
+const shellsT07 = await sourceArticle('magical-artillery-ammunition');
+const armourT07 = await sourceArticle('anti-armour-technology');
+assert.match(shellsT07,/conventional artillery shells remain more common/);
+assert.match(shellsT07,/individual \[mana containers\]/);
+assert.match(armourT07,/anti-armour magic and heavy anti-materiel rifles operated by two personnel/);
+assert.match(armourT07,/Anti-Material Platoon/);
+assert.match(armourT07,/Field Gun Platoon/);
+assert.match(artillerySource,/magical-artillery-ammunition/);
+assert.match(archonEquipmentSource,/anti-armour-technology/);
+console.log('Verified T07 ammunition distinctions and specialist equipment associations.');

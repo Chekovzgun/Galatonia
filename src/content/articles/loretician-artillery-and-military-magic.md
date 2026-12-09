@@ -11,6 +11,8 @@ infobox:
   "Infantry mortar tradition": "Mage Corps substitutes for conventional infantry mortars"
   "Named artillery models": "Not established"
 related:
+  - anti-armour-technology
+  - magical-artillery-ammunition
   - military-technology-and-equipment
   - artillery-of-the-known-world
   - loretician-empire
@@ -38,6 +40,10 @@ The integration of magical specialists reflects the established social position 
 ## Distinct equipment traditions
 
 The artillery tradition is distinct from the transition to Inked Magic described in [Loretician Firearms](/Galatonia/articles/loretician-firearms/) and the specialised equipment described in [Loretician Magical Ammunition](/Galatonia/articles/loretician-magical-ammunition/).
+
+## Specialised military equipment
+
+The Empire employs anti-armour magic and heavy anti-materiel rifles operated by two personnel. See [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/) for the comparative institutional reference. Magically assisted artillery remains distinct from [Magical Artillery Ammunition](/Galatonia/articles/magical-artillery-ammunition/), which has its own mana supply requirements.
 
 ## Historical context
 

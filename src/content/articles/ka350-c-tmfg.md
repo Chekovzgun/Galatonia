@@ -13,6 +13,7 @@ infobox:
   "Magical integration": "Carriage weight-reduction inscriptions"
   "Introduction date": "Not established"
 related:
+  - anti-armour-technology
   - military-technology-and-equipment
   - archon-military-equipment
   - artillery-of-the-known-world
@@ -37,6 +38,8 @@ Its carriage incorporates [Inked Magic](/Galatonia/articles/inked-magic/), refle
 The Ka350-c is associated with the Field Gun Platoon of the [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/). The consolidated battalion establishment records 26 personnel in that platoon.
 
 The field gun is institutionally distinct from the [Ka17-b AMR](/Galatonia/articles/ka17-b-amr/) associated with the Anti-Material Platoon. It belongs to the infantry support equipment tradition. Personnel strength alone does not establish the quantity of equipment assigned.
+
+For the wider equipment classification, see [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/).
 
 ## Historical context
 

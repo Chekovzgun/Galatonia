@@ -10,6 +10,7 @@ infobox:
   "Historical standardisation": "1208–1250 A.Di."
   "Principal categories": "Towed; self-propelled; static; biological"
 related:
+  - magical-artillery-ammunition
   - military-technology-and-equipment
   - firearms-of-the-known-world
   - age-of-gunpowder
@@ -41,6 +42,10 @@ Gnomish inventors developed gunpowder in 1127 A.Di. The discovery had both indus
 The [Standardisation of Firearms and Artillery](/Galatonia/history/#event-136) between 1208 and 1250 A.Di. brought increasing reliability and the transformation of siege warfare and fortification design. The First Loretician–Archon War and subsequent expansion of military manufacturing reinforced the importance of artillery production and industrial supply.
 
 The Second Loretician–Archon War saw further industrialisation of artillery. The [expansion of chemical and artillery warfare](/Galatonia/history/#event-169) in 1615 A.Di. contributed to the destructive character of the conflict.
+
+## Ammunition
+
+Conventional artillery shells are more common than specialised magical shells. The latter require individual mana containers, creating a distinct supply requirement. This distinction concerns ammunition itself rather than magical assistance incorporated into artillery equipment. See [Magical Artillery Ammunition](/Galatonia/articles/magical-artillery-ammunition/).
 
 ## Comparative artillery traditions
 

@@ -11,6 +11,8 @@ infobox:
   "Magical effect": "Enhanced projectile velocity"
   "Introduction date": "Not established"
 related:
+  - anti-armour-technology
+  - magical-artillery-ammunition
   - magical-firearm-engineering
   - military-technology-and-equipment
   - loretician-firearms
@@ -35,6 +37,10 @@ The specialised tradition is distinct from ordinary magical ignition. The latter
 The Empire holds a monopoly over this particular magical ammunition technology, not a monopoly over firearms, ammunition manufacture or the magical disciplines themselves.
 
 The origins, legal arrangements and manufacturing institutions associated with the monopoly remain unconfirmed.
+
+## Related ammunition and equipment
+
+The Empire's magic bullets are distinct from [Magical Artillery Ammunition](/Galatonia/articles/magical-artillery-ammunition/), whose individual mana containers impose different supply requirements. The wider Loretician specialist equipment tradition includes anti-armour magic and heavy anti-materiel rifles. See [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/).
 
 ## Institutional context
 
