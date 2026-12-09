@@ -52,7 +52,7 @@ The Aux Letter Sender uses Mimicry Magic to reproduce writing at a linked receiv
 
 [Aux communications networks](/Galatonia/articles/aux-communications-networks/) route messages using written destination identifiers. Destination information can be retrieved from local data centres or stored Aux memory. Routing inscriptions direct transmission through mana waves in the air, and communicating systems establish a handshake with the destination server. Relays extend the network when transmission distance or information volume requires them.
 
-Aux systems are suited to written and diagrammatic information. Sound transmitted as vibrations through the ink overloads its inscriptions, making the medium unsuitable for voice transmission. Ordinary external vibration does not in itself cause this problem.
+Ordinary Aux networks are widely used and generally unencrypted. Military Aux networks are separated from the civilian network through localised inscriptions. Aux systems are suited to written and diagrammatic information. Sound transmitted as vibrations through the ink overloads its inscriptions, making the medium unsuitable for voice transmission. Ordinary external vibration does not in itself cause this problem.
 
 ## Radio communications
 

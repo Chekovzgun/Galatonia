@@ -1397,3 +1397,21 @@ assert.match(communications,/mana would be consumed both to power transmission a
 assert.match(communications,/handshake with the destination server/);
 assert.match(technologyOverview,/\/Galatonia\/articles\/communications-technology\//);
 console.log('Verified T01 communications distinctions and overview link.');
+
+// T02: recovered Aux construction, storage, routing and network separation.
+const auxComputerT02 = await sourceArticle('aux-computer');
+const auxNetworkT02 = await sourceArticle('aux-communications-networks');
+assert.match(auxComputerT02,/metal table with a fixed sheet of paper/);
+assert.match(auxComputerT02,/remain connected to the metal continuously/);
+assert.match(auxComputerT02,/written rather than represented by binary digits/);
+assert.match(auxComputerT02,/Reducing the size of the writing allows more information/);
+assert.match(auxNetworkT02,/universal keys to identify destinations/);
+assert.match(auxNetworkT02,/destination server performs a handshake/);
+assert.match(auxNetworkT02,/distance or information volume/);
+assert.match(auxNetworkT02,/generally unencrypted/);
+assert.match(auxNetworkT02,/Military Aux networks are separated from the wider network/);
+assert.match(await sourceArticle('archon-military-communications'),/isolated from the ordinary interconnected Aux network/);
+const expansionProvenanceT02 = JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8')).workPackages.T02;
+assert.equal(expansionProvenanceT02.sources.length,4);
+assert.equal(expansionProvenanceT02.revisedArticles.length,5);
+console.log('Verified T02 Aux hardware, memory, routing, security and expansion provenance.');

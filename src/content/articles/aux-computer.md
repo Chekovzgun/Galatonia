@@ -8,6 +8,10 @@ infobox:
   "Development": "Gnomes"
   "Predecessor": "Aux Letter Sender"
   "Principal functions": "Search, sorting, information retention, verification and computation"
+  "User interface": "Fixed paper mounted on a metal table"
+  "Processing medium": "Continuous inked inscriptions connected to metal"
+  "Storage medium": "Condensed written inscriptions"
+  "Network connection": "Aux communications networks"
   "Invention date": "Unknown"
 related:
   - communications-technology
@@ -25,7 +29,7 @@ related:
 ---
 The **Aux Computer** is a Gnomish information-processing device developed through successive improvements to the [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/). Its development extended the capabilities of magical written communications beyond the reproduction of messages, enabling information to be organised, retrieved, retained, verified and ultimately processed through computation.
 
-The Aux Computer developed gradually following the [invention of its predecessor](/Galatonia/history/#event-074) in 260–340 A.Di. Its precise invention date remains unknown.
+The Aux Computer developed gradually following the [invention of its predecessor](/Galatonia/history/#event-074) in 260–340 A.Di. The device retains the written interface of the Aux Letter Sender, but incorporates inscriptions for processing and retaining information.
 
 ## Institutional origins
 
@@ -51,6 +55,18 @@ The Gnomish forums developed a succession of information-management capabilities
 
 These developments gradually transformed the Aux Letter Sender from a communications device into a means of computing.
 
+## Construction
+
+An Aux Computer consists of a metal table with a fixed sheet of paper and surrounding Inked Magic inscriptions. The paper serves as the interface through which a user writes or draws messages and instructions. The metal supports the mana flow required by the surrounding inscriptions.
+
+The processing instructions take the form of long, sentence-like strings of ink. They must remain connected to the metal continuously to sustain mana flow. The complexity of the operations performed by a computer affects the space required for its inscriptions. Sophisticated systems may require inscribed metal slabs and furniture comparable in size to a truck.
+
+## Information storage
+
+Aux memory consists of information physically written in ink. Paragraphs are condensed into long lines of writing, which occupy the inscription surface. Reducing the size of the writing allows more information to be stored within a given area.
+
+The stored information is written rather than represented by binary digits. The storage capacity of an Aux Computer is therefore associated with the area available for its inscriptions and the size of the writing.
+
 ## Relationship with Inked Magic
 
 The Aux Letter Sender operates through magical links between written surfaces, associated with the Gnomish development of [Inked Magic](/Galatonia/articles/inked-magic/).
@@ -63,10 +79,10 @@ The Aux Computer belongs to a technological tradition originating in written com
 
 [Conventional radio](/Galatonia/articles/radio-communications/) primarily serves military communications. Aux computing and conventional radio are distinct technological developments.
 
-## Contemporary significance
+## Networked computing
 
-By 1762 A.Di., Gnomish magical engineering and communications technologies coexist with conventional machinery and radio. The Aux Computer illustrates the capacity of Gnomish technical practice to develop specialised applications from earlier magical communication systems.
+A connected Aux Computer can transmit written messages and diagrams to other systems. Users enter a destination identifier on the paper interface. The device obtains the corresponding address from its stored memory or a local data centre, then uses routing inscriptions to establish a connection. The connection procedure, relay infrastructure and separation of military and ordinary networks are described in [Aux Communications Networks](/Galatonia/articles/aux-communications-networks/).
 
-Its development also reflects the importance of collecting, organising and exchanging knowledge within Gnomish society.
+The physical size of the inscription equipment and the limitations of written transmission distinguish Aux computing from [conventional radio](/Galatonia/articles/radio-communications/).
 
 For the wider context, see [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) and [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/). The associated institutional developments are documented in [Gnomes](/Galatonia/articles/gnomes/) and [Gnomish Historical Chronology](/Galatonia/articles/gnomish-historical-chronology/).

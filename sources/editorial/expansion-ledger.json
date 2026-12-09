@@ -33,7 +33,47 @@
         }
       ],
       "withheld": [
-        "General-purpose visual calls or broadcasting; headset engineering, bandwidth, exact ranges, relay spacing and invention dates; unresolved detailed Aux terminal and security specifications."
+        "General-purpose visual calls or broadcasting; headset engineering, bandwidth, exact ranges, relay spacing and invention dates. Detailed Aux terminal and security source decisions are now recorded under T02."
+      ]
+    }
+  },
+  "workPackages": {
+    "T02": {
+      "revisedArticles": [
+        "aux-computer",
+        "aux-communications-networks",
+        "aux-letter-sender",
+        "archon-military-communications",
+        "communications-technology"
+      ],
+      "sources": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-22",
+          "utc": "16:33:45",
+          "decision": "Metal table with fixed paper, written or drawn interface, long sentence-like inscriptions continuously connected to metal, sophisticated units can require truck-sized slabs."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-22",
+          "utc": "16:39:10",
+          "decision": "Physically written condensed paragraphs in ink; smaller writing increases storage density; not binary."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "02:46:36; 02:48:30",
+          "decision": "Universal keys, local memory or data centre lookup, routing inscription transmits mana waves, destination server handshake, memory update or connection, relays for volume and distance."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "09:03:20; 09:05:05",
+          "decision": "Pervasive ordinary Aux infrastructure generally unencrypted and poorly secured; military networks isolated with localised inscriptions."
+        }
+      ],
+      "withheld": [
+        "Specific computing speeds, inscription dimensions, storage capacity, bandwidth, network coverage, security exceptions, manufacture details, exact invention dates and protocols beyond described handshake."
       ]
     }
   }
