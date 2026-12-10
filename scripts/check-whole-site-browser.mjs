@@ -29,6 +29,8 @@ export async function checkWholeSite(browser,origin,base) {
           const response=await page.goto(origin+base+route);
           assert.equal(response.status(),200);
           await page.locator('.theme').waitFor({state:'visible'});
+          const isArticle=route.startsWith('articles/');
+          if(isArticle) await page.locator('.article-layout[data-references-ready="true"]').waitFor();
           const state=await page.evaluate(()=>{
             const main=document.querySelector('main');
             const h1=document.querySelector('h1');
@@ -40,6 +42,16 @@ export async function checkWholeSite(browser,origin,base) {
               mainLeft:bounds.left,mainRight:bounds.right,
               navOpen:document.querySelector('#navigation').open,
               theme:document.documentElement.dataset.theme??'default',
+              article:document.querySelector('.article-layout') ? {
+                leadVisible:!!document.querySelector('.article-lead')?.getClientRects().length,
+                headingCount:document.querySelectorAll('.prose h2').length,
+                panels:[...document.querySelectorAll('.prose details.article-section')].map(panel=>({
+                  open:panel.open,hasHeading:!!panel.querySelector(':scope > summary > h2'),hasContent:!!panel.querySelector(':scope > .article-section-content')
+                })),
+                references:[...document.querySelectorAll('.article-facts-more,.article-long-table')].map(panel=>panel.open),
+                navigationReady:document.querySelector('.article-contents')?.dataset.navigationReady??null,
+                hasContents:!!document.querySelector('.article-contents')
+              }:null,
               ids:[...document.querySelectorAll('[id]')].map(n=>n.id),
               links:[...document.querySelectorAll('a[href]')].map(n=>n.href)
             };
@@ -52,6 +64,14 @@ export async function checkWholeSite(browser,origin,base) {
           assert.ok(state.documentWidth<=viewport.width+2&&state.bodyWidth<=viewport.width+2,'horizontal page overflow: '+state.documentWidth+'/'+state.bodyWidth);
           assert.ok(state.mainLeft>=0&&state.mainRight<=viewport.width+1,'reading sheet outside viewport');
           assert.deepEqual(errors,[],'browser or local resource errors');
+          if(isArticle) {
+            assert.ok(state.article?.leadVisible,'article lead must remain visible');
+            assert.equal(state.article.panels.length,state.article.headingCount,'one disclosure for each major heading');
+            assert.ok(state.article.panels.every(panel=>panel.hasHeading&&panel.hasContent),'semantic section structure');
+            assert.ok(state.article.panels.every(panel=>panel.open===(viewport.width>=900)),'default section state');
+            assert.ok(state.article.references.every(open=>open===(viewport.width>=900)),'default reference state');
+            if(state.article.hasContents) assert.equal(state.article.navigationReady,'true','article contents enhancement');
+          }
           if(viewport.width===1440) {
             anchors.set(base+route,new Set(state.ids));
             for(const href of state.links) {
@@ -59,7 +79,7 @@ export async function checkWholeSite(browser,origin,base) {
               if(url.origin===origin)links.push({source:base+route,target:url.pathname,hash:url.hash});
             }
           }
-          results.push({route,viewport:viewport.width,heading:state.heading,documentWidth:state.documentWidth,bodyWidth:state.bodyWidth});
+          results.push({route,viewport:viewport.width,heading:state.heading,documentWidth:state.documentWidth,bodyWidth:state.bodyWidth,sections:state.article?.panels.length??0,referencePanels:state.article?.references.length??0});
         } catch(error) {
           failures.push({route,viewport:viewport.width,message:error.message});
           const name=route.replace(/[^a-z0-9-]+/gi,'-')||'home';
