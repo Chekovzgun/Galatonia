@@ -16,6 +16,7 @@ related:
   - veyrath-system
   - imperial-house-of-arkos
   - government-of-arkos
+  - arkosian-peerage
 ---
 The **Twelve Great Clans of Arkos** were the High Elven Houses whose participation in imperial consolidation established the highest families of Arkosian nobility. They were not the only clans possessing Castles or territorial domains.
 
@@ -43,6 +44,8 @@ The Houses arose within the matriarchal [Castle tradition](/Galatonia/articles/a
 Clan Veyrath prevailed during the [imperial formation period](/Galatonia/history/#event-076) (311–375 A.Di.). Its settlement preserved local Castle authority within a common imperial political order, drawing upon alliances, negotiated accommodation and the results of military competition. Not all founding Houses entered this arrangement under the same circumstances.
 
 The Great Clans worked in tandem with the [Imperial House](/Galatonia/articles/imperial-house-of-arkos/), electing an eligible female High Elven member of that family as Imperial Matriarch. Their agreement was required for fundamental imperial decisions. The customary expectation that imperial family members marry within the Great Clans reinforced inter-house allegiance and the representative flow of Clan ancestry. See [Government of the Arkos Empire](/Galatonia/articles/government-of-arkos/).
+
+The founding Clans' original importance arose from their strategic and territorial contributions to imperial formation. They subsequently developed networks of subordinate Houses, while their collateral lineages and affiliated families gravitated towards related political, administrative and governmental spheres through accumulated skills, reputation and influence. These were not permanently assigned portfolios. See [Arkosian Peerage](/Galatonia/articles/arkosian-peerage/).
 
 ## Place in imperial society
 

@@ -20,6 +20,7 @@ related:
   - arkosian-castle-clans
   - twelve-founding-clans
   - government-of-arkos
+  - arkosian-peerage
 ---
 The **Veyrath System** was the stratified system of administration formalised by Clan Veyrath and adopted as an imperial governing principle following its victory. Its original classifications reflected differing relationships to the Castle and the allocation of limited resources. Their formalisation eventually entrenched racial inequality.
 
@@ -51,6 +52,8 @@ Negotiated commercial and residency arrangements recognised established trade, s
 In its earlier form, the Veyrath System distinguished legal and political standing from individual wealth and occupation. Human subjects were not universally enslaved or bound to the land: some could establish independent livelihoods in commerce, crafts, agriculture or professional service. A prosperous member of a lower stratum could possess greater wealth than an inhabitant of a higher stratum without acquiring equivalent political rights. Early inequality was nevertheless real, and local obligations and freedom varied between Castle domains.
 
 Over the imperial period, institutional restrictions increasingly narrowed the opportunities available to lower strata. Eligibility for public office, military commissions and professional advancement, together with unequal access to education, property and economic opportunities, produced widening disparities in income, wealth and social position. These barriers did not arise everywhere at once, nor did they eliminate all individual exceptions. The existing record does not establish identical restrictions or the precise statutes governing each domain.
+
+The [Arkosian peerage](/Galatonia/articles/arkosian-peerage/) illustrates the distinction between racial stratum and noble standing. Ordinary Elves could receive recognition from the Great Clans or Imperial House. Although governmental appointments were not automatically hereditary, inherited titles, estates, revenue entitlements and professional connections could reinforce the unequal access to opportunities produced by the stratified system.
 
 ## The reproduction of racial inequality
 

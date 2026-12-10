@@ -37,6 +37,7 @@ related:
   - veyrath-system
   - imperial-house-of-arkos
   - government-of-arkos
+  - arkosian-peerage
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -57,6 +58,8 @@ The High Elven castle system constituted the foundation of Arkos political organ
 The [Arkosian Castle Clans](/Galatonia/articles/arkosian-castle-clans/) originally formed around fortified World Tree Branches. Their territorial authority arose from their protection of surrounding communities and the leadership of High Elven Clan Matriarchs.
 
 The [imperial government](/Galatonia/articles/government-of-arkos/) was an elective dynastic matriarchy. The Twelve Great Clans elected the Imperial Matriarch from eligible High Elven women of the [Imperial House](/Galatonia/articles/imperial-house-of-arkos/), which developed a distinct identity through intermarriage with the founding families. The Matriarch exercised executive authority while requiring Great Clan agreement on war, major taxation changes, ancestral territorial rights and constitutional reform.
+
+The [Arkosian peerage](/Galatonia/articles/arkosian-peerage/) comprised ancestral Clans, collateral lineages, subordinate Houses and conferred nobility. Great Clan networks supplied personnel and expertise to imperial institutions without a fixed division of offices. Ordinary Elves could receive noble recognition; titles, estates and certain tithes could be hereditary, whereas administrative appointments were personal.
 
 ## Racial hierarchy
 

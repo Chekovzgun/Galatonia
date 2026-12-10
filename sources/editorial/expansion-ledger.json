@@ -3371,7 +3371,8 @@
         "pre-imperial-arkos",
         "twelve-founding-clans",
         "veyrath-system",
-        "government-of-arkos"
+        "government-of-arkos",
+        "arkosian-peerage"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3398,7 +3399,8 @@
         "arkosian-castle-clans",
         "veyrath-system",
         "imperial-house-of-arkos",
-        "government-of-arkos"
+        "government-of-arkos",
+        "arkosian-peerage"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3428,7 +3430,8 @@
         "pre-imperial-arkos",
         "arkosian-castle-clans",
         "twelve-founding-clans",
-        "government-of-arkos"
+        "government-of-arkos",
+        "arkosian-peerage"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3456,7 +3459,8 @@
         "arkos-empire",
         "twelve-founding-clans",
         "government-of-arkos",
-        "pre-imperial-arkos"
+        "pre-imperial-arkos",
+        "arkosian-peerage"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3479,7 +3483,8 @@
         "arkosian-castle-clans",
         "veyrath-system",
         "archon-sphere",
-        "pre-imperial-arkos"
+        "pre-imperial-arkos",
+        "arkosian-peerage"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3490,6 +3495,32 @@
       ],
       "withheld": [
         "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
+      ]
+    },
+    "arkosian-peerage": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "twelve-founding-clans",
+        "imperial-house-of-arkos",
+        "government-of-arkos",
+        "arkosian-castle-clans",
+        "arkos-empire",
+        "veyrath-system"
+      ],
+      "workPackage": "AS02.4 — Arkosian peerage and Clan networks",
+      "sources": [
+        {
+          "source": "Author direction AS02.4, current Phase VI discussion",
+          "decision": "Great Clans originally territorially and strategically important; subordinate Houses serve the imperial establishment; familial and affiliated networks gravitate towards shared professional spheres naturally through reputation, skills and power."
+        },
+        {
+          "source": "Author direction and approval AS02.4",
+          "decision": "Ordinary Elves obtain recognition from Great Clans or Imperial House through titles, tithes or positions; imperial patronage generally has wider resources. Titles, estates and some tithe entitlements may be hereditary; governmental appointments are personal."
+        }
+      ],
+      "withheld": [
+        "Exact noble titles, precedence, individual House names, specific Clan spheres, amounts of tithes, inheritance conditions and post-imperial legal treatment remain unspecified. No conferral eligibility for other peoples inferred. No claim that every appointment creates a hereditary House."
       ]
     }
   },
@@ -4031,6 +4062,32 @@
       ],
       "withheld": [
         "Specific statutes, dates of individual restrictions, quantified income gaps and domain-by-domain practices remain unspecified; overlapping stages are an analytical framework rather than dated historical events."
+      ]
+    },
+    "AS02.4": {
+      "newArticles": [
+        "arkosian-peerage"
+      ],
+      "revisedArticles": [
+        "twelve-founding-clans",
+        "imperial-house-of-arkos",
+        "government-of-arkos",
+        "arkosian-castle-clans",
+        "arkos-empire",
+        "veyrath-system"
+      ],
+      "sources": [
+        {
+          "source": "Author direction AS02.4, current Phase VI discussion",
+          "decision": "Great Clans originally territorially and strategically important; subordinate Houses serve the imperial establishment; familial and affiliated networks gravitate towards shared professional spheres naturally through reputation, skills and power."
+        },
+        {
+          "source": "Author direction and approval AS02.4",
+          "decision": "Ordinary Elves obtain recognition from Great Clans or Imperial House through titles, tithes or positions; imperial patronage generally has wider resources. Titles, estates and some tithe entitlements may be hereditary; governmental appointments are personal."
+        }
+      ],
+      "withheld": [
+        "Exact noble titles, precedence, individual House names, specific Clan spheres, amounts of tithes, inheritance conditions and post-imperial legal treatment remain unspecified. No conferral eligibility for other peoples inferred. No claim that every appointment creates a hereditary House."
       ]
     }
   }

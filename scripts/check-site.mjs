@@ -2248,3 +2248,10 @@ const as023=await sourceArticle('veyrath-system');
 for(const stage of ['Administrative stratification','Institutional stratification','Socioeconomic stratification','Entrenched racial inequality']) assert.ok(as023.includes(stage));
 assert.match(as023,/not universally enslaved or bound to the land/);
 assert.match(as023,/disparities produced by the system/);
+
+// AS02.4 — noble recognition does not make public office hereditary.
+const as024=await sourceArticle('arkosian-peerage');
+assert.match(as024,/Ordinary Elves could obtain recognition/);
+assert.match(as024,/not automatically inherited/);
+assert.match(as024,/Certain entitlements could be hereditary/);
+assert.match(as024,/rather than through a fixed allocation of offices/);
