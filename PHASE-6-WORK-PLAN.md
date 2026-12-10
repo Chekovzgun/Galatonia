@@ -89,3 +89,5 @@ AS02.13.4–5 CI passed (48549454682). AS02.13.6–7: Touran concessions, limite
 AS02.13.6–7 CI passed (48550545159). AS02.13.8: fiscal rationale and unequal representative vote canonised in one new article and six related integrations. Voting body, allocation, fiscal instruments and exact date remain open. CI pending.
 
 AS02.13.8 CI passed (48551342431). AS02.13.9–10: Assembly, Great Walkout of 842 A.Di., Browncoat militia and Isabelle Terio canonised in three new articles and 11 reciprocal entries. Precise voting allocations, individual engagements, Browncoat command and Terio's postwar appointments remain open. CI pending.
+
+AS02.13.9–10 CI passed (48552991955). AS02.13.11: imperial military defections and Garuda abstention canonised in one new article and six related integrations. Exact declaration, individual assistance and Garuda institutional lineage remain open. CI pending.

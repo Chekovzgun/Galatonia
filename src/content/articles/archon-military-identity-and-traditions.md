@@ -27,6 +27,7 @@ related:
   - 8th-colour-company
   - arkosian-imperial-formations
   - browncoats
+  - garuda-abstention
 ---
 **Archon military identity and traditions** encompass the common professional culture of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), their historical inheritance and the institutional symbols through which personnel identify with the military. The land, maritime and aerial branches possess distinct professional responsibilities within a unified national institution.
 
@@ -91,3 +92,5 @@ Selected formations and their associated traditions are described in [Named Form
 The [Arkosian Imperial Formations](/Galatonia/articles/arkosian-imperial-formations/) had evolved from Clan military establishments into predominantly professional standing forces before the collapse of Arkos. Their professional experience was distinct from the aristocratic and racial restrictions later abolished by the Sphere.
 
 The [Browncoats](/Galatonia/articles/browncoats/) originated in associations of serving and former enlisted personnel seeking recognition, welfare and protection of their rights. Their later revolutionary role developed from grievances within and beyond imperial military service.
+
+The [Garuda abstention](/Galatonia/articles/garuda-abstention/) and Elven defections during the Third Civil War illustrate the survival of professional solidarity across the imperial racial hierarchy. They form part of the historical context of military reconstruction without establishing a direct institutional lineage between individual imperial and modern formations.

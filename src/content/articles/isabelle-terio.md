@@ -16,6 +16,7 @@ related:
   - characters-and-historical-figures
   - archon-military-historical-figures
   - archon-armed-forces
+  - garuda-abstention
 ---
 **Isabelle Terio** was a Human Sergeant who served in the Garuda Imperial Formations before becoming a prominent leader of the [Browncoats](/Galatonia/articles/browncoats/) during the Third Arkos Civil War. She subsequently became one of the notable officers involved in the reformation of the Imperial Formations into the Archon Armed Forces.
 
@@ -28,6 +29,8 @@ Terio served as a Sergeant in the Garuda Imperial Formations, part of the milita
 During the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) (843–851 A.Di.), Terio led numerous attacks by Human rebels against High Elven aristocratic establishments and resources. These actions were intended to demonstrate the vulnerability of the aristocratic order. She became one of the most prominent Browncoat figures.
 
 The record establishes the broad character and purpose of her actions, not individual engagements, casualties or the treatment of civilians. Her prominence does not imply that she commanded the entire Browncoat movement.
+
+Terio's former formation belonged to the Garuda military tradition. During the Third Civil War, many Garuda Elves assisted former soldiers while declining to intervene on behalf of the imperial establishment. See [Garuda Abstention](/Galatonia/articles/garuda-abstention/). Direct personal assistance to Terio by named Garuda individuals remains unspecified.
 
 ## Reconstruction of the armed forces
 

@@ -806,7 +806,8 @@
         "garuda-rifles",
         "8th-colour-company",
         "arkosian-imperial-formations",
-        "browncoats"
+        "browncoats",
+        "garuda-abstention"
       ],
       "workPackage": "E01 A10",
       "sources": [
@@ -3414,7 +3415,8 @@
         "first-arkos-civil-war",
         "arkosian-articles-of-settlement",
         "caelistra-eludo",
-        "queen-toura"
+        "queen-toura",
+        "garuda-abstention"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3716,7 +3718,8 @@
         "arkosian-imperial-military-service",
         "browncoats",
         "touran-reforms",
-        "isabelle-terio"
+        "isabelle-terio",
+        "garuda-abstention"
       ],
       "workPackage": "AS02.11.1 — origins and professionalisation",
       "sources": [
@@ -3776,7 +3779,8 @@
         "archon-military-identity-and-traditions",
         "touran-reforms",
         "third-arkos-civil-war",
-        "isabelle-terio"
+        "isabelle-terio",
+        "garuda-abstention"
       ],
       "workPackage": "AS02.11.2 — military service and Browncoat origins",
       "sources": [
@@ -4035,7 +4039,8 @@
         "browncoats",
         "arkosian-fiscal-crisis",
         "great-walkout",
-        "isabelle-terio"
+        "isabelle-terio",
+        "garuda-abstention"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4158,7 +4163,8 @@
         "arkosian-imperial-formations",
         "characters-and-historical-figures",
         "archon-military-historical-figures",
-        "archon-armed-forces"
+        "archon-armed-forces",
+        "garuda-abstention"
       ],
       "workPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
       "sources": [
@@ -4173,6 +4179,28 @@
       ],
       "withheld": [
         "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+      ]
+    },
+    "garuda-abstention": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "third-arkos-civil-war",
+        "browncoats",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "isabelle-terio",
+        "archon-military-identity-and-traditions"
+      ],
+      "workPackage": "AS02.13.11 — Garuda abstention and military fracture",
+      "sources": [
+        {
+          "source": "Author approval and addition, Phase VI AS02.13.11",
+          "decision": "Substantial defections from Imperial Formations including Elven officers and commanders; many Garuda Elves valued honour, camaraderie and soldiering, aided former soldiers and famously declared non-intervention, leaving the determination of will to decide the Empire's fate."
+        }
+      ],
+      "withheld": [
+        "Exact wording, speaker, year and source of declaration; unanimity, specific assistance, personal connections to Terio, named commanders, nature of defections, and Garuda Rifles institutional lineage remain unspecified. Garuda Abstention is a descriptive editorial title."
       ]
     }
   },
@@ -5068,6 +5096,28 @@
       ],
       "withheld": [
         "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+      ]
+    },
+    "AS02.13.11": {
+      "newArticles": [
+        "garuda-abstention"
+      ],
+      "revisedArticles": [
+        "third-arkos-civil-war",
+        "browncoats",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "isabelle-terio",
+        "archon-military-identity-and-traditions"
+      ],
+      "sources": [
+        {
+          "source": "Author approval and addition, Phase VI AS02.13.11",
+          "decision": "Substantial defections from Imperial Formations including Elven officers and commanders; many Garuda Elves valued honour, camaraderie and soldiering, aided former soldiers and famously declared non-intervention, leaving the determination of will to decide the Empire's fate."
+        }
+      ],
+      "withheld": [
+        "Exact wording, speaker, year and source of declaration; unanimity, specific assistance, personal connections to Terio, named commanders, nature of defections, and Garuda Rifles institutional lineage remain unspecified. Garuda Abstention is a descriptive editorial title."
       ]
     }
   }

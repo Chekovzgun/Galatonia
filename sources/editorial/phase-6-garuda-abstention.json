@@ -1,0 +1,24 @@
+{
+  "baseline": "61e86104994fa9439f4163d2d8b4cd153a7448f8",
+  "authorDecisions": [
+    {
+      "source": "Author approval and addition, Phase VI AS02.13.11",
+      "decision": "Substantial defections from Imperial Formations including Elven officers and commanders; many Garuda Elves valued honour, camaraderie and soldiering, aided former soldiers and famously declared non-intervention, leaving the determination of will to decide the Empire's fate."
+    }
+  ],
+  "withheld": [
+    "Exact wording, speaker, year and source of declaration; unanimity, specific assistance, personal connections to Terio, named commanders, nature of defections, and Garuda Rifles institutional lineage remain unspecified. Garuda Abstention is a descriptive editorial title."
+  ],
+  "newArticles": [
+    "garuda-abstention"
+  ],
+  "revisedArticles": [
+    "third-arkos-civil-war",
+    "browncoats",
+    "twelve-founding-clans",
+    "arkosian-imperial-formations",
+    "isabelle-terio",
+    "archon-military-identity-and-traditions"
+  ],
+  "masterTimelineChanges": 0
+}

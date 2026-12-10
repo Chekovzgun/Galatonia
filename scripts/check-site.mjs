@@ -2347,3 +2347,9 @@ assert.match(as02139Assembly,/institutional standing rather than population size
 assert.match(as021310Walk,/842 A.Di./);
 assert.match(as021310Terio,/Human Sergeant/);
 assert.match(as021310Terio,/Garuda Imperial Formations/);
+
+// AS02.13.11 — abstention and professional solidarity.
+const as021311=await sourceArticle('garuda-abstention');
+assert.match(as021311,/honour, camaraderie and the life of soldiering/);
+assert.match(as021311,/determination of will to decide the fate of the Empire/);
+assert.match(as021311,/exact wording, speaker, date and documentary provenance/);
