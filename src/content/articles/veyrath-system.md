@@ -22,6 +22,7 @@ related:
   - government-of-arkos
   - arkosian-peerage
   - arkosian-settlements-and-urban-society
+  - arkosian-imperial-civil-service
 ---
 The **Veyrath System** was the stratified system of administration formalised by Clan Veyrath and adopted as an imperial governing principle following its victory. Its original classifications reflected differing relationships to the Castle and the allocation of limited resources. Their formalisation eventually entrenched racial inequality.
 
@@ -57,6 +58,8 @@ Over the imperial period, institutional restrictions increasingly narrowed the o
 The [Arkosian peerage](/Galatonia/articles/arkosian-peerage/) illustrates the distinction between racial stratum and noble standing. Ordinary Elves could receive recognition from the Great Clans or Imperial House. Although governmental appointments were not automatically hereditary, inherited titles, estates, revenue entitlements and professional connections could reinforce the unequal access to opportunities produced by the stratified system.
 
 Growing [urban working populations](/Galatonia/articles/arkosian-settlements-and-urban-society/) depended increasingly on employment, commerce and specialised production. Multiracial economic interdependence coexisted with institutional restrictions on advancement. The disparity between inhabitants' economic contributions and their opportunities reinforced the social rift as the imperial economy developed.
+
+The development of examinations and professional recruitment within the [imperial civil service](/Galatonia/articles/arkosian-imperial-civil-service/) did not eliminate structural inequality. Examiners and recruiters were themselves affected by racial stigma and inherited social prejudices, while unequal access to education and institutional restrictions limited opportunities for lower-stratum candidates.
 
 ## The reproduction of racial inequality
 

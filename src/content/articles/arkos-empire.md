@@ -40,6 +40,7 @@ related:
   - arkosian-peerage
   - arkosian-settlements-and-urban-society
   - fornstein
+  - arkosian-imperial-civil-service
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -64,6 +65,8 @@ The [imperial government](/Galatonia/articles/government-of-arkos/) was an elect
 The [Arkosian peerage](/Galatonia/articles/arkosian-peerage/) comprised ancestral Clans, collateral lineages, subordinate Houses and conferred nobility. Great Clan networks supplied personnel and expertise to imperial institutions without a fixed division of offices. Ordinary Elves could receive noble recognition; titles, estates and certain tithes could be hereditary, whereas administrative appointments were personal.
 
 During the middle to later imperial period, the Imperial House founded [Fornstein](/Galatonia/articles/fornstein/) as a directly administered capital and a distinct centre of influence. The city's establishment responded to the increasingly powerful networks of the Twelve Great Clans and reinforced the political distinction between the imperial family and the ancestral aristocracy.
+
+The Imperial House developed a more merit-oriented [imperial civil service](/Galatonia/articles/arkosian-imperial-civil-service/) alongside Clan patronage, particularly in association with Fornstein. Examinations and qualifications could identify capable officials outside established networks, but racial restrictions and the prejudices of recruiters continued to limit access and advancement.
 
 ## Racial hierarchy
 

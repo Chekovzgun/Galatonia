@@ -3441,7 +3441,8 @@
         "twelve-founding-clans",
         "government-of-arkos",
         "arkosian-peerage",
-        "arkosian-settlements-and-urban-society"
+        "arkosian-settlements-and-urban-society",
+        "arkosian-imperial-civil-service"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3471,7 +3472,8 @@
         "government-of-arkos",
         "pre-imperial-arkos",
         "arkosian-peerage",
-        "fornstein"
+        "fornstein",
+        "arkosian-imperial-civil-service"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3497,7 +3499,8 @@
         "pre-imperial-arkos",
         "arkosian-peerage",
         "arkosian-settlements-and-urban-society",
-        "fornstein"
+        "fornstein",
+        "arkosian-imperial-civil-service"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3520,7 +3523,8 @@
         "arkosian-castle-clans",
         "arkos-empire",
         "veyrath-system",
-        "arkosian-settlements-and-urban-society"
+        "arkosian-settlements-and-urban-society",
+        "arkosian-imperial-civil-service"
       ],
       "workPackage": "AS02.4 — Arkosian peerage and Clan networks",
       "sources": [
@@ -3549,7 +3553,8 @@
         "veyrath-system",
         "archon-sphere",
         "pre-imperial-arkos",
-        "fornstein"
+        "fornstein",
+        "arkosian-imperial-civil-service"
       ],
       "workPackage": "AS02.6–7 — territorial administration and urban society",
       "sources": [
@@ -3573,7 +3578,8 @@
         "arkosian-settlements-and-urban-society",
         "archon-sphere",
         "archon-territories",
-        "fornstein-defence-house"
+        "fornstein-defence-house",
+        "arkosian-imperial-civil-service"
       ],
       "workPackage": "AS02.5.1 — Fornstein and imperial influence",
       "sources": [
@@ -3584,6 +3590,30 @@
       ],
       "withheld": [
         "Exact founding date, founding Matriarch, prior imperial seat, land acquisition, location, urban plan, named imperial institutions, modern institutional and building continuities remain unspecified. No Castle or Branch, transfer from Clan Veyrath, constitutional expansion or university foundation date inferred."
+      ]
+    },
+    "arkosian-imperial-civil-service": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "government-of-arkos",
+        "imperial-house-of-arkos",
+        "fornstein",
+        "arkosian-peerage",
+        "veyrath-system",
+        "arkosian-settlements-and-urban-society",
+        "archon-sphere"
+      ],
+      "workPackage": "AS02.8.1 — imperial civil service",
+      "sources": [
+        {
+          "source": "Author approval and qualification, Phase VI AS02.8",
+          "decision": "Imperial House develops more merit-oriented recruitment to reduce dependence on Great Clans; examinations and recruiters remain affected by longstanding racial stigma and societal views, limiting practical meritocracy."
+        }
+      ],
+      "withheld": [
+        "Specific offices, examinations, dates, legal eligibility and actual post-imperial transfer remain unspecified. The user directs discussion towards civil war root causes and successive achievements; no new conflict outcomes established yet."
       ]
     }
   },
@@ -4214,6 +4244,30 @@
       ],
       "withheld": [
         "Exact founding date, founding Matriarch, prior imperial seat, land acquisition, location, urban plan, named imperial institutions, modern institutional and building continuities remain unspecified. No Castle or Branch, transfer from Clan Veyrath, constitutional expansion or university foundation date inferred."
+      ]
+    },
+    "AS02.8.1": {
+      "newArticles": [
+        "arkosian-imperial-civil-service"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "government-of-arkos",
+        "imperial-house-of-arkos",
+        "fornstein",
+        "arkosian-peerage",
+        "veyrath-system",
+        "arkosian-settlements-and-urban-society",
+        "archon-sphere"
+      ],
+      "sources": [
+        {
+          "source": "Author approval and qualification, Phase VI AS02.8",
+          "decision": "Imperial House develops more merit-oriented recruitment to reduce dependence on Great Clans; examinations and recruiters remain affected by longstanding racial stigma and societal views, limiting practical meritocracy."
+        }
+      ],
+      "withheld": [
+        "Specific offices, examinations, dates, legal eligibility and actual post-imperial transfer remain unspecified. The user directs discussion towards civil war root causes and successive achievements; no new conflict outcomes established yet."
       ]
     }
   }

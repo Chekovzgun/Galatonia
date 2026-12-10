@@ -2277,3 +2277,9 @@ assert.match(as0251,/distinct sphere of imperial influence/);
 assert.match(as0251,/directly administered by the imperial establishment/);
 assert.match(as0251,/Fornstein continued as the capital of the Archon Sphere/);
 assert.match(as0251,/precise founding year/);
+
+// AS02.8.1 — professional recruitment is not equality of opportunity.
+const as0281=await sourceArticle('arkosian-imperial-civil-service');
+assert.match(as0281,/examinations, qualifications and assessments of competence alongside existing patronage/);
+assert.match(as0281,/shaped by generations of racial stigma/);
+assert.match(as0281,/did not guarantee impartial assessment or equal access/);

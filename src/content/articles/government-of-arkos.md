@@ -20,6 +20,7 @@ related:
   - arkosian-peerage
   - arkosian-settlements-and-urban-society
   - fornstein
+  - arkosian-imperial-civil-service
 ---
 The **government of the Arkos Empire** combined a permanent Imperial House, elective imperial leadership and the ancestral authority of the Castle Clans. The Imperial Matriarch governed the Empire with the cooperation of the Twelve Great Clans, while individual Clan Matriarchs retained substantial authority within their domains.
 
@@ -59,6 +60,8 @@ The Imperial House's customary marriages into the Great Clans reinforced its dyn
 The distinction between noble rank, racial status and economic standing became increasingly consequential. Over successive generations, institutional restrictions on lower strata widened material and social disparities. Racial prejudice could then reinforce the very restrictions that had produced those disparities. Imperial reform consequently threatened established advantages as well as formal political arrangements.
 
 The [Arkosian peerage](/Galatonia/articles/arkosian-peerage/) supplied personnel through ancestral, collateral and patronage networks. Governmental and administrative appointments were personal rather than automatically hereditary, even where titles, estates and certain revenue entitlements could pass to descendants. Family reputation and connections could nonetheless concentrate access to particular professions.
+
+The [imperial civil service](/Galatonia/articles/arkosian-imperial-civil-service/) increasingly employed examinations and professional qualifications alongside patronage as a means of cultivating administrative capacity independent of the Great Clans. Recruitment remained constrained by the Veyrath System and by the racial prejudices of those administering it.
 
 ## Civil wars and constitutional succession
 

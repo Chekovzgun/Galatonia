@@ -19,6 +19,7 @@ related:
   - archon-sphere
   - archon-territories
   - fornstein-defence-house
+  - arkosian-imperial-civil-service
 ---
 **Fornstein** is the capital of the [Archon Sphere](/Galatonia/articles/archon-sphere/) and the former imperial capital of Arkos. Founded by the Imperial House during the middle to later imperial period, the city was intended to establish a distinct sphere of imperial influence in response to the increasing concentration of political, administrative and economic power within the networks of the Twelve Great Clans.
 
@@ -35,6 +36,8 @@ Fornstein was not established as a means of abolishing the Great Clans or their 
 Fornstein became the imperial capital, directly administered by the imperial establishment rather than subject to the exclusive territorial jurisdiction of an individual Great Clan. The concentration of imperial administration and civilian activity distinguished it from cities whose revenues and appointed administrations were answerable to a governing Clan. Like other major [Arkosian urban centres](/Galatonia/articles/arkosian-settlements-and-urban-society/), the capital belonged to an increasingly interconnected economy.
 
 The precise founding year, original site, preceding imperial seat, founding Imperial Matriarch and stages of construction are not established. Nor is the existence of the capital evidence that the Imperial House acquired unrestricted constitutional authority or removed the wider influence of Great Clan networks.
+
+Fornstein provided a centre for the development of the [Arkosian imperial civil service](/Galatonia/articles/arkosian-imperial-civil-service/), whose increasingly merit-oriented recruitment helped the Imperial House cultivate its own professional networks. The system continued to operate under racial restrictions and discriminatory social expectations.
 
 ## Capital of the Archon Sphere
 
