@@ -374,3 +374,10 @@ footer > div { flex-wrap: wrap; }
 .prose figure.article-illustration img { display:block; width:100%; height:auto; max-width:100%; margin:0 auto; border-radius:.15rem; }
 .prose figure.article-illustration figcaption { font:normal .9rem/1.5 var(--sans); color:var(--muted); margin:.65rem .2rem .1rem; overflow-wrap:anywhere; }
 @media(max-width:899px) { .prose figure.article-illustration { padding:.4rem; margin:1rem auto; } }
+
+/* LE07: readable historical quotations and conventional source lines. */
+.prose .historical-quotation { margin:1.2rem auto; max-width:40rem; padding:1rem; border-inline-start:3px solid var(--line); background:var(--tint); break-inside:avoid; }
+.prose .historical-quotation blockquote { margin:0; padding:0; border:0; font:italic 1.15rem/1.55 var(--serif); }
+.prose .historical-quotation blockquote p { margin:0; }
+.prose .historical-quotation figcaption { margin-top:.75rem; padding-top:.55rem; border-top:1px solid var(--line); font:normal .875rem/1.5 var(--sans); color:var(--muted); overflow-wrap:anywhere; }
+@media(max-width:899px) { .prose .historical-quotation { padding:.8rem; } .prose .historical-quotation blockquote { font-size:1.05rem; } }

@@ -94,6 +94,10 @@ Purchased commissions were abolished. Professional competence and merit replaced
 
 The first Grand Marshal of the Sphere, [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), was an Elven Matriarch who led the practical implementation of these reforms. Her efforts to open recruitment and commissioned appointments met resistance from officers accustomed to imperial privilege and distrust among some opposition veterans. The philosophy remembered as the Voltrune Doctrine of Common Service rejected both imperial pedigree and revolutionary affiliation as measures of professional suitability.
 
+The original occasion of the following maxim is not documented.
+
+<figure class="historical-quotation" id="quotation-voltrune-common-service"><blockquote><p>The uniform belongs to the Sphere, not to the blood of the one who wears it.</p></blockquote><figcaption>— Grand Marshal Lorraine Voltrune, first Grand Marshal of the Archon Sphere. <a href="/Galatonia/articles/lorraine-voltrune/#doctrine-of-common-service">Doctrine of Common Service</a> (biographical account).</figcaption></figure>
+
 A temporary review committee championed by the Archon and her Human advisor gradually developed into [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ), gaining permanent oversight of military administration and officer suitability rather than being established in its modern form by a single founding act.
 
 ### Early military tradition
@@ -138,11 +142,15 @@ At the Fornstein University of Science, the Elven Matriarch [Dr. Levina Lorkurt]
 
 Industrial warfare also prompted debate over the people and institutions required to sustain modern armies. The Elven general [Maereth Voss](/Galatonia/articles/maereth-voss/) (1582–1663 A.Di.), informally known as the Marshal of the Pen, emphasised reliable administration, education and competent personnel. Lieutenant [Samuel Tarson](/Galatonia/articles/samuel-tarson/), a theorist who emerged after the war, questioned the assumption that new machinery alone constituted military progress. He argued that professional education and the ability to sustain equipment mattered as much as equipment itself.
 
+Tarson examined the transformation of military institutions in *The Character of the Modern War*, the demands of supply and education in *The Burden of the Modern Army*, and the limits of technological determinism in *Against the Worship of Machinery*. His [selected writings](/Galatonia/articles/samuel-tarson/#selected-writings) reflect the intellectual challenges of the postwar period rather than a replacement for GHQ doctrine.
+
 The war's institutional and industrial lessons informed subsequent military reform. The [debate over modern warfare](/Galatonia/history/#event-182) of 1686–1700 A.Di. examined the relative roles of infantry, fortifications, mechanisation, artillery and airpower. The [mechanised arms race](/Galatonia/history/#event-186) of 1721–1740 A.Di. further increased the importance of modern equipment, radio communications and specialised support institutions.
 
 Tarson's writings became influential in military education and informed later discussion during the 1686–1700 A.Di. debate. The continuity of military heritage was also visible in the [27th Assault Company](/Galatonia/articles/27th-assault-company/), which inherited the Garuda Rifles' name, records and traditions in 1632 A.Di. The modern company's lineage reaches back to the musket era without implying an unchanged organisation across those centuries.
 
 By 1762 A.Di., infantry remained the foundation of the land-force establishment, while armour, artillery, aviation and other specialist capabilities formed part of its wider military organisation. The contemporary [infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/) preserves the principle of infantry supported by specialised capabilities, despite the transformation of the equipment and institutions employed since the pre-gunpowder period.
+
+The place of armour in this tradition remains a subject of professional debate. Colonel [Ferida Korilane](/Galatonia/articles/ferida-korilane/), an Elven officer with earlier Armoured Company service, argues for greater recognition of the armoured forces in education, procurement and professional life. Her [selected writings](/Galatonia/articles/ferida-korilane/#selected-writings) include *The Independent Value of Armour*, *Beyond the Landship* and *The Forgotten Arm of the Army*. These arguments have not displaced the established infantry-first doctrine.
 
 ## Organisation
 

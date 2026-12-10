@@ -30,9 +30,9 @@ Her reforms encountered resistance among officers accustomed to former privilege
 
 ## Doctrine of Common Service
 
-Voltrune's philosophy is remembered as the Voltrune Doctrine of Common Service. A maxim attributed to her expresses its central principle:
+Voltrune's philosophy is remembered as the Voltrune Doctrine of Common Service. A maxim associated with her reforms expresses its central principle; the original occasion and date are not documented:
 
-> The uniform belongs to the Sphere, not to the blood of the one who wears it.
+<figure class="historical-quotation"><blockquote><p>The uniform belongs to the Sphere, not to the blood of the one who wears it.</p></blockquote><figcaption>— Grand Marshal Lorraine Voltrune, first Grand Marshal of the Archon Sphere.</figcaption></figure>
 
 Her legacy lies in making common military service a practical reality rather than merely a political aspiration. The contemporary [personnel and recruitment system](/Galatonia/articles/archon-military-personnel-and-recruitment/) retains the distinction between professional suitability and racial ancestry. No fixed racial quota is attributed to her reforms.
 

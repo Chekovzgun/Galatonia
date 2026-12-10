@@ -1967,3 +1967,25 @@ for (const asset of le06.assets) {
   assert.ok(original.includes('<title id="title">')&&original.includes('<desc id="desc">'));
   for(const source of asset.sources) assert.ok((await sourceArticle(source)).length>0);
 }
+
+// LE07: quote provenance, named works and rendered source destinations.
+const le07=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-aaf-documents.json',import.meta.url),'utf8'));
+const le07Article=await sourceArticle(le07.article);
+const le07Html=await readFile(new URL('articles/'+le07.article+'/index.html',root),'utf8');
+const le07Bio=await sourceArticle(le07.quote.source);
+assert.ok(le07Bio.includes(le07.quote.text));
+assert.ok(le07Article.includes(le07.quote.text));
+assert.ok(le07Html.includes('id="quotation-voltrune-common-service"'));
+assert.ok(le07Html.includes('href="'+le07.quote.citation+'"'));
+assert.ok((await readFile(new URL('articles/'+le07.quote.source+'/index.html',root),'utf8')).includes('id="'+le07.quote.sourceSection+'"'));
+assert.equal(le07.quote.date,null);
+assert.equal(le07.quote.primaryDocument,null);
+for(const record of le07.records) assert.ok(le07Article.includes(record.added));
+for(const work of le07.works) {
+  const source=await sourceArticle(work.author);
+  const rendered=await readFile(new URL('articles/'+work.author+'/index.html',root),'utf8');
+  assert.ok(rendered.includes('id="'+work.section+'"'));
+  for(const title of work.titles) { assert.ok(source.includes('| *'+title+'* |')); assert.ok(le07Article.includes('*'+title+'*')); }
+  assert.equal(work.publicationDates,null);
+}
+for(const link of le07.originalLinks) assert.ok(le07Article.includes(link));
