@@ -2111,3 +2111,19 @@ for(const record of [...le088.edits,...le088.integrations]) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
   for(const event of record.events) assert.ok(le088Events.some(e=>e.id===event));
 }
+
+// LE09.1: preserve foundational cosmology, historical references and racial distinctions.
+const le091=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-amalgamation.json',import.meta.url),'utf8'));
+const le091Source=await sourceArticle(le091.article);
+const le091Body=le091Source.split(/^---$/m)[2];
+assert.deepEqual(le091Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le091.originalHeadings);
+assert.deepEqual(le091Body.split('\n').filter(l=>l.startsWith('|')).sort(),le091.originalTableRows);
+for(const link of [...le091.originalLinks,...le091.newContextualLinks]) assert.ok(le091Source.includes(link));
+const le091Timeline=JSON.parse(await readFile(new URL('../'+le091.chronologySource,import.meta.url),'utf8'));
+const le091Events=Array.isArray(le091Timeline)?le091Timeline:le091Timeline.events;
+for(const record of [...le091.edits,...le091.integrations]) {
+  assert.ok(le091Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le091Events.some(e=>e.id===event));
+}
+assert.ok(le091Source.includes('The cause of the Closing remains unknown.'));
