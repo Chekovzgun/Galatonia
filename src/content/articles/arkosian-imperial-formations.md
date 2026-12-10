@@ -18,6 +18,7 @@ related:
   - archon-military-identity-and-traditions
   - arkosian-imperial-military-service
   - browncoats
+  - touran-reforms
 ---
 The **Imperial Formations** were the military establishment of the [Arkos Empire](/Galatonia/articles/arkos-empire/). Their origins lay in the military institutions of the Castle domains. Across the imperial period, the Formations evolved towards a predominantly professional standing military while retaining substantial aristocratic influence and racial restrictions.
 
@@ -48,6 +49,8 @@ The officer establishment remained predominantly Elven and closely associated wi
 Professional organisation did not remove the racial and familial barriers to advancement. Enlisted personnel could acquire considerable experience without gaining the opportunities available to members of the established officer class. During the civil wars, portions of the enlisted establishment assisted opposition movements; successive concessions provisionally opened selected appointments to non-Elves.
 
 Elven Clans, collateral lineages and subordinate Houses maintained personal retinues that accompanied their patrons or entered military service alongside them. Often Elven and frequently without formal rank, retainers could exercise informal influence through their patrons, contributing to grievances over authority and accountability.
+
+The [Touran Reforms](/Galatonia/articles/touran-reforms/) secured the first meaningful opening of selected junior commissioned appointments to non-Elven enlisted personnel through demonstrated competence, assessment or exceptional service. Senior command remained predominantly Elven and aristocratic, and purchased commissions persisted.
 
 ## Institutional inheritance
 

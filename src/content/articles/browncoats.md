@@ -13,6 +13,8 @@ related:
   - arkosian-imperial-formations
   - arkos-empire
   - archon-military-identity-and-traditions
+  - touran-reforms
+  - third-arkos-civil-war
 ---
 The **Browncoats** were a historical opposition movement of the Arkos Empire, whose predominant element by the Third Arkos Civil War consisted of disaffected former military veterans. Their informal name referred to their distinctive brown coats. Their origins lay in associations of serving and former enlisted personnel rather than an explicitly revolutionary organisation.
 
@@ -28,9 +30,11 @@ Early associations of serving and former enlisted personnel sought professional 
 
 ## Political transformation
 
-Successive civil wars exposed the limits of imperial military reform. Portions of the enlisted establishment assisted opposition movements, and selected appointments were provisionally opened to non-Elves through successive concessions. The precise progression from early associations to the revolutionary opposition, including their role in the Second Civil War, remains to be established.
+Successive civil wars exposed the limits of imperial military reform. Portions of the enlisted establishment assisted opposition movements, and selected appointments were provisionally opened to non-Elves through successive concessions. The [Touran Reforms](/Galatonia/articles/touran-reforms/) opened selected junior commissioned appointments to non-Elves without eliminating restrictions on higher command or purchased commissions. The precise progression from early associations to the revolutionary opposition, including their role in the Second Civil War, remains to be established.
 
 By the [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.), disgruntled former military veterans constituted the predominant element of the Browncoat rebellion. Human opposition was supported by Gnomish, Dwarven and Elven reformist interests. The Browncoat movement did not encompass every opponent of the Empire or every former imperial soldier.
+
+The principal catalyst of the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) was disproportionate increases in taxation across the racial strata, compounded by the persecution of political dissidents.
 
 ## Historical inheritance
 

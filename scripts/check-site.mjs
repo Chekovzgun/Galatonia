@@ -2324,3 +2324,11 @@ assert.match(as021345Affair,/If grain is so dear in the markets, let them draw u
 assert.match(as021345Affair,/Record of the Municipal Petitions of 685 A.Di./);
 assert.match(as021345Queen,/tighten her political circle and enforce greater insulation/);
 assert.match(as021345War,/heavily decentralised/);
+
+// AS02.13.6–7 — limited concessions and distinguish principal fiscal cause from contributing persecution.
+const as021367Reforms=await sourceArticle('touran-reforms');
+const as021367Inq=await sourceArticle('arkosian-inquisition');
+const as021367War=await sourceArticle('third-arkos-civil-war');
+assert.match(as021367Reforms,/first meaningful opening of commissioned military service to non-Elves/);
+assert.match(as021367Inq,/root out political dissidents as traitors/);
+assert.match(as021367War,/principal cause was the Imperial House's disproportionate increase in taxation across the racial strata/);

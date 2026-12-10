@@ -47,6 +47,8 @@ related:
   - arkosian-imperial-military-service
   - browncoats
   - second-arkos-civil-war
+  - arkosian-human-political-movements
+  - third-arkos-civil-war
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -119,11 +121,15 @@ The [Second Arkos Civil War](/Galatonia/history/#event-100) (686–720 A.Di.) re
 
 An economic crisis precipitated the [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/), exposing accumulated conflicts between economic interdependence, unequal opportunity and entrenched aristocratic privilege.
 
+The end of the Second Civil War generated [Human political parties and dissident movements](/Galatonia/articles/arkosian-human-political-movements/). Successive Queens became increasingly distrustful, and the Inquisition established to root out political dissidents as traitors contributed to the ensuing crisis.
+
 ### Third Arkos Civil War
 
 The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) involved a widespread Human revolt supported by Gnomish, Dwarven and Elven reformist interests. The rebels were informally known as the Browncoats for their distinctive brown coats. By the Third Civil War, disgruntled former military veterans constituted the predominant element of the rebellion. It destroyed the imperial political order.
 
 Algonian support for resistance movements within Arkos formed part of the wider history of Human self-determination. Algonian advisers also assisted Human enclaves in advocating for an improved political position within the emerging Archon Sphere.
+
+The principal cause of the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) was the Imperial House's disproportionate increase in taxation across the racial strata, compounded by political persecution.
 
 ## Foreign relations
 

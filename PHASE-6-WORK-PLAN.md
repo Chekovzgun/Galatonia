@@ -83,3 +83,5 @@ AS02.11.1 CI passed (48544860524). AS02.11.2: approved service contracts, condit
 AS02.11.2 CI passed (48545671620). AS02.13.3: author-approved economic crisis catalyst for Second Civil War integrated; one new article and four reciprocal entries. The proposed Estates Affair, Caelistra Eludo, quotation and precise economic events await author approval. CI pending.
 
 AS02.13.3 CI passed (48546267140). AS02.13.4–5: Estates Affair, Caelistra Eludo, decentralised opposition and Queen Toura's political insulation canonised in three new articles and seven reciprocal entries. Exact wartime and postwar measures and conclusion remain open. CI pending.
+
+AS02.13.4–5 CI passed (48549454682). AS02.13.6–7: Touran concessions, limited non-Elven commissioning, postwar Human political parties, Inquisition and disproportionate taxation as principal cause of Third Civil War canonised in four new articles and eight reciprocal entries. Specific parties, fiscal arrangements, Inquisition remit and war-ending proclamation remain open. CI pending.

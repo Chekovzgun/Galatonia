@@ -18,6 +18,7 @@ related:
   - fornstein
   - arkosian-imperial-civil-service
   - queen-toura
+  - arkosian-inquisition
 ---
 The **Imperial House of Arkos** was the permanent dynastic institution from which the Imperial Matriarch was elected. Established through the victory of Clan Veyrath during the [formation of the Empire](/Galatonia/history/#event-076) (311–375 A.Di.), it developed an identity distinct from its founding Clan. Its ancestry became intertwined with that of the Twelve Great Clans.
 
@@ -50,3 +51,5 @@ The Imperial Matriarch exercised substantive executive authority, but fundamenta
 The Imperial House and the Twelve Great Clans operated in tandem. Kinship reinforced their shared interests without eliminating political rivalry. The collapse of imperial government in 851 A.Di. does not establish the fate of individual members of the House or their descendants. No specific imperial genealogy or succession list is established.
 
 During the Second Civil War, [Queen Toura](/Galatonia/articles/queen-toura/) tightened her political circle and reinforced insulation within Fornstein and the Great Clans. The specific measures and consequences for the imperial constitution remain to be established.
+
+Successive Queens after the Second Civil War became increasingly distrustful of political dissidents. The [Inquisition](/Galatonia/articles/arkosian-inquisition/) was established to root out such dissidents as traitors; its formation backfired and contributed to the final civil war.

@@ -15,6 +15,7 @@ related:
   - government-of-arkos
   - twelve-founding-clans
   - characters-and-historical-figures
+  - touran-reforms
 ---
 **Queen Toura** was the High Elven Imperial Matriarch heading the Imperial House of Arkos at the time of the [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/) (686–720 A.Di.).
 
@@ -28,4 +29,4 @@ The Second Civil War prompted Toura to tighten her political circle and enforce 
 
 The capital had originally been founded to establish a sphere of imperial influence distinct from the Great Clans. Toura's response occurred within that existing constitutional and territorial framework. It did not establish the abolition of Clan authority or an unrestricted imperial monarchy.
 
-The precise security measures, changes to appointments, relations with individual Clans, wartime policies and final settlement remain to be developed. Toura's birth, death, accession, departure from office, lineage and personal motivations are not established. See [Characters and Historical Figures](/Galatonia/articles/characters-and-historical-figures/).
+The [Touran Reforms](/Galatonia/articles/touran-reforms/) offered pragmatic institutional concessions, including the first meaningful opening of selected junior commissioned appointments to non-Elves, while preserving the racial hierarchy. The precise security measures, individual concessions, relations with individual Clans and final settlement remain to be developed. Toura's birth, death, accession, departure from office, lineage and personal motivations are not established. See [Characters and Historical Figures](/Galatonia/articles/characters-and-historical-figures/).

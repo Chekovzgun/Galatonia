@@ -25,6 +25,7 @@ related:
   - arkosian-articles-of-settlement
   - arkosian-imperial-formations
   - queen-toura
+  - arkosian-inquisition
 ---
 The **government of the Arkos Empire** combined a permanent Imperial House, elective imperial leadership and the ancestral authority of the Castle Clans. The Imperial Matriarch governed the Empire with the cooperation of the Twelve Great Clans, while individual Clan Matriarchs retained substantial authority within their domains.
 
@@ -78,3 +79,5 @@ The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished for
 The [First Arkos Civil War](/Galatonia/articles/first-arkos-civil-war/) was principally a conflict over the terms of imperial unification, involving competing aristocratic and territorial interests alongside racial grievances. The [Arkosian Articles of Settlement](/Galatonia/articles/arkosian-articles-of-settlement/) of 430 A.Di. formalised the distribution of executive and territorial authority, taxation and military obligations within the existing constitution. They consolidated imperial rule without abolishing the Veyrath System.
 
 The decentralised Second Civil War prompted [Queen Toura](/Galatonia/articles/queen-toura/) to tighten her political circle and reinforce insulation within Fornstein and the Great Clans. The specific institutional measures and postwar arrangements remain to be established.
+
+The [Inquisition](/Galatonia/articles/arkosian-inquisition/) was created during the later imperial period in response to growing political distrust. Its establishment contributed to the crisis preceding the Third Civil War; the precise legal authority and institutional structure remain unspecified.

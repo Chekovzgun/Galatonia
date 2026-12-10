@@ -16,6 +16,9 @@ related:
   - estates-affair
   - caelistra-eludo
   - queen-toura
+  - touran-reforms
+  - arkosian-human-political-movements
+  - third-arkos-civil-war
 ---
 The **Second Arkos Civil War** (686–720 A.Di.) was the second major internal conflict of the [Arkos Empire](/Galatonia/articles/arkos-empire/). An economic crisis exposed the accumulated tensions of a civilisation whose increasingly interconnected economy operated within an entrenched system of racial and aristocratic privilege.
 
@@ -43,4 +46,4 @@ The conflict was heavily decentralised, with multiple rebel and opposition facti
 
 The [master chronology](/Galatonia/history/#event-100) records renewed disputes over taxation, political authority and racial privilege during 686–720 A.Di. The imperial order survived, but Human opposition and broader dissatisfaction increased. The conflict contributed to the long decline of the Empire's caste-based political institutions.
 
-The precise alignments of civilian and military associations, individual concessions, the mechanisms of the war's conclusion and the specific measures of imperial retrenchment remain open.
+The [Touran Reforms](/Galatonia/articles/touran-reforms/) provided pragmatic concessions, including meaningful but limited access to junior commissioned service for non-Elves, without dismantling the Veyrath System. Human political parties and dissidents emerged after the conflict; see [Arkosian Human Political Movements](/Galatonia/articles/arkosian-human-political-movements/). The subsequent political crisis and disproportionate taxation culminated in the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/). The precise alignments of civilian and military associations, individual reform instruments, mechanisms ending the war and specific measures of retrenchment remain open.
