@@ -1955,7 +1955,8 @@ for(const phrase of ['Many Peoples, One Duty.','One Sphere, Common Service.','I 
 // LE06: validate actual editorial figure assets, metadata and static placement.
 const le06=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-visual-assets.json',import.meta.url),'utf8'));
 for (const asset of le06.assets) {
-  const filename=asset.path.replace(/^public\\//,'');
+  assert.ok(asset.path.startsWith('public/'),'Expected public asset path');
+  const filename=asset.path.slice('public/'.length);
   const html=await readFile(new URL('articles/'+asset.article+'/index.html',root),'utf8');
   const original=await readFile(new URL('../'+asset.path,import.meta.url),'utf8');
   assert.equal(await readFile(new URL(filename,root),'utf8'),original);
