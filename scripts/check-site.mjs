@@ -2468,3 +2468,11 @@ assert.match(as02151,/number, names and boundaries of these subdivisions/);
 assert.match(as02151,/\| Territories \|/);
 assert.match(as02151,/\| Districts \|/);
 assert.match(as02151,/\| Municipalities \|/);
+
+// AS02.15.2–3 — regional safeguards and distinct capital administration.
+assert.match(as02151,/guaranteeing minimum representation to qualifying minority communities/);
+assert.match(as02151,/do not automatically reproduce the national Matriarch Council/);
+assert.match(as02151,/National Capital Territory outside the ordinary territorial framework/);
+const as02153=await sourceArticle('fornstein');
+assert.match(as02153,/Fornstein constitutes the National Capital Territory/);
+assert.match(as02153,/its own elected municipal council/);

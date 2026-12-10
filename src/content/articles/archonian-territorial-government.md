@@ -16,6 +16,7 @@ related:
   - arkosian-settlements-and-urban-society
   - fornstein
   - archonian-constabulary
+  - archonian-electoral-system
 ---
 **Archonian territorial government** combines elected territorial assemblies with nationally appointed professional administrators. The assemblies represent regional interests, while appointed administrators oversee implementation, legal compliance and administrative coordination within the national framework of the [Archon Sphere](/Galatonia/articles/archon-sphere/).
 
@@ -37,10 +38,14 @@ The territorial framework distinguishes territories, districts and municipalitie
 
 Elected territorial assemblies provide political representation, while nationally appointed professional administrators oversee implementation and compliance with national law. The arrangement reflects the broader distinction between political representation and professional administration within the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/).
 
-The number, names and boundaries of these subdivisions, the precise distribution of legislative and fiscal powers, appointment titles, electoral rules, local racial representation requirements and municipal executive arrangements remain unspecified. Electoral districts for the national Council need not coincide with administrative subdivisions; their relationship has not yet been established.
+The number, names and boundaries of these subdivisions, the precise distribution of legislative and fiscal powers, appointment titles, detailed electoral rules and municipal executive arrangements remain unspecified. Electoral districts for the national Council need not coincide with administrative subdivisions; their relationship has not yet been established.
+
+## Regional representation
+
+Territorial Assemblies reflect regional population demographics while guaranteeing minimum representation to qualifying minority communities. Their allocations do not automatically reproduce the national Matriarch Council's fixed 30:25:15:15:15 ratio. The precise qualifying thresholds, seat allocation formula, review procedures and municipal electoral arrangements remain open. This regional framework is distinct from the [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/) for national Council elections.
 
 ## National institutions and local administration
 
 National authority remains with the constitutional institutions of the Sphere. Regional assemblies do not possess independent sovereignty. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) operates nationally through decentralised regional commands rather than independent municipal police forces. The precise arrangements for liaison with elected assemblies and appointed administrators remain open.
 
-[Fornstein](/Galatonia/articles/fornstein/) is the national capital; its precise contemporary administrative status and relationship to the territorial framework remain unspecified. The approved regional atlas and geographical account of the [Archon Territories](/Galatonia/articles/archon-territories/) are unchanged.
+[Fornstein](/Galatonia/articles/fornstein/) constitutes a National Capital Territory outside the ordinary territorial framework, directly answerable to national government while possessing its own elected municipal council. Its boundaries, council composition, precise statutory powers and administrative appointments remain unspecified. The approved regional atlas and geographical account of the [Archon Territories](/Galatonia/articles/archon-territories/) are unchanged.

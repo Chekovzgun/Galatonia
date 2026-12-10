@@ -9,7 +9,7 @@ infobox:
   "Founder": "Imperial House of Arkos"
   "Foundation period": "Middle to later imperial era; exact year unspecified"
   "Historical role": "Directly administered imperial capital"
-  "Contemporary role": "National capital"
+  "Contemporary role": "National capital; National Capital Territory"
 related:
   - arkos-empire
   - imperial-house-of-arkos
@@ -53,4 +53,4 @@ Fornstein is the capital of the central continental civilisation described in [A
 
 The foundation histories of the university and other civilian institutions, the survival or repurposing of imperial buildings, city districts and precise geography remain to be established. The existence of contemporary institutions does not itself establish their imperial ancestry.
 
-The Sphere's general [territorial government](/Galatonia/articles/archonian-territorial-government/) framework combines regional representation and professional administration. Fornstein's precise contemporary administrative status and relationship to ordinary territorial and municipal institutions remain open.
+The Sphere's general [territorial government](/Galatonia/articles/archonian-territorial-government/) framework combines regional representation and professional administration. Fornstein constitutes the National Capital Territory rather than belonging to an ordinary territory. It is directly answerable to the national government while possessing its own elected municipal council. Its special status reflects its distinct historical administrative identity without restoring imperial authority. The precise founding date of this status, boundaries, electoral allocations, municipal appointments and powers remain unspecified.

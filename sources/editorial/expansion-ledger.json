@@ -3652,6 +3652,10 @@
         {
           "source": "Author approvals and clarification, Phase VI AS02.5",
           "decision": "Fornstein was created by the Imperial House in the middle to later imperial era to establish its own sphere of influence and political distinction from the increasingly monolithic Great Clans. It served as directly administered imperial capital and was retained as the capital of the Archon Sphere."
+        },
+        {
+          "source": "Author approval, AS02.15.3",
+          "decision": "Fornstein constitutes a National Capital Territory, directly answerable to national government, with its own elected municipal council."
         }
       ],
       "withheld": [
@@ -4761,7 +4765,8 @@
         "matriarch-council",
         "archon-sphere",
         "great-settlement",
-        "imperial-assembly-of-arkos"
+        "imperial-assembly-of-arkos",
+        "archonian-territorial-government"
       ],
       "workPackage": "AS02.14.3 — electoral and Council constitutional framework",
       "sources": [
@@ -4897,17 +4902,26 @@
         "archonian-civilian-government",
         "arkosian-settlements-and-urban-society",
         "fornstein",
-        "archonian-constabulary"
+        "archonian-constabulary",
+        "archonian-electoral-system"
       ],
       "workPackage": "AS02.15.1 — mixed territorial government",
       "sources": [
         {
           "source": "Author approval, AS02.15.1",
           "decision": "Option C: mixed territorial government with elected assemblies and nationally appointed professional administrators overseeing implementation, legal compliance and coordination; general territorial, district and municipal framework without independent territorial sovereignty."
+        },
+        {
+          "source": "Author approval, AS02.15.2",
+          "decision": "Option C: regional demographic representation with guaranteed minimum representation for qualifying minority communities, rather than national uniform ratios."
+        },
+        {
+          "source": "Author approval, AS02.15.3",
+          "decision": "Fornstein constitutes a National Capital Territory, directly answerable to national government, with its own elected municipal council."
         }
       ],
       "withheld": [
-        "Exact territorial counts, names, borders, capital administrative status, fiscal and legislative powers, electoral mechanisms and racial allocations at territorial level, appointment titles and terms, municipal representation and executive arrangements, police liaison, dates of reforms remain open. No map edits or new border claims."
+        "Exact qualifying thresholds and seat formula, regional census/review arrangements, specific territorial and municipal appointments, fiscal and legislative powers, capital boundaries, special-status establishment date, municipal electoral rules, police liaison and judicial framework remain open. No invented demographic statistics or atlas changes."
       ]
     }
   },
@@ -6160,6 +6174,29 @@
       ],
       "withheld": [
         "Exact territorial counts, names, borders, capital administrative status, fiscal and legislative powers, electoral mechanisms and racial allocations at territorial level, appointment titles and terms, municipal representation and executive arrangements, police liaison, dates of reforms remain open. No map edits or new border claims."
+      ]
+    },
+    "AS02.15.2–3": {
+      "newArticles": [],
+      "revisedArticles": [
+        "archonian-territorial-government",
+        "fornstein",
+        "archon-territories",
+        "archon-sphere",
+        "archonian-electoral-system"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.15.2",
+          "decision": "Option C: regional demographic representation with guaranteed minimum representation for qualifying minority communities, rather than national uniform ratios."
+        },
+        {
+          "source": "Author approval, AS02.15.3",
+          "decision": "Fornstein constitutes a National Capital Territory, directly answerable to national government, with its own elected municipal council."
+        }
+      ],
+      "withheld": [
+        "Exact qualifying thresholds and seat formula, regional census/review arrangements, specific territorial and municipal appointments, fiscal and legislative powers, capital boundaries, special-status establishment date, municipal electoral rules, police liaison and judicial framework remain open. No invented demographic statistics or atlas changes."
       ]
     }
   }

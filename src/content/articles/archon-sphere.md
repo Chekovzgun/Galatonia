@@ -148,7 +148,7 @@ The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) perfor
 
 The [Directorate of State Intelligence (DSI)](/Galatonia/articles/directorate-of-state-intelligence/) was established in response to the First Loretician–Archon War (1274–1282 A.Di.). It reports to the Archon, remains accountable to the Council and performs civilian national security intelligence independently of the Constabulary and General Headquarters.
 
-[Archonian territorial government](/Galatonia/articles/archonian-territorial-government/) combines elected territorial assemblies with nationally appointed professional administrators. Territories, districts and municipalities form the general administrative framework beneath national government; regional representation does not confer independent sovereignty.
+[Archonian territorial government](/Galatonia/articles/archonian-territorial-government/) combines elected territorial assemblies with nationally appointed professional administrators. Territories, districts and municipalities form the general administrative framework beneath national government; regional representation does not confer independent sovereignty. Territorial Assemblies reflect local demographics subject to guaranteed minimum representation for qualifying minorities, rather than replicating the national allocation. Fornstein is a National Capital Territory directly answerable to national government with its own elected municipal council.
 
 ## Population and society
 
