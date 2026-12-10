@@ -23,6 +23,7 @@ related:
   - massacre-of-tavern-bosch
   - public-execution-of-yulia-merenault
   - hawthorn-spears
+  - black-talvoss-guard
 ---
 The **Third Arkos Civil War** (843–851 A.Di.) destroyed the imperial political order of [Arkos](/Galatonia/articles/arkos-empire/). Its principal cause was the Imperial House's disproportionate increase in taxation across the racial strata. The political repression associated with the Inquisition contributed to the outbreak.
 
@@ -53,10 +54,10 @@ The opposition was not politically unified. Hardline Human extremist factions, i
 | Event | Historical significance |
 | --- | --- |
 | [Burning of House Chantelle](/Galatonia/articles/burning-of-house-chantelle/) | Burning of a High Society political House. |
-| [Massacre of Tavern Bosch](/Galatonia/articles/massacre-of-tavern-bosch/) | Predominantly Talvoss-raised Human soldiers of the Black Talvoss Guard killed as alleged race traitors. |
+| [Massacre of Tavern Bosch](/Galatonia/articles/massacre-of-tavern-bosch/) | Retaliatory massacre by survivors of a defeated Browncoat operation against imperial-aligned Talvoss; predominantly Talvoss-raised Human soldiers killed as alleged race traitors. |
 | [Public Execution of Yulia Merenault](/Galatonia/articles/public-execution-of-yulia-merenault/) | Execution of an Elven Civil Education Committee member who had made false promises of greater Human educational opportunities. |
 
-These events illustrate the destruction of aristocratic establishments, racial persecution and political violence within the final civil war. Exact dates and perpetrators are not established; responsibility is not assigned to the Browncoats or other named factions by default.
+These events illustrate the destruction of aristocratic establishments, racial persecution and political violence within the final civil war. Exact dates remain unspecified. The [Black Talvoss Guard](/Galatonia/articles/black-talvoss-guard/) defended Talvoss against the unsuccessful Browncoat operation; surviving Browncoats perpetrated the massacre at Tavern Bosch. Responsibility for the other named incidents remains unspecified.
 
 ## Settlement and succession
 

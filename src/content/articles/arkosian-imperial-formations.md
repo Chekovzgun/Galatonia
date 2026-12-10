@@ -24,6 +24,7 @@ related:
   - aelandra-garuda
   - massacre-of-tavern-bosch
   - battle-of-the-dare-cliffs
+  - black-talvoss-guard
 ---
 The **Imperial Formations** were the military establishment of the [Arkos Empire](/Galatonia/articles/arkos-empire/). Their origins lay in the military institutions of the Castle domains. Across the imperial period, the Formations evolved towards a predominantly professional standing military while retaining substantial aristocratic influence and racial restrictions.
 
@@ -71,6 +72,6 @@ Specific formations, ranks, command arrangements, uniforms, service entitlements
 
 [Isabelle Terio](/Galatonia/articles/isabelle-terio/) served as a Human Sergeant in the Garuda Imperial Formations before becoming a prominent Browncoat leader and later an officer involved in military reconstruction. The Garuda formation's organisation and relationship to the later Garuda Rifles remain unspecified.
 
-The [Massacre of Tavern Bosch](/Galatonia/articles/massacre-of-tavern-bosch/) concerned the Black Talvoss Guard, predominantly Talvoss-raised Humans who were killed as alleged race traitors. The formation's precise organisational relationship to the Imperial Formations remains unspecified.
+The [Massacre of Tavern Bosch](/Galatonia/articles/massacre-of-tavern-bosch/) concerned the Black Talvoss Guard, predominantly Talvoss-raised Humans who were killed as alleged race traitors. The [Black Talvoss Guard](/Galatonia/articles/black-talvoss-guard/) defended imperial-aligned Clan Talvoss against a Browncoat operation. Surviving Browncoats of the defeated force subsequently committed the massacre in retaliation. The formation's precise organisational relationship to the Imperial Formations remains unspecified.
 
 The [Battle of the Dare Cliffs](/Galatonia/articles/battle-of-the-dare-cliffs/) ended in defeat attributable to incompetent Elven leadership. Surviving veterans who later formed the Hawthorn Spears were dishonourably discharged. The precise disciplinary proceedings and formations involved remain unspecified.

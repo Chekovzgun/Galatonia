@@ -2376,3 +2376,10 @@ assert.match(as021314Battle,/incompetent Elven leadership/);
 assert.match(as021314Battle,/dishonourably discharged/);
 assert.match(as021314Spears,/killed Elves without distinction/);
 assert.match(as021314Spears,/exterminated Human opposition groups/);
+
+// AS02.13.15 — explicit attribution of the Tavern Bosch massacre.
+const as021315Guard=await sourceArticle('black-talvoss-guard');
+const as021315Mass=await sourceArticle('massacre-of-tavern-bosch');
+assert.match(as021315Guard,/ended in a Browncoat defeat/);
+assert.match(as021315Mass,/Survivors of the defeated Browncoat force subsequently perpetrated the retaliatory massacre/);
+assert.match(as021315Mass,/command responsibility/);

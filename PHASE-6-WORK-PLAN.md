@@ -97,3 +97,5 @@ AS02.13.11 CI passed (48553764881). AS02.13.12: declaration attributed to Lady A
 AS02.13.12 CI passed (48554742593). AS02.13.13: three author-established wartime incidents and Yulia Merenault biography canonised; four new articles and six reciprocal integrations. Dates, perpetrators and further details remain open. CI pending.
 
 AS02.13.13 CI passed (48555752971). AS02.13.14: Dare Cliffs, Hawthorn Spears and revolutionary infighting canonised in two new articles and five related integrations; date and specific attributions withheld. CI pending.
+
+AS02.13.14 CI passed (48556716848). AS02.13.15: Black Talvoss Guard and corrected Browncoat responsibility for Tavern Bosch, imperial alignment of Talvoss and the failed operation canonised. One new article and six revised articles. Exact date, command responsibility and aftermath remain open. CI pending.

@@ -3419,7 +3419,8 @@
         "garuda-abstention",
         "aelandra-garuda",
         "massacre-of-tavern-bosch",
-        "yulia-merenault"
+        "yulia-merenault",
+        "black-talvoss-guard"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3434,6 +3435,10 @@
         {
           "source": "Author approval, AS02.4, current Phase VI discussion",
           "decision": "Approved all twelve Great Clan reputations as historical spheres of influence rather than exclusive institutional portfolios; individual occupations may differ and Clan fortunes may change."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
         }
       ],
       "withheld": [
@@ -3726,7 +3731,8 @@
         "garuda-abstention",
         "aelandra-garuda",
         "massacre-of-tavern-bosch",
-        "battle-of-the-dare-cliffs"
+        "battle-of-the-dare-cliffs",
+        "black-talvoss-guard"
       ],
       "workPackage": "AS02.11.1 — origins and professionalisation",
       "sources": [
@@ -3749,6 +3755,10 @@
         {
           "source": "Author addition, AS02.13.7",
           "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
         }
       ],
       "withheld": [
@@ -3788,7 +3798,8 @@
         "third-arkos-civil-war",
         "isabelle-terio",
         "garuda-abstention",
-        "hawthorn-spears"
+        "hawthorn-spears",
+        "massacre-of-tavern-bosch"
       ],
       "workPackage": "AS02.11.2 — military service and Browncoat origins",
       "sources": [
@@ -3815,6 +3826,10 @@
         {
           "source": "Author approval and additions, AS02.13.14",
           "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
         }
       ],
       "withheld": [
@@ -4057,7 +4072,8 @@
         "burning-of-house-chantelle",
         "massacre-of-tavern-bosch",
         "public-execution-of-yulia-merenault",
-        "hawthorn-spears"
+        "hawthorn-spears",
+        "black-talvoss-guard"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4092,6 +4108,10 @@
         {
           "source": "Author approval and additions, AS02.13.14",
           "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
         }
       ],
       "withheld": [
@@ -4286,7 +4306,9 @@
         "third-arkos-civil-war",
         "twelve-founding-clans",
         "arkosian-imperial-formations",
-        "hawthorn-spears"
+        "hawthorn-spears",
+        "black-talvoss-guard",
+        "browncoats"
       ],
       "workPackage": "AS02.13.13 — notable wartime events",
       "sources": [
@@ -4297,10 +4319,14 @@
         {
           "source": "Author approval and additions, AS02.13.14",
           "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
         }
       ],
       "withheld": [
-        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+        "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
       ]
     },
     "public-execution-of-yulia-merenault": {
@@ -4382,10 +4408,34 @@
         {
           "source": "Master chronology event-092 and author-established Human lifespan",
           "decision": "Loretician Empire established 567 A.Di.; late imperial veteran battle identified as Loretician rather than Lorelei Conclaves on chronological grounds."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
         }
       ],
       "withheld": [
         "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
+      ]
+    },
+    "black-talvoss-guard": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "massacre-of-tavern-bosch",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "third-arkos-civil-war"
+      ],
+      "workPackage": "AS02.13.15 — Talvoss and Tavern Bosch",
+      "sources": [
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        }
+      ],
+      "withheld": [
+        "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
       ]
     }
   },
@@ -5378,6 +5428,28 @@
       ],
       "withheld": [
         "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
+      ]
+    },
+    "AS02.13.15": {
+      "newArticles": [
+        "black-talvoss-guard"
+      ],
+      "revisedArticles": [
+        "massacre-of-tavern-bosch",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "third-arkos-civil-war",
+        "browncoats",
+        "hawthorn-spears"
+      ],
+      "sources": [
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        }
+      ],
+      "withheld": [
+        "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
       ]
     }
   }

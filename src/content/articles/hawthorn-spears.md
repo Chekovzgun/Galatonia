@@ -24,6 +24,6 @@ The Hawthorn Spears developed an indiscriminately anti-Elven ideology and killed
 
 The revolutionary opposition was politically fragmented. The [Browncoats](/Galatonia/articles/browncoats/) themselves exterminated Human opposition groups regarded as excessively extremist and incompatible with their views, including the Hawthorn Spears. Their destruction is a controversial aspect of the Browncoats' history; opposition to racial extremism does not in itself establish the legitimacy of exterminating rival groups.
 
-The [Massacre of Tavern Bosch](/Galatonia/articles/massacre-of-tavern-bosch/) was a major ideological dividing point between Browncoats and Human racial supremacist factions. No specific responsibility for that massacre is assigned to the Hawthorn Spears on the basis of their ideology alone.
+The [Massacre of Tavern Bosch](/Galatonia/articles/massacre-of-tavern-bosch/) was perpetrated by surviving Browncoats following a defeat against imperial-aligned Talvoss. It was a major ideological dividing point within the revolutionary opposition. Responsibility for that massacre is not assigned to the Hawthorn Spears.
 
 The precise founding date, leaders, membership, individual acts, circumstances of the group's destruction and any direct involvement in other named incidents remain unspecified.
