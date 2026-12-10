@@ -18,6 +18,7 @@ related:
   - 7th-concord-regiment
   - 27th-assault-company
   - 8th-colour-company
+  - valour-barracks
 ---
 The **19th Valour Battalion** is an active infantry battalion of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). Its traditional motto is *Stand Worthy.*
 
@@ -32,3 +33,7 @@ In 1762 A.Di., the formation belongs to the [7th Concord Regiment](/Galatonia/ar
 Selected constituent formations include [27th Assault Company](/Galatonia/articles/27th-assault-company/), [8th Colour Company](/Galatonia/articles/8th-colour-company/). This list is not exhaustive.
 
 Its reference organisation follows the [established formation model](/Galatonia/articles/archon-infantry-battalion/): 1,118 military personnel, excluding seconded Faith Healers. The reference arrangement is not a verified headcount or equipment inventory. The motto does not itself constitute a formal formation honour.
+
+## Military premises
+
+[Valour Barracks](/Galatonia/articles/valour-barracks/) forms part of the military's permanent premises. Facility administration remains distinct from formation command.

@@ -16,6 +16,7 @@ related:
   - archon-military-support-institutions
   - archon-aviation-groups
   - archon-aviation-training-establishments
+  - westmere-air-station
 ---
 The **air station** is a permanent ground establishment of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), responsible for the administration of military aviation facilities and the common services used by flying and training formations. The air station is distinguished from an aviation group: its authority concerns the facilities and personnel assigned to the station rather than ownership of every squadron based there.
 
@@ -39,3 +40,7 @@ The number and composition of ground personnel depend upon the station's scale a
 Ground personnel belong to the same professional military service as flying personnel. They enter through the common personnel system and pursue occupational qualifications appropriate to their appointments. The staff required to maintain hybrid propulsion and other magical equipment do not replace conventional mechanical specialists.
 
 See [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/) for the common support standards. Training establishments may operate from air stations without being identical to station headquarters.
+
+## Military premises
+
+[Westmere Air Station](/Galatonia/articles/westmere-air-station/) forms part of the military's permanent premises. Facility administration remains distinct from formation command.

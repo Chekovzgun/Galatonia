@@ -36,6 +36,7 @@ related:
   - archon-officer-career-development
   - archon-land-forces-training-establishments
   - archon-military-honours-and-decorations
+  - fornstein-defence-house
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -131,3 +132,7 @@ The Loretician–Archon wars and subsequent industrial modernisation transformed
 The precise foundation date of General Headquarters remains unknown.
 
 By 1762 A.Di., General Headquarters forms part of the established Archon military institution. See [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/) and [Military Institutions of the Known World](/Galatonia/articles/military-institutions/) for the contemporary and comparative context.
+
+## Military premises
+
+[Fornstein Defence House](/Galatonia/articles/fornstein-defence-house/) forms part of the military's permanent premises. Facility administration remains distinct from formation command.

@@ -812,6 +812,77 @@
       "withheld": [
         "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
       ]
+    },
+    "AF11": {
+      "status": "initial military installation directory implemented",
+      "newArticles": [
+        "fornstein-defence-house",
+        "valour-barracks",
+        "harrowmere-training-grounds",
+        "westmere-air-station",
+        "stillbank-river-station",
+        "keldran-central-stores",
+        "archon-military-installations"
+      ],
+      "revisedArticles": [
+        "archon-general-headquarters",
+        "19th-valour-battalion",
+        "archon-land-forces-training-establishments",
+        "14th-kestrel-squadron",
+        "archon-air-station-establishments",
+        "6th-lockkeepers-flotilla",
+        "archon-river-stations",
+        "archon-military-support-institutions",
+        "archon-armed-forces",
+        "archon-sphere"
+      ],
+      "decisions": [
+        {
+          "name": "Fornstein Defence House",
+          "established": "1538",
+          "role": "General Headquarters premises",
+          "associated": "archon-general-headquarters",
+          "location": "Fornstein"
+        },
+        {
+          "name": "Valour Barracks",
+          "established": "1635",
+          "role": "Infantry barracks",
+          "associated": "19th-valour-battalion",
+          "location": "Unspecified within Archon Sphere"
+        },
+        {
+          "name": "Harrowmere Training Grounds",
+          "established": "1482",
+          "role": "Military instructional site",
+          "associated": "archon-land-forces-training-establishments",
+          "location": "Unspecified within Archon Sphere"
+        },
+        {
+          "name": "Westmere Air Station",
+          "established": "1618",
+          "role": "Military air station",
+          "associated": "14th-kestrel-squadron",
+          "location": "Unspecified within Archon Sphere"
+        },
+        {
+          "name": "Stillbank River Station",
+          "established": "1672",
+          "role": "Inland military shore establishment",
+          "associated": "6th-lockkeepers-flotilla",
+          "location": "Unspecified within Archon Sphere"
+        },
+        {
+          "name": "Keldran Central Stores",
+          "established": "1588",
+          "role": "Military supply establishment",
+          "associated": "archon-military-support-institutions",
+          "location": "Unspecified within Archon Sphere"
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
     }
   }
 }

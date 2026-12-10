@@ -17,6 +17,7 @@ related:
   - archon-aerial-squadrons-and-flights
   - archon-formation-honours
   - 5th-skylark-aviation-group
+  - westmere-air-station
 ---
 The **14th Kestrel Squadron** is a reconnaissance flying formation of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/). Its name recalls the watchful character of its professional duties. Its traditional motto is *Above the Horizon.*
 
@@ -33,3 +34,7 @@ The [reference squadron organisation](/Galatonia/articles/archon-aerial-squadron
 ## Current parent formation
 
 In 1762 A.Di., the formation belongs to the [5th Skylark Aviation Group](/Galatonia/articles/5th-skylark-aviation-group/). This assignment does not establish its parentage throughout its earlier history.
+
+## Military premises
+
+[Westmere Air Station](/Galatonia/articles/westmere-air-station/) forms part of the military's permanent premises. Facility administration remains distinct from formation command.

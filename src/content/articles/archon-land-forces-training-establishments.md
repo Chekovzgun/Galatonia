@@ -14,6 +14,7 @@ related:
   - archon-military-training-and-education
   - archon-military-personnel-and-recruitment
   - archon-general-headquarters
+  - harrowmere-training-grounds
 ---
 The **training establishments of the Archon Land Forces** prepare personnel for the occupations of the land service, combining the common education of the Armed Forces with professional instruction specific to land formations and supporting institutions.
 
@@ -40,3 +41,7 @@ Occupational qualification is maintained through professional instruction and as
 The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) administer their branch preparation under the common standards of [General Headquarters](/Galatonia/articles/archon-general-headquarters/). Richvern provides common officer education rather than replacing land-service professional preparation. The Land Forces' educational arrangements coexist with the distinct flying and inland-waterway education of the other two services.
 
 Professional qualifications, grade, appointment and service obligations remain separate records within [military personnel administration](/Galatonia/articles/archon-military-personnel-and-recruitment/). See [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) for the common education system.
+
+## Military premises
+
+[Harrowmere Training Grounds](/Galatonia/articles/harrowmere-training-grounds/) forms part of the military's permanent premises. Facility administration remains distinct from formation command.

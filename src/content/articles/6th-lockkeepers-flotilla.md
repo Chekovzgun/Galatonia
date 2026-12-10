@@ -17,6 +17,7 @@ related:
   - archon-maritime-flotillas-and-detachments
   - archon-formation-honours
   - 3rd-stillwater-command
+  - stillbank-river-station
 ---
 The **6th Lockkeepers Flotilla** is a watercraft formation of the inland [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/). Its traditional title reflects the importance of navigable waterways and the infrastructure that supports river transport. Its motto is *The Waters Remain Open.*
 
@@ -33,3 +34,7 @@ The flotilla follows the common [maritime formation organisation](/Galatonia/art
 ## Current parent formation
 
 In 1762 A.Di., the formation belongs to the [3rd Stillwater Waterway Command](/Galatonia/articles/3rd-stillwater-command/). This assignment does not establish its parentage throughout its earlier history.
+
+## Military premises
+
+[Stillbank River Station](/Galatonia/articles/stillbank-river-station/) forms part of the military's permanent premises. Facility administration remains distinct from formation command.

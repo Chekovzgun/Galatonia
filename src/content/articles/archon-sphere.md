@@ -63,6 +63,7 @@ related:
   - archon-land-forces
   - archon-military-manufacturers
   - archon-industrial-supply
+  - archon-military-installations
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/). It is governed by a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -199,3 +200,7 @@ By 1762 A.Di., the Archon Sphere has existed for 910 years. Its multiracial gove
 The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue records the historical and contemporary aircraft associated with the Sphere's military aviation tradition.
 
 The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue describes the historical and contemporary inland military vessels of the Maritime Forces.
+
+## Military premises
+
+Selected military premises, including those in the capital, are described in [Archon Military Installations](/Galatonia/articles/archon-military-installations/).

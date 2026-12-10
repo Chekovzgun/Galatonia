@@ -22,6 +22,7 @@ related:
   - archon-air-station-establishments
   - archon-river-stations
   - archon-industrial-supply
+  - keldran-central-stores
 ---
 The **Archon military support institutions** comprise the administrative and professional establishments responsible for sustaining the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). They encompass conventional logistics, magical equipment support, engineering, medicine and communications across the land, maritime and aerial branches. Support establishments form part of the existing service and formation organisation rather than constituting additional independent service branches.
 
@@ -97,3 +98,7 @@ The land forces possess permanent support companies and specialist formations, w
 The [Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/) is a separate fifth divisional regiment of 2,300 military personnel. The [Corps Sustainment Regiment](/Galatonia/articles/archon-corps-sustainment-regiment/) has 3,160 military personnel. Both contain five permanent [specialised support battalions](/Galatonia/articles/archon-specialised-support-battalions/) with establishments distinct from the standard infantry battalion. The national administrative remit of GHQ remains distinct from the implementation responsibilities of individual support establishments.
 
 The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.
+
+## Military premises
+
+[Keldran Central Stores](/Galatonia/articles/keldran-central-stores/) forms part of the military's permanent premises. Facility administration remains distinct from formation command.

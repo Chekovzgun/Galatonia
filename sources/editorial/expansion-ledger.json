@@ -551,7 +551,8 @@
         "military-institutions",
         "archon-air-station-establishments",
         "archon-river-stations",
-        "archon-industrial-supply"
+        "archon-industrial-supply",
+        "keldran-central-stores"
       ],
       "workPackage": "E01 A09",
       "sources": [
@@ -1757,7 +1758,8 @@
         "archon-aerial-forces",
         "archon-military-support-institutions",
         "archon-aviation-groups",
-        "archon-aviation-training-establishments"
+        "archon-aviation-training-establishments",
+        "westmere-air-station"
       ],
       "workPackage": "AF05.2 — aviation organisation",
       "sources": [
@@ -2062,7 +2064,8 @@
         "archon-maritime-forces",
         "archon-military-support-institutions",
         "archon-waterway-commands",
-        "archon-maritime-training-establishments"
+        "archon-maritime-training-establishments",
+        "stillbank-river-station"
       ],
       "workPackage": "AF06.2 — Maritime Forces organisation",
       "sources": [
@@ -2328,7 +2331,8 @@
         "archon-land-forces",
         "archon-military-training-and-education",
         "archon-military-personnel-and-recruitment",
-        "archon-general-headquarters"
+        "archon-general-headquarters",
+        "harrowmere-training-grounds"
       ],
       "workPackage": "AF08 — military education and career progression",
       "sources": [
@@ -2581,7 +2585,8 @@
         "archon-aerial-forces",
         "archon-aerial-squadrons-and-flights",
         "archon-formation-honours",
-        "5th-skylark-aviation-group"
+        "5th-skylark-aviation-group",
+        "westmere-air-station"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2606,7 +2611,8 @@
         "archon-maritime-forces",
         "archon-maritime-flotillas-and-detachments",
         "archon-formation-honours",
-        "3rd-stillwater-command"
+        "3rd-stillwater-command",
+        "stillbank-river-station"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2630,7 +2636,8 @@
         "archon-named-military-formations",
         "7th-concord-regiment",
         "27th-assault-company",
-        "8th-colour-company"
+        "8th-colour-company",
+        "valour-barracks"
       ],
       "workPackage": "AF10.2 — higher named formations",
       "sources": [
@@ -2829,6 +2836,168 @@
       ],
       "withheld": [
         "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "fornstein-defence-house": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-installations",
+        "archon-general-headquarters"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "valour-barracks": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-installations",
+        "19th-valour-battalion"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "harrowmere-training-grounds": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-installations",
+        "archon-land-forces-training-establishments"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "westmere-air-station": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-installations",
+        "14th-kestrel-squadron",
+        "archon-air-station-establishments"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "stillbank-river-station": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-installations",
+        "6th-lockkeepers-flotilla",
+        "archon-river-stations"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "keldran-central-stores": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-installations",
+        "archon-military-support-institutions"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "archon-military-installations": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-sphere",
+        "fornstein-defence-house",
+        "valour-barracks",
+        "harrowmere-training-grounds",
+        "westmere-air-station",
+        "stillbank-river-station",
+        "keldran-central-stores"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
       ]
     }
   },

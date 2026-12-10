@@ -16,6 +16,7 @@ related:
   - archon-military-support-institutions
   - archon-waterway-commands
   - archon-maritime-training-establishments
+  - stillbank-river-station
 ---
 A **River Station** is a permanent shore establishment of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/). Its responsibilities concern the military landing facilities, workshops and common services associated with inland navigation. It is distinct from a flotilla, whose command administers vessels and their assigned personnel.
 
@@ -39,3 +40,7 @@ A River Station is normally commanded by a Captain or Major according to its sca
 Station personnel possess qualifications appropriate to their own occupations. Conventional mechanical maintenance and mana sustainment remain distinct responsibilities. Faith Healers, where seconded to medical services, remain outside the military personnel establishment.
 
 River Stations operate under [Waterway Commands](/Galatonia/articles/archon-waterway-commands/) and share the wider standards of [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). They may accommodate instructional personnel without assuming the educational authority of the maritime training establishments.
+
+## Military premises
+
+[Stillbank River Station](/Galatonia/articles/stillbank-river-station/) forms part of the military's permanent premises. Facility administration remains distinct from formation command.

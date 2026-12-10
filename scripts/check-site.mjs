@@ -1859,3 +1859,11 @@ const higherAF10=await sourceArticle('archon-named-military-formations');
 for(const id of ["19th-valour-battalion","34th-alder-battalion","12th-ironbound-battalion","41st-thunderbell-battalion","7th-concord-regiment","23rd-thornwood-regiment","3rd-bastion-division","9th-embercrest-division","ii-crownshield-corps","5th-skylark-aviation-group","3rd-stillwater-command"]) assert.ok(higherAF10.includes('/Galatonia/articles/'+id+'/'));
 for(const [id,parent] of [["27th-assault-company","19th-valour-battalion"],["8th-colour-company","19th-valour-battalion"],["11th-rodrot-rifles","34th-alder-battalion"],["19th-valour-battalion","7th-concord-regiment"],["12th-ironbound-battalion","7th-concord-regiment"],["41st-thunderbell-battalion","7th-concord-regiment"],["34th-alder-battalion","23rd-thornwood-regiment"],["7th-concord-regiment","3rd-bastion-division"],["23rd-thornwood-regiment","9th-embercrest-division"],["3rd-bastion-division","ii-crownshield-corps"],["9th-embercrest-division","ii-crownshield-corps"],["14th-kestrel-squadron","5th-skylark-aviation-group"],["6th-lockkeepers-flotilla","3rd-stillwater-command"]]) {assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+parent+'/'));assert.ok((await sourceArticle(parent)).includes('/Galatonia/articles/'+id+'/'));}
 assert.match(await sourceArticle('ii-crownshield-corps'),/not establish an exhaustive corps composition/);
+
+// AF11 — installation directory and distinct site administration.
+const installationsAF11=await sourceArticle('archon-military-installations');
+for(const id of ["fornstein-defence-house","valour-barracks","harrowmere-training-grounds","westmere-air-station","stillbank-river-station","keldran-central-stores"]) assert.ok(installationsAF11.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('fornstein-defence-house'),/located in Fornstein/);
+assert.match(await sourceArticle('westmere-air-station'),/Station administration is distinct/);
+assert.match(await sourceArticle('stillbank-river-station'),/does not constitute a sovereign coastal port/);
+assert.match(await sourceArticle('keldran-central-stores'),/complements rather than replaces organic formation logistics/);

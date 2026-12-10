@@ -54,6 +54,7 @@ related:
   - archon-enlisted-career-progression
   - archon-military-honours-and-decorations
   - archon-named-military-formations
+  - archon-military-installations
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/), responsible for the defence of its territory, sovereignty and national interests. Comprising the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/), the Armed Forces operate under the constitutional authority of the Matriarch Council, with [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) overseeing military administration, mobilisation and coordination between the three services.
 
@@ -298,3 +299,7 @@ The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/
 ## Selected formation histories
 
 Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/).
+
+## Military premises
+
+The permanent premises supporting national administration, training and the three services are described in [Archon Military Installations](/Galatonia/articles/archon-military-installations/).
