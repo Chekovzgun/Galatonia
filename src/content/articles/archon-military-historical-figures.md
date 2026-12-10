@@ -34,7 +34,6 @@ The **distinguished personnel of the Archon Armed Forces** include officers, enl
 | [Dorren Feldrik](/Galatonia/articles/dorren-feldrik/) | Not documented | Master Sergeant; technical specialist |
 | [Elara Renn](/Galatonia/articles/elara-renn/) | Not documented | Second Sergeant; military medical specialist |
 | [Mira Dalen](/Galatonia/articles/mira-dalen/) | 1644–1715 A.Di. | Captain; maritime officer |
-
 | [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/) | Not documented | First Grand Marshal; military integration and racial equality |
 | [Samuel Tarson](/Galatonia/articles/samuel-tarson/) | Not documented | Lieutenant; modern military theorist |
 | [Ferida Korilane](/Galatonia/articles/ferida-korilane/) | Not documented | Colonel; armoured forces advocate |
