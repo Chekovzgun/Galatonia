@@ -1896,7 +1896,7 @@ for (const [id, notes] of Object.entries(ux05Notes.articles)) {
     const segment = source.split(heading + '\n\n')[1].split(/\n(?=#{2,3} )/)[0];
     for (const target of note.targets) {
       assert.ok(segment.includes('/Galatonia/articles/' + target + '/'), id + ': missing section reference ' + target);
-      assert.ok(source.split('\n---\n')[0].includes('  - ' + target + '\n'), id + ': unregistered reference ' + target);
+      assert.ok(source.split('\n---\n')[0].split('\n').includes('  - ' + target), id + ': unregistered reference ' + target);
     }
   }
 }
