@@ -15,6 +15,8 @@ related:
   - veyrath-system
   - imperial-house-of-arkos
   - arkos-empire
+  - imperial-assembly-of-arkos
+  - great-walkout
 ---
 The **Arkosian fiscal crisis** was the principal catalyst of the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) (843–851 A.Di.). The increasing cost of maintaining imperial authority led the Imperial House to pursue additional taxation, with disproportionate increases across the racial strata. The measure was submitted to a vote in which Human representatives possessed disproportionately little voting influence relative to their population.
 
@@ -28,7 +30,7 @@ The increases protected established aristocratic interests while worsening the m
 
 When the taxation decision was called to a vote, Human communities had a limited number of representative votes in comparison to their population size. The Great Clans and Elven representatives held greater voting power. The existence of Human representation therefore did not ensure proportional influence over imperial fiscal policy.
 
-The vote took place within the unequal political order described in [Government of the Arkos Empire](/Galatonia/articles/government-of-arkos/). It is distinct from the established right of the Twelve Great Clans to elect an Imperial Matriarch: no participation by Human representatives in imperial succession is established. The name of the voting body, allocation and selection of representatives, voting rights of Gnomes and Dwarves, exact tally, procedure and date remain to be established.
+The vote took place within the unequal political order described in [Government of the Arkos Empire](/Galatonia/articles/government-of-arkos/). It is distinct from the established right of the Twelve Great Clans to elect an Imperial Matriarch: no participation by Human representatives in imperial succession is established. The vote occurred in the [Imperial Assembly of Arkos](/Galatonia/articles/imperial-assembly-of-arkos/) in 842 A.Di. The proposal passed, precipitating the [Great Walkout](/Galatonia/articles/great-walkout/) by Human representatives and supporting representatives of other peoples. Exact allocations, selection procedures, voting rights, tally and date within the year remain unspecified.
 
 ## Political consequences
 

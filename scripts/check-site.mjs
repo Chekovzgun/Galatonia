@@ -2338,3 +2338,12 @@ const as02138=await sourceArticle('arkosian-fiscal-crisis');
 assert.match(as02138,/reluctant to antagonise the Great Clans/);
 assert.match(as02138,/limited number of representative votes in comparison to their population size/);
 assert.match(as02138,/Great Clans and Elven representatives held greater voting power/);
+
+// AS02.13.9–10 — unequal Assembly, Walkout and Terio's distinct service roles.
+const as02139Assembly=await sourceArticle('imperial-assembly-of-arkos');
+const as021310Walk=await sourceArticle('great-walkout');
+const as021310Terio=await sourceArticle('isabelle-terio');
+assert.match(as02139Assembly,/institutional standing rather than population size/);
+assert.match(as021310Walk,/842 A.Di./);
+assert.match(as021310Terio,/Human Sergeant/);
+assert.match(as021310Terio,/Garuda Imperial Formations/);

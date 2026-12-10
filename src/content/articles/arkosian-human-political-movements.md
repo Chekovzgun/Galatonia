@@ -14,6 +14,7 @@ related:
   - second-arkos-civil-war
   - arkos-empire
   - arkosian-fiscal-crisis
+  - great-walkout
 ---
 Human political parties and dissident movements emerged following the conclusion of the [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/) in 720 A.Di. Their emergence marked the further development of independent Human political organisation beyond the earlier professional and community associations.
 
@@ -24,3 +25,5 @@ The [master chronology](/Galatonia/history/#event-110) records growing demands f
 These parties and dissidents were not necessarily a unified revolutionary organisation, nor were they identical to the Browncoats. Their specific names, programmes, leaders, legal status, organisational relationships and individual wartime roles remain to be established. Their development formed part of the political background to the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/).
 
 The [Arkosian fiscal crisis](/Galatonia/articles/arkosian-fiscal-crisis/) demonstrated the limitations of existing representation: Human representatives received disproportionately few votes relative to their population when the taxation decision was called to a vote, while the Great Clans and Elves held greater voting power. The precise involvement of individual political parties and representatives remains unspecified.
+
+The [Great Walkout](/Galatonia/articles/great-walkout/) of 842 A.Di. and subsequent persecution of opposition representatives contributed to the convergence of previously distinct political grievances before the Third Civil War.

@@ -16,6 +16,7 @@ related:
   - archon-military-historical-figures
   - caelistra-eludo
   - queen-toura
+  - isabelle-terio
 ---
 **Historical figures** are the individually identified people whose actions have shaped the history of the Known World. The following biographies form part of the encyclopaedia of [Galatonia](/Galatonia/articles/galatonia/).
 
@@ -27,6 +28,7 @@ related:
 | [Algion](/Galatonia/articles/algion/) | Sofogos military leader whose campaigns preceded the foundation of the Algonian Tri-City Kingdom in 719 A.Di. |
 | [Lady Caelistra Eludo](/Galatonia/articles/caelistra-eludo/) | Imperial agricultural adviser associated with the Estates Affair of 685 A.Di. |
 | [Queen Toura](/Galatonia/articles/queen-toura/) | Imperial Matriarch associated with political retrenchment during the Second Arkos Civil War. |
+| [Isabelle Terio](/Galatonia/articles/isabelle-terio/) | Former imperial Sergeant, Browncoat leader and officer involved in military reconstruction. |
 
 ### Aurora
 

@@ -19,6 +19,7 @@ related:
   - arkosian-imperial-military-service
   - browncoats
   - touran-reforms
+  - isabelle-terio
 ---
 The **Imperial Formations** were the military establishment of the [Arkos Empire](/Galatonia/articles/arkos-empire/). Their origins lay in the military institutions of the Castle domains. Across the imperial period, the Formations evolved towards a predominantly professional standing military while retaining substantial aristocratic influence and racial restrictions.
 
@@ -59,3 +60,5 @@ The late imperial military provided part of the professional background of the B
 Following the collapse of Arkos, suitable former imperial personnel and Browncoat veterans were incorporated into the reconstructed Archon Armed Forces. Purchased commissions and racial restrictions were abolished without discarding useful military experience. See [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/).
 
 Specific formations, ranks, command arrangements, uniforms, service entitlements and military reforms remain to be established.
+
+[Isabelle Terio](/Galatonia/articles/isabelle-terio/) served as a Human Sergeant in the Garuda Imperial Formations before becoming a prominent Browncoat leader and later an officer involved in military reconstruction. The Garuda formation's organisation and relationship to the later Garuda Rifles remain unspecified.

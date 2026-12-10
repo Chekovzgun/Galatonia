@@ -15,6 +15,7 @@ related:
   - archon-military-identity-and-traditions
   - touran-reforms
   - third-arkos-civil-war
+  - isabelle-terio
 ---
 The **Browncoats** were a historical opposition movement of the Arkos Empire, whose predominant element by the Third Arkos Civil War consisted of disaffected former military veterans. Their informal name referred to their distinctive brown coats. Their origins lay in associations of serving and former enlisted personnel rather than an explicitly revolutionary organisation.
 
@@ -36,8 +37,12 @@ By the [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.),
 
 The principal catalyst of the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) was disproportionate increases in taxation across the racial strata, compounded by the persecution of political dissidents.
 
+## Organised rebel militia
+
+By the Third Civil War, the Browncoats had developed into a highly effective organised rebel militia, drawing substantially upon the experience of former professional soldiers. [Isabelle Terio](/Galatonia/articles/isabelle-terio/), formerly a Human Sergeant of the Garuda Imperial Formations, became one of their prominent leaders. Her attacks against High Elven aristocratic establishments and resources were intended to demonstrate the vulnerability of the aristocracy. The detailed command structure, individual engagements and scope of her authority remain unspecified.
+
 ## Historical inheritance
 
 After the [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di., suitable Browncoat veterans and former imperial personnel entered the reconstructed Archon Armed Forces. The modern institution preserves useful military experience while rejecting purchased commissions and racial restrictions. The Browncoats are part of its historical heritage, not a modern rank or service branch. See [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/).
 
-The exact origin of the brown coats, early association names, historical leaders and the dates and circumstances of radicalisation remain open.
+The exact origin of the brown coats, early association names, other historical leaders and the dates and circumstances of radicalisation remain open.

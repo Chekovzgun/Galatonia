@@ -3189,7 +3189,8 @@
         "mira-dalen",
         "lorraine-voltrune",
         "samuel-tarson",
-        "ferida-korilane"
+        "ferida-korilane",
+        "isabelle-terio"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3523,7 +3524,8 @@
         "arkosian-imperial-formations",
         "queen-toura",
         "arkosian-inquisition",
-        "arkosian-fiscal-crisis"
+        "arkosian-fiscal-crisis",
+        "imperial-assembly-of-arkos"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3713,7 +3715,8 @@
         "archon-military-identity-and-traditions",
         "arkosian-imperial-military-service",
         "browncoats",
-        "touran-reforms"
+        "touran-reforms",
+        "isabelle-terio"
       ],
       "workPackage": "AS02.11.1 — origins and professionalisation",
       "sources": [
@@ -3772,7 +3775,8 @@
         "arkos-empire",
         "archon-military-identity-and-traditions",
         "touran-reforms",
-        "third-arkos-civil-war"
+        "third-arkos-civil-war",
+        "isabelle-terio"
       ],
       "workPackage": "AS02.11.2 — military service and Browncoat origins",
       "sources": [
@@ -3787,6 +3791,14 @@
         {
           "source": "Author addition, AS02.13.7",
           "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+        },
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
         }
       ],
       "withheld": [
@@ -3929,7 +3941,8 @@
         "second-arkos-civil-war",
         "arkosian-imperial-formations",
         "browncoats",
-        "arkosian-human-political-movements"
+        "arkosian-human-political-movements",
+        "imperial-assembly-of-arkos"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -3959,7 +3972,8 @@
         "third-arkos-civil-war",
         "second-arkos-civil-war",
         "arkos-empire",
-        "arkosian-fiscal-crisis"
+        "arkosian-fiscal-crisis",
+        "great-walkout"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -3987,7 +4001,8 @@
         "arkosian-human-political-movements",
         "third-arkos-civil-war",
         "imperial-house-of-arkos",
-        "government-of-arkos"
+        "government-of-arkos",
+        "great-walkout"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4018,7 +4033,9 @@
         "arkosian-human-political-movements",
         "arkosian-inquisition",
         "browncoats",
-        "arkosian-fiscal-crisis"
+        "arkosian-fiscal-crisis",
+        "great-walkout",
+        "isabelle-terio"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4037,6 +4054,14 @@
         {
           "source": "Author approval and addition, Phase VI AS02.13.8",
           "decision": "Increasing cost of imperial military, bureaucracy, Inquisition, infrastructure and security, and reluctance to tax Great Clans more heavily, motivated disproportionate taxation. When called to a vote, Humans had disproportionately few representative votes relative to population; Great Clans and Elves held greater voting power."
+        },
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
         }
       ],
       "withheld": [
@@ -4052,17 +4077,102 @@
         "arkosian-human-political-movements",
         "veyrath-system",
         "imperial-house-of-arkos",
-        "arkos-empire"
+        "arkos-empire",
+        "imperial-assembly-of-arkos",
+        "great-walkout"
       ],
       "workPackage": "AS02.13.8 — fiscal crisis and unequal representation",
       "sources": [
         {
           "source": "Author approval and addition, Phase VI AS02.13.8",
           "decision": "Increasing cost of imperial military, bureaucracy, Inquisition, infrastructure and security, and reluctance to tax Great Clans more heavily, motivated disproportionate taxation. When called to a vote, Humans had disproportionately few representative votes relative to population; Great Clans and Elves held greater voting power."
+        },
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
         }
       ],
       "withheld": [
         "Exact tax rates and instruments, date and name of representative body, appointment or election procedures, Gnomish and Dwarven votes, voting tally, constitutional relation to existing Great Clan agreement and individual positions remain unspecified. No proportional figures or new timeline dates assigned."
+      ]
+    },
+    "imperial-assembly-of-arkos": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "great-walkout",
+        "government-of-arkos",
+        "touran-reforms",
+        "arkosian-fiscal-crisis"
+      ],
+      "workPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        }
+      ],
+      "withheld": [
+        "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+      ]
+    },
+    "great-walkout": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "imperial-assembly-of-arkos",
+        "arkosian-fiscal-crisis",
+        "third-arkos-civil-war",
+        "arkosian-inquisition",
+        "arkosian-human-political-movements"
+      ],
+      "workPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        }
+      ],
+      "withheld": [
+        "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+      ]
+    },
+    "isabelle-terio": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "browncoats",
+        "third-arkos-civil-war",
+        "arkosian-imperial-formations",
+        "characters-and-historical-figures",
+        "archon-military-historical-figures",
+        "archon-armed-forces"
+      ],
+      "workPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        }
+      ],
+      "withheld": [
+        "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
       ]
     }
   },
@@ -4925,6 +5035,39 @@
       ],
       "withheld": [
         "Exact tax rates and instruments, date and name of representative body, appointment or election procedures, Gnomish and Dwarven votes, voting tally, constitutional relation to existing Great Clan agreement and individual positions remain unspecified. No proportional figures or new timeline dates assigned."
+      ]
+    },
+    "AS02.13.9–10": {
+      "newArticles": [
+        "imperial-assembly-of-arkos",
+        "great-walkout",
+        "isabelle-terio"
+      ],
+      "revisedArticles": [
+        "government-of-arkos",
+        "touran-reforms",
+        "arkosian-fiscal-crisis",
+        "third-arkos-civil-war",
+        "arkosian-inquisition",
+        "arkosian-human-political-movements",
+        "browncoats",
+        "arkosian-imperial-formations",
+        "characters-and-historical-figures",
+        "archon-military-historical-figures",
+        "archon-armed-forces"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        }
+      ],
+      "withheld": [
+        "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
       ]
     }
   }

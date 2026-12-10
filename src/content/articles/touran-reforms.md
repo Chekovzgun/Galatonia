@@ -13,6 +13,7 @@ related:
   - arkosian-imperial-formations
   - browncoats
   - arkosian-human-political-movements
+  - imperial-assembly-of-arkos
 ---
 The **Touran Reforms** were the pragmatic institutional concessions associated with [Queen Toura](/Galatonia/articles/queen-toura/) and the conclusion of the [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/) in 720 A.Di. They sought to preserve the Empire by expanding selected professional and economic opportunities without dismantling the Veyrath System. Political retrenchment and aristocratic insulation accompanied these concessions.
 
@@ -27,5 +28,7 @@ Purchased commissions persisted alongside the professional pathway. The reform t
 The reforms expanded opportunities in selected areas of employment, commerce, education and administration while leaving the underlying political hierarchy intact. Their purpose was pragmatic preservation of imperial government rather than abolition of racial stratification. Specific legal provisions and the extent of individual concessions remain to be established.
 
 The conclusion of the Second Civil War also generated [Human political parties and dissident movements](/Galatonia/articles/arkosian-human-political-movements/). Greater professional opportunity did not resolve demands for political equality. For the [Browncoats](/Galatonia/articles/browncoats/) and other military associations, limited commissioned access did not eliminate the grievances associated with racial discrimination and aristocratic privilege.
+
+The [Imperial Assembly of Arkos](/Galatonia/articles/imperial-assembly-of-arkos/) was established as a concession to civilian political demands, but its unequal representation preserved aristocratic supremacy.
 
 The precise mechanism ending the war, any formal proclamation, and individual reform instruments remain unspecified.
