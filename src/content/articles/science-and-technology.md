@@ -85,7 +85,7 @@ The four magical disciplines are Incantation Magic, Formulaic Magic, Inked Magic
 
 Artificial [mana containers](/Galatonia/articles/mana-containers/) enable more advanced technological applications by allowing mana to be stored for later use. Direct mage charging, conversion of natural mana and ley-line extraction are the three documented charging methods.
 
-The presence of magic does not establish that all machinery is magically powered. Both conventional and magical approaches are employed.
+Conventional and magical machinery coexist.
 
 ### Mana regulation and weight reduction
 
@@ -117,7 +117,7 @@ The [first Dwarven mechanised production complexes](/Galatonia/history/#event-10
 
 [Mermaid](/Galatonia/articles/mermaids/) technological traditions include the cultivation and specialised use of aquatic organisms. Biological husbandry supports settlement infrastructure, transport and other applications.
 
-Later Mermaid societies integrate selected mechanical and industrial technologies into their biological systems. These hybrid practices complement rather than replace biological technology.
+Later Mermaid societies supplement biological technology with selected mechanical and industrial systems.
 
 ## Communications and computing
 
@@ -129,7 +129,7 @@ Later Mermaid societies integrate selected mechanical and industrial technologie
 
 The [Aux Letter Sender was developed](/Galatonia/history/#event-074) by Gnomish engineers between 260 and 340 A.Di. It magically links sheets of paper across distance and transformed communication within the Cradle.
 
-The Aux Computer developed from Gnomish communication and information-management practices. Its development encompassed the subdivision, search, sorting, storage, independent retention and verification of information, leading ultimately to computation.
+The Aux Computer evolved from Gnomish information management: subdivision, search, sorting, storage, independent retention and verification preceded computation.
 
 [Formulaic Computation](/Galatonia/articles/formulaic-computation/) developed in Archon academia as a flexible form of mathematical processing using mana. Its practitioner-directed approach is distinct from the permanent inscription-based information processing of the Aux Computer. Both require their users to interpret the resulting information.
 
@@ -157,7 +157,7 @@ Dwarven railway propulsion developed from steam boilers to include ink-assisted 
 
 Dwarven experiments with self-propelled road vehicles preceded the [first practical Dwarven automobile](/Galatonia/history/#event-146) in 1368 A.Di. Automobiles were developed for surface transport and subsequently adopted by other civilisations.
 
-Their development drew upon the miniaturisation of Dwarven locomotive engines. The safety and maturity of underground railway networks encouraged automobile development for short-distance surface transport. Other civilisations subsequently established their own automotive industries.
+Miniaturised Dwarven locomotive engines enabled short-distance surface transport, complementing mature underground railways. Other civilisations subsequently established automotive industries.
 
 ### Aviation
 
@@ -175,6 +175,6 @@ Gnomish magical flight employs weightlessness inscriptions and mana propulsion, 
 
 Gnomish inventors [developed gunpowder](/Galatonia/history/#event-131) in 1127 A.Di., inaugurating the [Age of Gunpowder](/Galatonia/articles/age-of-gunpowder/). Gunpowder has applications in mining, construction, excavation and warfare.
 
-Increasing technical exchange among Gnomish, Dwarven and Elven practitioners accelerated developments in machinery, materials and production. See [Industrial Development and Technical Exchange](/Galatonia/articles/industrial-development-and-technical-exchange/) for the wider historical synthesis. Later industrial expansion brought wider use of railways, automobiles, electrical systems, communications networks and increasingly sophisticated manufacturing.
+Technical exchange among Gnomish, Dwarven and Elven practitioners accelerated advances in machinery, materials and production. Later expansion brought railways, automobiles, electrical systems, communications networks and increasingly sophisticated manufacturing into wider use.
 
 In [1762 A.Di.](/Galatonia/articles/galatonia-in-1762/), the different civilisations possess distinct industrial traditions, political arrangements and geographical circumstances.

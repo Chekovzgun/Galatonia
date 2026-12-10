@@ -48,7 +48,7 @@ The **Archon Land Forces** are the land warfare branch of the [Archon Armed Forc
 
 Descended from the Imperial Formations of the Arkos Empire, the Land Forces were reorganised following the Third Arkos Civil War and the foundation of the Archon Sphere in 852 A.Di. Their development has been shaped particularly by the two Loretician–Archon Wars, which transformed the army from its pre-gunpowder origins into a modern industrial fighting force without displacing infantry from its central role.
 
-By 1762 A.Di., the Land Forces maintain a professional multiracial army organised around permanent regiments and divisions, supported by specialised formations. Their approach to military organisation reflects centuries of experience integrating conventional engineering, magical technology and the martial traditions of the Sphere's constituent peoples.
+By 1762 A.Di., a professional multiracial army organised around permanent regiments and divisions combines conventional engineering, magical technology and the martial traditions of the Sphere's peoples.
 
 ## History
 
@@ -144,7 +144,7 @@ The army recruits through the common voluntary contractual system of the Armed F
 
 The Land Forces maintain occupational qualifications appropriate to infantry, engineering, armour, artillery, administration and technical support. These qualifications are distinct from military rank. Training and personnel administration follow common GHQ standards, with branch-specific professional preparation.
 
-The [Archon Land Forces Training Establishments](/Galatonia/articles/archon-land-forces-training-establishments/) provide the branch-specific preparation required for land-service occupations.
+Branch-specific preparation is provided through the Land Forces Training Establishments.
 
 Further detail on military recognition appears in [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).
 
@@ -154,7 +154,7 @@ Further detail on military recognition appears in [Archon Formation Honours](/Ga
 
 Archon military equipment combines conventional mechanical engineering with selective magical applications. The Ka12 RICA rifle and Ka279 RAW and Ka7 RHA machine guns belong to the army's infantry equipment tradition. Armoured vehicles receive the F designation. Fa tanks are the core domestically produced models, Fc tanks are procured from foreign nations for particular requirements, and Fx vehicles are experimental designs retained in specialised service without widespread adoption. These crewed vehicles are distinct from Gnomish remotely operated military Golems; the Loretician designation Vaelthir belongs to a separate national equipment tradition. Many retain the character of early industrial-war armour, reflecting the army's infantry-support tradition. Anti-personnel field guns predominate in their armament, and cannon-equipped variants generally employ short-barrelled cannons intended for short-range work.
 
-Towed artillery predominates in the army's artillery tradition. Formulaic Magic appears in artillery sighting systems, and selected applications of Inked Magic assist with mechanical equipment. The army employs conventional radio for voice communications and isolated military Aux networks for written communications and administration. See [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) for the equipment collection.
+Towed artillery predominates, with Formulaic Magic for sighting and Inked Magic assisting mechanical equipment. Conventional radio carries voice communications; isolated military Aux networks carry written communications and administration.
 
 The army's mainstay domestic armoured vehicles are the [Fa-33 Iron Hull](/Galatonia/articles/fa-33-iron-hull/), [Fa-42 Boars](/Galatonia/articles/fa-42-boars/) and [Fa-97c](/Galatonia/articles/fa-97c/). The Fa-97c continues the lineage of the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), the first Archon tank designed by Dr. Levina Lorkurt at the Fornstein University of Science.
 
@@ -170,4 +170,4 @@ Conventional medical personnel are supplemented by independently seconded Faith 
 
 *Main article: [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/)*
 
-Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [27th Assault Company](/Galatonia/articles/27th-assault-company/), [Garuda Rifles](/Galatonia/articles/garuda-rifles/), [11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/), [8th Colour Company](/Galatonia/articles/8th-colour-company/).
+Selected histories include the [27th Assault Company](/Galatonia/articles/27th-assault-company/), its predecessor the [Garuda Rifles](/Galatonia/articles/garuda-rifles/), the [11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/) and the [8th Colour Company](/Galatonia/articles/8th-colour-company/).

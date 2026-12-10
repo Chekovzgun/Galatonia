@@ -1900,3 +1900,14 @@ for (const [id, notes] of Object.entries(ux05Notes.articles)) {
     }
   }
 }
+
+// UX06: verify that catalogue data removed from flagship pages remains verbatim in specialist entries.
+const ux06 = JSON.parse(await readFile(new URL('../sources/editorial/phase-4-condensation.json', import.meta.url),'utf8'));
+for (const [id, record] of Object.entries(ux06.articles)) {
+  assert.ok(record.after < record.before, id + ': condensed');
+  const current = await sourceArticle(id);
+  for (const edit of record.edits) if (edit.destination) {
+    const detail = await sourceArticle(edit.destination);
+    for (const row of edit.rows) assert.ok(detail.includes(row), id + ': retained catalogue row');
+  }
+}

@@ -229,7 +229,7 @@ Field Army Headquarters is an establishment of staff appointments, normally acco
 
 The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) constitute the inland-waterway service of the landlocked Archon Sphere. The Mesomaic buffer zone and coastal possessions separate the Sphere from the ocean. Its maritime branch therefore administers river patrol craft, transports, barges and engineering vessels rather than an ocean-going fleet based in sovereign coastal ports.
 
-The service maintains watercraft formations, inland shore establishments, technical personnel and professional qualifications. Watercraft are organised in detachments or flotillas according to their institutional requirements. Their shore establishments administer workshops, storage, landing facilities and training. The branch developed from inherited waterborne support responsibilities and the later industrialisation of transport. Its responsibilities include inland-waterway security, waterborne military transportation, inspection within assigned authority and support for land-force river crossings. GHQ coordinates these responsibilities with the other service branches. Foreign maritime access depends on arrangements with the relevant territorial authorities.
+The service organises watercraft into detachments or flotillas, supported by inland shore establishments, workshops, storage, landing facilities and training. Developed from waterborne support and industrial transport, it provides inland-waterway security, transport, authorised inspection and river-crossing support. Foreign maritime access requires arrangements with the relevant territorial authorities; GHQ coordinates the services.
 
 Maritime Forces Headquarters administers the Waterway Commands, which coordinate flotillas and River Stations. Vessel complements and shore establishments vary according to professional responsibilities; see [Archon Waterway Commands](/Galatonia/articles/archon-waterway-commands/).
 
@@ -239,7 +239,7 @@ Maritime Forces Headquarters administers the Waterway Commands, which coordinate
 
 The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) constitute the distinct aviation service of the Sphere. Their historical development followed the emergence of powered aviation in 1551–1575 A.Di., the Air War of 1616 A.Di. and the subsequent consolidation of military aviation administration. The service draws on the Archon hybrid propeller-driven Volume Engine tradition. Its flying hierarchy comprises flights, squadrons and aviation groups under Aerial Forces Headquarters. The reference squadron contains three flights of three aircraft each; specialist establishments may vary. Ground support and training are administered through distinct air station and instructional establishments.
 
-The service's responsibilities encompass air defence, reconnaissance, aerial support, military transportation and aviation administration. Flying formations are distinguished from airfield, technical and training establishments. Squadrons constitute the principal flying formations, with groups providing higher administrative coordination. The service includes flying personnel and the professional ground personnel necessary to administer and sustain aviation. Its administrative identity remains distinct from that of the land forces, while GHQ coordinates its responsibilities with the other services.
+The service provides air defence, reconnaissance, aerial support, military transportation and aviation administration. Flying and ground personnel serve within distinct flying, airfield, technical and training establishments; GHQ coordinates inter-service responsibilities.
 
 ## Personnel and recruitment
 
@@ -249,7 +249,7 @@ The regular military establishment recruits volunteers through contractual servi
 
 Commissioned officers enter through the [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/) or through direct-entry recruitment. The academy pathway carries a five-year military service bond. Direct-entry officers undertake an initial five-year contract and may pursue military-sponsored education; completion adds a further three years to their existing bond. Professional assessment and education distinguish entry into commissioned service from the former imperial practice of purchasing appointments.
 
-GHQ oversees common personnel standards and officer suitability, while service authorities administer branch-specific requirements. No racial bars restrict service or commissioned rank. Professional qualifications, military grade and contractual obligations remain distinct. See [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/) for the detailed institutional arrangements.
+GHQ oversees personnel standards and officer suitability; service authorities administer branch requirements. No racial bars restrict service or commissioned rank. Qualifications, grade and contractual obligations remain distinct.
 
 | Entry pathway | Service obligation |
 | --- | --- |
@@ -266,9 +266,9 @@ Selection, occupational qualification and appointment are separate processes. En
 
 *Further information: [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/)*
 
-The Armed Forces maintain a common framework of initial recruit education, occupational qualifications, leadership preparation and continuing professional development. GHQ oversees institutional training and doctrine, while service authorities administer their own professional instructional requirements. Initial education establishes common military obligations and standards; specialist preparation reflects the requirements of individual occupations and services.
+GHQ oversees common recruit education, occupational qualifications, leadership preparation, continuing professional development and doctrine. Individual services administer specialist instruction.
 
-Richvern Military Academy is a principal institution of officer education alongside direct-entry professional preparation. Commissioned and enlisted personnel continue developing professional qualifications throughout their careers. Military grade, qualification and suitability for appointment remain distinct. See [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) for the institutional framework.
+Richvern Military Academy and direct-entry preparation provide officer education. Military grade, qualification and suitability for appointment remain distinct.
 
 Enlisted personnel develop their professional qualifications and leadership responsibilities through the arrangements described in [Archon Enlisted Career Progression](/Galatonia/articles/archon-enlisted-career-progression/).
 
@@ -306,7 +306,7 @@ For the general industrial context, see [Science and Technology of the Known Wor
 
 *Further information: [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/)*
 
-The [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) reflect the reconstruction of the Imperial Formations and integration of Browncoat veterans. Professional merit, racial equality, institutional integration, unity and continuity define the common identity of the three service branches. The military emblem incorporates crossed swords beneath a golden shield bearing an oak wreath and central star. Rank and appointment insignia are distinct from the common emblem.
+Professional merit, racial equality, unity and continuity underpin the common identity inherited from the Imperial Formations and Browncoat veterans. The emblem depicts crossed swords beneath a golden shield with an oak wreath and central star, distinct from rank and appointment insignia.
 
 Enlisted and commissioned personnel maintain separate shoulder insignia within the common grade system. The historical inheritance is preserved through institutional education and remembrance rather than hereditary military privilege. Recognition of service and professional distinction is separate from promotion or appointment.
 
@@ -326,21 +326,19 @@ The Archon military distinguishes institutional administration, service branches
 
 The contemporary institutional reference year is 1762 A.Di. See [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/) for the wider political and technological setting.
 
-The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue records the historical and contemporary aircraft associated with the Sphere's military aviation tradition.
-
-The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue describes the historical and contemporary inland military vessels of the Maritime Forces.
+The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) and [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogues cover historical and contemporary equipment.
 
 ## Selected formation histories
 
 *Main article: [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/)*
 
-Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/).
+The register records active formations and their historical predecessors, including inherited traditions.
 
 ## Military premises
 
 *Main article: [Archon Military Installations](/Galatonia/articles/archon-military-installations/)*
 
-The permanent premises supporting national administration, training and the three services are described in [Archon Military Installations](/Galatonia/articles/archon-military-installations/).
+Permanent premises support national administration, training, supply and the three services.
 
 ## Historical accounts
 
