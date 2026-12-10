@@ -329,3 +329,28 @@ footer > div { flex-wrap: wrap; }
   .article-contents ul { max-height: min(48vh, 24rem); overflow-y: auto; overscroll-behavior: contain; }
 }
 @media print { .article-contents-jump { display: none !important; } }
+
+/* Phase IV UX04 — concise facts and optional disclosure for long reference tables. */
+.article-facts-more > summary { min-height: 44px; padding: .65rem .75rem; border-top: 1px solid var(--rule); color: var(--accent); font: 600 .85rem/1.45 var(--sans); }
+.article-facts-more > dl { margin: 0; }
+.article-side dl div { padding-block: .42rem; }
+.article-side dl div:nth-child(odd) { background: var(--tint); }
+.article-side .article-facts-more dl div:nth-child(odd) { background: var(--surface); }
+.article-side .article-facts-more dl div:nth-child(even) { background: var(--tint); }
+.article-long-table { margin: .8rem 0 1rem; border: 1px solid var(--line); border-radius: .2rem; min-width: 0; }
+.article-long-table > summary { padding: .65rem .75rem; min-height: 44px; color: var(--accent); font: 600 .9rem/1.4 var(--sans); background: var(--tint); overflow-wrap: anywhere; }
+.article-long-table .article-table-scroll { margin: 0; }
+.article-long-table .article-table-hint { padding: .35rem .6rem 0; margin: 0; }
+.article-long-table .article-table-scroll table { border-collapse: collapse; }
+.article-body .prose table tbody tr:nth-child(even) { background: color-mix(in srgb, var(--tint) 45%, var(--surface)); }
+.article-body .prose table th { vertical-align: top; }
+.article-body .prose table td { vertical-align: top; }
+.article-facts-more > summary:focus-visible, .article-long-table > summary:focus-visible { outline-offset: -3px; }
+@media screen and (max-width: 899px) {
+  .article-side dl div { grid-template-columns: minmax(0, 40%) minmax(0,1fr); gap: .45rem; padding: .38rem .6rem; }
+  .article-side dt, .article-side dd { font-size: .86rem; line-height: 1.4; }
+  .article-side figure { padding: .55rem; }
+  .article-body .prose table th, .article-body .prose table td { padding: .4rem .5rem; }
+  .article-body .prose table { line-height: 1.45; }
+}
+@media print { .article-facts-more > summary, .article-long-table > summary { display: none; } }

@@ -66,7 +66,47 @@ export async function checkReadingModes(browser,origin,base) {
     assert.equal(await toc.evaluate(n=>n.open),true);
     await page.keyboard.press('Space');
     assert.equal(await toc.evaluate(n=>n.open),false);
+    // UX04 desktop: full factual and tabular references remain visible initially.
+    await go('articles/fa-97-pattern-landship/');
+    await page.locator('.article-layout[data-references-ready="true"]').waitFor();
+    assert.equal(await page.locator('.article-side dt').count(),14);
+    assert.equal(await page.locator('.article-facts-more').evaluate(n=>n.open),true);
+    await go('articles/archon-named-military-formations/');
+    await page.locator('.article-layout[data-references-ready="true"]').waitFor();
+    assert.ok(await page.locator('.article-long-table').count()>0);
+    assert.equal(await page.locator('.article-long-table').evaluateAll(nodes=>nodes.every(n=>n.open)),true);
     await page.setViewportSize({width:390,height:844});
+    await go('articles/fa-97-pattern-landship/');
+    await page.locator('.article-layout[data-references-ready="true"]').waitFor();
+    const factDisclosure=page.locator('.article-facts-more');
+    assert.equal(await page.locator('.article-side > dl > div').count(),5);
+    assert.equal(await factDisclosure.locator('dt').count(),9);
+    assert.equal(await factDisclosure.evaluate(n=>n.open),false);
+    await factDisclosure.locator('summary').focus();
+    await page.keyboard.press('Enter');
+    assert.equal(await factDisclosure.evaluate(n=>n.open),true);
+    assert.ok(await factDisclosure.getByText('8 km/h',{exact:true}).isVisible());
+    await page.screenshot({path:resolve(directory,'mobile-expanded-facts.png'),animations:'disabled'});
+    await page.keyboard.press('Space');
+    assert.equal(await factDisclosure.evaluate(n=>n.open),false);
+    await go('articles/archon-sphere/');
+    await page.locator('.article-layout[data-references-ready="true"]').waitFor();
+    assert.equal(await page.locator('.article-facts-more').count(),0);
+    assert.equal(await page.locator('.article-side dt').count(),6);
+    await go('articles/archon-named-military-formations/');
+    await page.locator('.article-layout[data-references-ready="true"]').waitFor();
+    const longTable=page.locator('.article-long-table').first();
+    assert.equal(await longTable.evaluate(n=>n.open),false);
+    await longTable.evaluate(n=>{const section=n.closest('.article-section');if(section)section.open=true;});
+    const rowCount=await longTable.locator('tbody tr').count();
+    assert.ok(rowCount>=10);
+    await longTable.locator('summary').click();
+    assert.equal(await longTable.evaluate(n=>n.open),true);
+    assert.equal(await longTable.locator('tbody tr').count(),rowCount);
+    assert.ok(await longTable.locator('table').isVisible());
+    await page.screenshot({path:resolve(directory,'mobile-expanded-reference-table.png'),animations:'disabled'});
+    await page.evaluate(()=>{window.dispatchEvent(new Event('beforeprint'));window.dispatchEvent(new Event('afterprint'));});
+    assert.equal(await longTable.evaluate(n=>n.open),true);
     await go('articles/archon-armed-forces/');
     await page.locator('.prose[data-sections-ready="true"]').waitFor();
     const panels=page.locator('.prose details.article-section');
@@ -143,6 +183,10 @@ export async function checkReadingModes(browser,origin,base) {
     assert.equal(await p.locator('.theme').isVisible(),false);
     assert.ok(await p.locator('.article-body').isVisible());
     await p.screenshot({path:resolve(directory,'no-js-mobile.png')});
+    assert.equal((await p.goto(origin+base+'articles/fa-97-pattern-landship/')).status(),200);
+    assert.equal(await p.locator('.article-side dt').count(),14);
+    assert.equal(await p.locator('.article-facts-more').count(),0);
+    assert.ok(await p.locator('.article-side').getByText('8 km/h',{exact:true}).isVisible());
     console.log('Verified readable article and native navigation fallback without JavaScript.');
   } finally {await nojs.close();}
 }

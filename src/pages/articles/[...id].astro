@@ -255,4 +255,68 @@ const hasSide = Boolean(data.figure || facts.length);
     contentsNav.dataset.navigationReady = 'true';
   }
 
+  // UX04: preserve every fact and table row, progressively disclose only lengthy panels.
+  const compactScreen = matchMedia('(max-width: 899px)');
+  const referenceDisclosures: HTMLDetailsElement[] = [];
+  const factsList = document.querySelector<HTMLDListElement>('.article-side > dl');
+  if (factsList) {
+    const rows = Array.from(factsList.children);
+    if (rows.length > 6) {
+      const more = document.createElement('details');
+      more.className = 'article-facts-more';
+      more.open = !compactScreen.matches;
+      const label = document.createElement('summary');
+      label.textContent = 'Additional facts (' + (rows.length - 5) + ')';
+      label.setAttribute('data-pagefind-ignore', 'all');
+      const extra = document.createElement('dl');
+      for (const row of rows.slice(5)) extra.append(row);
+      more.append(label, extra);
+      factsList.after(more);
+      referenceDisclosures.push(more);
+    }
+  }
+  for (const wrapper of document.querySelectorAll<HTMLElement>('.article-table-scroll')) {
+    const table = wrapper.querySelector<HTMLTableElement>('table');
+    if (!table) continue;
+    const count = Array.from(table.tBodies).reduce((total, body) => total + body.rows.length, 0);
+    if (count < 10) continue;
+    const disclosure = document.createElement('details');
+    disclosure.className = 'article-long-table';
+    disclosure.open = !compactScreen.matches;
+    const label = document.createElement('summary');
+    label.textContent = (table.caption?.textContent?.trim() || 'Reference table') + ' (' + count + ' rows)';
+    label.setAttribute('data-pagefind-ignore', 'all');
+    const hint = wrapper.previousElementSibling;
+    wrapper.before(disclosure);
+    disclosure.append(label);
+    if (hint?.classList.contains('article-table-hint')) disclosure.append(hint);
+    disclosure.append(wrapper);
+    referenceDisclosures.push(disclosure);
+  }
+  if (referenceDisclosures.length) {
+    // Preserve reader choice across ordinary resizes; only printing opens every reference.
+    let referencePrintState: boolean[] = [];
+    window.addEventListener('beforeprint', () => {
+      referencePrintState = referenceDisclosures.map(panel => panel.open);
+      referenceDisclosures.forEach(panel => panel.open = true);
+    });
+    window.addEventListener('afterprint', () => referenceDisclosures.forEach((panel, index) => panel.open = referencePrintState[index] ?? panel.open));
+    function revealReferenceFragment() {
+      if (!location.hash) return;
+      let id: string;
+      try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+      const target = document.getElementById(id);
+      const reference = target?.closest<HTMLDetailsElement>('.article-long-table, .article-facts-more');
+      if (reference && target) {
+        reference.open = true;
+        const section = reference.closest<HTMLDetailsElement>('.article-section');
+        if (section) section.open = true;
+        requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
+      }
+    }
+    window.addEventListener('hashchange', revealReferenceFragment);
+    revealReferenceFragment();
+  }
+  document.querySelector<HTMLElement>('.article-layout')?.setAttribute('data-references-ready', 'true');
+
 </script>
