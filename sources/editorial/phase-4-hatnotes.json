@@ -1,0 +1,328 @@
+{
+  "baseline": "aa051bfc5afde3566708f364a73da16e09f375a2",
+  "purpose": "Curated section references; original prose and related metadata retained.",
+  "articles": {
+    "archon-armed-forces": [
+      {
+        "heading": "History",
+        "label": "Further information",
+        "targets": [
+          "first-loretician-archon-war",
+          "second-loretician-archon-war"
+        ]
+      },
+      {
+        "heading": "Reconstruction and professionalisation",
+        "label": "Further information",
+        "targets": [
+          "lorraine-voltrune"
+        ]
+      },
+      {
+        "heading": "Central military administration",
+        "label": "Main article",
+        "targets": [
+          "archon-general-headquarters"
+        ]
+      },
+      {
+        "heading": "Land forces",
+        "label": "Main article",
+        "targets": [
+          "archon-land-forces"
+        ]
+      },
+      {
+        "heading": "Land forces",
+        "label": "Further information",
+        "targets": [
+          "archon-infantry-doctrine"
+        ]
+      },
+      {
+        "heading": "Maritime forces",
+        "label": "Main article",
+        "targets": [
+          "archon-maritime-forces"
+        ]
+      },
+      {
+        "heading": "Aerial forces",
+        "label": "Main article",
+        "targets": [
+          "archon-aerial-forces"
+        ]
+      },
+      {
+        "heading": "Personnel and recruitment",
+        "label": "Main article",
+        "targets": [
+          "archon-military-personnel-and-recruitment"
+        ]
+      },
+      {
+        "heading": "Training and education",
+        "label": "Main article",
+        "targets": [
+          "archon-military-training-and-education"
+        ]
+      },
+      {
+        "heading": "Training and education",
+        "label": "Further information",
+        "targets": [
+          "richvern-military-academy"
+        ]
+      },
+      {
+        "heading": "Military support institutions",
+        "label": "Main article",
+        "targets": [
+          "archon-military-support-institutions"
+        ]
+      },
+      {
+        "heading": "Equipment traditions",
+        "label": "Main article",
+        "targets": [
+          "archon-military-equipment"
+        ]
+      },
+      {
+        "heading": "Military identity and traditions",
+        "label": "Main article",
+        "targets": [
+          "archon-military-identity-and-traditions"
+        ]
+      },
+      {
+        "heading": "Military identity and traditions",
+        "label": "Further information",
+        "targets": [
+          "archon-military-honours-and-decorations"
+        ]
+      },
+      {
+        "heading": "Ranks and uniforms",
+        "label": "Main article",
+        "targets": [
+          "archon-military-ranks-and-uniforms"
+        ]
+      },
+      {
+        "heading": "Selected formation histories",
+        "label": "Main article",
+        "targets": [
+          "archon-named-military-formations"
+        ]
+      },
+      {
+        "heading": "Military premises",
+        "label": "Main article",
+        "targets": [
+          "archon-military-installations"
+        ]
+      },
+      {
+        "heading": "Historical accounts",
+        "label": "Further information",
+        "targets": [
+          "archon-military-historical-figures"
+        ]
+      }
+    ],
+    "archon-land-forces": [
+      {
+        "heading": "Doctrine and military culture",
+        "label": "Main article",
+        "targets": [
+          "archon-infantry-doctrine"
+        ]
+      },
+      {
+        "heading": "Regiments, divisions and corps",
+        "label": "Further information",
+        "targets": [
+          "archon-regiment",
+          "archon-division",
+          "archon-corps-and-field-army-headquarters"
+        ]
+      },
+      {
+        "heading": "Personnel and training",
+        "label": "Further information",
+        "targets": [
+          "archon-land-forces-training-establishments"
+        ]
+      },
+      {
+        "heading": "Equipment",
+        "label": "Main article",
+        "targets": [
+          "archon-military-equipment"
+        ]
+      },
+      {
+        "heading": "Selected formation histories",
+        "label": "Main article",
+        "targets": [
+          "archon-named-military-formations"
+        ]
+      }
+    ],
+    "archon-military-equipment": [
+      {
+        "heading": "Military manufacturers",
+        "label": "Main article",
+        "targets": [
+          "archon-military-manufacturers"
+        ]
+      },
+      {
+        "heading": "Military manufacturers",
+        "label": "Further information",
+        "targets": [
+          "archon-industrial-supply"
+        ]
+      },
+      {
+        "heading": "Armoured vehicles",
+        "label": "Main article",
+        "targets": [
+          "archon-armoured-vehicles"
+        ]
+      },
+      {
+        "heading": "Military aircraft",
+        "label": "Main article",
+        "targets": [
+          "archon-military-aircraft"
+        ]
+      },
+      {
+        "heading": "Military watercraft",
+        "label": "Main article",
+        "targets": [
+          "archon-military-watercraft"
+        ]
+      },
+      {
+        "heading": "Infantry and support equipment",
+        "label": "Further information",
+        "targets": [
+          "archon-standard-rifleman-equipment",
+          "archon-standard-infantry-platoon"
+        ]
+      },
+      {
+        "heading": "Specialist equipment categories",
+        "label": "Further information",
+        "targets": [
+          "anti-armour-technology"
+        ]
+      }
+    ],
+    "science-and-technology": [
+      {
+        "heading": "Magic and technological engineering",
+        "label": "Main article",
+        "targets": [
+          "magic-and-mana"
+        ]
+      },
+      {
+        "heading": "Mana regulation and weight reduction",
+        "label": "Further information",
+        "targets": [
+          "mana-containers",
+          "weight-reduction-technology"
+        ]
+      },
+      {
+        "heading": "Gnomish engineering",
+        "label": "Main article",
+        "targets": [
+          "gnomish-magi-technology"
+        ]
+      },
+      {
+        "heading": "Gnomish engineering",
+        "label": "Further information",
+        "targets": [
+          "remote-machinery-and-control"
+        ]
+      },
+      {
+        "heading": "Dwarven manufacturing",
+        "label": "Main article",
+        "targets": [
+          "dwarven-manufacturing-and-metallurgy"
+        ]
+      },
+      {
+        "heading": "Biological technology",
+        "label": "Main article",
+        "targets": [
+          "mermaid-biological-technology"
+        ]
+      },
+      {
+        "heading": "Communications and computing",
+        "label": "Main article",
+        "targets": [
+          "communications-technology"
+        ]
+      },
+      {
+        "heading": "Communications and computing",
+        "label": "Further information",
+        "targets": [
+          "aux-computer",
+          "formulaic-computation"
+        ]
+      },
+      {
+        "heading": "Surveying and detection",
+        "label": "Main article",
+        "targets": [
+          "mana-density-mapping"
+        ]
+      },
+      {
+        "heading": "Railways",
+        "label": "Main article",
+        "targets": [
+          "dwarven-railways"
+        ]
+      },
+      {
+        "heading": "Automobiles",
+        "label": "Main article",
+        "targets": [
+          "automobiles"
+        ]
+      },
+      {
+        "heading": "Aviation",
+        "label": "Main article",
+        "targets": [
+          "powered-aviation"
+        ]
+      },
+      {
+        "heading": "Aviation",
+        "label": "Further information",
+        "targets": [
+          "volume-engine"
+        ]
+      },
+      {
+        "heading": "Industrial development",
+        "label": "Main article",
+        "targets": [
+          "industrial-development-and-technical-exchange"
+        ]
+      }
+    ]
+  }
+}

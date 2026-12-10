@@ -319,4 +319,11 @@ const hasSide = Boolean(data.figure || facts.length);
   }
   document.querySelector<HTMLElement>('.article-layout')?.setAttribute('data-references-ready', 'true');
 
+  // UX05: style explicit curated Markdown hatnotes rather than arbitrary links.
+  for (const paragraph of document.querySelectorAll<HTMLParagraphElement>('.article-body .prose p')) {
+    if (paragraph.children.length !== 1 || paragraph.firstElementChild?.tagName !== 'EM') continue;
+    const emphasis = paragraph.firstElementChild;
+    if (!/^(Main article|Further information): /.test(emphasis.textContent || '') || !emphasis.querySelector('a')) continue;
+    paragraph.classList.add('article-hatnote');
+  }
 </script>

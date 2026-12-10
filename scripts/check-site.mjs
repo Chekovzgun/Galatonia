@@ -1883,3 +1883,20 @@ for(const id of ["lorraine-voltrune","samuel-tarson","ferida-korilane"]) assert.
 assert.match(await sourceArticle('lorraine-voltrune'),/first Grand Marshal of the Archon Sphere/);
 assert.match(await sourceArticle('samuel-tarson'),/following the \[Second Loretician–Archon War\]/);
 assert.match(await sourceArticle('ferida-korilane'),/standard Armoured Company command appointment remains Captain/);
+
+// UX05: verify section references and preserve original related metadata.
+const ux05Notes = JSON.parse(await readFile(new URL('../sources/editorial/phase-4-hatnotes.json', import.meta.url),'utf8'));
+for (const [id, notes] of Object.entries(ux05Notes.articles)) {
+  const source = await sourceArticle(id);
+  const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+  for (const note of notes) {
+    const heading = source.split('\n').find(line => /^#{2,3} /.test(line) && line.replace(/^#{2,3} /,'') === note.heading);
+    assert.ok(heading, id + ': missing heading ' + note.heading);
+    assert.ok(html.includes('<em>' + note.label + ':'), id + ': missing rendered hatnote');
+    const segment = source.split(heading + '\n\n')[1].split(/\n(?=#{2,3} )/)[0];
+    for (const target of note.targets) {
+      assert.ok(segment.includes('/Galatonia/articles/' + target + '/'), id + ': missing section reference ' + target);
+      assert.ok(source.split('\n---\n')[0].includes('  - ' + target + '\n'), id + ': unregistered reference ' + target);
+    }
+  }
+}

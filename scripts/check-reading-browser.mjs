@@ -109,6 +109,16 @@ export async function checkReadingModes(browser,origin,base) {
     assert.equal(await longTable.evaluate(n=>n.open),true);
     await go('articles/archon-armed-forces/');
     await page.locator('.prose[data-sections-ready="true"]').waitFor();
+    // UX05: verify a real section reference inside a collapsed mobile article.
+    const landHeading=page.locator('.prose h2').filter({hasText:/^Land forces$/i});
+    const landPanel=landHeading.locator('xpath=ancestor::details[contains(@class,"article-section")]');
+    await landPanel.evaluate(n=>n.open=true);
+    const mainArticle=landPanel.locator('.article-hatnote a[href$="/archon-land-forces/"]').first();
+    await mainArticle.waitFor({state:'visible'});
+    await mainArticle.click();
+    await page.waitForURL(origin+base+'articles/archon-land-forces/');
+    await go('articles/archon-armed-forces/');
+    await page.locator('.prose[data-sections-ready="true"]').waitFor();
     const panels=page.locator('.prose details.article-section');
     assert.ok(await panels.count()>2);
     assert.equal(await panels.evaluateAll(nodes=>nodes.every(n=>!n.open)),true);

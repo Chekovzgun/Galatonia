@@ -82,6 +82,10 @@ During the Second Loretician–Archon War, the Archon Sphere obtained rudimentar
 
 ## Military manufacturers
 
+*Main article: [Archon Military Manufacturers](/Galatonia/articles/archon-military-manufacturers/)*
+
+*Further information: [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/)*
+
 | Company | Founded (A.Di.) | Industrial identity | Status |
 | --- | --- | --- | --- |
 | [Yukon Artillery Works](/Galatonia/articles/yukon-artillery-works/) | 1539 | Early industrial artillery | Defunct (1684 A.Di.) |
@@ -105,6 +109,8 @@ The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) article dist
 Archon equipment also employs [weight-reduction technology](/Galatonia/articles/weight-reduction-technology/), a widespread inscription-based technology requiring continuous mana input.
 
 ## Armoured vehicles
+
+*Main article: [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/)*
 
 The [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) tradition developed from wartime experience with Gnomish military constructs, Loretician Vaelthirs and domestic automotive engineering. Archon armoured vehicles receive the F designation under the military equipment nomenclature. Fa identifies the standard domestically produced tanks; Fc identifies foreign-procured tanks acquired for particular requirements or specialised formations; and Fx identifies experimental armoured vehicles retained in specialised service without widespread adoption. Many tracked fighting vehicles retain the appearance and armament traditions of early industrial-war armour, reflecting their infantry-support role. Anti-personnel field guns predominate, while cannon-equipped variants generally employ short-barrelled, short-range cannons. Conventional mechanical engineering remains their industrial foundation, with selected magical engineering applications forming part of the wider Archon equipment tradition. Specialised armoured battalions are distinct from the standard Infantry Battalion and the specialised artillery battalions of principal regiments.
 
@@ -161,6 +167,8 @@ The Ka36 T-PAS, Ka48 RUDMIG and Ka350-c TMFG remain the established organic infa
 
 ## Infantry and support equipment
 
+*Further information: [Archon Standard Rifleman Equipment](/Galatonia/articles/archon-standard-rifleman-equipment/), [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/)*
+
 The established infantry organisation distinguishes Riflemen Teams, Heavy Gun Teams and specialist teams. The [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/), [Archon Heavy Gun Teams](/Galatonia/articles/archon-heavy-gun-teams/) and [Archon Specialist Platoon](/Galatonia/articles/archon-specialist-platoon/) record these institutions independently of the individual equipment references.
 
 The [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/) includes reconnaissance, mortar, anti-materiel, field gun and engineering elements. Personnel establishments alone do not establish weapon quantities or equipment allocation.
@@ -169,9 +177,13 @@ Personal equipment is distinct from rank insignia and formation establishments.
 
 ## Specialist equipment categories
 
+*Further information: [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/)*
+
 The Ra9 REAP belongs to the company-level Specialist Platoon, while the Ka17-b AMR and Ka350-c TMFG are associated with separate platoons of the battalion's Combat Support Company. See [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/) for the comparative reference.
 
 ## Military aircraft
+
+*Main article: [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/)*
 
 The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) collection distinguishes early historical aircraft from the contemporary training, fighter, reconnaissance, bomber and transport models of the Aerial Forces.
 
@@ -186,6 +198,8 @@ The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) co
 | [A-61 Wayfarer](/Galatonia/articles/a-61-wayfarer/) | 1752–1762 (ongoing) | Military transport aircraft | Current service |
 
 ## Military watercraft
+
+*Main article: [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/)*
 
 The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue records the inland vessels of the Maritime Forces.
 

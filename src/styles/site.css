@@ -354,3 +354,8 @@ footer > div { flex-wrap: wrap; }
   .article-body .prose table { line-height: 1.45; }
 }
 @media print { .article-facts-more > summary, .article-long-table > summary { display: none; } }
+
+/* UX05 — discreet section references. */
+.article-body .prose p.article-hatnote { font: italic .88rem/1.5 var(--sans); color: var(--muted); padding-inline-start: .8rem; border-inline-start: 2px solid var(--line); margin: .45rem 0; }
+.article-hatnote a { color: var(--accent); text-underline-offset: .15em; }
+.article-body .prose p.article-hatnote + p:not(.article-hatnote) { margin-top: .85rem; }

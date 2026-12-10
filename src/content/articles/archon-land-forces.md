@@ -113,6 +113,8 @@ The armoured battalion has a reference personnel establishment of 750, and the a
 
 ### Regiments, divisions and corps
 
+*Further information: [Archon Regiment](/Galatonia/articles/archon-regiment/), [Archon Division](/Galatonia/articles/archon-division/), [Archon Corps and Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/)*
+
 The [Archon Regiment](/Galatonia/articles/archon-regiment/) typically contains three standard Infantry Battalions and two specialised battalions, with a 160-person Regimental Headquarters. Its specialised formations may differ from those of another regiment. A regiment with one reference Armoured Battalion and one reference Artillery Battalion has an illustrative military strength of 4,940.
 
 The [Archon Division](/Galatonia/articles/archon-division/) is composed of four principal regiments, a separate 600-person Divisional Headquarters and a fifth, separate [Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/) of 2,300 personnel. Four principal regiments of the illustrative composition above produce a combined divisional strength of 22,660, including the headquarters and support regiment. A division is ordinarily responsible for a battlefront or broad area of operations; its actual strength depends upon the regiments assigned to it.
@@ -128,11 +130,15 @@ A corps comprises a variable number of divisions, a 1,000-person Corps Headquart
 
 ## Doctrine and military culture
 
+*Main article: [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/)*
+
 The army's [infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/) emphasises volume of fire and movement, with the infantry at the centre of the military's land organisation. The importance of infantry has endured from the pre-gunpowder army through the mechanisation of the industrial age. Armour, artillery and other specialist capabilities supplement its permanent infantry formations. The existence of specialised formations does not imply that every principal regiment has the same composition.
 
 The Land Forces share the wider Armed Forces' commitment to professional merit and racial equality. Their historical identity draws upon both the Browncoat veterans and the experience of former Imperial Formations. Modern grade and appointment are determined through professional assessment rather than ancestry or purchased commissions.
 
 ## Personnel and training
+
+*Further information: [Archon Land Forces Training Establishments](/Galatonia/articles/archon-land-forces-training-establishments/)*
 
 The army recruits through the common voluntary contractual system of the Armed Forces. Enlisted personnel enter an initial five-year bond and may seek further contracts after completing their obligations. Officers enter through Richvern Military Academy or direct-entry recruitment. Direct-entry officers completing military-sponsored further education incur an additional three years of bonded service.
 
@@ -143,6 +149,8 @@ The [Archon Land Forces Training Establishments](/Galatonia/articles/archon-land
 Further detail on military recognition appears in [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).
 
 ## Equipment
+
+*Main article: [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/)*
 
 Archon military equipment combines conventional mechanical engineering with selective magical applications. The Ka12 RICA rifle and Ka279 RAW and Ka7 RHA machine guns belong to the army's infantry equipment tradition. Armoured vehicles receive the F designation. Fa tanks are the core domestically produced models, Fc tanks are procured from foreign nations for particular requirements, and Fx vehicles are experimental designs retained in specialised service without widespread adoption. These crewed vehicles are distinct from Gnomish remotely operated military Golems; the Loretician designation Vaelthir belongs to a separate national equipment tradition. Many retain the character of early industrial-war armour, reflecting the army's infantry-support tradition. Anti-personnel field guns predominate in their armament, and cannon-equipped variants generally employ short-barrelled cannons intended for short-range work.
 
@@ -159,5 +167,7 @@ Permanent logistical establishments exist at battalion, divisional and corps lev
 Conventional medical personnel are supplemented by independently seconded Faith Healers, usually two to three per medical element. These religious practitioners remain separate from military rank and personnel totals. The army shares the wider [Archon military support institutions](/Galatonia/articles/archon-military-support-institutions/) and common professional standards of the Armed Forces.
 
 ## Selected formation histories
+
+*Main article: [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/)*
 
 Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [27th Assault Company](/Galatonia/articles/27th-assault-company/), [Garuda Rifles](/Galatonia/articles/garuda-rifles/), [11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/), [8th Colour Company](/Galatonia/articles/8th-colour-company/).
