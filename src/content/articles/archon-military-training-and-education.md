@@ -16,6 +16,7 @@ related:
   - archon-infantry-doctrine
   - military-institutions
   - archon-aviation-training-establishments
+  - archon-maritime-training-establishments
 ---
 **Archon military training and education** comprises the institutions and professional standards through which the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) prepare personnel for military service. The system combines common military education, branch-specific qualifications and continuing professional development. [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) oversees institutional standards and doctrine, while the individual services administer preparation for their professional occupations.
 
@@ -56,6 +57,8 @@ Instructional establishments may draw upon civilian academic and industrial expe
 Qualification for a technical occupation does not automatically confer commissioned rank or a command appointment.
 
 The [Archon Aviation Training Establishments](/Galatonia/articles/archon-aviation-training-establishments/) distinguish flying education from the qualifications of ground and technical occupations.
+
+The [Archon Maritime Training Establishments](/Galatonia/articles/archon-maritime-training-establishments/) administer watercraft and shore-service qualifications distinct from common military education.
 
 ## Leadership and officer education
 

@@ -25,8 +25,12 @@ related:
   - v-41-millback
   - v-45-loadmere
   - v-53-crosswell
+  - archon-maritime-flotillas-and-detachments
+  - archon-waterway-commands
+  - archon-river-stations
+  - archon-maritime-training-establishments
 ---
-The **Archon Maritime Forces** are the inland-waterway service of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for military waterborne transportation, patrol, engineering support and the administration of inland military vessels. Descended from the waterborne capabilities of the Arkos Imperial Formations, the service developed alongside the reconstruction and industrialisation of the Archon military. By 1762 A.Di., its fleet consists of patrol craft, transports, tugs, barges and specialist engineering vessels, supported by permanent shore establishments under the national coordination of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).
+The **Archon Maritime Forces** are the inland-waterway service branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for military waterborne transportation, patrol, engineering support and the administration of inland military vessels. Descended from the waterborne capabilities of the Arkos Imperial Formations, the service developed alongside the reconstruction and industrialisation of the Archon military. By 1762 A.Di., its fleet consists of patrol craft, transports, tugs, barges and specialist engineering vessels, supported by permanent shore establishments under the national coordination of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).
 
 Unlike an ocean-going navy, the Maritime Forces are shaped by the landlocked geography of the Archon Sphere. Their service identity derives from their professional responsibilities in aquatic environments, rather than possession of a sovereign coastline.
 
@@ -69,9 +73,21 @@ The service's inspection and security responsibilities do not establish general 
 
 The service distinguishes watercraft formations from shore-based establishments. Craft are grouped into detachments or flotillas according to the institutional requirements of the waterways and facilities they serve. Their composition varies with vessel type and assigned responsibility.
 
+| Establishment | Typical commander | Administrative role |
+| --- | --- | --- |
+| Watercraft Detachment | Lieutenant | Assigned vessels and personnel |
+| Flotilla | Major | Multiple detachments |
+| River Station | Captain or Major | Inland shore facilities |
+| Waterway Command | Lieutenant Colonel | Regional maritime administration |
+| Maritime Forces Headquarters | Senior appointed officer | Service-wide administration |
+
+Waterway Commands coordinate flotillas and River Stations as distinct establishments. Vessel complements and personnel strengths vary according to the authorised responsibilities of the formation. See [Archon Maritime Flotillas and Detachments](/Galatonia/articles/archon-maritime-flotillas-and-detachments/) and [Archon Waterway Commands](/Galatonia/articles/archon-waterway-commands/).
+
 Inland landing facilities, workshops and storage establishments support the administration and maintenance of vessels. These facilities are situated on inland waters rather than sovereign ocean ports. Technical and instructional establishments maintain the professional qualifications required for watercraft operation, mechanical maintenance and associated engineering duties.
 
 The service authority administers these establishments within the common standards of GHQ. Its organisation does not reproduce the standard land-force platoon, company and battalion hierarchy as a universal establishment for watercraft.
+
+Shore administration and instruction are described in [Archon River Stations](/Galatonia/articles/archon-river-stations/) and [Archon Maritime Training Establishments](/Galatonia/articles/archon-maritime-training-establishments/).
 
 ## Watercraft
 

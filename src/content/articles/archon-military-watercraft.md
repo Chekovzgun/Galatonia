@@ -22,6 +22,7 @@ related:
   - v-41-millback
   - v-45-loadmere
   - v-53-crosswell
+  - archon-maritime-flotillas-and-detachments
 ---
 The **military watercraft of the Archon Sphere** comprise the inland vessels of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/). Their development extends from early mechanically propelled launches to the patrol, transport and engineering craft of 1762 A.Di. The landlocked geography of the Sphere has shaped this equipment collection, which is distinct from the ocean-going fleets of coastal civilisations.
 
@@ -44,6 +45,8 @@ Military watercraft receive the V designation, with numeric identifiers independ
 | [V-41 Millback](/Galatonia/articles/v-41-millback/) | 1748–1762 (ongoing) | Inland tug | Current service |
 | [V-45 Loadmere](/Galatonia/articles/v-45-loadmere/) | 1750–1762 (ongoing) | Unpowered cargo barge | Current service |
 | [V-53 Crosswell](/Galatonia/articles/v-53-crosswell/) | 1755–1762 (ongoing) | Engineering support craft | Current service |
+
+The vessel catalogue does not determine the complement of a [Maritime Flotilla or Detachment](/Galatonia/articles/archon-maritime-flotillas-and-detachments/).
 
 ## Manufacturing
 

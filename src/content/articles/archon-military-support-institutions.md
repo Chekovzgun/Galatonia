@@ -20,6 +20,7 @@ related:
   - faith-magic
   - military-institutions
   - archon-air-station-establishments
+  - archon-river-stations
 ---
 The **Archon military support institutions** comprise the administrative and professional establishments responsible for sustaining the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). They encompass conventional logistics, magical equipment support, engineering, medicine and communications across the land, maritime and aerial branches. Support establishments form part of the existing service and formation organisation rather than constituting additional independent service branches.
 
@@ -51,6 +52,8 @@ The military's conventional equipment creates requirements for mechanical mainte
 The Maritime Forces and Aerial Forces have their own technical and shore or airfield establishments. Their support requirements differ according to the equipment and facilities they administer. GHQ's common standards do not imply identical support establishments or personnel strengths across the three services.
 
 [Archon Air Station Establishments](/Galatonia/articles/archon-air-station-establishments/) administer common ground services independently of flying group and squadron command.
+
+[Archon River Stations](/Galatonia/articles/archon-river-stations/) provide common shore services independently of flotilla command.
 
 ## Engineering institutions
 

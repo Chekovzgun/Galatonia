@@ -521,6 +521,31 @@
       "withheld": [
         "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
       ]
+    },
+    "AF06.2": {
+      "status": "maritime organisation implemented",
+      "newArticles": [
+        "archon-maritime-flotillas-and-detachments",
+        "archon-waterway-commands",
+        "archon-river-stations",
+        "archon-maritime-training-establishments"
+      ],
+      "revisedArticles": [
+        "archon-maritime-forces",
+        "archon-military-watercraft",
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-training-and-education",
+        "archon-military-support-institutions",
+        "archon-military-ranks-and-uniforms"
+      ],
+      "decisions": [
+        "Variable vessel detachment (LT), flotilla (MAJ/CPT/M.Sgt), River Station (CPT or MAJ), Waterway Command (LTC/MAJ/M.Sgt), Maritime Forces Headquarters. Common rank system; separate watercraft qualifications.",
+        "Restore legacy site assertion phrase inland-waterway service branch."
+      ],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ]
     }
   }
 }

@@ -402,7 +402,11 @@
         "v-32-ferryhand",
         "v-41-millback",
         "v-45-loadmere",
-        "v-53-crosswell"
+        "v-53-crosswell",
+        "archon-maritime-flotillas-and-detachments",
+        "archon-waterway-commands",
+        "archon-river-stations",
+        "archon-maritime-training-establishments"
       ],
       "workPackage": "E01 A06",
       "sources": [
@@ -489,7 +493,8 @@
         "archon-general-headquarters",
         "archon-infantry-doctrine",
         "military-institutions",
-        "archon-aviation-training-establishments"
+        "archon-aviation-training-establishments",
+        "archon-maritime-training-establishments"
       ],
       "workPackage": "E01 A08",
       "sources": [
@@ -529,7 +534,8 @@
         "archon-military-communications",
         "faith-magic",
         "military-institutions",
-        "archon-air-station-establishments"
+        "archon-air-station-establishments",
+        "archon-river-stations"
       ],
       "workPackage": "E01 A09",
       "sources": [
@@ -1769,7 +1775,8 @@
         "v-32-ferryhand",
         "v-41-millback",
         "v-45-loadmere",
-        "v-53-crosswell"
+        "v-53-crosswell",
+        "archon-maritime-flotillas-and-detachments"
       ],
       "workPackage": "AF06 — Maritime Forces watercraft catalogue",
       "sources": [
@@ -1960,6 +1967,101 @@
       ],
       "withheld": [
         "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "archon-maritime-flotillas-and-detachments": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-maritime-forces",
+        "archon-military-watercraft",
+        "archon-military-ranks-and-uniforms",
+        "archon-waterway-commands"
+      ],
+      "workPackage": "AF06.2 — Maritime Forces organisation",
+      "sources": [
+        {
+          "source": "Established inland maritime service, GHQ, military rank and support articles",
+          "decision": "Preserve landlocked geography, variable detachments and flotillas, common ranks, distinct shore and professional establishments."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        }
+      ],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ]
+    },
+    "archon-waterway-commands": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-maritime-forces",
+        "archon-general-headquarters",
+        "archon-maritime-flotillas-and-detachments",
+        "archon-river-stations"
+      ],
+      "workPackage": "AF06.2 — Maritime Forces organisation",
+      "sources": [
+        {
+          "source": "Established inland maritime service, GHQ, military rank and support articles",
+          "decision": "Preserve landlocked geography, variable detachments and flotillas, common ranks, distinct shore and professional establishments."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        }
+      ],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ]
+    },
+    "archon-river-stations": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-maritime-forces",
+        "archon-military-support-institutions",
+        "archon-waterway-commands",
+        "archon-maritime-training-establishments"
+      ],
+      "workPackage": "AF06.2 — Maritime Forces organisation",
+      "sources": [
+        {
+          "source": "Established inland maritime service, GHQ, military rank and support articles",
+          "decision": "Preserve landlocked geography, variable detachments and flotillas, common ranks, distinct shore and professional establishments."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        }
+      ],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ]
+    },
+    "archon-maritime-training-establishments": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-maritime-forces",
+        "archon-military-training-and-education",
+        "archon-river-stations"
+      ],
+      "workPackage": "AF06.2 — Maritime Forces organisation",
+      "sources": [
+        {
+          "source": "Established inland maritime service, GHQ, military rank and support articles",
+          "decision": "Preserve landlocked geography, variable detachments and flotillas, common ranks, distinct shore and professional establishments."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        }
+      ],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
       ]
     }
   },
