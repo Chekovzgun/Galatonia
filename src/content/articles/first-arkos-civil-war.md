@@ -15,6 +15,7 @@ related:
   - veyrath-system
   - twelve-founding-clans
   - arkosian-articles-of-settlement
+  - second-arkos-civil-war
 ---
 The **First Arkos Civil War** (376–430 A.Di.) was the first major internal conflict of the Arkos Empire. It began immediately after the period of imperial consolidation and principally concerned competing aristocratic and territorial interests and the terms of unification. The grievances of Humans and other populations became entangled in these disputes. Unlike the Third Civil War, its principal character was not a popular revolution to overthrow the imperial order.
 
@@ -35,3 +36,5 @@ These interests did not necessarily constitute two coherent political camps. Opp
 The imperial hierarchy survived the conflict in 430 A.Di., but the war exposed deep institutional weaknesses and left its underlying grievances unresolved. The war concluded through the negotiated [Arkosian Articles of Settlement](/Galatonia/articles/arkosian-articles-of-settlement/) of 430 A.Di. The agreement clarified imperial executive authority, ancestral territorial jurisdiction, taxation and military obligations, and recognised lesser Clan territorial rights and established local administration. It consolidated the Empire without equalising the political position of its populations. Limited concessions did not resolve the grievances of lower racial strata.
 
 The First Civil War is distinguished from the later conflicts by its proximity to imperial formation and the predominance of aristocratic and territorial disputes. The Second Civil War (686–720 A.Di.) renewed disputes over taxation, political authority and racial privilege, while the Third Civil War (843–851 A.Di.) destroyed the imperial order. See [Arkos Empire](/Galatonia/articles/arkos-empire/) and [Pre-imperial Arkos](/Galatonia/articles/pre-imperial-arkos/).
+
+The institutional stability established after the first conflict did not resolve the inequalities that an economic crisis would expose in the [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/).

@@ -1,0 +1,26 @@
+{
+  "baseline": "86aa4b911883d4db5435e2e314bcb61feea9557f",
+  "authorDecisions": [
+    {
+      "source": "Master historical chronology, event-100",
+      "decision": "686–720 A.Di.; renewed taxation, political authority and racial privilege disputes; imperial order survives while opposition increases."
+    },
+    {
+      "source": "Author approval, Phase VI AS02.13.3",
+      "decision": "Economic crisis as catalyst for Second Civil War, exposing systemic grievances and tensions over preservation of aristocratic revenues and privileges."
+    }
+  ],
+  "withheld": [
+    "Proposed harvest and grain-price crisis particulars, Estates Affair of 685 A.Di., Lady Caelistra Eludo, quotation and documentary source remain proposals until approved. Specific factional alignments, Browncoat role, named concessions and settlement remain open."
+  ],
+  "newArticles": [
+    "second-arkos-civil-war"
+  ],
+  "revisedArticles": [
+    "arkos-empire",
+    "first-arkos-civil-war",
+    "arkosian-settlements-and-urban-society",
+    "veyrath-system"
+  ],
+  "masterTimelineChanges": 0
+}

@@ -46,6 +46,7 @@ related:
   - arkosian-imperial-formations
   - arkosian-imperial-military-service
   - browncoats
+  - second-arkos-civil-war
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -115,6 +116,8 @@ The negotiated [Arkosian Articles of Settlement](/Galatonia/articles/arkosian-ar
 ### Second Arkos Civil War
 
 The [Second Arkos Civil War](/Galatonia/history/#event-100) (686–720 A.Di.) renewed disputes over taxation, political authority and racial privilege. The imperial order survived while Human opposition and broader dissatisfaction increased.
+
+An economic crisis precipitated the [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/), exposing accumulated conflicts between economic interdependence, unequal opportunity and entrenched aristocratic privilege.
 
 ### Third Arkos Civil War
 

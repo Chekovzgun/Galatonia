@@ -3451,7 +3451,8 @@
         "arkosian-imperial-civil-service",
         "first-arkos-civil-war",
         "arkosian-articles-of-settlement",
-        "arkosian-imperial-military-service"
+        "arkosian-imperial-military-service",
+        "second-arkos-civil-war"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3568,7 +3569,8 @@
         "archon-sphere",
         "pre-imperial-arkos",
         "fornstein",
-        "arkosian-imperial-civil-service"
+        "arkosian-imperial-civil-service",
+        "second-arkos-civil-war"
       ],
       "workPackage": "AS02.6–7 — territorial administration and urban society",
       "sources": [
@@ -3639,7 +3641,8 @@
         "pre-imperial-arkos",
         "veyrath-system",
         "twelve-founding-clans",
-        "arkosian-articles-of-settlement"
+        "arkosian-articles-of-settlement",
+        "second-arkos-civil-war"
       ],
       "workPackage": "AS02.13.1 — First Civil War origins",
       "sources": [
@@ -3757,6 +3760,30 @@
       ],
       "withheld": [
         "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+      ]
+    },
+    "second-arkos-civil-war": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "first-arkos-civil-war",
+        "arkosian-settlements-and-urban-society",
+        "veyrath-system"
+      ],
+      "workPackage": "AS02.13.3 — Second Civil War economic catalyst",
+      "sources": [
+        {
+          "source": "Master historical chronology, event-100",
+          "decision": "686–720 A.Di.; renewed taxation, political authority and racial privilege disputes; imperial order survives while opposition increases."
+        },
+        {
+          "source": "Author approval, Phase VI AS02.13.3",
+          "decision": "Economic crisis as catalyst for Second Civil War, exposing systemic grievances and tensions over preservation of aristocratic revenues and privileges."
+        }
+      ],
+      "withheld": [
+        "Proposed harvest and grain-price crisis particulars, Estates Affair of 685 A.Di., Lady Caelistra Eludo, quotation and documentary source remain proposals until approved. Specific factional alignments, Browncoat role, named concessions and settlement remain open."
       ]
     }
   },
@@ -4509,6 +4536,30 @@
       ],
       "withheld": [
         "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+      ]
+    },
+    "AS02.13.3": {
+      "newArticles": [
+        "second-arkos-civil-war"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "first-arkos-civil-war",
+        "arkosian-settlements-and-urban-society",
+        "veyrath-system"
+      ],
+      "sources": [
+        {
+          "source": "Master historical chronology, event-100",
+          "decision": "686–720 A.Di.; renewed taxation, political authority and racial privilege disputes; imperial order survives while opposition increases."
+        },
+        {
+          "source": "Author approval, Phase VI AS02.13.3",
+          "decision": "Economic crisis as catalyst for Second Civil War, exposing systemic grievances and tensions over preservation of aristocratic revenues and privileges."
+        }
+      ],
+      "withheld": [
+        "Proposed harvest and grain-price crisis particulars, Estates Affair of 685 A.Di., Lady Caelistra Eludo, quotation and documentary source remain proposals until approved. Specific factional alignments, Browncoat role, named concessions and settlement remain open."
       ]
     }
   }

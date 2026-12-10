@@ -2309,3 +2309,9 @@ assert.match(as02112Service,/without holding formal military rank/);
 assert.match(as02112Service,/Veteran welfare was conditional/);
 assert.match(as02112Brown,/rather than an explicitly revolutionary organisation/);
 assert.match(as02112Brown,/professional recognition, improved welfare and protection of their rights/);
+
+// AS02.13.3 — economic catalyst, chronology and preserved uncertainty.
+const as02133=await sourceArticle('second-arkos-civil-war');
+assert.match(as02133,/686–720 A.Di./);
+assert.match(as02133,/Economic difficulty became the catalyst/);
+assert.match(as02133,/imperial order survived/);

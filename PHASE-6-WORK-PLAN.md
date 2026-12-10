@@ -79,3 +79,5 @@ AS02.13.1 CI passed (48542489279). AS02.13.2: negotiated Arkosian Articles of Se
 AS02.13.2 CI passed (48543173210). Author requested military service be developed before defining Browncoats and the Second Civil War. AS02.11.1: mixed military origins and gradual professionalisation established; one new article and six related integrations. Terms of service, command, veteran experience and Browncoat origins remain open. CI pending.
 
 AS02.11.1 CI passed (48544860524). AS02.11.2: approved service contracts, conditional veteran welfare, personal retinues and origins of Browncoat associations integrated in two new articles and five reciprocal entries. Next: explore the Second Civil War and the development of opposition, without presuming specific reforms or radicalisation dates. CI pending.
+
+AS02.11.2 CI passed (48545671620). AS02.13.3: author-approved economic crisis catalyst for Second Civil War integrated; one new article and four reciprocal entries. The proposed Estates Affair, Caelistra Eludo, quotation and precise economic events await author approval. CI pending.
