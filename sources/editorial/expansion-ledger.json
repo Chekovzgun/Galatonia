@@ -3411,7 +3411,9 @@
         "arkosian-settlements-and-urban-society",
         "fornstein",
         "first-arkos-civil-war",
-        "arkosian-articles-of-settlement"
+        "arkosian-articles-of-settlement",
+        "caelistra-eludo",
+        "queen-toura"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3483,7 +3485,8 @@
         "pre-imperial-arkos",
         "arkosian-peerage",
         "fornstein",
-        "arkosian-imperial-civil-service"
+        "arkosian-imperial-civil-service",
+        "queen-toura"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3513,7 +3516,8 @@
         "arkosian-imperial-civil-service",
         "first-arkos-civil-war",
         "arkosian-articles-of-settlement",
-        "arkosian-imperial-formations"
+        "arkosian-imperial-formations",
+        "queen-toura"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3570,7 +3574,8 @@
         "pre-imperial-arkos",
         "fornstein",
         "arkosian-imperial-civil-service",
-        "second-arkos-civil-war"
+        "second-arkos-civil-war",
+        "estates-affair"
       ],
       "workPackage": "AS02.6–7 — territorial administration and urban society",
       "sources": [
@@ -3595,7 +3600,8 @@
         "archon-sphere",
         "archon-territories",
         "fornstein-defence-house",
-        "arkosian-imperial-civil-service"
+        "arkosian-imperial-civil-service",
+        "queen-toura"
       ],
       "workPackage": "AS02.5.1 — Fornstein and imperial influence",
       "sources": [
@@ -3769,7 +3775,10 @@
         "arkos-empire",
         "first-arkos-civil-war",
         "arkosian-settlements-and-urban-society",
-        "veyrath-system"
+        "veyrath-system",
+        "estates-affair",
+        "caelistra-eludo",
+        "queen-toura"
       ],
       "workPackage": "AS02.13.3 — Second Civil War economic catalyst",
       "sources": [
@@ -3780,10 +3789,91 @@
         {
           "source": "Author approval, Phase VI AS02.13.3",
           "decision": "Economic crisis as catalyst for Second Civil War, exposing systemic grievances and tensions over preservation of aristocratic revenues and privileges."
+        },
+        {
+          "source": "Author approval, Phase VI AS02.13.4",
+          "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.5",
+          "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
         }
       ],
       "withheld": [
-        "Proposed harvest and grain-price crisis particulars, Estates Affair of 685 A.Di., Lady Caelistra Eludo, quotation and documentary source remain proposals until approved. Specific factional alignments, Browncoat role, named concessions and settlement remain open."
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+      ]
+    },
+    "estates-affair": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "caelistra-eludo",
+        "second-arkos-civil-war",
+        "arkosian-settlements-and-urban-society"
+      ],
+      "workPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.13.4",
+          "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.5",
+          "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+        }
+      ],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+      ]
+    },
+    "caelistra-eludo": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "estates-affair",
+        "second-arkos-civil-war",
+        "twelve-founding-clans",
+        "characters-and-historical-figures"
+      ],
+      "workPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.13.4",
+          "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.5",
+          "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+        }
+      ],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+      ]
+    },
+    "queen-toura": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "second-arkos-civil-war",
+        "imperial-house-of-arkos",
+        "fornstein",
+        "government-of-arkos",
+        "twelve-founding-clans",
+        "characters-and-historical-figures"
+      ],
+      "workPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.13.4",
+          "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.5",
+          "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+        }
+      ],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
       ]
     }
   },
@@ -4560,6 +4650,35 @@
       ],
       "withheld": [
         "Proposed harvest and grain-price crisis particulars, Estates Affair of 685 A.Di., Lady Caelistra Eludo, quotation and documentary source remain proposals until approved. Specific factional alignments, Browncoat role, named concessions and settlement remain open."
+      ]
+    },
+    "AS02.13.4–5": {
+      "newArticles": [
+        "estates-affair",
+        "caelistra-eludo",
+        "queen-toura"
+      ],
+      "revisedArticles": [
+        "second-arkos-civil-war",
+        "arkosian-settlements-and-urban-society",
+        "twelve-founding-clans",
+        "characters-and-historical-figures",
+        "imperial-house-of-arkos",
+        "fornstein",
+        "government-of-arkos"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.13.4",
+          "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.5",
+          "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+        }
+      ],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
       ]
     }
   }

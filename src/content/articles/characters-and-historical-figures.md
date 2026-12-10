@@ -14,6 +14,8 @@ related:
   - master-historical-chronology
   - algion
   - archon-military-historical-figures
+  - caelistra-eludo
+  - queen-toura
 ---
 **Historical figures** are the individually identified people whose actions have shaped the history of the Known World. The following biographies form part of the encyclopaedia of [Galatonia](/Galatonia/articles/galatonia/).
 
@@ -23,6 +25,8 @@ related:
 | --- | --- |
 | [Aurora](/Galatonia/articles/aurora/) | Elven hero who united participating peoples against the Demonic threat during the Age of Catastrophe. Her disappearance marks 1 A.Di. |
 | [Algion](/Galatonia/articles/algion/) | Sofogos military leader whose campaigns preceded the foundation of the Algonian Tri-City Kingdom in 719 A.Di. |
+| [Lady Caelistra Eludo](/Galatonia/articles/caelistra-eludo/) | Imperial agricultural adviser associated with the Estates Affair of 685 A.Di. |
+| [Queen Toura](/Galatonia/articles/queen-toura/) | Imperial Matriarch associated with political retrenchment during the Second Arkos Civil War. |
 
 ### Aurora
 
@@ -35,6 +39,10 @@ Algion emerged during the displacement and political fragmentation of the Sofogo
 ### Dr. Levina Lorkurt
 
 Dr. Levina Lorkurt was an Elven Matriarch working at the Fornstein University of Science in the capital of the Archon Sphere. She designed the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), the first domestically produced Archon tank. See the collection of [Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/) for her full biographical entry and other Archon figures.
+
+### Lady Caelistra Eludo and Queen Toura
+
+The biographies of [Lady Caelistra Eludo](/Galatonia/articles/caelistra-eludo/) and [Queen Toura](/Galatonia/articles/queen-toura/) document the economic crisis and political insulation associated with the Second Arkos Civil War.
 
 ## Historical offices and other figures
 

@@ -2315,3 +2315,12 @@ const as02133=await sourceArticle('second-arkos-civil-war');
 assert.match(as02133,/686–720 A.Di./);
 assert.match(as02133,/Economic difficulty became the catalyst/);
 assert.match(as02133,/imperial order survived/);
+
+// AS02.13.4–5 — provenance, decentralised opposition and imperial retrenchment.
+const as021345Affair=await sourceArticle('estates-affair');
+const as021345Queen=await sourceArticle('queen-toura');
+const as021345War=await sourceArticle('second-arkos-civil-war');
+assert.match(as021345Affair,/If grain is so dear in the markets, let them draw upon their estates/);
+assert.match(as021345Affair,/Record of the Municipal Petitions of 685 A.Di./);
+assert.match(as021345Queen,/tighten her political circle and enforce greater insulation/);
+assert.match(as021345War,/heavily decentralised/);

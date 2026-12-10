@@ -21,6 +21,8 @@ related:
   - fornstein
   - first-arkos-civil-war
   - arkosian-articles-of-settlement
+  - caelistra-eludo
+  - queen-toura
 ---
 The **Twelve Great Clans of Arkos** were the High Elven Houses whose participation in imperial consolidation established the highest families of Arkosian nobility. They were not the only clans possessing Castles or territorial domains.
 
@@ -58,6 +60,8 @@ The development of [Arkosian towns and cities](/Galatonia/articles/arkosian-sett
 The growing institutional prominence of the Great Clans and their associated Houses contributed to the Imperial House's decision to found [Fornstein](/Galatonia/articles/fornstein/) during the middle to later imperial period. The city was intended to establish a distinct sphere of imperial influence without eliminating the constitutional position of the founding Clans.
 
 The [First Arkos Civil War](/Galatonia/articles/first-arkos-civil-war/) exposed unresolved tensions over imperial unification and competing aristocratic and territorial interests. The [Arkosian Articles of Settlement](/Galatonia/articles/arkosian-articles-of-settlement/) of 430 A.Di. protected ancestral territorial jurisdiction and clarified taxation and military obligations. Lesser Clan territorial rights were recognised without equalising their standing with the Twelve Great Clans. Individual Clan alignments and precise grants remain unspecified.
+
+[Lady Caelistra Eludo](/Galatonia/articles/caelistra-eludo/), an imperial agricultural adviser, became associated with the Estates Affair of 685 A.Di. During the Second Civil War, [Queen Toura](/Galatonia/articles/queen-toura/) enforced greater political insulation within the imperial establishment and Great Clans. Specific individual Clan responses remain unspecified.
 
 ## Place in imperial society
 

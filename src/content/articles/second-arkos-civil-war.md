@@ -13,6 +13,9 @@ related:
   - first-arkos-civil-war
   - arkosian-settlements-and-urban-society
   - veyrath-system
+  - estates-affair
+  - caelistra-eludo
+  - queen-toura
 ---
 The **Second Arkos Civil War** (686–720 A.Di.) was the second major internal conflict of the [Arkos Empire](/Galatonia/articles/arkos-empire/). An economic crisis exposed the accumulated tensions of a civilisation whose increasingly interconnected economy operated within an entrenched system of racial and aristocratic privilege.
 
@@ -26,10 +29,18 @@ The [growth of urban society](/Galatonia/articles/arkosian-settlements-and-urban
 
 Economic difficulty became the catalyst for the Second Civil War, exposing the structural contradictions between economic interdependence and the distribution of political authority and institutional privileges. The preservation of aristocratic revenues and privileges amid civilian hardship intensified existing grievances. The crisis did not create those grievances; it brought accumulated tensions into sharper conflict.
 
-Specific economic indicators, immediate events, dates preceding the outbreak and individual responses remain to be established.
+Poor harvests and economic difficulties in 680–683 A.Di. preceded rising grain prices and declining civilian purchasing power in 684 A.Di. The [Estates Affair](/Galatonia/articles/estates-affair/) in 685 A.Di., involving [Lady Caelistra Eludo](/Galatonia/articles/caelistra-eludo/)'s response to municipal petitions, symbolised the aristocracy's distance from wage-dependent households. Demonstrations, labour disputes and demands for reform increased in late 685 A.Di. before the outbreak of war in 686 A.Di. Exact economic indicators remain unspecified.
+
+## Decentralised opposition
+
+The conflict was heavily decentralised, with multiple rebel and opposition factions operating independently. Their conduct ranged from peaceful civil disobedience and disruption to organised armed rebellion and terrorism against civilians. The opposition was not a single army or political organisation; the character and intensity of unrest differed across the Empire. Peaceful movements were distinct from factions responsible for political violence.
+
+## Imperial retrenchment
+
+[Queen Toura](/Galatonia/articles/queen-toura/), the High Elven Imperial Matriarch, responded to the Second Civil War by tightening her political circle and enforcing greater insulation within Fornstein and the Great Clans. This political retrenchment accompanied the survival of the imperial order.
 
 ## Conflict and outcome
 
 The [master chronology](/Galatonia/history/#event-100) records renewed disputes over taxation, political authority and racial privilege during 686–720 A.Di. The imperial order survived, but Human opposition and broader dissatisfaction increased. The conflict contributed to the long decline of the Empire's caste-based political institutions.
 
-The precise alignments of civilian and military associations, the events that precipitated hostilities and the individual concessions secured at the conclusion of the war remain open.
+The precise alignments of civilian and military associations, individual concessions, the mechanisms of the war's conclusion and the specific measures of imperial retrenchment remain open.

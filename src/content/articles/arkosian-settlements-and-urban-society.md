@@ -20,6 +20,7 @@ related:
   - fornstein
   - arkosian-imperial-civil-service
   - second-arkos-civil-war
+  - estates-affair
 ---
 The **settlements and urban society of Arkos** developed from the expansion of Castle domains into a network of rural communities, towns and cities. Commerce and interregional contact drew different peoples into shared centres of economic life. Urban government operated under appointed officials, while settlements rendered tribute to their governing Great Clans. The growing importance of urban working populations increasingly conflicted with the racial and political hierarchy of the Empire.
 
@@ -59,6 +60,8 @@ The concentration of different peoples within shared economic centres made these
 The growth of Fornstein and its [imperial civil service](/Galatonia/articles/arkosian-imperial-civil-service/) created a more merit-oriented pathway into professional administration alongside Clan-based recruitment. Its access and assessments nevertheless remained affected by the Empire's racial hierarchy and social prejudices.
 
 The economic crisis preceding the [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/) exposed the vulnerability of populations dependent on employment and exchange, and intensified existing disputes over the distribution of wealth and privilege.
+
+The [Estates Affair](/Galatonia/articles/estates-affair/) of 685 A.Di. symbolised the disparity between households dependent upon wages and aristocrats with access to agricultural estates. It became a prominent controversy preceding the Second Civil War.
 
 ## Historical inheritance
 

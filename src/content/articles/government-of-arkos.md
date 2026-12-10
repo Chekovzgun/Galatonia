@@ -24,6 +24,7 @@ related:
   - first-arkos-civil-war
   - arkosian-articles-of-settlement
   - arkosian-imperial-formations
+  - queen-toura
 ---
 The **government of the Arkos Empire** combined a permanent Imperial House, elective imperial leadership and the ancestral authority of the Castle Clans. The Imperial Matriarch governed the Empire with the cooperation of the Twelve Great Clans, while individual Clan Matriarchs retained substantial authority within their domains.
 
@@ -75,3 +76,5 @@ The First Arkos Civil War (376–430 A.Di.) exposed tensions over taxation, raci
 The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges and established broader political participation. The [Archon Sphere](/Galatonia/articles/archon-sphere/) was founded in 852 A.Di., with a multiracial Matriarch Council and a female High Elven Archon. This preserved elements of High Elven presiding authority without establishing that the new office remained restricted to the Imperial House or that the Great Clans retained their exclusive electoral rights.
 
 The [First Arkos Civil War](/Galatonia/articles/first-arkos-civil-war/) was principally a conflict over the terms of imperial unification, involving competing aristocratic and territorial interests alongside racial grievances. The [Arkosian Articles of Settlement](/Galatonia/articles/arkosian-articles-of-settlement/) of 430 A.Di. formalised the distribution of executive and territorial authority, taxation and military obligations within the existing constitution. They consolidated imperial rule without abolishing the Veyrath System.
+
+The decentralised Second Civil War prompted [Queen Toura](/Galatonia/articles/queen-toura/) to tighten her political circle and reinforce insulation within Fornstein and the Great Clans. The specific institutional measures and postwar arrangements remain to be established.

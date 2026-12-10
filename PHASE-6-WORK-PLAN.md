@@ -81,3 +81,5 @@ AS02.13.2 CI passed (48543173210). Author requested military service be develope
 AS02.11.1 CI passed (48544860524). AS02.11.2: approved service contracts, conditional veteran welfare, personal retinues and origins of Browncoat associations integrated in two new articles and five reciprocal entries. Next: explore the Second Civil War and the development of opposition, without presuming specific reforms or radicalisation dates. CI pending.
 
 AS02.11.2 CI passed (48545671620). AS02.13.3: author-approved economic crisis catalyst for Second Civil War integrated; one new article and four reciprocal entries. The proposed Estates Affair, Caelistra Eludo, quotation and precise economic events await author approval. CI pending.
+
+AS02.13.3 CI passed (48546267140). AS02.13.4–5: Estates Affair, Caelistra Eludo, decentralised opposition and Queen Toura's political insulation canonised in three new articles and seven reciprocal entries. Exact wartime and postwar measures and conclusion remain open. CI pending.
