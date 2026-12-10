@@ -3342,7 +3342,8 @@
         "twelve-founding-clans",
         "veyrath-system",
         "imperial-house-of-arkos",
-        "government-of-arkos"
+        "government-of-arkos",
+        "arkosian-settlements-and-urban-society"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3372,7 +3373,8 @@
         "twelve-founding-clans",
         "veyrath-system",
         "government-of-arkos",
-        "arkosian-peerage"
+        "arkosian-peerage",
+        "arkosian-settlements-and-urban-society"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3400,7 +3402,8 @@
         "veyrath-system",
         "imperial-house-of-arkos",
         "government-of-arkos",
-        "arkosian-peerage"
+        "arkosian-peerage",
+        "arkosian-settlements-and-urban-society"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3435,7 +3438,8 @@
         "arkosian-castle-clans",
         "twelve-founding-clans",
         "government-of-arkos",
-        "arkosian-peerage"
+        "arkosian-peerage",
+        "arkosian-settlements-and-urban-society"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3488,7 +3492,8 @@
         "veyrath-system",
         "archon-sphere",
         "pre-imperial-arkos",
-        "arkosian-peerage"
+        "arkosian-peerage",
+        "arkosian-settlements-and-urban-society"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3510,7 +3515,8 @@
         "government-of-arkos",
         "arkosian-castle-clans",
         "arkos-empire",
-        "veyrath-system"
+        "veyrath-system",
+        "arkosian-settlements-and-urban-society"
       ],
       "workPackage": "AS02.4 — Arkosian peerage and Clan networks",
       "sources": [
@@ -3525,6 +3531,30 @@
       ],
       "withheld": [
         "Exact noble titles, precedence, individual House names, specific Clan spheres, amounts of tithes, inheritance conditions and post-imperial legal treatment remain unspecified. No conferral eligibility for other peoples inferred. No claim that every appointment creates a hereditary House."
+      ]
+    },
+    "arkosian-settlements-and-urban-society": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "government-of-arkos",
+        "arkosian-castle-clans",
+        "arkosian-peerage",
+        "twelve-founding-clans",
+        "veyrath-system",
+        "archon-sphere",
+        "pre-imperial-arkos"
+      ],
+      "workPackage": "AS02.6–7 — territorial administration and urban society",
+      "sources": [
+        {
+          "source": "Author approval and clarification, AS02.6–7, Phase VI discussion",
+          "decision": "Territorial holdings and administrative charters; towns and cities governed by appointed officials, paying tribute to Great Clans. Trade and increasing interregional integration produce mixed urban populations and growing working classes dependent on the economy; these processes reinforce the social rift."
+        }
+      ],
+      "withheld": [
+        "Specific cities, founding dates, charter names, jurisdictional boundaries, tribute rates, occupational and demographic statistics, appointment procedures and modern administrative continuity remain unspecified. Imperial household and court development remains open."
       ]
     }
   },
@@ -4107,6 +4137,30 @@
       ],
       "withheld": [
         "Specific territories, Castles, subordinate Houses, individual institutional foundations, historical personalities, genealogy and post-imperial continuity await development. Garuda Rifles connection not inferred."
+      ]
+    },
+    "AS02.6-7.1": {
+      "newArticles": [
+        "arkosian-settlements-and-urban-society"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "government-of-arkos",
+        "arkosian-castle-clans",
+        "arkosian-peerage",
+        "twelve-founding-clans",
+        "veyrath-system",
+        "archon-sphere",
+        "pre-imperial-arkos"
+      ],
+      "sources": [
+        {
+          "source": "Author approval and clarification, AS02.6–7, Phase VI discussion",
+          "decision": "Territorial holdings and administrative charters; towns and cities governed by appointed officials, paying tribute to Great Clans. Trade and increasing interregional integration produce mixed urban populations and growing working classes dependent on the economy; these processes reinforce the social rift."
+        }
+      ],
+      "withheld": [
+        "Specific cities, founding dates, charter names, jurisdictional boundaries, tribute rates, occupational and demographic statistics, appointment procedures and modern administrative continuity remain unspecified. Imperial household and court development remains open."
       ]
     }
   }

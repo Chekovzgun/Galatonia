@@ -2262,3 +2262,10 @@ const as0241Article=await sourceArticle('twelve-founding-clans');
 assert.equal(Object.keys(as0241.profiles).length,12);
 for(const [clan,reputation] of Object.entries(as0241.profiles)) assert.ok(as0241Article.split('\n').some(line=>line.startsWith('| Clan '+clan+' |')&&line.endsWith('| '+reputation+' |')));
 assert.match(as0241Article,/not constitutionally assigned portfolios/);
+
+// AS02.6–7: urban administration and socioeconomic interdependence.
+const as0267=await sourceArticle('arkosian-settlements-and-urban-society');
+assert.match(as0267,/governed by appointed officials/);
+assert.match(as0267,/paid tribute to their governing Clans/);
+assert.match(as0267,/multiracial centres of settlement and exchange/);
+assert.match(as0267,/dependent on employment, income, exchange and the wider economy/);

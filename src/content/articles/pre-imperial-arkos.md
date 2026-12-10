@@ -18,6 +18,7 @@ related:
   - veyrath-system
   - imperial-house-of-arkos
   - government-of-arkos
+  - arkosian-settlements-and-urban-society
 ---
 The **pre-imperial history of Arkos** encompasses the evolution of Branch sanctuaries into territorial Castle domains, the fragmentation of Daelilai, unsuccessful projects of regional unification and the establishment of the Arkos Empire. Arkos denotes the region and its societies, not a single enduring state throughout this period. Clan Veyrath ultimately prevailed by combining established Castle authority with a common system of administration.
 
@@ -69,6 +70,8 @@ During the [formation of the Arkos Empire](/Galatonia/history/#event-076) (311â€
 The [Twelve Great Clans](/Galatonia/articles/twelve-founding-clans/) constituted the highest families of the imperial nobility. Veyrath's hierarchy became an imperial governing principle; Gnomes and Dwarves occupied an intermediate position. The [expansion of Dwarven communities abroad](/Galatonia/history/#event-080) in 347 A.Di. took place during this consolidation. The [First Arkos Civil War](/Galatonia/history/#event-082) began in 376 A.Di., exposing unresolved disputes over taxation, status and political authority.
 
 The resulting [imperial government](/Galatonia/articles/government-of-arkos/) combined Castle autonomy with common executive authority. Clan Veyrath established the [Imperial House](/Galatonia/articles/imperial-house-of-arkos/), whose eligible members were elected to the throne by the Twelve Great Clans. Its later marriage convention bound the imperial family to the founding aristocracy without granting Veyrath permanent exclusive entitlement to rule.
+
+Castle domains and surrounding settlements provided the foundations for later [Arkosian urban society](/Galatonia/articles/arkosian-settlements-and-urban-society/). The imperial period saw towns and cities develop under appointed officials, with trade and migration contributing to increasingly mixed populations.
 
 ## Legacy
 

@@ -38,6 +38,7 @@ related:
   - imperial-house-of-arkos
   - government-of-arkos
   - arkosian-peerage
+  - arkosian-settlements-and-urban-society
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -77,6 +78,8 @@ Human communities occupied the lowest position within the imperial order. Their 
 The [Veyrath System](/Galatonia/articles/veyrath-system/) began as a three-tier administrative framework for scarce resources and distinct populations. Its imperial formalisation incorporated Gnomish and Dwarven communities into an intermediate position. Hereditary and legal restrictions entrenched inequality; the original administrative rationale does not erase those consequences.
 
 Racial status did not initially dictate every subject's occupation or wealth. Over time, institutional barriers to opportunity widened disparities in income, social position and economic mobility, while racial stigma and prejudice reinforced the restrictions that produced them. The hierarchy thus developed from an administrative and political framework into a more deeply entrenched socioeconomic order. Variation between domains and individual exceptions persisted.
+
+The growth of [Arkosian towns and cities](/Galatonia/articles/arkosian-settlements-and-urban-society/) extended imperial society beyond the ancestral Castles. Appointed officials administered settlements that rendered tribute to their governing Great Clans. Expanding commerce brought different peoples into shared urban economies and produced growing working populations whose economic importance increasingly contrasted with their unequal social and political positions.
 
 ## Imperial Formations
 

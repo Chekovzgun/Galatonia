@@ -18,6 +18,7 @@ related:
   - archon-sphere
   - pre-imperial-arkos
   - arkosian-peerage
+  - arkosian-settlements-and-urban-society
 ---
 The **government of the Arkos Empire** combined a permanent Imperial House, elective imperial leadership and the ancestral authority of the Castle Clans. The Imperial Matriarch governed the Empire with the cooperation of the Twelve Great Clans, while individual Clan Matriarchs retained substantial authority within their domains.
 
@@ -43,6 +44,8 @@ Decisions fundamental to the political settlement required the agreement of the 
 | Inter-Clan disputes and interregional commerce | Settlement administration and territorial holdings |
 
 Imperial authority was exercised within the common political framework; local Matriarchs remained responsible for their domains. The distinction did not prevent overlapping jurisdiction or disagreements over obligations. Imperial taxes collected through Castle administrations could place burdens on local inhabitants and generate disputes over the distribution of resources.
+
+Towns and cities developed under appointed officials, with varying degrees of local administrative autonomy under their governing Clans and the wider imperial framework. Tribute obligations connected urban government to the Great Clans. See [Arkosian Settlements and Urban Society](/Galatonia/articles/arkosian-settlements-and-urban-society/).
 
 ## Aristocracy and social hierarchy
 

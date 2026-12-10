@@ -21,6 +21,7 @@ related:
   - twelve-founding-clans
   - government-of-arkos
   - arkosian-peerage
+  - arkosian-settlements-and-urban-society
 ---
 The **Veyrath System** was the stratified system of administration formalised by Clan Veyrath and adopted as an imperial governing principle following its victory. Its original classifications reflected differing relationships to the Castle and the allocation of limited resources. Their formalisation eventually entrenched racial inequality.
 
@@ -54,6 +55,8 @@ In its earlier form, the Veyrath System distinguished legal and political standi
 Over the imperial period, institutional restrictions increasingly narrowed the opportunities available to lower strata. Eligibility for public office, military commissions and professional advancement, together with unequal access to education, property and economic opportunities, produced widening disparities in income, wealth and social position. These barriers did not arise everywhere at once, nor did they eliminate all individual exceptions. The existing record does not establish identical restrictions or the precise statutes governing each domain.
 
 The [Arkosian peerage](/Galatonia/articles/arkosian-peerage/) illustrates the distinction between racial stratum and noble standing. Ordinary Elves could receive recognition from the Great Clans or Imperial House. Although governmental appointments were not automatically hereditary, inherited titles, estates, revenue entitlements and professional connections could reinforce the unequal access to opportunities produced by the stratified system.
+
+Growing [urban working populations](/Galatonia/articles/arkosian-settlements-and-urban-society/) depended increasingly on employment, commerce and specialised production. Multiracial economic interdependence coexisted with institutional restrictions on advancement. The disparity between inhabitants' economic contributions and their opportunities reinforced the social rift as the imperial economy developed.
 
 ## The reproduction of racial inequality
 

@@ -15,6 +15,7 @@ related:
   - arkosian-castle-clans
   - arkos-empire
   - veyrath-system
+  - arkosian-settlements-and-urban-society
 ---
 The **Arkosian peerage** comprised the ancestral High Elven Castle Clans, their collateral lineages and subordinate Houses, and families whose standing derived from recognition by the Great Clans or the Imperial House. Its highest families were the Twelve Great Clans. The nobility combined inherited standing with conferred privileges, and supplied personnel to the Empire's civil, political and military institutions.
 
@@ -53,6 +54,8 @@ Recognition could reward distinguished service and allow new families to establi
 | Appointment | Authority attached to a governmental or administrative position | Attached to the individual; not automatically inherited. |
 
 The conferral of one privilege did not necessarily include the others. A title or revenue entitlement need not confer territorial jurisdiction, and a governmental appointment did not itself pass to the officeholder's descendants. Nevertheless, inherited wealth, education, reputation and patronage could make entry into similar professions easier for subsequent generations.
+
+Territorial jurisdiction, ownership of property, revenue entitlement and appointed administrative authority were distinct forms of privilege. The growth of [Arkosian settlements](/Galatonia/articles/arkosian-settlements-and-urban-society/) created opportunities for noble Houses to possess holdings and exercise influence beyond their ancestral seats without necessarily governing the settlements in which those holdings lay.
 
 ## Institutional effects
 

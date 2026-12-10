@@ -68,6 +68,7 @@ related:
   - twelve-founding-clans
   - veyrath-system
   - government-of-arkos
+  - arkosian-settlements-and-urban-society
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -92,6 +93,8 @@ The inequalities of this system contributed to three civil wars. The [First Arko
 Arkos developed from ancient Branch sanctuaries and competing Castle domains. The [pre-imperial history](/Galatonia/articles/pre-imperial-arkos/) traces Clan Veyrath's victory in 311–375 A.Di., the [Twelve Great Clans](/Galatonia/articles/twelve-founding-clans/) and the [Veyrath System](/Galatonia/articles/veyrath-system/) that ultimately became a source of enduring political conflict.
 
 The [government of the Arkos Empire](/Galatonia/articles/government-of-arkos/) combined an elected Imperial Matriarch with the authority of the Twelve Great Clans and their Castle domains. The later Great Settlement preserved a High Elven presiding office but replaced the imperial caste-based political order with broader representation.
+
+The Sphere also inherited the material and administrative foundations developed through [Arkosian urbanisation](/Galatonia/articles/arkosian-settlements-and-urban-society/): established settlements, markets, working populations and experience of appointed local government. The imperial legacy included both useful civilian institutions and deep socioeconomic disparities.
 
 ### Third Arkos Civil War and foundation
 
