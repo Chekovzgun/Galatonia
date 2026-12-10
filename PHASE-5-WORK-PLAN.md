@@ -1,0 +1,29 @@
+# Phase V — The Living Encyclopaedia
+
+Author direction: combine encyclopaedic clarity, fictional military and cultural identity, images, historical references and interconnected narrative to make Galatonia feel alive. Approved to begin development; publication requires separate explicit approval.
+
+Baseline: Phase IV merge 5beec61076757b7c8706c19766d8fb7d91dbd164; production CI 48471775074 succeeded. 270 codex entries plus historical records guide (271 indexed articles), 283 public routes. Retain parchment/dark themes, progressive disclosure, stable fragment navigation, Pagefind, calendar, chronology, atlas, original artwork and source/provenance records.
+
+## Work packages
+
+| Package | Scope | Acceptance gate | Status |
+| --- | --- | --- | --- |
+| LE01 | Definitive editorial standard and pilot brief | Record voice, article hierarchy, visual and documentary rules, canon safeguards, measurable reader checks | Implemented; CI pending |
+| LE02 | Reconstruct the AAF flagship | Standalone coherent lead, logically grouped major topics, useful summaries; preserve every established fact and original link destination, including compatible old heading anchors | Pending |
+| LE03 | Historical personalities, events and institutions | Integrate verified named people and formations into historical narrative; explain cause and consequence; preserve master chronology | Pending |
+| LE04 | Military identity and culture | Enrich established traditions and everyday service; record proposed new oath, motto, ceremonies, public reputation or culture separately for author review | Pending |
+| LE05 | Visual standard and artwork inventory | Inventory actual asset files and provenance; verify existing approved designs; identify gaps and propose era-appropriate artwork | Pending |
+| LE06 | Illustrations, captions, maps and diagrams | Integrate approved, relevant assets with captions, alt text, accessible responsive layouts and provenance; no public placeholder images | Pending |
+| LE07 | In-universe documentary references | Use established documents, treatises and historical references; distinguish in-world attribution from project provenance; no invented quotations or citations | Pending |
+| LE08 | Nations and civilisations | Apply validated pilot standard to priority flagship articles; record cohorts, before/after and preserved canon | Pending |
+| LE09 | History, geography, religion, magic and technology | Subject-appropriate editorial and visual treatment; no uniform word-count or image quota; record scope and deferred entries | Pending |
+| LE10 | Final editorial/visual QA and release | Validate exact release head, inspect representative actual screenshots, audit canon and navigation, obtain explicit author approval before merge/deployment | Pending |
+
+## Workflow
+
+One coherent package or bounded cohort per manual session. Verify previous commit CI; repair failures before advancing. Work on a dedicated branch and draft PR. Compare source articles to production, retain exact displaced passages and destinations, and log proposed new lore separately. No automatic publication. Maintain count of codex entries, indexed articles, articles reviewed, articles changed, assets reused/added, sources linked and packages completed; do not count review-only or proposed items as completed articles or assets.
+
+Pilot: Archon Armed Forces. LE02–LE07 establish and validate the standard before LE08–LE09 extend it. Larger cohorts may be subdivided into checkpoints rather than declaring the complete encyclopaedia refined prematurely. LE10 is gated on a recorded inventory of completed and deferred work.
+
+Editorial standard: sources/editorial/living-encyclopaedia-standard.md.
+Pilot brief: sources/editorial/phase-5-aaf-pilot.md.
