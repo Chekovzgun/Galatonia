@@ -27,6 +27,29 @@ Author direction, 10 December 2026: concentrate on the Archon Sphere, its surrou
 
 AS01 is initiated by this inventory. Next bounded session: AS02.1 review the founding sequence against existing Arkos and Archon accounts, and identify candidates for history articles. Do not add a standalone event article until the relevant source and scope are reviewed and existing content checked.
 
+## AS02 — Expanded Arkos programme
+
+Author direction: develop Arkos as a functioning civilisation before narrating its civil wars. Identify the institutions, settlements, infrastructure and traditions inherited, transformed or abolished by the Archon Sphere. Do not equate the imperial legacy with the racial hierarchy alone. Collaboratively establish each subject before canonising new details; use the fixed master chronology as the anchor.
+
+| Package | Subject | Scope |
+| --- | --- | --- |
+| AS02.1 | Pre-imperial origins | Castle origins, failed successor states, Veyrath consolidation (complete) |
+| AS02.2 | Imperial constitution | Elective Imperial House, Twelve Great Clans, conditional executive (complete) |
+| AS02.3 | Stratification | Progressive institutional and socioeconomic inequality (complete) |
+| AS02.4 | Twelve Great Clans | Internal politics, individual families, influence, cooperation, peerage and relationships to the Imperial House |
+| AS02.5 | Imperial House and court | Household, offices, dynastic relations and succession conventions |
+| AS02.6 | Castle domains | Territorial and local administration; relationship between Great and lesser Clans |
+| AS02.7 | Settlements and urban development | Villages, towns, cities, Castle and non-Castle settlements, regional connections; no unapproved locations |
+| AS02.8 | Civilian institutions | Administration, courts, public works, services, records and professional institutions |
+| AS02.9 | Economy and infrastructure | Production, trade, labour, roads, waterways, markets, infrastructure inherited by Archon; era-appropriate technology |
+| AS02.10 | Education, culture and daily life | Intellectual traditions, community life and social variation |
+| AS02.11 | Imperial Formations | Origins, organisation, recruitment, professional tradition, aristocratic commissions and links to later Browncoats |
+| AS02.12 | Achievements and historical personalities | Historically situated accomplishments and named figures, with approved dates and provenance |
+| AS02.13 | Civil wars and Browncoats | Three conflicts and the development of resistance, after the institutional context has been established |
+| AS02.14 | Great Settlement and inheritance | Institutions retained, transformed, abolished or newly established; distinguish legal change from longer-term social effects |
+
+For each package, maintain an inheritance record: what existed under Arkos, its useful functions and structural failures, and what can be demonstrated to have survived into the Archon Sphere. Do not infer continuity solely from resemblance, or assume an institution survived unchanged until 1762 A.Di. Do not assign precise dates, clan roles or institutional names without author approval.
+
 ## Baseline inventory
 
 271 indexed article files, including the historical records guide; 270 codex entries; 283 public routes. 55 article identifiers beginning with archon- and 40 equipment-model identifiers matching the existing model families. These are disjoint mechanical inventory groups, not the full Archon corpus or a count of military-only entries. Named people, firms, formations, places, conflicts and shared technologies require additional thematic classification. See sources/editorial/phase-6-archon-baseline.json.
@@ -37,4 +60,4 @@ Preserve the master chronology, regional atlas geography, all previously approve
 
 ## Current status
 
-AS01 validated (CI 48521095401). AS02.1: author-approved pre-imperial Arkos canon, four new articles and cross-linked existing entries committed; CI pending. Master timeline remains unchanged; regional historical supplement created. AS02.1 CI passed (48531520739). AS02.2: author-approved elective Imperial House, Twelve Great Clans and conditional imperial executive committed; CI pending. AS02.2 CI passed (48534084530). AS02.3: author-approved historical development of institutional inequality integrated into three existing articles; CI pending. AS02 remains open for subsequent imperial history and civil wars. AS03–AS10 not yet started.
+AS01 validated (CI 48521095401). AS02.1: author-approved pre-imperial Arkos canon, four new articles and cross-linked existing entries committed; CI pending. Master timeline remains unchanged; regional historical supplement created. AS02.1 CI passed (48531520739). AS02.2: author-approved elective Imperial House, Twelve Great Clans and conditional imperial executive committed; CI pending. AS02.2 CI passed (48534084530). AS02.3: author-approved historical development of institutional inequality integrated into three existing articles; CI passed (48535332652). Author redirected AS02 to develop Arkosian institutions and civilisation before the civil wars; expanded AS02.4–AS02.14 programme recorded. Next: collaborative exploration of the Twelve Great Clans. No substantive new lore in this planning checkpoint. AS03–AS10 not yet started.
