@@ -65,9 +65,17 @@ related:
   - archon-industrial-supply
   - archon-military-installations
 ---
-The **Archon Sphere** is a major multiracial political entity of the Known World, established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/). It is governed by a Matriarch Council presided over by a female High Elf holding the office of Archon.
+The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
-The Sphere's political institutions arose from the struggle against the racial hierarchy of the Arkos Empire. By 1762 A.Di., it possesses advanced industrial capabilities, established military institutions and close diplomatic relations with the Algonian Tri-City Kingdom.
+In 1762 A.Di., the landlocked Sphere is an industrial civilisation whose engineering combines conventional machinery with magical applications. It maintains three military services and close diplomatic relations with the Algonian Tri-City Kingdom. Its political identity reflects both the rejection of the imperial caste system and the survival of elements of High Elven political tradition.
+
+## Geography
+
+The Archon Sphere occupies the central region of the known continental area. It is landlocked: the Mesomaic buffer zone and mainland coastal possessions separate its territory from the southern ocean. Its territory encompasses extensive forests, rolling hills and open plains. The [Cradle](/Galatonia/articles/the-cradle/) lies to the east, the Algonian Tri-City Kingdom to the southeast and the [Misan Republic](/Galatonia/articles/misan-republic/) to the west.
+
+Fornstein is the capital of the Archon Sphere.
+
+The capital is home to the Fornstein University of Science and [Fornstein Defence House](/Galatonia/articles/fornstein-defence-house/), a permanent premises of General Headquarters constructed in 1538 A.Di. The university and defence premises illustrate the capital's academic and administrative functions. Beyond the capital, the [Archon Territories](/Galatonia/articles/archon-territories/) encompass the forests, hills, plains and inland waterways that distinguish the central region.
 
 ## History
 
@@ -81,7 +89,11 @@ The inequalities of this system contributed to three civil wars. The [First Arko
 
 The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) involved a widespread Human uprising that culminated in the collapse of the empire. The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) supported Human resistance movements, and Algonian advisers assisted Human communities in advocating for improved political representation.
 
+The opposition brought together Human rebels, Gnomish and Dwarven interests and Elven reformists. The Browncoats, named for their distinctive brown coats, included substantial numbers of disaffected former military veterans. The collapse of the empire was therefore also a rupture within its own military and political society.
+
 The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges and established broader political participation while preserving a High Elven presiding office. The [foundation of the Archon Sphere](/Galatonia/history/#event-116) followed in 852 A.Di.
+
+The reconstruction of the military illustrates how the new political order affected professional life. [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), the first Grand Marshal of the Sphere, led efforts to open recruitment and commissioned appointments to the constituent peoples. Former imperial personnel and Browncoat veterans entered a common service, with advancement based on professional suitability rather than ancestry or former political affiliation.
 
 ## Government
 
@@ -93,6 +105,8 @@ The Matriarch Council is the principal governing institution of the Sphere. It c
 
 The Archon is the presiding member of the Matriarch Council. The office is held exclusively by a female High Elf, preserving an element of High Elven political continuity within the multiracial institutions of the successor state.
 
+The distinction between the presiding office and the Council is central to the settlement: the Archon retains a specifically High Elven role, while the Council represents the four constituent peoples. In national defence, the Council authorises war and approves resources; the Archon represents its authority rather than holding a military commission by virtue of her office.
+
 ## Population and society
 
 ### Elves
@@ -103,6 +117,8 @@ The Elven population comprises both century-lived [Elves](/Galatonia/articles/el
 
 Humans constitute an important component of Archon society. Many belong to the [Paradisian](/Galatonia/articles/paradisians/) ethnocultural community, whose historical presence in the region is associated with the Elven clan societies that preceded the Sphere. The political changes following the Third Arkos Civil War secured Human representation in the government.
 
+Paradisian identity extends beyond the Sphere's borders. Communities share traditions of physical conditioning, adaptive magic and religious devotion to Urdat, Roson and Samithia, while living under different political and economic arrangements in the Sphere, Misan and the Cradle. These traditions belong to an ethnocultural community rather than a separate nation or a uniform set of beliefs among all Archon Humans.
+
 ### Dwarves
 
 The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects historical relationships with the successor societies of the Daelilai and subsequent migration into the Arkos Empire. Dwarves participate in the political institutions of the Sphere.
@@ -111,17 +127,13 @@ The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects histori
 
 [Gnomish](/Galatonia/articles/gnomes/) communities are represented within the Matriarch Council. Their participation distinguishes Archon political identity from the professional and economic institutions of the Gnomish Cradle.
 
-## Geography
-
-The Archon Sphere occupies the central region of the known continental area. It is landlocked: the Mesomaic buffer zone and mainland coastal possessions separate its territory from the southern ocean. Its territory encompasses extensive forests, rolling hills and open plains. The [Cradle](/Galatonia/articles/the-cradle/) lies to the east, the Algonian Tri-City Kingdom to the southeast and the [Misan Republic](/Galatonia/articles/misan-republic/) to the west.
-
-Fornstein is the capital of the Archon Sphere.
-
 ## Industry and technology
 
-The Fornstein University of Science is associated with the development of the Sphere's first domestic tank, the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), designed by the Elven Matriarch Dr. Levina Lorkurt.
+The Fornstein University of Science contributed to the Sphere's engineering tradition through research such as that of the Elven Matriarch [Dr. Levina Lorkurt](/Galatonia/articles/levina-lorkurt/). Her [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/) entered production in 1623 A.Di. as the first domestically produced Archon tank, illustrating the relationship between academic research and industrial development.
 
 Archon industry combines conventional engineering with magical applications. Its technological development encompasses firearms, artillery, automobiles, aircraft and radio communications.
+
+Civilian enterprise extends beyond the military industry. The [Brannock Textile Cooperative](/Galatonia/articles/brannock-textile-cooperative/), founded in 1547 A.Di., grew from workers and outfitters supplying durable fabrics and working clothing. [Drevik Commercial Motors](/Galatonia/articles/drevik-commercial-motors/), founded in 1604 A.Di., began by serving merchants, forestry enterprises and freight carriers. [Halden & Rusk Electrical](/Galatonia/articles/halden-and-rusk-electrical/) began producing electrical fittings and commercial instruments in 1638 A.Di., later expanding into radio equipment. All three serve civilian customers alongside military contracts.
 
 ### Communications
 
@@ -138,6 +150,28 @@ The [Archon military manufacturers](/Galatonia/articles/archon-military-manufact
 Archon military technology combines conventional mechanical systems with selective applications of [Inked Magic](/Galatonia/articles/inked-magic/), including material preservation, heat management and recoil mitigation.
 
 The [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/) network links the wider commercial economy with military procurement.
+
+## International relations
+
+### Algonian Tri-City Kingdom
+
+Algonia maintains close diplomatic relations with the Sphere. Their relationship is rooted partly in Algonian support for Human resistance movements during the Arkos period and assistance in securing improved political representation. It remains important to Algonian sovereignty.
+
+### Loretician Empire
+
+The Sphere and the [Loretician Empire](/Galatonia/articles/loretician-empire/) represent distinct traditions of Elven political development. Their rivalry involved [frontier disputes](/Galatonia/history/#event-126) and military competition, culminating in two wars.
+
+The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 A.Di.) ended in a negotiated settlement. The Second Loretician–Archon War (1612–1620 A.Di.) concluded with the [Armistice](/Galatonia/history/#event-174) of 1620 A.Di. Neither conflict ended in a decisive victory.
+
+### Dwarven city-states
+
+Historical relations with Dwarven communities contributed to the Sphere's sizeable Dwarven population. The [Dwarven city-states](/Galatonia/articles/dwarven-city-states/) retain a distinct and independent political identity.
+
+### Misan Republic and Gnomish civilisation
+
+The Sphere shares the central continental region with Misan and Gnomish civilisation. Their geographical proximity and differing political and technological traditions shape the regional political landscape.
+
+To the south, the [Mesomaic Coastal Territories](/Galatonia/articles/mesomaic-coastal-territories/) form part of the defensive buffer protecting Oceanic Mermaid civilisation. The Sphere's lack of sovereign seaports reflects this regional geography. The inland waterways instead provide the geographical basis of its Maritime Forces.
 
 ## Military
 
@@ -173,34 +207,14 @@ The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) are an
 
 The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) administer military aviation as a distinct service, drawing upon the Sphere's hybrid propeller-driven aviation industry. Its historical development was accelerated by the Air War of 1616 A.Di. The service encompasses flying formations and the associated technical, airfield and training establishments under GHQ coordination.
 
-## International relations
+## Military premises
 
-### Algonian Tri-City Kingdom
-
-Algonia maintains close diplomatic relations with the Sphere. Their relationship is rooted partly in Algonian support for Human resistance movements during the Arkos period and assistance in securing improved political representation. It remains important to Algonian sovereignty.
-
-### Loretician Empire
-
-The Sphere and the [Loretician Empire](/Galatonia/articles/loretician-empire/) represent distinct traditions of Elven political development. Their rivalry involved [frontier disputes](/Galatonia/history/#event-126) and military competition, culminating in two wars.
-
-The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 A.Di.) ended in a negotiated settlement. The Second Loretician–Archon War (1612–1620 A.Di.) concluded with the [Armistice](/Galatonia/history/#event-174) of 1620 A.Di. Neither conflict ended in a decisive victory.
-
-### Dwarven city-states
-
-Historical relations with Dwarven communities contributed to the Sphere's sizeable Dwarven population. The [Dwarven city-states](/Galatonia/articles/dwarven-city-states/) retain a distinct and independent political identity.
-
-### Misan Republic and Gnomish civilisation
-
-The Sphere shares the central continental region with Misan and Gnomish civilisation. Their geographical proximity and differing political and technological traditions shape the regional political landscape.
+Selected military premises, including those in the capital, are described in [Archon Military Installations](/Galatonia/articles/archon-military-installations/).
 
 ## Contemporary civilisation
 
-By 1762 A.Di., the Archon Sphere has existed for 910 years. Its multiracial government, High Elven presiding office, industrial capabilities and military establishment distinguish it from its imperial predecessor and neighbouring civilisations.
+By 1762 A.Di., the Archon Sphere has existed for 910 years. The political settlement that ended imperial caste privileges remains a defining feature of the state, alongside its High Elven presiding office. Its universities, commercial enterprises and professional services illustrate a society whose industrial development draws on both conventional machinery and magical expertise.
 
 The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue records the historical and contemporary aircraft associated with the Sphere's military aviation tradition.
 
 The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue describes the historical and contemporary inland military vessels of the Maritime Forces.
-
-## Military premises
-
-Selected military premises, including those in the capital, are described in [Archon Military Installations](/Galatonia/articles/archon-military-installations/).

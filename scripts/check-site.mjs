@@ -1989,3 +1989,16 @@ for(const work of le07.works) {
   assert.equal(work.publicationDates,null);
 }
 for(const link of le07.originalLinks) assert.ok(le07Article.includes(link));
+
+// LE08.1: preserve national flagship heading labels, original destinations, and documented sources.
+const le081=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-archon.json',import.meta.url),'utf8'));
+const le081Source=await sourceArticle(le081.article);
+const le081Body=le081Source.split(/^---$/m)[2];
+assert.deepEqual(le081Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le081.currentHeadings);
+assert.deepEqual([...le081.currentHeadings].sort(),[...le081.originalHeadings].sort());
+assert.deepEqual(le081Body.split('\n').filter(l=>l.startsWith('|')).sort(),le081.originalTableRows);
+for(const link of [...le081.originalLinks,...le081.newContextualLinks]) assert.ok(le081Source.includes(link));
+for(const record of [...le081.edits,...le081.integrations]) {
+  assert.ok(le081Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+}
