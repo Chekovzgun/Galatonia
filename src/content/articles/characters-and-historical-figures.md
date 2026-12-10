@@ -17,6 +17,7 @@ related:
   - caelistra-eludo
   - queen-toura
   - isabelle-terio
+  - aelandra-garuda
 ---
 **Historical figures** are the individually identified people whose actions have shaped the history of the Known World. The following biographies form part of the encyclopaedia of [Galatonia](/Galatonia/articles/galatonia/).
 
@@ -29,6 +30,7 @@ related:
 | [Lady Caelistra Eludo](/Galatonia/articles/caelistra-eludo/) | Imperial agricultural adviser associated with the Estates Affair of 685 A.Di. |
 | [Queen Toura](/Galatonia/articles/queen-toura/) | Imperial Matriarch associated with political retrenchment during the Second Arkos Civil War. |
 | [Isabelle Terio](/Galatonia/articles/isabelle-terio/) | Former imperial Sergeant, Browncoat leader and officer involved in military reconstruction. |
+| [Lady Aelandra Garuda](/Galatonia/articles/aelandra-garuda/) | High Elven senior officer; Garuda Declaration of Abstention, 843 A.Di. |
 
 ### Aurora
 

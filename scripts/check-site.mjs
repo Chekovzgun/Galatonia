@@ -2352,4 +2352,9 @@ assert.match(as021310Terio,/Garuda Imperial Formations/);
 const as021311=await sourceArticle('garuda-abstention');
 assert.match(as021311,/honour, camaraderie and the life of soldiering/);
 assert.match(as021311,/determination of will to decide the fate of the Empire/);
-assert.match(as021311,/exact wording, speaker, date and documentary provenance/);
+assert.match(as021311,/precise day, venue and archival particulars/);
+
+// AS02.13.12 — named speaker and source for Garuda declaration.
+const as021312=await sourceArticle('aelandra-garuda');
+assert.match(as021312,/Lady Aelandra Garuda, senior officer of the Garuda Imperial Formations, 843 A.Di., \*The Garuda Declaration of Abstention\*/);
+assert.match(as021312,/Let the determination of will decide the fate of the Empire/);

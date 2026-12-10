@@ -15,6 +15,7 @@ related:
   - arkosian-imperial-formations
   - isabelle-terio
   - archon-military-identity-and-traditions
+  - aelandra-garuda
 ---
 The **Garuda abstention** describes the refusal of Garuda Elves to involve themselves on behalf of the imperial establishment during the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/). Many aided former soldiers with whom they had shared military service. Their famous declaration expressed the intention to abstain and allow the determination of will to decide the fate of the Empire.
 
@@ -28,10 +29,18 @@ The final civil war fractured the [Imperial Formations](/Galatonia/articles/arko
 
 Abstention did not necessarily imply indifference or a uniform commitment to revolutionary ideology. Assistance to former comrades and refusal to intervene on behalf of the Empire were compatible aspects of the Garuda position. The conduct of every Garuda House or individual is not established.
 
+## Declaration of abstention
+
+[Lady Aelandra Garuda](/Galatonia/articles/aelandra-garuda/), a High Elven clanswoman and senior officer of the Garuda Imperial Formations, issued the declaration in 843 A.Di.
+
+> “We have taught them to stand, to fight, and to endure. We shall not now condemn them for having learned their lessons well. Let the determination of will decide the fate of the Empire.”
+>
+> — Lady Aelandra Garuda, senior officer of the Garuda Imperial Formations, 843 A.Di., *The Garuda Declaration of Abstention*.
+
 ## Historical significance
 
 The Garuda position is part of the military history from which the [Browncoats](/Galatonia/articles/browncoats/) and reconstructed Archon Armed Forces emerged. [Isabelle Terio](/Galatonia/articles/isabelle-terio/), a prominent Browncoat leader and later officer involved in military reconstruction, had previously served as a Human Sergeant in the Garuda Imperial Formations. Her background illustrates the shared professional history of former imperial personnel and revolutionary veterans; specific assistance to Terio by individual Garuda Elves is not established.
 
 The abstention illustrates the distinction between allegiance to an aristocratic political order and solidarity arising from shared military service. See [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/).
 
-The exact wording, speaker, date and documentary provenance of the declaration, individual defections, nature of assistance and institutional relationship to the modern Garuda Rifles remain unspecified. The designation of the event is descriptive rather than an established contemporary formal title.
+The precise day, venue and archival particulars of the declaration, individual defections, nature of assistance and institutional relationship to the modern Garuda Rifles remain unspecified. The designation of the event is descriptive rather than an established contemporary formal title.

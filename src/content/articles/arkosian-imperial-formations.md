@@ -21,6 +21,7 @@ related:
   - touran-reforms
   - isabelle-terio
   - garuda-abstention
+  - aelandra-garuda
 ---
 The **Imperial Formations** were the military establishment of the [Arkos Empire](/Galatonia/articles/arkos-empire/). Their origins lay in the military institutions of the Castle domains. Across the imperial period, the Formations evolved towards a predominantly professional standing military while retaining substantial aristocratic influence and racial restrictions.
 
@@ -55,6 +56,8 @@ Elven Clans, collateral lineages and subordinate Houses maintained personal reti
 The [Touran Reforms](/Galatonia/articles/touran-reforms/) secured the first meaningful opening of selected junior commissioned appointments to non-Elven enlisted personnel through demonstrated competence, assessment or exceptional service. Senior command remained predominantly Elven and aristocratic, and purchased commissions persisted.
 
 The Third Civil War fractured the military establishment. Substantial defections included Elven officers and commanders, while many Garuda Elves assisted former soldiers and abstained from intervention on behalf of imperial authority. See [Garuda Abstention](/Galatonia/articles/garuda-abstention/).
+
+[Lady Aelandra Garuda](/Galatonia/articles/aelandra-garuda/), a senior officer of the Garuda Imperial Formations, expressed the Garuda position in her declaration of abstention in 843 A.Di.
 
 ## Institutional inheritance
 

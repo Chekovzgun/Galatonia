@@ -1,0 +1,26 @@
+{
+  "baseline": "839b432e68fbd37381639047ebc16346b93b9f17",
+  "authorDecisions": [
+    {
+      "source": "Author instruction, Phase VI AS02.13.12",
+      "decision": "Attribute the previously proposed Garuda declaration to a Garuda clanswoman."
+    },
+    {
+      "source": "Editorial implementation of delegated attribution",
+      "decision": "Name Lady Aelandra Garuda, High Elven clanswoman and senior officer of Garuda Imperial Formations; 843 A.Di.; in-world document title The Garuda Declaration of Abstention. Preserve proposed quotation verbatim."
+    }
+  ],
+  "withheld": [
+    "Precise rank, lifetime, day and venue, archival particulars, command authority, individual assistance and postwar career remain unspecified. No assumed relationship to Isabelle Terio or modern Garuda Rifles."
+  ],
+  "newArticles": [
+    "aelandra-garuda"
+  ],
+  "revisedArticles": [
+    "garuda-abstention",
+    "twelve-founding-clans",
+    "arkosian-imperial-formations",
+    "characters-and-historical-figures"
+  ],
+  "masterTimelineChanges": 0
+}
