@@ -2143,3 +2143,18 @@ for(const record of [...le092.edits,...le092.integrations]) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
   for(const event of record.events) assert.ok(le092Events.some(e=>e.id===event));
 }
+
+// LE09.3: preserve relative geography, original headings, table, links and source evidence.
+const le093=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-geography.json',import.meta.url),'utf8'));
+const le093Source=await sourceArticle(le093.article);
+const le093Body=le093Source.split(/^---$/m)[2];
+assert.deepEqual(le093Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le093.originalHeadings);
+assert.deepEqual(le093Body.split('\n').filter(l=>l.startsWith('|')).sort(),le093.originalTableRows);
+for(const link of [...le093.originalLinks,...le093.newContextualLinks]) assert.ok(le093Source.includes(link));
+const le093Timeline=JSON.parse(await readFile(new URL('../'+le093.chronologySource,import.meta.url),'utf8'));
+const le093Events=Array.isArray(le093Timeline)?le093Timeline:le093Timeline.events;
+for(const record of [...le093.edits,...le093.integrations]) {
+  assert.ok(le093Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le093Events.some(e=>e.id===event));
+}
