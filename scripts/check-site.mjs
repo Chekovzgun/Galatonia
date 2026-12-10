@@ -2219,3 +2219,196 @@ for(const record of [...le097.edits,...le097.integrations]) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
   for(const event of record.events) assert.ok(le097Events.some(e=>e.id===event));
 }
+
+
+// AS02.1: author-approved regional history supplement; master chronology preserved.
+const as021=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-arkos-foundations.json',import.meta.url),'utf8'));
+assert.equal(as021.clans.length,12);
+assert.equal(new Set(as021.clans).size,12);
+const as021Clans=await sourceArticle('twelve-founding-clans');
+for(const clan of as021.clans) assert.ok(as021Clans.includes('| Clan '+clan+' |'));
+assert.ok(as021Clans.includes('Victorious House'));
+for(const id of as021.newArticles) assert.match(await sourceArticle(id),/^status: canon$/m);
+for(const event of as021.events) assert.ok(canonical.events.some(e=>e.id===event));
+assert.match(await sourceArticle('veyrath-system'),/347 A\.Di\./);
+assert.match(await sourceArticle('veyrath-system'),/not a mature Cradle Parliament/);
+assert.match(await sourceArticle('pre-imperial-arkos'),/311–375 A\.Di\./);
+assert.match(await sourceArticle('pre-imperial-arkos'),/Misantha societies/);
+
+// AS02.2 — preserve the agreed constitutional distinction and naming.
+const as022House=await sourceArticle('imperial-house-of-arkos');
+const as022Gov=await sourceArticle('government-of-arkos');
+assert.match(as022House,/female High Elven members of the Imperial House/);
+assert.match(as022House,/unwritten political convention/);
+assert.match(as022Gov,/declarations of war, significant changes to imperial taxation/);
+assert.match(await sourceArticle('twelve-founding-clans'),/^title: "Twelve Great Clans of Arkos"$/m);
+
+// AS02.3: distinguish initial mobility from later entrenched economic disparities.
+const as023=await sourceArticle('veyrath-system');
+for(const stage of ['Administrative stratification','Institutional stratification','Socioeconomic stratification','Entrenched racial inequality']) assert.ok(as023.includes(stage));
+assert.match(as023,/not universally enslaved or bound to the land/);
+assert.match(as023,/disparities produced by the system/);
+
+// AS02.4 — noble recognition does not make public office hereditary.
+const as024=await sourceArticle('arkosian-peerage');
+assert.match(as024,/Ordinary Elves could obtain recognition/);
+assert.match(as024,/not automatically inherited/);
+assert.match(as024,/Certain entitlements could be hereditary/);
+assert.match(as024,/rather than through a fixed allocation of offices/);
+
+// AS02.4.1 — twelve approved Clan reputations, not exclusive portfolios.
+const as0241=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-great-clan-reputations.json',import.meta.url),'utf8'));
+const as0241Article=await sourceArticle('twelve-founding-clans');
+assert.equal(Object.keys(as0241.profiles).length,12);
+for(const [clan,reputation] of Object.entries(as0241.profiles)) assert.ok(as0241Article.split('\n').some(line=>line.startsWith('| Clan '+clan+' |')&&line.endsWith('| '+reputation+' |')));
+assert.match(as0241Article,/not constitutionally assigned portfolios/);
+
+// AS02.6–7: urban administration and socioeconomic interdependence.
+const as0267=await sourceArticle('arkosian-settlements-and-urban-society');
+assert.match(as0267,/governed by appointed officials/);
+assert.match(as0267,/paid tribute to their governing Clans/);
+assert.match(as0267,/multiracial centres of settlement and exchange/);
+assert.match(as0267,/dependent on employment, income, exchange and the wider economy/);
+
+// AS02.5.1 — distinguish the planned imperial capital from ancestral Clan seats.
+const as0251=await sourceArticle('fornstein');
+assert.match(as0251,/Founded by the Imperial House during the middle to later imperial period/);
+assert.match(as0251,/distinct sphere of imperial influence/);
+assert.match(as0251,/directly administered by the imperial establishment/);
+assert.match(as0251,/Fornstein continued as the capital of the Archon Sphere/);
+assert.match(as0251,/precise founding year/);
+
+// AS02.8.1 — professional recruitment is not equality of opportunity.
+const as0281=await sourceArticle('arkosian-imperial-civil-service');
+assert.match(as0281,/examinations, qualifications and assessments of competence alongside existing patronage/);
+assert.match(as0281,/shaped by generations of racial stigma/);
+assert.match(as0281,/did not guarantee impartial assessment or equal access/);
+
+// AS02.13.1 — distinguish the first war from the later revolution.
+const as02131=await sourceArticle('first-arkos-civil-war');
+assert.match(as02131,/376–430 A.Di./);
+assert.match(as02131,/competing aristocratic and territorial interests/);
+assert.match(as02131,/grievances unresolved/);
+
+// AS02.13.2 — early settlement must remain distinct from the Great Settlement.
+const as02132=await sourceArticle('arkosian-articles-of-settlement');
+assert.match(as02132,/negotiated agreement of 430 A.Di./);
+assert.match(as02132,/Retained the Veyrath System/);
+assert.match(as02132,/distinct from the \[Great Settlement\]/);
+
+// AS02.11.1 — standing professional service did not abolish inherited restrictions.
+const as02111=await sourceArticle('arkosian-imperial-formations');
+assert.match(as02111,/predominantly professional standing military/);
+assert.match(as02111,/Territorial obligations, retainer service and voluntary remunerated enlistment/);
+assert.match(as02111,/Purchased commissions were common/);
+
+// AS02.11.2 — distinguish personal patronage from formal rank and early associations from revolution.
+const as02112Service=await sourceArticle('arkosian-imperial-military-service');
+const as02112Brown=await sourceArticle('browncoats');
+assert.match(as02112Service,/without holding formal military rank/);
+assert.match(as02112Service,/Veteran welfare was conditional/);
+assert.match(as02112Brown,/rather than an explicitly revolutionary organisation/);
+assert.match(as02112Brown,/professional recognition, improved welfare and protection of their rights/);
+
+// AS02.13.3 — economic catalyst, chronology and preserved uncertainty.
+const as02133=await sourceArticle('second-arkos-civil-war');
+assert.match(as02133,/686–720 A.Di./);
+assert.match(as02133,/Economic difficulty became the catalyst/);
+assert.match(as02133,/imperial order survived/);
+
+// AS02.13.4–5 — provenance, decentralised opposition and imperial retrenchment.
+const as021345Affair=await sourceArticle('estates-affair');
+const as021345Queen=await sourceArticle('queen-toura');
+const as021345War=await sourceArticle('second-arkos-civil-war');
+assert.match(as021345Affair,/If grain is so dear in the markets, let them draw upon their estates/);
+assert.match(as021345Affair,/Record of the Municipal Petitions of 685 A.Di./);
+assert.match(as021345Queen,/tighten her political circle and enforce greater insulation/);
+assert.match(as021345War,/heavily decentralised/);
+
+// AS02.13.6–7 — limited concessions and distinguish principal fiscal cause from contributing persecution.
+const as021367Reforms=await sourceArticle('touran-reforms');
+const as021367Inq=await sourceArticle('arkosian-inquisition');
+const as021367War=await sourceArticle('third-arkos-civil-war');
+assert.match(as021367Reforms,/first meaningful opening of commissioned military service to non-Elves/);
+assert.match(as021367Inq,/root out political dissidents as traitors/);
+assert.match(as021367War,/principal cause was the Imperial House's disproportionate increase in taxation across the racial strata/);
+
+// AS02.13.8 — fiscal motivation and unequal representation without inventing seat allocations.
+const as02138=await sourceArticle('arkosian-fiscal-crisis');
+assert.match(as02138,/reluctant to antagonise the Great Clans/);
+assert.match(as02138,/limited number of representative votes in comparison to their population size/);
+assert.match(as02138,/Great Clans and Elven representatives held greater voting power/);
+
+// AS02.13.9–10 — unequal Assembly, Walkout and Terio's distinct service roles.
+const as02139Assembly=await sourceArticle('imperial-assembly-of-arkos');
+const as021310Walk=await sourceArticle('great-walkout');
+const as021310Terio=await sourceArticle('isabelle-terio');
+assert.match(as02139Assembly,/institutional standing rather than population size/);
+assert.match(as021310Walk,/842 A.Di./);
+assert.match(as021310Terio,/Human Sergeant/);
+assert.match(as021310Terio,/Garuda Imperial Formations/);
+
+// AS02.13.11 — abstention and professional solidarity.
+const as021311=await sourceArticle('garuda-abstention');
+assert.match(as021311,/honour, camaraderie and the life of soldiering/);
+assert.match(as021311,/determination of will to decide the fate of the Empire/);
+assert.match(as021311,/precise day, venue and archival particulars/);
+
+// AS02.13.12 — named speaker and source for Garuda declaration.
+const as021312=await sourceArticle('aelandra-garuda');
+assert.match(as021312,/Lady Aelandra Garuda, senior officer of the Garuda Imperial Formations, 843 A.Di., \*The Garuda Declaration of Abstention\*/);
+assert.match(as021312,/Let the determination of will decide the fate of the Empire/);
+
+// AS02.13.13 — preserve supplied wartime incidents without unsupported attributions.
+const as021313Burn=await sourceArticle('burning-of-house-chantelle');
+const as021313Mass=await sourceArticle('massacre-of-tavern-bosch');
+const as021313Exec=await sourceArticle('public-execution-of-yulia-merenault');
+assert.match(as021313Burn,/political House of Arkosian High Society/);
+assert.match(as021313Mass,/Black Talvoss Guard/);
+assert.match(as021313Mass,/Talvoss-raised Humans/);
+assert.match(as021313Exec,/Civil Education Committee/);
+assert.match(as021313Exec,/false promises/);
+
+// AS02.13.14 — rival factions and military grievance without invented event attribution.
+const as021314Battle=await sourceArticle('battle-of-the-dare-cliffs');
+const as021314Spears=await sourceArticle('hawthorn-spears');
+assert.match(as021314Battle,/incompetent Elven leadership/);
+assert.match(as021314Battle,/dishonourably discharged/);
+assert.match(as021314Spears,/killed Elves without distinction/);
+assert.match(as021314Spears,/exterminated Human opposition groups/);
+
+// AS02.13.15 — explicit attribution of the Tavern Bosch massacre.
+const as021315Guard=await sourceArticle('black-talvoss-guard');
+const as021315Mass=await sourceArticle('massacre-of-tavern-bosch');
+assert.match(as021315Guard,/ended in a Browncoat defeat/);
+assert.match(as021315Mass,/Survivors of the defeated Browncoat force subsequently perpetrated the retaliatory massacre/);
+assert.match(as021315Mass,/command responsibility/);
+
+// AS02.13.16–17 — distinguish confirmed political silence from possible private discipline; siege and council.
+const as021317Siege=await sourceArticle('siege-of-rosenfeld');
+const as021317Council=await sourceArticle('arkosian-revolutionary-council');
+const as021316Bosch=await sourceArticle('massacre-of-tavern-bosch');
+assert.match(as021317Siege,/approximately half the population had starved/);
+assert.match(as021317Council,/civilian opposition leaders/);
+assert.match(as021316Bosch,/politically ignored/);
+assert.match(as021316Bosch,/their occurrence and nature are not established/);
+
+// AS02.13.18 — negotiated transition, Tekan and preserved chronology.
+const as021318Tekan=await sourceArticle('tekan');
+const as021318Fracture=await sourceArticle('imperial-house-civil-war');
+const as021318Settlement=await sourceArticle('great-settlement');
+assert.match(as021318Tekan,/youngest daughter/);
+assert.match(as021318Tekan,/first Archon/);
+assert.match(as021318Fracture,/not a fourth Arkos Civil War/);
+assert.match(as021318Settlement,/abolished formal racial caste privileges/);
+assert.match(as021318Settlement,/852 A.Di./);
+
+// AS02.14.1 — preserve author-delegated outcomes and distinguish family from former privileges.
+const as02141=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-great-clan-outcomes.json',import.meta.url),'utf8'));
+const as02141Article=await sourceArticle('postwar-fate-of-the-great-clans');
+assert.equal(as02141.outcomes.length,12);
+assert.equal(new Set(as02141.outcomes.map(x=>x.clan)).size,12);
+assert.equal(as02141.outcomes.filter(x=>x.fate.startsWith('Survived')).length,6);
+assert.equal(as02141.outcomes.filter(x=>x.fate==='Dissolved').length,6);
+for(const x of as02141.outcomes) assert.ok(as02141Article.includes('| Clan '+x.clan+' | '+x.fate+' |'));
+assert.match(as02141Article,/did not imply extermination/);

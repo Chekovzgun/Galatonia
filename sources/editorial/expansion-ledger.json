@@ -804,7 +804,10 @@
         "archon-formation-honours",
         "archon-named-military-formations",
         "garuda-rifles",
-        "8th-colour-company"
+        "8th-colour-company",
+        "arkosian-imperial-formations",
+        "browncoats",
+        "garuda-abstention"
       ],
       "workPackage": "E01 A10",
       "sources": [
@@ -2857,7 +2860,8 @@
       "status": "placeholder",
       "related": [
         "archon-military-installations",
-        "archon-general-headquarters"
+        "archon-general-headquarters",
+        "fornstein"
       ],
       "workPackage": "AF11 — military installations",
       "sources": [
@@ -3186,7 +3190,8 @@
         "mira-dalen",
         "lorraine-voltrune",
         "samuel-tarson",
-        "ferida-korilane"
+        "ferida-korilane",
+        "isabelle-terio"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3327,6 +3332,1372 @@
       ],
       "withheld": [
         "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
+      ]
+    },
+    "pre-imperial-arkos": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "archon-sphere",
+        "daelilai",
+        "age-of-catastrophe",
+        "great-human-diaspora",
+        "arkosian-castle-clans",
+        "twelve-founding-clans",
+        "veyrath-system",
+        "imperial-house-of-arkos",
+        "government-of-arkos",
+        "arkosian-settlements-and-urban-society",
+        "first-arkos-civil-war"
+      ],
+      "workPackage": "AS02.1 — pre-imperial Arkos",
+      "sources": [
+        {
+          "source": "Author discussion, Phase VI, 10 December 2026",
+          "decision": "Branch defences develop into Clan domains; twelve founding Houses; Veyrath victory and pragmatic origins of stratification; author approved consolidation and delegated deconfliction."
+        },
+        {
+          "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
+          "decision": "Existing chronology anchors retained; regional history expanded."
+        }
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ]
+    },
+    "arkosian-castle-clans": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "high-elves",
+        "world-tree",
+        "daelilai",
+        "arkos-empire",
+        "archon-territories",
+        "pre-imperial-arkos",
+        "twelve-founding-clans",
+        "veyrath-system",
+        "government-of-arkos",
+        "arkosian-peerage",
+        "arkosian-settlements-and-urban-society",
+        "arkosian-imperial-formations"
+      ],
+      "workPackage": "AS02.1 — pre-imperial Arkos",
+      "sources": [
+        {
+          "source": "Author discussion, Phase VI, 10 December 2026",
+          "decision": "Branch defences develop into Clan domains; twelve founding Houses; Veyrath victory and pragmatic origins of stratification; author approved consolidation and delegated deconfliction."
+        },
+        {
+          "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
+          "decision": "Existing chronology anchors retained; regional history expanded."
+        }
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ]
+    },
+    "twelve-founding-clans": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "archon-sphere",
+        "pre-imperial-arkos",
+        "arkosian-castle-clans",
+        "veyrath-system",
+        "imperial-house-of-arkos",
+        "government-of-arkos",
+        "arkosian-peerage",
+        "arkosian-settlements-and-urban-society",
+        "fornstein",
+        "first-arkos-civil-war",
+        "arkosian-articles-of-settlement",
+        "caelistra-eludo",
+        "queen-toura",
+        "garuda-abstention",
+        "aelandra-garuda",
+        "massacre-of-tavern-bosch",
+        "yulia-merenault",
+        "black-talvoss-guard",
+        "taren-frontor",
+        "postwar-fate-of-the-great-clans"
+      ],
+      "workPackage": "AS02.1 — pre-imperial Arkos",
+      "sources": [
+        {
+          "source": "Author discussion, Phase VI, 10 December 2026",
+          "decision": "Branch defences develop into Clan domains; twelve founding Houses; Veyrath victory and pragmatic origins of stratification; author approved consolidation and delegated deconfliction."
+        },
+        {
+          "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
+          "decision": "Existing chronology anchors retained; regional history expanded."
+        },
+        {
+          "source": "Author approval, AS02.4, current Phase VI discussion",
+          "decision": "Approved all twelve Great Clan reputations as historical spheres of influence rather than exclusive institutional portfolios; individual occupations may differ and Clan fortunes may change."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        },
+        {
+          "source": "Author delegation and approval, AS02.14.1",
+          "decision": "Imperial-aligned Clans faced censure and loss of power or individual positions; survival depended upon necessity and contribution to new order; author delegated individual outcomes and approved continuation."
+        },
+        {
+          "source": "Editorial decisions in prior session",
+          "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
+        }
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ]
+    },
+    "veyrath-system": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "archon-sphere",
+        "great-human-diaspora",
+        "paradisians",
+        "gnomes",
+        "dwarves",
+        "pre-imperial-arkos",
+        "arkosian-castle-clans",
+        "twelve-founding-clans",
+        "government-of-arkos",
+        "arkosian-peerage",
+        "arkosian-settlements-and-urban-society",
+        "arkosian-imperial-civil-service",
+        "first-arkos-civil-war",
+        "arkosian-articles-of-settlement",
+        "arkosian-imperial-military-service",
+        "second-arkos-civil-war",
+        "third-arkos-civil-war",
+        "arkosian-fiscal-crisis",
+        "great-settlement"
+      ],
+      "workPackage": "AS02.1 — pre-imperial Arkos",
+      "sources": [
+        {
+          "source": "Author discussion, Phase VI, 10 December 2026",
+          "decision": "Branch defences develop into Clan domains; twelve founding Houses; Veyrath victory and pragmatic origins of stratification; author approved consolidation and delegated deconfliction."
+        },
+        {
+          "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
+          "decision": "Existing chronology anchors retained; regional history expanded."
+        },
+        {
+          "source": "Author clarification in Phase VI, AS02.3",
+          "decision": "Initially more flexible occupation and economic mobility coexist with unequal political standing. Increasing institutional hard stops, racial stigma and racism progressively produce wide income and social disparities that reinforce stratification."
+        }
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ]
+    },
+    "imperial-house-of-arkos": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "twelve-founding-clans",
+        "government-of-arkos",
+        "pre-imperial-arkos",
+        "arkosian-peerage",
+        "fornstein",
+        "arkosian-imperial-civil-service",
+        "queen-toura",
+        "arkosian-inquisition",
+        "arkosian-fiscal-crisis",
+        "siege-of-rosenfeld",
+        "tekan",
+        "imperial-house-civil-war",
+        "postwar-fate-of-the-great-clans"
+      ],
+      "workPackage": "AS02.2 — imperial constitution",
+      "sources": [
+        {
+          "source": "Author direction and approvals, Phase VI, 10 December 2026",
+          "decision": "Twelve Great Clans designation; elective dynastic matriarchy; permanent Imperial House with inter-Clan marriage convention; conditional executive authority with Great Clan agreement on fundamental decisions."
+        },
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+        }
+      ],
+      "withheld": [
+        "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
+      ]
+    },
+    "government-of-arkos": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "imperial-house-of-arkos",
+        "twelve-founding-clans",
+        "arkosian-castle-clans",
+        "veyrath-system",
+        "archon-sphere",
+        "pre-imperial-arkos",
+        "arkosian-peerage",
+        "arkosian-settlements-and-urban-society",
+        "fornstein",
+        "arkosian-imperial-civil-service",
+        "first-arkos-civil-war",
+        "arkosian-articles-of-settlement",
+        "arkosian-imperial-formations",
+        "queen-toura",
+        "arkosian-inquisition",
+        "arkosian-fiscal-crisis",
+        "imperial-assembly-of-arkos",
+        "great-settlement"
+      ],
+      "workPackage": "AS02.2 — imperial constitution",
+      "sources": [
+        {
+          "source": "Author direction and approvals, Phase VI, 10 December 2026",
+          "decision": "Twelve Great Clans designation; elective dynastic matriarchy; permanent Imperial House with inter-Clan marriage convention; conditional executive authority with Great Clan agreement on fundamental decisions."
+        }
+      ],
+      "withheld": [
+        "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
+      ]
+    },
+    "arkosian-peerage": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "twelve-founding-clans",
+        "imperial-house-of-arkos",
+        "government-of-arkos",
+        "arkosian-castle-clans",
+        "arkos-empire",
+        "veyrath-system",
+        "arkosian-settlements-and-urban-society",
+        "arkosian-imperial-civil-service",
+        "arkosian-imperial-formations",
+        "arkosian-imperial-military-service",
+        "burning-of-house-chantelle",
+        "postwar-fate-of-the-great-clans"
+      ],
+      "workPackage": "AS02.4 — Arkosian peerage and Clan networks",
+      "sources": [
+        {
+          "source": "Author direction AS02.4, current Phase VI discussion",
+          "decision": "Great Clans originally territorially and strategically important; subordinate Houses serve the imperial establishment; familial and affiliated networks gravitate towards shared professional spheres naturally through reputation, skills and power."
+        },
+        {
+          "source": "Author direction and approval AS02.4",
+          "decision": "Ordinary Elves obtain recognition from Great Clans or Imperial House through titles, tithes or positions; imperial patronage generally has wider resources. Titles, estates and some tithe entitlements may be hereditary; governmental appointments are personal."
+        }
+      ],
+      "withheld": [
+        "Exact noble titles, precedence, individual House names, specific Clan spheres, amounts of tithes, inheritance conditions and post-imperial legal treatment remain unspecified. No conferral eligibility for other peoples inferred. No claim that every appointment creates a hereditary House."
+      ]
+    },
+    "arkosian-settlements-and-urban-society": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "government-of-arkos",
+        "arkosian-castle-clans",
+        "arkosian-peerage",
+        "twelve-founding-clans",
+        "veyrath-system",
+        "archon-sphere",
+        "pre-imperial-arkos",
+        "fornstein",
+        "arkosian-imperial-civil-service",
+        "second-arkos-civil-war",
+        "estates-affair"
+      ],
+      "workPackage": "AS02.6–7 — territorial administration and urban society",
+      "sources": [
+        {
+          "source": "Author approval and clarification, AS02.6–7, Phase VI discussion",
+          "decision": "Territorial holdings and administrative charters; towns and cities governed by appointed officials, paying tribute to Great Clans. Trade and increasing interregional integration produce mixed urban populations and growing working classes dependent on the economy; these processes reinforce the social rift."
+        }
+      ],
+      "withheld": [
+        "Specific cities, founding dates, charter names, jurisdictional boundaries, tribute rates, occupational and demographic statistics, appointment procedures and modern administrative continuity remain unspecified. Imperial household and court development remains open."
+      ]
+    },
+    "fornstein": {
+      "section": "geography",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "imperial-house-of-arkos",
+        "government-of-arkos",
+        "twelve-founding-clans",
+        "arkosian-settlements-and-urban-society",
+        "archon-sphere",
+        "archon-territories",
+        "fornstein-defence-house",
+        "arkosian-imperial-civil-service",
+        "queen-toura"
+      ],
+      "workPackage": "AS02.5.1 — Fornstein and imperial influence",
+      "sources": [
+        {
+          "source": "Author approvals and clarification, Phase VI AS02.5",
+          "decision": "Fornstein was created by the Imperial House in the middle to later imperial era to establish its own sphere of influence and political distinction from the increasingly monolithic Great Clans. It served as directly administered imperial capital and was retained as the capital of the Archon Sphere."
+        }
+      ],
+      "withheld": [
+        "Exact founding date, founding Matriarch, prior imperial seat, land acquisition, location, urban plan, named imperial institutions, modern institutional and building continuities remain unspecified. No Castle or Branch, transfer from Clan Veyrath, constitutional expansion or university foundation date inferred."
+      ]
+    },
+    "arkosian-imperial-civil-service": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "government-of-arkos",
+        "imperial-house-of-arkos",
+        "fornstein",
+        "arkosian-peerage",
+        "veyrath-system",
+        "arkosian-settlements-and-urban-society",
+        "archon-sphere"
+      ],
+      "workPackage": "AS02.8.1 — imperial civil service",
+      "sources": [
+        {
+          "source": "Author approval and qualification, Phase VI AS02.8",
+          "decision": "Imperial House develops more merit-oriented recruitment to reduce dependence on Great Clans; examinations and recruiters remain affected by longstanding racial stigma and societal views, limiting practical meritocracy."
+        }
+      ],
+      "withheld": [
+        "Specific offices, examinations, dates, legal eligibility and actual post-imperial transfer remain unspecified. The user directs discussion towards civil war root causes and successive achievements; no new conflict outcomes established yet."
+      ]
+    },
+    "first-arkos-civil-war": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "government-of-arkos",
+        "pre-imperial-arkos",
+        "veyrath-system",
+        "twelve-founding-clans",
+        "arkosian-articles-of-settlement",
+        "second-arkos-civil-war"
+      ],
+      "workPackage": "AS02.13.1 — First Civil War origins",
+      "sources": [
+        {
+          "source": "Master historical chronology, event-082",
+          "decision": "376–430 A.Di.; taxation, racial privilege and political authority; imperial hierarchy survives; grievances unresolved."
+        },
+        {
+          "source": "Author approval, Phase VI AS02.13.1",
+          "decision": "First Civil War principally involves competing aristocratic and territorial interests with Human and other population grievances entangled; conflict over terms of unification rather than an exclusively Human-led revolution."
+        },
+        {
+          "source": "Author acceptance, Phase VI AS02.13.2",
+          "decision": "Negotiated settlement primarily resolves aristocratic and territorial grievances while neglecting lower-stratum concerns; adopt proposed Arkosian Articles of Settlement and broad constitutional and administrative concessions."
+        }
+      ],
+      "withheld": [
+        "Specific factions, named leaders, military chronology, precise terms and signatories of the Articles of Settlement and causes of the Second Civil War beyond existing canon remain open."
+      ]
+    },
+    "arkosian-articles-of-settlement": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "first-arkos-civil-war",
+        "arkos-empire",
+        "government-of-arkos",
+        "twelve-founding-clans",
+        "veyrath-system",
+        "arkosian-imperial-formations"
+      ],
+      "workPackage": "AS02.13.2 — settlement of 430 A.Di.",
+      "sources": [
+        {
+          "source": "Master historical chronology, event-082",
+          "decision": "First Civil War ends in 430 A.Di.; hierarchy survives and underlying grievances remain unresolved."
+        },
+        {
+          "source": "Author acceptance, Phase VI AS02.13.2",
+          "decision": "Negotiated settlement primarily resolves aristocratic and territorial grievances while neglecting lower-stratum concerns; adopt proposed Arkosian Articles of Settlement and broad constitutional and administrative concessions."
+        }
+      ],
+      "withheld": [
+        "Precise treaty text, signatories, individual concessions, fiscal rates and military quotas remain unspecified. No second-war proposals canonised."
+      ]
+    },
+    "arkosian-imperial-formations": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "arkosian-castle-clans",
+        "arkosian-articles-of-settlement",
+        "government-of-arkos",
+        "arkosian-peerage",
+        "archon-military-identity-and-traditions",
+        "arkosian-imperial-military-service",
+        "browncoats",
+        "touran-reforms",
+        "isabelle-terio",
+        "garuda-abstention",
+        "aelandra-garuda",
+        "massacre-of-tavern-bosch",
+        "battle-of-the-dare-cliffs",
+        "black-talvoss-guard"
+      ],
+      "workPackage": "AS02.11.1 — origins and professionalisation",
+      "sources": [
+        {
+          "source": "Existing Arkos Empire and Archon military identity articles",
+          "decision": "Preserve aristocratic and racial officer restrictions, purchased commissions, successive limited concessions and integration of former imperial personnel and Browncoat veterans."
+        },
+        {
+          "source": "Author assent, Phase VI AS02.11.1",
+          "decision": "Interpret brief assent as acceptance of proposed mixed recruitment evolving from Castle guards, retinues and levies towards predominantly professional standing service with continued aristocratic influence."
+        },
+        {
+          "source": "Author approval, Phase VI AS02.11.2",
+          "decision": "Fixed renewable service contracts, conditional veteran welfare and unequal benefits; Elven Clan, collateral and subordinate House retinues accompany patrons or join service, often without formal ranks but with informal power; shared enlisted identity and origins of Browncoats in serving and former personnel associations seeking recognition, welfare and rights."
+        },
+        {
+          "source": "Author approval, AS02.13.6",
+          "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+        },
+        {
+          "source": "Author addition, AS02.13.7",
+          "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        }
+      ],
+      "withheld": [
+        "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+      ]
+    },
+    "arkosian-imperial-military-service": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "arkosian-imperial-formations",
+        "arkosian-peerage",
+        "arkos-empire",
+        "veyrath-system",
+        "browncoats"
+      ],
+      "workPackage": "AS02.11.2 — military service and Browncoat origins",
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.11.2",
+          "decision": "Fixed renewable service contracts, conditional veteran welfare and unequal benefits; Elven Clan, collateral and subordinate House retinues accompany patrons or join service, often without formal ranks but with informal power; shared enlisted identity and origins of Browncoats in serving and former personnel associations seeking recognition, welfare and rights."
+        }
+      ],
+      "withheld": [
+        "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+      ]
+    },
+    "browncoats": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkosian-imperial-military-service",
+        "arkosian-imperial-formations",
+        "arkos-empire",
+        "archon-military-identity-and-traditions",
+        "touran-reforms",
+        "third-arkos-civil-war",
+        "isabelle-terio",
+        "garuda-abstention",
+        "hawthorn-spears",
+        "massacre-of-tavern-bosch",
+        "siege-of-rosenfeld",
+        "arkosian-revolutionary-council"
+      ],
+      "workPackage": "AS02.11.2 — military service and Browncoat origins",
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.11.2",
+          "decision": "Fixed renewable service contracts, conditional veteran welfare and unequal benefits; Elven Clan, collateral and subordinate House retinues accompany patrons or join service, often without formal ranks but with informal power; shared enlisted identity and origins of Browncoats in serving and former personnel associations seeking recognition, welfare and rights."
+        },
+        {
+          "source": "Author approval, AS02.13.6",
+          "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+        },
+        {
+          "source": "Author addition, AS02.13.7",
+          "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+        },
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        },
+        {
+          "source": "Author approval and additions, AS02.13.14",
+          "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        },
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        }
+      ],
+      "withheld": [
+        "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+      ]
+    },
+    "second-arkos-civil-war": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "first-arkos-civil-war",
+        "arkosian-settlements-and-urban-society",
+        "veyrath-system",
+        "estates-affair",
+        "caelistra-eludo",
+        "queen-toura",
+        "touran-reforms",
+        "arkosian-human-political-movements",
+        "third-arkos-civil-war"
+      ],
+      "workPackage": "AS02.13.3 — Second Civil War economic catalyst",
+      "sources": [
+        {
+          "source": "Master historical chronology, event-100",
+          "decision": "686–720 A.Di.; renewed taxation, political authority and racial privilege disputes; imperial order survives while opposition increases."
+        },
+        {
+          "source": "Author approval, Phase VI AS02.13.3",
+          "decision": "Economic crisis as catalyst for Second Civil War, exposing systemic grievances and tensions over preservation of aristocratic revenues and privileges."
+        },
+        {
+          "source": "Author approval, Phase VI AS02.13.4",
+          "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.5",
+          "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+        },
+        {
+          "source": "Author approval, AS02.13.6",
+          "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+        },
+        {
+          "source": "Author addition, AS02.13.7",
+          "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+        }
+      ],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+      ]
+    },
+    "estates-affair": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "caelistra-eludo",
+        "second-arkos-civil-war",
+        "arkosian-settlements-and-urban-society"
+      ],
+      "workPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.13.4",
+          "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.5",
+          "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+        }
+      ],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+      ]
+    },
+    "caelistra-eludo": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "estates-affair",
+        "second-arkos-civil-war",
+        "twelve-founding-clans",
+        "characters-and-historical-figures"
+      ],
+      "workPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.13.4",
+          "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.5",
+          "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+        }
+      ],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+      ]
+    },
+    "queen-toura": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "second-arkos-civil-war",
+        "imperial-house-of-arkos",
+        "fornstein",
+        "government-of-arkos",
+        "twelve-founding-clans",
+        "characters-and-historical-figures",
+        "touran-reforms"
+      ],
+      "workPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.13.4",
+          "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.5",
+          "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+        },
+        {
+          "source": "Author approval, AS02.13.6",
+          "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+        },
+        {
+          "source": "Author addition, AS02.13.7",
+          "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+        }
+      ],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+      ]
+    },
+    "touran-reforms": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "queen-toura",
+        "second-arkos-civil-war",
+        "arkosian-imperial-formations",
+        "browncoats",
+        "arkosian-human-political-movements",
+        "imperial-assembly-of-arkos",
+        "public-execution-of-yulia-merenault"
+      ],
+      "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.6",
+          "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+        },
+        {
+          "source": "Author addition, AS02.13.7",
+          "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+        },
+        {
+          "source": "Master historical chronology events 100, 110, 113–116",
+          "decision": "Preserve established dates and outcomes."
+        }
+      ],
+      "withheld": [
+        "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+      ]
+    },
+    "arkosian-human-political-movements": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "touran-reforms",
+        "arkosian-inquisition",
+        "third-arkos-civil-war",
+        "second-arkos-civil-war",
+        "arkos-empire",
+        "arkosian-fiscal-crisis",
+        "great-walkout",
+        "arkosian-revolutionary-council"
+      ],
+      "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.6",
+          "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+        },
+        {
+          "source": "Author addition, AS02.13.7",
+          "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+        },
+        {
+          "source": "Master historical chronology events 100, 110, 113–116",
+          "decision": "Preserve established dates and outcomes."
+        }
+      ],
+      "withheld": [
+        "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+      ]
+    },
+    "arkosian-inquisition": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "arkosian-human-political-movements",
+        "third-arkos-civil-war",
+        "imperial-house-of-arkos",
+        "government-of-arkos",
+        "great-walkout"
+      ],
+      "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.6",
+          "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+        },
+        {
+          "source": "Author addition, AS02.13.7",
+          "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+        },
+        {
+          "source": "Master historical chronology events 100, 110, 113–116",
+          "decision": "Preserve established dates and outcomes."
+        }
+      ],
+      "withheld": [
+        "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+      ]
+    },
+    "third-arkos-civil-war": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "second-arkos-civil-war",
+        "veyrath-system",
+        "arkosian-human-political-movements",
+        "arkosian-inquisition",
+        "browncoats",
+        "arkosian-fiscal-crisis",
+        "great-walkout",
+        "isabelle-terio",
+        "garuda-abstention",
+        "burning-of-house-chantelle",
+        "massacre-of-tavern-bosch",
+        "public-execution-of-yulia-merenault",
+        "hawthorn-spears",
+        "black-talvoss-guard",
+        "siege-of-rosenfeld",
+        "arkosian-revolutionary-council",
+        "imperial-house-civil-war",
+        "great-settlement"
+      ],
+      "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.6",
+          "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+        },
+        {
+          "source": "Author addition, AS02.13.7",
+          "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+        },
+        {
+          "source": "Master historical chronology events 100, 110, 113–116",
+          "decision": "Preserve established dates and outcomes."
+        },
+        {
+          "source": "Author approval and addition, Phase VI AS02.13.8",
+          "decision": "Increasing cost of imperial military, bureaucracy, Inquisition, infrastructure and security, and reluctance to tax Great Clans more heavily, motivated disproportionate taxation. When called to a vote, Humans had disproportionately few representative votes relative to population; Great Clans and Elves held greater voting power."
+        },
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        },
+        {
+          "source": "Author additions, Phase VI AS02.13.13",
+          "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        },
+        {
+          "source": "Author approval and additions, AS02.13.14",
+          "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        },
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        },
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+        }
+      ],
+      "withheld": [
+        "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+      ]
+    },
+    "arkosian-fiscal-crisis": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "third-arkos-civil-war",
+        "government-of-arkos",
+        "arkosian-human-political-movements",
+        "veyrath-system",
+        "imperial-house-of-arkos",
+        "arkos-empire",
+        "imperial-assembly-of-arkos",
+        "great-walkout"
+      ],
+      "workPackage": "AS02.13.8 — fiscal crisis and unequal representation",
+      "sources": [
+        {
+          "source": "Author approval and addition, Phase VI AS02.13.8",
+          "decision": "Increasing cost of imperial military, bureaucracy, Inquisition, infrastructure and security, and reluctance to tax Great Clans more heavily, motivated disproportionate taxation. When called to a vote, Humans had disproportionately few representative votes relative to population; Great Clans and Elves held greater voting power."
+        },
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        }
+      ],
+      "withheld": [
+        "Exact tax rates and instruments, date and name of representative body, appointment or election procedures, Gnomish and Dwarven votes, voting tally, constitutional relation to existing Great Clan agreement and individual positions remain unspecified. No proportional figures or new timeline dates assigned."
+      ]
+    },
+    "imperial-assembly-of-arkos": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "great-walkout",
+        "government-of-arkos",
+        "touran-reforms",
+        "arkosian-fiscal-crisis"
+      ],
+      "workPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        }
+      ],
+      "withheld": [
+        "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+      ]
+    },
+    "great-walkout": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "imperial-assembly-of-arkos",
+        "arkosian-fiscal-crisis",
+        "third-arkos-civil-war",
+        "arkosian-inquisition",
+        "arkosian-human-political-movements"
+      ],
+      "workPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        }
+      ],
+      "withheld": [
+        "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+      ]
+    },
+    "isabelle-terio": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "browncoats",
+        "third-arkos-civil-war",
+        "arkosian-imperial-formations",
+        "characters-and-historical-figures",
+        "archon-military-historical-figures",
+        "archon-armed-forces",
+        "garuda-abstention"
+      ],
+      "workPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        }
+      ],
+      "withheld": [
+        "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+      ]
+    },
+    "garuda-abstention": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "third-arkos-civil-war",
+        "browncoats",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "isabelle-terio",
+        "archon-military-identity-and-traditions",
+        "aelandra-garuda",
+        "postwar-fate-of-the-great-clans"
+      ],
+      "workPackage": "AS02.13.11 — Garuda abstention and military fracture",
+      "sources": [
+        {
+          "source": "Author approval and addition, Phase VI AS02.13.11",
+          "decision": "Substantial defections from Imperial Formations including Elven officers and commanders; many Garuda Elves valued honour, camaraderie and soldiering, aided former soldiers and famously declared non-intervention, leaving the determination of will to decide the Empire's fate."
+        },
+        {
+          "source": "Author instruction, Phase VI AS02.13.12",
+          "decision": "Attribute the previously proposed Garuda declaration to a Garuda clanswoman."
+        },
+        {
+          "source": "Editorial implementation of delegated attribution",
+          "decision": "Name Lady Aelandra Garuda, High Elven clanswoman and senior officer of Garuda Imperial Formations; 843 A.Di.; in-world document title The Garuda Declaration of Abstention. Preserve proposed quotation verbatim."
+        }
+      ],
+      "withheld": [
+        "Precise rank, lifetime, day and venue, archival particulars, command authority, individual assistance and postwar career remain unspecified. No assumed relationship to Isabelle Terio or modern Garuda Rifles."
+      ]
+    },
+    "aelandra-garuda": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "garuda-abstention",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "characters-and-historical-figures"
+      ],
+      "workPackage": "AS02.13.12 — Garuda declaration attribution",
+      "sources": [
+        {
+          "source": "Author instruction, Phase VI AS02.13.12",
+          "decision": "Attribute the previously proposed Garuda declaration to a Garuda clanswoman."
+        },
+        {
+          "source": "Editorial implementation of delegated attribution",
+          "decision": "Name Lady Aelandra Garuda, High Elven clanswoman and senior officer of Garuda Imperial Formations; 843 A.Di.; in-world document title The Garuda Declaration of Abstention. Preserve proposed quotation verbatim."
+        }
+      ],
+      "withheld": [
+        "Precise rank, lifetime, day and venue, archival particulars, command authority, individual assistance and postwar career remain unspecified. No assumed relationship to Isabelle Terio or modern Garuda Rifles."
+      ]
+    },
+    "burning-of-house-chantelle": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "third-arkos-civil-war",
+        "arkosian-peerage"
+      ],
+      "workPackage": "AS02.13.13 — notable wartime events",
+      "sources": [
+        {
+          "source": "Author additions, Phase VI AS02.13.13",
+          "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        }
+      ],
+      "withheld": [
+        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+      ]
+    },
+    "massacre-of-tavern-bosch": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "third-arkos-civil-war",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "hawthorn-spears",
+        "black-talvoss-guard",
+        "browncoats"
+      ],
+      "workPackage": "AS02.13.13 — notable wartime events",
+      "sources": [
+        {
+          "source": "Author additions, Phase VI AS02.13.13",
+          "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        },
+        {
+          "source": "Author approval and additions, AS02.13.14",
+          "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        },
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        }
+      ],
+      "withheld": [
+        "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
+      ]
+    },
+    "public-execution-of-yulia-merenault": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "third-arkos-civil-war",
+        "yulia-merenault",
+        "touran-reforms"
+      ],
+      "workPackage": "AS02.13.13 — notable wartime events",
+      "sources": [
+        {
+          "source": "Author additions, Phase VI AS02.13.13",
+          "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        }
+      ],
+      "withheld": [
+        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+      ]
+    },
+    "yulia-merenault": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "public-execution-of-yulia-merenault",
+        "characters-and-historical-figures",
+        "twelve-founding-clans"
+      ],
+      "workPackage": "AS02.13.13 — notable wartime events",
+      "sources": [
+        {
+          "source": "Author additions, Phase VI AS02.13.13",
+          "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        }
+      ],
+      "withheld": [
+        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+      ]
+    },
+    "battle-of-the-dare-cliffs": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "hawthorn-spears",
+        "arkosian-imperial-formations",
+        "loretician-empire"
+      ],
+      "workPackage": "AS02.13.14 — Hawthorn Spears and revolutionary infighting",
+      "sources": [
+        {
+          "source": "Author approval and additions, AS02.13.14",
+          "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+        },
+        {
+          "source": "Master chronology event-092 and author-established Human lifespan",
+          "decision": "Loretician Empire established 567 A.Di.; late imperial veteran battle identified as Loretician rather than Lorelei Conclaves on chronological grounds."
+        }
+      ],
+      "withheld": [
+        "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
+      ]
+    },
+    "hawthorn-spears": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "battle-of-the-dare-cliffs",
+        "browncoats",
+        "third-arkos-civil-war",
+        "massacre-of-tavern-bosch"
+      ],
+      "workPackage": "AS02.13.14 — Hawthorn Spears and revolutionary infighting",
+      "sources": [
+        {
+          "source": "Author approval and additions, AS02.13.14",
+          "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+        },
+        {
+          "source": "Master chronology event-092 and author-established Human lifespan",
+          "decision": "Loretician Empire established 567 A.Di.; late imperial veteran battle identified as Loretician rather than Lorelei Conclaves on chronological grounds."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        }
+      ],
+      "withheld": [
+        "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
+      ]
+    },
+    "black-talvoss-guard": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "massacre-of-tavern-bosch",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "third-arkos-civil-war",
+        "postwar-fate-of-the-great-clans"
+      ],
+      "workPackage": "AS02.13.15 — Talvoss and Tavern Bosch",
+      "sources": [
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        }
+      ],
+      "withheld": [
+        "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
+      ]
+    },
+    "siege-of-rosenfeld": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "taren-frontor",
+        "arkosian-revolutionary-council",
+        "third-arkos-civil-war",
+        "imperial-house-of-arkos",
+        "browncoats"
+      ],
+      "workPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
+      "sources": [
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        },
+        {
+          "source": "Editorial implementation",
+          "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+        }
+      ],
+      "withheld": [
+        "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+      ]
+    },
+    "taren-frontor": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "siege-of-rosenfeld",
+        "twelve-founding-clans",
+        "characters-and-historical-figures"
+      ],
+      "workPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
+      "sources": [
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        },
+        {
+          "source": "Editorial implementation",
+          "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+        }
+      ],
+      "withheld": [
+        "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+      ]
+    },
+    "arkosian-revolutionary-council": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "siege-of-rosenfeld",
+        "third-arkos-civil-war",
+        "browncoats",
+        "arkosian-human-political-movements",
+        "imperial-house-civil-war",
+        "great-settlement"
+      ],
+      "workPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
+      "sources": [
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        },
+        {
+          "source": "Editorial implementation",
+          "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+        },
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+        }
+      ],
+      "withheld": [
+        "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+      ]
+    },
+    "tekan": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "imperial-house-civil-war",
+        "great-settlement",
+        "imperial-house-of-arkos",
+        "archon-sphere",
+        "characters-and-historical-figures"
+      ],
+      "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
+      "sources": [
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+        },
+        {
+          "source": "Master chronology events 114–116",
+          "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+        }
+      ],
+      "withheld": [
+        "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+      ]
+    },
+    "imperial-house-civil-war": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "tekan",
+        "great-settlement",
+        "third-arkos-civil-war",
+        "arkosian-revolutionary-council",
+        "imperial-house-of-arkos"
+      ],
+      "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
+      "sources": [
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+        },
+        {
+          "source": "Master chronology events 114–116",
+          "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+        }
+      ],
+      "withheld": [
+        "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+      ]
+    },
+    "great-settlement": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "tekan",
+        "imperial-house-civil-war",
+        "third-arkos-civil-war",
+        "arkosian-revolutionary-council",
+        "arkos-empire",
+        "archon-sphere",
+        "government-of-arkos",
+        "veyrath-system",
+        "postwar-fate-of-the-great-clans"
+      ],
+      "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
+      "sources": [
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+        },
+        {
+          "source": "Master chronology events 114–116",
+          "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+        },
+        {
+          "source": "Author delegation and approval, AS02.14.1",
+          "decision": "Imperial-aligned Clans faced censure and loss of power or individual positions; survival depended upon necessity and contribution to new order; author delegated individual outcomes and approved continuation."
+        },
+        {
+          "source": "Editorial decisions in prior session",
+          "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
+        }
+      ],
+      "withheld": [
+        "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+      ]
+    },
+    "postwar-fate-of-the-great-clans": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "twelve-founding-clans",
+        "great-settlement",
+        "arkosian-peerage",
+        "imperial-house-of-arkos",
+        "black-talvoss-guard",
+        "garuda-abstention",
+        "archon-sphere"
+      ],
+      "workPackage": "AS02.14.1 — postwar Great Clan outcomes",
+      "sources": [
+        {
+          "source": "Author delegation and approval, AS02.14.1",
+          "decision": "Imperial-aligned Clans faced censure and loss of power or individual positions; survival depended upon necessity and contribution to new order; author delegated individual outcomes and approved continuation."
+        },
+        {
+          "source": "Editorial decisions in prior session",
+          "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
+        }
+      ],
+      "withheld": [
+        "Exact dates, individual censure and sanctions, confiscation inventories, lesser Houses, Branch custodianship arrangements, present-day family fortunes and detailed political or legal implementation remain open."
       ]
     }
   },
@@ -3797,6 +5168,640 @@
       ],
       "withheld": [
         "Detailed Volume Engine internals (combustion engine, airflow augmentation, dedicated mana supply and separate airframe weight reduction) were proposed by the assistant; explicit approval of the complete mechanism could not be recovered. Exact airship gas identities, configurations, payloads, routes, operators and military uses are not established. No new dates assigned; existing master chronology retained. Civilian crop dusting remains a potential application, not an established fleet."
+      ]
+    },
+    "AS02.1": {
+      "newArticles": [
+        "pre-imperial-arkos",
+        "arkosian-castle-clans",
+        "twelve-founding-clans",
+        "veyrath-system"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "archon-sphere",
+        "daelilai",
+        "age-of-catastrophe",
+        "great-human-diaspora",
+        "high-elves",
+        "world-tree",
+        "archon-territories",
+        "paradisians",
+        "gnomes",
+        "dwarves",
+        "history-index"
+      ],
+      "sources": [
+        {
+          "source": "Author approval in current Phase VI discussion",
+          "decision": "All developed concepts and necessary reconciliations adopted; six proposed clan names accepted under broad author instruction; four failed polity names and outcomes added by delegated development."
+        }
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ]
+    },
+    "AS02.2": {
+      "newArticles": [
+        "imperial-house-of-arkos",
+        "government-of-arkos"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "twelve-founding-clans",
+        "pre-imperial-arkos",
+        "arkosian-castle-clans",
+        "veyrath-system",
+        "archon-sphere"
+      ],
+      "sources": [
+        {
+          "source": "Phase VI author approval",
+          "decision": "Consolidate agreed constitutional framework; retain old twelve-founding-clans URL for continuity, rename displayed title."
+        }
+      ],
+      "withheld": [
+        "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
+      ]
+    },
+    "AS02.3": {
+      "newArticles": [],
+      "revisedArticles": [
+        "veyrath-system",
+        "arkos-empire",
+        "government-of-arkos"
+      ],
+      "sources": [
+        {
+          "source": "Author clarification in Phase VI, AS02.3",
+          "decision": "Initially more flexible occupation and economic mobility coexist with unequal political standing. Increasing institutional hard stops, racial stigma and racism progressively produce wide income and social disparities that reinforce stratification."
+        }
+      ],
+      "withheld": [
+        "Specific statutes, dates of individual restrictions, quantified income gaps and domain-by-domain practices remain unspecified; overlapping stages are an analytical framework rather than dated historical events."
+      ]
+    },
+    "AS02.4": {
+      "newArticles": [
+        "arkosian-peerage"
+      ],
+      "revisedArticles": [
+        "twelve-founding-clans",
+        "imperial-house-of-arkos",
+        "government-of-arkos",
+        "arkosian-castle-clans",
+        "arkos-empire",
+        "veyrath-system"
+      ],
+      "sources": [
+        {
+          "source": "Author direction AS02.4, current Phase VI discussion",
+          "decision": "Great Clans originally territorially and strategically important; subordinate Houses serve the imperial establishment; familial and affiliated networks gravitate towards shared professional spheres naturally through reputation, skills and power."
+        },
+        {
+          "source": "Author direction and approval AS02.4",
+          "decision": "Ordinary Elves obtain recognition from Great Clans or Imperial House through titles, tithes or positions; imperial patronage generally has wider resources. Titles, estates and some tithe entitlements may be hereditary; governmental appointments are personal."
+        }
+      ],
+      "withheld": [
+        "Exact noble titles, precedence, individual House names, specific Clan spheres, amounts of tithes, inheritance conditions and post-imperial legal treatment remain unspecified. No conferral eligibility for other peoples inferred. No claim that every appointment creates a hereditary House."
+      ]
+    },
+    "AS02.4.1": {
+      "newArticles": [],
+      "revisedArticles": [
+        "twelve-founding-clans"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.4, current Phase VI discussion",
+          "decision": "Approved all twelve Great Clan reputations as historical spheres of influence rather than exclusive institutional portfolios; individual occupations may differ and Clan fortunes may change."
+        }
+      ],
+      "withheld": [
+        "Specific territories, Castles, subordinate Houses, individual institutional foundations, historical personalities, genealogy and post-imperial continuity await development. Garuda Rifles connection not inferred."
+      ]
+    },
+    "AS02.6-7.1": {
+      "newArticles": [
+        "arkosian-settlements-and-urban-society"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "government-of-arkos",
+        "arkosian-castle-clans",
+        "arkosian-peerage",
+        "twelve-founding-clans",
+        "veyrath-system",
+        "archon-sphere",
+        "pre-imperial-arkos"
+      ],
+      "sources": [
+        {
+          "source": "Author approval and clarification, AS02.6–7, Phase VI discussion",
+          "decision": "Territorial holdings and administrative charters; towns and cities governed by appointed officials, paying tribute to Great Clans. Trade and increasing interregional integration produce mixed urban populations and growing working classes dependent on the economy; these processes reinforce the social rift."
+        }
+      ],
+      "withheld": [
+        "Specific cities, founding dates, charter names, jurisdictional boundaries, tribute rates, occupational and demographic statistics, appointment procedures and modern administrative continuity remain unspecified. Imperial household and court development remains open."
+      ]
+    },
+    "AS02.5.1": {
+      "newArticles": [
+        "fornstein"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "imperial-house-of-arkos",
+        "government-of-arkos",
+        "twelve-founding-clans",
+        "arkosian-settlements-and-urban-society",
+        "archon-sphere",
+        "archon-territories",
+        "fornstein-defence-house"
+      ],
+      "sources": [
+        {
+          "source": "Author approvals and clarification, Phase VI AS02.5",
+          "decision": "Fornstein was created by the Imperial House in the middle to later imperial era to establish its own sphere of influence and political distinction from the increasingly monolithic Great Clans. It served as directly administered imperial capital and was retained as the capital of the Archon Sphere."
+        }
+      ],
+      "withheld": [
+        "Exact founding date, founding Matriarch, prior imperial seat, land acquisition, location, urban plan, named imperial institutions, modern institutional and building continuities remain unspecified. No Castle or Branch, transfer from Clan Veyrath, constitutional expansion or university foundation date inferred."
+      ]
+    },
+    "AS02.8.1": {
+      "newArticles": [
+        "arkosian-imperial-civil-service"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "government-of-arkos",
+        "imperial-house-of-arkos",
+        "fornstein",
+        "arkosian-peerage",
+        "veyrath-system",
+        "arkosian-settlements-and-urban-society",
+        "archon-sphere"
+      ],
+      "sources": [
+        {
+          "source": "Author approval and qualification, Phase VI AS02.8",
+          "decision": "Imperial House develops more merit-oriented recruitment to reduce dependence on Great Clans; examinations and recruiters remain affected by longstanding racial stigma and societal views, limiting practical meritocracy."
+        }
+      ],
+      "withheld": [
+        "Specific offices, examinations, dates, legal eligibility and actual post-imperial transfer remain unspecified. The user directs discussion towards civil war root causes and successive achievements; no new conflict outcomes established yet."
+      ]
+    },
+    "AS02.13.1": {
+      "newArticles": [
+        "first-arkos-civil-war"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "government-of-arkos",
+        "pre-imperial-arkos",
+        "veyrath-system",
+        "twelve-founding-clans"
+      ],
+      "sources": [
+        {
+          "source": "Master historical chronology, event-082",
+          "decision": "376–430 A.Di.; taxation, racial privilege and political authority; imperial hierarchy survives; grievances unresolved."
+        },
+        {
+          "source": "Author approval, Phase VI AS02.13.1",
+          "decision": "First Civil War principally involves competing aristocratic and territorial interests with Human and other population grievances entangled; conflict over terms of unification rather than an exclusively Human-led revolution."
+        }
+      ],
+      "withheld": [
+        "Specific factions, named leaders, military chronology, settlements, concrete concessions, reforms, and causes of the Second Civil War beyond existing canon are not yet approved."
+      ]
+    },
+    "AS02.13.2": {
+      "newArticles": [
+        "arkosian-articles-of-settlement"
+      ],
+      "revisedArticles": [
+        "first-arkos-civil-war",
+        "arkos-empire",
+        "government-of-arkos",
+        "twelve-founding-clans",
+        "veyrath-system"
+      ],
+      "sources": [
+        {
+          "source": "Master historical chronology, event-082",
+          "decision": "First Civil War ends in 430 A.Di.; hierarchy survives and underlying grievances remain unresolved."
+        },
+        {
+          "source": "Author acceptance, Phase VI AS02.13.2",
+          "decision": "Negotiated settlement primarily resolves aristocratic and territorial grievances while neglecting lower-stratum concerns; adopt proposed Arkosian Articles of Settlement and broad constitutional and administrative concessions."
+        }
+      ],
+      "withheld": [
+        "Precise treaty text, signatories, individual concessions, fiscal rates and military quotas remain unspecified. No second-war proposals canonised."
+      ]
+    },
+    "AS02.11.1": {
+      "newArticles": [
+        "arkosian-imperial-formations"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "arkosian-castle-clans",
+        "arkosian-articles-of-settlement",
+        "government-of-arkos",
+        "arkosian-peerage",
+        "archon-military-identity-and-traditions"
+      ],
+      "sources": [
+        {
+          "source": "Existing Arkos Empire and Archon military identity articles",
+          "decision": "Preserve aristocratic and racial officer restrictions, purchased commissions, successive limited concessions and integration of former imperial personnel and Browncoat veterans."
+        },
+        {
+          "source": "Author assent, Phase VI AS02.11.1",
+          "decision": "Interpret brief assent as acceptance of proposed mixed recruitment evolving from Castle guards, retinues and levies towards predominantly professional standing service with continued aristocratic influence."
+        }
+      ],
+      "withheld": [
+        "Specific service terms, occupational assignments by race, remuneration, veteran benefits, ranks, formation organisation, reforms and Browncoat origins remain open. No dates beyond established 430 A.Di. settlement assigned."
+      ]
+    },
+    "AS02.11.2": {
+      "newArticles": [
+        "arkosian-imperial-military-service",
+        "browncoats"
+      ],
+      "revisedArticles": [
+        "arkosian-imperial-formations",
+        "arkosian-peerage",
+        "arkos-empire",
+        "veyrath-system",
+        "archon-military-identity-and-traditions"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.11.2",
+          "decision": "Fixed renewable service contracts, conditional veteran welfare and unequal benefits; Elven Clan, collateral and subordinate House retinues accompany patrons or join service, often without formal ranks but with informal power; shared enlisted identity and origins of Browncoats in serving and former personnel associations seeking recognition, welfare and rights."
+        }
+      ],
+      "withheld": [
+        "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+      ]
+    },
+    "AS02.13.3": {
+      "newArticles": [
+        "second-arkos-civil-war"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "first-arkos-civil-war",
+        "arkosian-settlements-and-urban-society",
+        "veyrath-system"
+      ],
+      "sources": [
+        {
+          "source": "Master historical chronology, event-100",
+          "decision": "686–720 A.Di.; renewed taxation, political authority and racial privilege disputes; imperial order survives while opposition increases."
+        },
+        {
+          "source": "Author approval, Phase VI AS02.13.3",
+          "decision": "Economic crisis as catalyst for Second Civil War, exposing systemic grievances and tensions over preservation of aristocratic revenues and privileges."
+        }
+      ],
+      "withheld": [
+        "Proposed harvest and grain-price crisis particulars, Estates Affair of 685 A.Di., Lady Caelistra Eludo, quotation and documentary source remain proposals until approved. Specific factional alignments, Browncoat role, named concessions and settlement remain open."
+      ]
+    },
+    "AS02.13.4–5": {
+      "newArticles": [
+        "estates-affair",
+        "caelistra-eludo",
+        "queen-toura"
+      ],
+      "revisedArticles": [
+        "second-arkos-civil-war",
+        "arkosian-settlements-and-urban-society",
+        "twelve-founding-clans",
+        "characters-and-historical-figures",
+        "imperial-house-of-arkos",
+        "fornstein",
+        "government-of-arkos"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.13.4",
+          "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+        },
+        {
+          "source": "Author clarification, Phase VI AS02.13.5",
+          "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+        }
+      ],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+      ]
+    },
+    "AS02.13.6–7": {
+      "newArticles": [
+        "touran-reforms",
+        "arkosian-human-political-movements",
+        "arkosian-inquisition",
+        "third-arkos-civil-war"
+      ],
+      "revisedArticles": [
+        "queen-toura",
+        "second-arkos-civil-war",
+        "arkosian-imperial-formations",
+        "browncoats",
+        "arkos-empire",
+        "imperial-house-of-arkos",
+        "government-of-arkos",
+        "veyrath-system"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.6",
+          "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+        },
+        {
+          "source": "Author addition, AS02.13.7",
+          "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+        },
+        {
+          "source": "Master historical chronology events 100, 110, 113–116",
+          "decision": "Preserve established dates and outcomes."
+        }
+      ],
+      "withheld": [
+        "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+      ]
+    },
+    "AS02.13.8": {
+      "newArticles": [
+        "arkosian-fiscal-crisis"
+      ],
+      "revisedArticles": [
+        "third-arkos-civil-war",
+        "government-of-arkos",
+        "arkosian-human-political-movements",
+        "veyrath-system",
+        "imperial-house-of-arkos",
+        "arkos-empire"
+      ],
+      "sources": [
+        {
+          "source": "Author approval and addition, Phase VI AS02.13.8",
+          "decision": "Increasing cost of imperial military, bureaucracy, Inquisition, infrastructure and security, and reluctance to tax Great Clans more heavily, motivated disproportionate taxation. When called to a vote, Humans had disproportionately few representative votes relative to population; Great Clans and Elves held greater voting power."
+        }
+      ],
+      "withheld": [
+        "Exact tax rates and instruments, date and name of representative body, appointment or election procedures, Gnomish and Dwarven votes, voting tally, constitutional relation to existing Great Clan agreement and individual positions remain unspecified. No proportional figures or new timeline dates assigned."
+      ]
+    },
+    "AS02.13.9–10": {
+      "newArticles": [
+        "imperial-assembly-of-arkos",
+        "great-walkout",
+        "isabelle-terio"
+      ],
+      "revisedArticles": [
+        "government-of-arkos",
+        "touran-reforms",
+        "arkosian-fiscal-crisis",
+        "third-arkos-civil-war",
+        "arkosian-inquisition",
+        "arkosian-human-political-movements",
+        "browncoats",
+        "arkosian-imperial-formations",
+        "characters-and-historical-figures",
+        "archon-military-historical-figures",
+        "archon-armed-forces"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.13.9",
+          "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.10",
+          "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        }
+      ],
+      "withheld": [
+        "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+      ]
+    },
+    "AS02.13.11": {
+      "newArticles": [
+        "garuda-abstention"
+      ],
+      "revisedArticles": [
+        "third-arkos-civil-war",
+        "browncoats",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "isabelle-terio",
+        "archon-military-identity-and-traditions"
+      ],
+      "sources": [
+        {
+          "source": "Author approval and addition, Phase VI AS02.13.11",
+          "decision": "Substantial defections from Imperial Formations including Elven officers and commanders; many Garuda Elves valued honour, camaraderie and soldiering, aided former soldiers and famously declared non-intervention, leaving the determination of will to decide the Empire's fate."
+        }
+      ],
+      "withheld": [
+        "Exact wording, speaker, year and source of declaration; unanimity, specific assistance, personal connections to Terio, named commanders, nature of defections, and Garuda Rifles institutional lineage remain unspecified. Garuda Abstention is a descriptive editorial title."
+      ]
+    },
+    "AS02.13.12": {
+      "newArticles": [
+        "aelandra-garuda"
+      ],
+      "revisedArticles": [
+        "garuda-abstention",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "characters-and-historical-figures"
+      ],
+      "sources": [
+        {
+          "source": "Author instruction, Phase VI AS02.13.12",
+          "decision": "Attribute the previously proposed Garuda declaration to a Garuda clanswoman."
+        },
+        {
+          "source": "Editorial implementation of delegated attribution",
+          "decision": "Name Lady Aelandra Garuda, High Elven clanswoman and senior officer of Garuda Imperial Formations; 843 A.Di.; in-world document title The Garuda Declaration of Abstention. Preserve proposed quotation verbatim."
+        }
+      ],
+      "withheld": [
+        "Precise rank, lifetime, day and venue, archival particulars, command authority, individual assistance and postwar career remain unspecified. No assumed relationship to Isabelle Terio or modern Garuda Rifles."
+      ]
+    },
+    "AS02.13.13": {
+      "newArticles": [
+        "burning-of-house-chantelle",
+        "massacre-of-tavern-bosch",
+        "public-execution-of-yulia-merenault",
+        "yulia-merenault"
+      ],
+      "revisedArticles": [
+        "third-arkos-civil-war",
+        "arkosian-peerage",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "touran-reforms",
+        "characters-and-historical-figures"
+      ],
+      "sources": [
+        {
+          "source": "Author additions, Phase VI AS02.13.13",
+          "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        }
+      ],
+      "withheld": [
+        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+      ]
+    },
+    "AS02.13.14": {
+      "newArticles": [
+        "battle-of-the-dare-cliffs",
+        "hawthorn-spears"
+      ],
+      "revisedArticles": [
+        "arkosian-imperial-formations",
+        "loretician-empire",
+        "browncoats",
+        "third-arkos-civil-war",
+        "massacre-of-tavern-bosch"
+      ],
+      "sources": [
+        {
+          "source": "Author approval and additions, AS02.13.14",
+          "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+        },
+        {
+          "source": "Master chronology event-092 and author-established Human lifespan",
+          "decision": "Loretician Empire established 567 A.Di.; late imperial veteran battle identified as Loretician rather than Lorelei Conclaves on chronological grounds."
+        }
+      ],
+      "withheld": [
+        "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
+      ]
+    },
+    "AS02.13.15": {
+      "newArticles": [
+        "black-talvoss-guard"
+      ],
+      "revisedArticles": [
+        "massacre-of-tavern-bosch",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "third-arkos-civil-war",
+        "browncoats",
+        "hawthorn-spears"
+      ],
+      "sources": [
+        {
+          "source": "Author clarification, Phase VI AS02.13.15",
+          "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        }
+      ],
+      "withheld": [
+        "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
+      ]
+    },
+    "AS02.13.16–17": {
+      "newArticles": [
+        "siege-of-rosenfeld",
+        "taren-frontor",
+        "arkosian-revolutionary-council"
+      ],
+      "revisedArticles": [
+        "third-arkos-civil-war",
+        "imperial-house-of-arkos",
+        "browncoats",
+        "twelve-founding-clans",
+        "characters-and-historical-figures",
+        "arkosian-human-political-movements",
+        "massacre-of-tavern-bosch"
+      ],
+      "sources": [
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        },
+        {
+          "source": "Editorial implementation",
+          "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+        }
+      ],
+      "withheld": [
+        "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+      ]
+    },
+    "AS02.13.18": {
+      "newArticles": [
+        "tekan",
+        "imperial-house-civil-war",
+        "great-settlement"
+      ],
+      "revisedArticles": [
+        "third-arkos-civil-war",
+        "arkosian-revolutionary-council",
+        "imperial-house-of-arkos",
+        "arkos-empire",
+        "archon-sphere",
+        "government-of-arkos",
+        "veyrath-system",
+        "characters-and-historical-figures"
+      ],
+      "sources": [
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+        },
+        {
+          "source": "Master chronology events 114–116",
+          "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+        }
+      ],
+      "withheld": [
+        "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+      ]
+    },
+    "AS02.14.1": {
+      "newArticles": [
+        "postwar-fate-of-the-great-clans"
+      ],
+      "revisedArticles": [
+        "twelve-founding-clans",
+        "great-settlement",
+        "arkosian-peerage",
+        "imperial-house-of-arkos",
+        "black-talvoss-guard",
+        "garuda-abstention",
+        "archon-sphere"
+      ],
+      "sources": [
+        {
+          "source": "Author delegation and approval, AS02.14.1",
+          "decision": "Imperial-aligned Clans faced censure and loss of power or individual positions; survival depended upon necessity and contribution to new order; author delegated individual outcomes and approved continuation."
+        },
+        {
+          "source": "Editorial decisions in prior session",
+          "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
+        }
+      ],
+      "withheld": [
+        "Exact dates, individual censure and sanctions, confiscation inventories, lesser Houses, Branch custodianship arrangements, present-day family fortunes and detailed political or legal implementation remain open."
       ]
     }
   }

@@ -20,6 +20,7 @@ related:
   - lorraine-voltrune
   - samuel-tarson
   - ferida-korilane
+  - isabelle-terio
 ---
 The **distinguished personnel of the Archon Armed Forces** include officers, enlisted personnel and civilian contributors whose work is remembered in the military's historical records. Professional achievement encompasses command, administration, technical education, aviation, inland maritime service and the preservation of life.
 
@@ -41,3 +42,7 @@ The **distinguished personnel of the Archon Armed Forces** include officers, enl
 The collection distinguishes civilian contributors from commissioned and enlisted service. Dr. Levina Lorkurt's research at the Fornstein University of Science does not establish that she held military rank. Distinctions and historical reputation do not confer hereditary privileges or automatic promotion.
 
 See [Characters and Historical Figures](/Galatonia/articles/characters-and-historical-figures/) for the wider biographical collection and [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) for the history of the military.
+
+## Foundational military reconstruction
+
+[Isabelle Terio](/Galatonia/articles/isabelle-terio/) served as a Human Sergeant in the Garuda Imperial Formations, became a prominent Browncoat leader and subsequently contributed as an officer to the reconstruction of the Archon Armed Forces. Her lifetime, commissioned rank and precise appointments remain unspecified.

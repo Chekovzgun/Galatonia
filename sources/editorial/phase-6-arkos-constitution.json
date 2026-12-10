@@ -1,0 +1,26 @@
+{
+  "baseline": "f74b639924536c0d314f543c21991c8ce5c73673",
+  "decisions": [
+    "Twelve Great Clans replaces Twelve Founding Clans as formal designation; existing slug retained.",
+    "Veyrath founds Imperial House, no exclusive hereditary claim.",
+    "Great Clans elect eligible female High Elven Imperial House member.",
+    "Unwritten marriage convention into Great Clans, not formal statute.",
+    "Conditional executive with Great Clan agreement for war, major taxes, ancestral rights and constitutional reform.",
+    "No automatic modern Archon succession inference."
+  ],
+  "withheld": [
+    "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
+  ],
+  "newArticles": [
+    "imperial-house-of-arkos",
+    "government-of-arkos"
+  ],
+  "revisedArticles": [
+    "arkos-empire",
+    "twelve-founding-clans",
+    "pre-imperial-arkos",
+    "arkosian-castle-clans",
+    "veyrath-system",
+    "archon-sphere"
+  ]
+}

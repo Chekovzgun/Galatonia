@@ -1,0 +1,24 @@
+{
+  "baseline": "49821a9cbf29c3b80790a4d27fdb189b80326fb0",
+  "authorDecisions": [
+    {
+      "source": "Author clarification, Phase VI AS02.13.15",
+      "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+    }
+  ],
+  "withheld": [
+    "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
+  ],
+  "newArticles": [
+    "black-talvoss-guard"
+  ],
+  "revisedArticles": [
+    "massacre-of-tavern-bosch",
+    "twelve-founding-clans",
+    "arkosian-imperial-formations",
+    "third-arkos-civil-war",
+    "browncoats",
+    "hawthorn-spears"
+  ],
+  "masterTimelineChanges": 0
+}

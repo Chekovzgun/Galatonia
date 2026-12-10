@@ -1,0 +1,26 @@
+{
+  "baseline": "93f9143fc9eff01384728889a34b0f05b0282f0a",
+  "authorDecisions": [
+    {
+      "source": "Author approval and clarification, AS02.6–7, Phase VI discussion",
+      "decision": "Territorial holdings and administrative charters; towns and cities governed by appointed officials, paying tribute to Great Clans. Trade and increasing interregional integration produce mixed urban populations and growing working classes dependent on the economy; these processes reinforce the social rift."
+    }
+  ],
+  "withheld": [
+    "Specific cities, founding dates, charter names, jurisdictional boundaries, tribute rates, occupational and demographic statistics, appointment procedures and modern administrative continuity remain unspecified. Imperial household and court development remains open."
+  ],
+  "newArticles": [
+    "arkosian-settlements-and-urban-society"
+  ],
+  "revisedArticles": [
+    "arkos-empire",
+    "government-of-arkos",
+    "arkosian-castle-clans",
+    "arkosian-peerage",
+    "twelve-founding-clans",
+    "veyrath-system",
+    "archon-sphere",
+    "pre-imperial-arkos"
+  ],
+  "masterTimelineChanges": 0
+}

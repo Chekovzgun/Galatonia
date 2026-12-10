@@ -59,6 +59,7 @@ related:
   - first-loretician-archon-war
   - second-loretician-archon-war
   - lorraine-voltrune
+  - isabelle-terio
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
@@ -387,3 +388,5 @@ The figures given for individual formations describe their authorised strengths 
 The contemporary institutional reference year is 1762 A.Di. See [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/) for the wider political and technological setting.
 
 The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) and [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogues cover historical and contemporary equipment.
+
+[Isabelle Terio](/Galatonia/articles/isabelle-terio/) was among the notable officers involved in the reformation of the Imperial Formations into the Archon Armed Forces, having previously served as a Human Sergeant and prominent Browncoat leader.

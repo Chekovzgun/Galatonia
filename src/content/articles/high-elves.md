@@ -22,6 +22,7 @@ related:
   - world-tree-worship
   - magic-and-mana
   - incantation-magic
+  - arkosian-castle-clans
 ---
 The **High Elves** are the descendants of the Long-Lived Elves, one of the two ancestral Elven populations brought together by the Amalgamation. Their extended lifespans depend upon their connection to the World Tree, distinguishing them from the naturally century-lived Elves despite their shared physical appearance.
 
@@ -56,6 +57,8 @@ These traditions contrast with the historical emphasis of Century Elves on spoke
 High Elves participated in the development of several distinct Elven political institutions.
 
 The [Daelilai](/Galatonia/articles/daelilai/) was a High Elven council whose downfall involved internal conflict and attacks by the Lorelei Conclaves.
+
+The [Arkosian Castle Clans](/Galatonia/articles/arkosian-castle-clans/) arose around fortified Branch sanctuaries. Resident High Elves generally belonged to the same clan headed by a Matriarch; their territorial authority emerged through the protection of surrounding communities.
 
 The Arkos Empire developed around a system of High Elven castles and maintained a racial hierarchy privileging Elves over Humans. Its three civil wars culminated in its collapse and the [foundation of the Archon Sphere](/Galatonia/history/#event-116).
 

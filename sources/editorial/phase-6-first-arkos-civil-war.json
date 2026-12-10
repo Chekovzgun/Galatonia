@@ -1,0 +1,27 @@
+{
+  "baseline": "c82a6f698c9d11104344fe888e5f29f7e0144ae9",
+  "authorDecisions": [
+    {
+      "source": "Master historical chronology, event-082",
+      "decision": "376–430 A.Di.; taxation, racial privilege and political authority; imperial hierarchy survives; grievances unresolved."
+    },
+    {
+      "source": "Author approval, Phase VI AS02.13.1",
+      "decision": "First Civil War principally involves competing aristocratic and territorial interests with Human and other population grievances entangled; conflict over terms of unification rather than an exclusively Human-led revolution."
+    }
+  ],
+  "withheld": [
+    "Specific factions, named leaders, military chronology, settlements, concrete concessions, reforms, and causes of the Second Civil War beyond existing canon are not yet approved."
+  ],
+  "newArticles": [
+    "first-arkos-civil-war"
+  ],
+  "revisedArticles": [
+    "arkos-empire",
+    "government-of-arkos",
+    "pre-imperial-arkos",
+    "veyrath-system",
+    "twelve-founding-clans"
+  ],
+  "masterTimelineChanges": 0
+}

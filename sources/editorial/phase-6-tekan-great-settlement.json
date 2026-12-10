@@ -1,0 +1,32 @@
+{
+  "baseline": "9e2b48cf28fb3a6e885a116451c9421fc7e2e5a3",
+  "authorDecisions": [
+    {
+      "source": "Author decision, AS02.13.18",
+      "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+    },
+    {
+      "source": "Master chronology events 114–116",
+      "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+    }
+  ],
+  "withheld": [
+    "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+  ],
+  "newArticles": [
+    "tekan",
+    "imperial-house-civil-war",
+    "great-settlement"
+  ],
+  "revisedArticles": [
+    "third-arkos-civil-war",
+    "arkosian-revolutionary-council",
+    "imperial-house-of-arkos",
+    "arkos-empire",
+    "archon-sphere",
+    "government-of-arkos",
+    "veyrath-system",
+    "characters-and-historical-figures"
+  ],
+  "masterTimelineChanges": 0
+}

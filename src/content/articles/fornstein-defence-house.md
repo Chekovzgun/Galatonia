@@ -13,6 +13,7 @@ infobox:
 related:
   - archon-military-installations
   - archon-general-headquarters
+  - fornstein
 ---
 **Fornstein Defence House** is a permanent general headquarters premises of the Archon Sphere located in Fornstein. It belongs to the selected register of [Archon Military Installations](/Galatonia/articles/archon-military-installations/).
 
@@ -25,3 +26,5 @@ The premises were constructed in 1538 A.Di. for the expanding military administr
 The building houses national military administrative functions under GHQ. It is not a separate service headquarters or a permanent Field Army Headquarters. Its use remains subject to the constitutional authority of the Matriarch Council.
 
 Its associated organisation is the [Archon General Headquarters](/Galatonia/articles/archon-general-headquarters/). The installation's history and administrative role do not establish a universal facility size or personnel complement.
+
+The premises are situated in [Fornstein](/Galatonia/articles/fornstein/), the former imperial capital retained as the capital of the Archon Sphere. The city's imperial origins do not establish an imperial predecessor for Defence House itself.

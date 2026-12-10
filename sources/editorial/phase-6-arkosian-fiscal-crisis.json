@@ -1,0 +1,24 @@
+{
+  "baseline": "7eccca6ca411c017c895fff585391d771076a0ae",
+  "authorDecisions": [
+    {
+      "source": "Author approval and addition, Phase VI AS02.13.8",
+      "decision": "Increasing cost of imperial military, bureaucracy, Inquisition, infrastructure and security, and reluctance to tax Great Clans more heavily, motivated disproportionate taxation. When called to a vote, Humans had disproportionately few representative votes relative to population; Great Clans and Elves held greater voting power."
+    }
+  ],
+  "withheld": [
+    "Exact tax rates and instruments, date and name of representative body, appointment or election procedures, Gnomish and Dwarven votes, voting tally, constitutional relation to existing Great Clan agreement and individual positions remain unspecified. No proportional figures or new timeline dates assigned."
+  ],
+  "newArticles": [
+    "arkosian-fiscal-crisis"
+  ],
+  "revisedArticles": [
+    "third-arkos-civil-war",
+    "government-of-arkos",
+    "arkosian-human-political-movements",
+    "veyrath-system",
+    "imperial-house-of-arkos",
+    "arkos-empire"
+  ],
+  "masterTimelineChanges": 0
+}

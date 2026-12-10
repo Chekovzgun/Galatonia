@@ -1,0 +1,27 @@
+{
+  "baseline": "5c2dc20f4ffa3fb6ecb49e9a18bb76067fcc3805",
+  "authorDecisions": [
+    {
+      "source": "Master historical chronology, event-082",
+      "decision": "First Civil War ends in 430 A.Di.; hierarchy survives and underlying grievances remain unresolved."
+    },
+    {
+      "source": "Author acceptance, Phase VI AS02.13.2",
+      "decision": "Negotiated settlement primarily resolves aristocratic and territorial grievances while neglecting lower-stratum concerns; adopt proposed Arkosian Articles of Settlement and broad constitutional and administrative concessions."
+    }
+  ],
+  "withheld": [
+    "Precise treaty text, signatories, individual concessions, fiscal rates and military quotas remain unspecified. No second-war proposals canonised."
+  ],
+  "newArticles": [
+    "arkosian-articles-of-settlement"
+  ],
+  "revisedArticles": [
+    "first-arkos-civil-war",
+    "arkos-empire",
+    "government-of-arkos",
+    "twelve-founding-clans",
+    "veyrath-system"
+  ],
+  "masterTimelineChanges": 0
+}

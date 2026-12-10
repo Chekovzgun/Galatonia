@@ -1,0 +1,26 @@
+{
+  "baseline": "8def3e2afd91113e0d6a7945baa3dee1f78895f2",
+  "approval": {
+    "source": "Author approval, AS02.4, current Phase VI discussion",
+    "decision": "Approved all twelve Great Clan reputations as historical spheres of influence rather than exclusive institutional portfolios; individual occupations may differ and Clan fortunes may change."
+  },
+  "profiles": {
+    "Veyrath": "Governance, administration and state formation",
+    "Eludo": "Agriculture, estate management and food security",
+    "Setia": "Diplomacy, jurisprudence and mediation",
+    "Frontor": "Fortifications, construction and civil engineering",
+    "Garuda": "Military leadership and martial traditions",
+    "Gaston": "Commerce, markets and financial administration",
+    "Ordelain": "Scholarship, education and historical preservation",
+    "Caldris": "Metallurgy, craftsmanship and manufacturing",
+    "Merenault": "Inland waterways, transportation and logistics",
+    "Asterin": "Magical scholarship and research",
+    "Talvoss": "Frontier settlement and territorial development",
+    "Evrane": "Medicine, healing and public welfare"
+  },
+  "exclusivePortfolios": false,
+  "masterTimelineChanges": 0,
+  "withheld": [
+    "Specific territories, Castles, subordinate Houses, individual institutional foundations, historical personalities, genealogy and post-imperial continuity await development. Garuda Rifles connection not inferred."
+  ]
+}

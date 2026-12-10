@@ -15,6 +15,7 @@ related:
   - elven-historical-chronology
   - religion-and-pantheons
   - world-tree-worship
+  - arkosian-castle-clans
 ---
 The **World Tree** is a surviving entity from the ancestral reality of the Long-Lived Elves. Its connection to that population sustains the extended lifespan characteristic of [High Elves](/Galatonia/articles/high-elves/).
 

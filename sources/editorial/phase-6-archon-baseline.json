@@ -1,0 +1,197 @@
+{
+  "baseline": "ad856991e315921d3fe85d9d0f25f767e8748bb8",
+  "articleCount": 271,
+  "codexCount": 270,
+  "routeCount": 283,
+  "archonPrefix": {
+    "count": 55,
+    "ids": [
+      "archon-aerial-forces",
+      "archon-aerial-squadrons-and-flights",
+      "archon-air-station-establishments",
+      "archon-armed-forces",
+      "archon-armoured-battalion",
+      "archon-armoured-vehicles",
+      "archon-artillery-battalion",
+      "archon-aviation-groups",
+      "archon-aviation-training-establishments",
+      "archon-battalion-headquarters-company",
+      "archon-campaign-and-service-medals",
+      "archon-combat-support-company",
+      "archon-company-headquarters-element",
+      "archon-corps-and-field-army-headquarters",
+      "archon-corps-sustainment-regiment",
+      "archon-division",
+      "archon-divisional-support-regiment",
+      "archon-enlisted-career-progression",
+      "archon-formation-honours",
+      "archon-general-headquarters",
+      "archon-heavy-gun-teams",
+      "archon-industrial-supply",
+      "archon-infantry-battalion",
+      "archon-infantry-company",
+      "archon-infantry-doctrine",
+      "archon-land-forces-training-establishments",
+      "archon-land-forces",
+      "archon-logistics-company",
+      "archon-maritime-flotillas-and-detachments",
+      "archon-maritime-forces",
+      "archon-maritime-training-establishments",
+      "archon-military-aircraft",
+      "archon-military-communications",
+      "archon-military-equipment",
+      "archon-military-historical-figures",
+      "archon-military-honours-and-decorations",
+      "archon-military-identity-and-traditions",
+      "archon-military-installations",
+      "archon-military-manufacturers",
+      "archon-military-personnel-and-recruitment",
+      "archon-military-ranks-and-uniforms",
+      "archon-military-support-institutions",
+      "archon-military-training-and-education",
+      "archon-military-watercraft",
+      "archon-named-military-formations",
+      "archon-officer-career-development",
+      "archon-regiment",
+      "archon-river-stations",
+      "archon-specialised-support-battalions",
+      "archon-specialist-platoon",
+      "archon-sphere",
+      "archon-standard-infantry-platoon",
+      "archon-standard-rifleman-equipment",
+      "archon-territories",
+      "archon-waterway-commands"
+    ]
+  },
+  "equipmentModelPattern": {
+    "count": 40,
+    "ids": [
+      "a-06-larkspur",
+      "a-19-glasswing",
+      "a-31-vigil",
+      "a-38-morrow",
+      "a-44-stormglass",
+      "a-52-longwake",
+      "a-61-wayfarer",
+      "fa-18-rampart",
+      "fa-33-iron-hull",
+      "fa-42-boars",
+      "fa-97-pattern-landship",
+      "fa-97a",
+      "fa-97b",
+      "fa-97c",
+      "fc-12-reed",
+      "fc-24-stoneback",
+      "fc-51-courier",
+      "fx-08-feather",
+      "fx-16-lantern",
+      "fx-21-atlas",
+      "ka10-carbine",
+      "ka116-swindon-long-range-artillery-platform",
+      "ka12-rica",
+      "ka17-b-amr",
+      "ka204-stonebell",
+      "ka279-raw",
+      "ka350-c-tmfg",
+      "ka36-t-pas",
+      "ka48-rudmig",
+      "ka63-yukon-field-artillery-pattern-1608",
+      "ka7-rha",
+      "ka81-tebetlin-heavy-field-gun",
+      "ra9-reap",
+      "v-04-waypost",
+      "v-17-lockward",
+      "v-26-watchreed",
+      "v-32-ferryhand",
+      "v-41-millback",
+      "v-45-loadmere",
+      "v-53-crosswell"
+    ],
+    "scope": "Identifier pattern only; not a complete thematic classification."
+  },
+  "historicalEvents": [
+    {
+      "id": "event-076",
+      "title": "The Formation of the Arkos Empire",
+      "date": "311–375 A.Di."
+    },
+    {
+      "id": "event-082",
+      "title": "The First Arkos Civil War",
+      "date": "376–430 A.Di."
+    },
+    {
+      "id": "event-100",
+      "title": "The Second Arkos Civil War",
+      "date": "686–720 A.Di."
+    },
+    {
+      "id": "event-110",
+      "title": "The Growth of Resistance in Arkos",
+      "date": "790–842 A.Di."
+    },
+    {
+      "id": "event-113",
+      "title": "The Breakdown of Arkos",
+      "date": "831–842 A.Di."
+    },
+    {
+      "id": "event-114",
+      "title": "The Third Arkos Civil War",
+      "date": "843–851 A.Di."
+    },
+    {
+      "id": "event-115",
+      "title": "The Great Settlement",
+      "date": "851 A.Di."
+    },
+    {
+      "id": "event-116",
+      "title": "The Foundation of the Archon Sphere",
+      "date": "852 A.Di."
+    },
+    {
+      "id": "event-117",
+      "title": "The First Archonal Reforms",
+      "date": "853–900 A.Di."
+    },
+    {
+      "id": "event-126",
+      "title": "The Loretician–Archon Frontier Disputes",
+      "date": "1001–1040 A.Di."
+    },
+    {
+      "id": "event-140",
+      "title": "The First Loretician–Archon War",
+      "date": "1274–1282 A.Di."
+    },
+    {
+      "id": "event-165",
+      "title": "The Loretician–Archon Arms Race",
+      "date": "1601–1611 A.Di."
+    },
+    {
+      "id": "event-167",
+      "title": "The Second Loretician–Archon War",
+      "date": "1612 A.Di."
+    }
+  ],
+  "priorityExistingArticles": [
+    "archon-sphere",
+    "arkos-empire",
+    "archon-territories",
+    "archon-industrial-supply",
+    "archon-armed-forces",
+    "first-loretician-archon-war",
+    "second-loretician-archon-war"
+  ],
+  "gaps": [
+    "Civilian government and legal institutions",
+    "Fornstein and other settlements",
+    "Founding history and political reform",
+    "Civilian culture, education and religion",
+    "Civilian economic and infrastructure history",
+    "National visual identity"
+  ],
+  "limits": "No new canonical details, no public content change, no claim that all Archon-related articles are inventoried."
+}

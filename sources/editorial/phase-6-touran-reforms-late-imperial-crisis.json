@@ -1,0 +1,37 @@
+{
+  "baseline": "0a4e1f8ad14c74ae1b3831bd487f9824ee8aff57",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.13.6",
+      "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+    },
+    {
+      "source": "Author addition, AS02.13.7",
+      "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+    },
+    {
+      "source": "Master historical chronology events 100, 110, 113–116",
+      "decision": "Preserve established dates and outcomes."
+    }
+  ],
+  "withheld": [
+    "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+  ],
+  "newArticles": [
+    "touran-reforms",
+    "arkosian-human-political-movements",
+    "arkosian-inquisition",
+    "third-arkos-civil-war"
+  ],
+  "revisedArticles": [
+    "queen-toura",
+    "second-arkos-civil-war",
+    "arkosian-imperial-formations",
+    "browncoats",
+    "arkos-empire",
+    "imperial-house-of-arkos",
+    "government-of-arkos",
+    "veyrath-system"
+  ],
+  "masterTimelineChanges": 0
+}

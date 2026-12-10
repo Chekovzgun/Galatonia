@@ -1,0 +1,53 @@
+---
+title: "Fornstein"
+summary: "The former imperial capital founded by the Imperial House of Arkos as a distinct centre of influence, and the contemporary capital of the Archon Sphere."
+section: geography
+status: canon
+infobox:
+  "Civilisation": "Archon Sphere"
+  "Historical predecessor": "Arkos Empire"
+  "Founder": "Imperial House of Arkos"
+  "Foundation period": "Middle to later imperial era; exact year unspecified"
+  "Historical role": "Directly administered imperial capital"
+  "Contemporary role": "National capital"
+related:
+  - arkos-empire
+  - imperial-house-of-arkos
+  - government-of-arkos
+  - twelve-founding-clans
+  - arkosian-settlements-and-urban-society
+  - archon-sphere
+  - archon-territories
+  - fornstein-defence-house
+  - arkosian-imperial-civil-service
+  - queen-toura
+---
+**Fornstein** is the capital of the [Archon Sphere](/Galatonia/articles/archon-sphere/) and the former imperial capital of Arkos. Founded by the Imperial House during the middle to later imperial period, the city was intended to establish a distinct sphere of imperial influence in response to the increasing concentration of political, administrative and economic power within the networks of the Twelve Great Clans.
+
+## Imperial foundation
+
+The [Arkos Empire](/Galatonia/articles/arkos-empire/) initially developed around the ancestral Castle domains and the political settlement established by Clan Veyrath. Over the centuries, the [Twelve Great Clans](/Galatonia/articles/twelve-founding-clans/) accumulated wealth, professional experience, collateral lineages and subordinate Houses whose influence extended beyond their original territorial holdings. Their networks increasingly dominated particular spheres of imperial life without possessing constitutionally exclusive portfolios.
+
+The [Imperial House](/Galatonia/articles/imperial-house-of-arkos/) founded Fornstein in the middle to later imperial period as a new centre of its own authority. Unlike an ancestral Clan seat, the city derived its political significance from direct imperial administration. Its establishment reinforced the distinction between the Imperial House and the Great Clans, providing the former with an independent centre for administration, revenues and patronage.
+
+Fornstein was not established as a means of abolishing the Great Clans or their constitutional rights. Rather, the city offered the imperial establishment a distinct institutional and territorial base within the existing [imperial constitutional order](/Galatonia/articles/government-of-arkos/).
+
+## Urban and political development
+
+Fornstein became the imperial capital, directly administered by the imperial establishment rather than subject to the exclusive territorial jurisdiction of an individual Great Clan. The concentration of imperial administration and civilian activity distinguished it from cities whose revenues and appointed administrations were answerable to a governing Clan. Like other major [Arkosian urban centres](/Galatonia/articles/arkosian-settlements-and-urban-society/), the capital belonged to an increasingly interconnected economy.
+
+The precise founding year, original site, preceding imperial seat, founding Imperial Matriarch and stages of construction are not established. Nor is the existence of the capital evidence that the Imperial House acquired unrestricted constitutional authority or removed the wider influence of Great Clan networks.
+
+Fornstein provided a centre for the development of the [Arkosian imperial civil service](/Galatonia/articles/arkosian-imperial-civil-service/), whose increasingly merit-oriented recruitment helped the Imperial House cultivate its own professional networks. The system continued to operate under racial restrictions and discriminatory social expectations.
+
+During the Second Civil War, [Queen Toura](/Galatonia/articles/queen-toura/) enforced greater political insulation within Fornstein and the Great Clans. The capital's precise wartime administrative and security arrangements remain unspecified.
+
+## Capital of the Archon Sphere
+
+Following the collapse of the Empire and the [Great Settlement](/Galatonia/history/#event-115) in 851 A.Di., Fornstein continued as the capital of the Archon Sphere, founded in [852 A.Di.](/Galatonia/history/#event-116). The city provided an existing centre of government and civilian activity for the successor state. The continuation of the capital did not constitute continuation of the Imperial House's dynastic authority or of the imperial racial hierarchy.
+
+## Contemporary institutions
+
+Fornstein is the capital of the central continental civilisation described in [Archon Territories](/Galatonia/articles/archon-territories/). Its established institutions include the Fornstein University of Science and [Fornstein Defence House](/Galatonia/articles/fornstein-defence-house/), the permanent General Headquarters premises established in 1538 A.Di. The university's research contributed to the Sphere's engineering tradition.
+
+The foundation histories of the university and other civilian institutions, the survival or repurposing of imperial buildings, city districts and precise geography remain to be established. The existence of contemporary institutions does not itself establish their imperial ancestry.

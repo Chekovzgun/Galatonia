@@ -1,0 +1,69 @@
+{
+  "baseline": "dc948f3cc3fc6a8605dc6c720df2196c9acd0038",
+  "approval": "Author instructed execution into canon and delegated conflict resolution and expansion.",
+  "clans": [
+    "Eludo",
+    "Setia",
+    "Frontor",
+    "Garuda",
+    "Gaston",
+    "Veyrath",
+    "Ordelain",
+    "Caldris",
+    "Merenault",
+    "Asterin",
+    "Talvoss",
+    "Evrane"
+  ],
+  "winningHouse": "Veyrath",
+  "events": [
+    "event-002",
+    "event-003",
+    "event-008",
+    "event-011",
+    "event-023",
+    "event-039",
+    "event-042",
+    "event-051",
+    "event-053",
+    "event-055",
+    "event-061",
+    "event-076",
+    "event-080",
+    "event-082",
+    "event-115"
+  ],
+  "decisions": [
+    "Ancient Branch sanctuary precursors before Daelilai; Castle authority matriarchal and clan-based.",
+    "Only Arkos-associated failed consolidation projects, not all Daelilai successors.",
+    "Four new polity names: Restoration Compact, Kingdom of Valdren, Commonwealth of the Roads, Rethan Dominion; no exact dates or definitive clan affiliations.",
+    "Catastrophe: uneven local defence and rivalry, later regional cooperation and participation in Aurora's alliance; no claim all Castles united or created the coalition.",
+    "Veyrath victory via competition and accommodation; original three tiers expanded in imperial consolidation; no claim malicious motive or harmless outcome.",
+    "Dwarven surface contact after 3000 B.A., permanent communities expand 347 A.Di.; negotiated Gnome/Dwarf status does not imply mature Cradle Parliament or Dwarven endorsement of Human subordination.",
+    "Six earlier proposed names canonised under broad author approval; no individual house biographies invented.",
+    "Master timeline remains immutable; new regional chronology supplement linked to existing event IDs."
+  ],
+  "withheld": [
+    "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+  ],
+  "newArticles": [
+    "pre-imperial-arkos",
+    "arkosian-castle-clans",
+    "twelve-founding-clans",
+    "veyrath-system"
+  ],
+  "revisedArticles": [
+    "arkos-empire",
+    "archon-sphere",
+    "daelilai",
+    "age-of-catastrophe",
+    "great-human-diaspora",
+    "high-elves",
+    "world-tree",
+    "archon-territories",
+    "paradisians",
+    "gnomes",
+    "dwarves",
+    "history-index"
+  ]
+}

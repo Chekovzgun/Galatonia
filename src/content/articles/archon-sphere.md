@@ -64,6 +64,16 @@ related:
   - archon-military-manufacturers
   - archon-industrial-supply
   - archon-military-installations
+  - pre-imperial-arkos
+  - twelve-founding-clans
+  - veyrath-system
+  - government-of-arkos
+  - arkosian-settlements-and-urban-society
+  - fornstein
+  - arkosian-imperial-civil-service
+  - tekan
+  - great-settlement
+  - postwar-fate-of-the-great-clans
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -85,6 +95,16 @@ The Sphere traces its origins to the Arkos Empire, a civilisation organised arou
 
 The inequalities of this system contributed to three civil wars. The [First Arkos Civil War](/Galatonia/history/#event-082) occurred in 376–430 A.Di., followed by the [Second Arkos Civil War](/Galatonia/history/#event-100) in 686–720 A.Di. Resistance grew during the subsequent century.
 
+Arkos developed from ancient Branch sanctuaries and competing Castle domains. The [pre-imperial history](/Galatonia/articles/pre-imperial-arkos/) traces Clan Veyrath's victory in 311–375 A.Di., the [Twelve Great Clans](/Galatonia/articles/twelve-founding-clans/) and the [Veyrath System](/Galatonia/articles/veyrath-system/) that ultimately became a source of enduring political conflict.
+
+The [government of the Arkos Empire](/Galatonia/articles/government-of-arkos/) combined an elected Imperial Matriarch with the authority of the Twelve Great Clans and their Castle domains. The later Great Settlement preserved a High Elven presiding office but replaced the imperial caste-based political order with broader representation.
+
+The Sphere also inherited the material and administrative foundations developed through [Arkosian urbanisation](/Galatonia/articles/arkosian-settlements-and-urban-society/): established settlements, markets, working populations and experience of appointed local government. The imperial legacy included both useful civilian institutions and deep socioeconomic disparities.
+
+The [capital of Fornstein](/Galatonia/articles/fornstein/) was founded by the Imperial House in the middle to later imperial period, as a directly administered centre distinct from the increasingly powerful Great Clan networks. Its retention as the capital of the Sphere illustrates the continuity of urban and administrative foundations despite the change in political order.
+
+The professional traditions of the [Arkosian imperial civil service](/Galatonia/articles/arkosian-imperial-civil-service/) formed part of the administrative inheritance available to the successor state. Imperial examinations had sought greater competence and independence from Clan patronage, but their administration remained affected by racial prejudice. Specific post-Settlement civil service reforms require separate historical treatment.
+
 ### Third Arkos Civil War and foundation
 
 The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) involved a widespread Human uprising that culminated in the collapse of the empire. The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) supported Human resistance movements, and Algonian advisers assisted Human communities in advocating for improved political representation.
@@ -92,6 +112,10 @@ The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) inv
 The opposition brought together Human rebels, Gnomish and Dwarven interests and Elven reformists. The Browncoats, named for their distinctive brown coats, included substantial numbers of disaffected former military veterans. The collapse of the empire was therefore also a rupture within its own military and political society.
 
 The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges and established broader political participation while preserving a High Elven presiding office. The [foundation of the Archon Sphere](/Galatonia/history/#event-116) followed in 852 A.Di.
+
+[Tekan](/Galatonia/articles/tekan/), the youngest daughter of the Imperial House of Arkos, survived its internal civil war and opened dialogue with the revolutionary opposition. She assisted the reforms embodied in the [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. and became the first Archon when the Sphere was founded in 852 A.Di. Her imperial ancestry did not establish a hereditary right to the new office.
+
+The [postwar fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/) reflected a distinction between hereditary authority and familial or professional continuity. Six Clan institutions survived without constitutional privilege and six were dissolved, while their individual members could remain part of civilian society.
 
 The reconstruction of the military illustrates how the new political order affected professional life. [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), the first Grand Marshal of the Sphere, led efforts to open recruitment and commissioned appointments to the constituent peoples. Former imperial personnel and Browncoat veterans entered a common service, with advancement based on professional suitability rather than ancestry or former political affiliation.
 
