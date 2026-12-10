@@ -2188,3 +2188,19 @@ for(const record of [...le095.edits,...le095.integrations]) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
   for(const event of record.events) assert.ok(le095Events.some(e=>e.id===event));
 }
+
+
+// LE09.6: preserve technological traditions, historical links, catalogue and provenance.
+const le096=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-technology.json',import.meta.url),'utf8'));
+const le096Source=await sourceArticle(le096.article);
+const le096Body=le096Source.split(/^---$/m)[2];
+assert.deepEqual(le096Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le096.originalHeadings);
+assert.deepEqual(le096Body.split('\n').filter(l=>l.startsWith('|')).sort(),le096.originalTableRows);
+for(const link of [...le096.originalLinks,...le096.newContextualLinks]) assert.ok(le096Source.includes(link));
+const le096Timeline=JSON.parse(await readFile(new URL('../'+le096.chronologySource,import.meta.url),'utf8'));
+const le096Events=Array.isArray(le096Timeline)?le096Timeline:le096Timeline.events;
+for(const record of [...le096.edits,...le096.integrations]) {
+  assert.ok(le096Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le096Events.some(e=>e.id===event));
+}

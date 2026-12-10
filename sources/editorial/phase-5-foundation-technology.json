@@ -1,0 +1,260 @@
+{
+  "baseline": "bee61814a19362dce332334a276caa36cb4a58f8",
+  "article": "science-and-technology",
+  "before": 1288,
+  "after": 1949,
+  "edits": [
+    {
+      "original": "**Science and technology in the Known World** encompass conventional mechanical and industrial engineering, magical engineering, extraordinary metallurgy and biological cultivation. By 1762 A.Di., these traditions coexist with railways, automobiles, powered aircraft, firearms, artillery and radio communications.\n\nIndustrial development varies across civilisations, according to their distinct engineering traditions, resources and institutions.",
+      "replacement": "**Science and technology in the Known World** encompass conventional mechanical and industrial engineering, magical engineering, extraordinary metallurgy and biological cultivation. By 1762 A.Di., these traditions coexist with railways, automobiles, powered aircraft, firearms, artillery and radio communications.\n\nIndustrial development varies across civilisations, according to their distinct engineering traditions, resources and institutions. Gnomish inscriptions make written communication and computation possible across great distances; Dwarven smithing underpins specialised manufacture and transport; Loretician magical research permits new forms of surveying; and Mermaid cultivation supports living infrastructure beneath the water. Conventional machinery remains important alongside these technologies. The availability of materials, skilled practitioners, infrastructure and mana shapes what each society can manufacture and operate.",
+      "sources": [
+        "gnomish-magi-technology",
+        "dwarven-manufacturing-and-metallurgy",
+        "mana-density-mapping",
+        "mermaid-biological-technology",
+        "industrial-development-and-technical-exchange"
+      ],
+      "events": [],
+      "reason": "Introduce the coexistence of engineering traditions and practical resource limits."
+    }
+  ],
+  "integrations": [
+    {
+      "placement": "The [construction of the Great Wall]",
+      "added": "Recovery did not mean that every society could reproduce its ancestral inventions. The survival of Gnomish technical records, for example, did not restore the infrastructure needed to put them into practice. Dwarven communities, by contrast, gained access to one another's metallurgical traditions as excavation parties reunited surviving settlements. The [recovery of industrial knowledge](/Galatonia/articles/industrial-development-and-technical-exchange/) therefore involved both preserving older methods and adapting them to unfamiliar conditions.",
+      "sources": [
+        "industrial-development-and-technical-exchange",
+        "gnomish-magi-technology",
+        "dwarven-manufacturing-and-metallurgy"
+      ],
+      "events": [
+        "event-005"
+      ],
+      "limits": "No new pre-Amalgamation inventions or recovery dates."
+    },
+    {
+      "placement": "Conventional and magical machinery coexist.",
+      "added": "The presence of mana does not remove the need for an energy supply. Charging a container from ambient mana is slow; direct mage charging draws upon finite personal reserves, and extraction diminishes the concentration of natural [ley lines](/Galatonia/articles/ley-lines/). These limitations explain why magical equipment and conventional machinery coexist instead of one simply replacing the other. An inscription retains a prepared magical effect, whereas a container supplies the mana necessary to activate or sustain it.",
+      "sources": [
+        "mana-containers",
+        "ley-lines",
+        "magic-and-mana",
+        "inked-magic"
+      ],
+      "events": [],
+      "limits": "No invented costs, efficiencies or reserves."
+    },
+    {
+      "placement": "Gnomish enterprises and specialist associations contribute",
+      "added": "The emergence of [specialist Blocs](/Galatonia/history/#event-088) in 480–560 A.Di. brought together parties with complementary technical interests. The resulting arrangements encouraged cooperation among specialists without placing all workshops under a single industrial government. The [Cradle Parliament](/Galatonia/articles/cradle-parliament/) developed from this wider culture of consultation and representation.",
+      "sources": [
+        "industrial-development-and-technical-exchange",
+        "cradle-parliament"
+      ],
+      "events": [
+        "event-088"
+      ],
+      "limits": "No centralised Gnomish industrial authority."
+    },
+    {
+      "placement": "The [first Dwarven mechanised production complexes]",
+      "added": "The ancestral arts retain their own technical character. [Ozimanthus](/Galatonia/articles/ozimanthus/) Runic Smithing depends upon the suitability of materials and precision of inscriptions; [Forusins](/Galatonia/articles/forusins/) Mana Imbuement requires judgement during forging; and [Lekoa](/Galatonia/articles/lekoa/) Composite Smithing relies upon intuitive understanding of materials. The ancestral origins of these arts do not restrict their practice exclusively to the corresponding peoples. Shared measurements and manufacturing standards developed between 592 and 648 A.Di., in part because material variation affects the reliability of runes.",
+      "sources": [
+        "dwarven-manufacturing-and-metallurgy",
+        "industrial-development-and-technical-exchange",
+        "ozimanthus",
+        "forusins",
+        "lekoa"
+      ],
+      "events": [
+        "event-102"
+      ],
+      "limits": "No invented manufacturing standards, guilds or arts-free industrial tradition."
+    },
+    {
+      "placement": "Later Mermaid societies supplement biological technology",
+      "added": "The [restoration of aquatic husbandry](/Galatonia/history/#event-006) in 6400–5900 B.A. contributed to increasingly permanent settlements, including the reef cities documented by [5800 B.A.](/Galatonia/history/#event-009). Cultivated coral forms part of the built environment, while specialised living mounts fulfil transport needs comparable to those served by road vehicles on land. Biological cultivation remains a practical engineering tradition rather than merely an ancestral custom.",
+      "sources": [
+        "mermaid-biological-technology"
+      ],
+      "events": [
+        "event-006",
+        "event-009"
+      ],
+      "limits": "No invented species or biological mechanisms."
+    },
+    {
+      "placement": "[Formulaic Computation](/Galatonia/articles/formulaic-computation/) developed in Archon academia",
+      "added": "An Aux Computer uses a fixed paper interface on a metal table, with prepared inscriptions retaining and processing written information. Its memory consists of physically inscribed writing rather than binary digits. More complex operations and larger stores of information require additional inscription space. These physical characteristics distinguish the system from the practitioner-directed calculations of Formulaic Computation.",
+      "sources": [
+        "aux-computer",
+        "formulaic-computation"
+      ],
+      "events": [],
+      "limits": "No new computing capacity, autonomy or specifications."
+    },
+    {
+      "placement": "Conventional radio employs ordinary radio waves.",
+      "added": "Aux networks exchange writing and diagrams, but the transmission of sound as vibrations through the ink overloads the inscriptions. Voice communication therefore remains a separate application of conventional radio. Gnomish [optical transmission](/Galatonia/articles/magical-visual-transmission/) provides live visual information to remote operators, including limited civilian industrial and scientific uses. The three media serve complementary purposes rather than forming a single universal communications system.",
+      "sources": [
+        "communications-technology",
+        "aux-communications-networks",
+        "magical-visual-transmission"
+      ],
+      "events": [],
+      "limits": "No new transmission modes, range figures or security capabilities."
+    },
+    {
+      "placement": "Dwarven railway propulsion developed from steam boilers",
+      "added": "The early underground lines connected production and extraction sites before carrying passengers, reflecting the transport needs of subterranean settlements. Road vehicles arose from a different requirement: movement on the surface, where the existing underground rail system could not provide the same flexibility. Railway and automotive engineering thus share a technological ancestry without serving identical purposes.",
+      "sources": [
+        "dwarven-railways",
+        "automobiles"
+      ],
+      "events": [
+        "event-111",
+        "event-146"
+      ],
+      "limits": "No new rail routes or vehicle production statistics."
+    },
+    {
+      "placement": "Gnomish magical flight employs weightlessness inscriptions",
+      "added": "The original Gnomish flight method scales poorly; the Archon hybrid approach was developed for greater thrust and larger operations. The [expansion of aviation](/Galatonia/history/#event-180) in 1666–1685 A.Di. improved its commercial usefulness, but did not make air travel universally affordable. The persistence of multiple propulsion systems reflects different requirements rather than a single technological succession.",
+      "sources": [
+        "powered-aviation",
+        "volume-engine",
+        "weight-reduction-technology"
+      ],
+      "events": [
+        "event-180"
+      ],
+      "limits": "No invented performance, air routes or passenger prices."
+    },
+    {
+      "placement": "In [1762 A.Di.](/Galatonia/articles/galatonia-in-1762/)",
+      "added": "The exchange of technical knowledge does not imply uniform industrial organisation. Gnomish specialist associations, Dwarven workshops and the industries of other political communities operate within different institutions. Human specialists also participate in these traditions: the [Lumos](/Galatonia/articles/lumos/), [Paradisians](/Galatonia/articles/paradisians/) and [Sofogos](/Galatonia/articles/sofogos/) are ethnocultural groups, not sovereign industrial states. Their contributions must be understood in the context of the communities in which they live and work.",
+      "sources": [
+        "industrial-development-and-technical-exchange",
+        "lumos",
+        "paradisians",
+        "sofogos"
+      ],
+      "events": [],
+      "limits": "No ethnocultural group treated as a nation or assigned invented national industries."
+    }
+  ],
+  "originalHeadings": [
+    "## Historical foundations",
+    "## Principal technological fields",
+    "## Magic and technological engineering",
+    "### Mana regulation and weight reduction",
+    "### Gnomish engineering",
+    "### Dwarven manufacturing",
+    "### Biological technology",
+    "## Communications and computing",
+    "## Surveying and detection",
+    "## Transportation and propulsion",
+    "### Railways",
+    "### Automobiles",
+    "### Aviation",
+    "## Industrial development"
+  ],
+  "currentHeadings": [
+    "## Historical foundations",
+    "## Principal technological fields",
+    "## Magic and technological engineering",
+    "### Mana regulation and weight reduction",
+    "### Gnomish engineering",
+    "### Dwarven manufacturing",
+    "### Biological technology",
+    "## Communications and computing",
+    "## Surveying and detection",
+    "## Transportation and propulsion",
+    "### Railways",
+    "### Automobiles",
+    "### Aviation",
+    "## Industrial development"
+  ],
+  "originalLinks": [
+    "/Galatonia/articles/age-of-gunpowder/",
+    "/Galatonia/articles/automobiles/",
+    "/Galatonia/articles/aux-communications-networks/",
+    "/Galatonia/articles/aux-computer/",
+    "/Galatonia/articles/aux-letter-sender/",
+    "/Galatonia/articles/communications-technology/",
+    "/Galatonia/articles/dwarven-manufacturing-and-metallurgy/",
+    "/Galatonia/articles/dwarven-railways/",
+    "/Galatonia/articles/dwarves/",
+    "/Galatonia/articles/formulaic-computation/",
+    "/Galatonia/articles/galatonia-in-1762/",
+    "/Galatonia/articles/gnomes/",
+    "/Galatonia/articles/gnomish-magi-technology/",
+    "/Galatonia/articles/golems/",
+    "/Galatonia/articles/industrial-development-and-technical-exchange/",
+    "/Galatonia/articles/magic-and-mana/",
+    "/Galatonia/articles/magical-visual-transmission/",
+    "/Galatonia/articles/mana-containers/",
+    "/Galatonia/articles/mana-density-mapping/",
+    "/Galatonia/articles/mermaid-biological-technology/",
+    "/Galatonia/articles/mermaids/",
+    "/Galatonia/articles/military-technology-and-equipment/",
+    "/Galatonia/articles/powered-aviation/",
+    "/Galatonia/articles/radio-communications/",
+    "/Galatonia/articles/remote-machinery-and-control/",
+    "/Galatonia/articles/volume-engine/",
+    "/Galatonia/articles/weight-reduction-technology/",
+    "/Galatonia/history/#event-005",
+    "/Galatonia/history/#event-058",
+    "/Galatonia/history/#event-074",
+    "/Galatonia/history/#event-102",
+    "/Galatonia/history/#event-111",
+    "/Galatonia/history/#event-131",
+    "/Galatonia/history/#event-146",
+    "/Galatonia/history/#event-161",
+    "/Galatonia/history/#event-177"
+  ],
+  "newContextualLinks": [
+    "/Galatonia/articles/cradle-parliament/",
+    "/Galatonia/articles/forusins/",
+    "/Galatonia/articles/lekoa/",
+    "/Galatonia/articles/ley-lines/",
+    "/Galatonia/articles/lumos/",
+    "/Galatonia/articles/ozimanthus/",
+    "/Galatonia/articles/paradisians/",
+    "/Galatonia/articles/sofogos/",
+    "/Galatonia/history/#event-006",
+    "/Galatonia/history/#event-009",
+    "/Galatonia/history/#event-088",
+    "/Galatonia/history/#event-180"
+  ],
+  "originalTableRows": [
+    "| --- | --- |",
+    "| Field | Established scope |",
+    "| [Automobiles](/Galatonia/articles/automobiles/) | Self-propelled vehicles originating in Dwarven surface transport. |",
+    "| [Aux Communications Networks](/Galatonia/articles/aux-communications-networks/) | Infrastructure connecting Aux communications and computing systems. |",
+    "| [Aux Computer](/Galatonia/articles/aux-computer/) | Information storage, processing and computation through magical inscriptions. |",
+    "| [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) | Long-distance written communication through magically linked paper. |",
+    "| [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) | Runic Smithing, Mana Imbuement, Composite Smithing, supported by mechanised production. |",
+    "| [Dwarven Railways](/Galatonia/articles/dwarven-railways/) | Powered underground freight and passenger transportation. |",
+    "| [Formulaic Computation](/Galatonia/articles/formulaic-computation/) | Practitioner-directed mathematical processing through mana, originating in Archon academia. |",
+    "| [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) | Integration of magic, machinery and written technical knowledge. |",
+    "| [Golems](/Galatonia/articles/golems/) | Magical constructs used in communications, industry and other specialised roles. |",
+    "| [Industrial Development and Technical Exchange](/Galatonia/articles/industrial-development-and-technical-exchange/) | Mechanisation, industrial standards, international commerce and technological cooperation. |",
+    "| [Mana Density Mapping](/Galatonia/articles/mana-density-mapping/) | Geographical surveying through environmental mana signatures and Aux interpretation. |",
+    "| [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) | Cultivated aquatic organisms and integration with mechanical systems. |",
+    "| [Powered Aviation](/Galatonia/articles/powered-aviation/) | Aircraft developed through aerodynamic experimentation, engine technology and magical propulsion. |",
+    "| [Radio Communications](/Galatonia/articles/radio-communications/) | Conventional radio waves, particularly important in military communications. |",
+    "| [Remote Machinery and Control](/Galatonia/articles/remote-machinery-and-control/) | Remote operator interfaces, automatic assistance and civilian and military machinery. |",
+    "| [Volume Engine](/Galatonia/articles/volume-engine/) | Archon hybrid propeller propulsion. |",
+    "| [Weight-Reduction Technology](/Galatonia/articles/weight-reduction-technology/) | Mana-dependent inscriptions used to reduce weight in civilian and military engineering. |"
+  ],
+  "chronologySource": "src/data/timeline.json",
+  "decisions": [
+    "Preserve catalogue and original headings, links and front matter.",
+    "Explain technology through resource constraints, historical recovery, collaboration and civilian applications."
+  ],
+  "deferred": [
+    "Approved technical illustrations and original artwork recovery",
+    "Unestablished quantitative specifications and industrial output"
+  ]
+}
