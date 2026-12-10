@@ -14,6 +14,7 @@ related:
   - touran-reforms
   - arkosian-fiscal-crisis
   - matriarch-council
+  - archonian-electoral-system
 ---
 The **Imperial Assembly of Arkos** was established under Queen Toura as a concession to civilian political demands following the Second Arkos Civil War. It provided recognised representative participation without displacing the constitutional authority of the Imperial House or the Twelve Great Clans.
 
@@ -30,3 +31,5 @@ During the [Arkosian fiscal crisis](/Galatonia/articles/arkosian-fiscal-crisis/)
 The Assembly was both an achievement of the [Touran Reforms](/Galatonia/articles/touran-reforms/) and evidence of their limitations. Exact voting allocations, membership selection, Gnomish and Dwarven voting rights, legal procedures and the institutional disposition of the Assembly after the Empire's collapse remain unspecified.
 
 The successor state's [Matriarch Council](/Galatonia/articles/matriarch-council/) adopted mixed territorial and community representation with strict racial ratios. This constitutional contrast does not establish a direct organisational succession from the Imperial Assembly.
+
+The [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/) provides a contrast to the imperial practice: Council seats are allocated according to fixed constitutional ratios, each ordinary councillor has equal voting weight, and hereditary representation is excluded.

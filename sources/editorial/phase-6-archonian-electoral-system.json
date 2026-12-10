@@ -1,0 +1,72 @@
+{
+  "baseline": "e40ce123ae76cb995294dadfb430926942b0cdf6",
+  "authorDecisions": [
+    {
+      "source": "Author instruction, AS02.14.3",
+      "decision": "Fill in the remaining constitutional details and proceed. Delegated implementation of previously proposed exact ratios, distinct Elven constituencies and mixed representation."
+    },
+    {
+      "source": "Editorial constitutional design under delegated authority",
+      "decision": "120 ordinary seats; 80 territorial and 40 community; 30:25:15:15:15 with both category allocations exact; two votes, independent electoral commission, four-year renewable Council terms, equal vote, no hereditary or separate institutional seats, gender-neutral Matriarch title. Archon separately elected by 80 ordinary votes, twelve-year term renewable once consecutively, no ordinary/casting vote or unilateral veto, coordinates implementation. Quorum 80 with half each community; ordinary 61, war and amendments 80; representation amendments also majority of each community."
+    }
+  ],
+  "allocation": [
+    {
+      "people": "Humans",
+      "share": 30,
+      "territorial": 24,
+      "community": 12,
+      "total": 36
+    },
+    {
+      "people": "Ordinary Elves",
+      "share": 25,
+      "territorial": 20,
+      "community": 10,
+      "total": 30
+    },
+    {
+      "people": "High Elves",
+      "share": 15,
+      "territorial": 12,
+      "community": 6,
+      "total": 18
+    },
+    {
+      "people": "Dwarves",
+      "share": 15,
+      "territorial": 12,
+      "community": 6,
+      "total": 18
+    },
+    {
+      "people": "Gnomes",
+      "share": 15,
+      "territorial": 12,
+      "community": 6,
+      "total": 18
+    }
+  ],
+  "ordinarySeats": 120,
+  "territorialSeats": 80,
+  "communitySeats": 40,
+  "councilTerm": 4,
+  "archonTerm": 12,
+  "archonConsecutiveTermLimit": 2,
+  "quorum": 80,
+  "ordinaryThreshold": 61,
+  "supermajorityThreshold": 80,
+  "withheld": [
+    "Actual district boundaries, election age, ballot/counting procedures, mixed-ancestry registration adjudication, commission appointment, removal and acting succession, judicial review and detailed executive organisation, Tekan's accession procedure and tenure, and precise historical implementation dates remain open. No claim that every procedural detail operated unchanged since 852."
+  ],
+  "newArticles": [
+    "archonian-electoral-system"
+  ],
+  "revisedArticles": [
+    "matriarch-council",
+    "archon-sphere",
+    "great-settlement",
+    "imperial-assembly-of-arkos"
+  ],
+  "masterTimelineChanges": 0
+}

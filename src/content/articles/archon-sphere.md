@@ -75,6 +75,7 @@ related:
   - great-settlement
   - postwar-fate-of-the-great-clans
   - matriarch-council
+  - archonian-electoral-system
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -126,13 +127,15 @@ The reconstruction of the military illustrates how the new political order affec
 
 The Matriarch Council is the principal governing institution of the Sphere. It comprises representatives of Elves, Humans, Dwarves and Gnomes. Its multiracial composition marks a departure from the High Elven political supremacy of the preceding imperial system.
 
-The [Matriarch Council](/Galatonia/articles/matriarch-council/) combines territorial and community representation, subject to strict mandatory racial ratios. The precise allocations and electoral procedures remain unspecified.
+The [Matriarch Council](/Galatonia/articles/matriarch-council/) combines territorial and community representation, subject to strict mandatory racial ratios. The 120 voting councillors comprise 80 territorial and 40 community representatives. The constitutional allocations are 36 Humans, 30 ordinary Elves and 18 each High Elves, Dwarves and Gnomes. Each eligible citizen casts a territorial and a community vote; the [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/) maintains the prescribed composition. Councillors have equal voting weight and serve renewable four-year terms.
 
 ### Office of the Archon
 
 The Archon is the presiding member of the Matriarch Council. The office is held exclusively by a female High Elf, preserving an element of High Elven political continuity within the multiracial institutions of the successor state.
 
 The distinction between the presiding office and the Council is central to the settlement: the Archon retains a specifically High Elven role, while the Council represents the four constituent peoples. In national defence, the Council authorises war and approves resources; the Archon represents its authority rather than holding a military commission by virtue of her office.
+
+The Archon is elected by at least two-thirds of the 120 ordinary councillors, for a renewable twelve-year term limited to two consecutive terms. She presides outside the ordinary seat allocation, represents the state and coordinates implementation of Council decisions without an ordinary or casting vote. The exact history of these procedures, including Tekan's accession, remains to be documented.
 
 ## Population and society
 

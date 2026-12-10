@@ -4207,7 +4207,8 @@
         "government-of-arkos",
         "touran-reforms",
         "arkosian-fiscal-crisis",
-        "matriarch-council"
+        "matriarch-council",
+        "archonian-electoral-system"
       ],
       "workPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
       "sources": [
@@ -4652,7 +4653,8 @@
         "government-of-arkos",
         "veyrath-system",
         "postwar-fate-of-the-great-clans",
-        "matriarch-council"
+        "matriarch-council",
+        "archonian-electoral-system"
       ],
       "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "sources": [
@@ -4712,7 +4714,8 @@
         "great-settlement",
         "government-of-arkos",
         "imperial-assembly-of-arkos",
-        "arkosian-revolutionary-council"
+        "arkosian-revolutionary-council",
+        "archonian-electoral-system"
       ],
       "workPackage": "AS02.14.2 — mixed representation and mandatory ratios",
       "sources": [
@@ -4723,10 +4726,42 @@
         {
           "source": "Published Archon Sphere article and master chronology",
           "decision": "Council established with Sphere in 852; represents Elves, Humans, Dwarves and Gnomes; female High Elven Archon presides; Council authorises war and resources."
+        },
+        {
+          "source": "Author instruction, AS02.14.3",
+          "decision": "Fill in the remaining constitutional details and proceed. Delegated implementation of previously proposed exact ratios, distinct Elven constituencies and mixed representation."
+        },
+        {
+          "source": "Editorial constitutional design under delegated authority",
+          "decision": "120 ordinary seats; 80 territorial and 40 community; 30:25:15:15:15 with both category allocations exact; two votes, independent electoral commission, four-year renewable Council terms, equal vote, no hereditary or separate institutional seats, gender-neutral Matriarch title. Archon separately elected by 80 ordinary votes, twelve-year term renewable once consecutively, no ordinary/casting vote or unilateral veto, coordinates implementation. Quorum 80 with half each community; ordinary 61, war and amendments 80; representation amendments also majority of each community."
         }
       ],
       "withheld": [
-        "Exact ratios, separate High Elven and ordinary Elven constituencies, seat count, allocation mechanism, electoral franchise, individual voting weight, institutional representatives, title gender eligibility, Archon's vote and tenure, amendment process and executive structure remain undecided. Proposed 30:25:15:15:15 allocation is not canon."
+        "Actual district boundaries, election age, ballot/counting procedures, mixed-ancestry registration adjudication, commission appointment, removal and acting succession, judicial review and detailed executive organisation, Tekan's accession procedure and tenure, and precise historical implementation dates remain open. No claim that every procedural detail operated unchanged since 852."
+      ]
+    },
+    "archonian-electoral-system": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "matriarch-council",
+        "archon-sphere",
+        "great-settlement",
+        "imperial-assembly-of-arkos"
+      ],
+      "workPackage": "AS02.14.3 — electoral and Council constitutional framework",
+      "sources": [
+        {
+          "source": "Author instruction, AS02.14.3",
+          "decision": "Fill in the remaining constitutional details and proceed. Delegated implementation of previously proposed exact ratios, distinct Elven constituencies and mixed representation."
+        },
+        {
+          "source": "Editorial constitutional design under delegated authority",
+          "decision": "120 ordinary seats; 80 territorial and 40 community; 30:25:15:15:15 with both category allocations exact; two votes, independent electoral commission, four-year renewable Council terms, equal vote, no hereditary or separate institutional seats, gender-neutral Matriarch title. Archon separately elected by 80 ordinary votes, twelve-year term renewable once consecutively, no ordinary/casting vote or unilateral veto, coordinates implementation. Quorum 80 with half each community; ordinary 61, war and amendments 80; representation amendments also majority of each community."
+        }
+      ],
+      "withheld": [
+        "Actual district boundaries, election age, ballot/counting procedures, mixed-ancestry registration adjudication, commission appointment, removal and acting succession, judicial review and detailed executive organisation, Tekan's accession procedure and tenure, and precise historical implementation dates remain open. No claim that every procedural detail operated unchanged since 852."
       ]
     }
   },
@@ -5856,6 +5891,30 @@
       ],
       "withheld": [
         "Exact ratios, separate High Elven and ordinary Elven constituencies, seat count, allocation mechanism, electoral franchise, individual voting weight, institutional representatives, title gender eligibility, Archon's vote and tenure, amendment process and executive structure remain undecided. Proposed 30:25:15:15:15 allocation is not canon."
+      ]
+    },
+    "AS02.14.3": {
+      "newArticles": [
+        "archonian-electoral-system"
+      ],
+      "revisedArticles": [
+        "matriarch-council",
+        "archon-sphere",
+        "great-settlement",
+        "imperial-assembly-of-arkos"
+      ],
+      "sources": [
+        {
+          "source": "Author instruction, AS02.14.3",
+          "decision": "Fill in the remaining constitutional details and proceed. Delegated implementation of previously proposed exact ratios, distinct Elven constituencies and mixed representation."
+        },
+        {
+          "source": "Editorial constitutional design under delegated authority",
+          "decision": "120 ordinary seats; 80 territorial and 40 community; 30:25:15:15:15 with both category allocations exact; two votes, independent electoral commission, four-year renewable Council terms, equal vote, no hereditary or separate institutional seats, gender-neutral Matriarch title. Archon separately elected by 80 ordinary votes, twelve-year term renewable once consecutively, no ordinary/casting vote or unilateral veto, coordinates implementation. Quorum 80 with half each community; ordinary 61, war and amendments 80; representation amendments also majority of each community."
+        }
+      ],
+      "withheld": [
+        "Actual district boundaries, election age, ballot/counting procedures, mixed-ancestry registration adjudication, commission appointment, removal and acting succession, judicial review and detailed executive organisation, Tekan's accession procedure and tenure, and precise historical implementation dates remain open. No claim that every procedural detail operated unchanged since 852."
       ]
     }
   }

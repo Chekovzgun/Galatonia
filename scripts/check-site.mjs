@@ -2417,5 +2417,18 @@ assert.match(as02141Article,/did not imply extermination/);
 const as02142=await sourceArticle('matriarch-council');
 assert.match(as02142,/mixed territorial and community representation/);
 assert.match(as02142,/strict racial ratios/);
-assert.match(as02142,/precise allocation of seats/);
-assert.ok(!as02142.includes('30:25:15:15:15'));
+// Exact allocations subsequently approved under delegated authority (AS02.14.3).
+assert.match(as02142,/120 ordinary voting councillors/);
+
+// AS02.14.3 — validate exact allocations, thresholds and source agreement.
+const as02143=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-electoral-system.json',import.meta.url),'utf8'));
+const as02143Article=await sourceArticle('archonian-electoral-system');
+assert.equal(as02143.allocation.reduce((s,r)=>s+r.total,0),120);
+assert.equal(as02143.allocation.reduce((s,r)=>s+r.territorial,0),80);
+assert.equal(as02143.allocation.reduce((s,r)=>s+r.community,0),40);
+assert.equal(as02143.allocation.reduce((s,r)=>s+r.share,0),100);
+for(const r of as02143.allocation){assert.equal(r.total,r.territorial+r.community);assert.equal(r.total*100/120,r.share);assert.equal(r.territorial*100/80,r.share);assert.equal(r.community*100/40,r.share);const row='| '+r.people+' | '+r.territorial+' | '+r.community+' | '+r.total+' | '+r.share+'% |';assert.ok(as02143Article.includes(row));assert.ok(as02142.includes(row));}
+assert.match(as02142,/at least 61 affirmative votes/);
+assert.match(as02142,/at least 80 affirmative votes/);
+assert.match(as02142,/no ordinary vote, casting vote or unilateral legislative veto/);
+assert.match(as02143Article,/No Great Clan or other family possesses hereditary representation/);

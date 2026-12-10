@@ -20,6 +20,7 @@ related:
   - veyrath-system
   - postwar-fate-of-the-great-clans
   - matriarch-council
+  - archonian-electoral-system
 ---
 The **Great Settlement** of 851 A.Di. concluded the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) and provided the basis for the establishment of the Archon Sphere in 852 A.Di. It is distinct from the Arkosian Articles of Settlement of 430 A.Di., which had preserved the imperial racial hierarchy.
 
@@ -37,4 +38,4 @@ The [Arkos Empire](/Galatonia/articles/arkos-empire/) gave way to the [Archon Sp
 
 The Settlement established a constitutional break with the former order without requiring the rejection of all imperial administrative, material or professional inheritance. Hereditary governmental authority was abolished, but the [postwar fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/) varied according to their wartime conduct and contribution to reconstruction. Six retained their family institutions and six were dissolved. Exact property settlements, individual sanctions, the fate of lesser Houses, wartime accountability arrangements and the detailed constitutional distribution of powers remain unspecified.
 
-The constitutional reconstruction established mixed territorial and community representation within the [Matriarch Council](/Galatonia/articles/matriarch-council/), with strict mandatory racial ratios. The precise original seat allocations and their implementation remain unspecified.
+The constitutional reconstruction established mixed territorial and community representation within the [Matriarch Council](/Galatonia/articles/matriarch-council/), with strict mandatory racial ratios. The established [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/) fixes the Council's 120 seats at 30% Human, 25% ordinary Elf and 15% each High Elf, Dwarf and Gnome. The precise timing of individual procedural reforms and the implementation of the first elections remain unspecified.

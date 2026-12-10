@@ -7,7 +7,7 @@ infobox:
   "Polity": "Archon Sphere"
   "Foundation": "852 A.Di."
   "Representation": "Mixed territorial and community representation"
-  "Composition": "Strict mandatory racial ratios"
+  "Composition": "120 voting councillors; strict racial ratios"
   "Presiding office": "Archon (female High Elf)"
 related:
   - archon-sphere
@@ -15,6 +15,7 @@ related:
   - government-of-arkos
   - imperial-assembly-of-arkos
   - arkosian-revolutionary-council
+  - archonian-electoral-system
 ---
 The **Matriarch Council** is the principal governing institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Established with the successor state in 852 A.Di., it represents the constituent Elven, Human, Dwarven and Gnomish peoples through mixed territorial and community representation. Its composition must abide by strict racial ratios.
 
@@ -26,10 +27,27 @@ The Council emerged from the political reconstruction associated with the [Great
 
 The Council combines territorial representation with representation of constituent communities. The overall racial composition is subject to mandatory ratios. These safeguards distinguish the constitutional order of the Sphere from the racial hierarchy of [imperial government](/Galatonia/articles/government-of-arkos/).
 
-The precise allocation of seats, racial categories for allocation, relationship between territorial and community seats, electoral mechanisms and voting procedures remain unspecified. The requirement for strict racial ratios does not establish separate fixed racial quotas in the military or other public institutions.
+The Council consists of 120 ordinary voting councillors, divided into 80 territorial and 40 community seats. High Elves and ordinary Elves have separate electoral allocations. The prescribed ratios are 30% Human, 25% ordinary Elf, and 15% each High Elf, Dwarf and Gnome. The Archon is outside the ordinary allocation.
+
+| People | Territorial seats | Community seats | Total | Share |
+| --- | ---: | ---: | ---: | ---: |
+| Humans | 24 | 12 | 36 | 30% |
+| Ordinary Elves | 20 | 10 | 30 | 25% |
+| High Elves | 12 | 6 | 18 | 15% |
+| Dwarves | 12 | 6 | 18 | 15% |
+| Gnomes | 12 | 6 | 18 | 15% |
+| **Total** | **80** | **40** | **120** | **100%** |
+
+The [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/) establishes two votes for each eligible citizen, territorial seat designations and separately elected community seats. An independent electoral commission maintains the allocations. Councillors serve four-year renewable terms and each possesses equal voting weight. Territorial councillors represent all inhabitants of their constituency. No hereditary seats or separately guaranteed institutional seats exist. Matriarch is an institutional title open to eligible councillors irrespective of gender.
+
+The requirement for strict racial ratios does not establish separate fixed racial quotas in the military or other public institutions.
 
 ## Presiding office and responsibilities
 
-The Archon, a female High Elf, presides over the Council. The Council authorises war and approves national defence resources; the Archon represents its authority without holding a military commission by virtue of her office. The Archon's selection, tenure, voting status, further executive powers and relationship to ordinary Council seats remain unspecified.
+The Archon, a female High Elf, presides over the Council. The Council authorises war and approves national defence resources; the Archon represents its authority without holding a military commission by virtue of her office. The Archon is elected by the Council with at least 80 affirmative votes from its 120 ordinary seats. She serves a renewable twelve-year term, limited to two consecutive terms. She presides, coordinates the execution of Council decisions and represents the state, but has no ordinary vote, casting vote or unilateral legislative veto. The Council retains legislative authority, approval of public expenditure and authorisation of war. Further executive appointments, emergency powers and the detailed constitutional succession arrangements remain open. Tekan's historical accession procedure and term of office are not retrospectively inferred from the established system.
 
-Whether Matriarch is a gender-neutral title, whether institutional representatives form a separate seat category, and the legal mechanisms for enforcing or amending the ratios remain open.
+## Deliberation and constitutional safeguards
+
+Ordinary legislation and expenditure require at least 61 affirmative votes of the 120 authorised voting seats. The quorum is 80 ordinary councillors, including at least half of the authorised seats of each electoral community. A tie or failure to reach the required threshold defeats a proposal. War authorisation and constitutional amendments require at least 80 affirmative votes. Any alteration of the racial allocations or the guaranteed representation framework additionally requires a majority of the authorised seats of every electoral community. The Archon's election and these thresholds do not confer a separate racial veto on ordinary legislation.
+
+The constitutional seat allocations remain fixed during temporary vacancies. The legal procedure for judicial review, removal of the Archon, acting succession and detailed administration of elections remain open. These arrangements describe the established constitutional model; the precise dates of individual procedural reforms are not yet recorded.
