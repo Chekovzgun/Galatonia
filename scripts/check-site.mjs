@@ -2047,3 +2047,19 @@ for(const record of [...le084.edits,...le084.integrations]) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
   for(const event of record.events) assert.ok(le084Events.some(e=>e.id===event));
 }
+
+// LE08.5: preserve the Cradle Parliament's existing structure and canonical references.
+const le085=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-cradle.json',import.meta.url),'utf8'));
+const le085Source=await sourceArticle(le085.article);
+const le085Body=le085Source.split(/^---$/m)[2];
+assert.deepEqual(le085Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le085.currentHeadings);
+assert.deepEqual(le085.currentHeadings.filter(h=>!le085.addedHeadings.includes(h)),le085.originalHeadings);
+assert.deepEqual(le085Body.split('\n').filter(l=>l.startsWith('|')).sort(),le085.originalTableRows);
+for(const link of [...le085.originalLinks,...le085.newContextualLinks]) assert.ok(le085Source.includes(link));
+const le085Timeline=JSON.parse(await readFile(new URL('../'+le085.chronologySource,import.meta.url),'utf8'));
+const le085Events=Array.isArray(le085Timeline)?le085Timeline:le085Timeline.events;
+for(const record of [...le085.edits,...le085.integrations]) {
+  assert.ok(le085Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le085Events.some(e=>e.id===event));
+}
