@@ -19,6 +19,7 @@ related:
   - arkosian-imperial-civil-service
   - arkosian-imperial-formations
   - arkosian-imperial-military-service
+  - burning-of-house-chantelle
 ---
 The **Arkosian peerage** comprised the ancestral High Elven Castle Clans, their collateral lineages and subordinate Houses, and families whose standing derived from recognition by the Great Clans or the Imperial House. Its highest families were the Twelve Great Clans. The nobility combined inherited standing with conferred privileges, and supplied personnel to the Empire's civil, political and military institutions.
 
@@ -71,3 +72,5 @@ The aristocratic networks preserved professional knowledge and relationships acr
 Professional competence and aristocratic privilege were not identical. An officeholder might be highly capable while benefiting from connections unavailable to other subjects. The peerage's institutional legacy must therefore be distinguished from its legal and political privileges. The post-imperial fate of particular Houses, estates, titles and tithe entitlements is not established by the general abolition of formal racial caste privileges in 851 A.Di.
 
 Elven Clans, collateral lineages and subordinate Houses maintained personal martial retinues that could accompany their patrons into the Imperial Formations. Their informal influence could exceed their formal military standing. See [Arkosian Imperial Military Service](/Galatonia/articles/arkosian-imperial-military-service/).
+
+The [Burning of House Chantelle](/Galatonia/articles/burning-of-house-chantelle/) during the Third Civil War concerned a political House of High Society. Its exact standing within the hierarchy of noble Houses, affiliations and subsequent fate remain unspecified.

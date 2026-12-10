@@ -1,0 +1,27 @@
+{
+  "baseline": "0abac3c748dcae4cff17aae207b6970950914f5d",
+  "authorDecisions": [
+    {
+      "source": "Author additions, Phase VI AS02.13.13",
+      "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+    }
+  ],
+  "withheld": [
+    "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+  ],
+  "newArticles": [
+    "burning-of-house-chantelle",
+    "massacre-of-tavern-bosch",
+    "public-execution-of-yulia-merenault",
+    "yulia-merenault"
+  ],
+  "revisedArticles": [
+    "third-arkos-civil-war",
+    "arkosian-peerage",
+    "twelve-founding-clans",
+    "arkosian-imperial-formations",
+    "touran-reforms",
+    "characters-and-historical-figures"
+  ],
+  "masterTimelineChanges": 0
+}

@@ -93,3 +93,5 @@ AS02.13.8 CI passed (48551342431). AS02.13.9–10: Assembly, Great Walkout of 84
 AS02.13.9–10 CI passed (48552991955). AS02.13.11: imperial military defections and Garuda abstention canonised in one new article and six related integrations. Exact declaration, individual assistance and Garuda institutional lineage remain open. CI pending.
 
 AS02.13.11 CI passed (48553764881). AS02.13.12: declaration attributed to Lady Aelandra Garuda with named in-world source and 843 A.Di. date; one new biography and four reciprocal integrations. Precise rank and lifetime remain open. CI pending.
+
+AS02.13.12 CI passed (48554742593). AS02.13.13: three author-established wartime incidents and Yulia Merenault biography canonised; four new articles and six reciprocal integrations. Dates, perpetrators and further details remain open. CI pending.

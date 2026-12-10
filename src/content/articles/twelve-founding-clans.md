@@ -25,6 +25,8 @@ related:
   - queen-toura
   - garuda-abstention
   - aelandra-garuda
+  - massacre-of-tavern-bosch
+  - yulia-merenault
 ---
 The **Twelve Great Clans of Arkos** were the High Elven Houses whose participation in imperial consolidation established the highest families of Arkosian nobility. They were not the only clans possessing Castles or territorial domains.
 
@@ -72,3 +74,5 @@ During the Third Civil War, many Garuda Elves assisted former soldiers, and thei
 Founding status distinguished the twelve from lesser and subordinate Clans. Their collective position helped make the preservation of the Castle system an enduring concern of imperial politics. The [Veyrath System](/Galatonia/articles/veyrath-system/) established the wider hierarchy of imperial society.
 
 Individual territories, relative precedence, accession terms, heraldry and the names of founding Matriarchs remain unspecified. Nor does founding status alone establish the conduct of each House in the later civil wars or its position in the modern Archon Sphere. The shared name of Clan Garuda and the Garuda Rifles does not establish a historical relationship.
+
+During the Third Civil War, the [Massacre of Tavern Bosch](/Galatonia/articles/massacre-of-tavern-bosch/) concerned the predominantly Talvoss-raised Human Black Talvoss Guard. [Yulia Merenault](/Galatonia/articles/yulia-merenault/), an Elven clanswoman of the Civil Education Committee, was publicly executed. These events do not establish the overall wartime alignment or postwar fate of either Great Clan.

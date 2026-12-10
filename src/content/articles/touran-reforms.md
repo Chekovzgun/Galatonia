@@ -14,6 +14,7 @@ related:
   - browncoats
   - arkosian-human-political-movements
   - imperial-assembly-of-arkos
+  - public-execution-of-yulia-merenault
 ---
 The **Touran Reforms** were the pragmatic institutional concessions associated with [Queen Toura](/Galatonia/articles/queen-toura/) and the conclusion of the [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/) in 720 A.Di. They sought to preserve the Empire by expanding selected professional and economic opportunities without dismantling the Veyrath System. Political retrenchment and aristocratic insulation accompanied these concessions.
 
@@ -32,3 +33,5 @@ The conclusion of the Second Civil War also generated [Human political parties a
 The [Imperial Assembly of Arkos](/Galatonia/articles/imperial-assembly-of-arkos/) was established as a concession to civilian political demands, but its unequal representation preserved aristocratic supremacy.
 
 The precise mechanism ending the war, any formal proclamation, and individual reform instruments remain unspecified.
+
+During the Third Civil War, the [Public Execution of Yulia Merenault](/Galatonia/articles/public-execution-of-yulia-merenault/) concerned an Elven Civil Education Committee member who had made numerous false promises of greater educational opportunities for Humans. The particular promises and their relationship to specific reform instruments remain unspecified.

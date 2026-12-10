@@ -3417,7 +3417,9 @@
         "caelistra-eludo",
         "queen-toura",
         "garuda-abstention",
-        "aelandra-garuda"
+        "aelandra-garuda",
+        "massacre-of-tavern-bosch",
+        "yulia-merenault"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3554,7 +3556,8 @@
         "arkosian-settlements-and-urban-society",
         "arkosian-imperial-civil-service",
         "arkosian-imperial-formations",
-        "arkosian-imperial-military-service"
+        "arkosian-imperial-military-service",
+        "burning-of-house-chantelle"
       ],
       "workPackage": "AS02.4 — Arkosian peerage and Clan networks",
       "sources": [
@@ -3721,7 +3724,8 @@
         "touran-reforms",
         "isabelle-terio",
         "garuda-abstention",
-        "aelandra-garuda"
+        "aelandra-garuda",
+        "massacre-of-tavern-bosch"
       ],
       "workPackage": "AS02.11.1 — origins and professionalisation",
       "sources": [
@@ -3948,7 +3952,8 @@
         "arkosian-imperial-formations",
         "browncoats",
         "arkosian-human-political-movements",
-        "imperial-assembly-of-arkos"
+        "imperial-assembly-of-arkos",
+        "public-execution-of-yulia-merenault"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4042,7 +4047,10 @@
         "arkosian-fiscal-crisis",
         "great-walkout",
         "isabelle-terio",
-        "garuda-abstention"
+        "garuda-abstention",
+        "burning-of-house-chantelle",
+        "massacre-of-tavern-bosch",
+        "public-execution-of-yulia-merenault"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4069,6 +4077,10 @@
         {
           "source": "Author approval and addition, AS02.13.10",
           "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        },
+        {
+          "source": "Author additions, Phase VI AS02.13.13",
+          "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
         }
       ],
       "withheld": [
@@ -4236,6 +4248,81 @@
       ],
       "withheld": [
         "Precise rank, lifetime, day and venue, archival particulars, command authority, individual assistance and postwar career remain unspecified. No assumed relationship to Isabelle Terio or modern Garuda Rifles."
+      ]
+    },
+    "burning-of-house-chantelle": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "third-arkos-civil-war",
+        "arkosian-peerage"
+      ],
+      "workPackage": "AS02.13.13 — notable wartime events",
+      "sources": [
+        {
+          "source": "Author additions, Phase VI AS02.13.13",
+          "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        }
+      ],
+      "withheld": [
+        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+      ]
+    },
+    "massacre-of-tavern-bosch": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "third-arkos-civil-war",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations"
+      ],
+      "workPackage": "AS02.13.13 — notable wartime events",
+      "sources": [
+        {
+          "source": "Author additions, Phase VI AS02.13.13",
+          "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        }
+      ],
+      "withheld": [
+        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+      ]
+    },
+    "public-execution-of-yulia-merenault": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "third-arkos-civil-war",
+        "yulia-merenault",
+        "touran-reforms"
+      ],
+      "workPackage": "AS02.13.13 — notable wartime events",
+      "sources": [
+        {
+          "source": "Author additions, Phase VI AS02.13.13",
+          "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        }
+      ],
+      "withheld": [
+        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+      ]
+    },
+    "yulia-merenault": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "public-execution-of-yulia-merenault",
+        "characters-and-historical-figures",
+        "twelve-founding-clans"
+      ],
+      "workPackage": "AS02.13.13 — notable wartime events",
+      "sources": [
+        {
+          "source": "Author additions, Phase VI AS02.13.13",
+          "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        }
+      ],
+      "withheld": [
+        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
       ]
     }
   },
@@ -5177,6 +5264,31 @@
       ],
       "withheld": [
         "Precise rank, lifetime, day and venue, archival particulars, command authority, individual assistance and postwar career remain unspecified. No assumed relationship to Isabelle Terio or modern Garuda Rifles."
+      ]
+    },
+    "AS02.13.13": {
+      "newArticles": [
+        "burning-of-house-chantelle",
+        "massacre-of-tavern-bosch",
+        "public-execution-of-yulia-merenault",
+        "yulia-merenault"
+      ],
+      "revisedArticles": [
+        "third-arkos-civil-war",
+        "arkosian-peerage",
+        "twelve-founding-clans",
+        "arkosian-imperial-formations",
+        "touran-reforms",
+        "characters-and-historical-figures"
+      ],
+      "sources": [
+        {
+          "source": "Author additions, Phase VI AS02.13.13",
+          "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        }
+      ],
+      "withheld": [
+        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
       ]
     }
   }

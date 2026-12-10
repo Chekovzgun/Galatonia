@@ -2358,3 +2358,13 @@ assert.match(as021311,/precise day, venue and archival particulars/);
 const as021312=await sourceArticle('aelandra-garuda');
 assert.match(as021312,/Lady Aelandra Garuda, senior officer of the Garuda Imperial Formations, 843 A.Di., \*The Garuda Declaration of Abstention\*/);
 assert.match(as021312,/Let the determination of will decide the fate of the Empire/);
+
+// AS02.13.13 — preserve supplied wartime incidents without unsupported attributions.
+const as021313Burn=await sourceArticle('burning-of-house-chantelle');
+const as021313Mass=await sourceArticle('massacre-of-tavern-bosch');
+const as021313Exec=await sourceArticle('public-execution-of-yulia-merenault');
+assert.match(as021313Burn,/political House of Arkosian High Society/);
+assert.match(as021313Mass,/Black Talvoss Guard/);
+assert.match(as021313Mass,/Talvoss-raised Humans/);
+assert.match(as021313Exec,/Civil Education Committee/);
+assert.match(as021313Exec,/false promises/);
