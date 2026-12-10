@@ -2031,3 +2031,19 @@ for(const record of [...le083.edits,...le083.integrations]) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
   for(const event of record.events) assert.ok(le083Events.some(e=>e.id===event));
 }
+
+// LE08.4: preserve Algonian headings, city table, historical links and source evidence.
+const le084=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-algonia.json',import.meta.url),'utf8'));
+const le084Source=await sourceArticle(le084.article);
+const le084Body=le084Source.split(/^---$/m)[2];
+assert.deepEqual(le084Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le084.currentHeadings);
+assert.deepEqual([...le084.currentHeadings].sort(),[...le084.originalHeadings].sort());
+assert.deepEqual(le084Body.split('\n').filter(l=>l.startsWith('|')).sort(),le084.originalTableRows);
+for(const link of [...le084.originalLinks,...le084.newContextualLinks]) assert.ok(le084Source.includes(link));
+const le084Timeline=JSON.parse(await readFile(new URL('../'+le084.chronologySource,import.meta.url),'utf8'));
+const le084Events=Array.isArray(le084Timeline)?le084Timeline:le084Timeline.events;
+for(const record of [...le084.edits,...le084.integrations]) {
+  assert.ok(le084Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le084Events.some(e=>e.id===event));
+}
