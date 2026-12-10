@@ -110,7 +110,7 @@ export async function checkReadingModes(browser,origin,base) {
     await go('articles/archon-armed-forces/');
     await page.locator('.prose[data-sections-ready="true"]').waitFor();
     // UX05: verify a real section reference inside a collapsed mobile article.
-    const landHeading=page.locator('.prose h2').filter({hasText:/^Land forces$/i});
+    const landHeading=page.locator('.prose #land-forces');
     const landPanel=landHeading.locator('xpath=ancestor::details[contains(@class,"article-section")]');
     await landPanel.evaluate(n=>n.open=true);
     const mainArticle=landPanel.locator('.article-hatnote a[href$="/archon-land-forces/"]').first();

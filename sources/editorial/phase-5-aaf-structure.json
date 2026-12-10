@@ -1,0 +1,359 @@
+{
+  "baseline": "530b466eafa6b0fb301a53c1b34e29e9c250c889",
+  "article": "archon-armed-forces",
+  "before": 3831,
+  "after": 3805,
+  "majorBefore": 17,
+  "majorAfter": 8,
+  "legacyHeadings": [
+    {
+      "original": "## History",
+      "current": "## History",
+      "anchor": "history"
+    },
+    {
+      "original": "### Imperial heritage and the civil wars",
+      "current": "### Imperial heritage and the civil wars",
+      "anchor": "imperial-heritage-and-the-civil-wars"
+    },
+    {
+      "original": "### Reconstruction and professionalisation",
+      "current": "### Reconstruction and professionalisation",
+      "anchor": "reconstruction-and-professionalisation"
+    },
+    {
+      "original": "### Early military tradition",
+      "current": "### Early military tradition",
+      "anchor": "early-military-tradition"
+    },
+    {
+      "original": "### The Age of Gunpowder and the First Loretician–Archon War",
+      "current": "### The Age of Gunpowder and the First Loretician–Archon War",
+      "anchor": "the-age-of-gunpowder-and-the-first-loreticianarchon-war"
+    },
+    {
+      "original": "### Industrialisation and mechanisation",
+      "current": "### Industrialisation and mechanisation",
+      "anchor": "industrialisation-and-mechanisation"
+    },
+    {
+      "original": "### The Second Loretician–Archon War",
+      "current": "### The Second Loretician–Archon War",
+      "anchor": "the-second-loreticianarchon-war"
+    },
+    {
+      "original": "### Postwar modernisation",
+      "current": "### Postwar modernisation",
+      "anchor": "postwar-modernisation"
+    },
+    {
+      "original": "## Service branches",
+      "current": "### Service branches",
+      "anchor": "service-branches"
+    },
+    {
+      "original": "## Constitutional authority",
+      "current": "### Constitutional authority",
+      "anchor": "constitutional-authority"
+    },
+    {
+      "original": "## Central military administration",
+      "current": "### Central military administration",
+      "anchor": "central-military-administration"
+    },
+    {
+      "original": "## Land forces",
+      "current": "### Land forces",
+      "anchor": "land-forces"
+    },
+    {
+      "original": "### Institutional character",
+      "current": "#### Institutional character",
+      "anchor": "institutional-character"
+    },
+    {
+      "original": "### Formation hierarchy",
+      "current": "#### Formation hierarchy",
+      "anchor": "formation-hierarchy"
+    },
+    {
+      "original": "### Infantry and supporting institutions",
+      "current": "#### Infantry and supporting institutions",
+      "anchor": "infantry-and-supporting-institutions"
+    },
+    {
+      "original": "### Specialised weapon-platform platoons",
+      "current": "#### Specialised weapon-platform platoons",
+      "anchor": "specialised-weapon-platform-platoons"
+    },
+    {
+      "original": "### Higher formations",
+      "current": "#### Higher formations",
+      "anchor": "higher-formations"
+    },
+    {
+      "original": "## Maritime forces",
+      "current": "### Maritime forces",
+      "anchor": "maritime-forces"
+    },
+    {
+      "original": "## Aerial forces",
+      "current": "### Aerial forces",
+      "anchor": "aerial-forces"
+    },
+    {
+      "original": "## Personnel and recruitment",
+      "current": "### Personnel and recruitment",
+      "anchor": "personnel-and-recruitment"
+    },
+    {
+      "original": "## Training and education",
+      "current": "### Training and education",
+      "anchor": "training-and-education"
+    },
+    {
+      "original": "## Military support institutions",
+      "current": "## Military support institutions",
+      "anchor": "military-support-institutions"
+    },
+    {
+      "original": "## Military administration and technology",
+      "current": "## Military administration and technology",
+      "anchor": "military-administration-and-technology"
+    },
+    {
+      "original": "### Equipment traditions",
+      "current": "### Equipment traditions",
+      "anchor": "equipment-traditions"
+    },
+    {
+      "original": "## Military identity and traditions",
+      "current": "## Military identity and traditions",
+      "anchor": "military-identity-and-traditions"
+    },
+    {
+      "original": "### Ranks and uniforms",
+      "current": "### Ranks and uniforms",
+      "anchor": "ranks-and-uniforms"
+    },
+    {
+      "original": "## Institutional scope",
+      "current": "### Institutional scope",
+      "anchor": "institutional-scope"
+    },
+    {
+      "original": "## Selected formation histories",
+      "current": "### Selected formation histories",
+      "anchor": "selected-formation-histories"
+    },
+    {
+      "original": "## Military premises",
+      "current": "### Military premises",
+      "anchor": "military-premises"
+    },
+    {
+      "original": "## Historical accounts",
+      "current": "### Historical accounts",
+      "anchor": "historical-accounts"
+    },
+    {
+      "original": "## Founding military leadership",
+      "current": "### Founding military leadership",
+      "anchor": "founding-military-leadership"
+    }
+  ],
+  "currentHeadings": [
+    "## Mission and responsibilities",
+    "## History",
+    "### Imperial heritage and the civil wars",
+    "### Reconstruction and professionalisation",
+    "### Early military tradition",
+    "### The Age of Gunpowder and the First Loretician–Archon War",
+    "### Industrialisation and mechanisation",
+    "### The Second Loretician–Archon War",
+    "### Postwar modernisation",
+    "## Organisation",
+    "### Constitutional authority",
+    "### Central military administration",
+    "### Service branches",
+    "### Land forces",
+    "#### Institutional character",
+    "#### Formation hierarchy",
+    "#### Infantry and supporting institutions",
+    "#### Specialised weapon-platform platoons",
+    "#### Higher formations",
+    "### Maritime forces",
+    "### Aerial forces",
+    "## Personnel",
+    "### Personnel and recruitment",
+    "### Training and education",
+    "### Ranks and uniforms",
+    "## Military identity and traditions",
+    "## Military administration and technology",
+    "### Equipment traditions",
+    "## Military support institutions",
+    "## Military heritage and records",
+    "### Selected formation histories",
+    "### Military premises",
+    "### Founding military leadership",
+    "### Historical accounts",
+    "### Institutional scope"
+  ],
+  "originalLinks": [
+    "/Galatonia/articles/archon-aerial-forces/",
+    "/Galatonia/articles/archon-armoured-battalion/",
+    "/Galatonia/articles/archon-armoured-vehicles/",
+    "/Galatonia/articles/archon-artillery-battalion/",
+    "/Galatonia/articles/archon-corps-and-field-army-headquarters/",
+    "/Galatonia/articles/archon-corps-sustainment-regiment/",
+    "/Galatonia/articles/archon-division/",
+    "/Galatonia/articles/archon-divisional-support-regiment/",
+    "/Galatonia/articles/archon-enlisted-career-progression/",
+    "/Galatonia/articles/archon-general-headquarters/",
+    "/Galatonia/articles/archon-infantry-battalion/",
+    "/Galatonia/articles/archon-infantry-company/",
+    "/Galatonia/articles/archon-infantry-doctrine/",
+    "/Galatonia/articles/archon-land-forces/",
+    "/Galatonia/articles/archon-maritime-forces/",
+    "/Galatonia/articles/archon-military-aircraft/",
+    "/Galatonia/articles/archon-military-communications/",
+    "/Galatonia/articles/archon-military-equipment/",
+    "/Galatonia/articles/archon-military-historical-figures/",
+    "/Galatonia/articles/archon-military-honours-and-decorations/",
+    "/Galatonia/articles/archon-military-identity-and-traditions/",
+    "/Galatonia/articles/archon-military-installations/",
+    "/Galatonia/articles/archon-military-personnel-and-recruitment/",
+    "/Galatonia/articles/archon-military-ranks-and-uniforms/",
+    "/Galatonia/articles/archon-military-support-institutions/",
+    "/Galatonia/articles/archon-military-training-and-education/",
+    "/Galatonia/articles/archon-military-watercraft/",
+    "/Galatonia/articles/archon-named-military-formations/",
+    "/Galatonia/articles/archon-regiment/",
+    "/Galatonia/articles/archon-specialised-support-battalions/",
+    "/Galatonia/articles/archon-sphere/",
+    "/Galatonia/articles/archon-standard-infantry-platoon/",
+    "/Galatonia/articles/archon-waterway-commands/",
+    "/Galatonia/articles/arkos-empire/",
+    "/Galatonia/articles/first-loretician-archon-war/",
+    "/Galatonia/articles/galatonia-in-1762/",
+    "/Galatonia/articles/lorraine-voltrune/",
+    "/Galatonia/articles/military-transport-and-mechanisation/",
+    "/Galatonia/articles/powered-aviation/",
+    "/Galatonia/articles/radio-communications/",
+    "/Galatonia/articles/richvern-military-academy/",
+    "/Galatonia/articles/science-and-technology/",
+    "/Galatonia/articles/second-loretician-archon-war/",
+    "/Galatonia/history/#event-082",
+    "/Galatonia/history/#event-100",
+    "/Galatonia/history/#event-114",
+    "/Galatonia/history/#event-115",
+    "/Galatonia/history/#event-116",
+    "/Galatonia/history/#event-126",
+    "/Galatonia/history/#event-131",
+    "/Galatonia/history/#event-135",
+    "/Galatonia/history/#event-140",
+    "/Galatonia/history/#event-141",
+    "/Galatonia/history/#event-161",
+    "/Galatonia/history/#event-163",
+    "/Galatonia/history/#event-165",
+    "/Galatonia/history/#event-167",
+    "/Galatonia/history/#event-170",
+    "/Galatonia/history/#event-171",
+    "/Galatonia/history/#event-172",
+    "/Galatonia/history/#event-174",
+    "/Galatonia/history/#event-182",
+    "/Galatonia/history/#event-186"
+  ],
+  "tableRows": [
+    "| --- | --- |",
+    "| --- | --- |",
+    "| --- | --- | ---: |",
+    "| --- | ---: | --- |",
+    "| Branch | Institutional scope |",
+    "| Corps Headquarters | 1,000 | Lieutenant General |",
+    "| Corps Sustainment Regiment | 3,160 | Colonel |",
+    "| Corps | Multiple divisions; Corps Headquarters and Corps Sustainment Regiment | Varies |",
+    "| Direct-entry commissioned service | Initial five-year bond |",
+    "| Direct-entry officer completing military-sponsored further education | Additional three years of bonded service |",
+    "| Division | Four principal regiments; separate Divisional Support Regiment and headquarters | Varies |",
+    "| Divisional Headquarters | 600 | Major General |",
+    "| Divisional Support Regiment | 2,300 | Colonel |",
+    "| Enlisted regular service | Initial five-year bond |",
+    "| Entry pathway | Service obligation |",
+    "| Field Army Headquarters | 45 peacetime; 963 wartime | General |",
+    "| Field Army Headquarters | Staff institution rather than a permanent standardised formation | 45 peacetime; 963 wartime |",
+    "| Infantry Battalion | Headquarters, four Infantry, Combat Support and Logistics Companies | 1,118 |",
+    "| Infantry Company | Headquarters Element and four subordinate platoons | 140 |",
+    "| Infantry Platoon | Two Riflemen Teams and two Heavy Gun Teams | 27 |",
+    "| Institution | Military personnel | Commander |",
+    "| Organisational level | Standard or typical constitution | Military personnel |",
+    "| Regiment | Typically three infantry and two specialised battalions; separate headquarters | Varies |",
+    "| Regimental Headquarters | 160 | Colonel |",
+    "| Richvern Military Academy | Five-year military service bond |",
+    "| [Aerial forces](/Galatonia/articles/archon-aerial-forces/) | Military aviation, air defence, aerial support and aviation establishments. |",
+    "| [Land Forces](/Galatonia/articles/archon-land-forces/) | Infantry and specialised formations, from platoons through corps. |",
+    "| [Maritime forces](/Galatonia/articles/archon-maritime-forces/) | Inland-waterway security, military watercraft and waterborne support. |"
+  ],
+  "edits": [
+    {
+      "original": "\nThe **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/), responsible for the defence of its territory, sovereignty and national interests. Comprising the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/), the Armed Forces operate under the constitutional authority of the Matriarch Council, with [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) overseeing military administration, mobilisation and coordination between the three services.\n\nTracing their lineage to the Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the modern Armed Forces emerged in the aftermath of the Third Arkos Civil War and the establishment of the Archon Sphere in 852 A.Di. The integration of former imperial servicemen and Browncoat veterans laid the foundations of a unified, multiracial military, replacing the aristocratic and racial privileges of the imperial officer corps with a system of professional advancement based on merit.\n\nThroughout their history, the Armed Forces have undergone several periods of substantial military reform, most notably during and following the First (1274–1282 A.Di.) and Second (1612–1620 A.Di.) Loretician–Archon Wars. Once built around massed formations of shield- and spear-bearing infantry, the Archon military has since developed into a modern industrial fighting force, incorporating armoured formations, artillery, powered aviation and magical engineering into its longstanding infantry-first military tradition.\n\nAs of 1762 A.Di., the Armed Forces maintain a professional volunteer establishment, drawing personnel from the Elven, Human, Dwarven and Gnomish populations of the Sphere. All service branches and military ranks are open to its constituent peoples, with recruitment, education and career advancement administered through a common system of professional military service.\n\n",
+      "replacement": "\nThe **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.\n\nFounded in 852 A.Di. after the Third Arkos Civil War, the Armed Forces brought together servicemen of the former [Arkos Empire](/Galatonia/articles/arkos-empire/) and Browncoat veterans. Merit replaced aristocratic and racial privilege as the basis of advancement. The two Loretician–Archon Wars (1274–1282 and 1612–1620 A.Di.) subsequently transformed a shield- and spear-bearing army into an industrial military equipped with firearms, armour, artillery, powered aircraft and magical engineering.\n\nIn 1762 A.Di., the AAF remain a professional volunteer force open to the Sphere's Elven, Human, Dwarven and Gnomish populations. Infantry forms the core of the land service, supported by specialist formations, while the aerial and inland maritime services protect and sustain the Sphere in their respective domains.\n\n",
+      "reason": "Three-paragraph identity, historical transformation and present-day overview; preserve all lead destinations."
+    },
+    {
+      "original": "The dismantled Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/) reflected its castle-based aristocracy. Elves dominated leadership and the nobility supplied most officers, while other peoples filled much of the lower enlisted establishment. Purchased appointments were common, although experienced and capable imperial officers also served.",
+      "replacement": "The dismantled Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/) reflected the society they served. Elves held most positions of leadership, the castle-based nobility supplied much of the officer corps, and other peoples made up much of the lower enlisted ranks. Wealth could purchase an appointment, although experienced and capable officers also served.",
+      "reason": "Describe historical society rather than repeat institutional terminology."
+    },
+    {
+      "original": "The expansion of military functions encouraged more specialised administration and coordination across services. It reinforced GHQ's evolution into a permanent institution responsible for national defence administration and professional standards, distinct from the field formations themselves.",
+      "replacement": "As the military's duties expanded, GHQ grew into a permanent national headquarters, coordinating the services and maintaining common professional standards rather than commanding their individual field formations.",
+      "reason": "Explain administrative evolution concretely."
+    },
+    {
+      "original": "[General Headquarters](/Galatonia/articles/archon-general-headquarters/) oversees the military institution across all three service branches. Its established responsibilities encompass national defence, military administration, doctrine, institutional training, mobilisation, procurement and coordination between the services.",
+      "replacement": "[General Headquarters](/Galatonia/articles/archon-general-headquarters/) coordinates the three services. It oversees defence administration, doctrine, training standards, mobilisation and procurement.",
+      "reason": "Direct statement of purpose."
+    },
+    {
+      "original": "The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) constitute the inland-waterway service of the landlocked Archon Sphere. The Mesomaic buffer zone and coastal possessions separate the Sphere from the ocean. Its maritime branch therefore administers river patrol craft, transports, barges and engineering vessels rather than an ocean-going fleet based in sovereign coastal ports.",
+      "replacement": "The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) protect the Sphere's inland waterways. Mesomaic buffer territories and coastal possessions separate the landlocked Sphere from the ocean, so the service operates river patrol craft, transports, barges and engineering vessels rather than a fleet based in sovereign seaports.",
+      "reason": "Connect geography directly to branch character."
+    },
+    {
+      "original": "The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) constitute the distinct aviation service of the Sphere. Their historical development followed the emergence of powered aviation in 1551–1575 A.Di., the Air War of 1616 A.Di. and the subsequent consolidation of military aviation administration. The service draws on the Archon hybrid propeller-driven Volume Engine tradition. Its flying hierarchy comprises flights, squadrons and aviation groups under Aerial Forces Headquarters. The reference squadron contains three flights of three aircraft each; specialist establishments may vary. Ground support and training are administered through distinct air station and instructional establishments.",
+      "replacement": "The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) grew from the emergence of powered aviation in 1551–1575 A.Di. and the Air War of 1616 A.Di. Postwar consolidation created a separate aviation service. Its aircraft draw on the Archon hybrid propeller-driven Volume Engine tradition. Aerial Forces Headquarters oversees flights, squadrons and aviation groups; the reference squadron has three flights of three aircraft, although specialist formations vary. Separate air stations and instructional establishments support flying operations and training.",
+      "reason": "Give branch a historical and technological identity."
+    },
+    {
+      "original": "Archon military institutions operate within the industrial and magical context of 1762 A.Di. Conventional machinery, transportation infrastructure and magical engineering coexist within the broader technological landscape.",
+      "replacement": "In 1762 A.Di., Archon military equipment combines conventional machinery, industrial transportation and magical engineering. Communications illustrate how the two technological traditions complement one another.",
+      "reason": "Concrete transition to communications."
+    },
+    {
+      "original": "[Radio Communications](/Galatonia/articles/radio-communications/) and written Aux systems constitute distinct communication technologies. Aux systems serve written administrative communications, while conventional radio serves voice communications within [Archon military communications](/Galatonia/articles/archon-military-communications/).",
+      "replacement": "[Radio Communications](/Galatonia/articles/radio-communications/) carry voice traffic, while written Aux systems serve administrative communications within [Archon military communications](/Galatonia/articles/archon-military-communications/).",
+      "reason": "Remove repeated wording while preserving links and distinction."
+    },
+    {
+      "original": "Professional merit, racial equality, unity and continuity underpin the common identity inherited from the Imperial Formations and Browncoat veterans. The emblem depicts crossed swords beneath a golden shield with an oak wreath and central star, distinct from rank and appointment insignia.",
+      "replacement": "The military's shared identity draws upon both the Imperial Formations and the Browncoat veterans. Professional merit, racial equality, unity and continuity unite the three services. Their common emblem depicts crossed swords beneath a golden shield bearing an oak wreath and central star, separate from rank and appointment insignia.",
+      "reason": "Express common heritage concretely."
+    },
+    {
+      "original": "The Archon military distinguishes institutional administration, service branches, field formations, ranks and uniforms, and communications. Its common identity is institutional rather than hereditary, and neither national personnel totals nor universal equipment inventories follow from the reference establishments of individual formations.",
+      "replacement": "The figures given for individual formations describe their authorised strengths rather than the total size of the Armed Forces. They distinguish the various levels of command and support; neither national personnel totals nor universal equipment inventories follow from the reference establishments of individual formations.",
+      "reason": "Retain reference limitations without design-document voice."
+    },
+    {
+      "original": "[Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/), [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/), [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) provides further historical context for the associated personnel, formations and military development.",
+      "replacement": "The [distinguished personnel](/Galatonia/articles/archon-military-historical-figures/) register records individuals associated with the military's development. The accounts of the [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/) and [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) provide the wider historical context.",
+      "reason": "Fix agreement and explain reference scope."
+    }
+  ],
+  "decisions": [
+    "Keep every original heading label and therefore its generated fragment, regrouping as H3/H4 instead of replacing with aliases.",
+    "Retain full reference arithmetic for now; further movement requires specialist confirmation in a later package.",
+    "No new canonical lore or images."
+  ]
+}

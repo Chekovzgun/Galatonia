@@ -1917,7 +1917,17 @@ const ux07 = JSON.parse(await readFile(new URL('../sources/editorial/phase-4-rep
 for (const [id, record] of Object.entries(ux07.articles)) {
   const source = await sourceArticle(id);
   const articleBody = source.split(/^---$/m)[2];
-  assert.deepEqual(articleBody.split('\n').filter(line=>/^#{2,3} /.test(line)), record.headings);
+  if (id === 'archon-armed-forces') {
+    const migration = JSON.parse(await readFile(new URL('../sources/editorial/phase-5-aaf-structure.json', import.meta.url),'utf8'));
+    assert.deepEqual(migration.legacyHeadings.map(item=>item.original),record.headings);
+    assert.deepEqual(articleBody.split('\n').filter(line=>/^#{2,4} /.test(line)),migration.currentHeadings);
+    const html=await readFile(new URL('articles/'+id+'/index.html',root),'utf8');
+    for(const item of migration.legacyHeadings) {
+      assert.ok(migration.currentHeadings.includes(item.current),'preserved heading '+item.original);
+      assert.ok(html.includes('id="'+item.anchor+'"'),'legacy anchor '+item.anchor);
+    }
+    assert.deepEqual(articleBody.split('\n').filter(line=>line.startsWith('|')).sort(),migration.tableRows);
+  } else assert.deepEqual(articleBody.split('\n').filter(line=>/^#{2,3} /.test(line)), record.headings);
   for (const link of record.links) assert.ok(articleBody.includes(link), id + ': preserved link ' + link);
   assert.ok(record.after < record.before);
   for (const edit of record.edits) for (const destination of edit.destinations) assert.ok((await sourceArticle(destination)).length > 0);

@@ -365,3 +365,6 @@ footer > div { flex-wrap: wrap; }
 #search .pagefind-ui__result-link { overflow-wrap: anywhere; }
 #search mark { color: var(--ink); background: var(--tint); text-decoration: underline; text-underline-offset: .12em; }
 .article-body .prose :is(h2,h3,h4,h5,h6):target, .article-side h2:target { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+
+/* LE02: retain former subsection links when the pilot groups related topics. */
+.article-contents .nested-deep { margin-inline-start: 1.8rem; padding-inline-start: .55rem; }
