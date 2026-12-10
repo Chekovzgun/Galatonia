@@ -5,7 +5,6 @@ section: nations
 status: placeholder
 infobox:
   "Established": "852 A.Di."
-  "First Archon": "Tekan"
   "Capital": "Fornstein"
   "Predecessor": "Arkos Empire"
   "Government": "Multiracial Matriarch Council"
