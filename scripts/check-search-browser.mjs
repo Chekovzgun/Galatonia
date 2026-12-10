@@ -72,6 +72,42 @@ try {
   await page.waitForURL(url=>normalize(url.href)===base+'articles/aux-letter-sender/');
   assert.match(await page.locator('h1').textContent(),/Aux Letter Sender/);
   console.log('Verified '+expected.length+' indexed article pages, representative search queries, no-result behaviour, and actual UI navigation at the project base URL.');
+  // UX08 — exercise the real index and actual section links at mobile width.
+  await page.setViewportSize({width:390,height:844});
+  await page.goto(origin+base+'search/');
+  const input=page.locator('.pagefind-ui__search-input');
+  await input.waitFor({timeout:20000});
+  const phrase='"Purchased commissions were abolished"';
+  const sectionResult=await page.evaluate(async query=>{
+    const pf=await import('/Galatonia/pagefind/pagefind.js');
+    await pf.options({baseUrl:'/Galatonia/',bundlePath:'/Galatonia/pagefind/'});
+    const results=await pf.search(query);
+    const docs=await Promise.all(results.results.map(result=>result.data()));
+    const flagship=docs.find(doc=>new URL(doc.url,location.origin).pathname.endsWith('/articles/archon-armed-forces/'));
+    return flagship?.sub_results?.find(sub=>sub.url.endsWith('#reconstruction-and-professionalisation'))?.url;
+  },phrase);
+  assert.ok(sectionResult,'Indexed historical subsection must have a stable anchor');
+  await input.fill(phrase);
+  const subsection=page.locator('#search a[href*="/articles/archon-armed-forces/"][href$="#reconstruction-and-professionalisation"]').first();
+  await subsection.waitFor({timeout:20000});
+  await subsection.click();
+  await page.waitForURL(url=>url.hash==='#reconstruction-and-professionalisation');
+  await page.locator('.prose[data-sections-ready="true"]').waitFor();
+  const historical=page.locator('#reconstruction-and-professionalisation');
+  assert.ok(await historical.isVisible());
+  assert.equal(await historical.evaluate(n=>n.closest('details.article-section').open),true);
+  assert.ok(await page.getByText('Purchased commissions were abolished.',{exact:false}).first().isVisible());
+  // A direct table-heading link also opens the reference nested inside its section.
+  await page.goto(origin+base+'articles/archon-military-ranks-and-uniforms/#enlisted-insignia');
+  await page.locator('.article-layout[data-references-ready="true"]').waitFor();
+  const rankPanel=page.locator('#enlisted-insignia').locator('xpath=ancestor::details[contains(@class,"article-section")]');
+  assert.equal(await rankPanel.evaluate(n=>n.open),true);
+  assert.ok(await rankPanel.locator('.article-long-table table').first().isVisible());
+  await page.goto(origin+base+'articles/fa-97-pattern-landship/#article-facts');
+  await page.locator('.article-layout[data-references-ready="true"]').waitFor();
+  assert.equal(await page.locator('.article-facts-more').evaluate(n=>n.open),true);
+  assert.ok(await page.locator('.article-facts-more').getByText('8 km/h',{exact:true}).isVisible());
+  console.log('Verified indexed section sub-results, actual mobile search navigation, nested reference table and infobox fragment reveal.');
   await checkReferenceTools(browser, origin, base);
   await checkDesktopLayout(browser, origin, base);
   await checkMobileLayout(browser, origin, base);

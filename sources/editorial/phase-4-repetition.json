@@ -1,0 +1,377 @@
+{
+  "baseline": "d60e57663f0ddf569b23f278b2ed3478cc718070",
+  "method": "Conservative second pass. Preserve original headings, distinct links, frontmatter and all table rows. Original passages retained with destination articles for displaced detail.",
+  "articles": {
+    "archon-armed-forces": {
+      "before": 4378,
+      "after": 3831,
+      "headings": [
+        "## History",
+        "### Imperial heritage and the civil wars",
+        "### Reconstruction and professionalisation",
+        "### Early military tradition",
+        "### The Age of Gunpowder and the First Loretician–Archon War",
+        "### Industrialisation and mechanisation",
+        "### The Second Loretician–Archon War",
+        "### Postwar modernisation",
+        "## Service branches",
+        "## Constitutional authority",
+        "## Central military administration",
+        "## Land forces",
+        "### Institutional character",
+        "### Formation hierarchy",
+        "### Infantry and supporting institutions",
+        "### Specialised weapon-platform platoons",
+        "### Higher formations",
+        "## Maritime forces",
+        "## Aerial forces",
+        "## Personnel and recruitment",
+        "## Training and education",
+        "## Military support institutions",
+        "## Military administration and technology",
+        "### Equipment traditions",
+        "## Military identity and traditions",
+        "### Ranks and uniforms",
+        "## Institutional scope",
+        "## Selected formation histories",
+        "## Military premises",
+        "## Historical accounts",
+        "## Founding military leadership"
+      ],
+      "links": [
+        "/Galatonia/articles/archon-aerial-forces/",
+        "/Galatonia/articles/archon-armoured-battalion/",
+        "/Galatonia/articles/archon-armoured-vehicles/",
+        "/Galatonia/articles/archon-artillery-battalion/",
+        "/Galatonia/articles/archon-corps-and-field-army-headquarters/",
+        "/Galatonia/articles/archon-corps-sustainment-regiment/",
+        "/Galatonia/articles/archon-division/",
+        "/Galatonia/articles/archon-divisional-support-regiment/",
+        "/Galatonia/articles/archon-enlisted-career-progression/",
+        "/Galatonia/articles/archon-general-headquarters/",
+        "/Galatonia/articles/archon-infantry-battalion/",
+        "/Galatonia/articles/archon-infantry-company/",
+        "/Galatonia/articles/archon-infantry-doctrine/",
+        "/Galatonia/articles/archon-land-forces/",
+        "/Galatonia/articles/archon-maritime-forces/",
+        "/Galatonia/articles/archon-military-aircraft/",
+        "/Galatonia/articles/archon-military-communications/",
+        "/Galatonia/articles/archon-military-equipment/",
+        "/Galatonia/articles/archon-military-historical-figures/",
+        "/Galatonia/articles/archon-military-honours-and-decorations/",
+        "/Galatonia/articles/archon-military-identity-and-traditions/",
+        "/Galatonia/articles/archon-military-installations/",
+        "/Galatonia/articles/archon-military-personnel-and-recruitment/",
+        "/Galatonia/articles/archon-military-ranks-and-uniforms/",
+        "/Galatonia/articles/archon-military-support-institutions/",
+        "/Galatonia/articles/archon-military-training-and-education/",
+        "/Galatonia/articles/archon-military-watercraft/",
+        "/Galatonia/articles/archon-named-military-formations/",
+        "/Galatonia/articles/archon-regiment/",
+        "/Galatonia/articles/archon-specialised-support-battalions/",
+        "/Galatonia/articles/archon-sphere/",
+        "/Galatonia/articles/archon-standard-infantry-platoon/",
+        "/Galatonia/articles/archon-waterway-commands/",
+        "/Galatonia/articles/arkos-empire/",
+        "/Galatonia/articles/first-loretician-archon-war/",
+        "/Galatonia/articles/galatonia-in-1762/",
+        "/Galatonia/articles/lorraine-voltrune/",
+        "/Galatonia/articles/military-transport-and-mechanisation/",
+        "/Galatonia/articles/powered-aviation/",
+        "/Galatonia/articles/radio-communications/",
+        "/Galatonia/articles/richvern-military-academy/",
+        "/Galatonia/articles/science-and-technology/",
+        "/Galatonia/articles/second-loretician-archon-war/",
+        "/Galatonia/history/#event-082",
+        "/Galatonia/history/#event-100",
+        "/Galatonia/history/#event-114",
+        "/Galatonia/history/#event-115",
+        "/Galatonia/history/#event-116",
+        "/Galatonia/history/#event-126",
+        "/Galatonia/history/#event-131",
+        "/Galatonia/history/#event-135",
+        "/Galatonia/history/#event-140",
+        "/Galatonia/history/#event-141",
+        "/Galatonia/history/#event-161",
+        "/Galatonia/history/#event-163",
+        "/Galatonia/history/#event-165",
+        "/Galatonia/history/#event-167",
+        "/Galatonia/history/#event-170",
+        "/Galatonia/history/#event-171",
+        "/Galatonia/history/#event-172",
+        "/Galatonia/history/#event-174",
+        "/Galatonia/history/#event-182",
+        "/Galatonia/history/#event-186"
+      ],
+      "edits": [
+        {
+          "reason": "Condense repeated aristocratic inheritance while retaining distinctions.",
+          "original": "The Archon Armed Forces trace their institutional heritage directly to the dismantled Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/). The imperial military reflected the social order of the castle system. Positions of leadership and authority were held predominantly by Elves, while the other peoples constituted much of the lower enlisted establishment. The officer corps was closely associated with the nobility and peerage; most officers traced their lineage to the castle-based aristocracy. Appointments were frequently purchased rather than earned through professional attainment, although capable and experienced imperial officers also served within the system.",
+          "replacement": "The dismantled Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/) reflected its castle-based aristocracy. Elves dominated leadership and the nobility supplied most officers, while other peoples filled much of the lower enlisted establishment. Purchased appointments were common, although experienced and capable imperial officers also served.",
+          "destinations": []
+        },
+        {
+          "reason": "Retain rebellion identity and chronology.",
+          "original": "By the [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.), disgruntled former military veterans constituted the predominant element of the rebellion, informally known as the Browncoats on account of their distinctive brown coats. Their military experience distinguished an important part of the opposition from civilian resistance movements. The collapse of the imperial political order ended the system of Imperial Formations.",
+          "replacement": "During the [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.), former military veterans predominated among the rebels known as Browncoats, named for their distinctive coats. The collapse of imperial rule ended the Imperial Formations.",
+          "destinations": []
+        },
+        {
+          "reason": "Reduce repeated account of reconstruction.",
+          "original": "The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges, and the [Archon Sphere was founded](/Galatonia/history/#event-116) in 852 A.Di. The new state reconstructed the military as a unified institution representative of its diverse population. Suitable former imperial officers and enlisted personnel were retained alongside integrated Browncoat veterans; personnel unsuitable for continued service were discharged. The reconstruction preserved professional experience without preserving the privileges of the former imperial establishment.",
+          "replacement": "The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges. When the [Archon Sphere was founded](/Galatonia/history/#event-116) in 852 A.Di., suitable imperial personnel and Browncoat veterans formed a unified military; unsuitable personnel were discharged.",
+          "destinations": []
+        },
+        {
+          "reason": "Committee origin and gradual development retained.",
+          "original": "During the early reform period, the Archon and her Human advisor championed a committee to review military processes and practices. Initially a temporary review body, it became permanent as recurrent administrative and institutional questions required continued oversight. Its gradual development produced [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ), rather than a single founding act establishing all of its present responsibilities. GHQ increasingly assessed officer suitability and appointments, alongside its other administrative duties.",
+          "replacement": "A temporary review committee championed by the Archon and her Human advisor gradually developed into [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ), gaining permanent oversight of military administration and officer suitability rather than being established in its modern form by a single founding act.",
+          "destinations": [
+            "archon-general-headquarters"
+          ]
+        },
+        {
+          "reason": "Retain constitutional canon and established validation wording.",
+          "original": "The Armed Forces serve the Archon Sphere as a whole rather than an individual officeholder, noble house or racial community. This principle derives from the institutional reconstruction following the Great Settlement. Constitutional authority over national defence rests with the Matriarch Council, presided over by the Archon. The Council determines national defence policy and authorises the commitment of the Armed Forces to war, while the Archon represents the Council's authority in its dealings with the military. The Archon does not hold military rank by virtue of her civil office.",
+          "replacement": "The Armed Forces serve the Sphere rather than an officeholder, noble house or racial community. Constitutional authority over national defence rests with the Matriarch Council, presided over by the Archon. The Council sets defence policy and authorises war; the Archon represents its authority. The Archon does not hold military rank by virtue of her civil office.",
+          "destinations": [
+            "archon-general-headquarters"
+          ]
+        },
+        {
+          "reason": "Retain limits of Council authority.",
+          "original": "The Council approves the resources allocated to the military and receives assessments of its condition and requirements from General Headquarters. Military officers advise the government on defence matters but exercise their professional authority within the constitutional order. The Council does not ordinarily determine individual postings, training arrangements or the internal administration of formations.",
+          "replacement": "The Council approves military resources and receives GHQ assessments and professional advice, without ordinarily determining individual postings, training or formation administration.",
+          "destinations": [
+            "archon-general-headquarters"
+          ]
+        },
+        {
+          "reason": "Remove duplicate administrative exposition.",
+          "original": "General Headquarters implements national defence policy and maintains common military standards. The professional heads of the three service branches administer their respective services within this framework. Command appointments confer authority over the institutions or formations to which officers are assigned; military grade alone does not confer unrestricted authority throughout the Armed Forces.",
+          "replacement": "GHQ implements defence policy and common standards; service heads administer their branches. Authority over formations derives from appointments, not military grade alone.",
+          "destinations": [
+            "archon-general-headquarters"
+          ]
+        },
+        {
+          "reason": "Condense administrative responsibility list.",
+          "original": "The senior coordinating officer of GHQ is appointed by the Matriarch Council on the recommendation of the Archon. Senior service appointments are subject to Council approval following professional assessment by GHQ. The headquarters maintains functional responsibilities for personnel, doctrine and education, readiness and mobilisation, procurement, finance and administrative inspection, and inter-service coordination. These responsibilities are maintained through a comparatively lean peacetime establishment rather than a fixed wartime staff roster.",
+          "replacement": "The Matriarch Council appoints GHQ's senior coordinating officer on the Archon's recommendation and approves senior service appointments following GHQ assessment. A lean peacetime staff oversees personnel, education, readiness, procurement, finance, inspection and coordination.",
+          "destinations": [
+            "archon-general-headquarters"
+          ]
+        },
+        {
+          "reason": "Retain national and field command distinction.",
+          "original": "During wartime, personnel from General Headquarters may be reassigned to Field Army Headquarters. GHQ retains its national administrative and coordinating responsibilities; field headquarters exercise authority over the formations assigned to them rather than assuming control of the entire military institution.",
+          "replacement": "During wartime, GHQ may reassign staff to Field Army Headquarters while retaining national responsibilities. Field headquarters command only their assigned formations.",
+          "destinations": [
+            "archon-general-headquarters"
+          ]
+        },
+        {
+          "reason": "Condense service character.",
+          "original": "The land forces embody the infantry-first tradition that predates the Age of Gunpowder. Infantry formations constitute the central permanent component of the land establishment, supported by specialised battalions and dedicated administrative and logistical institutions. The land service authorities administer branch-specific matters within the common standards of General Headquarters. Command appointments within formations remain distinct from national military administration.",
+          "replacement": "Infantry has formed the core of the land service since before the Age of Gunpowder. Specialised battalions and permanent support establishments supplement it; branch administration and field command remain distinct.",
+          "destinations": [
+            "archon-land-forces"
+          ]
+        },
+        {
+          "reason": "Verified ten/nine/four/four and team grades in specialist entry.",
+          "original": "The standard Infantry Platoon contains a ten-person Headquarters Riflemen Team, a nine-person Riflemen Team and two four-person Heavy Gun Teams. The Lieutenant commands the platoon; its Platoon Sergeant is usually a First Sergeant. The senior and junior Heavy Gun Teams are led by a Second Sergeant and Corporal respectively. Smaller team subdivisions do not constitute an additional permanent squad echelon.",
+          "replacement": "The standard Infantry Platoon has two Riflemen Teams and two Heavy Gun Teams under a Lieutenant, assisted by a Platoon Sergeant. Detailed team strengths and leadership appointments appear in the [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) article.",
+          "destinations": [
+            "archon-standard-infantry-platoon"
+          ]
+        },
+        {
+          "reason": "Detailed allocation retained in company table.",
+          "original": "The standard [Infantry Company](/Galatonia/articles/archon-infantry-company/) includes a 32-person Headquarters Element and four subordinate 27-person platoons. Its standard allocation comprises two Assault platoons, one Specialist Platoon and one Reserve platoon. The Assault and Reserve designations are assignments rather than separate permanent platoon types.",
+          "replacement": "The standard [Infantry Company](/Galatonia/articles/archon-infantry-company/) comprises a 32-person Headquarters Element and four 27-person platoons; Assault and Reserve are assignments, not separate permanent platoon types.",
+          "destinations": [
+            "archon-infantry-company"
+          ]
+        },
+        {
+          "reason": "Verified full company breakdown in battalion table.",
+          "original": "The standard [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) has a 133-person Headquarters Company, four Infantry Companies accounting for 560 personnel, a 231-person Combat Support Company and a 194-person Logistics Company. Headquarters, communications, medical, specialist support and sustainment responsibilities are represented within this permanent establishment. The Combat Support Company is not equivalent to an independent specialised artillery battalion, and the Logistics Company is distinct from the headquarters' logistical planning responsibilities.",
+          "replacement": "The standard [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) contains seven companies. Its organic combat support and logistics are distinct from specialised artillery battalions and headquarters planning.",
+          "destinations": [
+            "archon-infantry-battalion",
+            "archon-battalion-headquarters-company"
+          ]
+        },
+        {
+          "reason": "Verified exact headquarters elements and command appointments in dedicated headquarters and battalion articles.",
+          "original": "The battalion command appointments are Lieutenant Colonel, Major and Master Sergeant, respectively serving as commander, executive officer and Battalion Sergeant Major. Its Headquarters Company contains 36 command and administrative personnel, 27 security personnel, 30 communications personnel and 40 medical personnel. These are included in the established 133-person company, not additional to it.",
+          "replacement": "The battalion's principal command appointments and its 133-person Headquarters Company are included in the battalion total, not additional to it.",
+          "destinations": [
+            "archon-battalion-headquarters-company",
+            "archon-infantry-battalion"
+          ]
+        },
+        {
+          "reason": "Remove redundant table introduction.",
+          "original": "The higher headquarters and support establishments are distinct from the principal regiments and subordinate formations. Their documented military personnel establishments are summarised below.",
+          "replacement": "The higher headquarters and support establishments have the following reference strengths:",
+          "destinations": []
+        },
+        {
+          "reason": "Retain location and organisational distinction.",
+          "original": "Field Army Headquarters is an establishment of staff appointments, normally accommodated within a constituent corps. Its personnel are distinct from the corps and divisions assigned to its authority. GHQ's national responsibilities continue during wartime.",
+          "replacement": "Field Army Headquarters normally occupies a constituent corps' premises; its staff are distinct from assigned formations.",
+          "destinations": []
+        },
+        {
+          "reason": "Avoid repeated Faith Healer distinction already given immediately above.",
+          "original": "The divisional and corps support regiments maintain dedicated supply, transportation, maintenance, medical and mana sustainment battalions. Corps-level responsibilities include broader reserve, workshop and hospital administration. These permanent support formations supplement the Logistics Companies of subordinate infantry battalions rather than absorbing them. Their medical personnel remain distinct from religious practitioners attached from independent religious institutions.",
+          "replacement": "The divisional and corps support regiments maintain supply, transportation, maintenance, medical and mana sustainment battalions. Corps support also encompasses reserves, workshops and hospitals. They supplement rather than absorb battalion logistics.",
+          "destinations": [
+            "archon-military-support-institutions"
+          ]
+        },
+        {
+          "reason": "Detailed insignia confirmed in dedicated rank article.",
+          "original": "The [rank and uniform system](/Galatonia/articles/archon-military-ranks-and-uniforms/) distinguishes enlisted personnel from commissioned officers. Enlisted shoulder epaulettes employ downward chevrons, a golden circle and upper rockers; the Sergeant Major of the Army instead bears a star with an oak wreath. The Company Sergeant Major retains Master Sergeant shoulder insignia with a separate tunic pin. Commissioned officers are divided into Junior Officers (2LT–CPT), Field Officers (MAJ–COL) and General Officers (BGEN–GEN), using golden bars, stars and stars with oak leaves respectively.",
+          "replacement": "The common [rank and uniform system](/Galatonia/articles/archon-military-ranks-and-uniforms/) distinguishes enlisted grades from Junior, Field and General Officers. Shoulder insignia, special distinctions and appointment pins are detailed in the rank charts.",
+          "destinations": [
+            "archon-military-ranks-and-uniforms"
+          ]
+        },
+        {
+          "reason": "Duplicate contextual link already present under Military identity and traditions.",
+          "original": "Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/).",
+          "replacement": "",
+          "destinations": []
+        }
+      ]
+    },
+    "archon-land-forces": {
+      "before": 2096,
+      "after": 1917,
+      "headings": [
+        "## History",
+        "### Imperial inheritance and reconstruction",
+        "### The introduction of gunpowder",
+        "### Industrial warfare and mechanisation",
+        "## Role and command",
+        "## Organisation",
+        "### Infantry",
+        "### Armour and artillery",
+        "### Regiments, divisions and corps",
+        "## Doctrine and military culture",
+        "## Personnel and training",
+        "## Equipment",
+        "## Logistics and medical support",
+        "## Selected formation histories"
+      ],
+      "links": [
+        "/Galatonia/articles/11th-rodrot-rifles/",
+        "/Galatonia/articles/27th-assault-company/",
+        "/Galatonia/articles/8th-colour-company/",
+        "/Galatonia/articles/archon-aerial-forces/",
+        "/Galatonia/articles/archon-armed-forces/",
+        "/Galatonia/articles/archon-armoured-battalion/",
+        "/Galatonia/articles/archon-armoured-vehicles/",
+        "/Galatonia/articles/archon-artillery-battalion/",
+        "/Galatonia/articles/archon-corps-and-field-army-headquarters/",
+        "/Galatonia/articles/archon-corps-sustainment-regiment/",
+        "/Galatonia/articles/archon-division/",
+        "/Galatonia/articles/archon-divisional-support-regiment/",
+        "/Galatonia/articles/archon-formation-honours/",
+        "/Galatonia/articles/archon-general-headquarters/",
+        "/Galatonia/articles/archon-infantry-battalion/",
+        "/Galatonia/articles/archon-infantry-company/",
+        "/Galatonia/articles/archon-infantry-doctrine/",
+        "/Galatonia/articles/archon-land-forces-training-establishments/",
+        "/Galatonia/articles/archon-maritime-forces/",
+        "/Galatonia/articles/archon-military-equipment/",
+        "/Galatonia/articles/archon-military-support-institutions/",
+        "/Galatonia/articles/archon-named-military-formations/",
+        "/Galatonia/articles/archon-regiment/",
+        "/Galatonia/articles/archon-standard-infantry-platoon/",
+        "/Galatonia/articles/arkos-empire/",
+        "/Galatonia/articles/fa-33-iron-hull/",
+        "/Galatonia/articles/fa-42-boars/",
+        "/Galatonia/articles/fa-97-pattern-landship/",
+        "/Galatonia/articles/fa-97c/",
+        "/Galatonia/articles/garuda-rifles/",
+        "/Galatonia/history/#event-114",
+        "/Galatonia/history/#event-115",
+        "/Galatonia/history/#event-116",
+        "/Galatonia/history/#event-131",
+        "/Galatonia/history/#event-140",
+        "/Galatonia/history/#event-163",
+        "/Galatonia/history/#event-167",
+        "/Galatonia/history/#event-182",
+        "/Galatonia/history/#event-186"
+      ],
+      "edits": [
+        {
+          "reason": "Condense historical inheritance retained in Armed Forces history.",
+          "original": "The early history of the Land Forces lies in the military of the [Arkos Empire](/Galatonia/articles/arkos-empire/). The Imperial Formations reflected the Empire's castle system and aristocratic hierarchy, with much of the officer corps drawn from Elven noble families. Members of other peoples made up a substantial part of the enlisted ranks. During successive civil wars, portions of that enlisted establishment assisted the opposition, and former military veterans became a prominent part of the rebel movement known as the Browncoats.",
+          "replacement": "The Land Forces descend from the [Arkos Empire](/Galatonia/articles/arkos-empire/)'s Imperial Formations, whose aristocratic officer corps was predominantly Elven. Enlisted personnel and former veterans increasingly supported the opposition during the civil wars, including the Browncoats.",
+          "destinations": [
+            "archon-armed-forces"
+          ]
+        },
+        {
+          "reason": "Retain all founding event links.",
+          "original": "The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) ended with the collapse of imperial rule. The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal caste privilege, and the [foundation of the Archon Sphere](/Galatonia/history/#event-116) in 852 A.Di. brought the reconstruction of its military. Suitable former imperial personnel were retained alongside Browncoat veterans, while purchased commissions and racial restrictions on military service were abolished.",
+          "replacement": "The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) ended imperial rule. Following the [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. and the [foundation of the Archon Sphere](/Galatonia/history/#event-116) in 852 A.Di., suitable former imperial personnel and Browncoat veterans formed a military without purchased commissions or racial restrictions.",
+          "destinations": [
+            "archon-armed-forces"
+          ]
+        },
+        {
+          "reason": "Condense repeated account of infantry origins.",
+          "original": "In the centuries before gunpowder, large formations of shield- and spear-bearing infantry formed the core of the Archon army. Cavalry, archers and magical specialists supplemented the infantry. The traditions and technical knowledge of the Sphere's Elven, Human, Dwarven and Gnomish populations were brought together within common military formations rather than organised into exclusive racial branches.",
+          "replacement": "Before gunpowder, shield- and spear-bearing infantry formed the army's core, supported by cavalry, archers and magical specialists. Elven, Human, Dwarven and Gnomish traditions were integrated within common formations.",
+          "destinations": [
+            "archon-armed-forces"
+          ]
+        },
+        {
+          "reason": "Dedicated article preserves team breakdown.",
+          "original": "The [standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) contains a ten-person Headquarters Riflemen Team, a nine-person Riflemen Team and two four-person Heavy Gun Teams. The Lieutenant commands the platoon, assisted by a Platoon Sergeant usually holding the rank of First Sergeant. The two heavy gun teams have their own enlisted leadership appointments.",
+          "replacement": "The [standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) has two Riflemen Teams and two Heavy Gun Teams, commanded by a Lieutenant assisted by a Platoon Sergeant, usually a First Sergeant.",
+          "destinations": [
+            "archon-standard-infantry-platoon"
+          ]
+        },
+        {
+          "reason": "Dedicated company table preserves exact composition.",
+          "original": "The [Infantry Company](/Galatonia/articles/archon-infantry-company/) comprises a 32-person Headquarters Element and four 27-person platoons. The usual allocation includes two Assault Platoons, one Specialist Platoon and one Reserve Platoon; Assault and Reserve are assignments rather than distinct permanent platoon types.",
+          "replacement": "The [Infantry Company](/Galatonia/articles/archon-infantry-company/) has a 32-person Headquarters Element and four subordinate platoons, including a specialist platoon. Assault and Reserve are assignments rather than separate types.",
+          "destinations": [
+            "archon-infantry-company"
+          ]
+        },
+        {
+          "reason": "Verified exact breakdown in battalion article.",
+          "original": "The [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) forms the principal permanent infantry component of the regiment. Its 1,118 personnel are distributed among a Headquarters Company of 133, four Infantry Companies totalling 560, a Combat Support Company of 231 and a Logistics Company of 194. The battalion's organic reconnaissance, mortar, field gun and engineering elements are distinct from independent specialised battalions.",
+          "replacement": "The [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) contains 1,118 personnel across seven companies, including its own headquarters, combat support and logistics companies. Organic support is distinct from independent specialised battalions.",
+          "destinations": [
+            "archon-infantry-battalion"
+          ]
+        },
+        {
+          "reason": "Condense training requirements.",
+          "original": "The Land Forces maintain occupational qualifications appropriate to infantry, engineering, armour, artillery, administration and technical support. These qualifications are distinct from military rank. Training and personnel administration follow common GHQ standards, with branch-specific professional preparation.",
+          "replacement": "Occupational qualifications cover infantry, engineering, armour, artillery, administration and technical support, distinct from rank. Branch training follows GHQ standards.",
+          "destinations": []
+        },
+        {
+          "reason": "Redundant with immediate hatnote.",
+          "original": "Branch-specific preparation is provided through the Land Forces Training Establishments.",
+          "replacement": "",
+          "destinations": []
+        }
+      ]
+    }
+  },
+  "totalBefore": 6474,
+  "totalAfter": 5748
+}

@@ -15,7 +15,7 @@ import { sitePath } from '../lib/navigation.mjs';
       if (window.PagefindUI) {
         search.replaceChildren();
         new PagefindUI({ element: '#search', bundlePath: search.dataset.index,
-          baseUrl: search.dataset.index.replace(/pagefind\/$/, ''), showImages: false });
+          baseUrl: search.dataset.index.replace(/pagefind\/$/, ''), showImages: false, showSubResults: true });
       } else {
         search.textContent = 'Search is temporarily unavailable. Please browse the encyclopaedia using the navigation menu.';
       }

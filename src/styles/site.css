@@ -269,3 +269,99 @@ footer > div { flex-wrap: wrap; }
   .article-table-scroll table:has(tr > :nth-child(3)) { min-width: 28rem; }
   .article-table-scroll th { overflow-wrap: normal; }
 }
+
+/* Phase IV UX01 — native article disclosures, retaining the parchment palette. */
+.article-section-controls { display: flex; flex-wrap: wrap; gap: .45rem .9rem; justify-content: flex-end; margin: 1rem 0 .3rem; }
+.article-section-controls button { color: var(--accent); background: transparent; border: 0; padding: .45rem .15rem; min-height: 44px; font: 600 .85rem/1.4 var(--sans); text-decoration: underline; text-underline-offset: .2em; }
+.article-section { border-bottom: 1px solid var(--rule); min-width: 0; }
+.article-section > summary { display: flex; align-items: center; gap: .65rem; min-height: 44px; padding: .85rem 0; list-style: none; }
+.article-section > summary::-webkit-details-marker { display: none; }
+.article-section > summary::before { content: ''; flex: 0 0 .55rem; width: .55rem; height: .55rem; border-inline-end: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(45deg); margin: 0 .15rem .25rem .2rem; }
+.article-section[open] > summary::before { transform: rotate(225deg); margin-bottom: -.25rem; }
+.prose .article-section > summary h2 { margin: 0; padding: 0; border: 0; min-width: 0; overflow-wrap: anywhere; }
+.article-section-content { padding: 0 0 .8rem; min-width: 0; }
+.article-section-content > :first-child { margin-top: .25rem; }
+.article-section > summary:focus-visible, .article-section-controls button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media print { .article-section-controls { display: none; } .article-section > summary::before { display: none; } }
+
+/* Phase IV UX02 — compact mobile reading sheet; article routes only. */
+@media screen and (max-width: 899px) {
+  .shell:has(main > .article-top) { width: calc(100% - 1rem); padding-top: .45rem; }
+  .shell:has(main > .article-top) > .sidebar { margin-bottom: .45rem; }
+  .shell:has(main > .article-top) > .sidebar details { padding: 0 .65rem; }
+  main:has(> .article-top) { padding: .85rem clamp(.7rem, 2.4vw, 1.25rem) 1.4rem; box-shadow: none; }
+  main:has(> .article-top) > .breadcrumb { font-size: .78rem; line-height: 1.45; margin-bottom: .55rem; }
+  .article-top { margin-bottom: .75rem; padding-bottom: .45rem; }
+  .article-top h1 { font-size: clamp(1.8rem, 5.7vw, 2.65rem); line-height: 1.17; letter-spacing: -.025em; }
+  .article-layout { gap: .8rem; }
+  .article-lead { font-size: 1.04rem; line-height: 1.6; }
+  .article-body .prose { font-size: 1.0625rem; line-height: 1.62; }
+  .article-body .prose p { margin-block: .75em; }
+  .article-body .prose > :first-child { margin-top: 0; }
+  .article-body .prose ul, .article-body .prose ol { padding-inline-start: 1.35em; margin-block: .75em; }
+  .article-body .prose li + li { margin-top: .3em; }
+  .article-body .prose h2, .article-reference-section h2 { font-size: clamp(1.45rem, 4.6vw, 1.85rem); line-height: 1.24; }
+  .article-body .prose h3 { font-size: 1.22rem; line-height: 1.3; margin: 1.25rem 0 .5rem; }
+  .article-body .prose h4 { font-size: 1.1rem; line-height: 1.35; margin: 1rem 0 .45rem; }
+  .article-section-controls { margin: .55rem 0 .1rem; gap: .15rem .85rem; }
+  .article-section > summary { padding-block: .64rem; gap: .6rem; min-height: 44px; }
+  .article-section-content { padding-bottom: .55rem; }
+  .article-body .prose .article-section-content > :first-child { margin-top: .25rem; }
+  .article-reference-section { margin-top: 1.35rem; }
+  .article-body .prose blockquote { margin-inline: .7rem 0; padding-inline-start: .65rem; border-inline-start: 2px solid var(--rule); }
+}
+@media screen and (max-width: 360px) {
+  .shell:has(main > .article-top) { width: calc(100% - .75rem); }
+}
+
+/* Phase IV UX03 — article-specific contents navigation, not a second index. */
+.article-contents { scroll-margin-top: .75rem; }
+.article-contents li > a { display: block; padding: .26rem .4rem; border-inline-start: 2px solid transparent; text-decoration: none; overflow-wrap: anywhere; }
+.article-contents li > a:hover { text-decoration: underline; }
+.article-contents li > a[aria-current="location"] { border-inline-start-color: var(--accent); background: var(--surface); font-weight: 650; }
+.article-contents .nested { list-style: none; margin-inline-start: .9rem; padding-inline-start: .55rem; border-inline-start: 1px solid var(--line); }
+.article-contents-jump { position: fixed; z-index: 3; inset-inline-end: max(.65rem, env(safe-area-inset-right)); bottom: max(.75rem, env(safe-area-inset-bottom)); min-height: 44px; background: var(--binding); color: var(--binding-ink); border: 1px solid var(--binding-line); border-radius: .25rem; font: 600 .85rem/1.4 var(--sans); padding: .55rem .85rem; box-shadow: 0 2px 8px #30201130; }
+.article-contents-jump:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media screen and (max-width: 899px) {
+  .article-contents { width: 100%; }
+  .article-contents summary { min-height: 44px; padding: .65rem .8rem; }
+  .article-contents li > a { display: flex; align-items: center; min-height: 44px; padding-block: .35rem; }
+  .article-contents ul { max-height: min(48vh, 24rem); overflow-y: auto; overscroll-behavior: contain; }
+}
+@media print { .article-contents-jump { display: none !important; } }
+
+/* Phase IV UX04 — concise facts and optional disclosure for long reference tables. */
+.article-facts-more > summary { min-height: 44px; padding: .65rem .75rem; border-top: 1px solid var(--rule); color: var(--accent); font: 600 .85rem/1.45 var(--sans); }
+.article-facts-more > dl { margin: 0; }
+.article-side dl div { padding-block: .42rem; }
+.article-side dl div:nth-child(odd) { background: var(--tint); }
+.article-side .article-facts-more dl div:nth-child(odd) { background: var(--surface); }
+.article-side .article-facts-more dl div:nth-child(even) { background: var(--tint); }
+.article-long-table { margin: .8rem 0 1rem; border: 1px solid var(--line); border-radius: .2rem; min-width: 0; }
+.article-long-table > summary { padding: .65rem .75rem; min-height: 44px; color: var(--accent); font: 600 .9rem/1.4 var(--sans); background: var(--tint); overflow-wrap: anywhere; }
+.article-long-table .article-table-scroll { margin: 0; }
+.article-long-table .article-table-hint { padding: .35rem .6rem 0; margin: 0; }
+.article-long-table .article-table-scroll table { border-collapse: collapse; }
+.article-body .prose table tbody tr:nth-child(even) { background: color-mix(in srgb, var(--tint) 45%, var(--surface)); }
+.article-body .prose table th { vertical-align: top; }
+.article-body .prose table td { vertical-align: top; }
+.article-facts-more > summary:focus-visible, .article-long-table > summary:focus-visible { outline-offset: -3px; }
+@media screen and (max-width: 899px) {
+  .article-side dl div { grid-template-columns: minmax(0, 40%) minmax(0,1fr); gap: .45rem; padding: .38rem .6rem; }
+  .article-side dt, .article-side dd { font-size: .86rem; line-height: 1.4; }
+  .article-side figure { padding: .55rem; }
+  .article-body .prose table th, .article-body .prose table td { padding: .4rem .5rem; }
+  .article-body .prose table { line-height: 1.45; }
+}
+@media print { .article-facts-more > summary, .article-long-table > summary { display: none; } }
+
+/* UX05 — discreet section references. */
+.article-body .prose p.article-hatnote { font: italic .88rem/1.5 var(--sans); color: var(--muted); padding-inline-start: .8rem; border-inline-start: 2px solid var(--line); margin: .45rem 0; }
+.article-hatnote a { color: var(--accent); text-underline-offset: .15em; }
+.article-body .prose p.article-hatnote + p:not(.article-hatnote) { margin-top: .85rem; }
+
+/* UX08 — section results retain the existing Pagefind theme and stable anchor links. */
+#search .pagefind-ui__result-nested { margin-inline-start: .85rem; padding-inline-start: .7rem; border-inline-start: 2px solid var(--line); }
+#search .pagefind-ui__result-link { overflow-wrap: anywhere; }
+#search mark { color: var(--ink); background: var(--tint); text-decoration: underline; text-underline-offset: .12em; }
+.article-body .prose :is(h2,h3,h4,h5,h6):target, .article-side h2:target { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .2em; }

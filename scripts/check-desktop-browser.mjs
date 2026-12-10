@@ -103,6 +103,7 @@ export async function checkDesktopLayout(browser, origin, base) {
           assert.equal(layout.wrappedTables,layout.tableCount,'article tables must retain scroll wrappers');
           if(name==='formation') {
             assert.ok(layout.tableCount>0,'formation table sample');
+            await page.locator('.article-table-scroll').first().evaluate(node=>{const panel=node.closest('details.article-section');if(panel)panel.open=true;});
             await page.locator('.article-table-scroll').first().scrollIntoViewIfNeeded();
             await page.screenshot({path:resolve(directory,prefix+'-table.png'),animations:'disabled'});
           }

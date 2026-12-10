@@ -82,17 +82,11 @@ During the Second Loretician–Archon War, the Archon Sphere obtained rudimentar
 
 ## Military manufacturers
 
-| Company | Founded (A.Di.) | Industrial identity | Status |
-| --- | --- | --- | --- |
-| [Yukon Artillery Works](/Galatonia/articles/yukon-artillery-works/) | 1539 | Early industrial artillery | Defunct (1684 A.Di.) |
-| [Rothschild Arms Company](/Galatonia/articles/rothschild-arms-company/) | 1568 | Automatic firearms | Active |
-| [Tebetlin Engineering Company](/Galatonia/articles/tebetlin-engineering-company/) | 1584 | Infantry support equipment and field artillery | Active |
-| [Rudinsger Precision Industries](/Galatonia/articles/rudinsger-precision-industries/) | 1661 | Precision instruments and specialist firearms | Active |
-| [Swindon Mechanical Works](/Galatonia/articles/swindon-mechanical-works/) | 1687 | Heavy industrial machinery and artillery platforms | Active |
-| [Kesselmann Motor Works](/Galatonia/articles/kesselmann-motor-works/) | 1596 | Civilian automobiles and armoured vehicles | Active |
-| [Varnholt Industrial Company](/Galatonia/articles/varnholt-industrial-company/) | 1619 | Tracked machinery and armoured landships | Active |
+*Main article: [Archon Military Manufacturers](/Galatonia/articles/archon-military-manufacturers/)*
 
-See [Archon Military Manufacturers](/Galatonia/articles/archon-military-manufacturers/) for the industrial histories and equipment associations.
+*Further information: [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/)*
+
+Catalogue: [Yukon Artillery Works](/Galatonia/articles/yukon-artillery-works/), [Rothschild Arms Company](/Galatonia/articles/rothschild-arms-company/), [Tebetlin Engineering Company](/Galatonia/articles/tebetlin-engineering-company/), [Rudinsger Precision Industries](/Galatonia/articles/rudinsger-precision-industries/), [Swindon Mechanical Works](/Galatonia/articles/swindon-mechanical-works/), [Kesselmann Motor Works](/Galatonia/articles/kesselmann-motor-works/), [Varnholt Industrial Company](/Galatonia/articles/varnholt-industrial-company/). Full production periods, service status and other details are recorded in the [dedicated catalogue](/Galatonia/articles/archon-military-manufacturers/).
 
 The [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/) network includes civilian suppliers of utility vehicles, optical instruments, radio and electrical equipment, inscribed components, mana containers and textile goods. These associations do not establish exclusive manufacture of individual equipment models.
 
@@ -106,37 +100,23 @@ Archon equipment also employs [weight-reduction technology](/Galatonia/articles/
 
 ## Armoured vehicles
 
-The [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) tradition developed from wartime experience with Gnomish military constructs, Loretician Vaelthirs and domestic automotive engineering. Archon armoured vehicles receive the F designation under the military equipment nomenclature. Fa identifies the standard domestically produced tanks; Fc identifies foreign-procured tanks acquired for particular requirements or specialised formations; and Fx identifies experimental armoured vehicles retained in specialised service without widespread adoption. Many tracked fighting vehicles retain the appearance and armament traditions of early industrial-war armour, reflecting their infantry-support role. Anti-personnel field guns predominate, while cannon-equipped variants generally employ short-barrelled, short-range cannons. Conventional mechanical engineering remains their industrial foundation, with selected magical engineering applications forming part of the wider Archon equipment tradition. Specialised armoured battalions are distinct from the standard Infantry Battalion and the specialised artillery battalions of principal regiments.
+*Main article: [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/)*
+
+Developed from Gnomish constructs, Loretician Vaelthirs and domestic automotive engineering, Archon armoured vehicles receive the F designation. Fa denotes standard domestically produced tanks, Fc foreign-procured tanks for particular requirements, and Fx experimental vehicles in specialised service without widespread adoption. Many retain the character of early industrial-war armour: anti-personnel field guns predominate and cannon variants generally use short-barrelled, short-range cannons. Conventional machinery is supplemented by selected magical engineering. Armoured battalions are distinct from infantry and artillery battalions.
 
 The domestic tank catalogue began with the Fa-97 in 1623 A.Di. The Fa-97a, Fa-18 Rampart and Fa-97b represent intermediate designs that preceded the contemporary mainstay vehicles. Foreign-procured and experimental models remain distinct from the core Fa establishment.
 
 ### Domestic production (Fa)
 
-| Model | Production | Status | Character |
-| --- | --- | --- | --- |
-| [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/) | 1623–1646 A.Di. | Historical; withdrawn from regular service | The first indigenous Archon tank. Dr. Levina Lorkurt’s box-hulled design established the landship family. |
-| [Fa-97a](/Galatonia/articles/fa-97a/) | 1647–1681 A.Di. | Obsolete; withdrawn | The first substantial refinement of the Pattern Landship, with an enclosed engine and improved accommodations for its crew. |
-| [Fa-18 Rampart](/Galatonia/articles/fa-18-rampart/) | 1678–1716 A.Di. | Obsolete; withdrawn | A compact, broad-fronted domestic infantry-support vehicle and the conceptual predecessor of the Fa-42 Boars. |
-| [Fa-97b](/Galatonia/articles/fa-97b/) | 1695–1735 A.Di. | Obsolete; withdrawn from regular service | The intermediate cannon-equipped landship, retaining the protected engine of the Fa-97a. |
-| [Fa-33 Iron Hull](/Galatonia/articles/fa-33-iron-hull/) | 1732–1762 (ongoing) A.Di. | Mainstay, 1762 A.Di. | Low-profile, turreted domestic tank with a conspicuously shortened main cannon. |
-| [Fa-42 Boars](/Galatonia/articles/fa-42-boars/) | 1738–1762 (ongoing) A.Di. | Mainstay, 1762 A.Di. | Stout, shield-fronted machine-gun armoured vehicle, continuing the Rampart design tradition. |
-| [Fa-97c](/Galatonia/articles/fa-97c/) | 1744–1762 (ongoing) A.Di. | Mainstay, 1762 A.Di. | Modernised landship descendant, with protected engine and rear infantry access. |
+Catalogue: [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), [Fa-97a](/Galatonia/articles/fa-97a/), [Fa-18 Rampart](/Galatonia/articles/fa-18-rampart/), [Fa-97b](/Galatonia/articles/fa-97b/), [Fa-33 Iron Hull](/Galatonia/articles/fa-33-iron-hull/), [Fa-42 Boars](/Galatonia/articles/fa-42-boars/), [Fa-97c](/Galatonia/articles/fa-97c/). Full production periods, service status and other details are recorded in the [dedicated catalogue](/Galatonia/articles/archon-armoured-vehicles/).
 
 ### Foreign procurement (Fc)
 
-| Model | Archon procurement | Status | Character |
-| --- | --- | --- | --- |
-| [Fc-12 Reed](/Galatonia/articles/fc-12-reed/) | 1731–1737 A.Di. | Specialised service, 1762 A.Di. | Compact Misan-procured tracked tank associated with the Republic's riverland automotive engineering. |
-| [Fc-24 Stoneback](/Galatonia/articles/fc-24-stoneback/) | 1740–1748 A.Di. | Specialised service, 1762 A.Di. | A heavy, robust tank commissioned from Dwarven manufacturers, notable for its substantial hull and industrial workmanship. |
-| [Fc-51 Courier](/Galatonia/articles/fc-51-courier/) | 1749–1755 A.Di. | Specialised service, 1762 A.Di. | A small, comparatively mobile armoured vehicle acquired through Algonian procurement channels. |
+Catalogue: [Fc-12 Reed](/Galatonia/articles/fc-12-reed/), [Fc-24 Stoneback](/Galatonia/articles/fc-24-stoneback/), [Fc-51 Courier](/Galatonia/articles/fc-51-courier/). Full production periods, service status and other details are recorded in the [dedicated catalogue](/Galatonia/articles/archon-armoured-vehicles/).
 
 ### Limited-production experimental vehicles (Fx)
 
-| Model | Limited production | Status | Character |
-| --- | --- | --- | --- |
-| [Fx-08 Feather](/Galatonia/articles/fx-08-feather/) | 1742–1746 A.Di. | Limited specialised service, 1762 A.Di. | Experimental armoured vehicle associated with inscription-based weight-reduction research. |
-| [Fx-16 Lantern](/Galatonia/articles/fx-16-lantern/) | 1750–1754 A.Di. | Limited specialised service, 1762 A.Di. | An experimental armoured observation and communications vehicle distinguished by its raised compartment. |
-| [Fx-21 Atlas](/Galatonia/articles/fx-21-atlas/) | 1756–1760 A.Di. | Limited specialised service, 1762 A.Di. | A large experimental armoured engineering vehicle with a distinctive broad hull. |
+Catalogue: [Fx-08 Feather](/Galatonia/articles/fx-08-feather/), [Fx-16 Lantern](/Galatonia/articles/fx-16-lantern/), [Fx-21 Atlas](/Galatonia/articles/fx-21-atlas/). Full production periods, service status and other details are recorded in the [dedicated catalogue](/Galatonia/articles/archon-armoured-vehicles/).
 
 ## Artillery
 
@@ -161,6 +141,8 @@ The Ka36 T-PAS, Ka48 RUDMIG and Ka350-c TMFG remain the established organic infa
 
 ## Infantry and support equipment
 
+*Further information: [Archon Standard Rifleman Equipment](/Galatonia/articles/archon-standard-rifleman-equipment/), [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/)*
+
 The established infantry organisation distinguishes Riflemen Teams, Heavy Gun Teams and specialist teams. The [Archon Standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/), [Archon Heavy Gun Teams](/Galatonia/articles/archon-heavy-gun-teams/) and [Archon Specialist Platoon](/Galatonia/articles/archon-specialist-platoon/) record these institutions independently of the individual equipment references.
 
 The [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/) includes reconnaissance, mortar, anti-materiel, field gun and engineering elements. Personnel establishments alone do not establish weapon quantities or equipment allocation.
@@ -169,35 +151,25 @@ Personal equipment is distinct from rank insignia and formation establishments.
 
 ## Specialist equipment categories
 
+*Further information: [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/)*
+
 The Ra9 REAP belongs to the company-level Specialist Platoon, while the Ka17-b AMR and Ka350-c TMFG are associated with separate platoons of the battalion's Combat Support Company. See [Anti-Armour Technology](/Galatonia/articles/anti-armour-technology/) for the comparative reference.
 
 ## Military aircraft
 
+*Main article: [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/)*
+
 The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) collection distinguishes early historical aircraft from the contemporary training, fighter, reconnaissance, bomber and transport models of the Aerial Forces.
 
-| Model | Production (A.Di.) | Role | Status |
-| --- | --- | --- | --- |
-| [A-06 Larkspur](/Galatonia/articles/a-06-larkspur/) | 1607–1634 | Early observation aircraft | Historical; retired |
-| [A-19 Glasswing](/Galatonia/articles/a-19-glasswing/) | 1669–1712 | General-purpose aircraft | Historical; retired |
-| [A-38 Morrow](/Galatonia/articles/a-38-morrow/) | 1725–1762 (ongoing) | Training aircraft | Current service |
-| [A-44 Stormglass](/Galatonia/articles/a-44-stormglass/) | 1734–1762 (ongoing) | Fighter aircraft | Current service |
-| [A-31 Vigil](/Galatonia/articles/a-31-vigil/) | 1738–1762 (ongoing) | Reconnaissance aircraft | Current service |
-| [A-52 Longwake](/Galatonia/articles/a-52-longwake/) | 1746–1762 (ongoing) | Bomber aircraft | Current service |
-| [A-61 Wayfarer](/Galatonia/articles/a-61-wayfarer/) | 1752–1762 (ongoing) | Military transport aircraft | Current service |
+Catalogue: [A-06 Larkspur](/Galatonia/articles/a-06-larkspur/), [A-19 Glasswing](/Galatonia/articles/a-19-glasswing/), [A-38 Morrow](/Galatonia/articles/a-38-morrow/), [A-44 Stormglass](/Galatonia/articles/a-44-stormglass/), [A-31 Vigil](/Galatonia/articles/a-31-vigil/), [A-52 Longwake](/Galatonia/articles/a-52-longwake/), [A-61 Wayfarer](/Galatonia/articles/a-61-wayfarer/). Full production periods, service status and other details are recorded in the [dedicated catalogue](/Galatonia/articles/archon-military-aircraft/).
 
 ## Military watercraft
 
+*Main article: [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/)*
+
 The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue records the inland vessels of the Maritime Forces.
 
-| Vessel | Production (A.Di.) | Role | Status |
-| --- | --- | --- | --- |
-| [V-04 Waypost](/Galatonia/articles/v-04-waypost/) | 1579–1631 | Mechanically propelled river launch | Historical; retired |
-| [V-17 Lockward](/Galatonia/articles/v-17-lockward/) | 1692–1730 | River patrol launch | Historical; retired |
-| [V-26 Watchreed](/Galatonia/articles/v-26-watchreed/) | 1736–1762 (ongoing) | River patrol craft | Current service |
-| [V-32 Ferryhand](/Galatonia/articles/v-32-ferryhand/) | 1741–1762 (ongoing) | Personnel and equipment transport | Current service |
-| [V-41 Millback](/Galatonia/articles/v-41-millback/) | 1748–1762 (ongoing) | Inland tug | Current service |
-| [V-45 Loadmere](/Galatonia/articles/v-45-loadmere/) | 1750–1762 (ongoing) | Unpowered cargo barge | Current service |
-| [V-53 Crosswell](/Galatonia/articles/v-53-crosswell/) | 1755–1762 (ongoing) | Engineering support craft | Current service |
+Catalogue: [V-04 Waypost](/Galatonia/articles/v-04-waypost/), [V-17 Lockward](/Galatonia/articles/v-17-lockward/), [V-26 Watchreed](/Galatonia/articles/v-26-watchreed/), [V-32 Ferryhand](/Galatonia/articles/v-32-ferryhand/), [V-41 Millback](/Galatonia/articles/v-41-millback/), [V-45 Loadmere](/Galatonia/articles/v-45-loadmere/), [V-53 Crosswell](/Galatonia/articles/v-53-crosswell/). Full production periods, service status and other details are recorded in the [dedicated catalogue](/Galatonia/articles/archon-military-watercraft/).
 
 ## Transport, communications and sustainment
 

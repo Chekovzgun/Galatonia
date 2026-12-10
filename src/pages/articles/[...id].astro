@@ -109,4 +109,247 @@ const hasSide = Boolean(data.figure || facts.length);
       window.addEventListener('resize', syncTableScroll);
     }
   }
+  // UX01: progressively enhance the original, indexed article markup.
+  const prose = document.querySelector<HTMLElement>('.article-body > .prose');
+  if (prose) {
+    const headings = Array.from(prose.children).filter((node): node is HTMLHeadingElement => node instanceof HTMLHeadingElement && node.tagName === 'H2');
+    const panels: HTMLDetailsElement[] = [];
+    const narrow = window.matchMedia('(max-width: 899px)');
+    for (const heading of headings) {
+      const panel = document.createElement('details');
+      panel.className = 'article-section';
+      panel.open = !narrow.matches;
+      const summary = document.createElement('summary');
+      const body = document.createElement('div');
+      body.className = 'article-section-content';
+      heading.before(panel);
+      let next = heading.nextSibling;
+      summary.append(heading);
+      while (next && !(next instanceof HTMLHeadingElement && next.tagName === 'H2')) {
+        const following = next.nextSibling;
+        body.append(next);
+        next = following;
+      }
+      panel.append(summary, body);
+      panels.push(panel);
+    }
+    if (panels.length) {
+      const controls = document.createElement('div');
+      controls.className = 'article-section-controls';
+      controls.setAttribute('data-pagefind-ignore', 'all');
+      const expand = document.createElement('button');
+      expand.type = 'button';
+      expand.textContent = 'Expand all sections';
+      const collapse = document.createElement('button');
+      collapse.type = 'button';
+      collapse.textContent = 'Collapse all sections';
+      controls.append(expand, collapse);
+      panels[0].before(controls);
+      expand.addEventListener('click', () => panels.forEach(panel => panel.open = true));
+      collapse.addEventListener('click', () => panels.forEach(panel => panel.open = false));
+
+      // Deep links retain the original heading IDs, including nested subsections.
+      function revealFragment() {
+        if (!location.hash) return;
+        let id: string;
+        try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+        const target = document.getElementById(id);
+        const panel = target?.closest<HTMLDetailsElement>('details.article-section');
+        if (target && panel) {
+          panel.open = true;
+          requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+        }
+      }
+      window.addEventListener('hashchange', revealFragment);
+      document.querySelector('.article-contents')?.addEventListener('click', event => {
+        const link = (event.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
+        if (link) {
+          let id: string;
+          try { id = decodeURIComponent(link.hash.slice(1)); } catch { return; }
+          const target = document.getElementById(id);
+          const panel = target?.closest<HTMLDetailsElement>('details.article-section');
+          if (panel) panel.open = true;
+        }
+      });
+      revealFragment();
+      // Let readers print the complete article, then restore their reading state.
+      let printState: boolean[] = [];
+      window.addEventListener('beforeprint', () => {
+        printState = panels.map(panel => panel.open);
+        panels.forEach(panel => panel.open = true);
+      });
+      window.addEventListener('afterprint', () => panels.forEach((panel, index) => panel.open = printState[index] ?? panel.open));
+      prose.dataset.sectionsReady = 'true';
+    }
+  }
+
+  // UX03: retain a single contents list and provide a return shortcut.
+  const contentsNav = document.querySelector<HTMLElement>('.article-contents');
+  const contentsDetails = contentsNav?.querySelector<HTMLDetailsElement>('details');
+  const contentsSummary = contentsDetails?.querySelector<HTMLElement>('summary');
+  if (contentsNav && contentsDetails && contentsSummary) {
+    const narrowContents = matchMedia('(max-width: 899px)');
+    const links = Array.from(contentsDetails.querySelectorAll<HTMLAnchorElement>('a[href^="#"]'));
+    const destinations = links.map(link => {
+      try { return document.getElementById(decodeURIComponent(link.hash.slice(1))); } catch { return null; }
+    });
+    if (narrowContents.matches) contentsDetails.open = false;
+    const jump = document.createElement('button');
+    jump.type = 'button';
+    jump.className = 'article-contents-jump';
+    jump.textContent = 'Contents ↑';
+    jump.setAttribute('aria-label', 'Return to article contents');
+    jump.setAttribute('aria-controls', 'contents-heading');
+    jump.setAttribute('data-pagefind-ignore', 'all');
+    jump.hidden = true;
+    contentsNav.after(jump);
+    let queued = false;
+    function updateContents() {
+      queued = false;
+      if (!contentsNav) return;
+      jump.hidden = contentsNav.getBoundingClientRect().bottom >= 0;
+      let active = -1;
+      for (let i = 0; i < destinations.length; i++) {
+        const heading = destinations[i];
+        if (heading && heading.getClientRects().length && heading.getBoundingClientRect().top <= 96) active = i;
+      }
+      links.forEach((link, i) => {
+        if (i === active) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }
+    function scheduleContents() {
+      if (!queued) { queued = true; requestAnimationFrame(updateContents); }
+    }
+    jump.addEventListener('click', () => {
+      contentsDetails.open = true;
+      contentsSummary.focus({ preventScroll: true });
+      contentsNav.scrollIntoView({ block: 'start' });
+      scheduleContents();
+    });
+    contentsDetails.addEventListener('click', event => {
+      const link = (event.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
+      if (!link || event.defaultPrevented || (event instanceof MouseEvent && (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey))) return;
+      const index = links.indexOf(link);
+      const heading = destinations[index];
+      if (!heading) return;
+      if (narrowContents.matches) contentsDetails.open = false;
+      const panel = heading.closest<HTMLDetailsElement>('details.article-section');
+      if (panel) panel.open = true;
+      // Focus the real heading for keyboard and assistive-technology navigation.
+      // Use the native anchor action so browser history and copyable links remain intact.
+      requestAnimationFrame(() => {
+        heading.setAttribute('tabindex', '-1');
+        heading.focus({ preventScroll: true });
+        heading.scrollIntoView({ block: 'start' });
+        scheduleContents();
+      });
+    });
+    window.addEventListener('scroll', scheduleContents, { passive: true });
+    window.addEventListener('resize', scheduleContents, { passive: true });
+    window.addEventListener('hashchange', scheduleContents);
+    document.querySelectorAll('.article-section').forEach(panel => panel.addEventListener('toggle', scheduleContents));
+    contentsDetails.addEventListener('toggle', scheduleContents);
+    narrowContents.addEventListener('change', event => { contentsDetails.open = !event.matches && links.length <= 12; scheduleContents(); });
+    scheduleContents();
+    contentsNav.dataset.navigationReady = 'true';
+  }
+
+  // UX04: preserve every fact and table row, progressively disclose only lengthy panels.
+  const compactScreen = matchMedia('(max-width: 899px)');
+  const referenceDisclosures: HTMLDetailsElement[] = [];
+  const factsList = document.querySelector<HTMLDListElement>('.article-side > dl');
+  if (factsList) {
+    const rows = Array.from(factsList.children);
+    if (rows.length > 6) {
+      const more = document.createElement('details');
+      more.className = 'article-facts-more';
+      more.open = !compactScreen.matches;
+      const label = document.createElement('summary');
+      label.textContent = 'Additional facts (' + (rows.length - 5) + ')';
+      label.setAttribute('data-pagefind-ignore', 'all');
+      const extra = document.createElement('dl');
+      for (const row of rows.slice(5)) extra.append(row);
+      more.append(label, extra);
+      factsList.after(more);
+      referenceDisclosures.push(more);
+    }
+  }
+  for (const wrapper of document.querySelectorAll<HTMLElement>('.article-table-scroll')) {
+    const table = wrapper.querySelector<HTMLTableElement>('table');
+    if (!table) continue;
+    const count = Array.from(table.tBodies).reduce((total, body) => total + body.rows.length, 0);
+    if (count < 10) continue;
+    const disclosure = document.createElement('details');
+    disclosure.className = 'article-long-table';
+    disclosure.open = !compactScreen.matches;
+    const label = document.createElement('summary');
+    label.textContent = (table.caption?.textContent?.trim() || 'Reference table') + ' (' + count + ' rows)';
+    label.setAttribute('data-pagefind-ignore', 'all');
+    const hint = wrapper.previousElementSibling;
+    wrapper.before(disclosure);
+    disclosure.append(label);
+    if (hint?.classList.contains('article-table-hint')) disclosure.append(hint);
+    disclosure.append(wrapper);
+    referenceDisclosures.push(disclosure);
+  }
+  if (referenceDisclosures.length) {
+    // Preserve reader choice across ordinary resizes; only printing opens every reference.
+    let referencePrintState: boolean[] = [];
+    window.addEventListener('beforeprint', () => {
+      referencePrintState = referenceDisclosures.map(panel => panel.open);
+      referenceDisclosures.forEach(panel => panel.open = true);
+    });
+    window.addEventListener('afterprint', () => referenceDisclosures.forEach((panel, index) => panel.open = referencePrintState[index] ?? panel.open));
+    function revealReferenceFragment() {
+      if (!location.hash) return;
+      let id: string;
+      try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+      const target = document.getElementById(id);
+      const reference = target?.closest<HTMLDetailsElement>('.article-long-table, .article-facts-more');
+      if (reference && target) {
+        reference.open = true;
+        const section = reference.closest<HTMLDetailsElement>('.article-section');
+        if (section) section.open = true;
+        requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
+      }
+    }
+    window.addEventListener('hashchange', revealReferenceFragment);
+    revealReferenceFragment();
+  }
+  document.querySelector<HTMLElement>('.article-layout')?.setAttribute('data-references-ready', 'true');
+
+  // UX05: style explicit curated Markdown hatnotes rather than arbitrary links.
+  for (const paragraph of document.querySelectorAll<HTMLParagraphElement>('.article-body .prose p')) {
+    if (paragraph.children.length !== 1 || paragraph.firstElementChild?.tagName !== 'EM') continue;
+    const emphasis = paragraph.firstElementChild;
+    if (!/^(Main article|Further information): /.test(emphasis.textContent || '') || !emphasis.querySelector('a')) continue;
+    paragraph.classList.add('article-hatnote');
+  }
+  // UX08: search sub-results use the existing stable heading fragments.
+  // Reveal nested reference tables and facts as well as the parent section.
+  function revealSearchDestination() {
+    if (!location.hash) return;
+    let id: string;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    const target = document.getElementById(id);
+    if (!target || !target.closest('.article-layout')) return;
+    for (let node = target.parentElement; node; node = node.parentElement) {
+      if (node instanceof HTMLDetailsElement) node.open = true;
+    }
+    if (target.id === 'article-facts') {
+      document.querySelectorAll<HTMLDetailsElement>('.article-facts-more').forEach(panel => panel.open = true);
+    } else if (target instanceof HTMLHeadingElement && target.closest('.prose')) {
+      const depth = Number(target.tagName.slice(1));
+      const following = (node: Element) => Boolean(target.compareDocumentPosition(node) & Node.DOCUMENT_POSITION_FOLLOWING);
+      const boundary = Array.from(document.querySelectorAll<HTMLHeadingElement>('.prose h2, .prose h3, .prose h4, .prose h5, .prose h6'))
+        .find(heading => following(heading) && Number(heading.tagName.slice(1)) <= depth);
+      for (const table of document.querySelectorAll<HTMLDetailsElement>('.article-long-table')) {
+        if (following(table) && (!boundary || Boolean(table.compareDocumentPosition(boundary) & Node.DOCUMENT_POSITION_FOLLOWING))) table.open = true;
+      }
+    }
+    requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+  }
+  window.addEventListener('hashchange', revealSearchDestination);
+  revealSearchDestination();
 </script>

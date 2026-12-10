@@ -1883,3 +1883,42 @@ for(const id of ["lorraine-voltrune","samuel-tarson","ferida-korilane"]) assert.
 assert.match(await sourceArticle('lorraine-voltrune'),/first Grand Marshal of the Archon Sphere/);
 assert.match(await sourceArticle('samuel-tarson'),/following the \[Second Loretician–Archon War\]/);
 assert.match(await sourceArticle('ferida-korilane'),/standard Armoured Company command appointment remains Captain/);
+
+// UX05: verify section references and preserve original related metadata.
+const ux05Notes = JSON.parse(await readFile(new URL('../sources/editorial/phase-4-hatnotes.json', import.meta.url),'utf8'));
+for (const [id, notes] of Object.entries(ux05Notes.articles)) {
+  const source = await sourceArticle(id);
+  const html = await readFile(new URL('articles/' + id + '/index.html', root), 'utf8');
+  for (const note of notes) {
+    const heading = source.split('\n').find(line => /^#{2,3} /.test(line) && line.replace(/^#{2,3} /,'') === note.heading);
+    assert.ok(heading, id + ': missing heading ' + note.heading);
+    assert.ok(html.includes('<em>' + note.label + ':'), id + ': missing rendered hatnote');
+    const segment = source.split(heading + '\n\n')[1].split(/\n(?=#{2,3} )/)[0];
+    for (const target of note.targets) {
+      assert.ok(segment.includes('/Galatonia/articles/' + target + '/'), id + ': missing section reference ' + target);
+      assert.ok(source.split('\n---\n')[0].split('\n').includes('  - ' + target), id + ': unregistered reference ' + target);
+    }
+  }
+}
+
+// UX06: verify that catalogue data removed from flagship pages remains verbatim in specialist entries.
+const ux06 = JSON.parse(await readFile(new URL('../sources/editorial/phase-4-condensation.json', import.meta.url),'utf8'));
+for (const [id, record] of Object.entries(ux06.articles)) {
+  assert.ok(record.after < record.before, id + ': condensed');
+  const current = await sourceArticle(id);
+  for (const edit of record.edits) if (edit.destination) {
+    const detail = await sourceArticle(edit.destination);
+    for (const row of edit.rows) assert.ok(detail.includes(row), id + ': retained catalogue row');
+  }
+}
+
+// UX07 — preserve stable headings and all existing distinct article and chronology links.
+const ux07 = JSON.parse(await readFile(new URL('../sources/editorial/phase-4-repetition.json', import.meta.url),'utf8'));
+for (const [id, record] of Object.entries(ux07.articles)) {
+  const source = await sourceArticle(id);
+  const articleBody = source.split(/^---$/m)[2];
+  assert.deepEqual(articleBody.split('\n').filter(line=>/^#{2,3} /.test(line)), record.headings);
+  for (const link of record.links) assert.ok(articleBody.includes(link), id + ': preserved link ' + link);
+  assert.ok(record.after < record.before);
+  for (const edit of record.edits) for (const destination of edit.destinations) assert.ok((await sourceArticle(destination)).length > 0);
+}
