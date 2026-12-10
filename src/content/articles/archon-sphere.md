@@ -64,6 +64,9 @@ related:
   - archon-military-manufacturers
   - archon-industrial-supply
   - archon-military-installations
+  - pre-imperial-arkos
+  - twelve-founding-clans
+  - veyrath-system
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -84,6 +87,8 @@ The capital is home to the Fornstein University of Science and [Fornstein Defenc
 The Sphere traces its origins to the Arkos Empire, a civilisation organised around High Elven castles and a racial hierarchy. High Elves occupied the highest position in imperial society, followed by century-lived Elves, Gnomes and Dwarves, with Humans occupying the lowest position.
 
 The inequalities of this system contributed to three civil wars. The [First Arkos Civil War](/Galatonia/history/#event-082) occurred in 376–430 A.Di., followed by the [Second Arkos Civil War](/Galatonia/history/#event-100) in 686–720 A.Di. Resistance grew during the subsequent century.
+
+Arkos developed from ancient Branch sanctuaries and competing Castle domains. The [pre-imperial history](/Galatonia/articles/pre-imperial-arkos/) traces Clan Veyrath's victory in 311–375 A.Di., the [Twelve Founding Clans](/Galatonia/articles/twelve-founding-clans/) and the [Veyrath System](/Galatonia/articles/veyrath-system/) that ultimately became a source of enduring political conflict.
 
 ### Third Arkos Civil War and foundation
 

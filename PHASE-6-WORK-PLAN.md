@@ -37,4 +37,4 @@ Preserve the master chronology, regional atlas geography, all previously approve
 
 ## Current status
 
-AS01 baseline inventory and programme recorded; CI pending. No public article, asset, route or canon changes in this checkpoint. AS02–AS10 not yet started.
+AS01 validated (CI 48521095401). AS02.1: author-approved pre-imperial Arkos canon, four new articles and cross-linked existing entries committed; CI pending. Master timeline remains unchanged; regional historical supplement created. AS02 remains open for subsequent imperial history and civil wars. AS03–AS10 not yet started.

@@ -30,6 +30,8 @@ related:
   - gnomish-historical-chronology
   - dwarven-historical-chronology
   - master-historical-chronology
+  - pre-imperial-arkos
+  - arkosian-castle-clans
 ---
 The **Daelilai** was an ancient Elven political community consisting of loosely affiliated clans governed by a council of High Elves.
 
@@ -91,6 +93,8 @@ The former communities of the Daelilai developed numerous independent political 
 - Independent clan communities.
 
 Their subsequent political development contributed to the emergence of the Arkos Empire and, ultimately, the Archon Sphere following the Third Arkos Civil War.
+
+In the future Arkos region, the [Castle Clans](/Galatonia/articles/arkosian-castle-clans/) preserved local authority after the federation's fragmentation. Competing restorationist, royal, commercial and conquest-based formations failed to establish enduring unity. The [pre-imperial history of Arkos](/Galatonia/articles/pre-imperial-arkos/) distinguishes these experiments from the independent development of Misantha.
 
 ## Historical legacy
 

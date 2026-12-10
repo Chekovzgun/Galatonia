@@ -42,6 +42,7 @@ related:
   - dwarven-historical-chronology
   - mermaid-historical-chronology
   - master-historical-chronology
+  - pre-imperial-arkos
 ---
 The **Age of Catastrophe (650–1 B.A.)** was a prolonged epoch of supernatural danger, displacement and warfare in which mysterious Demons ravaged the Known World. Initially confronted through local resistance, the threat eventually compelled previously hostile civilisations to cooperate. In 30 B.A., the Elven hero [Aurora](/Galatonia/articles/aurora/) united Elven, Human, Gnomish and Dwarven forces alongside participating River Mermaid Matriarchies. Oceanic Mermaid powers fought independently at sea.
 

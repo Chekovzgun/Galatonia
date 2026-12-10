@@ -1,0 +1,47 @@
+---
+title: "Twelve Founding Clans of Arkos"
+summary: "The twelve High Elven Houses constituting the highest families of imperial Arkos."
+section: organisations
+status: canon
+infobox:
+  "Number of founding clans": "12"
+  "Tradition": "High Elven clan-based matriarchy"
+  "Formation period": "311–375 A.Di."
+  "Leading House": "Clan Veyrath"
+related:
+  - arkos-empire
+  - archon-sphere
+  - pre-imperial-arkos
+  - arkosian-castle-clans
+  - veyrath-system
+---
+The **Twelve Founding Clans of Arkos** were the High Elven Houses whose participation in imperial consolidation established the highest families of Arkosian nobility. They were not the only clans possessing Castles or territorial domains.
+
+## Founding families
+
+| Clan | Historical position |
+| --- | --- |
+| Clan Eludo | Founding High Elven House. |
+| Clan Setia | Founding High Elven House. |
+| Clan Frontor | Founding High Elven House. |
+| Clan Garuda | Founding High Elven House. |
+| Clan Gaston | Founding High Elven House. |
+| Clan Veyrath | Victorious House; formalised the governing hierarchy and led imperial consolidation. |
+| Clan Ordelain | Founding High Elven House. |
+| Clan Caldris | Founding High Elven House. |
+| Clan Merenault | Founding High Elven House. |
+| Clan Asterin | Founding High Elven House. |
+| Clan Talvoss | Founding High Elven House. |
+| Clan Evrane | Founding High Elven House. |
+
+## Political settlement
+
+The Houses arose within the matriarchal [Castle tradition](/Galatonia/articles/arkosian-castle-clans/), in which clan authority developed from the protection of a World Tree Branch and its surrounding communities. Their authority predated imperial government; they were not made noble by the Empire.
+
+Clan Veyrath prevailed during the [imperial formation period](/Galatonia/history/#event-076) (311–375 A.Di.). Its settlement preserved local Castle authority within a common imperial political order, drawing upon alliances, negotiated accommodation and the results of military competition. Not all founding Houses entered this arrangement under the same circumstances.
+
+## Place in imperial society
+
+Founding status distinguished the twelve from lesser and subordinate Clans. Their collective position helped make the preservation of the Castle system an enduring concern of imperial politics. The [Veyrath System](/Galatonia/articles/veyrath-system/) established the wider hierarchy of imperial society.
+
+Individual territories, relative precedence, accession terms, heraldry and the names of founding Matriarchs remain unspecified. Nor does founding status alone establish the conduct of each House in the later civil wars or its position in the modern Archon Sphere. The shared name of Clan Garuda and the Garuda Rifles does not establish a historical relationship.

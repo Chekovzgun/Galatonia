@@ -34,6 +34,8 @@ related:
   - human-historical-chronology
   - gnomish-historical-chronology
   - dwarven-historical-chronology
+  - pre-imperial-arkos
+  - veyrath-system
 ---
 The **Great Human Diaspora** describes the widespread dispersal of Human populations following the [Amalgamation](/Galatonia/articles/the-amalgamation/). Humans originated from numerous realities and became the most geographically scattered of the five principal peoples. Many survived as minorities among other peoples, while numerous enclaves were destroyed, enslaved or assimilated.
 
@@ -74,6 +76,8 @@ Human legions contributed to Aurora's alliance against the Demons. Their partici
 Aurora's disappearance was followed by the restoration of earlier political arrangements for many Human communities.
 
 ## Later historical developments
+
+In the future Arkos territories, Castle Clans responded differently to Human settlement, from violence and enslavement to serfdom, service and accommodation. The [Veyrath System](/Galatonia/articles/veyrath-system/) formalised local obligations before becoming an imperial hierarchy. It governed populations with long-established regional histories, not solely newly displaced refugees.
 
 Human political circumstances continued to differ between civilisations. The Arkos Empire maintained a racial hierarchy subordinating Humans. The establishment of the Archon Sphere followed the Empire's third civil war; Algonian assistance contributed to Human enclaves' efforts to improve their position.
 

@@ -3328,6 +3328,116 @@
       "withheld": [
         "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
       ]
+    },
+    "pre-imperial-arkos": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "archon-sphere",
+        "daelilai",
+        "age-of-catastrophe",
+        "great-human-diaspora",
+        "arkosian-castle-clans",
+        "twelve-founding-clans",
+        "veyrath-system"
+      ],
+      "workPackage": "AS02.1 — pre-imperial Arkos",
+      "sources": [
+        {
+          "source": "Author discussion, Phase VI, 10 December 2026",
+          "decision": "Branch defences develop into Clan domains; twelve founding Houses; Veyrath victory and pragmatic origins of stratification; author approved consolidation and delegated deconfliction."
+        },
+        {
+          "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
+          "decision": "Existing chronology anchors retained; regional history expanded."
+        }
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ]
+    },
+    "arkosian-castle-clans": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "high-elves",
+        "world-tree",
+        "daelilai",
+        "arkos-empire",
+        "archon-territories",
+        "pre-imperial-arkos",
+        "twelve-founding-clans",
+        "veyrath-system"
+      ],
+      "workPackage": "AS02.1 — pre-imperial Arkos",
+      "sources": [
+        {
+          "source": "Author discussion, Phase VI, 10 December 2026",
+          "decision": "Branch defences develop into Clan domains; twelve founding Houses; Veyrath victory and pragmatic origins of stratification; author approved consolidation and delegated deconfliction."
+        },
+        {
+          "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
+          "decision": "Existing chronology anchors retained; regional history expanded."
+        }
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ]
+    },
+    "twelve-founding-clans": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "archon-sphere",
+        "pre-imperial-arkos",
+        "arkosian-castle-clans",
+        "veyrath-system"
+      ],
+      "workPackage": "AS02.1 — pre-imperial Arkos",
+      "sources": [
+        {
+          "source": "Author discussion, Phase VI, 10 December 2026",
+          "decision": "Branch defences develop into Clan domains; twelve founding Houses; Veyrath victory and pragmatic origins of stratification; author approved consolidation and delegated deconfliction."
+        },
+        {
+          "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
+          "decision": "Existing chronology anchors retained; regional history expanded."
+        }
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ]
+    },
+    "veyrath-system": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "archon-sphere",
+        "great-human-diaspora",
+        "paradisians",
+        "gnomes",
+        "dwarves",
+        "pre-imperial-arkos",
+        "arkosian-castle-clans",
+        "twelve-founding-clans"
+      ],
+      "workPackage": "AS02.1 — pre-imperial Arkos",
+      "sources": [
+        {
+          "source": "Author discussion, Phase VI, 10 December 2026",
+          "decision": "Branch defences develop into Clan domains; twelve founding Houses; Veyrath victory and pragmatic origins of stratification; author approved consolidation and delegated deconfliction."
+        },
+        {
+          "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
+          "decision": "Existing chronology anchors retained; regional history expanded."
+        }
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ]
     }
   },
   "workPackages": {
@@ -3797,6 +3907,37 @@
       ],
       "withheld": [
         "Detailed Volume Engine internals (combustion engine, airflow augmentation, dedicated mana supply and separate airframe weight reduction) were proposed by the assistant; explicit approval of the complete mechanism could not be recovered. Exact airship gas identities, configurations, payloads, routes, operators and military uses are not established. No new dates assigned; existing master chronology retained. Civilian crop dusting remains a potential application, not an established fleet."
+      ]
+    },
+    "AS02.1": {
+      "newArticles": [
+        "pre-imperial-arkos",
+        "arkosian-castle-clans",
+        "twelve-founding-clans",
+        "veyrath-system"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "archon-sphere",
+        "daelilai",
+        "age-of-catastrophe",
+        "great-human-diaspora",
+        "high-elves",
+        "world-tree",
+        "archon-territories",
+        "paradisians",
+        "gnomes",
+        "dwarves",
+        "history-index"
+      ],
+      "sources": [
+        {
+          "source": "Author approval in current Phase VI discussion",
+          "decision": "All developed concepts and necessary reconciliations adopted; six proposed clan names accepted under broad author instruction; four failed polity names and outcomes added by delegated development."
+        }
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
       ]
     }
   }

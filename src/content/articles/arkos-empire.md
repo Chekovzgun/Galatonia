@@ -31,6 +31,10 @@ related:
   - dwarven-historical-chronology
   - master-historical-chronology
   - archon-military-identity-and-traditions
+  - pre-imperial-arkos
+  - arkosian-castle-clans
+  - twelve-founding-clans
+  - veyrath-system
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -42,9 +46,13 @@ The destruction of the [Daelilai](/Galatonia/articles/daelilai/) fragmented its 
 
 The Empire developed around High Elven castles, establishing a political order distinct from the earlier loose association of Elven clans. The Empire [formed in 311–375 A.Di.](/Galatonia/history/#event-076) through the consolidation of several Daelilai successor territories.
 
+The [pre-imperial history of Arkos](/Galatonia/articles/pre-imperial-arkos/) traces the competing Castle domains and failed successor states. Clan Veyrath prevailed in 311–375 A.Di.; its settlement preserved local Castle authority and recognised the [Twelve Founding Clans](/Galatonia/articles/twelve-founding-clans/) as the highest noble families.
+
 ## Political organisation
 
 The High Elven castle system constituted the foundation of Arkos political organisation. High Elves occupied the highest positions within the imperial racial hierarchy.
+
+The [Arkosian Castle Clans](/Galatonia/articles/arkosian-castle-clans/) originally formed around fortified World Tree Branches. Their territorial authority arose from their protection of surrounding communities and the leadership of High Elven Clan Matriarchs.
 
 ## Racial hierarchy
 
@@ -58,6 +66,8 @@ Arkos society maintained a hierarchy in which racial identity determined social 
 | Lowest | Humans |
 
 Human communities occupied the lowest position within the imperial order. Their political circumstances reflected the broader history of the [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/), during which many Human populations became subordinate to other peoples.
+
+The [Veyrath System](/Galatonia/articles/veyrath-system/) began as a three-tier administrative framework for scarce resources and distinct populations. Its imperial formalisation incorporated Gnomish and Dwarven communities into an intermediate position. Hereditary and legal restrictions entrenched inequality; the original administrative rationale does not erase those consequences.
 
 ## Imperial Formations
 

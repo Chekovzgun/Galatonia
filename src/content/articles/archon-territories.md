@@ -31,6 +31,7 @@ related:
   - rukia
   - mesomaic-coastal-territories
   - archon-maritime-forces
+  - arkosian-castle-clans
 ---
 The **Archon Territories** encompass the central continental region administered by the Archon Sphere.
 
@@ -77,6 +78,8 @@ Some of these successor societies contributed to the subsequent emergence of the
 The [Arkos Empire](/Galatonia/articles/arkos-empire/) developed around a system of High Elven castles.
 
 These castles constituted the foundations of its political organisation, which was characterised by an established racial hierarchy.
+
+The [Castle Clans](/Galatonia/articles/arkosian-castle-clans/) originated in fortified Branch sanctuaries whose settlements became domains under Clan Matriarchs. These centres of authority endured through unsuccessful regional consolidation attempts.
 
 ### Third Arkos Civil War
 

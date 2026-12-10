@@ -2219,3 +2219,18 @@ for(const record of [...le097.edits,...le097.integrations]) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
   for(const event of record.events) assert.ok(le097Events.some(e=>e.id===event));
 }
+
+
+// AS02.1: author-approved regional history supplement; master chronology preserved.
+const as021=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-arkos-foundations.json',import.meta.url),'utf8'));
+assert.equal(as021.clans.length,12);
+assert.equal(new Set(as021.clans).size,12);
+const as021Clans=await sourceArticle('twelve-founding-clans');
+for(const clan of as021.clans) assert.ok(as021Clans.includes('| Clan '+clan+' |'));
+assert.ok(as021Clans.includes('Victorious House'));
+for(const id of as021.newArticles) assert.match(await sourceArticle(id),/^status: canon$/m);
+for(const event of as021.events) assert.ok(canonical.events.some(e=>e.id===event));
+assert.match(await sourceArticle('veyrath-system'),/347 A\.Di\./);
+assert.match(await sourceArticle('veyrath-system'),/not a mature Cradle Parliament/);
+assert.match(await sourceArticle('pre-imperial-arkos'),/311–375 A\.Di\./);
+assert.match(await sourceArticle('pre-imperial-arkos'),/Misantha societies/);
