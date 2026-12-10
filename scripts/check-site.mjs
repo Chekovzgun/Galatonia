@@ -2295,3 +2295,9 @@ const as02132=await sourceArticle('arkosian-articles-of-settlement');
 assert.match(as02132,/negotiated agreement of 430 A.Di./);
 assert.match(as02132,/Retained the Veyrath System/);
 assert.match(as02132,/distinct from the \[Great Settlement\]/);
+
+// AS02.11.1 — standing professional service did not abolish inherited restrictions.
+const as02111=await sourceArticle('arkosian-imperial-formations');
+assert.match(as02111,/predominantly professional standing military/);
+assert.match(as02111,/Territorial obligations, retainer service and voluntary remunerated enlistment/);
+assert.match(as02111,/Purchased commissions were common/);

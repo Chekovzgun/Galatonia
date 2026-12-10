@@ -75,3 +75,5 @@ AS02.5.1 Fornstein CI passed (48541227284). AS02.8.1: limited merit-oriented imp
 AS02.8.1 CI passed (48541879036). AS02.13.1: author-approved principal character of the First Arkos Civil War integrated into one new article and five reciprocal entries; specific settlement and concessions await approval. CI pending.
 
 AS02.13.1 CI passed (48542489279). AS02.13.2: negotiated Arkosian Articles of Settlement of 430 A.Di. established; one new article and five reciprocal integrations. Specific signatories, detailed terms and Second Civil War outcomes remain open. CI pending.
+
+AS02.13.2 CI passed (48543173210). Author requested military service be developed before defining Browncoats and the Second Civil War. AS02.11.1: mixed military origins and gradual professionalisation established; one new article and six related integrations. Terms of service, command, veteran experience and Browncoat origins remain open. CI pending.

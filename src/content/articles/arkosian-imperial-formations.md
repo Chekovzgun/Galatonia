@@ -1,0 +1,54 @@
+---
+title: "Arkosian Imperial Formations"
+summary: "The evolution of Clan military establishments into the predominantly professional standing military of Arkos, retaining aristocratic influence and racial restrictions."
+section: military
+status: canon
+infobox:
+  "Political authority": "Arkos Empire"
+  "Institutional origins": "Castle military establishments"
+  "Development": "Mixed recruitment; increasing professional standing service"
+  "Officer establishment": "Predominantly Elven and aristocratic"
+  "Successor": "Reconstructed Archon Armed Forces"
+related:
+  - arkos-empire
+  - arkosian-castle-clans
+  - arkosian-articles-of-settlement
+  - government-of-arkos
+  - arkosian-peerage
+  - archon-military-identity-and-traditions
+---
+The **Imperial Formations** were the military establishment of the [Arkos Empire](/Galatonia/articles/arkos-empire/). Their origins lay in the military institutions of the Castle domains. Across the imperial period, the Formations evolved towards a predominantly professional standing military while retaining substantial aristocratic influence and racial restrictions.
+
+## Origins and development
+
+Before unification, Castle guards protected ancestral Branches and territorial communities. Noble retinues served individual Houses, while territorial levies supplied personnel through local obligations. Imperial consolidation brought these traditions within a common military establishment without immediately abolishing their Clan-based origins.
+
+The [Arkosian Articles of Settlement](/Galatonia/articles/arkosian-articles-of-settlement/) of 430 A.Di. formalised the contributions required of the Clans for imperial military service. This was an important stage in the consolidation of common obligations. Professionalisation was gradual rather than the consequence of a single reform.
+
+| Historical period | Character of service |
+| --- | --- |
+| Pre-imperial period | Castle guards, noble retinues and territorial levies. |
+| Early imperial period | Clan establishments contributing to common imperial forces. |
+| Following the settlement of 430 A.Di. | Formalised Clan military obligations. |
+| Middle imperial period | Increasing reliance on remunerated professional service. |
+| Later imperial period | Predominantly professional standing formations, with enduring aristocratic influence. |
+
+## Recruitment and professional service
+
+Territorial obligations, retainer service and voluntary remunerated enlistment coexisted as recruitment traditions. Their relative importance changed as the Empire's economy and institutions developed. In the later Empire, standing professional personnel formed the predominant element of the military establishment. This did not establish that territorial service or Clan forces had disappeared.
+
+The precise terms of enlistment, rates of pay, benefits, mobilisation arrangements and conditions of discharge are not established.
+
+## Command and social standing
+
+The officer establishment remained predominantly Elven and closely associated with the [Arkosian peerage](/Galatonia/articles/arkosian-peerage/). Purchased commissions were common. Other peoples generally served in the lower enlisted ranks, although capable and experienced officers also emerged within the aristocratic system.
+
+Professional organisation did not remove the racial and familial barriers to advancement. Enlisted personnel could acquire considerable experience without gaining the opportunities available to members of the established officer class. During the civil wars, portions of the enlisted establishment assisted opposition movements; successive concessions provisionally opened selected appointments to non-Elves.
+
+## Institutional inheritance
+
+The late imperial military provided part of the professional background of the Browncoats, whose predominant element by the Third Arkos Civil War consisted of disaffected former military veterans. The precise origins of their name, veteran organisations and political demands require separate historical development.
+
+Following the collapse of Arkos, suitable former imperial personnel and Browncoat veterans were incorporated into the reconstructed Archon Armed Forces. Purchased commissions and racial restrictions were abolished without discarding useful military experience. See [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/).
+
+Specific formations, ranks, command arrangements, uniforms, service entitlements and military reforms remain to be established.

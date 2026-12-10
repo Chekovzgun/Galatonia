@@ -1,0 +1,28 @@
+{
+  "baseline": "f9cad531c80831530154a3db6082d2f89f17f39b",
+  "authorDecisions": [
+    {
+      "source": "Existing Arkos Empire and Archon military identity articles",
+      "decision": "Preserve aristocratic and racial officer restrictions, purchased commissions, successive limited concessions and integration of former imperial personnel and Browncoat veterans."
+    },
+    {
+      "source": "Author assent, Phase VI AS02.11.1",
+      "decision": "Interpret brief assent as acceptance of proposed mixed recruitment evolving from Castle guards, retinues and levies towards predominantly professional standing service with continued aristocratic influence."
+    }
+  ],
+  "withheld": [
+    "Specific service terms, occupational assignments by race, remuneration, veteran benefits, ranks, formation organisation, reforms and Browncoat origins remain open. No dates beyond established 430 A.Di. settlement assigned."
+  ],
+  "newArticles": [
+    "arkosian-imperial-formations"
+  ],
+  "revisedArticles": [
+    "arkos-empire",
+    "arkosian-castle-clans",
+    "arkosian-articles-of-settlement",
+    "government-of-arkos",
+    "arkosian-peerage",
+    "archon-military-identity-and-traditions"
+  ],
+  "masterTimelineChanges": 0
+}

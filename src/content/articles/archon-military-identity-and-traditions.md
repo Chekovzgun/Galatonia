@@ -25,6 +25,7 @@ related:
   - archon-named-military-formations
   - garuda-rifles
   - 8th-colour-company
+  - arkosian-imperial-formations
 ---
 **Archon military identity and traditions** encompass the common professional culture of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), their historical inheritance and the institutional symbols through which personnel identify with the military. The land, maritime and aerial branches possess distinct professional responsibilities within a unified national institution.
 
@@ -85,3 +86,5 @@ The military's professional identity does not depend upon descent from either th
 ## Selected formation histories
 
 Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [Garuda Rifles](/Galatonia/articles/garuda-rifles/), [8th Colour Company](/Galatonia/articles/8th-colour-company/).
+
+The [Arkosian Imperial Formations](/Galatonia/articles/arkosian-imperial-formations/) had evolved from Clan military establishments into predominantly professional standing forces before the collapse of Arkos. Their professional experience was distinct from the aristocratic and racial restrictions later abolished by the Sphere.

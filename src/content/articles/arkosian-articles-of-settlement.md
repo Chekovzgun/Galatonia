@@ -14,6 +14,7 @@ related:
   - government-of-arkos
   - twelve-founding-clans
   - veyrath-system
+  - arkosian-imperial-formations
 ---
 The **Arkosian Articles of Settlement** were the negotiated agreement of 430 A.Di. that concluded the [First Arkos Civil War](/Galatonia/articles/first-arkos-civil-war/). They clarified the organisation of the newly unified Empire without replacing its fundamental political or racial order. Their principal concessions addressed aristocratic and territorial grievances, leaving the grievances of lower racial strata largely unresolved.
 
@@ -32,6 +33,8 @@ The Articles followed the disputes over taxation, racial privilege and political
 | Racial hierarchy | Retained the Veyrath System, with limited concessions that did not resolve the structural grievances of subordinate populations. |
 
 The settlement did not confer unrestricted sovereignty on the Imperial Matriarch or abolish the constitutional position of the [Twelve Great Clans](/Galatonia/articles/twelve-founding-clans/). Its significance lay in reconciling competing territorial interests sufficiently to preserve and consolidate the Empire.
+
+The formalisation of military obligations formed one stage in the development of the [Imperial Formations](/Galatonia/articles/arkosian-imperial-formations/) from Clan-based establishments towards predominantly professional standing service.
 
 ## Limits and consequences
 

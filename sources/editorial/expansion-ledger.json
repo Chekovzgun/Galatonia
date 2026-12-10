@@ -804,7 +804,8 @@
         "archon-formation-honours",
         "archon-named-military-formations",
         "garuda-rifles",
-        "8th-colour-company"
+        "8th-colour-company",
+        "arkosian-imperial-formations"
       ],
       "workPackage": "E01 A10",
       "sources": [
@@ -3376,7 +3377,8 @@
         "veyrath-system",
         "government-of-arkos",
         "arkosian-peerage",
-        "arkosian-settlements-and-urban-society"
+        "arkosian-settlements-and-urban-society",
+        "arkosian-imperial-formations"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3507,7 +3509,8 @@
         "fornstein",
         "arkosian-imperial-civil-service",
         "first-arkos-civil-war",
-        "arkosian-articles-of-settlement"
+        "arkosian-articles-of-settlement",
+        "arkosian-imperial-formations"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3531,7 +3534,8 @@
         "arkos-empire",
         "veyrath-system",
         "arkosian-settlements-and-urban-society",
-        "arkosian-imperial-civil-service"
+        "arkosian-imperial-civil-service",
+        "arkosian-imperial-formations"
       ],
       "workPackage": "AS02.4 — Arkosian peerage and Clan networks",
       "sources": [
@@ -3661,7 +3665,8 @@
         "arkos-empire",
         "government-of-arkos",
         "twelve-founding-clans",
-        "veyrath-system"
+        "veyrath-system",
+        "arkosian-imperial-formations"
       ],
       "workPackage": "AS02.13.2 — settlement of 430 A.Di.",
       "sources": [
@@ -3676,6 +3681,32 @@
       ],
       "withheld": [
         "Precise treaty text, signatories, individual concessions, fiscal rates and military quotas remain unspecified. No second-war proposals canonised."
+      ]
+    },
+    "arkosian-imperial-formations": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "arkosian-castle-clans",
+        "arkosian-articles-of-settlement",
+        "government-of-arkos",
+        "arkosian-peerage",
+        "archon-military-identity-and-traditions"
+      ],
+      "workPackage": "AS02.11.1 — origins and professionalisation",
+      "sources": [
+        {
+          "source": "Existing Arkos Empire and Archon military identity articles",
+          "decision": "Preserve aristocratic and racial officer restrictions, purchased commissions, successive limited concessions and integration of former imperial personnel and Browncoat veterans."
+        },
+        {
+          "source": "Author assent, Phase VI AS02.11.1",
+          "decision": "Interpret brief assent as acceptance of proposed mixed recruitment evolving from Castle guards, retinues and levies towards predominantly professional standing service with continued aristocratic influence."
+        }
+      ],
+      "withheld": [
+        "Specific service terms, occupational assignments by race, remuneration, veteran benefits, ranks, formation organisation, reforms and Browncoat origins remain open. No dates beyond established 430 A.Di. settlement assigned."
       ]
     }
   },
@@ -4380,6 +4411,32 @@
       ],
       "withheld": [
         "Precise treaty text, signatories, individual concessions, fiscal rates and military quotas remain unspecified. No second-war proposals canonised."
+      ]
+    },
+    "AS02.11.1": {
+      "newArticles": [
+        "arkosian-imperial-formations"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "arkosian-castle-clans",
+        "arkosian-articles-of-settlement",
+        "government-of-arkos",
+        "arkosian-peerage",
+        "archon-military-identity-and-traditions"
+      ],
+      "sources": [
+        {
+          "source": "Existing Arkos Empire and Archon military identity articles",
+          "decision": "Preserve aristocratic and racial officer restrictions, purchased commissions, successive limited concessions and integration of former imperial personnel and Browncoat veterans."
+        },
+        {
+          "source": "Author assent, Phase VI AS02.11.1",
+          "decision": "Interpret brief assent as acceptance of proposed mixed recruitment evolving from Castle guards, retinues and levies towards predominantly professional standing service with continued aristocratic influence."
+        }
+      ],
+      "withheld": [
+        "Specific service terms, occupational assignments by race, remuneration, veteran benefits, ranks, formation organisation, reforms and Browncoat origins remain open. No dates beyond established 430 A.Di. settlement assigned."
       ]
     }
   }
