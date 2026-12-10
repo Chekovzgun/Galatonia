@@ -3555,7 +3555,8 @@
         "arkosian-inquisition",
         "arkosian-fiscal-crisis",
         "imperial-assembly-of-arkos",
-        "great-settlement"
+        "great-settlement",
+        "matriarch-council"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -4205,7 +4206,8 @@
         "great-walkout",
         "government-of-arkos",
         "touran-reforms",
-        "arkosian-fiscal-crisis"
+        "arkosian-fiscal-crisis",
+        "matriarch-council"
       ],
       "workPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
       "sources": [
@@ -4561,7 +4563,8 @@
         "browncoats",
         "arkosian-human-political-movements",
         "imperial-house-civil-war",
-        "great-settlement"
+        "great-settlement",
+        "matriarch-council"
       ],
       "workPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
       "sources": [
@@ -4648,7 +4651,8 @@
         "archon-sphere",
         "government-of-arkos",
         "veyrath-system",
-        "postwar-fate-of-the-great-clans"
+        "postwar-fate-of-the-great-clans",
+        "matriarch-council"
       ],
       "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "sources": [
@@ -4698,6 +4702,31 @@
       ],
       "withheld": [
         "Exact dates, individual censure and sanctions, confiscation inventories, lesser Houses, Branch custodianship arrangements, present-day family fortunes and detailed political or legal implementation remain open."
+      ]
+    },
+    "matriarch-council": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "great-settlement",
+        "government-of-arkos",
+        "imperial-assembly-of-arkos",
+        "arkosian-revolutionary-council"
+      ],
+      "workPackage": "AS02.14.2 — mixed representation and mandatory ratios",
+      "sources": [
+        {
+          "source": "Author approval, AS02.14.2",
+          "decision": "Option C, mixed territorial and community representation, with strict racial ratios to be abided by."
+        },
+        {
+          "source": "Published Archon Sphere article and master chronology",
+          "decision": "Council established with Sphere in 852; represents Elves, Humans, Dwarves and Gnomes; female High Elven Archon presides; Council authorises war and resources."
+        }
+      ],
+      "withheld": [
+        "Exact ratios, separate High Elven and ordinary Elven constituencies, seat count, allocation mechanism, electoral franchise, individual voting weight, institutional representatives, title gender eligibility, Archon's vote and tenure, amendment process and executive structure remain undecided. Proposed 30:25:15:15:15 allocation is not canon."
       ]
     }
   },
@@ -5802,6 +5831,31 @@
       ],
       "withheld": [
         "Exact dates, individual censure and sanctions, confiscation inventories, lesser Houses, Branch custodianship arrangements, present-day family fortunes and detailed political or legal implementation remain open."
+      ]
+    },
+    "AS02.14.2": {
+      "newArticles": [
+        "matriarch-council"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "great-settlement",
+        "government-of-arkos",
+        "imperial-assembly-of-arkos",
+        "arkosian-revolutionary-council"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.14.2",
+          "decision": "Option C, mixed territorial and community representation, with strict racial ratios to be abided by."
+        },
+        {
+          "source": "Published Archon Sphere article and master chronology",
+          "decision": "Council established with Sphere in 852; represents Elves, Humans, Dwarves and Gnomes; female High Elven Archon presides; Council authorises war and resources."
+        }
+      ],
+      "withheld": [
+        "Exact ratios, separate High Elven and ordinary Elven constituencies, seat count, allocation mechanism, electoral franchise, individual voting weight, institutional representatives, title gender eligibility, Archon's vote and tenure, amendment process and executive structure remain undecided. Proposed 30:25:15:15:15 allocation is not canon."
       ]
     }
   }

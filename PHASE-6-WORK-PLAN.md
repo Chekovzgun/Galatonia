@@ -109,3 +109,7 @@ AS02.13.18 CI #290 failed site validation because the new Founding Archon headin
 CI #291 passed core site and baseline checks, desktop and mobile layout checks, but failed reading-mode QA because a seventh flagship infobox fact triggered a mobile disclosure. Corrective maintenance removes the redundant First Archon infobox fact while preserving Tekan's founding narrative and dedicated biography. No validation assertions changed. Revalidation pending.
 
 CI #292 passed (48560695838), including corrected flagship layout. AS02.14.1: six surviving and six dissolved Clan establishments, differentiated postwar censure and non-hereditary civic standing canonised; one new codex and seven revised. Branch custodianship and individual sanctions remain open. CI pending. Next: AS02.14.2 constitutional reconstruction.
+
+## Phase VI Part II — constitutional reconstruction
+
+Part I merged as PR #21 at c79c3fa48c8867ab1723030994442a59c37a213d. Production workflow #294 (48562769822) completed successfully, 313 codices. Part II starts from that published commit and retains the same flexible work plan and publication safeguards. AS02.14.2: author-approved mixed territorial and community representation with strict mandatory racial ratios established in one new Council article and five reciprocal integrations. Exact allocation, separate Elven constituencies, voting, title eligibility and Archon powers withheld pending author decisions. Next: define Council composition. CI pending.

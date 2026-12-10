@@ -2412,3 +2412,10 @@ assert.equal(as02141.outcomes.filter(x=>x.fate.startsWith('Survived')).length,6)
 assert.equal(as02141.outcomes.filter(x=>x.fate==='Dissolved').length,6);
 for(const x of as02141.outcomes) assert.ok(as02141Article.includes('| Clan '+x.clan+' | '+x.fate+' |'));
 assert.match(as02141Article,/did not imply extermination/);
+
+// AS02.14.2 — approved mixed representation and strict ratios; no proposed figures.
+const as02142=await sourceArticle('matriarch-council');
+assert.match(as02142,/mixed territorial and community representation/);
+assert.match(as02142,/strict racial ratios/);
+assert.match(as02142,/precise allocation of seats/);
+assert.ok(!as02142.includes('30:25:15:15:15'));

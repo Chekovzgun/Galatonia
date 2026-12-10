@@ -74,6 +74,7 @@ related:
   - tekan
   - great-settlement
   - postwar-fate-of-the-great-clans
+  - matriarch-council
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -124,6 +125,8 @@ The reconstruction of the military illustrates how the new political order affec
 ### Matriarch Council
 
 The Matriarch Council is the principal governing institution of the Sphere. It comprises representatives of Elves, Humans, Dwarves and Gnomes. Its multiracial composition marks a departure from the High Elven political supremacy of the preceding imperial system.
+
+The [Matriarch Council](/Galatonia/articles/matriarch-council/) combines territorial and community representation, subject to strict mandatory racial ratios. The precise allocations and electoral procedures remain unspecified.
 
 ### Office of the Archon
 
