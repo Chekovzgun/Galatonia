@@ -26,6 +26,10 @@ related:
   - a-31-vigil
   - a-52-longwake
   - a-61-wayfarer
+  - archon-aerial-squadrons-and-flights
+  - archon-aviation-groups
+  - archon-air-station-establishments
+  - archon-aviation-training-establishments
 ---
 The **Archon Aerial Forces** are the aerial warfare branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for air defence, reconnaissance, aerial support and military transportation. Emerging from the early aviation experiments of the late sixteenth century A.Di., the service took shape during the Second Loretician–Archon War, particularly the Air War of 1616 A.Di. By 1762 A.Di., it operates a distinct fleet of propeller-driven aircraft drawing on the Sphere's hybrid Volume Engine tradition, supported by professional flying, engineering and ground personnel.
 
@@ -65,11 +69,22 @@ The service maintains its own professional aviation standards within the common 
 
 ## Organisation
 
-The Aerial Forces distinguish flying formations from the ground establishments necessary to administer and sustain military aviation. Squadrons constitute the principal flying formations; groups provide higher administrative coordination where several squadrons share an institutional responsibility. The size and composition of flying formations vary according to their aircraft and personnel requirements.
+The Aerial Forces distinguish flying formations, ground establishments and training establishments. Aerial Forces Headquarters provides service-wide administration, while squadrons constitute the principal permanent flying formations and groups provide higher administrative coordination. Air stations administer facilities and common support independently of the command of flying formations.
+
+| Formation | Reference organisation | Typical commander |
+| --- | --- | --- |
+| Flight | Three aircraft | Lieutenant |
+| Squadron | Three flights; nine aircraft | Major |
+| Aviation Group | Multiple squadrons | Lieutenant Colonel |
+| Aerial Forces Headquarters | Service headquarters and staff | Senior appointed officer |
+
+The reference flight and squadron arrangements provide a common administrative model; the authorised aircraft and personnel establishments vary according to the role and equipment of the formation. See [Archon Aerial Squadrons and Flights](/Galatonia/articles/archon-aerial-squadrons-and-flights/) and [Archon Aviation Groups](/Galatonia/articles/archon-aviation-groups/).
 
 Airfield establishments are responsible for the administration of aviation facilities and the provision of supporting services. Their personnel are not necessarily counted within a flying squadron. Training establishments maintain aviation instruction and professional qualifications. Technical establishments are concerned with aircraft maintenance, inspection and the continued suitability of equipment for service.
 
 The service authority oversees these establishments under national military policy. It does not reproduce the land forces' platoon-to-corps hierarchy as a universal flying organisation. The same military grades may be used in different professional appointments without implying identical establishment sizes or duties.
+
+Air station and instructional responsibilities are described in [Archon Air Station Establishments](/Galatonia/articles/archon-air-station-establishments/) and [Archon Aviation Training Establishments](/Galatonia/articles/archon-aviation-training-establishments/). Ground staffing is facility-dependent rather than a fixed multiple of aircraft or crew numbers.
 
 ## Personnel and professional qualifications
 

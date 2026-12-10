@@ -350,7 +350,11 @@
         "a-44-stormglass",
         "a-31-vigil",
         "a-52-longwake",
-        "a-61-wayfarer"
+        "a-61-wayfarer",
+        "archon-aerial-squadrons-and-flights",
+        "archon-aviation-groups",
+        "archon-air-station-establishments",
+        "archon-aviation-training-establishments"
       ],
       "workPackage": "E01 A05",
       "sources": [
@@ -476,7 +480,8 @@
         "archon-armed-forces",
         "archon-general-headquarters",
         "archon-infantry-doctrine",
-        "military-institutions"
+        "military-institutions",
+        "archon-aviation-training-establishments"
       ],
       "workPackage": "E01 A08",
       "sources": [
@@ -515,7 +520,8 @@
         "archon-combat-support-company",
         "archon-military-communications",
         "faith-magic",
-        "military-institutions"
+        "military-institutions",
+        "archon-air-station-establishments"
       ],
       "workPackage": "E01 A09",
       "sources": [
@@ -1427,7 +1433,8 @@
         "a-52-longwake",
         "a-61-wayfarer",
         "avren-aeronautical-works",
-        "nessel-and-vale-aviation"
+        "nessel-and-vale-aviation",
+        "archon-aerial-squadrons-and-flights"
       ],
       "workPackage": "AF05 — Aerial Forces aircraft catalogue",
       "sources": [
@@ -1640,6 +1647,101 @@
       ],
       "withheld": [
         "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "archon-aerial-squadrons-and-flights": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-aerial-forces",
+        "archon-military-aircraft",
+        "archon-military-ranks-and-uniforms",
+        "archon-aviation-groups"
+      ],
+      "workPackage": "AF05.2 — aviation organisation",
+      "sources": [
+        {
+          "source": "Existing Aerial Forces, GHQ, ranks, training and support articles",
+          "decision": "Preserve permanent squadron and group concept, independent ground support, shared rank and professional system and GHQ national oversight."
+        },
+        {
+          "source": "Delegated continuation of AF05",
+          "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        }
+      ],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ]
+    },
+    "archon-aviation-groups": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-aerial-forces",
+        "archon-general-headquarters",
+        "archon-aerial-squadrons-and-flights",
+        "archon-air-station-establishments"
+      ],
+      "workPackage": "AF05.2 — aviation organisation",
+      "sources": [
+        {
+          "source": "Existing Aerial Forces, GHQ, ranks, training and support articles",
+          "decision": "Preserve permanent squadron and group concept, independent ground support, shared rank and professional system and GHQ national oversight."
+        },
+        {
+          "source": "Delegated continuation of AF05",
+          "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        }
+      ],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ]
+    },
+    "archon-air-station-establishments": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-aerial-forces",
+        "archon-military-support-institutions",
+        "archon-aviation-groups",
+        "archon-aviation-training-establishments"
+      ],
+      "workPackage": "AF05.2 — aviation organisation",
+      "sources": [
+        {
+          "source": "Existing Aerial Forces, GHQ, ranks, training and support articles",
+          "decision": "Preserve permanent squadron and group concept, independent ground support, shared rank and professional system and GHQ national oversight."
+        },
+        {
+          "source": "Delegated continuation of AF05",
+          "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        }
+      ],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ]
+    },
+    "archon-aviation-training-establishments": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-aerial-forces",
+        "archon-military-training-and-education",
+        "archon-air-station-establishments"
+      ],
+      "workPackage": "AF05.2 — aviation organisation",
+      "sources": [
+        {
+          "source": "Existing Aerial Forces, GHQ, ranks, training and support articles",
+          "decision": "Preserve permanent squadron and group concept, independent ground support, shared rank and professional system and GHQ national oversight."
+        },
+        {
+          "source": "Delegated continuation of AF05",
+          "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        }
+      ],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
       ]
     }
   },

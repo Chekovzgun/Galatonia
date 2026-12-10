@@ -1799,3 +1799,10 @@ const aircraftAF05=await sourceArticle('archon-military-aircraft');
 assert.match(aircraftAF05,/Military aircraft receive the A designation/);
 for(const id of ["a-06-larkspur","a-19-glasswing","a-38-morrow","a-44-stormglass","a-31-vigil","a-52-longwake","a-61-wayfarer"]) assert.ok(aircraftAF05.includes('/Galatonia/articles/'+id+'/'));
 assert.match(await sourceArticle('a-61-wayfarer'),/sixteen passengers/);
+
+// AF05.2 — reference flying formations and distinct air station administration.
+const flyingAF05=await sourceArticle('archon-aerial-squadrons-and-flights');
+assert.match(flyingAF05,/three aircraft per flight and three flights per squadron/);
+assert.match(await sourceArticle('archon-aviation-groups'),/No universal personnel establishment or aircraft total/);
+assert.match(await sourceArticle('archon-air-station-establishments'),/distinguished from an aviation group/);
+assert.match(await sourceArticle('archon-aviation-training-establishments'),/A flying qualification does not itself confer commissioned rank/);

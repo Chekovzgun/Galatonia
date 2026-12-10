@@ -24,6 +24,7 @@ related:
   - a-61-wayfarer
   - avren-aeronautical-works
   - nessel-and-vale-aviation
+  - archon-aerial-squadrons-and-flights
 ---
 The **military aircraft of the Archon Sphere** form the flying equipment of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/). Their lineage extends from the early observation machines of the prewar aviation industry to the specialist fighter, reconnaissance, bomber, training and transport aircraft of 1762 A.Di. The service draws upon the Sphere's hybrid propeller-driven Volume Engine tradition.
 
@@ -46,6 +47,8 @@ Military aircraft receive the A designation. Model numbers identify equipment ra
 | [A-31 Vigil](/Galatonia/articles/a-31-vigil/) | 1738–1762 (ongoing) | Reconnaissance aircraft | Current service |
 | [A-52 Longwake](/Galatonia/articles/a-52-longwake/) | 1746–1762 (ongoing) | Bomber aircraft | Current service |
 | [A-61 Wayfarer](/Galatonia/articles/a-61-wayfarer/) | 1752–1762 (ongoing) | Military transport aircraft | Current service |
+
+The reference nine-aircraft squadron is an administrative model, not a universal fleet allocation. See [Archon Aerial Squadrons and Flights](/Galatonia/articles/archon-aerial-squadrons-and-flights/).
 
 ## Aviation manufacturers
 

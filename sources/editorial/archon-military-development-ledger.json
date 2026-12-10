@@ -466,6 +466,31 @@
       "withheld": [
         "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
       ]
+    },
+    "AF05.2": {
+      "status": "aviation organisation implemented",
+      "newArticles": [
+        "archon-aerial-squadrons-and-flights",
+        "archon-aviation-groups",
+        "archon-air-station-establishments",
+        "archon-aviation-training-establishments"
+      ],
+      "revisedArticles": [
+        "archon-aerial-forces",
+        "archon-general-headquarters",
+        "archon-armed-forces",
+        "archon-military-ranks-and-uniforms",
+        "archon-military-training-and-education",
+        "archon-military-support-institutions",
+        "archon-military-aircraft"
+      ],
+      "decisions": [
+        "Flights: three aircraft, LT; squadron: three flights, nine aircraft, MAJ/CPT/M.Sgt; group: variable squadrons, LTC/MAJ/M.Sgt. Reference appointments only. Aerial Forces Headquarters service administration under GHQ.",
+        "Air stations distinct from flying groups; ground staffing variable; flight instruction and technical education distinct; no new branch ranks."
+      ],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ]
     }
   }
 }
