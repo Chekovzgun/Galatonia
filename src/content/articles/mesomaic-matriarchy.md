@@ -38,13 +38,9 @@ related:
   - mesomaic-military-institutions
   - mermaid-aquatic-military-equipment
 ---
-The **Mesomaic Matriarchy** is the principal political entity of the Oceanic Mermaids, exercising authority over extensive maritime territories and conquered coastal regions of the Known World.
+The **Mesomaic Matriarchy** is the principal political entity of the [Oceanic Mermaids](/Galatonia/articles/oceanic-mermaids/), exercising authority over extensive maritime territories and conquered coastal regions of the Known World. Established in 318 A.Di. through the consolidation of formerly independent packs and maritime powers, it is governed by the Quintessa through a hierarchy of Hexadoras, Quadridoras and Matriarchs.
 
-Governed by a Quintessa supported by successive ranks of subordinate Matriarchs, the Matriarchy developed through the consolidation of formerly independent Oceanic Mermaid packs and maritime powers.
-
-Its political institutions preserve the traditional Mermaid emphasis upon strength, martial superiority and the right to challenge, while regulating these practices through an established hierarchy.
-
-By 1762 A.Di., the Mesomaic Matriarchy remains a major maritime power distinguished by its biological technologies, territorial policies and the political subordination of conquered Human populations.
+Its institutions preserve martial superiority and the right to challenge as foundations of political legitimacy, while regulating succession through the Vote of Pursuance. In 1762 A.Di., the Matriarchy combines living biological infrastructure with industrial technology. Its maritime security policy prioritises established waters and coastal buffers, whose Human populations remain politically subordinate despite their importance to Mesomaic society.
 
 ## Historical origins
 
@@ -58,19 +54,39 @@ Competition between packs gradually produced larger political formations, in whi
 
 This process established the foundations of the hierarchical political organisation that subsequently characterised the Mesomaic Matriarchy.
 
+The [Wars of the Broken Reefs](/Galatonia/history/#event-004) in 6650 B.A. arose from competition over surviving underwater settlements, breeding territories and food sources. Powerful Matriarchs temporarily united subordinate packs, but succession disputes frequently broke their alliances apart. These conflicts established martial supremacy as a foundation of political authority.
+
 ### Maritime consolidation
 
 The development of reef settlements, maritime communities and increasingly extensive territorial formations contributed to the emergence of larger Oceanic political powers.
 
 The Great Oceanic Dominions and the [Wars of the Hundred Matriarchs](/Galatonia/history/#event-018) represent stages of this consolidation.
 
+The [First Great Oceanic Confederations](/Galatonia/history/#event-017) of 4000–3850 B.A. brought multiple packs under powerful rulers while retaining the authority of subordinate Matriarchs over their communities. The Wars of the Hundred Matriarchs (3700–3450 B.A.) reinforced this model. By 1500 B.A., the [Great Deepwater Houses](/Galatonia/history/#event-038) provided greater continuity to maritime political life, although their authority remained dependent upon martial legitimacy rather than unconditional hereditary succession.
+
 Repeated conflicts between competing powers eventually contributed to the establishment of the Mesomaic Matriarchy.
+
+Following the independent Oceanic resistance during the Age of Catastrophe, the [Pact of the Great Depths](/Galatonia/history/#event-073) in 238 A.Di. established a precedent for common supreme authority. The [War of the Seven Deepwater Thrones](/Galatonia/history/#event-075) in 271–305 A.Di. produced a more durable territorial hierarchy, preparing the foundation of the Matriarchy.
 
 ### Establishment of the Matriarchy
 
 The Mesomaic Matriarchy was [formally established in 318 A.Di.](/Galatonia/history/#event-077).
 
 Its establishment represented the consolidation of Oceanic Mermaid political institutions into a more extensive hierarchy headed by a supreme Matriarch known as the Quintessa.
+
+## Age of Catastrophe
+
+During the Age of Catastrophe, Oceanic Mermaids resisted the Demons independently within maritime environments.
+
+Unlike the River Mermaid communities that supported Aurora's land-based alliance, Oceanic Mermaids conducted their own resistance at sea.
+
+The experiences of this conflict contributed to increasingly territorial and Mermaid-supremacist political attitudes.
+
+Following the defeat of the Demons, Oceanic political powers began regarding coastal territories as potential defensive buffers against threats originating from the surface.
+
+These policies subsequently became important characteristics of the Mesomaic Matriarchy.
+
+The [First Oceanic Coastal Occupations](/Galatonia/history/#event-063) in 18 A.Di. preceded the formal establishment of the Matriarchy. Oceanic rulers justified the occupations as protection against future continental threats, while Sofogos communities resisted the seizure of their territory. The competing interests of maritime and terrestrial societies thus predated the centralised Mesomaic state.
 
 ## Political organisation
 
@@ -99,6 +115,8 @@ Their position connects the higher governing authorities with the traditional Ma
 Traditional pack Matriarchs remain an important component of Mesomaic society.
 
 The establishment of the Matriarchy did not abolish the leadership traditions of individual packs. Instead, these traditions were incorporated into a wider political hierarchy.
+
+The [First Great Mesomaic Census](/Galatonia/history/#event-081) in 371 A.Di. assessed underwater territories, coastal possessions and Human populations, strengthening resource allocation and military administration. The hierarchy therefore combined traditional pack leadership with more permanent territorial administration. Its political titles do not by themselves establish corresponding modern military ranks.
 
 ## Succession and the right to challenge
 
@@ -132,17 +150,7 @@ Such announcements allow prospective successors to compete for leadership before
 
 This practice reflects the importance of strength, dignity and martial honour within Mermaid culture.
 
-## Age of Catastrophe
-
-During the Age of Catastrophe, Oceanic Mermaids resisted the Demons independently within maritime environments.
-
-Unlike the River Mermaid communities that supported Aurora's land-based alliance, Oceanic Mermaids conducted their own resistance at sea.
-
-The experiences of this conflict contributed to increasingly territorial and Mermaid-supremacist political attitudes.
-
-Following the defeat of the Demons, Oceanic political powers began regarding coastal territories as potential defensive buffers against threats originating from the surface.
-
-These policies subsequently became important characteristics of the Mesomaic Matriarchy.
+The [Mesomaic Succession Settlement](/Galatonia/history/#event-192) of 1746 A.Di. demonstrates the survival of this custom. A high-ranking Matriarch announced her intended departure, allowing eligible successors to follow the established political and martial procedures. The succession was resolved without requiring her to remain in office indefinitely.
 
 ## Maritime territorial policy
 
@@ -156,6 +164,8 @@ The employment of amphibious organisms and biological transportation systems all
 
 These physiological and technological circumstances help define the geographical extent of Mesomaic territorial ambitions.
 
+The [Doctrine of Established Waters](/Galatonia/history/#event-185), adopted in 1712 A.Di., formally prioritised defence and administration of existing territories. Growing costs of inland operations, the military development of terrestrial powers and the strategic sufficiency of established buffers contributed to the transition towards consolidation. The [Deepwater Security Assessment](/Galatonia/history/#event-198) of 1760 A.Di. reaffirmed these priorities while recognising the capabilities of industrialised surface powers. The [Mesomaic Coastal Territories](/Galatonia/articles/mesomaic-coastal-territories/) are only one part of this wider maritime domain.
+
 ## War of the Seas
 
 In 676 A.Di., the [League of Principalities](/Galatonia/articles/league-of-principalities/) entered into war with the Mesomaic Matriarchy.
@@ -167,6 +177,8 @@ Following its defeat, the League was compelled to pay reparations and surrender 
 These territorial acquisitions expanded the maritime and coastal buffer zones controlled by the Matriarchy.
 
 Continued Mesomaic encroachment contributed to further hostilities and the political decline of the League of Principalities.
+
+The [Great Coastal Displacement](/Galatonia/history/#event-098) of 677–690 A.Di. followed the defeat. Many Sofogos fled inland, while others remained under Mermaid authority. The later formation of Algonia and the continued existence of Human communities in Mesomaic territory represent different consequences of the same historical rupture.
 
 ## Conquered Human populations
 
@@ -184,6 +196,8 @@ Enslaved Humans undertake terrestrial labour and other responsibilities that Mer
 
 The [Coastal Labour Legions](/Galatonia/history/#event-066) were established in 74 A.Di. to administer terrestrial possessions and provide labour and military manpower.
 
+The [Mesomaic Administrative Reforms](/Galatonia/history/#event-119) of 886–921 A.Di. clarified responsibilities of Human commanders in coastal garrisons and terrestrial settlements. The [Coastal Settlement Reforms](/Galatonia/history/#event-166) of 1608 A.Di. responded to growing populations and industrial infrastructure. Human communities acquired increasing economic importance without a corresponding transformation of their political status.
+
 ### Arena trials
 
 Humans who demonstrate exceptional capabilities through arena trials may attain respected positions within Mesomaic military institutions.
@@ -200,6 +214,8 @@ This cultural affiliation exists alongside their continued political and social 
 
 Mesomaic cultural identity is therefore distinct from Oceanic Mermaid ancestry.
 
+The emergence of Mesomaic Human identity is recorded in 175–220 A.Di. Some Humans born under Mermaid rule adopted elements of its martial philosophy and social expectations. By the [growth of Mesomaic Human communities](/Galatonia/history/#event-187) in 1725 A.Di., these communities supplied soldiers, officers, administrators and industrial workers essential to terrestrial possessions. Cultural affiliation and resentment of Mermaid political supremacy could coexist.
+
 ## Technology and industry
 
 The Matriarchy's [technological traditions](/Galatonia/articles/mermaid-biological-technology/) are founded upon the specialised employment and husbandry of marine organisms.
@@ -210,6 +226,8 @@ Subsequent interactions with surface civilisations encouraged the incorporation 
 
 These developments have not eliminated the Matriarchy's distinctive reliance upon living organisms.
 
+Civilian biological husbandry includes cultivation for food, coral architecture and living transportation. The first great reef cities developed in 5800 B.A., and the [Great Coral Restoration](/Galatonia/history/#event-129) of 1042 A.Di. involved extensive underwater habitat cultivation in several Mesomaic settlements. Later industrial development did not erase these older traditions; the [modernisation of the Mesomaic fleet](/Galatonia/history/#event-179) in 1656 A.Di. expanded hybrid biological-mechanical systems while retaining traditional living equipment.
+
 ## Religion
 
 Traditional Mesomaic religion is associated with tidal cycles and the Mermaid pantheon.
@@ -217,6 +235,8 @@ Traditional Mesomaic religion is associated with tidal cycles and the Mermaid pa
 Religious devotion is regarded as a deeply personal matter, with the intention underlying an individual's actions carrying considerable significance.
 
 Martial excellence and the cultivation of coral reefs may both constitute expressions of religious devotion.
+
+Within the [Tidal Pantheon](/Galatonia/articles/tidal-pantheon/), the religious significance of these activities depends upon personal conviction and intention rather than compulsory ritual. Coral cultivation also has practical significance independently of the beliefs of its practitioners.
 
 ### The One-Eyed Serpent
 
@@ -228,11 +248,13 @@ The emergence of the deity remains unexplained.
 
 Its worship constitutes a religious connection between populations otherwise divided by political hierarchy and historical conflict.
 
+The [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) illustrates the emergence of a shared religious tradition across political divisions. Its adherents do not necessarily possess a common political allegiance or equal social standing.
+
 ## International relations
 
 ### Thalassian Concord
 
-The Mesomaic Matriarchy and Thalassian Concord represent distinct traditions of Mermaid political organisation.
+The Mesomaic Matriarchy and [Thalassian Concord](/Galatonia/articles/thalassian-concord/) represent distinct traditions of Mermaid political organisation.
 
 While the Matriarchy possesses a centralised maritime hierarchy, the Concord consists of loosely associated River Mermaid communities.
 

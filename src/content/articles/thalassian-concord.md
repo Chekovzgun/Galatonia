@@ -37,13 +37,9 @@ related:
   - thalassian-military-institutions
   - mermaid-aquatic-military-equipment
 ---
-The **Thalassian Concord** is a loose confederation of River Mermaid communities inhabiting the inland waterways of the Known World.
+The **Thalassian Concord** is a loose confederation of [River Mermaid](/Galatonia/articles/river-mermaids/) communities inhabiting the inland waterways of the Known World. Formally recognised during the Great Peace in 1 B.A., following the defeat of the Demons in the Age of Catastrophe, it provides a collective political identity while preserving the autonomy of individual packs and their Matriarchs. Unlike the centralised hierarchy of the [Mesomaic Matriarchy](/Galatonia/articles/mesomaic-matriarchy/), the Concord has no permanent supreme ruler.
 
-Unlike the centralised political hierarchy of the [Mesomaic Matriarchy](/Galatonia/articles/mesomaic-matriarchy/), the Concord preserves the autonomy of its constituent packs and their respective Matriarchs.
-
-Its collective political identity received formal recognition during the Great Peace following the defeat of the Demons in the Age of Catastrophe.
-
-By 1762 A.Di., communities associated with the Thalassian Concord inhabit waterways within the geographical boundaries of the Misan Republic, maintaining a distinct political and cultural identity.
+In 1762 A.Di., its constituent communities inhabit waterways within the geographical boundaries of the Misan Republic but retain distinct political and cultural identities. Their commercial agreements, alliances and territorial disputes reflect the interests of individual Matriarchies. The Confluence Assembly facilitates negotiation without exercising sovereign authority over its members.
 
 ## Historical origins
 
@@ -65,6 +61,8 @@ These arrangements formed the historical foundations of the Thalassian Concord.
 
 Temporary leagues around important waterways and breeding grounds developed during the [expansion of regional communities](/Galatonia/history/#event-013) in 4800–4200 B.A.
 
+The [First Estuary Disputes](/Galatonia/history/#event-036) of 1750–1550 B.A. brought River and Oceanic Matriarchies into competition over waterways connecting freshwater systems with the sea. A customary distinction between oceanic and riverine spheres of influence developed, reducing some territorial disputes without eliminating local conflict. River Mermaid packs continued to maintain their own leadership and territories.
+
 ## Age of Catastrophe
 
 ### Participation in Aurora's alliance
@@ -74,6 +72,8 @@ During the Age of Catastrophe, River Mermaid communities inhabiting waterways ne
 Other River Mermaid communities determined their participation independently.
 
 The pursuit of martial accolades constituted an important motivation for participating Mermaids, consistent with their traditional emphasis upon strength and martial achievement.
+
+The [Misantha Crisis](/Galatonia/history/#event-054) of 45 B.A. demonstrated the importance of cooperation between terrestrial defenders and River Mermaid Matriarchies when the Demons threatened the river region. Numerous Matriarchies subsequently joined [Aurora's alliance](/Galatonia/history/#event-055) in 30 B.A., retaining many of their own martial traditions within the coalition.
 
 ### Contributions to the allied resistance
 
@@ -102,6 +102,8 @@ Formal diplomatic recognition occurred at the [Great Peace](/Galatonia/history/#
 
 This date represents formal recognition of the Concord rather than necessarily the first emergence of cooperation between River Mermaid communities.
 
+During the [Riverine Alliance Period](/Galatonia/history/#event-084) of 405–450 A.Di., individual Matriarchies negotiated commercial and diplomatic agreements with neighbouring terrestrial powers. The Assembly facilitated consultation but did not acquire sovereign authority through this increased diplomatic activity.
+
 ## Political organisation
 
 ### Confederated communities
@@ -126,6 +128,10 @@ The Confluence Assembly serves as a forum for negotiation among autonomous Matri
 
 The Concord does not constitute a unified government exercising universal authority over all River Mermaids.
 
+Attempts to extend collective authority met resistance. During the [Wars of the Broken Confluence](/Galatonia/history/#event-090) in 503–529 A.Di., several Matriarchies sought greater authority over the Concord, while others opposed them. The conflicts reaffirmed the independence of individual riverine communities. In the [War of the Five Tributaries](/Galatonia/history/#event-145) of 1362 A.Di., the Assembly attempted mediation but could not impose a settlement; the conflict ended through local negotiations.
+
+The [Northern Tributary Conflicts](/Galatonia/history/#event-183) of 1691–1703 A.Di. again demonstrated these limitations. Terrestrial powers intervened through some local alliances, while the Assembly remained a forum for negotiation. During the [Confluence Neutrality Disputes](/Galatonia/history/#event-189) of 1738 A.Di., its members failed to establish a common foreign policy and continued negotiating alliances independently. These events distinguish collective representation from central government. The [Thalassian military institutions](/Galatonia/articles/thalassian-military-institutions/) likewise do not constitute a unified military command.
+
 ## Territorial organisation
 
 River Mermaid communities principally inhabit freshwater environments, including rivers and interconnected inland waterways.
@@ -136,6 +142,8 @@ The Thalassian Concord's geographical presence may overlap with territories clai
 
 Its contemporary association with the Misan Republic represents the most prominent example of this geographical arrangement.
 
+The [Misantha River](/Galatonia/articles/misantha-river/) and its surrounding waterways provide an environment shared by aquatic communities and terrestrial settlements. Territorial disputes therefore concern access to river passages, navigation and fishing rights as well as competing political interests. The independence of particular Matriarchies does not imply a single territorial boundary for the whole Concord.
+
 ## Society and culture
 
 ### Martial traditions
@@ -145,6 +153,8 @@ River Mermaids share the broader Mermaid cultural emphasis upon strength, surviv
 Leadership challenges and the pursuit of martial accomplishments remain important characteristics of their communities.
 
 Their decentralised political organisation allows individual packs to maintain their own arrangements without necessarily adopting the regulated succession institutions of the Mesomaic Matriarchy.
+
+Territorial pack life is rooted in the wider [Mermaid](/Galatonia/articles/mermaids/) tradition of survival and independent leadership. Young Mermaids undergo a period of independent survival after expulsion from their packs; survivors may later rejoin their communities. These shared traditions coexist with variation in the internal arrangements of individual Matriarchies.
 
 ### Succession
 
@@ -160,6 +170,8 @@ River Mermaids share ancestral Mermaid religious traditions.
 
 Religious devotion is regarded as a deeply personal matter, with the intention underlying an individual's actions carrying considerable significance.
 
+The [Tidal Pantheon](/Galatonia/articles/tidal-pantheon/) provides a shared ancestral religious foundation for River and Oceanic Mermaids. Individual conviction and intention, rather than a compulsory uniform ritual, determine the devotional significance of an activity.
+
 ## Economy and technology
 
 River Mermaid [technological traditions](/Galatonia/articles/mermaid-biological-technology/) encompass the specialised employment and husbandry of aquatic organisms.
@@ -168,7 +180,13 @@ Their freshwater environments influence the biological resources available to th
 
 Following the Great Peace, trade, technological exchange and cultural intermingling with other peoples increased.
 
+Regular exchanges predate the Concord's formal recognition. The [Riverine Trading Passages](/Galatonia/history/#event-034) of 1900 B.A. facilitated trade in aquatic biological products and specialised craftsmanship for terrestrial manufactured goods. The [mixed river markets](/Galatonia/history/#event-044) of 900 B.A. developed at locations accessible to both aquatic and terrestrial traders. These arrangements depended on participating Matriarchs and local circumstances.
+
 The development of these relationships distinguishes the historical experience of River Mermaid communities from the historical maritime expansion of Oceanic political powers.
+
+During the [mechanisation of riverine settlements](/Galatonia/history/#event-142) in 1290–1340 A.Di., prosperous communities acquired pumps, construction machinery and transport systems adapted to freshwater environments. Further [riverine mechanisation](/Galatonia/history/#event-162) in 1572–1596 A.Di. integrated industrial equipment with biological cultivation. The resulting hybrid infrastructure varied according to wealth, geography and political priorities.
+
+Industrialisation also created new sources of competition. The [Confluence Industrial Disputes](/Galatonia/history/#event-160) of 1547 A.Di. concerned access to industrial goods and profitable trade routes. Some Matriarchies sought closer terrestrial cooperation, while others sought to restrict foreign commercial influence. The [Second Confluence Trade Expansion](/Galatonia/history/#event-181) of 1674 A.Di. increased local prosperity and access to modern technology without producing a unified commercial policy.
 
 ## International relations
 
@@ -179,6 +197,8 @@ The Thalassian Concord maintains communities within the waterways of the contemp
 The histories of both civilisations are closely associated with the Misantha River, although their political institutions developed independently.
 
 The [Republican River Skirmishes](/Galatonia/history/#event-109) (783–816 A.Di.), [Confluence Trade Agreements](/Galatonia/history/#event-112) (829 A.Di.), [River Wars of Three Currents](/Galatonia/history/#event-125) (981–1014 A.Di.) and [Misantha Border Incidents](/Galatonia/history/#event-196) (1757 A.Di.) document shifting local relationships between Misan and individual Matriarchies.
+
+The passage conflicts of 1100–950 B.A. preceded the Republic itself. After its establishment, Misan increasingly negotiated with individual Matriarchs rather than treating the Concord as a unified state. The 829 A.Di. agreements bound participating Matriarchies alone. During the River Wars of Three Currents, Misan supported selected Mermaid allies while opposing others. As recently as 1757 A.Di., local skirmishes coexisted with peaceful trade and established alliances elsewhere.
 
 Cooperation during the Age of Catastrophe and subsequent cultural exchange represent other aspects of their shared regional history.
 

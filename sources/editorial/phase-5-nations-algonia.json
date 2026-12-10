@@ -1,0 +1,218 @@
+{
+  "baseline": "38bbe5953c71c5dcd05a01d7ec7fcf5bcdb10f75",
+  "article": "algonian-tri-city-kingdom",
+  "before": 762,
+  "after": 1233,
+  "edits": [
+    {
+      "original": "The **Algonian Tri-City Kingdom**, commonly referred to as Algonia, is the sole exclusively Human kingdom of the contemporary Known World. Established by the Hero Algion following the dissolution of the League of Principalities, the Kingdom comprises the cities of Rukia, Sodono and Revitide.\n\nIts continued sovereignty rests partly upon close relationships with the Archon Sphere and Dwarven city-states. Algonia is distinguished by its ideological opposition to Gnomish culture and its emphasis on specialised military capabilities.",
+      "replacement": "The **Algonian Tri-City Kingdom**, commonly referred to as Algonia, is the sole exclusively Human kingdom of the contemporary Known World. Founded by the Hero [Algion](/Galatonia/articles/algion/) in 719 A.Di., it arose from the displacement of Sofogos communities and the dissolution of the League of Principalities. Its territory lies southeast of the Archon Sphere and centres upon the fortified hilltop cities of Rukia, Sodono and Revitide, with Rukia as its capital and an important holy city of Selemina.\n\nIn 1762 A.Di., Algonia retains a political identity centred on Human self-determination, preservation of Sofogos traditions and opposition to Gnomish indenture and culture. Its specialised military tradition and close diplomatic and commercial relationships with the Archon Sphere and Dwarven city-states contribute to its continued sovereignty.",
+      "sources": [
+        "algion",
+        "sofogos",
+        "rukia",
+        "algonian-military-institutions"
+      ],
+      "events": [
+        "event-098",
+        "event-104",
+        "event-105"
+      ],
+      "reason": "Establish geography, historical origin, religion and political character in lead."
+    }
+  ],
+  "integrations": [
+    {
+      "placement": "Algonia traces its political origins",
+      "added": "The coastal principalities developed between 3600 and 2900 B.A., combining maritime commerce, fortifications and naval traditions. Their [formation of the League](/Galatonia/history/#event-024) in 2900–2500 B.A. provided a framework for collective defence under the Principality of Princes, without abolishing the autonomy of individual princes. Rivalry among them complicated coordinated action.",
+      "sources": [
+        "league-of-principalities"
+      ],
+      "events": [
+        "event-019",
+        "event-024"
+      ],
+      "limits": "No new principalities, ports or dynasties."
+    },
+    {
+      "placement": "The League continued to exist after its defeat",
+      "added": "During the [Great Coastal Displacement](/Galatonia/history/#event-098) of 677–690 A.Di., many Sofogos fled the lost coastal territories, while others remained under Mesomaic authority. The surviving League institutions struggled to coordinate the displaced population. The [Inland Encroachment Wars](/Galatonia/history/#event-101) of 691–705 A.Di. brought refugees into conflict with neighbouring Elven and Gnomish powers over territory and settlement rights.",
+      "sources": [
+        "algion",
+        "sofogos",
+        "league-of-principalities"
+      ],
+      "events": [
+        "event-098",
+        "event-101"
+      ],
+      "limits": "Do not imply that all Sofogos fled or Algion participated in earlier conflicts."
+    },
+    {
+      "placement": "[Algion](/Galatonia/articles/algion/) emerged",
+      "added": "The [Campaigns of Algion](/Galatonia/history/#event-103) of 706–714 A.Di. united substantial portions of the displaced Sofogos population, establishing the foundations of a sovereign kingdom. His historical importance lies in that political achievement as well as his military victories.",
+      "sources": [
+        "algion"
+      ],
+      "events": [
+        "event-103"
+      ],
+      "limits": "No precise battles, personal religious affiliation, constitutional title, reign or personal chronology inferred."
+    },
+    {
+      "placement": "The League [dissolved",
+      "added": "During the [consolidation of Algonia](/Galatonia/history/#event-105) in 720–750 A.Di., the new kingdom strengthened its institutions and fortifications, developed close relations with Dwarven city-states and articulated opposition to Gnomish indenture and Human political subordination.",
+      "sources": [
+        "algion",
+        "algonian-military-institutions"
+      ],
+      "events": [
+        "event-105"
+      ],
+      "limits": "No claim that Algion personally instituted every later policy."
+    },
+    {
+      "placement": "Algonia is located southeast",
+      "added": "The three cities belong to one kingdom rather than forming independent sovereign city-states. Rukia has both political and religious importance. Sodono and Revitide share the Kingdom's history of consolidation and fortified settlement. The date 719 A.Di. marks their incorporation into the new kingdom, not a documented foundation date for each city.",
+      "sources": [
+        "rukia",
+        "sodono",
+        "revitide"
+      ],
+      "events": [
+        "event-104",
+        "event-105"
+      ],
+      "limits": "No invented specialisations, city hierarchy beyond Rukia's capital status, or settlement dates."
+    },
+    {
+      "placement": "The Kingdom's historical experience reflects",
+      "added": "The [Sofogos](/Galatonia/articles/sofogos/) originated principally among coastal populations whose traditions combined technology and faith. The loss of coastal territory divided their political circumstances: some became inhabitants of the Algonian kingdom, while others remained under Mesomaic authority. Shared heritage does not establish a single nationality or political allegiance.",
+      "sources": [
+        "sofogos",
+        "algion"
+      ],
+      "events": [
+        "event-098",
+        "event-104"
+      ],
+      "limits": "Avoid conflating Human nationality, ethnicity and religion."
+    },
+    {
+      "placement": "Rukia is the capital and an important holy centre",
+      "added": "[Seleminism](/Galatonia/articles/seleminism/) connects the Kingdom with a religious tradition that predates its foundation. The significance of Rukia as a holy city therefore extends beyond its role as capital. Sofogos ancestry, Algonian citizenship and adherence to Seleminism remain distinct.",
+      "sources": [
+        "seleminism",
+        "rukia"
+      ],
+      "events": [],
+      "limits": "No official state religion, temple, hierarchy or pilgrimage tradition inferred."
+    },
+    {
+      "placement": "The Church of the One-Eyed Serpent represents",
+      "added": "The [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) emerged during the prolonged conflicts between the League and Mesomaic powers. It attracted both Human and Mermaid adherents and remains present in Algonia. Its shared religious following illustrates cultural interaction across political divisions without implying a common political allegiance.",
+      "sources": [
+        "church-of-the-one-eyed-serpent",
+        "sofogos"
+      ],
+      "events": [],
+      "limits": "No precise origin date, religious miracle, founder or theological reconciliation inferred."
+    },
+    {
+      "placement": "These experiences contributed to mutual understanding",
+      "added": "Commercial and diplomatic ties deepened in 890–960 A.Di. as Dwarven industry provided opportunities for trade and technical cooperation. The [strengthening of Algonian–Dwarven friendship](/Galatonia/history/#event-188) in 1734 A.Di. reaffirmed the continued importance of these relationships to Algonian independence.",
+      "sources": [
+        "algonian-military-institutions"
+      ],
+      "events": [
+        "event-120",
+        "event-188"
+      ],
+      "limits": "No formal alliance treaty, shared command or exclusive commercial agreement inferred."
+    },
+    {
+      "placement": "Algonian military development emphasises",
+      "added": "The [development of Algonian specialised forces](/Galatonia/history/#event-124) in 960–1040 A.Di. reflected the limitations of the Kingdom's territory and population. Its military tradition consequently differs from the large permanent establishments of neighbouring powers. See [Algonian Military Institutions](/Galatonia/articles/algonian-military-institutions/) for the historical and institutional context.",
+      "sources": [
+        "algonian-military-institutions"
+      ],
+      "events": [
+        "event-124"
+      ],
+      "limits": "No new unit establishments, classified projects or tactical details."
+    }
+  ],
+  "originalHeadings": [
+    "## Historical origins",
+    "### Collapse of the League of Principalities",
+    "### Hero Algion",
+    "## Geography and constituent cities",
+    "## Political organisation",
+    "## Population and culture",
+    "## Religion",
+    "## International relations",
+    "### Archon Sphere",
+    "### Dwarven city-states",
+    "### Gnomish civilisation",
+    "### Mesomaic Matriarchy",
+    "## Military institutions and technology",
+    "## Contemporary significance"
+  ],
+  "currentHeadings": [
+    "## Historical origins",
+    "### Collapse of the League of Principalities",
+    "### Hero Algion",
+    "## Geography and constituent cities",
+    "## Political organisation",
+    "## Population and culture",
+    "## Religion",
+    "## International relations",
+    "### Archon Sphere",
+    "### Dwarven city-states",
+    "### Gnomish civilisation",
+    "### Mesomaic Matriarchy",
+    "## Military institutions and technology",
+    "## Contemporary significance"
+  ],
+  "originalLinks": [
+    "/Galatonia/articles/algion/",
+    "/Galatonia/articles/algonian-military-equipment/",
+    "/Galatonia/articles/league-of-principalities/",
+    "/Galatonia/articles/revitide/",
+    "/Galatonia/articles/rukia/",
+    "/Galatonia/articles/sodono/",
+    "/Galatonia/history/#event-097",
+    "/Galatonia/history/#event-104"
+  ],
+  "newContextualLinks": [
+    "/Galatonia/articles/algonian-military-institutions/",
+    "/Galatonia/articles/church-of-the-one-eyed-serpent/",
+    "/Galatonia/articles/seleminism/",
+    "/Galatonia/articles/sofogos/",
+    "/Galatonia/history/#event-024",
+    "/Galatonia/history/#event-098",
+    "/Galatonia/history/#event-101",
+    "/Galatonia/history/#event-103",
+    "/Galatonia/history/#event-105",
+    "/Galatonia/history/#event-124",
+    "/Galatonia/history/#event-188"
+  ],
+  "originalTableRows": [
+    "| --- | --- |",
+    "| City | Historical significance |",
+    "| [Revitide](/Galatonia/articles/revitide/) | Constituent city of the Kingdom |",
+    "| [Rukia](/Galatonia/articles/rukia/) | Capital of Algonia; holy city associated with Selemina |",
+    "| [Sodono](/Galatonia/articles/sodono/) | Constituent city of the Kingdom |"
+  ],
+  "chronologySource": "src/data/timeline.json",
+  "decisions": [
+    "Retain existing historical-first organisation and all city table rows.",
+    "Foreground displaced coastal populations, sovereignty, religious plurality and diplomatic relationships.",
+    "No new monarchs, dynasties, city roles, religious practices, quotations or artwork."
+  ],
+  "deferred": [
+    "Individual city economies and customs beyond known lore",
+    "Political succession and contemporary ruler",
+    "Original artwork recovery"
+  ]
+}

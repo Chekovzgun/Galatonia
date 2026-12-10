@@ -1,0 +1,198 @@
+{
+  "baseline": "89edb81601081c7d5640494298ab9ca9e715a701",
+  "article": "magic-and-mana",
+  "before": 852,
+  "after": 1498,
+  "edits": [
+    {
+      "original": "**Magic and mana** are fundamental elements of the Known World's cultures, natural environment and technological development. The magical system distinguishes four disciplines: Incantation Magic, Formulaic Magic, Inked Magic and Faith Magic.\n\nThese disciplines differ in the means by which magical effects are produced. They coexist with ancestral cultural practices and the industrial application of magic. By 1762 A.Di., conventional machinery, magical engineering, golems and extraordinary metallurgy operate alongside one another.",
+      "replacement": "**Magic and mana** are fundamental elements of the Known World's cultures, natural environment and technological development. Mana occurs within living individuals and in their surroundings, while the four magical disciplines differ in the means by which magical effects are produced: Incantation Magic employs spoken words, Formulaic Magic manipulates the world through equations, Inked Magic retains magical attributes in prepared writing, and Faith Magic channels divine power.\n\nIn 1762 A.Di., these disciplines coexist with ancestral cultural practices, conventional machinery and extraordinary metallurgy. The development of artificial mana storage and regulated magical inscriptions permits technological applications beyond the immediate capacity of an individual practitioner. Such equipment remains dependent upon its mana supply, manufacturing requirements and the expertise necessary to produce and operate it.",
+      "sources": [
+        "mana",
+        "incantation-magic",
+        "formulaic-magic",
+        "inked-magic",
+        "faith-magic",
+        "mana-containers"
+      ],
+      "events": [],
+      "reason": "Lead explains mechanisms, distinguishes magical storage from creation and introduces constraints."
+    }
+  ],
+  "integrations": [
+    {
+      "placement": "Ambient mana exists naturally in the air.",
+      "added": "The renewal of internal mana does not imply immediate recovery, and the continued presence of ambient mana does not guarantee a sufficiently concentrated supply for industrial purposes. Mana density varies between the air and ground, and inorganic materials possess distinguishable mana signatures. These differences provide the basis of Loretician [mana density mapping](/Galatonia/articles/mana-density-mapping/), which uses Formulaic Magic to collect geographical information and Aux computing to interpret it.",
+      "sources": [
+        "mana",
+        "mana-density-mapping"
+      ],
+      "events": [],
+      "limits": "No numerical reserves, universal recovery rates or environmental measurements."
+    },
+    {
+      "placement": "The ordinary Elves possessed traditions of incantation magic",
+      "added": "The spoken incantation supplies the means of directing the intended effect; the practitioner's own mana supplies its energy. The finite nature of internal reserves limits repeated casting, irrespective of the practitioner's knowledge of the words. The symptoms of mana depletion do not necessarily occur in a fixed sequence.",
+      "sources": [
+        "incantation-magic",
+        "mana"
+      ],
+      "events": [
+        "event-001"
+      ],
+      "limits": "No quantified spell costs or universal recovery schedules."
+    },
+    {
+      "placement": "A fireball cast through Formulaic Magic",
+      "added": "The formulaic method exchanges the direct reliance on internal mana for more demanding mathematical representation and precise interaction with surrounding mana. This explains its different requirements without implying that it eliminates personal mana expenditure. Formulaic Magic emerged after the Amalgamation, unlike ancestral Elven incantation traditions; its precise date of origin and original inventor remain unknown.",
+      "sources": [
+        "formulaic-magic",
+        "incantation-magic"
+      ],
+      "events": [
+        "event-002"
+      ],
+      "limits": "No invented discoverer, historical motivation, exact equation or general efficiency ratio."
+    },
+    {
+      "placement": "An advanced application, [Formulaic Computation]",
+      "added": "Formulaic Computation and the [Aux Computer](/Galatonia/articles/aux-computer/) perform distinct functions. The former depends upon a practitioner directing mathematical processing through mana; the latter employs prepared inscriptions to store, retrieve, process and exchange written information. Neither independently acquires knowledge or exercises judgement. Mana density mapping illustrates how formulaic practitioners and inscription-based equipment can perform complementary tasks without employing the same mechanism.",
+      "sources": [
+        "formulaic-computation",
+        "mana-density-mapping"
+      ],
+      "events": [],
+      "limits": "No invented computing capabilities, autonomous intelligence or conflation of sensing with computation."
+    },
+    {
+      "placement": "The discipline has applications in magical engineering.",
+      "added": "Inked Magic separates preparation of an effect from its subsequent activation. The prepared inscription retains the necessary magical attributes rather than providing an inexhaustible supply of mana. Some applications require continuous input: [weight-reduction technology](/Galatonia/articles/weight-reduction-technology/) is used widely in civilian and industrial equipment, but its operation remains dependent upon the supply of mana. Although both employ inscriptions, Inked Magic and the Dwarven tradition of Runic Smithing have distinct historical origins and technical practices.",
+      "sources": [
+        "inked-magic",
+        "weight-reduction-technology",
+        "dwarven-manufacturing-and-metallurgy"
+      ],
+      "events": [
+        "event-074"
+      ],
+      "limits": "No assumed zero-cost activation, identical efficiency, or conflation of inscriptions with Runic Smithing."
+    },
+    {
+      "placement": "Faith Magic is closely associated",
+      "added": "The [Book of All Things](/Galatonia/articles/book-of-all-things/) describes the convergence of previously separate realities during the Amalgamation. Surviving deities lost varying degrees of power, which accounts for differences in the potency of divine-conduit magic. The documented examples of Gorgos and Selemina do not establish equivalent powers for other deities. Within the Archon Armed Forces, independently seconded Faith Healers assist conventional surgeons, illustrating the coexistence of magical and conventional medical practice without establishing the deities or identical capabilities of those practitioners.",
+      "sources": [
+        "faith-magic"
+      ],
+      "events": [
+        "event-002"
+      ],
+      "limits": "No new gods, divine effects, healing mechanism or claim that worship alone confers magical ability."
+    },
+    {
+      "placement": "These ancestral practices are distinct cultural traditions",
+      "added": "Similarly, the three ancestral Dwarven arts belong to an established manufacturing tradition. Runic Smithing imparts attributes through inscriptions, Mana Imbuement introduces mana during forging, and Composite Smithing combines materials through specialised craftsmanship. Mechanisation assists supporting operations, while extraordinary manufacture still requires qualified Dwarven participation at specialised stages. These arts do not constitute additional disciplines within the four-discipline magical classification. See [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/) for their industrial context.",
+      "sources": [
+        "dwarven-manufacturing-and-metallurgy"
+      ],
+      "events": [
+        "event-005",
+        "event-094"
+      ],
+      "limits": "No invented fifth discipline or arts-free Dwarven manufacturing system."
+    },
+    {
+      "placement": "Re-seeding a ley line requires releasing",
+      "added": "Storage, charging and regulation serve different functions. A container retains mana supplied through an established charging method; Inked Magic and Dwarven-made mechanical systems regulate the flow of stored mana to equipment. A continuous effect depends upon continued supply, rather than the inscription alone. The relative speed of charging by mages must be considered alongside the physiological limitations of their internal reserves, while natural mana conversion and ley-line extraction have their own resource constraints.",
+      "sources": [
+        "mana-containers",
+        "ley-lines",
+        "weight-reduction-technology"
+      ],
+      "events": [],
+      "limits": "No invented capacity, pricing, recharge time, conversion efficiency or extraction regulation."
+    },
+    {
+      "placement": "The contemporary [technological landscape]",
+      "added": "The commercial demand for mana-handling equipment is illustrated by [Alderwick Energy Instruments](/Galatonia/articles/alderwick-energy-instruments/), founded in the Archon Sphere in 1652 A.Di. It began as a workshop for industrial measurement and mana-handling equipment and supplies containers and industrial regulators to civilian and military customers. The production of storage equipment does not itself create mana. Its use in industry demonstrates the distinction between magical knowledge, the manufacture of equipment and the acquisition of the resource necessary to operate it.",
+      "sources": [
+        "alderwick-energy-instruments",
+        "mana-containers"
+      ],
+      "events": [],
+      "limits": "No new manufacturer, production volumes, monopoly or invented resource economics."
+    }
+  ],
+  "originalHeadings": [
+    "## Mana",
+    "## The four magical disciplines",
+    "### Incantation Magic",
+    "### Formulaic Magic",
+    "### Inked Magic",
+    "### Faith Magic",
+    "## Ancestral magical traditions",
+    "## Mana storage and acquisition",
+    "## Magic and technology"
+  ],
+  "currentHeadings": [
+    "## Mana",
+    "## The four magical disciplines",
+    "### Incantation Magic",
+    "### Formulaic Magic",
+    "### Inked Magic",
+    "### Faith Magic",
+    "## Ancestral magical traditions",
+    "## Mana storage and acquisition",
+    "## Magic and technology"
+  ],
+  "originalLinks": [
+    "/Galatonia/articles/elves/",
+    "/Galatonia/articles/faith-magic/",
+    "/Galatonia/articles/formulaic-computation/",
+    "/Galatonia/articles/formulaic-magic/",
+    "/Galatonia/articles/gnomes/",
+    "/Galatonia/articles/high-elves/",
+    "/Galatonia/articles/incantation-magic/",
+    "/Galatonia/articles/inked-magic/",
+    "/Galatonia/articles/ley-lines/",
+    "/Galatonia/articles/mana-containers/",
+    "/Galatonia/articles/mana/",
+    "/Galatonia/articles/paradisians/",
+    "/Galatonia/articles/religion-and-pantheons/",
+    "/Galatonia/articles/science-and-technology/",
+    "/Galatonia/history/#event-074",
+    "/Galatonia/history/#event-094",
+    "/Galatonia/history/#event-128"
+  ],
+  "newContextualLinks": [
+    "/Galatonia/articles/alderwick-energy-instruments/",
+    "/Galatonia/articles/aux-computer/",
+    "/Galatonia/articles/book-of-all-things/",
+    "/Galatonia/articles/dwarven-manufacturing-and-metallurgy/",
+    "/Galatonia/articles/mana-density-mapping/",
+    "/Galatonia/articles/weight-reduction-technology/"
+  ],
+  "originalTableRows": [
+    "| --- | --- |",
+    "| --- | --- |",
+    "| Charging method | Established characteristics |",
+    "| Direct mage charging | Fastest method, commonly involving multiple mages. |",
+    "| Discipline | Established mechanism |",
+    "| Ley-line extraction | The most popular method of charging containers. |",
+    "| Natural mana conversion | Possible, but takes a long time. |",
+    "| [Faith Magic](/Galatonia/articles/faith-magic/) | Prayer or ritual enables worshippers to act as conduits for divine power. |",
+    "| [Formulaic Magic](/Galatonia/articles/formulaic-magic/) | Mathematical equations permit manipulation of surrounding mana using the practitioner's own mana. |",
+    "| [Incantation Magic](/Galatonia/articles/incantation-magic/) | Spoken words produce effects using sufficient internal mana. |",
+    "| [Inked Magic](/Galatonia/articles/inked-magic/) | Writing imbued with mana retains a spell's memory or attributes for later activation. |"
+  ],
+  "chronologySource": "src/data/timeline.json",
+  "decisions": [
+    "Retain four-discipline framework and existing example spell and charging tables.",
+    "Explain trade-offs between mana expenditure and expertise, preparation and activation, and charging and regulation.",
+    "Use established civilian applications and an existing commercial enterprise to illustrate resource constraints.",
+    "Distinguish ancestral traditions and Dwarven arts from the four magical mechanisms."
+  ],
+  "deferred": [
+    "Approved technical illustrations",
+    "Unestablished mana units, costs, exact invention dates and quantitative efficiencies"
+  ]
+}

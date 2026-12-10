@@ -1,0 +1,129 @@
+{
+  "baseline": "be21ab0da005f43f98233c4b216e8b5382a0f97b",
+  "article": "archon-armed-forces",
+  "before": 4170,
+  "after": 4462,
+  "records": [
+    {
+      "placement": "Enlisted personnel develop their professional qualifications",
+      "added": "For a volunteer, military life begins with common recruit education in discipline, regulations, safety and personal administration, followed by instruction for a particular occupation. Experienced enlisted personnel may develop technical expertise without seeking a commission, or prepare for leadership and responsibility for others. Their qualifications and appointments are recorded separately from rank, including experience relevant to a return to civilian life.",
+      "sources": [
+        "archon-enlisted-career-progression",
+        "archon-military-personnel-and-recruitment"
+      ],
+      "limits": "No universal daily routine, promotion timetable or guaranteed civilian accreditation implied."
+    },
+    {
+      "placement": "Enlisted and commissioned personnel maintain separate shoulder insignia",
+      "added": "Individual formations give this shared heritage a more local character. The [8th Colour Company](/Galatonia/articles/8th-colour-company/) passes its colours between successive commanders, symbolising the continuity of the company beyond any one officer. The [11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/), known as the Old Roots, emphasise enlisted mentorship and the transmission of knowledge to newer members. The Kestrels remember the contributions of ground personnel alongside those of their aviators, while the [6th Lockkeepers Flotilla](/Galatonia/articles/6th-lockkeepers-flotilla/) takes pride in the knowledge and dependable service required to keep inland waterways navigable.",
+      "sources": [
+        "8th-colour-company",
+        "11th-rodrot-rifles",
+        "14th-kestrel-squadron",
+        "6th-lockkeepers-flotilla"
+      ],
+      "limits": "Formation-specific customs, not universally prescribed ceremonies; no claim of civilian jurisdiction or ownership of waterways."
+    },
+    {
+      "placement": "Individual formations give this shared heritage",
+      "added": "The Aureate Shield, the Sphere's highest gallantry decoration, recognises extraordinary courage in grave danger. Other distinctions acknowledge technical and professional contributions as well as courage. In 1758 A.Di., the Human medical specialist Second Sergeant [Elara Renn](/Galatonia/articles/elara-renn/) contributed to rescue and treatment after a serious military transport accident. She received the Silver Lantern for exceptional service in preserving life, an example of recognition beyond wartime combat and commissioned leadership.",
+      "sources": [
+        "archon-military-honours-and-decorations",
+        "elara-renn"
+      ],
+      "limits": "No accident location, casualty count, automatic promotion or invented act of gallantry."
+    },
+    {
+      "placement": "The Aureate Shield, the Sphere's highest",
+      "added": "The [campaign and service medals](/Galatonia/articles/archon-campaign-and-service-medals/) distinguish sustained service and campaign participation from individual decorations. The Medal of the First Bond recognises honourable completion of the initial five-year obligation; the Musket War and Iron War Service Medals recall qualifying service in the two Loretician–Archon Wars. Collective distinctions, including the Golden Banner Citation and Roll of Service, belong to the formation rather than its commander alone. [Formation honours](/Galatonia/articles/archon-formation-honours/) preserve collective achievement and documented lineage without transferring earlier members' personal decorations to their successors.",
+      "sources": [
+        "archon-campaign-and-service-medals",
+        "archon-formation-honours"
+      ],
+      "limits": "No invented eligibility thresholds, award institution dates, order of precedence or awards to named formations."
+    }
+  ],
+  "originalLinks": [
+    "/Galatonia/articles/14th-kestrel-squadron/",
+    "/Galatonia/articles/27th-assault-company/",
+    "/Galatonia/articles/archon-aerial-forces/",
+    "/Galatonia/articles/archon-armoured-battalion/",
+    "/Galatonia/articles/archon-armoured-vehicles/",
+    "/Galatonia/articles/archon-artillery-battalion/",
+    "/Galatonia/articles/archon-corps-and-field-army-headquarters/",
+    "/Galatonia/articles/archon-corps-sustainment-regiment/",
+    "/Galatonia/articles/archon-division/",
+    "/Galatonia/articles/archon-divisional-support-regiment/",
+    "/Galatonia/articles/archon-enlisted-career-progression/",
+    "/Galatonia/articles/archon-general-headquarters/",
+    "/Galatonia/articles/archon-infantry-battalion/",
+    "/Galatonia/articles/archon-infantry-company/",
+    "/Galatonia/articles/archon-infantry-doctrine/",
+    "/Galatonia/articles/archon-land-forces/",
+    "/Galatonia/articles/archon-maritime-forces/",
+    "/Galatonia/articles/archon-military-aircraft/",
+    "/Galatonia/articles/archon-military-communications/",
+    "/Galatonia/articles/archon-military-equipment/",
+    "/Galatonia/articles/archon-military-historical-figures/",
+    "/Galatonia/articles/archon-military-honours-and-decorations/",
+    "/Galatonia/articles/archon-military-identity-and-traditions/",
+    "/Galatonia/articles/archon-military-installations/",
+    "/Galatonia/articles/archon-military-personnel-and-recruitment/",
+    "/Galatonia/articles/archon-military-ranks-and-uniforms/",
+    "/Galatonia/articles/archon-military-support-institutions/",
+    "/Galatonia/articles/archon-military-training-and-education/",
+    "/Galatonia/articles/archon-military-watercraft/",
+    "/Galatonia/articles/archon-named-military-formations/",
+    "/Galatonia/articles/archon-regiment/",
+    "/Galatonia/articles/archon-specialised-support-battalions/",
+    "/Galatonia/articles/archon-sphere/",
+    "/Galatonia/articles/archon-standard-infantry-platoon/",
+    "/Galatonia/articles/archon-waterway-commands/",
+    "/Galatonia/articles/arkos-empire/",
+    "/Galatonia/articles/celene-arkwright/",
+    "/Galatonia/articles/edric-veyr/",
+    "/Galatonia/articles/fa-97-pattern-landship/",
+    "/Galatonia/articles/first-loretician-archon-war/",
+    "/Galatonia/articles/galatonia-in-1762/",
+    "/Galatonia/articles/garuda-rifles/",
+    "/Galatonia/articles/levina-lorkurt/",
+    "/Galatonia/articles/lorraine-voltrune/",
+    "/Galatonia/articles/maereth-voss/",
+    "/Galatonia/articles/military-transport-and-mechanisation/",
+    "/Galatonia/articles/powered-aviation/",
+    "/Galatonia/articles/radio-communications/",
+    "/Galatonia/articles/richvern-military-academy/",
+    "/Galatonia/articles/samuel-tarson/",
+    "/Galatonia/articles/science-and-technology/",
+    "/Galatonia/articles/second-loretician-archon-war/",
+    "/Galatonia/history/#event-082",
+    "/Galatonia/history/#event-100",
+    "/Galatonia/history/#event-114",
+    "/Galatonia/history/#event-115",
+    "/Galatonia/history/#event-116",
+    "/Galatonia/history/#event-126",
+    "/Galatonia/history/#event-131",
+    "/Galatonia/history/#event-135",
+    "/Galatonia/history/#event-140",
+    "/Galatonia/history/#event-141",
+    "/Galatonia/history/#event-161",
+    "/Galatonia/history/#event-163",
+    "/Galatonia/history/#event-165",
+    "/Galatonia/history/#event-167",
+    "/Galatonia/history/#event-170",
+    "/Galatonia/history/#event-171",
+    "/Galatonia/history/#event-172",
+    "/Galatonia/history/#event-174",
+    "/Galatonia/history/#event-182",
+    "/Galatonia/history/#event-186"
+  ],
+  "newContextualLinks": [
+    "/Galatonia/articles/11th-rodrot-rifles/",
+    "/Galatonia/articles/6th-lockkeepers-flotilla/",
+    "/Galatonia/articles/8th-colour-company/",
+    "/Galatonia/articles/archon-campaign-and-service-medals/",
+    "/Galatonia/articles/archon-formation-honours/",
+    "/Galatonia/articles/elara-renn/"
+  ],
+  "scope": "Existing canon only. No changed frontmatter, related metadata, headings, table rows or dates; no invented customs in public prose."
+}

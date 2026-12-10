@@ -365,3 +365,19 @@ footer > div { flex-wrap: wrap; }
 #search .pagefind-ui__result-link { overflow-wrap: anywhere; }
 #search mark { color: var(--ink); background: var(--tint); text-decoration: underline; text-underline-offset: .12em; }
 .article-body .prose :is(h2,h3,h4,h5,h6):target, .article-side h2:target { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+
+/* LE02: retain former subsection links when the pilot groups related topics. */
+.article-contents .nested-deep { margin-inline-start: 1.8rem; padding-inline-start: .55rem; }
+
+/* LE06: self-contained editorial figures, independent of the gallery and scripts. */
+.prose figure.article-illustration { box-sizing:border-box; max-width:32rem; margin:1.3rem auto; padding:.65rem; border:1px solid var(--line); background:var(--surface); border-radius:.25rem; scroll-margin-top:1rem; break-inside:avoid; }
+.prose figure.article-illustration img { display:block; width:100%; height:auto; max-width:100%; margin:0 auto; border-radius:.15rem; }
+.prose figure.article-illustration figcaption { font:normal .9rem/1.5 var(--sans); color:var(--muted); margin:.65rem .2rem .1rem; overflow-wrap:anywhere; }
+@media(max-width:899px) { .prose figure.article-illustration { padding:.4rem; margin:1rem auto; } }
+
+/* LE07: readable historical quotations and conventional source lines. */
+.prose .historical-quotation { margin:1.2rem auto; max-width:40rem; padding:1rem; border-inline-start:3px solid var(--line); background:var(--tint); break-inside:avoid; }
+.prose .historical-quotation blockquote { margin:0; padding:0; border:0; font:italic 1.15rem/1.55 var(--serif); }
+.prose .historical-quotation blockquote p { margin:0; }
+.prose .historical-quotation figcaption { margin-top:.75rem; padding-top:.55rem; border-top:1px solid var(--line); font:normal .875rem/1.5 var(--sans); color:var(--muted); overflow-wrap:anywhere; }
+@media(max-width:899px) { .prose .historical-quotation { padding:.8rem; } .prose .historical-quotation blockquote { font-size:1.05rem; } }

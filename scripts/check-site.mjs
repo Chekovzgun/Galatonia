@@ -1917,8 +1917,305 @@ const ux07 = JSON.parse(await readFile(new URL('../sources/editorial/phase-4-rep
 for (const [id, record] of Object.entries(ux07.articles)) {
   const source = await sourceArticle(id);
   const articleBody = source.split(/^---$/m)[2];
-  assert.deepEqual(articleBody.split('\n').filter(line=>/^#{2,3} /.test(line)), record.headings);
+  if (id === 'archon-armed-forces') {
+    const migration = JSON.parse(await readFile(new URL('../sources/editorial/phase-5-aaf-structure.json', import.meta.url),'utf8'));
+    assert.deepEqual(migration.legacyHeadings.map(item=>item.original),record.headings);
+    assert.deepEqual(articleBody.split('\n').filter(line=>/^#{2,4} /.test(line)),migration.currentHeadings);
+    const html=await readFile(new URL('articles/'+id+'/index.html',root),'utf8');
+    for(const item of migration.legacyHeadings) {
+      assert.ok(migration.currentHeadings.includes(item.current),'preserved heading '+item.original);
+      assert.ok(html.includes('id="'+item.anchor+'"'),'legacy anchor '+item.anchor);
+    }
+    assert.deepEqual(articleBody.split('\n').filter(line=>line.startsWith('|')).sort(),migration.tableRows);
+  } else assert.deepEqual(articleBody.split('\n').filter(line=>/^#{2,3} /.test(line)), record.headings);
   for (const link of record.links) assert.ok(articleBody.includes(link), id + ': preserved link ' + link);
   assert.ok(record.after < record.before);
   for (const edit of record.edits) for (const destination of edit.destinations) assert.ok((await sourceArticle(destination)).length > 0);
+}
+
+// LE03: historical narrative integrations must remain linked to the established sources.
+const le03=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-aaf-history.json',import.meta.url),'utf8'));
+const le03Article=await sourceArticle(le03.article);
+for(const record of le03.records) {
+  assert.ok(le03Article.includes(record.added),'Missing historical integration: '+record.placement);
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0,'Missing historical source: '+source);
+}
+for(const link of [...le03.originalLinks,...le03.newContextualLinks]) assert.ok(le03Article.includes(link),'Missing historical context link: '+link);
+
+// LE04: preserve source-grounded culture and keep unapproved proposals out of public prose.
+const le04=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-aaf-culture.json',import.meta.url),'utf8'));
+const le04Article=await sourceArticle(le04.article);
+for(const record of le04.records) {
+  assert.ok(le04Article.includes(record.added),'Missing cultural integration: '+record.placement);
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0,'Missing cultural source: '+source);
+}
+for(const link of [...le04.originalLinks,...le04.newContextualLinks]) assert.ok(le04Article.includes(link),'Missing culture context link: '+link);
+for(const phrase of ['Many Peoples, One Duty.','One Sphere, Common Service.','I pledge my service to the Archon Sphere','Common Service Day']) assert.ok(!le04Article.includes(phrase),'Unapproved cultural proposal in flagship: '+phrase);
+
+// LE06: validate actual editorial figure assets, metadata and static placement.
+const le06=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-visual-assets.json',import.meta.url),'utf8'));
+for (const asset of le06.assets) {
+  assert.ok(asset.path.startsWith('public/'),'Expected public asset path');
+  const filename=asset.path.slice('public/'.length);
+  const html=await readFile(new URL('articles/'+asset.article+'/index.html',root),'utf8');
+  const original=await readFile(new URL('../'+asset.path,import.meta.url),'utf8');
+  assert.equal(await readFile(new URL(filename,root),'utf8'),original);
+  assert.ok(html.includes('id="'+asset.anchor+'"'));
+  assert.ok(html.includes('src="'+base+filename+'"'));
+  assert.ok(html.includes('alt="'+asset.alt+'"'));
+  assert.ok(html.includes(asset.caption));
+  assert.ok(original.includes('<title id="title">')&&original.includes('<desc id="desc">'));
+  for(const source of asset.sources) assert.ok((await sourceArticle(source)).length>0);
+}
+
+// LE07: quote provenance, named works and rendered source destinations.
+const le07=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-aaf-documents.json',import.meta.url),'utf8'));
+const le07Article=await sourceArticle(le07.article);
+const le07Html=await readFile(new URL('articles/'+le07.article+'/index.html',root),'utf8');
+const le07Bio=await sourceArticle(le07.quote.source);
+assert.ok(le07Bio.includes(le07.quote.text));
+assert.ok(le07Article.includes(le07.quote.text));
+assert.ok(le07Html.includes('id="quotation-voltrune-common-service"'));
+assert.ok(le07Html.includes('href="'+le07.quote.citation+'"'));
+assert.ok((await readFile(new URL('articles/'+le07.quote.source+'/index.html',root),'utf8')).includes('id="'+le07.quote.sourceSection+'"'));
+assert.equal(le07.quote.date,null);
+assert.equal(le07.quote.primaryDocument,null);
+for(const record of le07.records) assert.ok(le07Article.includes(record.added));
+for(const work of le07.works) {
+  const source=await sourceArticle(work.author);
+  const rendered=await readFile(new URL('articles/'+work.author+'/index.html',root),'utf8');
+  assert.ok(rendered.includes('id="'+work.section+'"'));
+  for(const title of work.titles) { assert.ok(source.includes('| *'+title+'* |')); assert.ok(le07Article.includes('*'+title+'*')); }
+  assert.equal(work.publicationDates,null);
+}
+for(const link of le07.originalLinks) assert.ok(le07Article.includes(link));
+
+// LE08.1: preserve national flagship heading labels, original destinations, and documented sources.
+const le081=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-archon.json',import.meta.url),'utf8'));
+const le081Source=await sourceArticle(le081.article);
+const le081Body=le081Source.split(/^---$/m)[2];
+assert.deepEqual(le081Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le081.currentHeadings);
+assert.deepEqual([...le081.currentHeadings].sort(),[...le081.originalHeadings].sort());
+assert.deepEqual(le081Body.split('\n').filter(l=>l.startsWith('|')).sort(),le081.originalTableRows);
+for(const link of [...le081.originalLinks,...le081.newContextualLinks]) assert.ok(le081Source.includes(link));
+for(const record of [...le081.edits,...le081.integrations]) {
+  assert.ok(le081Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+}
+
+// LE08.2: preserve Loretician historical overview, source references and heading labels.
+const le082=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-loretician.json',import.meta.url),'utf8'));
+const le082Source=await sourceArticle(le082.article);
+const le082Body=le082Source.split(/^---$/m)[2];
+assert.deepEqual(le082Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le082.currentHeadings);
+assert.deepEqual([...le082.currentHeadings].sort(),[...le082.originalHeadings].sort());
+assert.deepEqual(le082Body.split('\n').filter(l=>l.startsWith('|')).sort(),le082.originalTableRows);
+for(const link of [...le082.originalLinks,...le082.newContextualLinks]) assert.ok(le082Source.includes(link));
+for(const record of [...le082.edits,...le082.integrations]) {
+  assert.ok(le082Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+}
+
+// LE08.3: preserve Misan heading labels, source links and canonical chronology references.
+const le083=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-misan.json',import.meta.url),'utf8'));
+const le083Source=await sourceArticle(le083.article);
+const le083Body=le083Source.split(/^---$/m)[2];
+assert.deepEqual(le083Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le083.currentHeadings);
+assert.deepEqual([...le083.currentHeadings].sort(),[...le083.originalHeadings].sort());
+assert.deepEqual(le083Body.split('\n').filter(l=>l.startsWith('|')).sort(),le083.originalTableRows);
+for(const link of [...le083.originalLinks,...le083.newContextualLinks]) assert.ok(le083Source.includes(link));
+const le083Timeline=JSON.parse(await readFile(new URL('../'+le083.chronologySource,import.meta.url),'utf8'));
+const le083Events=Array.isArray(le083Timeline)?le083Timeline:le083Timeline.events;
+for(const record of [...le083.edits,...le083.integrations]) {
+  assert.ok(le083Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le083Events.some(e=>e.id===event));
+}
+
+// LE08.4: preserve Algonian headings, city table, historical links and source evidence.
+const le084=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-algonia.json',import.meta.url),'utf8'));
+const le084Source=await sourceArticle(le084.article);
+const le084Body=le084Source.split(/^---$/m)[2];
+assert.deepEqual(le084Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le084.currentHeadings);
+assert.deepEqual([...le084.currentHeadings].sort(),[...le084.originalHeadings].sort());
+assert.deepEqual(le084Body.split('\n').filter(l=>l.startsWith('|')).sort(),le084.originalTableRows);
+for(const link of [...le084.originalLinks,...le084.newContextualLinks]) assert.ok(le084Source.includes(link));
+const le084Timeline=JSON.parse(await readFile(new URL('../'+le084.chronologySource,import.meta.url),'utf8'));
+const le084Events=Array.isArray(le084Timeline)?le084Timeline:le084Timeline.events;
+for(const record of [...le084.edits,...le084.integrations]) {
+  assert.ok(le084Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le084Events.some(e=>e.id===event));
+}
+
+// LE08.5: preserve the Cradle Parliament's existing structure and canonical references.
+const le085=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-cradle.json',import.meta.url),'utf8'));
+const le085Source=await sourceArticle(le085.article);
+const le085Body=le085Source.split(/^---$/m)[2];
+assert.deepEqual(le085Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le085.currentHeadings);
+assert.deepEqual(le085.currentHeadings.filter(h=>!le085.addedHeadings.includes(h)),le085.originalHeadings);
+assert.deepEqual(le085Body.split('\n').filter(l=>l.startsWith('|')).sort(),le085.originalTableRows);
+for(const link of [...le085.originalLinks,...le085.newContextualLinks]) assert.ok(le085Source.includes(link));
+const le085Timeline=JSON.parse(await readFile(new URL('../'+le085.chronologySource,import.meta.url),'utf8'));
+const le085Events=Array.isArray(le085Timeline)?le085Timeline:le085Timeline.events;
+for(const record of [...le085.edits,...le085.integrations]) {
+  assert.ok(le085Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le085Events.some(e=>e.id===event));
+}
+
+// LE08.6: preserve Dwarven institutional distinctions, historical evidence and source references.
+const le086=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-dwarves.json',import.meta.url),'utf8'));
+const le086Source=await sourceArticle(le086.article);
+const le086Body=le086Source.split(/^---$/m)[2];
+assert.deepEqual(le086Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le086.currentHeadings);
+assert.deepEqual([...le086.currentHeadings].sort(),[...le086.originalHeadings].sort());
+assert.deepEqual(le086Body.split('\n').filter(l=>l.startsWith('|')).sort(),le086.originalTableRows);
+for(const link of [...le086.originalLinks,...le086.newContextualLinks]) assert.ok(le086Source.includes(link));
+const le086Timeline=JSON.parse(await readFile(new URL('../'+le086.chronologySource,import.meta.url),'utf8'));
+const le086Events=Array.isArray(le086Timeline)?le086Timeline:le086Timeline.events;
+for(const record of [...le086.edits,...le086.integrations]) {
+  assert.ok(le086Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le086Events.some(e=>e.id===event));
+}
+assert.ok(le086Source.includes('Attendance is voluntary, but affected city-states accept the resulting decision'));
+
+// LE08.7: preserve Mesomaic political distinctions and chronology evidence.
+const le087=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-mesomaic.json',import.meta.url),'utf8'));
+const le087Source=await sourceArticle(le087.article);
+const le087Body=le087Source.split(/^---$/m)[2];
+assert.deepEqual(le087Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le087.currentHeadings);
+assert.deepEqual([...le087.currentHeadings].sort(),[...le087.originalHeadings].sort());
+assert.deepEqual(le087Body.split('\n').filter(l=>l.startsWith('|')).sort(),le087.originalTableRows);
+for(const link of [...le087.originalLinks,...le087.newContextualLinks]) assert.ok(le087Source.includes(link));
+const le087Timeline=JSON.parse(await readFile(new URL('../'+le087.chronologySource,import.meta.url),'utf8'));
+const le087Events=Array.isArray(le087Timeline)?le087Timeline:le087Timeline.events;
+for(const record of [...le087.edits,...le087.integrations]) {
+  assert.ok(le087Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le087Events.some(e=>e.id===event));
+}
+
+// LE08.8: preserve Thalassian autonomy, historical evidence and comparative table.
+const le088=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-thalassian.json',import.meta.url),'utf8'));
+const le088Source=await sourceArticle(le088.article);
+const le088Body=le088Source.split(/^---$/m)[2];
+assert.deepEqual(le088Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le088.originalHeadings);
+assert.deepEqual(le088Body.split('\n').filter(l=>l.startsWith('|')).sort(),le088.originalTableRows);
+for(const link of [...le088.originalLinks,...le088.newContextualLinks]) assert.ok(le088Source.includes(link));
+const le088Timeline=JSON.parse(await readFile(new URL('../'+le088.chronologySource,import.meta.url),'utf8'));
+const le088Events=Array.isArray(le088Timeline)?le088Timeline:le088Timeline.events;
+for(const record of [...le088.edits,...le088.integrations]) {
+  assert.ok(le088Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le088Events.some(e=>e.id===event));
+}
+
+// LE09.1: preserve foundational cosmology, historical references and racial distinctions.
+const le091=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-amalgamation.json',import.meta.url),'utf8'));
+const le091Source=await sourceArticle(le091.article);
+const le091Body=le091Source.split(/^---$/m)[2];
+assert.deepEqual(le091Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le091.originalHeadings);
+assert.deepEqual(le091Body.split('\n').filter(l=>l.startsWith('|')).sort(),le091.originalTableRows);
+for(const link of [...le091.originalLinks,...le091.newContextualLinks]) assert.ok(le091Source.includes(link));
+const le091Timeline=JSON.parse(await readFile(new URL('../'+le091.chronologySource,import.meta.url),'utf8'));
+const le091Events=Array.isArray(le091Timeline)?le091Timeline:le091Timeline.events;
+for(const record of [...le091.edits,...le091.integrations]) {
+  assert.ok(le091Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le091Events.some(e=>e.id===event));
+}
+assert.ok(le091Source.includes('The cause of the Closing remains unknown.'));
+
+// LE09.2: preserve Catastrophe chronology, original headings and historical evidence.
+const le092=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-catastrophe.json',import.meta.url),'utf8'));
+const le092Source=await sourceArticle(le092.article);
+const le092Body=le092Source.split(/^---$/m)[2];
+assert.deepEqual(le092Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le092.currentHeadings);
+assert.deepEqual(le092.currentHeadings.filter(h=>!le092.addedHeadings.includes(h)),le092.originalHeadings);
+assert.deepEqual(le092Body.split('\n').filter(l=>l.startsWith('|')).sort(),le092.originalTableRows);
+for(const link of [...le092.originalLinks,...le092.newContextualLinks]) assert.ok(le092Source.includes(link));
+const le092Timeline=JSON.parse(await readFile(new URL('../'+le092.chronologySource,import.meta.url),'utf8'));
+const le092Events=Array.isArray(le092Timeline)?le092Timeline:le092Timeline.events;
+for(const record of [...le092.edits,...le092.integrations]) {
+  assert.ok(le092Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le092Events.some(e=>e.id===event));
+}
+
+// LE09.3: preserve relative geography, original headings, table, links and source evidence.
+const le093=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-geography.json',import.meta.url),'utf8'));
+const le093Source=await sourceArticle(le093.article);
+const le093Body=le093Source.split(/^---$/m)[2];
+assert.deepEqual(le093Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le093.originalHeadings);
+assert.deepEqual(le093Body.split('\n').filter(l=>l.startsWith('|')).sort(),le093.originalTableRows);
+for(const link of [...le093.originalLinks,...le093.newContextualLinks]) assert.ok(le093Source.includes(link));
+const le093Timeline=JSON.parse(await readFile(new URL('../'+le093.chronologySource,import.meta.url),'utf8'));
+const le093Events=Array.isArray(le093Timeline)?le093Timeline:le093Timeline.events;
+for(const record of [...le093.edits,...le093.integrations]) {
+  assert.ok(le093Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le093Events.some(e=>e.id===event));
+}
+
+// LE09.4: preserve religious classifications, source evidence and historical references.
+const le094=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-religion.json',import.meta.url),'utf8'));
+const le094Source=await sourceArticle(le094.article);
+const le094Body=le094Source.split(/^---$/m)[2];
+assert.deepEqual(le094Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le094.originalHeadings);
+assert.deepEqual(le094Body.split('\n').filter(l=>l.startsWith('|')).sort(),le094.originalTableRows);
+for(const link of [...le094.originalLinks,...le094.newContextualLinks]) assert.ok(le094Source.includes(link));
+const le094Timeline=JSON.parse(await readFile(new URL('../'+le094.chronologySource,import.meta.url),'utf8'));
+const le094Events=Array.isArray(le094Timeline)?le094Timeline:le094Timeline.events;
+for(const record of [...le094.edits,...le094.integrations]) {
+  assert.ok(le094Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le094Events.some(e=>e.id===event));
+}
+
+// LE09.5: preserve the four-discipline system, resource constraints and source evidence.
+const le095=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-magic.json',import.meta.url),'utf8'));
+const le095Source=await sourceArticle(le095.article);
+const le095Body=le095Source.split(/^---$/m)[2];
+assert.deepEqual(le095Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le095.originalHeadings);
+assert.deepEqual(le095Body.split('\n').filter(l=>l.startsWith('|')).sort(),le095.originalTableRows);
+for(const link of [...le095.originalLinks,...le095.newContextualLinks]) assert.ok(le095Source.includes(link));
+const le095Timeline=JSON.parse(await readFile(new URL('../'+le095.chronologySource,import.meta.url),'utf8'));
+const le095Events=Array.isArray(le095Timeline)?le095Timeline:le095Timeline.events;
+for(const record of [...le095.edits,...le095.integrations]) {
+  assert.ok(le095Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le095Events.some(e=>e.id===event));
+}
+
+
+// LE09.6: preserve technological traditions, historical links, catalogue and provenance.
+const le096=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-technology.json',import.meta.url),'utf8'));
+const le096Source=await sourceArticle(le096.article);
+const le096Body=le096Source.split(/^---$/m)[2];
+assert.deepEqual(le096Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le096.originalHeadings);
+assert.deepEqual(le096Body.split('\n').filter(l=>l.startsWith('|')).sort(),le096.originalTableRows);
+for(const link of [...le096.originalLinks,...le096.newContextualLinks]) assert.ok(le096Source.includes(link));
+const le096Timeline=JSON.parse(await readFile(new URL('../'+le096.chronologySource,import.meta.url),'utf8'));
+const le096Events=Array.isArray(le096Timeline)?le096Timeline:le096Timeline.events;
+for(const record of [...le096.edits,...le096.integrations]) {
+  assert.ok(le096Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le096Events.some(e=>e.id===event));
+}
+
+
+// LE09.7: preserve the contemporary geopolitical overview and chronology.
+const le097=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-present.json',import.meta.url),'utf8'));
+const le097Source=await sourceArticle(le097.article);
+const le097Body=le097Source.split(/^---$/m)[2];
+assert.deepEqual(le097Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le097.originalHeadings);
+for(const link of [...le097.originalLinks,...le097.newContextualLinks]) assert.ok(le097Source.includes(link));
+const le097Timeline=JSON.parse(await readFile(new URL('../'+le097.chronologySource,import.meta.url),'utf8'));
+const le097Events=Array.isArray(le097Timeline)?le097Timeline:le097Timeline.events;
+for(const record of [...le097.edits,...le097.integrations]) {
+  assert.ok(le097Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le097Events.some(e=>e.id===event));
 }

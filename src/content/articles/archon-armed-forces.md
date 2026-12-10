@@ -60,13 +60,17 @@ related:
   - second-loretician-archon-war
   - lorraine-voltrune
 ---
-The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/), responsible for the defence of its territory, sovereignty and national interests. Comprising the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/), the Armed Forces operate under the constitutional authority of the Matriarch Council, with [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) overseeing military administration, mobilisation and coordination between the three services.
+The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
-Tracing their lineage to the Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the modern Armed Forces emerged in the aftermath of the Third Arkos Civil War and the establishment of the Archon Sphere in 852 A.Di. The integration of former imperial servicemen and Browncoat veterans laid the foundations of a unified, multiracial military, replacing the aristocratic and racial privileges of the imperial officer corps with a system of professional advancement based on merit.
+Founded in 852 A.Di. after the Third Arkos Civil War, the Armed Forces brought together servicemen of the former [Arkos Empire](/Galatonia/articles/arkos-empire/) and Browncoat veterans. Merit replaced aristocratic and racial privilege as the basis of advancement. The two Loretician–Archon Wars (1274–1282 and 1612–1620 A.Di.) subsequently transformed a shield- and spear-bearing army into an industrial military equipped with firearms, armour, artillery, powered aircraft and magical engineering.
 
-Throughout their history, the Armed Forces have undergone several periods of substantial military reform, most notably during and following the First (1274–1282 A.Di.) and Second (1612–1620 A.Di.) Loretician–Archon Wars. Once built around massed formations of shield- and spear-bearing infantry, the Archon military has since developed into a modern industrial fighting force, incorporating armoured formations, artillery, powered aviation and magical engineering into its longstanding infantry-first military tradition.
+In 1762 A.Di., the AAF remain a professional volunteer force open to the Sphere's Elven, Human, Dwarven and Gnomish populations. Infantry forms the core of the land service, supported by specialist formations, while the aerial and inland maritime services protect and sustain the Sphere in their respective domains.
 
-As of 1762 A.Di., the Armed Forces maintain a professional volunteer establishment, drawing personnel from the Elven, Human, Dwarven and Gnomish populations of the Sphere. All service branches and military ranks are open to its constituent peoples, with recruitment, education and career advancement administered through a common system of professional military service.
+## Mission and responsibilities
+
+The Armed Forces serve the Sphere as a whole. Their responsibilities encompass land defence, air defence and reconnaissance, military transportation, inland-waterway security and support for land operations. General Headquarters coordinates the services under the authority of the Matriarch Council.
+
+Infantry remains the foundation of the Sphere's land forces. Armour, artillery, aviation and other specialist capabilities complement its permanent infantry formations, while geography determines the inland role of its maritime service. Military medicine, engineering, supply and communications sustain all three services.
 
 ## History
 
@@ -74,7 +78,7 @@ As of 1762 A.Di., the Armed Forces maintain a professional volunteer establishme
 
 ### Imperial heritage and the civil wars
 
-The dismantled Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/) reflected its castle-based aristocracy. Elves dominated leadership and the nobility supplied most officers, while other peoples filled much of the lower enlisted establishment. Purchased appointments were common, although experienced and capable imperial officers also served.
+The dismantled Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/) reflected the society they served. Elves held most positions of leadership, the castle-based nobility supplied much of the officer corps, and other peoples made up much of the lower enlisted ranks. Wealth could purchase an appointment, although experienced and capable officers also served.
 
 During the [First](/Galatonia/history/#event-082) (376–430 A.Di.) and [Second Arkos Civil Wars](/Galatonia/history/#event-100) (686–720 A.Di.), substantial portions of the enlisted establishment assisted rebel movements. Successive concessions opened selected positions provisionally to non-Elven personnel, but did not eliminate the racial and aristocratic character of the imperial military.
 
@@ -87,6 +91,12 @@ During the [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.D
 The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges. When the [Archon Sphere was founded](/Galatonia/history/#event-116) in 852 A.Di., suitable imperial personnel and Browncoat veterans formed a unified military; unsuitable personnel were discharged.
 
 Purchased commissions were abolished. Professional competence and merit replaced wealth and hereditary privilege as the principles governing appointments. No racial bars restrict entry into service branches or commissioned ranks. Transitional appointments drew upon demonstrated experience, while professional education and assessment became increasingly formalised over time.
+
+The first Grand Marshal of the Sphere, [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), was an Elven Matriarch who led the practical implementation of these reforms. Her efforts to open recruitment and commissioned appointments met resistance from officers accustomed to imperial privilege and distrust among some opposition veterans. The philosophy remembered as the Voltrune Doctrine of Common Service rejected both imperial pedigree and revolutionary affiliation as measures of professional suitability.
+
+The original occasion of the following maxim is not documented.
+
+<figure class="historical-quotation" id="quotation-voltrune-common-service"><blockquote><p>The uniform belongs to the Sphere, not to the blood of the one who wears it.</p></blockquote><figcaption>— Grand Marshal Lorraine Voltrune, first Grand Marshal of the Archon Sphere. <a href="/Galatonia/articles/lorraine-voltrune/#doctrine-of-common-service">Doctrine of Common Service</a> (biographical account).</figcaption></figure>
 
 A temporary review committee championed by the Archon and her Human advisor gradually developed into [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ), gaining permanent oversight of military administration and officer suitability rather than being established in its modern form by a single founding act.
 
@@ -102,19 +112,23 @@ Following the [invention of gunpowder](/Galatonia/history/#event-131) in 1127 A.
 
 The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di. marked the decisive transition towards firearm-dominated infantry. Neither side secured a decisive victory, and a negotiated settlement ended the fighting in 1282. The conflict demonstrated the importance of industrial production, logistics and fortifications, without displacing infantry from its central institutional position.
 
+Among the formations that served with distinction were the [Garuda Rifles](/Galatonia/articles/garuda-rifles/), established in 1258 A.Di. as firearms gained importance in the army. Their commander, the Human officer [Edric Veyr](/Galatonia/articles/edric-veyr/) (1237–1301 A.Di.), is remembered for his concern with discipline and the welfare of his soldiers. His writings on officers' responsibilities passed into the formation's historical collection.
+
 The war accelerated the consolidation of procurement oversight, permanent supply institutions and common equipment and training standards. These administrative developments strengthened the evolving military review institution. The [expansion of military manufacturing](/Galatonia/history/#event-141) of 1283–1320 A.Di. provided a broader industrial foundation for continuing reform.
 
 ### Industrialisation and mechanisation
 
 During the intervening centuries, developments in industry, transport and communications expanded the responsibilities of the military's supporting institutions. The [emergence of powered aviation](/Galatonia/history/#event-161) in 1551–1575 A.Di. introduced a new field of military administration. [Military transport mechanisation](/Galatonia/history/#event-163) between 1576 and 1600 A.Di. increased the importance of motor vehicles and mechanised logistics. The [arms race](/Galatonia/history/#event-165) of 1601–1611 A.Di. brought artillery, machine guns, vehicles, aircraft and modern communications into increasingly prominent roles.
 
-The expansion of military functions encouraged more specialised administration and coordination across services. It reinforced GHQ's evolution into a permanent institution responsible for national defence administration and professional standards, distinct from the field formations themselves.
+As the military's duties expanded, GHQ grew into a permanent national headquarters, coordinating the services and maintaining common professional standards rather than commanding their individual field formations.
 
 ### The Second Loretician–Archon War
 
 The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 1612 A.Di. Both powers mobilised industrial armies; production, transportation and the ability to sustain prolonged military operations became central to the conflict. The development of trench warfare in 1613–1614 A.Di. demonstrated the limits of established offensive traditions in the face of industrial firepower.
 
 The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. accelerated the development of military aviation and distinct fighter and bomber roles.
+
+The modern [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/) traces its origins to that year. Among the early aviators associated with its history was [Celene Arkwright](/Galatonia/articles/celene-arkwright/) (1589–1651 A.Di.), who advocated recognition of the ground engineers and technical personnel whose work sustained flying operations. Her writings and recollections are preserved in the Kestrels' historical records.
 
 During the war, a provisional alliance with the War Munition Bloc within the Cradle brought rudimentary anti-personnel Golems into Archon service. Loretician attempts to emulate these constructs contributed to the emergence of an alternative tracked armoured vehicle tradition, associated with the [introduction of tanks](/Galatonia/history/#event-171) in 1617 A.Di. Loretician vehicles became known as Vaelthirs, approximately translated as Iron Beasts. Their emergence followed unsuccessful attempts to reproduce bipedal and quadrupedal construct locomotion. The arrangement with the Bloc was distinct from the participation of the Cradle as a whole in the war. See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/).
 
@@ -124,19 +138,23 @@ The [development of combined-arms operations](/Galatonia/history/#event-172) in 
 
 Archon subsequently developed an indigenous armoured vehicle industry drawing upon its domestic automotive engineering and wartime experience. Its [armoured vehicles](/Galatonia/articles/archon-armoured-vehicles/) receive the F designation and developed as crewed vehicles rather than remotely controlled Golems. Specialised armoured formations developed within the infantry-heavy land establishment. Dedicated artillery was likewise developed or procured as supplementary equipment rather than a doctrinal necessity for every principal regiment. Many of their vehicles retain the character of early industrial-war armour, with an emphasis on anti-personnel field guns and short-barrelled, short-range cannons rather than armour conceived principally for fighting other armoured vehicles.
 
+At the Fornstein University of Science, the Elven Matriarch [Dr. Levina Lorkurt](/Galatonia/articles/levina-lorkurt/) designed the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), the Sphere's first domestically produced tank. Production began in 1623 A.Di. Her design illustrates the role of civilian academic research in military modernisation; its lineage survives in the contemporary Fa-97c.
+
+Industrial warfare also prompted debate over the people and institutions required to sustain modern armies. The Elven general [Maereth Voss](/Galatonia/articles/maereth-voss/) (1582–1663 A.Di.), informally known as the Marshal of the Pen, emphasised reliable administration, education and competent personnel. Lieutenant [Samuel Tarson](/Galatonia/articles/samuel-tarson/), a theorist who emerged after the war, questioned the assumption that new machinery alone constituted military progress. He argued that professional education and the ability to sustain equipment mattered as much as equipment itself.
+
+Tarson examined the transformation of military institutions in *The Character of the Modern War*, the demands of supply and education in *The Burden of the Modern Army*, and the limits of technological determinism in *Against the Worship of Machinery*. His [selected writings](/Galatonia/articles/samuel-tarson/#selected-writings) reflect the intellectual challenges of the postwar period rather than a replacement for GHQ doctrine.
+
 The war's institutional and industrial lessons informed subsequent military reform. The [debate over modern warfare](/Galatonia/history/#event-182) of 1686–1700 A.Di. examined the relative roles of infantry, fortifications, mechanisation, artillery and airpower. The [mechanised arms race](/Galatonia/history/#event-186) of 1721–1740 A.Di. further increased the importance of modern equipment, radio communications and specialised support institutions.
+
+Tarson's writings became influential in military education and informed later discussion during the 1686–1700 A.Di. debate. The continuity of military heritage was also visible in the [27th Assault Company](/Galatonia/articles/27th-assault-company/), which inherited the Garuda Rifles' name, records and traditions in 1632 A.Di. The modern company's lineage reaches back to the musket era without implying an unchanged organisation across those centuries.
 
 By 1762 A.Di., infantry remained the foundation of the land-force establishment, while armour, artillery, aviation and other specialist capabilities formed part of its wider military organisation. The contemporary [infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/) preserves the principle of infantry supported by specialised capabilities, despite the transformation of the equipment and institutions employed since the pre-gunpowder period.
 
-## Service branches
+The place of armour in this tradition remains a subject of professional debate. Colonel [Ferida Korilane](/Galatonia/articles/ferida-korilane/), an Elven officer with earlier Armoured Company service, argues for greater recognition of the armoured forces in education, procurement and professional life. Her [selected writings](/Galatonia/articles/ferida-korilane/#selected-writings) include *The Independent Value of Armour*, *Beyond the Landship* and *The Forgotten Arm of the Army*. These arguments have not displaced the established infantry-first doctrine.
 
-| Branch | Institutional scope |
-| --- | --- |
-| [Land Forces](/Galatonia/articles/archon-land-forces/) | Infantry and specialised formations, from platoons through corps. |
-| [Maritime forces](/Galatonia/articles/archon-maritime-forces/) | Inland-waterway security, military watercraft and waterborne support. |
-| [Aerial forces](/Galatonia/articles/archon-aerial-forces/) | Military aviation, air defence, aerial support and aviation establishments. |
+## Organisation
 
-## Constitutional authority
+### Constitutional authority
 
 The Armed Forces serve the Sphere rather than an officeholder, noble house or racial community. Constitutional authority over national defence rests with the Matriarch Council, presided over by the Archon. The Council sets defence policy and authorises war; the Archon represents its authority. The Archon does not hold military rank by virtue of her civil office.
 
@@ -144,11 +162,11 @@ The Council approves military resources and receives GHQ assessments and profess
 
 GHQ implements defence policy and common standards; service heads administer their branches. Authority over formations derives from appointments, not military grade alone.
 
-## Central military administration
+### Central military administration
 
 *Main article: [Archon General Headquarters](/Galatonia/articles/archon-general-headquarters/)*
 
-[General Headquarters](/Galatonia/articles/archon-general-headquarters/) oversees the military institution across all three service branches. Its established responsibilities encompass national defence, military administration, doctrine, institutional training, mobilisation, procurement and coordination between the services.
+[General Headquarters](/Galatonia/articles/archon-general-headquarters/) coordinates the three services. It oversees defence administration, doctrine, training standards, mobilisation and procurement.
 
 GHQ assesses officer suitability and appointments. It also monitors racial representation within units, service branches and departments through discretionary personnel management rather than fixed racial quotas. Although the practice is widely understood, it is not publicly articulated by GHQ. Natural demographic concentrations are distinguished from exclusive enclaves and patronage networks.
 
@@ -156,17 +174,27 @@ The Matriarch Council appoints GHQ's senior coordinating officer on the Archon's
 
 During wartime, GHQ may reassign staff to Field Army Headquarters while retaining national responsibilities. Field headquarters command only their assigned formations.
 
-## Land forces
+<figure class="article-illustration" id="figure-archon-national-defence"><img src="/Galatonia/images/diagrams/archon-national-defence.svg" alt="Matriarch Council sets defence policy and oversees General Headquarters, which coordinates the Land, Maritime and Aerial Forces. Service heads administer their branches; operational command rests with appointed commanders." width="480" height="500" loading="lazy" decoding="async" /><figcaption>National defence administration in 1762 A.Di. The Matriarch Council exercises constitutional authority; General Headquarters coordinates the three services. Operational command remains with appointed commanders. Reference diagram.</figcaption></figure>
+
+### Service branches
+
+| Branch | Institutional scope |
+| --- | --- |
+| [Land Forces](/Galatonia/articles/archon-land-forces/) | Infantry and specialised formations, from platoons through corps. |
+| [Maritime forces](/Galatonia/articles/archon-maritime-forces/) | Inland-waterway security, military watercraft and waterborne support. |
+| [Aerial forces](/Galatonia/articles/archon-aerial-forces/) | Military aviation, air defence, aerial support and aviation establishments. |
+
+### Land forces
 
 *Main article: [Archon Land Forces](/Galatonia/articles/archon-land-forces/)*
 
 *Further information: [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/)*
 
-### Institutional character
+#### Institutional character
 
 Infantry has formed the core of the land service since before the Age of Gunpowder. Specialised battalions and permanent support establishments supplement it; branch administration and field command remain distinct.
 
-### Formation hierarchy
+#### Formation hierarchy
 
 The land forces possess a formal hierarchy of platoons, companies, battalions, regiments, divisions and corps. Field Army Headquarters constitute staff-based institutions rather than a further permanent standardised formation. The platoon is the smallest formal tactical unit; smaller teams exist within the organisation without constituting a separate universal squad echelon.
 
@@ -186,7 +214,7 @@ The [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-pla
 
 The standard personnel figures describe military establishments and exclude independently seconded Faith Healers. The company establishment includes its headquarters appointments; the battalion establishment includes all seven companies and its principal command appointments. Higher formations do not have a universal personnel total derived from these figures.
 
-### Infantry and supporting institutions
+#### Infantry and supporting institutions
 
 The standard Infantry Platoon has two Riflemen Teams and two Heavy Gun Teams under a Lieutenant, assisted by a Platoon Sergeant. Detailed team strengths and leadership appointments appear in the [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) article.
 
@@ -196,13 +224,13 @@ The standard [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/
 
 The battalion's principal command appointments and its 133-person Headquarters Company are included in the battalion total, not additional to it.
 
-### Specialised weapon-platform platoons
+#### Specialised weapon-platform platoons
 
 Specialised weapon-platform platoons generally follow a three-vehicle team organisation. Three vehicles constitute one vehicle team, accompanied by at least one Riflemen Team. The standard platoon comprises two vehicle teams, for a total of six vehicles. The platoon commander, a Lieutenant (LT), is always assigned to the leading vehicle. The Platoon Sergeant or Executive Officer (XO), as applicable, is always assigned to the Riflemen Team. This arrangement is distinct from the standard 27-person infantry platoon and its infantry-company Specialist Platoon.
 
 The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) and [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) form part of the variable specialist component of principal regiments. Each follows a five-company administrative model, including three specialist companies, a Headquarters Company and a Logistics and Technical Support Company. The Armoured Battalion's companies comprise three armoured platoons each; towed artillery establishments are determined separately. Their personnel totals depend upon equipment and authorised professional complements.
 
-### Higher formations
+#### Higher formations
 
 A typical regiment incorporates three standard Infantry Battalions, together accounting for 3,354 military personnel in its infantry battalion component alone. Its two specialised battalions and separate Regimental Headquarters are additional to that subtotal. A division containing four regiments of this typical composition would consequently contain twelve standard Infantry Battalions and eight specialised battalions, with 13,416 military personnel in the infantry battalion component alone. These are conditional arithmetic subtotals, not standard regimental or divisional strengths; the specialised composition varies. Each principal regimental headquarters comprises 160 personnel. The independent 600-person Divisional Headquarters and separate fifth [Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/) of 2,300 personnel bring the conditional subtotal to 16,956 before the eight specialised battalions of the four principal regiments.
 
@@ -223,25 +251,27 @@ The higher headquarters and support establishments have the following reference 
 
 Field Army Headquarters normally occupies a constituent corps' premises; its staff are distinct from assigned formations.
 
-## Maritime forces
+### Maritime forces
 
 *Main article: [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/)*
 
-The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) constitute the inland-waterway service of the landlocked Archon Sphere. The Mesomaic buffer zone and coastal possessions separate the Sphere from the ocean. Its maritime branch therefore administers river patrol craft, transports, barges and engineering vessels rather than an ocean-going fleet based in sovereign coastal ports.
+The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) protect the Sphere's inland waterways. Mesomaic buffer territories and coastal possessions separate the landlocked Sphere from the ocean, so the service operates river patrol craft, transports, barges and engineering vessels rather than a fleet based in sovereign seaports.
 
 The service organises watercraft into detachments or flotillas, supported by inland shore establishments, workshops, storage, landing facilities and training. Developed from waterborne support and industrial transport, it provides inland-waterway security, transport, authorised inspection and river-crossing support. Foreign maritime access requires arrangements with the relevant territorial authorities; GHQ coordinates the services.
 
 Maritime Forces Headquarters administers the Waterway Commands, which coordinate flotillas and River Stations. Vessel complements and shore establishments vary according to professional responsibilities; see [Archon Waterway Commands](/Galatonia/articles/archon-waterway-commands/).
 
-## Aerial forces
+### Aerial forces
 
 *Main article: [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/)*
 
-The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) constitute the distinct aviation service of the Sphere. Their historical development followed the emergence of powered aviation in 1551–1575 A.Di., the Air War of 1616 A.Di. and the subsequent consolidation of military aviation administration. The service draws on the Archon hybrid propeller-driven Volume Engine tradition. Its flying hierarchy comprises flights, squadrons and aviation groups under Aerial Forces Headquarters. The reference squadron contains three flights of three aircraft each; specialist establishments may vary. Ground support and training are administered through distinct air station and instructional establishments.
+The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) grew from the emergence of powered aviation in 1551–1575 A.Di. and the Air War of 1616 A.Di. Postwar consolidation created a separate aviation service. Its aircraft draw on the Archon hybrid propeller-driven Volume Engine tradition. Aerial Forces Headquarters oversees flights, squadrons and aviation groups; the reference squadron has three flights of three aircraft, although specialist formations vary. Separate air stations and instructional establishments support flying operations and training.
 
 The service provides air defence, reconnaissance, aerial support, military transportation and aviation administration. Flying and ground personnel serve within distinct flying, airfield, technical and training establishments; GHQ coordinates inter-service responsibilities.
 
-## Personnel and recruitment
+## Personnel
+
+### Personnel and recruitment
 
 *Main article: [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/)*
 
@@ -260,7 +290,7 @@ GHQ oversees personnel standards and officer suitability; service authorities ad
 
 Selection, occupational qualification and appointment are separate processes. Enlisted personnel may be considered for commissioned service through the appropriate professional selection process. Neither contract renewal nor educational attainment automatically confers promotion. Voluntary regular service is distinct from the constitutional arrangements for national mobilisation.
 
-## Training and education
+### Training and education
 
 *Main article: [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/)*
 
@@ -272,21 +302,37 @@ Richvern Military Academy and direct-entry preparation provide officer education
 
 Enlisted personnel develop their professional qualifications and leadership responsibilities through the arrangements described in [Archon Enlisted Career Progression](/Galatonia/articles/archon-enlisted-career-progression/).
 
-## Military support institutions
+For a volunteer, military life begins with common recruit education in discipline, regulations, safety and personal administration, followed by instruction for a particular occupation. Experienced enlisted personnel may develop technical expertise without seeking a commission, or prepare for leadership and responsibility for others. Their qualifications and appointments are recorded separately from rank, including experience relevant to a return to civilian life.
 
-*Main article: [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/)*
+### Ranks and uniforms
 
-The [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/) encompass logistical, engineering, medical, communications and technical establishments across the three branches. GHQ oversees national administration and common standards, while service authorities and formation headquarters administer their respective responsibilities. The standard Infantry Battalion's dedicated Headquarters, Combat Support and Logistics Companies exemplify the distinction between administration and implementation. The Divisional Support Regiment and Corps Sustainment Regiment each contain five permanent [specialised support battalions](/Galatonia/articles/archon-specialised-support-battalions/), distinct from the specialised armour or artillery battalions of the principal regiments.
+*Main article: [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/)*
 
-Conventional maintenance and mana sustainment are distinct professional functions. Medical establishments employ conventional medical personnel alongside independently seconded Faith Healers, usually two to three per medical element, who are excluded from military personnel totals. Maritime and aerial support establishments possess branch-specific responsibilities rather than replicating land-force personnel establishments.
+The common [rank and uniform system](/Galatonia/articles/archon-military-ranks-and-uniforms/) distinguishes enlisted grades from Junior, Field and General Officers. Shoulder insignia, special distinctions and appointment pins are detailed in the rank charts.
 
-The divisional and corps support regiments maintain supply, transportation, maintenance, medical and mana sustainment battalions. Corps support also encompasses reserves, workshops and hospitals. They supplement rather than absorb battalion logistics.
+Enlisted infantry wear steel helmets, while officers' field uniform includes a folded visorless cap. Body armour is not standard issue for the ordinary infantry rifleman. Specialist occupations possess their own professional equipment requirements.
+
+## Military identity and traditions
+
+*Main article: [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/)*
+
+*Further information: [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/)*
+
+The military's shared identity draws upon both the Imperial Formations and the Browncoat veterans. Professional merit, racial equality, unity and continuity unite the three services. Their common emblem depicts crossed swords beneath a golden shield bearing an oak wreath and central star, separate from rank and appointment insignia.
+
+Enlisted and commissioned personnel maintain separate shoulder insignia within the common grade system. The historical inheritance is preserved through institutional education and remembrance rather than hereditary military privilege. Recognition of service and professional distinction is separate from promotion or appointment.
+
+Individual formations give this shared heritage a more local character. The [8th Colour Company](/Galatonia/articles/8th-colour-company/) passes its colours between successive commanders, symbolising the continuity of the company beyond any one officer. The [11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/), known as the Old Roots, emphasise enlisted mentorship and the transmission of knowledge to newer members. The Kestrels remember the contributions of ground personnel alongside those of their aviators, while the [6th Lockkeepers Flotilla](/Galatonia/articles/6th-lockkeepers-flotilla/) takes pride in the knowledge and dependable service required to keep inland waterways navigable.
+
+The Aureate Shield, the Sphere's highest gallantry decoration, recognises extraordinary courage in grave danger. Other distinctions acknowledge technical and professional contributions as well as courage. In 1758 A.Di., the Human medical specialist Second Sergeant [Elara Renn](/Galatonia/articles/elara-renn/) contributed to rescue and treatment after a serious military transport accident. She received the Silver Lantern for exceptional service in preserving life, an example of recognition beyond wartime combat and commissioned leadership.
+
+The [campaign and service medals](/Galatonia/articles/archon-campaign-and-service-medals/) distinguish sustained service and campaign participation from individual decorations. The Medal of the First Bond recognises honourable completion of the initial five-year obligation; the Musket War and Iron War Service Medals recall qualifying service in the two Loretician–Archon Wars. Collective distinctions, including the Golden Banner Citation and Roll of Service, belong to the formation rather than its commander alone. [Formation honours](/Galatonia/articles/archon-formation-honours/) preserve collective achievement and documented lineage without transferring earlier members' personal decorations to their successors.
 
 ## Military administration and technology
 
-Archon military institutions operate within the industrial and magical context of 1762 A.Di. Conventional machinery, transportation infrastructure and magical engineering coexist within the broader technological landscape.
+In 1762 A.Di., Archon military equipment combines conventional machinery, industrial transportation and magical engineering. Communications illustrate how the two technological traditions complement one another.
 
-[Radio Communications](/Galatonia/articles/radio-communications/) and written Aux systems constitute distinct communication technologies. Aux systems serve written administrative communications, while conventional radio serves voice communications within [Archon military communications](/Galatonia/articles/archon-military-communications/).
+[Radio Communications](/Galatonia/articles/radio-communications/) carry voice traffic, while written Aux systems serve administrative communications within [Archon military communications](/Galatonia/articles/archon-military-communications/).
 
 Military Aux networks are isolated from the generally unencrypted civilian network through localised inscriptions. The separation concerns written communications, while voice communications remain conventional radio. Conventional mechanical maintenance and magical equipment support are separate professional responsibilities.
 
@@ -300,50 +346,44 @@ The Archon Sphere also possesses an established aviation tradition, discussed in
 
 For the general industrial context, see [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/).
 
-## Military identity and traditions
+## Military support institutions
 
-*Main article: [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/)*
+*Main article: [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/)*
 
-*Further information: [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/)*
+The [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/) encompass logistical, engineering, medical, communications and technical establishments across the three branches. GHQ oversees national administration and common standards, while service authorities and formation headquarters administer their respective responsibilities. The standard Infantry Battalion's dedicated Headquarters, Combat Support and Logistics Companies exemplify the distinction between administration and implementation. The Divisional Support Regiment and Corps Sustainment Regiment each contain five permanent [specialised support battalions](/Galatonia/articles/archon-specialised-support-battalions/), distinct from the specialised armour or artillery battalions of the principal regiments.
 
-Professional merit, racial equality, unity and continuity underpin the common identity inherited from the Imperial Formations and Browncoat veterans. The emblem depicts crossed swords beneath a golden shield with an oak wreath and central star, distinct from rank and appointment insignia.
+Conventional maintenance and mana sustainment are distinct professional functions. Medical establishments employ conventional medical personnel alongside independently seconded Faith Healers, usually two to three per medical element, who are excluded from military personnel totals. Maritime and aerial support establishments possess branch-specific responsibilities rather than replicating land-force personnel establishments.
 
-Enlisted and commissioned personnel maintain separate shoulder insignia within the common grade system. The historical inheritance is preserved through institutional education and remembrance rather than hereditary military privilege. Recognition of service and professional distinction is separate from promotion or appointment.
+The divisional and corps support regiments maintain supply, transportation, maintenance, medical and mana sustainment battalions. Corps support also encompasses reserves, workshops and hospitals. They supplement rather than absorb battalion logistics.
 
-### Ranks and uniforms
+## Military heritage and records
 
-*Main article: [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/)*
-
-The common [rank and uniform system](/Galatonia/articles/archon-military-ranks-and-uniforms/) distinguishes enlisted grades from Junior, Field and General Officers. Shoulder insignia, special distinctions and appointment pins are detailed in the rank charts.
-
-Enlisted infantry wear steel helmets, while officers' field uniform includes a folded visorless cap. Body armour is not standard issue for the ordinary infantry rifleman. Specialist occupations possess their own professional equipment requirements.
-
-## Institutional scope
-
-The Archon military distinguishes institutional administration, service branches, field formations, ranks and uniforms, and communications. Its common identity is institutional rather than hereditary, and neither national personnel totals nor universal equipment inventories follow from the reference establishments of individual formations.
-
-The contemporary institutional reference year is 1762 A.Di. See [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/) for the wider political and technological setting.
-
-The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) and [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogues cover historical and contemporary equipment.
-
-## Selected formation histories
+### Selected formation histories
 
 *Main article: [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/)*
 
-The register records active formations and their historical predecessors, including inherited traditions.
+The register traces the history of formations such as the Garudas and Kestrels, whose contemporary identities preserve earlier military traditions. It distinguishes historical lineage from present-day organisation.
 
-## Military premises
+### Military premises
 
 *Main article: [Archon Military Installations](/Galatonia/articles/archon-military-installations/)*
 
 Permanent premises support national administration, training, supply and the three services.
 
-## Historical accounts
+### Founding military leadership
+
+[Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), an Elven Matriarch and the first Grand Marshal of the Sphere, spearheaded the practical implementation of racial equality and military inclusion following the foundation of the Archon Sphere in 852 A.Di. Her legacy is associated with professional common service rather than hereditary standing.
+
+### Historical accounts
 
 *Further information: [Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/)*
 
-[Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/), [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/), [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) provides further historical context for the associated personnel, formations and military development.
+The [distinguished personnel](/Galatonia/articles/archon-military-historical-figures/) register records individuals associated with the military's development. The accounts of the [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/) and [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) provide the wider historical context.
 
-## Founding military leadership
+### Institutional scope
 
-[Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), an Elven Matriarch and the first Grand Marshal of the Sphere, spearheaded the practical implementation of racial equality and military inclusion following the foundation of the Archon Sphere in 852 A.Di. Her legacy is associated with professional common service rather than hereditary standing.
+The figures given for individual formations describe their authorised strengths rather than the total size of the Armed Forces. They distinguish the various levels of command and support; neither national personnel totals nor universal equipment inventories follow from the reference establishments of individual formations.
+
+The contemporary institutional reference year is 1762 A.Di. See [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/) for the wider political and technological setting.
+
+The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) and [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogues cover historical and contemporary equipment.

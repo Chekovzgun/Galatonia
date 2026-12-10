@@ -89,7 +89,7 @@ export async function checkDesktopLayout(browser, origin, base) {
             const count = await links.count();
             assert.equal(await toc.evaluate(node=>node.open),count<=12,'long contents collapsed, short contents open');
             assert.match(await toc.locator('summary').textContent(),new RegExp('Contents \\('+count+'\\)'));
-            const headingIds = await page.locator('.prose h2[id], .prose h3[id]').evaluateAll(nodes=>nodes.map(node=>'#'+node.id));
+            const headingIds = await page.locator(page.url().includes('/articles/archon-armed-forces/') ? '.prose h2[id], .prose h3[id], .prose h4[id]' : '.prose h2[id], .prose h3[id]').evaluateAll(nodes=>nodes.map(node=>'#'+node.id));
             assert.deepEqual(await links.evaluateAll(nodes=>nodes.map(node=>node.getAttribute('href'))),headingIds,'all heading links retained');
             if (count>12) {
               await toc.locator('summary').click();

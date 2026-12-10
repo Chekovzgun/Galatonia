@@ -27,7 +27,7 @@ const primaryRelated = orderedRelated.slice(0, 8);
 const moreRelated = orderedRelated.slice(8);
 const visualReferences = visualCollections.filter(collection => collection.articles.includes(entry.id));
 const { Content, headings } = await render(entry);
-const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3);
+const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3 || (entry.id === 'archon-armed-forces' && heading.depth === 4));
 const section = sections.find(section => section.slug === data.section)!;
 const facts = Object.entries(data.infobox ?? {});
 const hasSide = Boolean(data.figure || facts.length);
@@ -42,7 +42,7 @@ const hasSide = Boolean(data.figure || facts.length);
     {contents.length > 0 && <nav class="toc article-contents" aria-labelledby="contents-heading" data-pagefind-ignore>
       <details open={contents.length <= 12}>
         <summary id="contents-heading">Contents ({contents.length})</summary>
-        <ul>{contents.map(heading => <li class:list={[{ nested: heading.depth === 3 }]}><a href={'#' + heading.slug}>{heading.text}</a></li>)}</ul>
+        <ul>{contents.map(heading => <li class:list={[{ nested: heading.depth >= 3, 'nested-deep': heading.depth === 4 }]}><a href={'#' + heading.slug}>{heading.text}</a></li>)}</ul>
       </details>
     </nav>}
     {hasSide && <aside class="infobox article-side" aria-labelledby="article-facts">

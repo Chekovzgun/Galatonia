@@ -1,0 +1,267 @@
+{
+  "baseline": "3574ab36b76fb034ef17c162d85221b8b0753fca",
+  "article": "dwarven-city-states",
+  "before": 1125,
+  "after": 1751,
+  "edits": [
+    {
+      "original": "The **Dwarven City-States** are a collection of independent political communities established by the Dwarven peoples following the Amalgamation.\n\nPredominantly situated beneath the surface of the Known World, these city-states are distinguished by their communal societies, specialised manufacturing traditions, extensive subterranean infrastructure and decentralised political organisation.\n\nUnlike many other civilisations, the Dwarves have not established a unified territorial nation. Individual city-states retain their independence while sharing common cultural traditions and maintaining relationships with one another.",
+      "replacement": "The **Dwarven City-States** are independent, predominantly subterranean political communities whose origins lie in the Great Dwarven Diaspora following the Amalgamation. Their cities developed from isolated settlements whose survival depended upon collective effort, shared resources and the knowledge of their inhabitants. Local Councils of Elders govern individual communities, while the Council of City Elders addresses matters of common concern.\n\nIndividual city-states retain their independence while sharing communal values and the ancestral smithing traditions of the Ozimanthus, Forusins and Lekoa. In 1762 A.Di., their underground railways, specialised manufacture and commercial relationships with surface peoples sustain a civilisation that has never developed into a unified territorial nation.",
+      "sources": [
+        "dwarves",
+        "council-of-city-elders",
+        "dwarven-manufacturing-and-metallurgy",
+        "dwarven-railways"
+      ],
+      "events": [
+        "event-007",
+        "event-015"
+      ],
+      "reason": "Foreground origins, communal institutions and civilian infrastructure."
+    }
+  ],
+  "integrations": [
+    {
+      "placement": "This decentralised political structure became",
+      "added": "During the [reconstruction of the first Dwarven cities](/Galatonia/history/#event-007) in 6300–6000 B.A., temporary shelters became permanent communities. Councils of accomplished Elders emerged to administer communal affairs and resolve disputes. The right of community members to speak, be heard and raise matters for consideration became an important part of their political culture.",
+      "sources": [
+        "council-of-city-elders",
+        "dwarves"
+      ],
+      "events": [
+        "event-007"
+      ],
+      "limits": "No invented charters, legal codes or original city names."
+    },
+    {
+      "placement": "Surface settlements primarily facilitated",
+      "added": "Between 2900 and 2700 B.A., [trading outposts developed into permanent surface settlements](/Galatonia/history/#event-025). Some acquired political independence while retaining cultural and economic ties with the underground cities. Surface contact therefore broadened Dwarven commercial and diplomatic life without displacing the subterranean homeland.",
+      "sources": [
+        "dwarves"
+      ],
+      "events": [
+        "event-023",
+        "event-025"
+      ],
+      "limits": "No invented settlements or specific boundaries."
+    },
+    {
+      "placement": "The precise responsibilities and methods of recognising Flag-bearers",
+      "added": "Flag-bearers are exemplars rather than rulers. Candidates undergo a mysterious trial involving communion with stone, through which they are accepted or rejected. Local Councils interpret their actions as guidance for communal decisions. The number of Flag-bearers and duration of service vary between cities.",
+      "sources": [
+        "council-of-city-elders"
+      ],
+      "events": [],
+      "limits": "No invented ritual details, supernatural explanation or uniform tenure."
+    },
+    {
+      "placement": "Their standing derives from their knowledge",
+      "added": "Eldership rests upon exceptional mastery and recognition of expertise rather than age alone. Elders may participate voluntarily in their local Council; when deliberation cannot produce a compromise, a matter is referred to communal consensus.",
+      "sources": [
+        "council-of-city-elders"
+      ],
+      "events": [],
+      "limits": "No fixed qualifications or voting rules inferred."
+    },
+    {
+      "placement": "The wider [Council of City Elders]",
+      "added": "The Council of City Elders developed from assemblies addressing shared excavation corridors, resources and other concerns. Its [expansion into a recognised institution](/Galatonia/history/#event-015) occurred in 4500 B.A. Any city-state may convene a Council on a collective matter, and every city has an equal right to present its position regardless of size or influence.\n\nAttendance is voluntary, but affected city-states accept the resulting decision, including those that chose not to attend. The decision concerns the particular situation under deliberation rather than conferring general authority on a permanent national legislature. This distinguishes Dwarven communal obligations from the generally advisory recommendations of the [Cradle Parliament](/Galatonia/articles/cradle-parliament/).",
+      "sources": [
+        "council-of-city-elders",
+        "cradle-parliament"
+      ],
+      "events": [
+        "event-015"
+      ],
+      "limits": "Preserve accepted decisions for affected communities; do not infer enforcement procedures or a permanent sovereign government."
+    },
+    {
+      "placement": "However, the circumstances of Human communities",
+      "added": "These relationships reflect the distinct experiences of displacement described in the [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/). Adoption into some communities does not establish a universal legal status for Humans across all Dwarven cities. The common obligation is participation in the life of the community, subject to its local arrangements.",
+      "sources": [
+        "dwarves",
+        "great-human-diaspora"
+      ],
+      "events": [],
+      "limits": "No invented citizenship rules or universal adoption arrangements."
+    },
+    {
+      "placement": "These practices reflect the significance of the deceased",
+      "added": "The Silent Settlements originated when excavation parties discovered abandoned communities during the reconstruction of Dwarven cities. Preserved as communal tombs, these sites became enduring memorials to the victims of the Amalgamation. Their significance lies in the memory of communities lost during the Diaspora, rather than in a uniform funerary ceremony.",
+      "sources": [
+        "dwarven-historical-chronology"
+      ],
+      "events": [
+        "event-007"
+      ],
+      "limits": "No invented burial rituals, sacred offices or locations."
+    },
+    {
+      "placement": "The products of Dwarven industry",
+      "added": "The exchange of metallurgical knowledge among reunited communities in 6500–6000 B.A. laid the foundations of a shared manufacturing culture. Ancestral identities remain associated with the three arts, but practice is not restricted exclusively to the originating people. Common measurements and manufacturing standards developed between 592 and 648 A.Di.; the [first mechanised production complexes](/Galatonia/history/#event-102) in 704 A.Di. integrated multiple processes without replacing the specialised abilities of qualified craftsmen.",
+      "sources": [
+        "dwarven-manufacturing-and-metallurgy",
+        "dwarves"
+      ],
+      "events": [
+        "event-005",
+        "event-094",
+        "event-102"
+      ],
+      "limits": "No arts-free Dwarven manufacturing system or exclusive ancestral restriction."
+    },
+    {
+      "placement": "[Dwarven Railways](/Galatonia/articles/dwarven-railways/) constitute",
+      "added": "Practical powered underground railways appeared in [817 A.Di.](/Galatonia/history/#event-111), initially serving mines, workshops and manufacturing districts. Between 864 and 913 A.Di., [passenger railways expanded](/Galatonia/history/#event-118) to connect residential districts and commercial centres. Neighbouring cities negotiated common specifications for inter-city travel, demonstrating how autonomous communities could cooperate over shared infrastructure.",
+      "sources": [
+        "dwarven-railways"
+      ],
+      "events": [
+        "event-111",
+        "event-118"
+      ],
+      "limits": "No invented rail routes, fares, operators or stations."
+    },
+    {
+      "placement": "Dwarven automotive technology was subsequently",
+      "added": "The [first practical Dwarven automobile](/Galatonia/history/#event-146) appeared in 1368 A.Di. Early applications included commercial transport, engineering expeditions and travel between surface settlements. Its subsequent adoption abroad formed part of a wider history of technical exchange.",
+      "sources": [
+        "dwarven-railways",
+        "automobiles"
+      ],
+      "events": [
+        "event-146",
+        "event-147"
+      ],
+      "limits": "Distinguish practical vehicles from earlier experiments; no unestablished model or manufacturer."
+    },
+    {
+      "placement": "These relationships constitute an important element",
+      "added": "Commercial and diplomatic relations with Algonia deepened in 890–960 A.Di., and the [strengthening of Algonian–Dwarven friendship](/Galatonia/history/#event-188) in 1734 A.Di. reaffirmed their importance. Trade and technical cooperation contribute to the Kingdom's independence without making the city-states subordinate to Algonia or establishing a common military command.",
+      "sources": [
+        "algonian-military-institutions"
+      ],
+      "events": [
+        "event-120",
+        "event-188"
+      ],
+      "limits": "No new treaty or collective military obligation inferred."
+    },
+    {
+      "placement": "Historical Dwarven interaction with the successor societies",
+      "added": "The [expansion of Dwarven communities abroad](/Galatonia/history/#event-080) in 347 A.Di. saw artisans and merchants establish permanent communities in the territories of Misan and the former Daelilai political sphere. These migrations help explain the Dwarven population of the later Archon Sphere.",
+      "sources": [
+        "dwarves"
+      ],
+      "events": [
+        "event-080"
+      ],
+      "limits": "No invented diaspora population or settlements."
+    }
+  ],
+  "originalHeadings": [
+    "## Historical origins",
+    "### Subterranean diaspora",
+    "### Emergence of city-states",
+    "### Contact with the surface",
+    "## Political organisation",
+    "### Independence of city-states",
+    "### Flag-bearers",
+    "### Elders",
+    "### Council of Elders",
+    "## Society and culture",
+    "### Communal responsibility",
+    "### Human integration",
+    "### Funerary traditions",
+    "## Economy and manufacturing",
+    "## Transportation and infrastructure",
+    "### Subterranean railways",
+    "### Automobiles",
+    "## Military institutions",
+    "### Communal militias",
+    "### Surface fortifications",
+    "### Inter-city relations",
+    "## International relations",
+    "### Age of Catastrophe",
+    "### Algonian Tri-City Kingdom",
+    "### Archon Sphere",
+    "### Misan Republic",
+    "### Loretician Empire",
+    "### Gnomish civilisation",
+    "## Contemporary significance"
+  ],
+  "currentHeadings": [
+    "## Historical origins",
+    "### Subterranean diaspora",
+    "### Emergence of city-states",
+    "### Contact with the surface",
+    "## Political organisation",
+    "### Independence of city-states",
+    "### Flag-bearers",
+    "### Elders",
+    "### Council of Elders",
+    "## Society and culture",
+    "### Communal responsibility",
+    "### Human integration",
+    "### Funerary traditions",
+    "## Economy and manufacturing",
+    "## Transportation and infrastructure",
+    "### Subterranean railways",
+    "### Automobiles",
+    "## International relations",
+    "### Age of Catastrophe",
+    "### Algonian Tri-City Kingdom",
+    "### Archon Sphere",
+    "### Misan Republic",
+    "### Loretician Empire",
+    "### Gnomish civilisation",
+    "## Military institutions",
+    "### Communal militias",
+    "### Surface fortifications",
+    "### Inter-city relations",
+    "## Contemporary significance"
+  ],
+  "originalLinks": [
+    "/Galatonia/articles/algonian-tri-city-kingdom/",
+    "/Galatonia/articles/automobiles/",
+    "/Galatonia/articles/council-of-city-elders/",
+    "/Galatonia/articles/dwarven-communal-militias/",
+    "/Galatonia/articles/dwarven-defensive-equipment/",
+    "/Galatonia/articles/dwarven-manufacturing-and-metallurgy/",
+    "/Galatonia/articles/dwarven-railways/",
+    "/Galatonia/articles/forusins/",
+    "/Galatonia/articles/lekoa/",
+    "/Galatonia/articles/ozimanthus/",
+    "/Galatonia/history/#event-023"
+  ],
+  "newContextualLinks": [
+    "/Galatonia/articles/cradle-parliament/",
+    "/Galatonia/articles/great-human-diaspora/",
+    "/Galatonia/history/#event-007",
+    "/Galatonia/history/#event-015",
+    "/Galatonia/history/#event-025",
+    "/Galatonia/history/#event-080",
+    "/Galatonia/history/#event-102",
+    "/Galatonia/history/#event-111",
+    "/Galatonia/history/#event-118",
+    "/Galatonia/history/#event-146",
+    "/Galatonia/history/#event-188"
+  ],
+  "originalTableRows": [
+    "| --- | --- |",
+    "| Tradition | Principal discipline |",
+    "| [Forusins](/Galatonia/articles/forusins/) | Mana Imbuement |",
+    "| [Lekoa](/Galatonia/articles/lekoa/) | Composite Smithing |",
+    "| [Ozimanthus](/Galatonia/articles/ozimanthus/) | Runic Smithing |"
+  ],
+  "chronologySource": "src/data/timeline.json",
+  "decisions": [
+    "Historical-first narrative; move international relations before military institutions.",
+    "Explain voluntary Council attendance and acceptance of decisions by affected communities, explicitly distinguishing Gnomish advisory authority.",
+    "Expand Silent Settlements, civilian infrastructure and manufacturing without inventing local details."
+  ],
+  "deferred": [
+    "Specific city names, locations, local customs, religious rituals and contemporary trade figures",
+    "Original map and artwork recovery"
+  ]
+}

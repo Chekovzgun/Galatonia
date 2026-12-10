@@ -40,19 +40,15 @@ related:
   - gnomish-military-institutions
   - gnomish-military-golems
 ---
-The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation.
+The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation, centred upon the mountainous [Cradle](/Galatonia/articles/the-cradle/) east of the Archon Sphere. It developed from voluntary consultations between individual Gnomes, professional unions and political parties, becoming institutionalised between 400 and 480 A.Di. Its specialist blocs bring together parties possessing complementary expertise.
 
-Unlike the conventional territorial governments of other civilisations, the Parliament developed from voluntary cooperation between individual Gnomes, professional unions, political parties and specialist blocs.
-
-Its authority derives principally from recognised expertise, professional representation and the willingness of Gnomish communities to defer to qualified judgement.
-
-The Cradle Parliament does not constitute a centralised sovereign government. Its constituent communities retain considerable autonomy, while the Parliament provides a framework for addressing matters of collective importance and conducting foreign diplomacy.
+Unlike a conventional territorial government, the Parliament derives its influence principally from recognised expertise, professional representation and the willingness of autonomous communities to defer to qualified judgement. In 1762 A.Di., it facilitates collective consultation and foreign diplomacy without constituting a centralised sovereign government. The Cradle itself is a geographical and cultural homeland, not a territory administered uniformly by the Parliament.
 
 ## Historical origins
 
 ### The Cradle Forum
 
-The origins of the Parliament can be traced to the [Cradle Forum](/Galatonia/history/#event-029), an informal system of communication between individual Gnomes.
+The origins of the Parliament can be traced to the [Cradle Forum](/Galatonia/history/#event-029) of 2300–2000 B.A., an informal system of communication between individual Gnomes that also provided a means of addressing foreign exploitation. Written proposals circulated between settlements, and participants' responses were compiled into collective diplomatic positions.
 
 Gnomes employed messenger golems to carry written questions to individuals possessing relevant expertise. These golems would subsequently return with answers.
 
@@ -60,11 +56,15 @@ The system allowed individuals to consult one another without establishing forma
 
 The development of bird-like messenger golems subsequently improved the efficiency of written communication throughout the Cradle.
 
+For geographically separated communities, the messenger networks made collective consultation possible without the need for a permanent central authority. Their improvements between 1600 and 1300 B.A. extended the reach of written communication.
+
 ### Formation of unions
 
 As communication between individual Gnomes increased, those possessing similar professional interests, expertise and ideological positions began to associate with one another.
 
 These associations gradually developed into [voluntary unions](/Galatonia/history/#event-033).
+
+Between 2000 and 1600 B.A., enduring associations developed around commercial, scholarly and political interests. Foreign powers increasingly recognised the Cradle as a collective political association during [1300–1000 B.A.](/Galatonia/history/#event-041), although agreements reached by its representatives did not automatically bind every Gnome. Diplomats accustomed to negotiating with kings and hereditary rulers faced a different form of representation.
 
 Membership did not inherently establish subordination to another individual. Instead, unions provided a means through which like-minded Gnomes could cooperate, exchange information and represent shared interests.
 
@@ -73,6 +73,8 @@ Membership did not inherently establish subordination to another individual. Ins
 During the Age of Catastrophe, individual Gnomish communities contributed resources and personnel to Aurora's resistance against the Demons before the wider Forum had reached a collective position.
 
 Participating Gnomish unions subsequently established an internal forum through which they could communicate proposals, criticism and professional assessments to Aurora.
+
+The [Gnomish Military Forum](/Galatonia/history/#event-056) of 30–20 B.A. brought engineers, combatants and logistical specialists into deliberation over problems confronting Aurora's alliance. Competing assessments could be communicated to Aurora, providing a precedent for the specialist blocs of the later Parliament.
 
 This wartime experience demonstrated the utility of organised professional deliberation when addressing matters of collective importance.
 
@@ -88,9 +90,11 @@ Unlike messenger golems, the Aux Letter Sender enabled written communication wit
 
 Its introduction facilitated increasingly permanent cooperation between professional associations.
 
+The Aux Letter Sender was developed in 260–340 A.Di., following the emergence of enduring [ideological unions](/Galatonia/history/#event-071) in 180–260 A.Di. As the volume of information within the forums grew, the need to organise, search, retain and verify written material encouraged successive improvements that eventually produced the [Aux Computer](/Galatonia/articles/aux-computer/). Political consultation and information-processing technology consequently developed in close association.
+
 ### Political parties
 
-The existing unions gradually developed into permanent political parties.
+The [emergence of Gnomish parties](/Galatonia/history/#event-079) in 340–400 A.Di. marked the transformation of enduring ideological unions into permanent political associations.
 
 These parties represented particular professional interests, ideological positions and fields of expertise.
 
@@ -116,6 +120,8 @@ Illustrative blocs include:
 | Enterprise Bloc | Business and enterprise |
 
 The composition of blocs reflects shared interests and complementary expertise.
+
+The emergence of specialist blocs in 480–560 A.Di. extended cooperation beyond individual parties. The Parliament continued to provide the common framework, while participating parties retained control over their own membership, policies and representatives.
 
 ## Political organisation
 
@@ -146,6 +152,16 @@ Parliamentary recommendations are therefore generally influential without being 
 
 This arrangement reflects the importance of professional competence and recognised expertise within Gnomish culture.
 
+The culture underlying this arrangement is associated with the short Gnomish lifespan, generally forty to sixty years, and the importance of generational reputation. Professional knowledge passes between successive generations; the achievements and reputation of earlier generations influence the standing of their successors. This emphasis on merit and expertise coexists with intense capitalist competition rather than eliminating economic inequality.
+
+## Society and economic relations
+
+Gnomish professional autonomy exists alongside a long history of unequal labour arrangements. The [arrival of Paradisian refugees in the Cradle](/Galatonia/history/#event-012) between 5000 and 4600 B.A. initially involved protection and subsistence in exchange for labour. Their dependence upon employers created substantial inequalities, and the [institutionalisation of Human indentured servitude](/Galatonia/history/#event-016) between 4200 and 3800 B.A. established enduring systems of restricted freedom in numerous communities.
+
+Employers justified these arrangements through reciprocal exchange, while dependent Human workers frequently lacked the practical freedom to refuse or terminate their obligations. The contrast between Gnomish individual liberty and Human subordination became a lasting political grievance. The [Paradisians](/Galatonia/articles/paradisians/) are an ethnocultural community, not a uniform labour class. Opposition to indenture and support for resistance movements within Gnomish territories form part of the political history of the [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/).
+
+These circumstances concern the economic and political practices of Gnomish communities rather than a universally compulsory policy imposed by the Parliament.
+
 ## Foreign diplomacy
 
 The development of specialist blocs allowed the Cradle Parliament to establish representative bodies responsible for interactions with foreign civilisations.
@@ -158,6 +174,8 @@ Diplomatic agreements involving particular Gnomish blocs or communities are not 
 
 The precise scope of representation depends upon the parties concerned and the nature of the agreement.
 
+The [international spread of gunpowder](/Galatonia/history/#event-135) in 1180–1220 A.Di. illustrates the consequences of this decentralised order. After Gnomish inventors developed gunpowder in 1127 A.Di., independent enterprises investigated its applications. Associations disagreed over the export of weapons technology, and universal restrictions proved difficult to enforce. International technological exchange could proceed despite disagreements within the Cradle.
+
 ## Collective crises
 
 During emergencies affecting the wider Cradle, relevant parliamentary blocs provide professional assessments and propose appropriate collective responses.
@@ -167,6 +185,8 @@ The effectiveness of these arrangements depends upon cooperation and confidence 
 Individual communities retain their autonomy, although they generally follow the recommendations of qualified blocs in the absence of fundamental objections.
 
 The [Bushfire War](/Galatonia/history/#event-151) began in 1471 A.Di. The War Bloc coordinated defensive recommendations while other blocs addressed production and logistics. The [conclusion of the war](/Galatonia/history/#event-154) in 1476 A.Di. saw Loretician withdrawal from contested Gnomish territories and the preservation of the Cradle's political independence. The conflict reinforced parliamentary coordination without producing a centralised government.
+
+The later Second Loretician–Archon War of 1612–1620 A.Di. provides a different example of distributed authority. The War Munition Bloc entered into a provisional alliance with the Archon Sphere and supplied military constructs. Its involvement did not make the entire Cradle a principal belligerent. See [Gnomish Military Institutions](/Galatonia/articles/gnomish-military-institutions/) for the distinction between military coordination and central command.
 
 ## Comparison with other governments
 

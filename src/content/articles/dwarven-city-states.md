@@ -47,11 +47,9 @@ related:
   - dwarven-defensive-equipment
   - algonian-military-equipment
 ---
-The **Dwarven City-States** are a collection of independent political communities established by the Dwarven peoples following the Amalgamation.
+The **Dwarven City-States** are independent, predominantly subterranean political communities whose origins lie in the Great Dwarven Diaspora following the Amalgamation. Their cities developed from isolated settlements whose survival depended upon collective effort, shared resources and the knowledge of their inhabitants. Local Councils of Elders govern individual communities, while the Council of City Elders addresses matters of common concern.
 
-Predominantly situated beneath the surface of the Known World, these city-states are distinguished by their communal societies, specialised manufacturing traditions, extensive subterranean infrastructure and decentralised political organisation.
-
-Unlike many other civilisations, the Dwarves have not established a unified territorial nation. Individual city-states retain their independence while sharing common cultural traditions and maintaining relationships with one another.
+Individual city-states retain their independence while sharing communal values and the ancestral smithing traditions of the Ozimanthus, Forusins and Lekoa. In 1762 A.Di., their underground railways, specialised manufacture and commercial relationships with surface peoples sustain a civilisation that has never developed into a unified territorial nation.
 
 ## Historical origins
 
@@ -73,6 +71,8 @@ Each community developed its own institutions and arrangements according to its 
 
 This decentralised political structure became a defining characteristic of Dwarven civilisation.
 
+During the [reconstruction of the first Dwarven cities](/Galatonia/history/#event-007) in 6300–6000 B.A., temporary shelters became permanent communities. Councils of accomplished Elders emerged to administer communal affairs and resolve disputes. The right of community members to speak, be heard and raise matters for consideration became an important part of their political culture.
+
 ### Contact with the surface
 
 The [Great Dwarven Emergence](/Galatonia/history/#event-023) in 3000 B.A. brought Dwarven communities into the collective historical awareness of surface peoples, approximately four thousand years after the Amalgamation.
@@ -80,6 +80,8 @@ The [Great Dwarven Emergence](/Galatonia/history/#event-023) in 3000 B.A. brough
 Although the Dwarves subsequently established settlements above ground, most continued to inhabit their subterranean cities.
 
 Surface settlements primarily facilitated commerce, diplomacy and interaction with other civilisations.
+
+Between 2900 and 2700 B.A., [trading outposts developed into permanent surface settlements](/Galatonia/history/#event-025). Some acquired political independence while retaining cultural and economic ties with the underground cities. Surface contact therefore broadened Dwarven commercial and diplomatic life without displacing the subterranean homeland.
 
 ## Political organisation
 
@@ -99,11 +101,15 @@ Their significance derives from their embodiment of communal ideals.
 
 The precise responsibilities and methods of recognising Flag-bearers may vary between communities.
 
+Flag-bearers are exemplars rather than rulers. Candidates undergo a mysterious trial involving communion with stone, through which they are accepted or rejected. Local Councils interpret their actions as guidance for communal decisions. The number of Flag-bearers and duration of service vary between cities.
+
 ### Elders
 
 Elders are recognised individuals possessing expertise within particular fields.
 
 Their standing derives from their knowledge and capabilities, granting them the right to speak on matters concerning their respective expertise.
+
+Eldership rests upon exceptional mastery and recognition of expertise rather than age alone. Elders may participate voluntarily in their local Council; when deliberation cannot produce a compromise, a matter is referred to communal consensus.
 
 ### Council of Elders
 
@@ -112,6 +118,10 @@ Councils of Elders constitute important institutions within individual Dwarven c
 Their organisation reflects the importance of professional knowledge, communal responsibility and informed deliberation.
 
 The wider [Council of City Elders](/Galatonia/articles/council-of-city-elders/) provides a framework for representation between city-states.
+
+The Council of City Elders developed from assemblies addressing shared excavation corridors, resources and other concerns. Its [expansion into a recognised institution](/Galatonia/history/#event-015) occurred in 4500 B.A. Any city-state may convene a Council on a collective matter, and every city has an equal right to present its position regardless of size or influence.
+
+Attendance is voluntary, but affected city-states accept the resulting decision, including those that chose not to attend. The decision concerns the particular situation under deliberation rather than conferring general authority on a permanent national legislature. This distinguishes Dwarven communal obligations from the generally advisory recommendations of the [Cradle Parliament](/Galatonia/articles/cradle-parliament/).
 
 ## Society and culture
 
@@ -133,11 +143,15 @@ Human inhabitants generally learn to participate in the communal responsibilitie
 
 However, the circumstances of Human communities differ between individual city-states.
 
+These relationships reflect the distinct experiences of displacement described in the [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/). Adoption into some communities does not establish a universal legal status for Humans across all Dwarven cities. The common obligation is participation in the life of the community, subject to its local arrangements.
+
 ### Funerary traditions
 
 Dwarven culture maintains solemn funerary and tomb traditions.
 
 These practices reflect the significance of the deceased within their communities.
+
+The Silent Settlements originated when excavation parties discovered abandoned communities during the reconstruction of Dwarven cities. Preserved as communal tombs, these sites became enduring memorials to the victims of the Amalgamation. Their significance lies in the memory of communities lost during the Diaspora, rather than in a uniform funerary ceremony.
 
 ## Economy and manufacturing
 
@@ -155,6 +169,8 @@ Industrial machinery may assist Dwarven craftsmen, but specialised craftsmanship
 
 The products of Dwarven industry constitute important commodities in their trading relationships with surface civilisations.
 
+The exchange of metallurgical knowledge among reunited communities in 6500–6000 B.A. laid the foundations of a shared manufacturing culture. Ancestral identities remain associated with the three arts, but practice is not restricted exclusively to the originating people. Common measurements and manufacturing standards developed between 592 and 648 A.Di.; the [first mechanised production complexes](/Galatonia/history/#event-102) in 704 A.Di. integrated multiple processes without replacing the specialised abilities of qualified craftsmen.
+
 ## Transportation and infrastructure
 
 ### Subterranean railways
@@ -169,6 +185,8 @@ Dwarven railway technology progressed through several technological stages, incl
 
 [Dwarven Railways](/Galatonia/articles/dwarven-railways/) constitute an important component of transportation within Dwarven subterranean civilisation.
 
+Practical powered underground railways appeared in [817 A.Di.](/Galatonia/history/#event-111), initially serving mines, workshops and manufacturing districts. Between 864 and 913 A.Di., [passenger railways expanded](/Galatonia/history/#event-118) to connect residential districts and commercial centres. Neighbouring cities negotiated common specifications for inter-city travel, demonstrating how autonomous communities could cooperate over shared infrastructure.
+
 ### Automobiles
 
 Although railways addressed the requirements of underground transportation, surface travel presented different geographical circumstances.
@@ -177,29 +195,7 @@ The development of railway engines contributed to the invention of [automobiles]
 
 Dwarven automotive technology was subsequently adopted by other civilisations through trade and negotiated arrangements.
 
-## Military institutions
-
-### Communal militias
-
-Dwarven city-states maintain military institutions principally oriented towards the defence of their communities.
-
-Militia formations constitute an important component of their defensive capabilities.
-
-Unlike civilisations possessing extensive expeditionary armies, Dwarven military traditions place particular emphasis upon the protection of settlements.
-
-### Surface fortifications
-
-Dwarven surface settlements are often fortified.
-
-Their defensive technologies include static artillery and explosive weapons, reflecting the importance of protecting fixed positions and communal infrastructure.
-
-### Inter-city relations
-
-Warfare between Dwarven city-states is comparatively uncommon.
-
-Their political independence does not necessarily result in persistent military rivalry.
-
-The [communal militias](/Galatonia/articles/dwarven-communal-militias/) and their [defensive equipment](/Galatonia/articles/dwarven-defensive-equipment/) reflect the importance of protecting individual settlements.
+The [first practical Dwarven automobile](/Galatonia/history/#event-146) appeared in 1368 A.Di. Early applications included commercial transport, engineering expeditions and travel between surface settlements. Its subsequent adoption abroad formed part of a wider history of technical exchange.
 
 ## International relations
 
@@ -221,9 +217,13 @@ Their historical experiences of displacement contributed to mutual understanding
 
 These relationships constitute an important element of Algonia's continued sovereignty.
 
+Commercial and diplomatic relations with Algonia deepened in 890–960 A.Di., and the [strengthening of Algonian–Dwarven friendship](/Galatonia/history/#event-188) in 1734 A.Di. reaffirmed their importance. Trade and technical cooperation contribute to the Kingdom's independence without making the city-states subordinate to Algonia or establishing a common military command.
+
 ### Archon Sphere
 
 Historical Dwarven interaction with the successor societies of the Daelilai contributed to the establishment of Dwarven communities within the Arkos Empire.
+
+The [expansion of Dwarven communities abroad](/Galatonia/history/#event-080) in 347 A.Di. saw artisans and merchants establish permanent communities in the territories of Misan and the former Daelilai political sphere. These migrations help explain the Dwarven population of the later Archon Sphere.
 
 These populations subsequently became part of the Archon Sphere.
 
@@ -248,6 +248,30 @@ Dwarven and Gnomish societies possess fundamentally different cultural and econo
 Dwarven manufacturing is founded upon specialised ancestral craftsmanship, while Gnomish industry principally employs magi-technological engineering.
 
 Despite these differences, both peoples contributed significantly to the allied resistance during the Age of Catastrophe.
+
+## Military institutions
+
+### Communal militias
+
+Dwarven city-states maintain military institutions principally oriented towards the defence of their communities.
+
+Militia formations constitute an important component of their defensive capabilities.
+
+Unlike civilisations possessing extensive expeditionary armies, Dwarven military traditions place particular emphasis upon the protection of settlements.
+
+### Surface fortifications
+
+Dwarven surface settlements are often fortified.
+
+Their defensive technologies include static artillery and explosive weapons, reflecting the importance of protecting fixed positions and communal infrastructure.
+
+### Inter-city relations
+
+Warfare between Dwarven city-states is comparatively uncommon.
+
+Their political independence does not necessarily result in persistent military rivalry.
+
+The [communal militias](/Galatonia/articles/dwarven-communal-militias/) and their [defensive equipment](/Galatonia/articles/dwarven-defensive-equipment/) reflect the importance of protecting individual settlements.
 
 ## Contemporary significance
 

@@ -1,0 +1,201 @@
+{
+  "baseline": "0f46f6b0d431e33ed8b19d9f68888daff1f3f09c",
+  "article": "religion-and-pantheons",
+  "before": 688,
+  "after": 1425,
+  "edits": [
+    {
+      "original": "The **religions and pantheons of the Known World** reflect the diverse ancestral traditions carried through the Amalgamation and the subsequent development of its peoples. Their beliefs, objects of reverence and religious practices differ considerably.\n\nAncestral religious traditions survived and adapted after the Amalgamation, alongside the emergence of distinct Human ethnocultural identities. Several continue into the Modern Age.",
+      "replacement": "The **religions and pantheons of the Known World** reflect the diverse ancestral traditions carried through the Amalgamation and the subsequent development of its peoples. Their objects of reverence range from the living Branches of the World Tree to individual deities and pantheons. Their practices encompass ceremonial rites, prayer and forms of personal devotion expressed through everyday activities.\n\nIn 1762 A.Di., these traditions remain associated with cultural identity, political history and magical practice. The historical importance of a religion to a people does not imply universal adherence, nor does worship necessarily confer a documented magical ability. Some traditions cross political and ethnocultural boundaries, most notably the Church of the One-Eyed Serpent among Humans and Mermaids.",
+      "sources": [
+        "world-tree-worship",
+        "gorgonian-faith",
+        "paradisian-pantheon",
+        "seleminism",
+        "tidal-pantheon",
+        "church-of-the-one-eyed-serpent",
+        "faith-magic"
+      ],
+      "events": [],
+      "reason": "Introduce diversity of practice, distribution and religious significance rather than treating religions as a list of magical powers."
+    }
+  ],
+  "integrations": [
+    {
+      "placement": "These associations describe historical and cultural relationships",
+      "added": "The ancestral realities possessed their own mythologies and deities. During the [Amalgamation](/Galatonia/history/#event-002), surviving divine entities were displaced or transformed and lost varying degrees of power. The [Book of All Things](/Galatonia/articles/book-of-all-things/) provides the underlying cosmological account; religious traditions preserve differing interpretations of the new world's origins. The [reconstruction of civilisation](/Galatonia/history/#event-005) in 6500–6000 B.A. included the adaptation of inherited religious traditions to unfamiliar environments.",
+      "sources": [
+        "book-of-all-things",
+        "faith-magic"
+      ],
+      "events": [
+        "event-002",
+        "event-005"
+      ],
+      "limits": "Do not identify all objects of reverence as deities or infer a shared theology."
+    },
+    {
+      "placement": "High Elven traditions also include druidic rites",
+      "added": "Ancestral High Elven culture included elaborate druidic ceremonies and harvest festivals celebrating life, communion and nature. During the Great Dispersal, settlements developed around surviving Branches. Hereditary custodianship became increasingly established in 6200–5800 B.A., followed by the development of hereditary political authority in 5400–5000 B.A. The [Loretician Expansion](/Galatonia/history/#event-096) of 626–685 A.Di. saw powerful noble houses consolidate control over important settlements and Branches.\n\nHigh Elves maintain their connection to a living Branch to preserve longevity, irrespective of individual piety. The religious significance of the Tree, its cultivation and the political authority of custodians therefore overlap without being identical. Ancestral druidic practice does not establish that ordinary Elves are excluded from reverence for the Tree.",
+      "sources": [
+        "world-tree-worship"
+      ],
+      "events": [
+        "event-003",
+        "event-008",
+        "event-011",
+        "event-096"
+      ],
+      "limits": "No invented festivals, priesthood, Branch names or equation of druidic rites with Faith Magic."
+    },
+    {
+      "placement": "The establishment of the Loretician Empire in 567 A.Di.",
+      "added": "The faith's understanding of machinery and magic as complementary aspects of Innovation is consistent with the Lumos emphasis upon ingenuity and practical problem-solving. Lumos assimilation into Elven society did not eliminate their religious identity. Their participation in Loretician intellectual and technical life illustrates the persistence of a religious tradition within a wider political order; it does not establish Gorgonian worship as the official religion of the Empire.",
+      "sources": [
+        "gorgonian-faith"
+      ],
+      "events": [
+        "event-092"
+      ],
+      "limits": "No invented schools, temples, priestly hierarchy or technological achievements attributed to divine intervention."
+    },
+    {
+      "placement": "Paradisian religious identity is not restricted",
+      "added": "The arrival of Paradisian refugees in the Cradle in 5000–4600 B.A. and the later institutionalisation of indentured servitude in 4200–3800 B.A. provide historical context for the community's association with Urdat, the Eagle God of Freedom. Paradisian martial traditions and the participation of Paradisian soldiers in the Second Demonic Incursion of 751–760 A.Di. likewise provide context for the heritage associated with Samithia. Neither association establishes a specific act of worship or a documented divine intervention. Roson, the Snake God of Fortune, is not established to be identical to the One-Eyed Serpent.",
+      "sources": [
+        "paradisian-pantheon",
+        "church-of-the-one-eyed-serpent"
+      ],
+      "events": [
+        "event-012",
+        "event-016",
+        "event-106"
+      ],
+      "limits": "No invented divine powers, prayers, symbols or identification of the two serpent-associated deities."
+    },
+    {
+      "placement": "Selemina's Faith Magic is associated",
+      "added": "The Sofogos carried their religious traditions through the development of the coastal principalities and the League of Principalities. The War of the Seas in 676 A.Di. and the [Great Coastal Displacement](/Galatonia/history/#event-098) of 677–690 A.Di. divided their political circumstances between communities remaining under Mesomaic authority and those migrating inland. The subsequent foundation of Algonia gave Rukia religious as well as political significance. Selemina's priests require continued prayer and concentration to sustain the effect of their Faith Magic.",
+      "sources": [
+        "seleminism"
+      ],
+      "events": [
+        "event-024",
+        "event-097",
+        "event-098",
+        "event-104"
+      ],
+      "limits": "No invented pilgrimage practices, religious buildings, official state faith or universal adherence."
+    },
+    {
+      "placement": "Mermaid religious practice places importance",
+      "added": "The significance of an activity as worship depends upon the intention and conviction of the practitioner. Coral cultivation supports settlements independently of its devotional significance; martial capability likewise has social and political importance independently of religious intention. These principles are shared by the ancestral traditions of Oceanic and River Mermaids, despite the different political organisation of the Mesomaic Matriarchy and Thalassian Concord.",
+      "sources": [
+        "tidal-pantheon"
+      ],
+      "events": [
+        "event-129"
+      ],
+      "limits": "No invented tidal deities, rituals or assertion that every act of cultivation or combat is worship."
+    },
+    {
+      "placement": "The Church represents a religious connection",
+      "added": "Organised League–Mermaid warfare began in 2450 B.A., but this date does not establish when the Serpent first appeared. The earliest adherents and the means by which they encountered the faith remain unknown. Its continued presence as a minority tradition among the Sofogos, including within Algonia, demonstrates that religious affiliation can persist across political divisions. The Church's relationship to the older Tidal Pantheon remains unexplained, and its shared following does not establish political cooperation or social equality between Humans and Mermaids.",
+      "sources": [
+        "church-of-the-one-eyed-serpent"
+      ],
+      "events": [
+        "event-027"
+      ],
+      "limits": "No invented date of emergence, founder, conversion mechanism or theological identity."
+    },
+    {
+      "placement": "Faith Magic appears in the documented religious traditions",
+      "added": "The defining characteristic of Faith Magic is the practitioner serving as a conduit for divine power through prayer or ritual. Its potency depends upon the power retained by the deity following the Amalgamation. Gorgonian priests' intellectual and process-accelerating effects differ from the courage, will and belief strengthened by the prayers of Selemina's priests. These examples do not establish equivalent powers for the Paradisian Pantheon, the Tidal Pantheon or the One-Eyed Serpent.\n\nReligious tradition also exists independently of magical practice. High Elven druidic rites and Paradisian enhancement magic are established ancestral traditions, but their cultural associations alone do not classify them as Faith Magic. Independently seconded Faith Healers assist conventional surgeons within the Archon Armed Forces; this institutional arrangement does not identify their deities or establish identical magical effects across religious traditions.",
+      "sources": [
+        "faith-magic",
+        "world-tree-worship",
+        "gorgonian-faith",
+        "seleminism"
+      ],
+      "events": [
+        "event-002"
+      ],
+      "limits": "No invented healing deity, uniform divine-conduit effects or new magical classification."
+    }
+  ],
+  "originalHeadings": [
+    "## Principal religious traditions",
+    "## The World Tree",
+    "## Human religious traditions",
+    "### Gorgos and the Gorgonian faith",
+    "### Paradisian pantheon",
+    "### Seleminism",
+    "## Mermaid religious traditions",
+    "### Tidal Pantheon",
+    "### Church of the One-Eyed Serpent",
+    "## Religion and magic"
+  ],
+  "currentHeadings": [
+    "## Principal religious traditions",
+    "## The World Tree",
+    "## Human religious traditions",
+    "### Gorgos and the Gorgonian faith",
+    "### Paradisian pantheon",
+    "### Seleminism",
+    "## Mermaid religious traditions",
+    "### Tidal Pantheon",
+    "### Church of the One-Eyed Serpent",
+    "## Religion and magic"
+  ],
+  "originalLinks": [
+    "/Galatonia/articles/church-of-the-one-eyed-serpent/",
+    "/Galatonia/articles/faith-magic/",
+    "/Galatonia/articles/gorgonian-faith/",
+    "/Galatonia/articles/humans/",
+    "/Galatonia/articles/lumos/",
+    "/Galatonia/articles/mermaids/",
+    "/Galatonia/articles/paradisian-pantheon/",
+    "/Galatonia/articles/paradisians/",
+    "/Galatonia/articles/rukia/",
+    "/Galatonia/articles/seleminism/",
+    "/Galatonia/articles/sofogos/",
+    "/Galatonia/articles/tidal-pantheon/",
+    "/Galatonia/articles/world-tree-worship/",
+    "/Galatonia/articles/world-tree/",
+    "/Galatonia/history/#event-008",
+    "/Galatonia/history/#event-129"
+  ],
+  "newContextualLinks": [
+    "/Galatonia/articles/book-of-all-things/",
+    "/Galatonia/history/#event-002",
+    "/Galatonia/history/#event-005",
+    "/Galatonia/history/#event-096",
+    "/Galatonia/history/#event-098"
+  ],
+  "originalTableRows": [
+    "| --- | --- | --- |",
+    "| --- | --- | --- |",
+    "| Deity | Animal | Divine domain |",
+    "| Roson | Snake | Fortune |",
+    "| Samithia | Boar | War |",
+    "| Tradition | Historical association | Principal focus |",
+    "| Urdat | Eagle | Freedom |",
+    "| [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) | Humans and Mermaids | The One-Eyed Serpent |",
+    "| [Gorgonian faith](/Galatonia/articles/gorgonian-faith/) | Lumos | Gorgos, God of Innovation |",
+    "| [Paradisian Pantheon](/Galatonia/articles/paradisian-pantheon/) | Paradisians | Urdat, Roson and Samithia |",
+    "| [Seleminism](/Galatonia/articles/seleminism/) | Sofogos | Selemina |",
+    "| [Tidal Pantheon](/Galatonia/articles/tidal-pantheon/) | Mermaids | Tidal cycles; personal belief and intention |",
+    "| [World Tree Worship](/Galatonia/articles/world-tree-worship/) | High Elves | Surviving Branches; nature and life |"
+  ],
+  "chronologySource": "src/data/timeline.json",
+  "decisions": [
+    "Preserve the six-tradition overview and deity table, while adding source-grounded cultural and historical context.",
+    "Distinguish devotional practice, physiological dependence, custodianship, ancestral magical practice and divine-conduit magic.",
+    "Avoid speculative theology, universal adherence, or identifying the One-Eyed Serpent with Roson."
+  ],
+  "deferred": [
+    "Approved religious artwork and symbols",
+    "Unestablished origins, rituals, religious institutions and divine capabilities"
+  ]
+}

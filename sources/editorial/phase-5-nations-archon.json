@@ -1,0 +1,233 @@
+{
+  "baseline": "9790cf3f3d96ddfe6262aa8ce6bb087107d3445b",
+  "article": "archon-sphere",
+  "before": 1421,
+  "after": 1889,
+  "edits": [
+    {
+      "original": "The **Archon Sphere** is a major multiracial political entity of the Known World, established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/). It is governed by a Matriarch Council presided over by a female High Elf holding the office of Archon.\n\nThe Sphere's political institutions arose from the struggle against the racial hierarchy of the Arkos Empire. By 1762 A.Di., it possesses advanced industrial capabilities, established military institutions and close diplomatic relations with the Algonian Tri-City Kingdom.",
+      "replacement": "The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.\n\nIn 1762 A.Di., the landlocked Sphere is an industrial civilisation whose engineering combines conventional machinery with magical applications. It maintains three military services and close diplomatic relations with the Algonian Tri-City Kingdom. Its political identity reflects both the rejection of the imperial caste system and the survival of elements of High Elven political tradition.",
+      "sources": [
+        "archon-sphere",
+        "archon-territories",
+        "arkos-empire"
+      ],
+      "reason": "Identity, location, government and present-day character before specialist detail."
+    },
+    {
+      "original": "The Fornstein University of Science is associated with the development of the Sphere's first domestic tank, the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), designed by the Elven Matriarch Dr. Levina Lorkurt.",
+      "replacement": "The Fornstein University of Science contributed to the Sphere's engineering tradition through research such as that of the Elven Matriarch [Dr. Levina Lorkurt](/Galatonia/articles/levina-lorkurt/). Her [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/) entered production in 1623 A.Di. as the first domestically produced Archon tank, illustrating the relationship between academic research and industrial development.",
+      "sources": [
+        "levina-lorkurt"
+      ],
+      "reason": "Link named researcher and established production date."
+    },
+    {
+      "original": "By 1762 A.Di., the Archon Sphere has existed for 910 years. Its multiracial government, High Elven presiding office, industrial capabilities and military establishment distinguish it from its imperial predecessor and neighbouring civilisations.",
+      "replacement": "By 1762 A.Di., the Archon Sphere has existed for 910 years. The political settlement that ended imperial caste privileges remains a defining feature of the state, alongside its High Elven presiding office. Its universities, commercial enterprises and professional services illustrate a society whose industrial development draws on both conventional machinery and magical expertise.",
+      "sources": [
+        "archon-sphere",
+        "archon-industrial-supply",
+        "levina-lorkurt"
+      ],
+      "reason": "Close with civilian identity and historical continuity."
+    }
+  ],
+  "integrations": [
+    {
+      "placement": "The [Third Arkos Civil War](/Galatonia/history/#event-114)",
+      "added": "The opposition brought together Human rebels, Gnomish and Dwarven interests and Elven reformists. The Browncoats, named for their distinctive brown coats, included substantial numbers of disaffected former military veterans. The collapse of the empire was therefore also a rupture within its own military and political society.",
+      "sources": [
+        "arkos-empire",
+        "archon-military-identity-and-traditions"
+      ],
+      "limits": "No additional faction names, leaders or events."
+    },
+    {
+      "placement": "The [Great Settlement](/Galatonia/history/#event-115)",
+      "added": "The reconstruction of the military illustrates how the new political order affected professional life. [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), the first Grand Marshal of the Sphere, led efforts to open recruitment and commissioned appointments to the constituent peoples. Former imperial personnel and Browncoat veterans entered a common service, with advancement based on professional suitability rather than ancestry or former political affiliation.",
+      "sources": [
+        "lorraine-voltrune",
+        "archon-armed-forces"
+      ],
+      "limits": "Military equality, not a claim of universal social equality or identical access to every civil office."
+    },
+    {
+      "placement": "The Archon is the presiding member",
+      "added": "The distinction between the presiding office and the Council is central to the settlement: the Archon retains a specifically High Elven role, while the Council represents the four constituent peoples. In national defence, the Council authorises war and approves resources; the Archon represents its authority rather than holding a military commission by virtue of her office.",
+      "sources": [
+        "archon-sphere",
+        "archon-general-headquarters"
+      ],
+      "limits": "No electoral rules, council seats, succession mechanism or additional powers inferred."
+    },
+    {
+      "placement": "Humans constitute an important component",
+      "added": "Paradisian identity extends beyond the Sphere's borders. Communities share traditions of physical conditioning, adaptive magic and religious devotion to Urdat, Roson and Samithia, while living under different political and economic arrangements in the Sphere, Misan and the Cradle. These traditions belong to an ethnocultural community rather than a separate nation or a uniform set of beliefs among all Archon Humans.",
+      "sources": [
+        "paradisians"
+      ],
+      "limits": "No nationwide religious census, universal practice or exclusive affiliation."
+    },
+    {
+      "placement": "Fornstein is the capital",
+      "added": "The capital is home to the Fornstein University of Science and [Fornstein Defence House](/Galatonia/articles/fornstein-defence-house/), a permanent premises of General Headquarters constructed in 1538 A.Di. The university and defence premises illustrate the capital's academic and administrative functions. Beyond the capital, the [Archon Territories](/Galatonia/articles/archon-territories/) encompass the forests, hills, plains and inland waterways that distinguish the central region.",
+      "sources": [
+        "levina-lorkurt",
+        "fornstein-defence-house",
+        "archon-territories"
+      ],
+      "limits": "No unestablished capital population, architecture, neighbourhoods or administrative subdivisions."
+    },
+    {
+      "placement": "Archon industry combines conventional engineering",
+      "added": "Civilian enterprise extends beyond the military industry. The [Brannock Textile Cooperative](/Galatonia/articles/brannock-textile-cooperative/), founded in 1547 A.Di., grew from workers and outfitters supplying durable fabrics and working clothing. [Drevik Commercial Motors](/Galatonia/articles/drevik-commercial-motors/), founded in 1604 A.Di., began by serving merchants, forestry enterprises and freight carriers. [Halden & Rusk Electrical](/Galatonia/articles/halden-and-rusk-electrical/) began producing electrical fittings and commercial instruments in 1638 A.Di., later expanding into radio equipment. All three serve civilian customers alongside military contracts.",
+      "sources": [
+        "archon-industrial-supply",
+        "brannock-textile-cooperative",
+        "drevik-commercial-motors",
+        "halden-and-rusk-electrical"
+      ],
+      "limits": "Representative commercial examples, not a comprehensive economy or claim about national output."
+    },
+    {
+      "placement": "The Sphere shares the central continental region",
+      "added": "To the south, the [Mesomaic Coastal Territories](/Galatonia/articles/mesomaic-coastal-territories/) form part of the defensive buffer protecting Oceanic Mermaid civilisation. The Sphere's lack of sovereign seaports reflects this regional geography. The inland waterways instead provide the geographical basis of its Maritime Forces.",
+      "sources": [
+        "mesomaic-coastal-territories",
+        "archon-territories",
+        "archon-maritime-forces"
+      ],
+      "limits": "No claims about trade treaties, hostility, access agreements or river courses."
+    }
+  ],
+  "originalHeadings": [
+    "## History",
+    "### Arkos Empire",
+    "### Third Arkos Civil War and foundation",
+    "## Government",
+    "### Matriarch Council",
+    "### Office of the Archon",
+    "## Population and society",
+    "### Elves",
+    "### Humans",
+    "### Dwarves",
+    "### Gnomes",
+    "## Geography",
+    "## Industry and technology",
+    "### Communications",
+    "### Aviation",
+    "### Military manufacturing",
+    "## Military",
+    "### Military identity",
+    "### Personnel and recruitment",
+    "### General Headquarters",
+    "### Land forces",
+    "### Maritime forces",
+    "### Aerial forces",
+    "## International relations",
+    "### Algonian Tri-City Kingdom",
+    "### Loretician Empire",
+    "### Dwarven city-states",
+    "### Misan Republic and Gnomish civilisation",
+    "## Contemporary civilisation",
+    "## Military premises"
+  ],
+  "currentHeadings": [
+    "## Geography",
+    "## History",
+    "### Arkos Empire",
+    "### Third Arkos Civil War and foundation",
+    "## Government",
+    "### Matriarch Council",
+    "### Office of the Archon",
+    "## Population and society",
+    "### Elves",
+    "### Humans",
+    "### Dwarves",
+    "### Gnomes",
+    "## Industry and technology",
+    "### Communications",
+    "### Aviation",
+    "### Military manufacturing",
+    "## International relations",
+    "### Algonian Tri-City Kingdom",
+    "### Loretician Empire",
+    "### Dwarven city-states",
+    "### Misan Republic and Gnomish civilisation",
+    "## Military",
+    "### Military identity",
+    "### Personnel and recruitment",
+    "### General Headquarters",
+    "### Land forces",
+    "### Maritime forces",
+    "### Aerial forces",
+    "## Military premises",
+    "## Contemporary civilisation"
+  ],
+  "originalLinks": [
+    "/Galatonia/articles/algonian-tri-city-kingdom/",
+    "/Galatonia/articles/archon-aerial-forces/",
+    "/Galatonia/articles/archon-armed-forces/",
+    "/Galatonia/articles/archon-division/",
+    "/Galatonia/articles/archon-general-headquarters/",
+    "/Galatonia/articles/archon-industrial-supply/",
+    "/Galatonia/articles/archon-infantry-doctrine/",
+    "/Galatonia/articles/archon-land-forces/",
+    "/Galatonia/articles/archon-maritime-forces/",
+    "/Galatonia/articles/archon-military-aircraft/",
+    "/Galatonia/articles/archon-military-equipment/",
+    "/Galatonia/articles/archon-military-identity-and-traditions/",
+    "/Galatonia/articles/archon-military-installations/",
+    "/Galatonia/articles/archon-military-manufacturers/",
+    "/Galatonia/articles/archon-military-personnel-and-recruitment/",
+    "/Galatonia/articles/archon-military-ranks-and-uniforms/",
+    "/Galatonia/articles/archon-military-watercraft/",
+    "/Galatonia/articles/archon-regiment/",
+    "/Galatonia/articles/archon-standard-infantry-platoon/",
+    "/Galatonia/articles/arkos-empire/",
+    "/Galatonia/articles/aux-communications-networks/",
+    "/Galatonia/articles/dwarven-city-states/",
+    "/Galatonia/articles/dwarves/",
+    "/Galatonia/articles/elves/",
+    "/Galatonia/articles/fa-97-pattern-landship/",
+    "/Galatonia/articles/gnomes/",
+    "/Galatonia/articles/high-elves/",
+    "/Galatonia/articles/inked-magic/",
+    "/Galatonia/articles/loretician-empire/",
+    "/Galatonia/articles/misan-republic/",
+    "/Galatonia/articles/paradisians/",
+    "/Galatonia/articles/radio-communications/",
+    "/Galatonia/articles/the-cradle/",
+    "/Galatonia/articles/volume-engine/",
+    "/Galatonia/history/#event-082",
+    "/Galatonia/history/#event-100",
+    "/Galatonia/history/#event-114",
+    "/Galatonia/history/#event-115",
+    "/Galatonia/history/#event-116",
+    "/Galatonia/history/#event-126",
+    "/Galatonia/history/#event-140",
+    "/Galatonia/history/#event-174"
+  ],
+  "newContextualLinks": [
+    "/Galatonia/articles/archon-territories/",
+    "/Galatonia/articles/brannock-textile-cooperative/",
+    "/Galatonia/articles/drevik-commercial-motors/",
+    "/Galatonia/articles/fornstein-defence-house/",
+    "/Galatonia/articles/halden-and-rusk-electrical/",
+    "/Galatonia/articles/levina-lorkurt/",
+    "/Galatonia/articles/lorraine-voltrune/",
+    "/Galatonia/articles/mesomaic-coastal-territories/"
+  ],
+  "originalTableRows": [],
+  "decisions": [
+    "Move geography immediately after lead and international relations before the military; retain all headings and fragments.",
+    "Retain formation details in this pass to avoid losing unique numbers; consider later condensation only after verifying destinations.",
+    "No new civic institutions, political offices, demographics, historical dates or artworks."
+  ],
+  "deferred": [
+    "Civilian everyday customs beyond known source material",
+    "Capital imagery and atlas pending recovery",
+    "Other national flagships"
+  ]
+}

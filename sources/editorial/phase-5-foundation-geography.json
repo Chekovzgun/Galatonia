@@ -1,0 +1,256 @@
+{
+  "baseline": "0331762f320c73aca0f4c574f03de186ff27e397",
+  "article": "geography-of-the-known-world",
+  "before": 1042,
+  "after": 1704,
+  "edits": [
+    {
+      "original": "The **Known World**, as documented within the contemporary regional atlas, encompasses a continental region characterised by extensive mountain ranges, deep forests, rolling hills, open plains, interconnected river systems and maritime territories.\n\nThe geographical distribution of its civilisations reflects their historical development following the Amalgamation, their environmental adaptations and their respective political and economic institutions.\n\nThe documented continental region does not constitute the entirety of the planet.",
+      "replacement": "The **Known World**, as documented within the contemporary [regional atlas](/Galatonia/articles/atlas-of-the-known-world/), encompasses the principal continental region inhabited by the major known civilisations. Mountain ranges, deep forests, rolling hills, open plains and interconnected river systems distinguish its interior, while Oceanic Mermaid powers exercise authority over maritime environments and parts of the southern coastline.\n\nIts geography reflects the convergence of formerly separate realities during the [Amalgamation](/Galatonia/articles/the-amalgamation/) and subsequent natural and historical developments. Terrestrial states, autonomous underground cities and aquatic communities occupy different kinds of territory. Their geographical distribution reflects both environmental adaptation and political history, rather than a simple division of land among the five principal peoples.\n\nThe documented continental region does not constitute the entirety of the planet.",
+      "sources": [
+        "atlas-of-the-known-world",
+        "the-amalgamation"
+      ],
+      "events": [
+        "event-002"
+      ],
+      "reason": "Foreground varied environments and political geography while retaining explicit regional limits."
+    }
+  ],
+  "integrations": [
+    {
+      "placement": "Dwarven communities are also associated with mountainous regions",
+      "added": "These mountainous regions have different historical associations. The [Cradle](/Galatonia/articles/the-cradle/) became the homeland of Gnomish survivors after the Amalgamation, while the [Aglecian Mountain Range](/Galatonia/articles/aglecian-mountain-range/) is associated with the northern expansion of the Lorelei Conclaves. Dwarven settlements extend beneath the surface; the southeastern concentration of mapped cities does not establish the full extent of their underground communities.",
+      "sources": [
+        "the-cradle",
+        "aglecian-mountain-range",
+        "dwarven-city-states"
+      ],
+      "events": [
+        "event-002",
+        "event-089"
+      ],
+      "limits": "No implied continuous mountain chain, elevations or underground boundaries."
+    },
+    {
+      "placement": "The Direwolf Forests are historically associated",
+      "added": "The [Direwolf Forests](/Galatonia/articles/direwolf-forests/) and Aglecian Mountain Range were associated with the Lorelei Frontier Campaigns of 491–540 A.Di., preceding the establishment of the Loretician Empire in 567 A.Di. Their significance is therefore both geographical and historical. The northern Direwolf Forests are distinct from the forests of the central Archon Territories.",
+      "sources": [
+        "direwolf-forests",
+        "aglecian-mountain-range"
+      ],
+      "events": [
+        "event-089",
+        "event-092"
+      ],
+      "limits": "No invented flora, fauna, etymology or forest boundaries."
+    },
+    {
+      "placement": "Communities associated with the Thalassian Concord inhabit these interconnected",
+      "added": "The [Misantha River](/Galatonia/articles/misantha-river/) supported fishing settlements that developed into trading communities. The Misantha Passage Conflicts of 1100–950 B.A. and the mixed river markets of 900 B.A. illustrate how shared waterways could become sources of competition as well as commerce. The aquatic territories of individual Matriarchies and the terrestrial settlements along these waterways are geographically interrelated without constituting a single political authority.",
+      "sources": [
+        "misantha-river",
+        "thalassian-concord"
+      ],
+      "events": [
+        "event-043",
+        "event-044"
+      ],
+      "limits": "No invented tributaries, river courses, ports or common political boundaries."
+    },
+    {
+      "placement": "These coastal territories form part of the Matriarchy's historical policy",
+      "added": "The [Mesomaic Coastal Territories](/Galatonia/articles/mesomaic-coastal-territories/) developed partly through the coastal occupations beginning in 18 A.Di. and later concessions following the War of the Seas in 676 A.Di. The subsequent displacement of Sofogos populations contributed to the formation of Algonia. The mainland buffers are only part of the Matriarchy's wider maritime domain.",
+      "sources": [
+        "mesomaic-coastal-territories",
+        "algonian-tri-city-kingdom"
+      ],
+      "events": [
+        "event-063",
+        "event-097",
+        "event-098",
+        "event-104"
+      ],
+      "limits": "No invented shoreline, port locations or complete maritime limits."
+    },
+    {
+      "placement": "Its central location places it between several major civilisations",
+      "added": "The [Archon Territories](/Galatonia/articles/archon-territories/) developed their contemporary political identity after the collapse of Arkos and the foundation of the Sphere in 852 A.Di. Their inland waterways provide the geographical basis of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/), which operate within a landlocked state. The existence of these forces therefore does not imply that the Sphere possesses sovereign seaports.",
+      "sources": [
+        "archon-territories",
+        "archon-sphere"
+      ],
+      "events": [
+        "event-114",
+        "event-116"
+      ],
+      "limits": "No inferred transport corridors, overseas holdings or coastal access rights."
+    },
+    {
+      "placement": "The Cradle is associated with Gnomish settlements",
+      "added": "The early Cradle Forum and its messenger networks connected dispersed Gnomish communities. Later written communications through the Aux Letter Sender enabled consultation without requiring a unified territorial administration. The regional identity of the Cradle should therefore be distinguished from the representative institution of the [Cradle Parliament](/Galatonia/articles/cradle-parliament/).",
+      "sources": [
+        "the-cradle",
+        "cradle-parliament"
+      ],
+      "events": [
+        "event-029",
+        "event-074"
+      ],
+      "limits": "No invented settlements, communications routes or infrastructure coverage."
+    },
+    {
+      "placement": "Its three cities occupy a comparatively limited territory.",
+      "added": "The Kingdom emerged from the inland displacement of former coastal populations. The three cities form one political entity rather than three independent city-states. [Rukia](/Galatonia/articles/rukia/) is both the capital and an important holy centre of Selemina, while [Sodono](/Galatonia/articles/sodono/) and [Revitide](/Galatonia/articles/revitide/) remain constituent fortified cities. Their precise locations relative to one another and their individual areas are not specified.",
+      "sources": [
+        "algonian-tri-city-kingdom"
+      ],
+      "events": [
+        "event-098",
+        "event-104",
+        "event-105"
+      ],
+      "limits": "No city coordinates, road routes or invented city functions."
+    },
+    {
+      "placement": "The mapped concentration of Dwarven settlements",
+      "added": "Underground railways link residential and industrial districts and, through agreements between cities, support inter-city transportation. Surface settlements provide points of contact with neighbouring peoples. The [Dwarven Railways](/Galatonia/articles/dwarven-railways/) thus illustrate an infrastructure network that need not correspond to a unified territorial government or a continuous mapped surface territory.",
+      "sources": [
+        "dwarven-city-states",
+        "dwarven-railways"
+      ],
+      "events": [
+        "event-111",
+        "event-118"
+      ],
+      "limits": "No inferred network map, routes or universal rail connection."
+    },
+    {
+      "placement": "The Wall does not extend across the entire continent",
+      "added": "The landmass continues beyond [the Wall](/Galatonia/articles/the-wall/) into the demonic territories, whose geography remains unknown. The structure is a historical landmark rather than the edge of the continent, and its location alone does not establish exclusive ownership by either the Archon Sphere or the Cradle. The relationship between the Wall and the Second Demonic Incursion of 751–760 A.Di. remains unresolved.",
+      "sources": [
+        "the-wall",
+        "atlas-of-the-known-world"
+      ],
+      "events": [
+        "event-058",
+        "event-106"
+      ],
+      "limits": "No inferred breach, dimensions, administration or extended frontier."
+    },
+    {
+      "placement": "The different environmental adaptations of Oceanic and River Mermaids",
+      "added": "The map of political territories is consequently not a map of ethnic populations. Lumos, Paradisian and Sofogos identities cross political boundaries and must not be interpreted as separate states. The same distinction applies to Dwarven residents of other civilisations and the Human communities of the Mesomaic coastal territories. The waterways occupied by Thalassian communities are not a consolidated land territory within Misan.",
+      "sources": [
+        "archon-sphere",
+        "misan-republic",
+        "mesomaic-coastal-territories",
+        "thalassian-concord"
+      ],
+      "events": [],
+      "limits": "No invented ethnic boundaries or demographic proportions."
+    },
+    {
+      "placement": "The atlas records relative geographical positions",
+      "added": "The atlas legend distinguishes political areas, aquatic networks, individual settlement markers and the Wall. Gold crosses identify Dwarven settlements or concentrations rather than a unified Dwarven state; the grey waterways represent the Thalassian Concord, and the black marker identifies the Wall's narrow bottleneck. White in the original annotation denotes demonic territory, not a surveyed geographical description of those lands. See the [Atlas of the Known World](/Galatonia/articles/atlas-of-the-known-world/) for the complete regional conventions.",
+      "sources": [
+        "atlas-of-the-known-world"
+      ],
+      "events": [],
+      "limits": "Use established legend only; no new graphical assets, cartographic coordinates or territorial boundaries."
+    }
+  ],
+  "originalHeadings": [
+    "## Physical geography",
+    "### Mountain ranges",
+    "### Forests",
+    "### Hills and plains",
+    "### Northeastern desert",
+    "### Rivers and inland waterways",
+    "### Coastline",
+    "## Political geography",
+    "### Archon Sphere",
+    "### Loretician Empire",
+    "### Misan Republic",
+    "### Thalassian Concord",
+    "### The Cradle",
+    "### Algonian Tri-City Kingdom",
+    "### Dwarven City-States",
+    "### Mesomaic Matriarchy",
+    "## The Wall",
+    "## Geographical relationships",
+    "## Geography and civilisation",
+    "## Cartographical scope"
+  ],
+  "currentHeadings": [
+    "## Physical geography",
+    "### Mountain ranges",
+    "### Forests",
+    "### Hills and plains",
+    "### Northeastern desert",
+    "### Rivers and inland waterways",
+    "### Coastline",
+    "## Political geography",
+    "### Archon Sphere",
+    "### Loretician Empire",
+    "### Misan Republic",
+    "### Thalassian Concord",
+    "### The Cradle",
+    "### Algonian Tri-City Kingdom",
+    "### Dwarven City-States",
+    "### Mesomaic Matriarchy",
+    "## The Wall",
+    "## Geographical relationships",
+    "## Geography and civilisation",
+    "## Cartographical scope"
+  ],
+  "originalLinks": [
+    "/Galatonia/articles/algonian-tri-city-kingdom/",
+    "/Galatonia/articles/archon-sphere/",
+    "/Galatonia/articles/dwarven-city-states/",
+    "/Galatonia/articles/loretician-empire/",
+    "/Galatonia/articles/mesomaic-matriarchy/",
+    "/Galatonia/articles/misan-republic/",
+    "/Galatonia/articles/thalassian-concord/",
+    "/Galatonia/history/#event-058"
+  ],
+  "newContextualLinks": [
+    "/Galatonia/articles/aglecian-mountain-range/",
+    "/Galatonia/articles/archon-maritime-forces/",
+    "/Galatonia/articles/archon-territories/",
+    "/Galatonia/articles/atlas-of-the-known-world/",
+    "/Galatonia/articles/cradle-parliament/",
+    "/Galatonia/articles/direwolf-forests/",
+    "/Galatonia/articles/dwarven-railways/",
+    "/Galatonia/articles/mesomaic-coastal-territories/",
+    "/Galatonia/articles/misantha-river/",
+    "/Galatonia/articles/revitide/",
+    "/Galatonia/articles/rukia/",
+    "/Galatonia/articles/sodono/",
+    "/Galatonia/articles/the-amalgamation/",
+    "/Galatonia/articles/the-cradle/",
+    "/Galatonia/articles/the-wall/"
+  ],
+  "originalTableRows": [
+    "| --- | --- |",
+    "| Algonian Tri-City Kingdom | Southeast of the Archon Sphere |",
+    "| Archon Sphere | Central continental region |",
+    "| Dwarven City-States | Predominantly subterranean; southeastern mountain concentration |",
+    "| Loretician Empire | Northern region |",
+    "| Mesomaic Matriarchy | Maritime territories and southern coastal buffer regions |",
+    "| Misan Republic | West of the Archon Sphere |",
+    "| Political entity | Relative geographical position |",
+    "| Thalassian Concord | Dispersed waterways within Misan |",
+    "| The Cradle | East of the Archon Sphere |"
+  ],
+  "chronologySource": "src/data/timeline.json",
+  "decisions": [
+    "Retain all existing headings and geographic table; add historical and civilian context to established regions.",
+    "Distinguish territorial, ethnic, aquatic and subterranean geography; preserve relative positions and landlocked status.",
+    "Use the existing atlas documentation, not a reconstructed master map; retain explicit unknowns."
+  ],
+  "deferred": [
+    "Original approved master map recovery and visual verification",
+    "Absolute coordinates, distances, elevations, territorial areas and unestablished features"
+  ]
+}
