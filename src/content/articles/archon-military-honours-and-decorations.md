@@ -18,6 +18,7 @@ related:
   - archon-military-personnel-and-recruitment
   - archon-campaign-and-service-medals
   - archon-formation-honours
+  - elara-renn
 ---
 **Military honours and decorations** of the Archon Armed Forces recognise courage, exceptional professional accomplishment and service to the Sphere. The common system extends across the Land, Maritime and Aerial Forces and reflects the professional identity of the military reconstructed after the collapse of the Arkos Empire.
 
@@ -48,3 +49,7 @@ Campaign and service distinctions record participation or sustained service rath
 ## Military identity
 
 The honours system complements the common emblem, rank insignia and commemorative traditions described in [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/). Decorations are distinct from the shoulder insignia of rank and the separate appointment pin of the Company Sergeant Major. Their recognition of achievement is independent of hereditary standing.
+
+## Selected recipient
+
+[Elara Renn](/Galatonia/articles/elara-renn/) received the Silver Lantern for her contribution to preserving life following a military transport accident in 1758 A.Di. The award was distinct from promotion or appointment.

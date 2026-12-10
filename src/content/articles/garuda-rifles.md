@@ -16,6 +16,8 @@ related:
   - archon-land-forces
   - archon-formation-honours
   - archon-military-identity-and-traditions
+  - edric-veyr
+  - first-loretician-archon-war
 ---
 The **Garuda Rifles** were a historical infantry formation of the Archon Sphere whose lineage is continued by the [27th Assault Company](/Galatonia/articles/27th-assault-company/). Established in 1258 A.Di., the Rifles belonged to the period in which firearms became increasingly important to the Sphere's land military.
 
@@ -29,4 +31,4 @@ Their historical designation reflects a firearm-equipped infantry tradition rath
 
 The formation's traditions endured through successive military reforms. In 1632 A.Di., the 27th Assault Company inherited the Garuda Rifles' historical identity and records. The Garuda name survives in the modern company's informal designation and motto.
 
-The lineage represents continuity of historical identity rather than proof that the same personnel organisation remained in existence throughout the intervening centuries. No particular battle, formal decoration or named recipient is attributed to the Rifles solely on the basis of their distinguished wartime service.
+The lineage represents continuity of historical identity rather than proof that the same personnel organisation remained in existence throughout the intervening centuries. No particular battle or formal decoration is attributed to the Rifles solely on the basis of their distinguished wartime service. The historical writings of [Edric Veyr](/Galatonia/articles/edric-veyr/), a commander remembered from the [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/), form part of the Rifles' heritage.

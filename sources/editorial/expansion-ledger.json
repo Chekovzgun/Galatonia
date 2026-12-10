@@ -878,7 +878,8 @@
         "archon-armoured-vehicles",
         "archon-land-forces",
         "fa-97c",
-        "fa-97a"
+        "fa-97a",
+        "levina-lorkurt"
       ],
       "workPackage": "AF03 — domestic vehicle catalogue",
       "sources": [
@@ -2359,7 +2360,8 @@
         "archon-military-ranks-and-uniforms",
         "archon-military-personnel-and-recruitment",
         "archon-campaign-and-service-medals",
-        "archon-formation-honours"
+        "archon-formation-honours",
+        "elara-renn"
       ],
       "workPackage": "AF09 — honours and distinctions",
       "sources": [
@@ -2382,7 +2384,9 @@
       "related": [
         "archon-military-honours-and-decorations",
         "archon-military-identity-and-traditions",
-        "archon-military-personnel-and-recruitment"
+        "archon-military-personnel-and-recruitment",
+        "first-loretician-archon-war",
+        "second-loretician-archon-war"
       ],
       "workPackage": "AF09 — honours and distinctions",
       "sources": [
@@ -2508,7 +2512,9 @@
         "27th-assault-company",
         "archon-land-forces",
         "archon-formation-honours",
-        "archon-military-identity-and-traditions"
+        "archon-military-identity-and-traditions",
+        "edric-veyr",
+        "first-loretician-archon-war"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2586,7 +2592,9 @@
         "archon-aerial-squadrons-and-flights",
         "archon-formation-honours",
         "5th-skylark-aviation-group",
-        "westmere-air-station"
+        "westmere-air-station",
+        "celene-arkwright",
+        "second-loretician-archon-war"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2612,7 +2620,8 @@
         "archon-maritime-flotillas-and-detachments",
         "archon-formation-honours",
         "3rd-stillwater-command",
-        "stillbank-river-station"
+        "stillbank-river-station",
+        "mira-dalen"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2674,7 +2683,8 @@
       "status": "placeholder",
       "related": [
         "archon-named-military-formations",
-        "7th-concord-regiment"
+        "7th-concord-regiment",
+        "dorren-feldrik"
       ],
       "workPackage": "AF10.2 — higher named formations",
       "sources": [
@@ -2998,6 +3008,244 @@
       ],
       "withheld": [
         "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "edric-veyr": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "garuda-rifles",
+        "first-loretician-archon-war"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "maereth-voss": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "second-loretician-archon-war"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "levina-lorkurt": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "fa-97-pattern-landship",
+        "second-loretician-archon-war"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "celene-arkwright": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "14th-kestrel-squadron",
+        "second-loretician-archon-war"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "dorren-feldrik": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "12th-ironbound-battalion"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "elara-renn": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "archon-military-honours-and-decorations"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "mira-dalen": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "6th-lockkeepers-flotilla"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "archon-military-historical-figures": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "characters-and-historical-figures",
+        "archon-armed-forces",
+        "edric-veyr",
+        "maereth-voss",
+        "levina-lorkurt",
+        "celene-arkwright",
+        "dorren-feldrik",
+        "elara-renn",
+        "mira-dalen"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "first-loretician-archon-war": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "garuda-rifles",
+        "edric-veyr",
+        "archon-campaign-and-service-medals",
+        "second-loretician-archon-war"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "second-loretician-archon-war": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "14th-kestrel-squadron",
+        "maereth-voss",
+        "celene-arkwright",
+        "levina-lorkurt",
+        "archon-campaign-and-service-medals",
+        "first-loretician-archon-war"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
       ]
     }
   },

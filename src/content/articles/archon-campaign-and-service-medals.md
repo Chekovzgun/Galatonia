@@ -13,6 +13,8 @@ related:
   - archon-military-honours-and-decorations
   - archon-military-identity-and-traditions
   - archon-military-personnel-and-recruitment
+  - first-loretician-archon-war
+  - second-loretician-archon-war
 ---
 **Campaign and service medals** of the Archon Armed Forces recognise qualifying military service, participation in designated campaigns and the contributions of personnel to national defence. They differ from personal decorations for exceptional conduct.
 
@@ -31,6 +33,16 @@ The Medal of the First Bond reflects the military's contractual character. It re
 Campaign medals identify participation in a specifically recognised campaign or period of military service. Eligibility depends upon the recorded service of the individual and the criteria attached to the particular distinction. Participation alone is not equivalent to a personal gallantry award.
 
 The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di. and the [Second Loretician–Archon War](/Galatonia/history/#event-167) are important periods of the military's recorded history. The historical record of a conflict is distinct from the establishment of a particular medal or eligibility period.
+
+### Named campaign distinctions
+
+| Distinction | Qualifying historical service |
+| --- | --- |
+| Musket War Service Medal | Recorded qualifying service in the [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/), 1274–1282 A.Di. |
+| Iron War Service Medal | Recorded qualifying service in the [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/), 1612–1620 A.Di. |
+| Air War Clasp | Qualifying aviation-related service during the Air War of 1616 A.Di., associated with the Iron War Service Medal |
+
+The dates describe the historical service periods, not the dates on which the distinctions were instituted. Detailed eligibility and the availability of retrospective awards are not specified.
 
 ## Administration
 

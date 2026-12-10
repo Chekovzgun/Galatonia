@@ -24,6 +24,7 @@ related:
   - archon-land-forces
   - fa-97c
   - fa-97a
+  - levina-lorkurt
 ---
 The **Fa-97 Pattern Landship** was the first domestically produced tank of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Designed by Dr. Levina Lorkurt, an Elven Matriarch working at the Fornstein University of Science in the capital, it established the indigenous armoured vehicle tradition of the Land Forces. Its machine-gun armament and unusual landship silhouette reflected an army whose principal fighting arm remained the infantry.
 
@@ -66,3 +67,7 @@ The figures describe the nominal catalogue model and do not prescribe the crew o
 ## Industrial association
 
 The model is associated with [Varnholt Industrial Company](/Galatonia/articles/varnholt-industrial-company/) within the Archon military industry. The company is the principal domestic manufacturing contractor for the model.
+
+## Historical accounts
+
+[Dr. Levina Lorkurt](/Galatonia/articles/levina-lorkurt/) provides further historical context for the associated personnel, formations and military development.

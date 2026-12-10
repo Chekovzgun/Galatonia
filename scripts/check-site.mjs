@@ -1867,3 +1867,12 @@ assert.match(await sourceArticle('fornstein-defence-house'),/located in Fornstei
 assert.match(await sourceArticle('westmere-air-station'),/Station administration is distinct/);
 assert.match(await sourceArticle('stillbank-river-station'),/does not constitute a sovereign coastal port/);
 assert.match(await sourceArticle('keldran-central-stores'),/complements rather than replaces organic formation logistics/);
+
+// AF12 — historical campaigns and distinguished personnel.
+const personnelAF12=await sourceArticle('archon-military-historical-figures');
+for(const id of ["edric-veyr","maereth-voss","levina-lorkurt","celene-arkwright","dorren-feldrik","elara-renn","mira-dalen"]) assert.ok(personnelAF12.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('first-loretician-archon-war'),/1274 to 1282 A\.Di\./);
+assert.match(await sourceArticle('second-loretician-archon-war'),/1612 to 1620 A\.Di\./);
+assert.match(await sourceArticle('levina-lorkurt'),/first domestically produced Archon tank/);
+assert.match(await sourceArticle('elara-renn'),/received the Silver Lantern/);
+assert.match(await sourceArticle('maereth-voss'),/not an official military rank/);

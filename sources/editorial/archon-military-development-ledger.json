@@ -883,6 +883,41 @@
       "withheld": [
         "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
       ]
+    },
+    "AF12": {
+      "status": "campaign histories and distinguished personnel implemented",
+      "newArticles": [
+        "edric-veyr",
+        "maereth-voss",
+        "levina-lorkurt",
+        "celene-arkwright",
+        "dorren-feldrik",
+        "elara-renn",
+        "mira-dalen",
+        "archon-military-historical-figures",
+        "first-loretician-archon-war",
+        "second-loretician-archon-war"
+      ],
+      "revisedArticles": [
+        "garuda-rifles",
+        "fa-97-pattern-landship",
+        "14th-kestrel-squadron",
+        "12th-ironbound-battalion",
+        "archon-military-honours-and-decorations",
+        "6th-lockkeepers-flotilla",
+        "characters-and-historical-figures",
+        "archon-armed-forces",
+        "archon-campaign-and-service-medals"
+      ],
+      "decisions": [
+        "First and Second Loretician–Archon War standalone accounts retain 1274–1282 and 1612–1620 A.Di. respectively; no new battles or outcome changes.",
+        "Dedicated Lorkurt biography preserves established canon; six newly developed personnel: Veyr, Voss, Arkwright, Feldrik, Renn and Dalen.",
+        "Renn's Silver Lantern recognition in 1758 A.Di. is a newly delegated historical episode; no casualty or location details.",
+        "Musket War Service Medal, Iron War Service Medal and Air War Clasp commemorate qualifying service; institution dates unspecified."
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
     }
   }
 }

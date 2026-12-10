@@ -16,6 +16,7 @@ infobox:
 related:
   - archon-named-military-formations
   - 7th-concord-regiment
+  - dorren-feldrik
 ---
 The **12th Ironbound Battalion** is an active armoured battalion of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). Its traditional motto is *Iron in Fellowship.*
 
@@ -28,3 +29,7 @@ Established after domestic tank production began in 1623 A.Di., the Ironbound be
 In 1762 A.Di., the formation belongs to the [7th Concord Regiment](/Galatonia/articles/7th-concord-regiment/). This current assignment is distinct from historical lineage.
 
 Its reference organisation follows the [established formation model](/Galatonia/articles/archon-armoured-battalion/): 750 military personnel; equipment-dependent. The reference arrangement is not a verified headcount or equipment inventory. The motto does not itself constitute a formal formation honour.
+
+## Historical accounts
+
+[Dorren Feldrik](/Galatonia/articles/dorren-feldrik/) provides further historical context for the associated personnel, formations and military development.
