@@ -2443,3 +2443,10 @@ for(const d of as02144.departments)assert.ok(as02144Gov.includes('| '+d.name+' |
 assert.match(as02144Gov,/no separate conventional Department of Defence/);
 assert.match(as02144Gov,/not serving members of the Matriarch Council/);
 assert.match(as02144Service,/no racial restrictions or hereditary entitlement/);
+
+// AS02.14.6 — distinguish police representation objectives from binding electoral allocations.
+const as02146=await sourceArticle('archonian-constabulary');
+assert.match(as02146,/Since its inception/);
+assert.match(as02146,/Humans constitute a substantial proportion/);
+assert.match(as02146,/distributing personnel of different peoples across its establishments/);
+assert.match(as02146,/No particular numerical target or achieved ratio/);

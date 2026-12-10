@@ -15,6 +15,7 @@ related:
   - matriarch-council
   - archon-general-headquarters
   - great-settlement
+  - archonian-constabulary
 ---
 The **civilian government of the Archon Sphere** implements national policy through a permanent professional administrative establishment. The [Matriarch Council](/Galatonia/articles/matriarch-council/) determines legislation, national policy and expenditure; the Archon coordinates execution and represents the state. Neither departmental officials nor the Secretariat exercise independent sovereign authority.
 
@@ -39,6 +40,8 @@ The contemporary government has eleven principal civilian departments. Their ins
 | Health and Welfare | Healthcare, public sanitation, social assistance and civilian healing services. |
 | Labour and Employment | Working conditions, employment standards and industrial relations. |
 | Science and Advancement | Scientific and magical research, technological innovation and national research programmes. |
+
+Civilian policing within the Home Affairs portfolio is performed by the [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/). Its personnel policy seeks racial balance within the practical limits of recruitment and deployment.
 
 ## Leadership and accountability
 

@@ -78,6 +78,7 @@ related:
   - archonian-electoral-system
   - archonian-civilian-government
   - archonian-civil-service
+  - archonian-constabulary
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -140,6 +141,8 @@ The distinction between the presiding office and the Council is central to the s
 The Archon is elected by at least two-thirds of the 120 ordinary councillors, for a renewable twelve-year term limited to two consecutive terms. She presides outside the ordinary seat allocation, represents the state and coordinates implementation of Council decisions without an ordinary or casting vote. The exact history of these procedures, including Tekan's accession, remains to be documented.
 
 The [civilian government](/Galatonia/articles/archonian-civilian-government/) is coordinated through the Executive Secretariat under the Archon, headed by a Chief Secretary. Eleven principal departments administer public policy through the permanent [Archonian Civil Service](/Galatonia/articles/archonian-civil-service/). Departmental Secretaries are professional officials rather than serving councillors; senior appointments require Council approval on the Archon's recommendation. General Headquarters retains separate responsibility for military administration.
+
+The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) performs civilian policing. Since its inception it has pursued balanced racial representation, although voluntary recruitment has produced a substantial Human constituency. The Constabulary seeks to distribute personnel of different peoples across its establishments as widely as practicable.
 
 ## Population and society
 

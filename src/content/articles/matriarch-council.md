@@ -18,6 +18,7 @@ related:
   - archonian-electoral-system
   - archonian-civilian-government
   - archonian-civil-service
+  - archonian-constabulary
 ---
 The **Matriarch Council** is the principal governing institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Established with the successor state in 852 A.Di., it represents the constituent Elven, Human, Dwarven and Gnomish peoples through mixed territorial and community representation. Its composition must abide by strict racial ratios.
 
@@ -42,7 +43,7 @@ The Council consists of 120 ordinary voting councillors, divided into 80 territo
 
 The [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/) establishes two votes for each eligible citizen, territorial seat designations and separately elected community seats. An independent electoral commission maintains the allocations. Councillors serve four-year renewable terms and each possesses equal voting weight. Territorial councillors represent all inhabitants of their constituency. No hereditary seats or separately guaranteed institutional seats exist. Matriarch is an institutional title open to eligible councillors irrespective of gender.
 
-The requirement for strict racial ratios does not establish separate fixed racial quotas in the military or other public institutions.
+The requirement for strict racial ratios does not establish separate fixed racial quotas in the military or other public institutions. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) seeks balanced personnel representation, but its actual composition reflects recruitment and personnel distribution rather than the Council's fixed electoral ratios.
 
 ## Presiding office and responsibilities
 

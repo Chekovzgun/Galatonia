@@ -4719,7 +4719,8 @@
         "arkosian-revolutionary-council",
         "archonian-electoral-system",
         "archonian-civilian-government",
-        "archonian-civil-service"
+        "archonian-civil-service",
+        "archonian-constabulary"
       ],
       "workPackage": "AS02.14.2 — mixed representation and mandatory ratios",
       "sources": [
@@ -4780,7 +4781,8 @@
         "archon-sphere",
         "matriarch-council",
         "archon-general-headquarters",
-        "great-settlement"
+        "great-settlement",
+        "archonian-constabulary"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -4800,7 +4802,8 @@
         "archonian-civilian-government",
         "arkosian-imperial-civil-service",
         "archon-sphere",
-        "matriarch-council"
+        "matriarch-council",
+        "archonian-constabulary"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -4811,6 +4814,30 @@
       ],
       "withheld": [
         "Founding dates and historical evolution of departments, specific statutory appointments and dismissal rules, civil service grades and compensation, exact disciplinary and equality oversight mechanisms, municipal jurisdiction, judiciary and police organisation remain open."
+      ]
+    },
+    "archonian-constabulary": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-civil-service",
+        "matriarch-council"
+      ],
+      "workPackage": "AS02.14.6 — Constabulary identity and representation",
+      "sources": [
+        {
+          "source": "Author statement, AS02.14.6",
+          "decision": "Archonian Constabulary is the police institution; from inception it seeks a racial ratio, but applicant willingness constrains actual composition; Humans are numerous; it attempts to spread racial representation as much as possible."
+        },
+        {
+          "source": "Editorial interpretation and previously approved Home Affairs portfolio",
+          "decision": "Normalise dictated name 'Archon Ian Constabulary' to Archonian Constabulary; interpret spreading the ratio as distributing personnel across establishments, without inventing numerical targets, restrictions or command structure."
+        }
+      ],
+      "withheld": [
+        "Exact foundation date, achieved demographics, numeric targets, whether any binding staffing minimums exist, precise recruitment and posting mechanisms, national and local command, ranks, powers, oversight and police historical development remain open. Judiciary proposal AS02.14.5 remains unapproved."
       ]
     }
   },
@@ -5986,6 +6013,30 @@
       ],
       "withheld": [
         "Founding dates and historical evolution of departments, specific statutory appointments and dismissal rules, civil service grades and compensation, exact disciplinary and equality oversight mechanisms, municipal jurisdiction, judiciary and police organisation remain open."
+      ]
+    },
+    "AS02.14.6": {
+      "newArticles": [
+        "archonian-constabulary"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-civil-service",
+        "matriarch-council"
+      ],
+      "sources": [
+        {
+          "source": "Author statement, AS02.14.6",
+          "decision": "Archonian Constabulary is the police institution; from inception it seeks a racial ratio, but applicant willingness constrains actual composition; Humans are numerous; it attempts to spread racial representation as much as possible."
+        },
+        {
+          "source": "Editorial interpretation and previously approved Home Affairs portfolio",
+          "decision": "Normalise dictated name 'Archon Ian Constabulary' to Archonian Constabulary; interpret spreading the ratio as distributing personnel across establishments, without inventing numerical targets, restrictions or command structure."
+        }
+      ],
+      "withheld": [
+        "Exact foundation date, achieved demographics, numeric targets, whether any binding staffing minimums exist, precise recruitment and posting mechanisms, national and local command, ranks, powers, oversight and police historical development remain open. Judiciary proposal AS02.14.5 remains unapproved."
       ]
     }
   }
