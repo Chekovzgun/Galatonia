@@ -42,4 +42,10 @@ The Supreme Court interprets the constitution, reviews government action against
 
 The Department of Justice administers legal services, public prosecution and correctional institutions, but does not exercise adjudicative authority. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) performs civilian policing separately from the courts. These distinctions preserve the independence of judicial decisions from the bodies responsible for administration, investigation and prosecution.
 
-Judicial appointments, tenure and removal, racial representation among judges, specialised chambers, detailed review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established.
+## Judicial appointments and independence
+
+The independent Judicial Appointments Commission assesses candidates and maintains professional judicial standards. It directly appoints judges of the Municipal Courts, District Courts and Territorial Courts of Appeal. Candidates for the Supreme Court are nominated by the Commission and confirmed by the Matriarch Council.
+
+Neither the Archon nor the Matriarch Council may direct judges in individual cases. Judges cannot be removed solely because their rulings are politically inconvenient. Judicial misconduct is subject to formal disciplinary proceedings. The Commission's appointment responsibilities do not confer authority to direct judicial decisions.
+
+The Commission's composition and selection procedures, Supreme Court confirmation threshold, judicial tenure, grounds and procedures for removal and discipline, racial representation among judges, specialised chambers, detailed review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established.

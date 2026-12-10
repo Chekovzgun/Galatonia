@@ -2487,3 +2487,15 @@ assert.match(as02161,/does not exercise adjudicative authority/);
 assert.equal(as02161Record.masterTimelineChanges,0);
 assert.equal(as02161Record.atlasChanges,0);
 for(const id of as02161Record.revisedArticles) assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-judiciary/'));
+
+// AS02.16.2 — professional appointments, confirmation and independence.
+const as02162Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-judicial-appointments.json',import.meta.url),'utf8'));
+assert.match(as02161,/independent Judicial Appointments Commission assesses candidates/);
+assert.match(as02161,/directly appoints judges of the Municipal Courts, District Courts and Territorial Courts of Appeal/);
+assert.match(as02161,/nominated by the Commission and confirmed by the Matriarch Council/);
+assert.match(as02161,/Neither the Archon nor the Matriarch Council may direct judges in individual cases/);
+assert.match(as02161,/cannot be removed solely because their rulings are politically inconvenient/);
+assert.match(as02161,/Judicial misconduct is subject to formal disciplinary proceedings/);
+for(const id of as02162Record.revisedArticles)assert.match(await sourceArticle(id),/Judicial Appointments Commission/);
+assert.equal(as02162Record.masterTimelineChanges,0);
+assert.equal(as02162Record.atlasChanges,0);

@@ -151,7 +151,7 @@ The [Directorate of State Intelligence (DSI)](/Galatonia/articles/directorate-of
 
 [Archonian territorial government](/Galatonia/articles/archonian-territorial-government/) combines elected territorial assemblies with nationally appointed professional administrators. Territories, districts and municipalities form the general administrative framework beneath national government; regional representation does not confer independent sovereignty. Territorial Assemblies reflect local demographics subject to guaranteed minimum representation for qualifying minorities, rather than replicating the national allocation. Fornstein is a National Capital Territory directly answerable to national government with its own elected municipal council.
 
-The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) operates as an independent unified national system, culminating in the Supreme Court with ordinary appellate and constitutional authority. Adjudication remains separate from executive legal administration and the Council's legislative responsibilities.
+The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) operates as an independent unified national system, culminating in the Supreme Court with ordinary appellate and constitutional authority. Adjudication remains separate from executive legal administration and the Council's legislative responsibilities. The independent Judicial Appointments Commission appoints subordinate judges and nominates Supreme Court judges for confirmation by the Council; neither the Archon nor the Council may direct individual judicial decisions.
 
 ## Population and society
 

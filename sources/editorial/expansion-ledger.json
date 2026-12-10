@@ -4762,6 +4762,10 @@
         {
           "source": "Author approval, AS02.16.1",
           "decision": "Option B: independent unified national judiciary, culminating in a Supreme Court with ordinary appellate and constitutional interpretation authority, supported by Territorial Courts of Appeal, District Courts and Municipal Courts; judicial review of government action and enforcement of constitutional protections. Adjudication remains distinct from executive legal administration, prosecution and corrections."
+        },
+        {
+          "source": "Author approval, AS02.16.2",
+          "decision": "Option C: independent Judicial Appointments Commission assesses candidates and maintains professional standards; directly appoints Municipal, District and Territorial Court of Appeal judges; nominates Supreme Court judges for Matriarch Council confirmation. Neither Archon nor Council may direct individual cases; judges cannot be dismissed solely for politically inconvenient rulings; formal judicial disciplinary proceedings for misconduct."
         }
       ],
       "withheld": [
@@ -4816,6 +4820,10 @@
         {
           "source": "Author approval, AS02.16.1",
           "decision": "Option B: independent unified national judiciary, culminating in a Supreme Court with ordinary appellate and constitutional interpretation authority, supported by Territorial Courts of Appeal, District Courts and Municipal Courts; judicial review of government action and enforcement of constitutional protections. Adjudication remains distinct from executive legal administration, prosecution and corrections."
+        },
+        {
+          "source": "Author approval, AS02.16.2",
+          "decision": "Option C: independent Judicial Appointments Commission assesses candidates and maintains professional standards; directly appoints Municipal, District and Territorial Court of Appeal judges; nominates Supreme Court judges for Matriarch Council confirmation. Neither Archon nor Council may direct individual cases; judges cannot be dismissed solely for politically inconvenient rulings; formal judicial disciplinary proceedings for misconduct."
         }
       ],
       "withheld": [
@@ -4965,10 +4973,14 @@
         {
           "source": "Author approval, AS02.16.1",
           "decision": "Option B: independent unified national judiciary, culminating in a Supreme Court with ordinary appellate and constitutional interpretation authority, supported by Territorial Courts of Appeal, District Courts and Municipal Courts; judicial review of government action and enforcement of constitutional protections. Adjudication remains distinct from executive legal administration, prosecution and corrections."
+        },
+        {
+          "source": "Author approval, AS02.16.2",
+          "decision": "Option C: independent Judicial Appointments Commission assesses candidates and maintains professional standards; directly appoints Municipal, District and Territorial Court of Appeal judges; nominates Supreme Court judges for Matriarch Council confirmation. Neither Archon nor Council may direct individual cases; judges cannot be dismissed solely for politically inconvenient rulings; formal judicial disciplinary proceedings for misconduct."
         }
       ],
       "withheld": [
-        "Judicial appointment and removal procedures, tenure, court composition and racial representation, dedicated Constitutional Chamber, precise jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, detailed civil rights, military justice, court locations and historical implementation dates remain open. No retrospective founding date or territorial boundaries assigned."
+        "Commission composition and selection procedures, qualifications, Supreme Court confirmation threshold, judicial tenure, racial representation and court composition, detailed removal and disciplinary procedures, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
       ]
     }
   },
@@ -6266,6 +6278,24 @@
       ],
       "withheld": [
         "Judicial appointment and removal procedures, tenure, court composition and racial representation, dedicated Constitutional Chamber, precise jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, detailed civil rights, military justice, court locations and historical implementation dates remain open. No retrospective founding date or territorial boundaries assigned."
+      ]
+    },
+    "AS02.16.2": {
+      "newArticles": [],
+      "revisedArticles": [
+        "archonian-judiciary",
+        "matriarch-council",
+        "archonian-civilian-government",
+        "archon-sphere"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.16.2",
+          "decision": "Option C: independent Judicial Appointments Commission assesses candidates and maintains professional standards; directly appoints Municipal, District and Territorial Court of Appeal judges; nominates Supreme Court judges for Matriarch Council confirmation. Neither Archon nor Council may direct individual cases; judges cannot be dismissed solely for politically inconvenient rulings; formal judicial disciplinary proceedings for misconduct."
+        }
+      ],
+      "withheld": [
+        "Commission composition and selection procedures, qualifications, Supreme Court confirmation threshold, judicial tenure, racial representation and court composition, detailed removal and disciplinary procedures, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
       ]
     }
   }
