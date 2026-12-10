@@ -23,6 +23,7 @@ related:
   - arkosian-peerage
   - arkosian-settlements-and-urban-society
   - arkosian-imperial-civil-service
+  - first-arkos-civil-war
 ---
 The **Veyrath System** was the stratified system of administration formalised by Clan Veyrath and adopted as an imperial governing principle following its victory. Its original classifications reflected differing relationships to the Castle and the allocation of limited resources. Their formalisation eventually entrenched racial inequality.
 
@@ -81,3 +82,5 @@ The original administrative rationale therefore cannot account for the entire la
 Human defenders fought alongside Elves during the Age of Catastrophe, but the Great Peace of 1 B.A. left their demands for political recognition incompletely addressed. Veyrath's victory and imperial formalisation reinforced unequal status even where a subject's wealth, occupation or service differed from those of their ancestors.
 
 Disputes over taxation, racial privilege and political authority led to the [First Arkos Civil War](/Galatonia/history/#event-082) (376–430 A.Di.). The hierarchy survived successive conflicts until the Third Arkos Civil War ended the imperial political order. The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges; the [Archon Sphere](/Galatonia/articles/archon-sphere/) was founded in 852 A.Di.
+
+In the [First Arkos Civil War](/Galatonia/articles/first-arkos-civil-war/), racial grievances became entangled in a wider conflict over aristocratic interests, taxation and territorial authority. The later development of entrenched socioeconomic inequality should not be projected uniformly onto the early imperial period.

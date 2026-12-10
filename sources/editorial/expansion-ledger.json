@@ -3344,7 +3344,8 @@
         "veyrath-system",
         "imperial-house-of-arkos",
         "government-of-arkos",
-        "arkosian-settlements-and-urban-society"
+        "arkosian-settlements-and-urban-society",
+        "first-arkos-civil-war"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3405,7 +3406,8 @@
         "government-of-arkos",
         "arkosian-peerage",
         "arkosian-settlements-and-urban-society",
-        "fornstein"
+        "fornstein",
+        "first-arkos-civil-war"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3442,7 +3444,8 @@
         "government-of-arkos",
         "arkosian-peerage",
         "arkosian-settlements-and-urban-society",
-        "arkosian-imperial-civil-service"
+        "arkosian-imperial-civil-service",
+        "first-arkos-civil-war"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3500,7 +3503,8 @@
         "arkosian-peerage",
         "arkosian-settlements-and-urban-society",
         "fornstein",
-        "arkosian-imperial-civil-service"
+        "arkosian-imperial-civil-service",
+        "first-arkos-civil-war"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3614,6 +3618,31 @@
       ],
       "withheld": [
         "Specific offices, examinations, dates, legal eligibility and actual post-imperial transfer remain unspecified. The user directs discussion towards civil war root causes and successive achievements; no new conflict outcomes established yet."
+      ]
+    },
+    "first-arkos-civil-war": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "government-of-arkos",
+        "pre-imperial-arkos",
+        "veyrath-system",
+        "twelve-founding-clans"
+      ],
+      "workPackage": "AS02.13.1 — First Civil War origins",
+      "sources": [
+        {
+          "source": "Master historical chronology, event-082",
+          "decision": "376–430 A.Di.; taxation, racial privilege and political authority; imperial hierarchy survives; grievances unresolved."
+        },
+        {
+          "source": "Author approval, Phase VI AS02.13.1",
+          "decision": "First Civil War principally involves competing aristocratic and territorial interests with Human and other population grievances entangled; conflict over terms of unification rather than an exclusively Human-led revolution."
+        }
+      ],
+      "withheld": [
+        "Specific factions, named leaders, military chronology, settlements, concrete concessions, reforms, and causes of the Second Civil War beyond existing canon are not yet approved."
       ]
     }
   },
@@ -4268,6 +4297,31 @@
       ],
       "withheld": [
         "Specific offices, examinations, dates, legal eligibility and actual post-imperial transfer remain unspecified. The user directs discussion towards civil war root causes and successive achievements; no new conflict outcomes established yet."
+      ]
+    },
+    "AS02.13.1": {
+      "newArticles": [
+        "first-arkos-civil-war"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "government-of-arkos",
+        "pre-imperial-arkos",
+        "veyrath-system",
+        "twelve-founding-clans"
+      ],
+      "sources": [
+        {
+          "source": "Master historical chronology, event-082",
+          "decision": "376–430 A.Di.; taxation, racial privilege and political authority; imperial hierarchy survives; grievances unresolved."
+        },
+        {
+          "source": "Author approval, Phase VI AS02.13.1",
+          "decision": "First Civil War principally involves competing aristocratic and territorial interests with Human and other population grievances entangled; conflict over terms of unification rather than an exclusively Human-led revolution."
+        }
+      ],
+      "withheld": [
+        "Specific factions, named leaders, military chronology, settlements, concrete concessions, reforms, and causes of the Second Civil War beyond existing canon are not yet approved."
       ]
     }
   }

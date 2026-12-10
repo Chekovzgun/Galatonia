@@ -19,6 +19,7 @@ related:
   - arkosian-peerage
   - arkosian-settlements-and-urban-society
   - fornstein
+  - first-arkos-civil-war
 ---
 The **Twelve Great Clans of Arkos** were the High Elven Houses whose participation in imperial consolidation established the highest families of Arkosian nobility. They were not the only clans possessing Castles or territorial domains.
 
@@ -54,6 +55,8 @@ The founding Clans' original importance arose from their strategic and territori
 The development of [Arkosian towns and cities](/Galatonia/articles/arkosian-settlements-and-urban-society/) extended the economic importance of Great Clan domains. Appointed officials administered urban centres, which rendered tribute to their governing Clans; associated Houses could hold property or revenue entitlements without necessarily exercising territorial jurisdiction.
 
 The growing institutional prominence of the Great Clans and their associated Houses contributed to the Imperial House's decision to found [Fornstein](/Galatonia/articles/fornstein/) during the middle to later imperial period. The city was intended to establish a distinct sphere of imperial influence without eliminating the constitutional position of the founding Clans.
+
+The [First Arkos Civil War](/Galatonia/articles/first-arkos-civil-war/) exposed unresolved tensions over imperial unification and competing aristocratic and territorial interests. Individual Great Clan alignments and the specific changes to their privileges remain unspecified.
 
 ## Place in imperial society
 

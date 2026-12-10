@@ -2283,3 +2283,9 @@ const as0281=await sourceArticle('arkosian-imperial-civil-service');
 assert.match(as0281,/examinations, qualifications and assessments of competence alongside existing patronage/);
 assert.match(as0281,/shaped by generations of racial stigma/);
 assert.match(as0281,/did not guarantee impartial assessment or equal access/);
+
+// AS02.13.1 — distinguish the first war from the later revolution.
+const as02131=await sourceArticle('first-arkos-civil-war');
+assert.match(as02131,/376–430 A.Di./);
+assert.match(as02131,/competing aristocratic and territorial interests/);
+assert.match(as02131,/grievances unresolved/);
