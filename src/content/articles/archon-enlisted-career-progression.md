@@ -15,6 +15,7 @@ related:
   - archon-military-training-and-education
   - archon-military-ranks-and-uniforms
   - archon-armed-forces
+  - 11th-rodrot-rifles
 ---
 **Enlisted career progression** in the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) begins with voluntary contractual recruitment and continues through occupational education, service experience and assessment for greater responsibilities. The system serves the Land, Maritime and Aerial Forces under common personnel standards. It permits experienced specialists to remain in enlisted service without requiring a commission to pursue professional advancement.
 
@@ -47,3 +48,7 @@ The established enlisted hierarchy includes Private, Private First Class, Lance 
 Upon completion of the applicable service obligation, personnel may leave regular service or apply to recontract. Continued service is voluntary and subject to professional suitability and military requirements. Enlisted personnel may seek commissioned service through the existing officer selection and education arrangements; prior experience does not dispense with those requirements.
 
 Qualifications and appointments are recorded separately from grade and contractual obligations. These records support assessment for further responsibilities and document professional experience upon return to civilian life. See [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/).
+
+## Selected formation histories
+
+Selected formations and their associated traditions are described in [11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/).

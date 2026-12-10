@@ -15,6 +15,13 @@ related:
   - archon-land-forces
   - archon-aerial-forces
   - archon-maritime-forces
+  - archon-named-military-formations
+  - 27th-assault-company
+  - garuda-rifles
+  - 11th-rodrot-rifles
+  - 8th-colour-company
+  - 14th-kestrel-squadron
+  - 6th-lockkeepers-flotilla
 ---
 **Formation honours** are collective distinctions of the Archon Armed Forces, recognising the service, achievements and historical identity of formations across the three branches. They belong to the recognised formation rather than its commander alone.
 
@@ -39,3 +46,7 @@ The traditions of land formations, flying formations and inland-waterway formati
 A formation honour is distinct from a decoration for individual courage or professional achievement. Commanders and other members remain eligible for personal recognition on their own merits. Collective honours do not alter the formation's authorised strength, grade structure or constitutional responsibilities.
 
 The common principles of recognition are described in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/) and [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/).
+
+## Selected formation histories
+
+Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [27th Assault Company](/Galatonia/articles/27th-assault-company/), [Garuda Rifles](/Galatonia/articles/garuda-rifles/), [11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/), [8th Colour Company](/Galatonia/articles/8th-colour-company/), [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/), [6th Lockkeepers Flotilla](/Galatonia/articles/6th-lockkeepers-flotilla/).

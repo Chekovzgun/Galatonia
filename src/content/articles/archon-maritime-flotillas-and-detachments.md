@@ -17,6 +17,7 @@ related:
   - archon-military-watercraft
   - archon-military-ranks-and-uniforms
   - archon-waterway-commands
+  - 6th-lockkeepers-flotilla
 ---
 The **flotilla** is the principal watercraft formation of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/). Its constituent Watercraft Detachments administer assigned vessels and crews. Unlike the reference establishments of the Land Forces and Aerial Forces, the maritime organisation does not prescribe a universal number of vessels per detachment or flotilla.
 
@@ -36,3 +37,7 @@ Appointments follow the common [Archon military rank system](/Galatonia/articles
 Patrol, transport and engineering detachments reflect the different administrative requirements of the inland vessel collection. The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue includes crewed launches, transport vessels, tugs, engineering craft and unpowered barges. The nominal crew of each model is distinct from the personnel establishment of a detachment, and barges need not have permanent onboard crews.
 
 Flotillas are administered by [Waterway Commands](/Galatonia/articles/archon-waterway-commands/) and supported by inland River Stations. A flotilla's command responsibilities are distinct from the administration of its shore facilities. The composition of a formation remains dependent on its authorised responsibilities rather than a fixed inventory.
+
+## Selected formation histories
+
+Selected formations and their associated traditions are described in [6th Lockkeepers Flotilla](/Galatonia/articles/6th-lockkeepers-flotilla/).

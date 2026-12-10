@@ -17,6 +17,7 @@ related:
   - archon-military-aircraft
   - archon-military-ranks-and-uniforms
   - archon-aviation-groups
+  - 14th-kestrel-squadron
 ---
 The **squadron** is the principal permanent flying formation of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/). Squadrons administer aircraft, flying personnel and their assigned support staff. A flight is a subordinate flying subdivision, ordinarily organised around a small number of aircraft rather than a fixed number of military personnel.
 
@@ -45,3 +46,7 @@ Aircraft crew requirements differ between the models in the [Archon Military Air
 Squadrons are administered within [aviation groups](/Galatonia/articles/archon-aviation-groups/) where appropriate. Air stations administer the facilities and common support services used by squadrons, while squadrons retain responsibility for their assigned flying personnel and aircraft. The composition of the support staff varies with the aircraft, professional appointments and facilities involved.
 
 Training squadrons and transport squadrons may have different authorised aircraft complements. The reference flying formation does not establish a universal aircraft inventory for the Aerial Forces.
+
+## Selected formation histories
+
+Selected formations and their associated traditions are described in [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/).

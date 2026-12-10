@@ -1843,3 +1843,13 @@ assert.match(honoursAF09,/Aureate Shield is the highest gallantry decoration/);
 assert.match(honoursAF09,/A decoration confers neither military rank nor hereditary privilege/);
 assert.match(await sourceArticle('archon-campaign-and-service-medals'),/honourable completion of an initial five-year service obligation/);
 assert.match(await sourceArticle('archon-formation-honours'),/belong to the recognised formation rather than its commander alone/);
+
+// AF10 — named formations and historical continuity.
+const namedAF10=await sourceArticle('archon-named-military-formations');
+for(const id of ["27th-assault-company","garuda-rifles","11th-rodrot-rifles","8th-colour-company","14th-kestrel-squadron","6th-lockkeepers-flotilla"]) assert.ok(namedAF10.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('27th-assault-company'),/traces its lineage to the/);
+assert.match(await sourceArticle('garuda-rifles'),/served with distinction against the Loreticians/);
+assert.match(await sourceArticle('11th-rodrot-rifles'),/not assigned to a specific geographical locality/);
+assert.match(await sourceArticle('8th-colour-company'),/not make it an exclusively ceremonial guard/);
+assert.match(await sourceArticle('14th-kestrel-squadron'),/does not establish the Kestrels' actual aircraft allocation/);
+assert.match(await sourceArticle('6th-lockkeepers-flotilla'),/no specific inventory is established/);

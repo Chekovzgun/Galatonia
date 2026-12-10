@@ -658,6 +658,43 @@
       "withheld": [
         "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
       ]
+    },
+    "AF10": {
+      "status": "initial named formation collection implemented",
+      "newArticles": [
+        "archon-named-military-formations",
+        "27th-assault-company",
+        "garuda-rifles",
+        "11th-rodrot-rifles",
+        "8th-colour-company",
+        "14th-kestrel-squadron",
+        "6th-lockkeepers-flotilla"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-land-forces",
+        "archon-aerial-forces",
+        "archon-maritime-forces",
+        "archon-formation-honours",
+        "archon-military-identity-and-traditions",
+        "archon-infantry-company",
+        "archon-enlisted-career-progression",
+        "archon-aerial-squadrons-and-flights",
+        "archon-maritime-flotillas-and-detachments"
+      ],
+      "authorDecisions": [
+        "27th Assault Company traces lineage to Garuda Rifles, distinguished against Loreticians in musket era.",
+        "11th Rodrot Rifles and 8th Colour Company names."
+      ],
+      "decisions": [
+        "Garuda Rifles lineage origin 1258; 27th designation 1632; First Loretician–Archon War interpreted as musket-era conflict.",
+        "11th formed 1436; 8th formed 1294; traditional nicknames, mottos, broad characteristics delegated.",
+        "14th Kestrel Squadron (1616) and 6th Lockkeepers Flotilla (1664) newly developed; reference establishments not actual inventories.",
+        "No canonical emblem artwork; no geographical origin assigned to Rodrot; no formal award conferred."
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
     }
   }
 }

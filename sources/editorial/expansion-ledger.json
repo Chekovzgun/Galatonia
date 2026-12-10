@@ -355,7 +355,9 @@
         "archon-aviation-groups",
         "archon-air-station-establishments",
         "archon-aviation-training-establishments",
-        "archon-formation-honours"
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "14th-kestrel-squadron"
       ],
       "workPackage": "E01 A05",
       "sources": [
@@ -408,7 +410,9 @@
         "archon-waterway-commands",
         "archon-river-stations",
         "archon-maritime-training-establishments",
-        "archon-formation-honours"
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "6th-lockkeepers-flotilla"
       ],
       "workPackage": "E01 A06",
       "sources": [
@@ -792,7 +796,10 @@
         "military-institutions",
         "archon-military-honours-and-decorations",
         "archon-campaign-and-service-medals",
-        "archon-formation-honours"
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "garuda-rifles",
+        "8th-colour-company"
       ],
       "workPackage": "E01 A10",
       "sources": [
@@ -840,7 +847,12 @@
         "fx-16-lantern",
         "fx-21-atlas",
         "archon-land-forces-training-establishments",
-        "archon-formation-honours"
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "27th-assault-company",
+        "garuda-rifles",
+        "11th-rodrot-rifles",
+        "8th-colour-company"
       ],
       "workPackage": "AF02",
       "sources": [
@@ -1696,7 +1708,8 @@
         "archon-aerial-forces",
         "archon-military-aircraft",
         "archon-military-ranks-and-uniforms",
-        "archon-aviation-groups"
+        "archon-aviation-groups",
+        "14th-kestrel-squadron"
       ],
       "workPackage": "AF05.2 — aviation organisation",
       "sources": [
@@ -2000,7 +2013,8 @@
         "archon-maritime-forces",
         "archon-military-watercraft",
         "archon-military-ranks-and-uniforms",
-        "archon-waterway-commands"
+        "archon-waterway-commands",
+        "6th-lockkeepers-flotilla"
       ],
       "workPackage": "AF06.2 — Maritime Forces organisation",
       "sources": [
@@ -2264,7 +2278,8 @@
         "archon-military-personnel-and-recruitment",
         "archon-military-training-and-education",
         "archon-military-ranks-and-uniforms",
-        "archon-armed-forces"
+        "archon-armed-forces",
+        "11th-rodrot-rifles"
       ],
       "workPackage": "AF08 — military education and career progression",
       "sources": [
@@ -2388,7 +2403,14 @@
         "archon-military-identity-and-traditions",
         "archon-land-forces",
         "archon-aerial-forces",
-        "archon-maritime-forces"
+        "archon-maritime-forces",
+        "archon-named-military-formations",
+        "27th-assault-company",
+        "garuda-rifles",
+        "11th-rodrot-rifles",
+        "8th-colour-company",
+        "14th-kestrel-squadron",
+        "6th-lockkeepers-flotilla"
       ],
       "workPackage": "AF09 — honours and distinctions",
       "sources": [
@@ -2403,6 +2425,186 @@
       ],
       "withheld": [
         "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
+      ]
+    },
+    "archon-named-military-formations": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-land-forces",
+        "archon-aerial-forces",
+        "archon-maritime-forces",
+        "archon-formation-honours",
+        "archon-military-identity-and-traditions",
+        "27th-assault-company",
+        "garuda-rifles",
+        "11th-rodrot-rifles",
+        "8th-colour-company",
+        "14th-kestrel-squadron",
+        "6th-lockkeepers-flotilla"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "27th-assault-company": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "garuda-rifles",
+        "archon-land-forces",
+        "archon-infantry-company",
+        "archon-formation-honours"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "garuda-rifles": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "27th-assault-company",
+        "archon-land-forces",
+        "archon-formation-honours",
+        "archon-military-identity-and-traditions"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "11th-rodrot-rifles": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "archon-land-forces",
+        "archon-infantry-company",
+        "archon-formation-honours",
+        "archon-enlisted-career-progression"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "8th-colour-company": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "archon-land-forces",
+        "archon-infantry-company",
+        "archon-formation-honours",
+        "archon-military-identity-and-traditions"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "14th-kestrel-squadron": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "archon-aerial-forces",
+        "archon-aerial-squadrons-and-flights",
+        "archon-formation-honours"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "6th-lockkeepers-flotilla": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "archon-maritime-forces",
+        "archon-maritime-flotillas-and-detachments",
+        "archon-formation-honours"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
       ]
     }
   },

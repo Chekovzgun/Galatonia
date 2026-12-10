@@ -22,6 +22,9 @@ related:
   - archon-military-honours-and-decorations
   - archon-campaign-and-service-medals
   - archon-formation-honours
+  - archon-named-military-formations
+  - garuda-rifles
+  - 8th-colour-company
 ---
 **Archon military identity and traditions** encompass the common professional culture of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), their historical inheritance and the institutional symbols through which personnel identify with the military. The land, maritime and aerial branches possess distinct professional responsibilities within a unified national institution.
 
@@ -78,3 +81,7 @@ Further detail on military recognition appears in [Archon Military Honours and D
 Richvern Military Academy and the wider military educational establishment contribute to continuity of professional identity. Instruction in the responsibilities of military service connects the contemporary grade and appointment system to the constitutional reconstruction of the Armed Forces. The institution's common standards extend to volunteers from all constituent peoples of the Sphere.
 
 The military's professional identity does not depend upon descent from either the Browncoats or former Imperial Formations. Its continuity is institutional, maintained through education, service and professional assessment.
+
+## Selected formation histories
+
+Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [Garuda Rifles](/Galatonia/articles/garuda-rifles/), [8th Colour Company](/Galatonia/articles/8th-colour-company/).

@@ -31,6 +31,8 @@ related:
   - archon-air-station-establishments
   - archon-aviation-training-establishments
   - archon-formation-honours
+  - archon-named-military-formations
+  - 14th-kestrel-squadron
 ---
 The **Archon Aerial Forces** are the aerial warfare branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for air defence, reconnaissance, aerial support and military transportation. Emerging from the early aviation experiments of the late sixteenth century A.Di., the service took shape during the Second Loretician–Archon War, particularly the Air War of 1616 A.Di. By 1762 A.Di., it operates a distinct fleet of propeller-driven aircraft drawing on the Sphere's hybrid Volume Engine tradition, supported by professional flying, engineering and ground personnel.
 
@@ -136,3 +138,7 @@ The Aerial Forces retain their distinct professional identity within a unified m
 The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.
 
 Further detail on military recognition appears in [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).
+
+## Selected formation histories
+
+Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/).

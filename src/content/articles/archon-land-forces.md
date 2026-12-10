@@ -38,6 +38,11 @@ related:
   - fx-21-atlas
   - archon-land-forces-training-establishments
   - archon-formation-honours
+  - archon-named-military-formations
+  - 27th-assault-company
+  - garuda-rifles
+  - 11th-rodrot-rifles
+  - 8th-colour-company
 ---
 The **Archon Land Forces** are the land warfare branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) and form the foundation of the Sphere's military power. Characterised by a longstanding emphasis on infantry, the Land Forces combine conventional infantry formations with armour, artillery, military engineering and a dedicated network of logistical and medical support.
 
@@ -152,3 +157,7 @@ The intermediate domestic vehicles and specialised Fc and Fx models are recorded
 Permanent logistical establishments exist at battalion, divisional and corps levels. The standard Infantry Battalion's Logistics Company administers supply, transportation, maintenance and recovery, and mana sustainment. The DSR and CSR maintain their own supply, transportation, maintenance, medical and mana sustainment battalions. These formations provide distinct levels of support without replacing the organic logistics of subordinate infantry battalions.
 
 Conventional medical personnel are supplemented by independently seconded Faith Healers, usually two to three per medical element. These religious practitioners remain separate from military rank and personnel totals. The army shares the wider [Archon military support institutions](/Galatonia/articles/archon-military-support-institutions/) and common professional standards of the Armed Forces.
+
+## Selected formation histories
+
+Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [27th Assault Company](/Galatonia/articles/27th-assault-company/), [Garuda Rifles](/Galatonia/articles/garuda-rifles/), [11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/), [8th Colour Company](/Galatonia/articles/8th-colour-company/).
