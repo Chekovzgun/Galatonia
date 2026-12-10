@@ -3725,7 +3725,8 @@
         "isabelle-terio",
         "garuda-abstention",
         "aelandra-garuda",
-        "massacre-of-tavern-bosch"
+        "massacre-of-tavern-bosch",
+        "battle-of-the-dare-cliffs"
       ],
       "workPackage": "AS02.11.1 — origins and professionalisation",
       "sources": [
@@ -3786,7 +3787,8 @@
         "touran-reforms",
         "third-arkos-civil-war",
         "isabelle-terio",
-        "garuda-abstention"
+        "garuda-abstention",
+        "hawthorn-spears"
       ],
       "workPackage": "AS02.11.2 — military service and Browncoat origins",
       "sources": [
@@ -3809,6 +3811,10 @@
         {
           "source": "Author approval and addition, AS02.13.10",
           "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+        },
+        {
+          "source": "Author approval and additions, AS02.13.14",
+          "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
         }
       ],
       "withheld": [
@@ -4050,7 +4056,8 @@
         "garuda-abstention",
         "burning-of-house-chantelle",
         "massacre-of-tavern-bosch",
-        "public-execution-of-yulia-merenault"
+        "public-execution-of-yulia-merenault",
+        "hawthorn-spears"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4081,6 +4088,10 @@
         {
           "source": "Author additions, Phase VI AS02.13.13",
           "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        },
+        {
+          "source": "Author approval and additions, AS02.13.14",
+          "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
         }
       ],
       "withheld": [
@@ -4274,13 +4285,18 @@
       "related": [
         "third-arkos-civil-war",
         "twelve-founding-clans",
-        "arkosian-imperial-formations"
+        "arkosian-imperial-formations",
+        "hawthorn-spears"
       ],
       "workPackage": "AS02.13.13 — notable wartime events",
       "sources": [
         {
           "source": "Author additions, Phase VI AS02.13.13",
           "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+        },
+        {
+          "source": "Author approval and additions, AS02.13.14",
+          "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
         }
       ],
       "withheld": [
@@ -4323,6 +4339,53 @@
       ],
       "withheld": [
         "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+      ]
+    },
+    "battle-of-the-dare-cliffs": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "hawthorn-spears",
+        "arkosian-imperial-formations",
+        "loretician-empire"
+      ],
+      "workPackage": "AS02.13.14 — Hawthorn Spears and revolutionary infighting",
+      "sources": [
+        {
+          "source": "Author approval and additions, AS02.13.14",
+          "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+        },
+        {
+          "source": "Master chronology event-092 and author-established Human lifespan",
+          "decision": "Loretician Empire established 567 A.Di.; late imperial veteran battle identified as Loretician rather than Lorelei Conclaves on chronological grounds."
+        }
+      ],
+      "withheld": [
+        "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
+      ]
+    },
+    "hawthorn-spears": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "battle-of-the-dare-cliffs",
+        "browncoats",
+        "third-arkos-civil-war",
+        "massacre-of-tavern-bosch"
+      ],
+      "workPackage": "AS02.13.14 — Hawthorn Spears and revolutionary infighting",
+      "sources": [
+        {
+          "source": "Author approval and additions, AS02.13.14",
+          "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+        },
+        {
+          "source": "Master chronology event-092 and author-established Human lifespan",
+          "decision": "Loretician Empire established 567 A.Di.; late imperial veteran battle identified as Loretician rather than Lorelei Conclaves on chronological grounds."
+        }
+      ],
+      "withheld": [
+        "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
       ]
     }
   },
@@ -5289,6 +5352,32 @@
       ],
       "withheld": [
         "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+      ]
+    },
+    "AS02.13.14": {
+      "newArticles": [
+        "battle-of-the-dare-cliffs",
+        "hawthorn-spears"
+      ],
+      "revisedArticles": [
+        "arkosian-imperial-formations",
+        "loretician-empire",
+        "browncoats",
+        "third-arkos-civil-war",
+        "massacre-of-tavern-bosch"
+      ],
+      "sources": [
+        {
+          "source": "Author approval and additions, AS02.13.14",
+          "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+        },
+        {
+          "source": "Master chronology event-092 and author-established Human lifespan",
+          "decision": "Loretician Empire established 567 A.Di.; late imperial veteran battle identified as Loretician rather than Lorelei Conclaves on chronological grounds."
+        }
+      ],
+      "withheld": [
+        "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
       ]
     }
   }

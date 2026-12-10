@@ -22,6 +22,7 @@ related:
   - burning-of-house-chantelle
   - massacre-of-tavern-bosch
   - public-execution-of-yulia-merenault
+  - hawthorn-spears
 ---
 The **Third Arkos Civil War** (843–851 A.Di.) destroyed the imperial political order of [Arkos](/Galatonia/articles/arkos-empire/). Its principal cause was the Imperial House's disproportionate increase in taxation across the racial strata. The political repression associated with the Inquisition contributed to the outbreak.
 
@@ -42,6 +43,10 @@ The [Arkosian fiscal crisis](/Galatonia/articles/arkosian-fiscal-crisis/) arose 
 The [Third Arkos Civil War](/Galatonia/history/#event-114) began in 843 A.Di. Human communities formed an important component of the opposition, supported by Gnomish, Dwarven and Elven reformist interests. Disaffected former military veterans formed the predominant element of the [Browncoat](/Galatonia/articles/browncoats/) rebellion. The Browncoats developed into a highly effective organised rebel militia. Among their prominent leaders was [Isabelle Terio](/Galatonia/articles/isabelle-terio/), a former Human Sergeant of the Garuda Imperial Formations. She led numerous attacks against High Elven aristocratic establishments and resources to demonstrate their vulnerability. The conflict destroyed the imperial political order.
 
 The Imperial Formations fractured during the war, with substantial defections including established Elven officers and commanders. The [Garuda abstention](/Galatonia/articles/garuda-abstention/) reflected a distinctive response: many Garuda Elves aided former soldiers and declared that they would not intervene on behalf of imperial authority, leaving the Empire's fate to determination of will.
+
+## Revolutionary infighting
+
+The opposition was not politically unified. Hardline Human extremist factions, including the [Hawthorn Spears](/Galatonia/articles/hawthorn-spears/), killed Elves indiscriminately. The Browncoats exterminated rival Human opposition groups regarded as too extremist to align with their views, including the Hawthorn Spears. These conflicts complicate the historical interpretation of the revolution and its eventual constitutional legacy.
 
 ## Notable wartime events
 

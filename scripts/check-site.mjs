@@ -2368,3 +2368,11 @@ assert.match(as021313Mass,/Black Talvoss Guard/);
 assert.match(as021313Mass,/Talvoss-raised Humans/);
 assert.match(as021313Exec,/Civil Education Committee/);
 assert.match(as021313Exec,/false promises/);
+
+// AS02.13.14 — rival factions and military grievance without invented event attribution.
+const as021314Battle=await sourceArticle('battle-of-the-dare-cliffs');
+const as021314Spears=await sourceArticle('hawthorn-spears');
+assert.match(as021314Battle,/incompetent Elven leadership/);
+assert.match(as021314Battle,/dishonourably discharged/);
+assert.match(as021314Spears,/killed Elves without distinction/);
+assert.match(as021314Spears,/exterminated Human opposition groups/);

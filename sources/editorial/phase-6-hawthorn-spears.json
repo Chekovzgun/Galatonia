@@ -1,0 +1,28 @@
+{
+  "baseline": "fbed90ac8a2dbbb95af34a6077394abeea10f78f",
+  "authorDecisions": [
+    {
+      "source": "Author approval and additions, AS02.13.14",
+      "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+    },
+    {
+      "source": "Master chronology event-092 and author-established Human lifespan",
+      "decision": "Loretician Empire established 567 A.Di.; late imperial veteran battle identified as Loretician rather than Lorelei Conclaves on chronological grounds."
+    }
+  ],
+  "withheld": [
+    "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
+  ],
+  "newArticles": [
+    "battle-of-the-dare-cliffs",
+    "hawthorn-spears"
+  ],
+  "revisedArticles": [
+    "arkosian-imperial-formations",
+    "loretician-empire",
+    "browncoats",
+    "third-arkos-civil-war",
+    "massacre-of-tavern-bosch"
+  ],
+  "masterTimelineChanges": 0
+}

@@ -17,6 +17,7 @@ related:
   - third-arkos-civil-war
   - isabelle-terio
   - garuda-abstention
+  - hawthorn-spears
 ---
 The **Browncoats** were a historical opposition movement of the Arkos Empire, whose predominant element by the Third Arkos Civil War consisted of disaffected former military veterans. Their informal name referred to their distinctive brown coats. Their origins lay in associations of serving and former enlisted personnel rather than an explicitly revolutionary organisation.
 
@@ -43,6 +44,10 @@ The principal catalyst of the [Third Arkos Civil War](/Galatonia/articles/third-
 By the Third Civil War, the Browncoats had developed into a highly effective organised rebel militia, drawing substantially upon the experience of former professional soldiers. [Isabelle Terio](/Galatonia/articles/isabelle-terio/), formerly a Human Sergeant of the Garuda Imperial Formations, became one of their prominent leaders. Her attacks against High Elven aristocratic establishments and resources were intended to demonstrate the vulnerability of the aristocracy. The detailed command structure, individual engagements and scope of her authority remain unspecified.
 
 Many Garuda Elves assisted their former soldiers during the Third Civil War, reflecting traditions of honour, camaraderie and soldiering. Their refusal to intervene on behalf of the imperial establishment is described in [Garuda Abstention](/Galatonia/articles/garuda-abstention/).
+
+## Revolutionary infighting
+
+The Browncoats exterminated rival Human opposition groups whose views they regarded as excessively extremist and incompatible with their own. One such group was the [Hawthorn Spears](/Galatonia/articles/hawthorn-spears/), former veterans who developed an indiscriminately anti-Elven ideology after their dishonourable discharge following the defeat at the Dare Cliffs. The Massacre of Tavern Bosch was a major ideological dividing point between Browncoats and Human racial supremacist factions. The Browncoats' destruction of rival groups forms a controversial part of their history, distinct from their later contribution to the reconstructed armed forces.
 
 ## Historical inheritance
 

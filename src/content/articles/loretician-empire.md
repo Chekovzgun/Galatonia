@@ -44,6 +44,7 @@ related:
   - loretician-magical-ammunition
   - loretician-artillery-and-military-magic
   - loretician-military-detection-systems
+  - battle-of-the-dare-cliffs
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -224,3 +225,5 @@ By 1762 A.Di., the Loretician Empire remains a major political and military powe
 Its historical Elven identity, integration of Lumos communities, respected magical institutions and distinctive military-industrial capabilities distinguish it from neighbouring civilisations.
 
 The Empire demonstrates how ancestral magical traditions can persist and develop alongside industrial technology through the Modern Age.
+
+The [Battle of the Dare Cliffs](/Galatonia/articles/battle-of-the-dare-cliffs/) preceded the Third Arkos Civil War and ended in an Arkosian defeat. The identification of the opponent as Loretician follows the imperial foundation date of 567 A.Di. and the ordinary Human lifetime of the veterans involved. Its exact date and campaign context remain unspecified; it is distinct from the later Loretician–Archon wars.
