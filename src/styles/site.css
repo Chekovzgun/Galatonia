@@ -313,3 +313,19 @@ footer > div { flex-wrap: wrap; }
 @media screen and (max-width: 360px) {
   .shell:has(main > .article-top) { width: calc(100% - .75rem); }
 }
+
+/* Phase IV UX03 — article-specific contents navigation, not a second index. */
+.article-contents { scroll-margin-top: .75rem; }
+.article-contents li > a { display: block; padding: .26rem .4rem; border-inline-start: 2px solid transparent; text-decoration: none; overflow-wrap: anywhere; }
+.article-contents li > a:hover { text-decoration: underline; }
+.article-contents li > a[aria-current="location"] { border-inline-start-color: var(--accent); background: var(--surface); font-weight: 650; }
+.article-contents .nested { list-style: none; margin-inline-start: .9rem; padding-inline-start: .55rem; border-inline-start: 1px solid var(--line); }
+.article-contents-jump { position: fixed; z-index: 3; inset-inline-end: max(.65rem, env(safe-area-inset-right)); bottom: max(.75rem, env(safe-area-inset-bottom)); min-height: 44px; background: var(--binding); color: var(--binding-ink); border: 1px solid var(--binding-line); border-radius: .25rem; font: 600 .85rem/1.4 var(--sans); padding: .55rem .85rem; box-shadow: 0 2px 8px #30201130; }
+.article-contents-jump:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media screen and (max-width: 899px) {
+  .article-contents { width: 100%; }
+  .article-contents summary { min-height: 44px; padding: .65rem .8rem; }
+  .article-contents li > a { display: flex; align-items: center; min-height: 44px; padding-block: .35rem; }
+  .article-contents ul { max-height: min(48vh, 24rem); overflow-y: auto; overscroll-behavior: contain; }
+}
+@media print { .article-contents-jump { display: none !important; } }

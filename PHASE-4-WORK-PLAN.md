@@ -4,7 +4,7 @@ Baseline: Phase III, 270 articles, merge 1ad9ec2. Preserve canon, content, illus
 
 - UX01: shared article sections — native disclosures, mobile collapsed, desktop expanded, visible introduction, expand/collapse all, deep links, no-JavaScript and print fallback. Implemented and validated (CI 48467132060).
 - UX02: mobile layout and spacing — scoped compact reading sheet, 17px prose, 1.62 line-height, responsive headings and 44px disclosure targets. Implemented; CI pending. Mobile coverage expanded to 33 route/viewport configurations.
-- UX03: desktop/mobile contents navigation.
+- UX03: desktop/mobile contents navigation — single preserved contents list, mobile collapsed by default, compact hierarchy, active section indicator and return shortcut, keyboard focus and deep links. Implemented; CI pending.
 - UX04: compact infoboxes and reference tables.
 - UX05: main article and further information links.
 - UX06: flagship article condensation.

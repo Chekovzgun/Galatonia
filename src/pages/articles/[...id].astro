@@ -183,4 +183,76 @@ const hasSide = Boolean(data.figure || facts.length);
     }
   }
 
+  // UX03: retain a single contents list and provide a return shortcut.
+  const contentsNav = document.querySelector<HTMLElement>('.article-contents');
+  const contentsDetails = contentsNav?.querySelector<HTMLDetailsElement>('details');
+  const contentsSummary = contentsDetails?.querySelector<HTMLElement>('summary');
+  if (contentsNav && contentsDetails && contentsSummary) {
+    const narrowContents = matchMedia('(max-width: 899px)');
+    const links = Array.from(contentsDetails.querySelectorAll<HTMLAnchorElement>('a[href^="#"]'));
+    const destinations = links.map(link => {
+      try { return document.getElementById(decodeURIComponent(link.hash.slice(1))); } catch { return null; }
+    });
+    if (narrowContents.matches) contentsDetails.open = false;
+    const jump = document.createElement('button');
+    jump.type = 'button';
+    jump.className = 'article-contents-jump';
+    jump.textContent = 'Contents ↑';
+    jump.setAttribute('aria-label', 'Return to article contents');
+    jump.setAttribute('aria-controls', 'contents-heading');
+    jump.setAttribute('data-pagefind-ignore', 'all');
+    jump.hidden = true;
+    contentsNav.after(jump);
+    let queued = false;
+    function updateContents() {
+      queued = false;
+      if (!contentsNav) return;
+      jump.hidden = contentsNav.getBoundingClientRect().bottom >= 0;
+      let active = -1;
+      for (let i = 0; i < destinations.length; i++) {
+        const heading = destinations[i];
+        if (heading && heading.getClientRects().length && heading.getBoundingClientRect().top <= 96) active = i;
+      }
+      links.forEach((link, i) => {
+        if (i === active) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }
+    function scheduleContents() {
+      if (!queued) { queued = true; requestAnimationFrame(updateContents); }
+    }
+    jump.addEventListener('click', () => {
+      contentsDetails.open = true;
+      contentsSummary.focus({ preventScroll: true });
+      contentsNav.scrollIntoView({ block: 'start' });
+      scheduleContents();
+    });
+    contentsDetails.addEventListener('click', event => {
+      const link = (event.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
+      if (!link || event.defaultPrevented || (event instanceof MouseEvent && (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey))) return;
+      const index = links.indexOf(link);
+      const heading = destinations[index];
+      if (!heading) return;
+      if (narrowContents.matches) contentsDetails.open = false;
+      const panel = heading.closest<HTMLDetailsElement>('details.article-section');
+      if (panel) panel.open = true;
+      // Focus the real heading for keyboard and assistive-technology navigation.
+      // Use the native anchor action so browser history and copyable links remain intact.
+      requestAnimationFrame(() => {
+        heading.setAttribute('tabindex', '-1');
+        heading.focus({ preventScroll: true });
+        heading.scrollIntoView({ block: 'start' });
+        scheduleContents();
+      });
+    });
+    window.addEventListener('scroll', scheduleContents, { passive: true });
+    window.addEventListener('resize', scheduleContents, { passive: true });
+    window.addEventListener('hashchange', scheduleContents);
+    document.querySelectorAll('.article-section').forEach(panel => panel.addEventListener('toggle', scheduleContents));
+    contentsDetails.addEventListener('toggle', scheduleContents);
+    narrowContents.addEventListener('change', event => { contentsDetails.open = !event.matches && links.length <= 12; scheduleContents(); });
+    scheduleContents();
+    contentsNav.dataset.navigationReady = 'true';
+  }
+
 </script>

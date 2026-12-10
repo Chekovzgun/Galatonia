@@ -92,6 +92,25 @@ export async function checkReadingModes(browser,origin,base) {
     await page.goto(origin+base+'articles/archon-armed-forces/#'+hash);
     await nested.waitFor({state:'visible'});
     assert.equal(await nested.evaluate(n=>n.closest('details.article-section').open),true);
+    // UX03: return to the single contents panel from deep within an article.
+    const contents=page.locator('.article-contents');
+    await contents.locator('details').evaluate(n=>n.open=false);
+    await page.getByRole('button',{name:'Expand all sections'}).click();
+    const last=page.locator('.prose h2[id]').last();
+    await last.evaluate(n=>n.scrollIntoView({block:'start'}));
+    const jump=page.getByRole('button',{name:'Return to article contents'});
+    await jump.waitFor({state:'visible'});
+    await jump.click();
+    assert.equal(await contents.locator('details').evaluate(n=>n.open),true);
+    assert.equal(await contents.locator('summary').evaluate(n=>n===document.activeElement),true);
+    await page.getByRole('button',{name:'Collapse all sections'}).evaluate(n=>n.click());
+    const tocLink=contents.locator('a').last();
+    const destination=await tocLink.getAttribute('href');
+    await tocLink.click();
+    assert.equal(new URL(page.url()).hash,destination);
+    assert.equal(await contents.locator('details').evaluate(n=>n.open),false);
+    await page.waitForFunction(id=>document.getElementById(id)?.closest('details.article-section')?.open===true,destination.slice(1));
+    await page.screenshot({path:resolve(directory,'mobile-contents-navigation.png'),animations:'disabled'});
     await go('articles/archon-standard-infantry-platoon/');
     const nav=page.locator('#navigation');
     assert.equal(await nav.evaluate(n=>n.open),false);
