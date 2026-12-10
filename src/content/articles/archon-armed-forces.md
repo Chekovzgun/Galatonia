@@ -292,6 +292,8 @@ Richvern Military Academy and direct-entry preparation provide officer education
 
 Enlisted personnel develop their professional qualifications and leadership responsibilities through the arrangements described in [Archon Enlisted Career Progression](/Galatonia/articles/archon-enlisted-career-progression/).
 
+For a volunteer, military life begins with common recruit education in discipline, regulations, safety and personal administration, followed by instruction for a particular occupation. Experienced enlisted personnel may develop technical expertise without seeking a commission, or prepare for leadership and responsibility for others. Their qualifications and appointments are recorded separately from rank, including experience relevant to a return to civilian life.
+
 ### Ranks and uniforms
 
 *Main article: [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/)*
@@ -309,6 +311,12 @@ Enlisted infantry wear steel helmets, while officers' field uniform includes a f
 The military's shared identity draws upon both the Imperial Formations and the Browncoat veterans. Professional merit, racial equality, unity and continuity unite the three services. Their common emblem depicts crossed swords beneath a golden shield bearing an oak wreath and central star, separate from rank and appointment insignia.
 
 Enlisted and commissioned personnel maintain separate shoulder insignia within the common grade system. The historical inheritance is preserved through institutional education and remembrance rather than hereditary military privilege. Recognition of service and professional distinction is separate from promotion or appointment.
+
+Individual formations give this shared heritage a more local character. The [8th Colour Company](/Galatonia/articles/8th-colour-company/) passes its colours between successive commanders, symbolising the continuity of the company beyond any one officer. The [11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/), known as the Old Roots, emphasise enlisted mentorship and the transmission of knowledge to newer members. The Kestrels remember the contributions of ground personnel alongside those of their aviators, while the [6th Lockkeepers Flotilla](/Galatonia/articles/6th-lockkeepers-flotilla/) takes pride in the knowledge and dependable service required to keep inland waterways navigable.
+
+The Aureate Shield, the Sphere's highest gallantry decoration, recognises extraordinary courage in grave danger. Other distinctions acknowledge technical and professional contributions as well as courage. In 1758 A.Di., the Human medical specialist Second Sergeant [Elara Renn](/Galatonia/articles/elara-renn/) contributed to rescue and treatment after a serious military transport accident. She received the Silver Lantern for exceptional service in preserving life, an example of recognition beyond wartime combat and commissioned leadership.
+
+The [campaign and service medals](/Galatonia/articles/archon-campaign-and-service-medals/) distinguish sustained service and campaign participation from individual decorations. The Medal of the First Bond recognises honourable completion of the initial five-year obligation; the Musket War and Iron War Service Medals recall qualifying service in the two Loretician–Archon Wars. Collective distinctions, including the Golden Banner Citation and Roll of Service, belong to the formation rather than its commander alone. [Formation honours](/Galatonia/articles/archon-formation-honours/) preserve collective achievement and documented lineage without transferring earlier members' personal decorations to their successors.
 
 ## Military administration and technology
 

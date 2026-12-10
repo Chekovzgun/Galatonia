@@ -1941,3 +1941,13 @@ for(const record of le03.records) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0,'Missing historical source: '+source);
 }
 for(const link of [...le03.originalLinks,...le03.newContextualLinks]) assert.ok(le03Article.includes(link),'Missing historical context link: '+link);
+
+// LE04: preserve source-grounded culture and keep unapproved proposals out of public prose.
+const le04=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-aaf-culture.json',import.meta.url),'utf8'));
+const le04Article=await sourceArticle(le04.article);
+for(const record of le04.records) {
+  assert.ok(le04Article.includes(record.added),'Missing cultural integration: '+record.placement);
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0,'Missing cultural source: '+source);
+}
+for(const link of [...le04.originalLinks,...le04.newContextualLinks]) assert.ok(le04Article.includes(link),'Missing culture context link: '+link);
+for(const phrase of ['Many Peoples, One Duty.','One Sphere, Common Service.','I pledge my service to the Archon Sphere','Common Service Day']) assert.ok(!le04Article.includes(phrase),'Unapproved cultural proposal in flagship: '+phrase);
