@@ -2002,3 +2002,16 @@ for(const record of [...le081.edits,...le081.integrations]) {
   assert.ok(le081Source.includes(record.replacement??record.added));
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
 }
+
+// LE08.2: preserve Loretician historical overview, source references and heading labels.
+const le082=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-loretician.json',import.meta.url),'utf8'));
+const le082Source=await sourceArticle(le082.article);
+const le082Body=le082Source.split(/^---$/m)[2];
+assert.deepEqual(le082Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le082.currentHeadings);
+assert.deepEqual([...le082.currentHeadings].sort(),[...le082.originalHeadings].sort());
+assert.deepEqual(le082Body.split('\n').filter(l=>l.startsWith('|')).sort(),le082.originalTableRows);
+for(const link of [...le082.originalLinks,...le082.newContextualLinks]) assert.ok(le082Source.includes(link));
+for(const record of [...le082.edits,...le082.integrations]) {
+  assert.ok(le082Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+}

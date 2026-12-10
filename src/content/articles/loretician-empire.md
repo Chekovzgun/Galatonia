@@ -45,13 +45,9 @@ related:
   - loretician-artillery-and-military-magic
   - loretician-military-detection-systems
 ---
-The **Loretician Empire** is a major Elven political entity of the Known World, descended from the matriarchal communities of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/).
+The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
-[Established in 567 A.Di.](/Galatonia/history/#event-092), the Empire inherited the territorial and martial traditions of its predecessors while developing sophisticated magical, industrial and military institutions.
-
-Its population is predominantly Elven, with the Lumos constituting an important Human ethnocultural community within Loretician civilisation.
-
-By 1762 A.Di., the Empire possesses a distinctive military-industrial tradition characterised by the integration of magic into conventional technologies.
+Loretician civilisation combines the martial inheritance of the Conclaves, the respected position of Elven mages and the intellectual and technological traditions of its Lumos Human communities. In 1762 A.Di., its magical engineering extends from geographical surveying to industrial equipment and military technology. Its relationship with neighbouring civilisations encompasses both technical exchange and longstanding rivalry.
 
 ## Historical origins
 
@@ -59,9 +55,7 @@ By 1762 A.Di., the Empire possesses a distinctive military-industrial tradition 
 
 The Loretician Empire traces its origins to the Lorelei Conclaves, a collection of matriarchal Elven communities established during the pre-recorded Age of Clans.
 
-The Conclaves were distinguished by their raiding culture and territorial expansion.
-
-Their continued encroachment upon neighbouring Elven communities contributed to the destruction of the Daelilai, alongside internal conflicts within the latter.
+The Conclaves acquired resources through raiding and pillaging, in contrast to the trade federations of the [Daelilai](/Galatonia/articles/daelilai/). Repeated raids and territorial encroachment weakened the Daelilai; internal conflict within that society also contributed to its destruction. The two traditions of Elven political life subsequently produced different successor states.
 
 ### The Age of Catastrophe
 
@@ -69,19 +63,29 @@ During the Age of Catastrophe, the Lorelei Conclaves existed among the Elven soc
 
 Lumos engineers associated with the Conclaves contributed to the allied resistance, although cooperation with their Gnomish counterparts was sometimes strained.
 
+During the [construction of the Great Wall](/Galatonia/history/#event-058) between 25 and 5 B.A., Lumos and Gnomish engineers disagreed over technical approaches and proposed labour arrangements. Their cooperation nevertheless formed part of the wider allied undertaking against the Demons.
+
 The subsequent defeat of the Demons and establishment of the Great Peace did not eliminate the distinctions between the various Elven civilisations.
 
 ### Imperial establishment
 
-The continued expansion of the Lorelei Conclaves, including their expansion into the Direwolf Forests and Aglecian Mountain Range, eventually culminated in the establishment of the Loretician Empire in 567 A.Di.
+The [Lorelei Frontier Campaigns](/Galatonia/history/#event-089) of 491–540 A.Di. extended into the [Direwolf Forests](/Galatonia/articles/direwolf-forests/) and [Aglecian Mountain Range](/Galatonia/articles/aglecian-mountain-range/). These campaigns preceded the establishment of the Loretician Empire in 567 A.Di.
 
 The transition represented the political transformation of an existing civilisation rather than the formation of an entirely new cultural identity.
+
+## Geography
+
+The Empire occupies the northern region of the known continent. The Direwolf Forests and Aglecian Mountain Range are landmarks of its imperial formation, linked by the history of the Lorelei Frontier Campaigns. The northern forests are geographically distinct from the forests of the central Archon Territories.
+
+The Empire's southern neighbour, the Archon Sphere, occupies the central continental region. Their frontier became the subject of prolonged disputes, while the mountainous Cradle formed another area of competition and technical exchange.
 
 ## Political organisation
 
 The Loretician Empire emerged from the matriarchal traditions of the Lorelei Conclaves. Its foundation in 567 A.Di. established a hereditary Imperial Matriarch; powerful noble houses retained considerable territorial and military influence.
 
 Its imperial institutions developed independently from those of other Elven political entities, particularly the Arkos Empire and its successor, the Archon Sphere.
+
+Unlike the castle-based racial hierarchy of the [Arkos Empire](/Galatonia/articles/arkos-empire/) or the multiracial council of the [Archon Sphere](/Galatonia/articles/archon-sphere/), Loretician government retains the hereditary imperial office established through the transformation of the Conclaves. Its noble houses are part of this political inheritance; their precise contemporary authority over the Mage Corps is not established.
 
 ## Population and society
 
@@ -99,17 +103,15 @@ The [Lumos](/Galatonia/articles/lumos/) are a Human ethnocultural community whos
 
 Their integration into Loretician society began before the establishment of the Empire.
 
+The integration of Lumos partners, spouses and servants into Lorelei society preceded the imperial period. They became valued for intellectual ability and practical problem-solving, while retaining a distinct ethnocultural and religious identity.
+
 Lumos culture emphasises intellectual development, technological ingenuity and the improvement of existing technologies.
 
 Their religious traditions centre upon Gorgos, the God of Innovation, whose worship recognises both machinery and magic as expressions of innovation.
 
+The [Gorgonian faith](/Galatonia/articles/gorgonian-faith/) expresses that relationship between religion and technological ingenuity. Gorgonian Priests practise Faith Magic associated with expanded intellectual capabilities and the acceleration of Human processes. The association of this faith with the Lumos does not imply uniform individual adherence or an official imperial religion.
+
 Lumos communities contribute to Loretician technological development without constituting a separate sovereign nation or industrial civilisation.
-
-## Geography
-
-The historical territorial development of the Empire is associated with the northern regions of the Known World, including the Direwolf Forests and Aglecian Mountain Range.
-
-Its geographical circumstances have influenced its relationships with neighbouring civilisations and the development of its military institutions.
 
 ## Magic and industry
 
@@ -139,35 +141,7 @@ Formulaic Magic also contributes to Loretician technological capabilities.
 
 Its applications include specialised magical ammunition and detection systems that interact with the surrounding environment.
 
-## Military institutions
-
-Loretician military doctrine is distinguished by the extensive integration of mages and magically enhanced equipment into conventional formations.
-
-### Mage corps
-
-Mages perform important battlefield functions within the Loretician military.
-
-Their capabilities provide forms of support that other civilisations may instead obtain through conventional weapons, including some functions associated with mortars.
-
-This institutional integration reflects the respected position of mages within Loretician society.
-
-### Firearms and artillery
-
-Loretician firearms developed through successive applications of Incantation and Inked Magic.
-
-The Empire also possesses specialised magically enhanced ammunition, representing an important distinction between its military technology and that of other civilisations.
-
-Loretician artillery principally employs towed platforms, with magical systems contributing to their operation and stabilisation.
-
-The [Loretician military institutions and Mage Corps](/Galatonia/articles/loretician-military-institutions/) combine conventional formations with magical support.
-
-### Magical detection systems
-
-Loretician engineers developed [detection systems](/Galatonia/articles/loretician-military-detection-systems/) employing Formulaic Magic in conjunction with Gnomish-derived Aux computing technology.
-
-Originally associated with mapping, these systems subsequently acquired military applications.
-
-Their development illustrates the integration of different technological traditions within Loretician industry.
+A significant non-military example is [Mana Density Mapping](/Galatonia/articles/mana-density-mapping/), a geographical surveying technique that uses Formulaic Magic to collect information about environmental mana and an Aux Computer to interpret it. The technique was later adapted for military detection, illustrating how expertise developed for surveying could acquire a different application.
 
 ## International relations
 
@@ -187,6 +161,8 @@ The two civilisations have historically employed different approaches to magical
 
 The Empire has fought a limited regional conflict against Gnomish forces.
 
+The Bushfire War ended with [Loretician withdrawal from contested territories](/Galatonia/history/#event-154), without extinguishing the independence of Gnomish communities. The [Cradle Parliament](/Galatonia/articles/cradle-parliament/) represents a different tradition of professional and economic coordination from Loretician hereditary government.
+
 Their historical military rivalry does not preclude the adoption or adaptation of technological developments originating from Gnomish civilisation.
 
 ### Dwarven city-states
@@ -194,6 +170,40 @@ Their historical military rivalry does not preclude the adoption or adaptation o
 The raiding traditions of the Lorelei Conclaves historically conflicted with Dwarven communal values.
 
 Dwarven communities consequently tended to favour relationships with other Elven societies.
+
+## Military institutions
+
+Loretician military doctrine is distinguished by the extensive integration of mages and magically enhanced equipment into conventional formations.
+
+### Mage corps
+
+Mages perform important battlefield functions within the Loretician military.
+
+Their capabilities provide forms of support that other civilisations may instead obtain through conventional weapons, including some functions associated with mortars.
+
+This institutional integration reflects the respected position of mages within Loretician society.
+
+The artillery corps belongs to the Mage Corps. This distinguishes the corps from an institution concerned only with direct magical support, and does not imply the absence of conventional artillery. See [Loretician military institutions](/Galatonia/articles/loretician-military-institutions/) for the wider institutional arrangements.
+
+### Firearms and artillery
+
+Loretician firearms developed through successive applications of Incantation and Inked Magic.
+
+The Empire also possesses specialised magically enhanced ammunition, representing an important distinction between its military technology and that of other civilisations.
+
+Loretician artillery principally employs towed platforms, with magical systems contributing to their operation and stabilisation.
+
+The Empire's [specialised magical ammunition](/Galatonia/articles/loretician-magical-ammunition/) is distinct from ordinary magical ignition; its monopoly concerns this particular technology, rather than firearms generally. [Loretician firearms](/Galatonia/articles/loretician-firearms/) also benefited from Dwarven metallurgical expertise, showing how technical exchange persisted despite older cultural differences.
+
+The [Loretician military institutions and Mage Corps](/Galatonia/articles/loretician-military-institutions/) combine conventional formations with magical support.
+
+### Magical detection systems
+
+Loretician engineers developed [detection systems](/Galatonia/articles/loretician-military-detection-systems/) employing Formulaic Magic in conjunction with Gnomish-derived Aux computing technology.
+
+Originally associated with mapping, these systems subsequently acquired military applications.
+
+Their development illustrates the integration of different technological traditions within Loretician industry.
 
 ## Historical overview
 
