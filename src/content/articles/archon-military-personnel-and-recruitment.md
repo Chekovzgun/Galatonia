@@ -20,6 +20,9 @@ related:
   - archon-sphere
   - military-institutions
   - richvern-military-academy
+  - archon-enlisted-career-progression
+  - archon-officer-career-development
+  - archon-land-forces-training-establishments
 ---
 **Archon military personnel and recruitment** encompasses the professional service arrangements of the land, maritime and aerial branches of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The regular establishment recruits volunteers through contractual service, offering remuneration, signing bonuses, educational opportunities and welfare benefits. Enlisted personnel and commissioned officers enter distinct professional career pathways within a common multiracial military institution.
 
@@ -69,6 +72,8 @@ Enlisted personnel may be considered for commissioned service through the approp
 Branch-specific qualifications remain important throughout a career. Flying, watercraft, engineering, medical, communications and other specialist occupations require preparation suited to their responsibilities. The requirements of a particular occupation do not create a racial restriction on access to a service branch.
 
 See [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) for the military grade structure and its distinction from appointments.
+
+Further detail on the distinct enlisted and commissioned career pathways appears in [Archon Enlisted Career Progression](/Galatonia/articles/archon-enlisted-career-progression/) and [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/). The [land-service training establishments](/Galatonia/articles/archon-land-forces-training-establishments/) provide occupational preparation alongside the equivalent aviation and maritime arrangements.
 
 ## Education and welfare
 

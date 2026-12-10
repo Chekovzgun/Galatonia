@@ -1825,3 +1825,14 @@ for(const id of ["drevik-commercial-motors","orlenschau-optical-company","halden
 assert.match(await sourceArticle('alderwick-energy-instruments'),/Container manufacture does not create mana/);
 assert.match(await sourceArticle('halden-and-rusk-electrical'),/Conventional radio remains distinct/);
 assert.match(industryAF07,/Military Aux networks remain isolated/);
+
+// AF08 — professional education and progression.
+const enlistedAF08=await sourceArticle('archon-enlisted-career-progression');
+assert.match(enlistedAF08,/initial five-year service contract/);
+assert.match(enlistedAF08,/Neither qualification renewal nor completion of a service contract guarantees promotion/);
+const officerAF08=await sourceArticle('archon-officer-career-development');
+assert.match(officerAF08,/additional three years of bonded service/);
+assert.match(officerAF08,/2LT, 1LT, LT, CPT/);
+assert.match(officerAF08,/MAJ, LTC, COL/);
+assert.match(officerAF08,/BGEN, MGEN, LTGEN, GEN/);
+assert.match(await sourceArticle('archon-land-forces-training-establishments'),/rather than a universal school organisation or a prescribed course timetable/);

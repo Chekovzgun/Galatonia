@@ -17,6 +17,9 @@ related:
   - military-institutions
   - archon-aviation-training-establishments
   - archon-maritime-training-establishments
+  - archon-enlisted-career-progression
+  - archon-officer-career-development
+  - archon-land-forces-training-establishments
 ---
 **Archon military training and education** comprises the institutions and professional standards through which the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) prepare personnel for military service. The system combines common military education, branch-specific qualifications and continuing professional development. [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) oversees institutional standards and doctrine, while the individual services administer preparation for their professional occupations.
 
@@ -69,6 +72,8 @@ The [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/) 
 Continuing officer education addresses leadership, administration, institutional responsibility and the requirements of higher appointments. Academic attainment contributes to professional development but does not confer automatic promotion.
 
 The academy pathway carries a five-year service bond. Direct-entry officers completing military-sponsored further education incur an additional three years of bonded service. These contractual arrangements are described in [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/).
+
+Further accounts of the career system are provided in [Archon Enlisted Career Progression](/Galatonia/articles/archon-enlisted-career-progression/) and [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/). The [Archon Land Forces Training Establishments](/Galatonia/articles/archon-land-forces-training-establishments/) complement the existing maritime and aviation educational arrangements.
 
 ## Continuing professional development
 

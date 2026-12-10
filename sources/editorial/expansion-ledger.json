@@ -436,7 +436,10 @@
         "archon-military-ranks-and-uniforms",
         "archon-sphere",
         "military-institutions",
-        "richvern-military-academy"
+        "richvern-military-academy",
+        "archon-enlisted-career-progression",
+        "archon-officer-career-development",
+        "archon-land-forces-training-establishments"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -464,7 +467,8 @@
         "archon-armed-forces",
         "archon-general-headquarters",
         "archon-military-ranks-and-uniforms",
-        "archon-military-personnel-and-recruitment"
+        "archon-military-personnel-and-recruitment",
+        "archon-officer-career-development"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -494,7 +498,10 @@
         "archon-infantry-doctrine",
         "military-institutions",
         "archon-aviation-training-establishments",
-        "archon-maritime-training-establishments"
+        "archon-maritime-training-establishments",
+        "archon-enlisted-career-progression",
+        "archon-officer-career-development",
+        "archon-land-forces-training-establishments"
       ],
       "workPackage": "E01 A08",
       "sources": [
@@ -824,7 +831,8 @@
         "fc-51-courier",
         "fx-08-feather",
         "fx-16-lantern",
-        "fx-21-atlas"
+        "fx-21-atlas",
+        "archon-land-forces-training-establishments"
       ],
       "workPackage": "AF02",
       "sources": [
@@ -2239,6 +2247,79 @@
       ],
       "withheld": [
         "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "archon-enlisted-career-progression": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-personnel-and-recruitment",
+        "archon-military-training-and-education",
+        "archon-military-ranks-and-uniforms",
+        "archon-armed-forces"
+      ],
+      "workPackage": "AF08 — military education and career progression",
+      "sources": [
+        {
+          "source": "Published E01 personnel, rank, Richvern and training articles; AF05.2 and AF06.2 service education",
+          "decision": "Retain all contractual terms, rank distinctions, racial eligibility, service qualifications and GHQ oversight."
+        },
+        {
+          "source": "Delegated continuation of AF08",
+          "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+        }
+      ],
+      "withheld": [
+        "Exact course durations, promotion intervals, mandatory time-in-grade, named schools other than Richvern, founding dates, salaries, promotion quotas and new military grades remain unspecified. No alteration to established service bonds, ranks, formations or constitutional authority."
+      ]
+    },
+    "archon-officer-career-development": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-personnel-and-recruitment",
+        "archon-military-training-and-education",
+        "richvern-military-academy",
+        "archon-military-ranks-and-uniforms",
+        "archon-general-headquarters"
+      ],
+      "workPackage": "AF08 — military education and career progression",
+      "sources": [
+        {
+          "source": "Published E01 personnel, rank, Richvern and training articles; AF05.2 and AF06.2 service education",
+          "decision": "Retain all contractual terms, rank distinctions, racial eligibility, service qualifications and GHQ oversight."
+        },
+        {
+          "source": "Delegated continuation of AF08",
+          "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+        }
+      ],
+      "withheld": [
+        "Exact course durations, promotion intervals, mandatory time-in-grade, named schools other than Richvern, founding dates, salaries, promotion quotas and new military grades remain unspecified. No alteration to established service bonds, ranks, formations or constitutional authority."
+      ]
+    },
+    "archon-land-forces-training-establishments": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-land-forces",
+        "archon-military-training-and-education",
+        "archon-military-personnel-and-recruitment",
+        "archon-general-headquarters"
+      ],
+      "workPackage": "AF08 — military education and career progression",
+      "sources": [
+        {
+          "source": "Published E01 personnel, rank, Richvern and training articles; AF05.2 and AF06.2 service education",
+          "decision": "Retain all contractual terms, rank distinctions, racial eligibility, service qualifications and GHQ oversight."
+        },
+        {
+          "source": "Delegated continuation of AF08",
+          "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+        }
+      ],
+      "withheld": [
+        "Exact course durations, promotion intervals, mandatory time-in-grade, named schools other than Richvern, founding dates, salaries, promotion quotas and new military grades remain unspecified. No alteration to established service bonds, ranks, formations or constitutional authority."
       ]
     }
   },

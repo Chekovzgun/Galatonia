@@ -51,6 +51,7 @@ related:
   - archon-artillery-battalion
   - archon-military-identity-and-traditions
   - archon-land-forces
+  - archon-enlisted-career-progression
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/), responsible for the defence of its territory, sovereignty and national interests. Comprising the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/), the Armed Forces operate under the constitutional authority of the Matriarch Council, with [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) overseeing military administration, mobilisation and coordination between the three services.
 
@@ -241,6 +242,8 @@ Selection, occupational qualification and appointment are separate processes. En
 The Armed Forces maintain a common framework of initial recruit education, occupational qualifications, leadership preparation and continuing professional development. GHQ oversees institutional training and doctrine, while service authorities administer their own professional instructional requirements. Initial education establishes common military obligations and standards; specialist preparation reflects the requirements of individual occupations and services.
 
 Richvern Military Academy is a principal institution of officer education alongside direct-entry professional preparation. Commissioned and enlisted personnel continue developing professional qualifications throughout their careers. Military grade, qualification and suitability for appointment remain distinct. See [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) for the institutional framework.
+
+Enlisted personnel develop their professional qualifications and leadership responsibilities through the arrangements described in [Archon Enlisted Career Progression](/Galatonia/articles/archon-enlisted-career-progression/).
 
 ## Military support institutions
 

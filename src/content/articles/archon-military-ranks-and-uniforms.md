@@ -32,6 +32,8 @@ related:
   - archon-military-identity-and-traditions
   - archon-aerial-squadrons-and-flights
   - archon-maritime-flotillas-and-detachments
+  - archon-enlisted-career-progression
+  - archon-officer-career-development
 ---
 **Archon military ranks and uniforms** identify grades and appointments within the military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Enlisted personnel and commissioned officers use distinct insignia systems, with ranks displayed upon shoulder epaulettes.
 
@@ -98,6 +100,8 @@ Enlisted and commissioned personnel follow distinct professional recruitment pat
 Aviation uses the common rank system. Reference flying appointments include a Lieutenant commanding a flight, a Major commanding a squadron and a Lieutenant Colonel commanding an aviation group; see [Archon Aerial Squadrons and Flights](/Galatonia/articles/archon-aerial-squadrons-and-flights/).
 
 Maritime appointments use the common rank system. Reference grades include Lieutenant for Watercraft Detachment Commander, Major for Flotilla Commander and Lieutenant Colonel for Waterway Command Commander. See [Archon Maritime Flotillas and Detachments](/Galatonia/articles/archon-maritime-flotillas-and-detachments/).
+
+The educational and professional requirements associated with advancement are described in [Archon Enlisted Career Progression](/Galatonia/articles/archon-enlisted-career-progression/) and [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/).
 
 ## Institutional context
 

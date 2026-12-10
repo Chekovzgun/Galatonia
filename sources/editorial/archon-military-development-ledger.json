@@ -606,6 +606,31 @@
       "withheld": [
         "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
       ]
+    },
+    "AF08": {
+      "status": "career development and land-service education implemented",
+      "newArticles": [
+        "archon-enlisted-career-progression",
+        "archon-officer-career-development",
+        "archon-land-forces-training-establishments"
+      ],
+      "revisedArticles": [
+        "archon-military-personnel-and-recruitment",
+        "archon-military-training-and-education",
+        "archon-military-ranks-and-uniforms",
+        "archon-armed-forces",
+        "richvern-military-academy",
+        "archon-general-headquarters",
+        "archon-land-forces"
+      ],
+      "decisions": [
+        "Enlisted leadership and occupational specialist development coexist within the existing grade system; no automatic promotion or additional rank track.",
+        "Officer development follows the established junior, field and general officer grade groups; Richvern and direct-entry paths retained, including five-year initial bonds and additional three years after sponsored direct-entry education.",
+        "Land-service education complements existing aerial and maritime training articles; describe professional educational responsibilities rather than inventing school names or course lengths."
+      ],
+      "withheld": [
+        "Exact course durations, promotion intervals, mandatory time-in-grade, named schools other than Richvern, founding dates, salaries, promotion quotas and new military grades remain unspecified. No alteration to established service bonds, ranks, formations or constitutional authority."
+      ]
     }
   }
 }
