@@ -1,0 +1,714 @@
+{
+  "baseline": "44ea8709007c8a3beee1814fb7c42146b3001f8b",
+  "gitTreeEntries": 388,
+  "repositoryImageFiles": [],
+  "galleryEntries": 0,
+  "atlasConfigured": false,
+  "libraryScope": "Interactive Story folder, image records, complete listing (no continuation)",
+  "libraryRecords": 97,
+  "categoryCounts": {
+    "cartography": 22,
+    "historical-art": 2,
+    "equipment": 9,
+    "military-organisation": 42,
+    "insignia-uniforms": 21,
+    "unclassified": 1
+  },
+  "libraryCandidates": [
+    {
+      "filename": "Galatonia Central Continent Atlas.png",
+      "bytes": 3336972,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "The Atlas of Galatonia: Central Continent.png",
+      "bytes": 3393683,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia Atlas: Central Continent.png",
+      "bytes": 3585141,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Atlas of Galatonia: Central Continent.png",
+      "bytes": 3607084,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Atlas of Galatonia: Mountain Pass Wall.png",
+      "bytes": 3502909,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "The Atlas of Galatonia: Civilised Region.png",
+      "bytes": 3834184,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: The Central Continent.png",
+      "bytes": 3563115,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: Atlas of the Central Continent(1).png",
+      "bytes": 3555821,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: Atlas of the Central Continent.png",
+      "bytes": 3629935,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: The Known World Map(3).png",
+      "bytes": 3374639,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: The Known World(3).png",
+      "bytes": 3523065,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia Physical Map: Demon Lands.png",
+      "bytes": 3107470,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: The Known World(2).png",
+      "bytes": 3326094,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: The Known World Map(2).png",
+      "bytes": 3704728,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: The Known World Map(1).png",
+      "bytes": 3437682,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: The Known World(1).png",
+      "bytes": 3836101,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: The Known World, 1762.png",
+      "bytes": 3886285,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: The Known World Atlas(1).png",
+      "bytes": 3799286,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Age of Catastrophe: Aurora’s Alliance.png",
+      "bytes": 4058492,
+      "category": "historical-art",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: The Known World.png",
+      "bytes": 3558275,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: Physical Geography Map.png",
+      "bytes": 3720734,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Weathered World Tree Myth Mural.png",
+      "bytes": 3914791,
+      "category": "historical-art",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: The Known World Atlas.png",
+      "bytes": 3860578,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Galatonia: The Known World Map.png",
+      "bytes": 4167043,
+      "category": "cartography",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Ka17-b Anti-Material Specialist Field Manual.png",
+      "bytes": 3000024,
+      "category": "equipment",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Reconnaissance Rifleman Field Manual.png",
+      "bytes": 3115885,
+      "category": "equipment",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Reconnaissance Rifleman: Ka10 Field Guide.png",
+      "bytes": 3096448,
+      "category": "equipment",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Logistics Company Field Manual Infographic.png",
+      "bytes": 2867246,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Combat Support Company Field Manual(1).png",
+      "bytes": 2925065,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Combat Support Company Field Manual.png",
+      "bytes": 3018670,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon_Combat_Support_Company.png",
+      "bytes": 8164667,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Battalion Headquarters Company Field Manual.png",
+      "bytes": 3212488,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(20261124-162320).png",
+      "bytes": 3235994,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(20261124-161718).png",
+      "bytes": 3175280,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(20261124-155105).png",
+      "bytes": 3324967,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon_Infantry_Battalion_Verified(1).png",
+      "bytes": 2932150,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon_Infantry_Battalion_Verified.png",
+      "bytes": 2932150,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon_Battalion_Corrected_Artwork.png",
+      "bytes": 2872299,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(10).png",
+      "bytes": 3230153,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(9).png",
+      "bytes": 3095675,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(8).png",
+      "bytes": 3277551,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon_Battalion_Revised.png",
+      "bytes": 2895474,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(7).png",
+      "bytes": 3273687,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon_Battalion_Refined.png",
+      "bytes": 2753381,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(6).png",
+      "bytes": 3375845,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(5).png",
+      "bytes": 3048656,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon_Battalion_Final.png",
+      "bytes": 2599099,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(4).png",
+      "bytes": 3241458,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(3).png",
+      "bytes": 3125221,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(2).png",
+      "bytes": 3038214,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon_Infantry_Battalion_corrected.png",
+      "bytes": 7800175,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual(1).png",
+      "bytes": 3275287,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual Infographic.png",
+      "bytes": 3298144,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Field Manual.png",
+      "bytes": 3183834,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Infographic(1).png",
+      "bytes": 2996573,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Battalion Infographic.png",
+      "bytes": 3071136,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Officer Ranks Infographic.png",
+      "bytes": 2511982,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Enlisted Ranks Poster.png",
+      "bytes": 2677044,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Field Uniforms Infographic.png",
+      "bytes": 2701820,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Field Uniforms(1).png",
+      "bytes": 2740004,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Field Uniforms.png",
+      "bytes": 2784190,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "The Archon Sphere Military Rank Structure.png",
+      "bytes": 2695474,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Military Rank Structure(9).png",
+      "bytes": 2675893,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Military Rank Structure Infographic.png",
+      "bytes": 2468249,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Military Rank Structure(8).png",
+      "bytes": 2637960,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Military Rank Structure(7).png",
+      "bytes": 2489833,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Military Rank Structure(6).png",
+      "bytes": 2529321,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Military Rank Structure(5).png",
+      "bytes": 2576497,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Military Rank Structure(4).png",
+      "bytes": 2585513,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Enlisted Rank Structure(1).png",
+      "bytes": 2603683,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Military Rank Structure(3).png",
+      "bytes": 2606287,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Military Rank Structure(2).png",
+      "bytes": 2640226,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Military Rank Structure(1).png",
+      "bytes": 2731847,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Military Rank Structure Infographic.png",
+      "bytes": 2477567,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Military Rank Structure.png",
+      "bytes": 2711192,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Enlisted Rank Structure.png",
+      "bytes": 2709754,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Enlisted Rank Structure.png",
+      "bytes": 2640558,
+      "category": "insignia-uniforms",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Codex: The Archon Infantry Doctrine.png",
+      "bytes": 3383055,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Infantry Company Field Manual(2).png",
+      "bytes": 2961014,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Infantry Company Field Manual Poster.png",
+      "bytes": 3027902,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Infantry Company Field Manual(1).png",
+      "bytes": 3127240,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Company Field Manual Infographic.png",
+      "bytes": 3439068,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Infantry Company Field Manual.png",
+      "bytes": 3283609,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Heavy Gun Team Field Manual.png",
+      "bytes": 2831320,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Heavy Gun Team Dossier.png",
+      "bytes": 2790272,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Ka279 RAW Rifleman Dossier.png",
+      "bytes": 2813914,
+      "category": "equipment",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Light Machine Gunner Dossier.png",
+      "bytes": 2789165,
+      "category": "equipment",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Standard Infantry Platoon Field Manual.png",
+      "bytes": 3339200,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Infantry Platoon Manual.png",
+      "bytes": 3329363,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Infantry Platoon Field Manual.png",
+      "bytes": 3337011,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Infantry Field Manual Infographic.png",
+      "bytes": 3109447,
+      "category": "unclassified",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Rifleman Reference Sheet.png",
+      "bytes": 2711864,
+      "category": "equipment",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Infantry Rifleman Concept Sheet.png",
+      "bytes": 2963169,
+      "category": "equipment",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Infantry Rifleman Field Dossier.png",
+      "bytes": 2934418,
+      "category": "equipment",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Rifleman Beneath the Golden Eagle.png",
+      "bytes": 2542475,
+      "category": "equipment",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Infantry Company Infographic.png",
+      "bytes": 2993329,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    },
+    {
+      "filename": "Archon Sphere Infantry Platoon ToE.png",
+      "bytes": 2853122,
+      "category": "military-organisation",
+      "status": "metadata-only; artwork not visually verified",
+      "source": "Interactive Story Library"
+    }
+  ],
+  "materialization": {
+    "tested": [
+      "Galatonia Central Continent Atlas.png",
+      "Age of Catastrophe: Aurora’s Alliance.png",
+      "Archon Sphere Officer Ranks Infographic.png",
+      "Archon Sphere Enlisted Ranks Poster.png",
+      "Archon Sphere Field Uniforms Infographic.png"
+    ],
+    "recovered": 0,
+    "error": "This Project file does not have an authorized raw-byte materialization path."
+  },
+  "accessibleConversationImages": {
+    "count": 2,
+    "content": "US Army Wikipedia mobile disclosure screenshots, inspected; not Galatonia artwork."
+  },
+  "approvalRule": "A name, size, or filename suffix such as Final or Verified is not evidence of approval, accurate contents or accessible image bytes. Preserve each version as a candidate until compared with approved canonical references. Do not publish uninspected visuals."
+}
