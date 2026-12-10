@@ -32,6 +32,10 @@ related:
   - dwarven-defensive-equipment
   - mermaid-aquatic-military-equipment
   - archon-artillery-battalion
+  - ka63-yukon-field-artillery-pattern-1608
+  - ka81-tebetlin-heavy-field-gun
+  - ka116-swindon-long-range-artillery-platform
+  - ka204-stonebell
 ---
 **Artillery of the Known World** encompasses conventional gunpowder artillery, magically assisted artillery and cultivated biological weapons. By 1762 A.Di., terrestrial artillery includes towed, self-propelled, portable and permanently emplaced equipment. The Archon Sphere and Loretician Empire principally employ towed artillery, while Gnomish organisations favour self-propelled Golem artillery. The Misan Republic maintains a small complement of compact self-propelled pieces; Dwarven city-states employ static artillery in settlement defence. Mermaid artillery developed independently through biological husbandry.
 
@@ -71,6 +75,10 @@ The Archon land forces principally employ towed artillery. Specialised artillery
 The [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/) documents separate light and medium mortar elements and a field gun element within the standard infantry battalion. These are distinct from specialised artillery battalions associated with the wider regimental structure.
 
 Archon specialised vehicle-based weapon-platform platoons generally comprise two three-vehicle teams, for a total of six vehicles, with accompanying Riflemen Teams. This institutional principle does not establish a standard number of artillery pieces or personnel for a towed artillery platoon. See [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
+
+Dedicated artillery supplements the permanent mortar and field gun elements of infantry battalions. The Land Forces develop or procure larger artillery pieces for additional requirements rather than treating a dedicated artillery battalion as a doctrinal necessity in every principal regiment. The infantry battalion retains its own organic support irrespective of the specialised composition of its regiment.
+
+The supplementary catalogue includes the historical Ka63 Yukon Field Artillery Pattern 1608, produced by the now-defunct Yukon company, the domestically produced Ka81 Tebetlin Heavy Field Gun and Ka116 Swindon Long Range Artillery Platform, and the Dwarven-procured Ka204 Stonebell. See [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) for the individual model records.
 
 ## Loretician Empire
 

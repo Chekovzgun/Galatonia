@@ -28,6 +28,7 @@ related:
   - radio-communications
   - archon-logistics-company
   - archon-military-communications
+  - miravell-inscription-laboratories
 ---
 **Aux communications networks** are the infrastructure associated with the Gnomish development of magical written communication and information processing. They extend the linked-paper principles of the [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) into the communications environment of the [Aux Computer](/Galatonia/articles/aux-computer/).
 
@@ -86,3 +87,5 @@ The [Archon Sphere](/Galatonia/articles/archon-sphere/) employs Gnomish-derived 
 Aux systems support written correspondence, information retrieval and administration. Their origins in the Gnomish forums account for the importance of consultation and information management in their development. Civilian systems and separately inscribed military systems use the same general written communications technology, but differ in their connectivity.
 
 For related cultural and engineering context, see [Gnomes](/Galatonia/articles/gnomes/), [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) and [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/).
+
+[Miravell Inscription Laboratories](/Galatonia/articles/miravell-inscription-laboratories/) is an Archon commercial supplier associated with inked components and aux equipment. Its industrial association does not establish exclusive supply.

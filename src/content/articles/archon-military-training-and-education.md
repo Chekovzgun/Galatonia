@@ -15,6 +15,12 @@ related:
   - archon-general-headquarters
   - archon-infantry-doctrine
   - military-institutions
+  - archon-aviation-training-establishments
+  - archon-maritime-training-establishments
+  - archon-enlisted-career-progression
+  - archon-officer-career-development
+  - archon-land-forces-training-establishments
+  - samuel-tarson
 ---
 **Archon military training and education** comprises the institutions and professional standards through which the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) prepare personnel for military service. The system combines common military education, branch-specific qualifications and continuing professional development. [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) oversees institutional standards and doctrine, while the individual services administer preparation for their professional occupations.
 
@@ -54,6 +60,10 @@ Instructional establishments may draw upon civilian academic and industrial expe
 
 Qualification for a technical occupation does not automatically confer commissioned rank or a command appointment.
 
+The [Archon Aviation Training Establishments](/Galatonia/articles/archon-aviation-training-establishments/) distinguish flying education from the qualifications of ground and technical occupations.
+
+The [Archon Maritime Training Establishments](/Galatonia/articles/archon-maritime-training-establishments/) administer watercraft and shore-service qualifications distinct from common military education.
+
 ## Leadership and officer education
 
 The enlisted career system provides professional development for personnel selected for supervisory and leadership responsibilities. Experience, conduct, competence and suitability for appointment contribute to assessment. Enlisted personnel may also pursue commissioned service through the appropriate selection process.
@@ -63,6 +73,8 @@ The [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/) 
 Continuing officer education addresses leadership, administration, institutional responsibility and the requirements of higher appointments. Academic attainment contributes to professional development but does not confer automatic promotion.
 
 The academy pathway carries a five-year service bond. Direct-entry officers completing military-sponsored further education incur an additional three years of bonded service. These contractual arrangements are described in [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/).
+
+Further accounts of the career system are provided in [Archon Enlisted Career Progression](/Galatonia/articles/archon-enlisted-career-progression/) and [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/). The [Archon Land Forces Training Establishments](/Galatonia/articles/archon-land-forces-training-establishments/) complement the existing maritime and aviation educational arrangements.
 
 ## Continuing professional development
 
@@ -85,3 +97,7 @@ The professional qualifications of logistical, engineering, medical and communic
 The educational system operates within the constitutional and professional framework of the Armed Forces. GHQ oversees common standards, officer suitability and inter-service coordination. The service authorities administer their own instructional establishments and report professional requirements through the national military institution.
 
 The distinction between common standards and branch qualifications allows the military to retain a unified professional identity without imposing a single educational programme upon every occupation.
+
+## Related military thinkers
+
+[Samuel Tarson](/Galatonia/articles/samuel-tarson/) contributed to professional discussion of military organisation and technological change.

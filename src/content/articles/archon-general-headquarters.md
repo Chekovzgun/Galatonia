@@ -29,6 +29,15 @@ related:
   - archon-military-support-institutions
   - archon-corps-sustainment-regiment
   - archon-military-identity-and-traditions
+  - archon-land-forces
+  - archon-military-manufacturers
+  - archon-aviation-groups
+  - archon-waterway-commands
+  - archon-officer-career-development
+  - archon-land-forces-training-establishments
+  - archon-military-honours-and-decorations
+  - fornstein-defence-house
+  - lorraine-voltrune
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -77,6 +86,10 @@ The regular Armed Forces recruit through voluntary contractual service. Enlisted
 
 GHQ maintains common standards of recruit education, professional qualifications, leadership preparation and continuing military education. Branch authorities administer their own instructional establishments and identify occupational requirements. GHQ reviews institutional experience and educational deficiencies, coordinating revisions to common standards and doctrine with the services. The [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) system distinguishes professional preparation from military grade and appointment.
 
+Common officer standards and land-service instructional oversight are described further in [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/) and [Archon Land Forces Training Establishments](/Galatonia/articles/archon-land-forces-training-establishments/).
+
+Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/).
+
 ## Personnel integration
 
 The reconstruction of the Armed Forces abolished purchased commissions and racial restrictions on service and officer ranks. GHQ developed an important role in assessing officer suitability and appointments. The institution also monitors the racial composition of units, branches and departments to prevent exclusive enclaves from forming. Although widely understood within the Sphere, this practice is not publicly communicated by GHQ. Representation is managed at its discretion rather than through fixed racial quotas; concentrations arising from professional aptitude, recruitment patterns or physiological characteristics are not in themselves treated as enclaves.
@@ -86,6 +99,8 @@ The reconstruction of the Armed Forces abolished purchased commissions and racia
 GHQ maintains common standards and procurement oversight for [military support institutions](/Galatonia/articles/archon-military-support-institutions/) across the three services. Individual service authorities administer their professional support requirements, and formation headquarters retain administrative responsibilities distinct from the implementation functions of subordinate support establishments. This national remit does not prescribe identical technical or personnel establishments for the land, maritime and aerial branches.
 
 GHQ's personnel and institutional education responsibilities also maintain the common professional principles of the Armed Forces. The [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) distinguish the military's shared institutional heritage from the professional identity of its individual service branches.
+
+The [Archon military manufacturers](/Galatonia/articles/archon-military-manufacturers/) and foreign suppliers provide equipment through procurement arrangements; GHQ's oversight is distinct from the industrial responsibilities of individual firms.
 
 ## Peacetime establishment
 
@@ -101,9 +116,15 @@ Field Army Headquarters are staff-based institutions, generally housed within th
 
 [Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/) serve a distinct institutional function from General Headquarters.
 
+The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) maintain their own land warfare formations under the common national administration of GHQ.
+
 ## Inter-service responsibilities
 
 General Headquarters oversees the land, maritime and aerial branches of the Archon military. Its role as a point of inter-service coordination is an explicit part of the established institutional remit. The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) administer their own aviation establishments and professional qualifications within the common military framework. GHQ coordinates aviation requirements with national defence policy and the requirements of the other branches. The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) administer inland military watercraft, shore establishments and associated professional qualifications. GHQ coordinates their waterborne support and security responsibilities within the national defence framework; the Sphere's landlocked geography limits the service's domestic remit to inland waterways.
+
+Aerial Forces Headquarters coordinates the branch's [aviation groups](/Galatonia/articles/archon-aviation-groups/), air stations and training establishments within GHQ's national remit.
+
+Maritime Forces Headquarters administers its regional [Waterway Commands](/Galatonia/articles/archon-waterway-commands/), flotillas and River Stations within GHQ's national remit.
 
 ## Historical context
 
@@ -112,3 +133,11 @@ The Loretician–Archon wars and subsequent industrial modernisation transformed
 The precise foundation date of General Headquarters remains unknown.
 
 By 1762 A.Di., General Headquarters forms part of the established Archon military institution. See [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/) and [Military Institutions of the Known World](/Galatonia/articles/military-institutions/) for the contemporary and comparative context.
+
+## Military premises
+
+[Fornstein Defence House](/Galatonia/articles/fornstein-defence-house/) forms part of the military's permanent premises. Facility administration remains distinct from formation command.
+
+## Founding military leadership
+
+[Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), an Elven Matriarch and the first Grand Marshal of the Sphere, spearheaded the practical implementation of racial equality and military inclusion following the foundation of the Archon Sphere in 852 A.Di. Her legacy is associated with professional common service rather than hereditary standing.

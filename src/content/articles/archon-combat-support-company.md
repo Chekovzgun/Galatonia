@@ -72,7 +72,7 @@ The internal personnel and equipment allocations of the component formations rem
 
 The Combat Support Company accounts for 231 of the 1,118 military personnel of the standard Infantry Battalion. Its establishment is distinct from those of the Headquarters Company, four Infantry Companies and separate Logistics Company.
 
-The wider [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) distinguish organic infantry support from the separate specialised battalions of the regimental organisation. The existence of the mortar and field gun platoons does not imply that the standard Infantry Battalion incorporates a specialised artillery battalion.
+The wider [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) distinguish organic infantry support from the separate specialised battalions of the regimental organisation. The existence of the mortar and field gun platoons does not imply that the standard Infantry Battalion incorporates a specialised artillery battalion. These organic elements remain permanent even where the parent regiment has no dedicated artillery battalion.
 
 Its specialist professional establishments form part of the wider [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). The company-level and battalion-level engineering components retain distinct institutional identities. The [specialised support battalions](/Galatonia/articles/archon-specialised-support-battalions/) of the divisional and corps support regiments are separate institutions.
 

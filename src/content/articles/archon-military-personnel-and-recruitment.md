@@ -20,6 +20,12 @@ related:
   - archon-sphere
   - military-institutions
   - richvern-military-academy
+  - archon-enlisted-career-progression
+  - archon-officer-career-development
+  - archon-land-forces-training-establishments
+  - archon-military-honours-and-decorations
+  - archon-campaign-and-service-medals
+  - lorraine-voltrune
 ---
 **Archon military personnel and recruitment** encompasses the professional service arrangements of the land, maritime and aerial branches of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The regular establishment recruits volunteers through contractual service, offering remuneration, signing bonuses, educational opportunities and welfare benefits. Enlisted personnel and commissioned officers enter distinct professional career pathways within a common multiracial military institution.
 
@@ -70,6 +76,8 @@ Branch-specific qualifications remain important throughout a career. Flying, wat
 
 See [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) for the military grade structure and its distinction from appointments.
 
+Further detail on the distinct enlisted and commissioned career pathways appears in [Archon Enlisted Career Progression](/Galatonia/articles/archon-enlisted-career-progression/) and [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/). The [land-service training establishments](/Galatonia/articles/archon-land-forces-training-establishments/) provide occupational preparation alongside the equivalent aviation and maritime arrangements.
+
 ## Education and welfare
 
 Educational and welfare provisions serve both recruitment and retention. Educational support allows personnel to acquire qualifications that contribute to military professional standards and individual career development. Welfare administration addresses the conditions of military service and the well-being of personnel.
@@ -86,8 +94,14 @@ GHQ establishes common personnel standards, assesses officer suitability and ove
 
 The reconstructed military imposes no racial bars on entry to a service branch or attainment of commissioned rank. GHQ monitors racial representation within formations, departments and branches to prevent the development of exclusive enclaves. The practice is widely understood within the Sphere but not publicly communicated by GHQ. Representation is managed through discretion rather than fixed racial quotas, recognising that recruitment patterns and professional interests may produce natural demographic concentrations.
 
+Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/) and [Archon Campaign and Service Medals](/Galatonia/articles/archon-campaign-and-service-medals/).
+
 ## Completion of service
 
 The ordinary conclusion of a five-year enlisted contract provides personnel with a choice between leaving the regular military establishment and seeking a further contract. Officers likewise fulfil their applicable service obligations, including additional educational bonds where these apply. Personnel administration records the completion of obligations and processes subsequent service or release.
 
 The regular contractual recruitment system is distinct from GHQ's responsibility for national mobilisation. The existence of voluntary regular service does not in itself determine the constitutional arrangements applicable to wartime mobilisation.
+
+## Founding military leadership
+
+[Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), an Elven Matriarch and the first Grand Marshal of the Sphere, spearheaded the practical implementation of racial equality and military inclusion following the foundation of the Archon Sphere in 852 A.Di. Her legacy is associated with professional common service rather than hereditary standing.

@@ -342,7 +342,22 @@
         "archon-sphere",
         "powered-aviation",
         "volume-engine",
-        "military-institutions"
+        "military-institutions",
+        "archon-military-aircraft",
+        "a-06-larkspur",
+        "a-19-glasswing",
+        "a-38-morrow",
+        "a-44-stormglass",
+        "a-31-vigil",
+        "a-52-longwake",
+        "a-61-wayfarer",
+        "archon-aerial-squadrons-and-flights",
+        "archon-aviation-groups",
+        "archon-air-station-establishments",
+        "archon-aviation-training-establishments",
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "14th-kestrel-squadron"
       ],
       "workPackage": "E01 A05",
       "sources": [
@@ -382,7 +397,22 @@
         "archon-sphere",
         "archon-territories",
         "mesomaic-coastal-territories",
-        "military-institutions"
+        "military-institutions",
+        "archon-military-watercraft",
+        "v-04-waypost",
+        "v-17-lockward",
+        "v-26-watchreed",
+        "v-32-ferryhand",
+        "v-41-millback",
+        "v-45-loadmere",
+        "v-53-crosswell",
+        "archon-maritime-flotillas-and-detachments",
+        "archon-waterway-commands",
+        "archon-river-stations",
+        "archon-maritime-training-establishments",
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "6th-lockkeepers-flotilla"
       ],
       "workPackage": "E01 A06",
       "sources": [
@@ -412,7 +442,13 @@
         "archon-military-ranks-and-uniforms",
         "archon-sphere",
         "military-institutions",
-        "richvern-military-academy"
+        "richvern-military-academy",
+        "archon-enlisted-career-progression",
+        "archon-officer-career-development",
+        "archon-land-forces-training-establishments",
+        "archon-military-honours-and-decorations",
+        "archon-campaign-and-service-medals",
+        "lorraine-voltrune"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -440,7 +476,8 @@
         "archon-armed-forces",
         "archon-general-headquarters",
         "archon-military-ranks-and-uniforms",
-        "archon-military-personnel-and-recruitment"
+        "archon-military-personnel-and-recruitment",
+        "archon-officer-career-development"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -468,7 +505,13 @@
         "archon-armed-forces",
         "archon-general-headquarters",
         "archon-infantry-doctrine",
-        "military-institutions"
+        "military-institutions",
+        "archon-aviation-training-establishments",
+        "archon-maritime-training-establishments",
+        "archon-enlisted-career-progression",
+        "archon-officer-career-development",
+        "archon-land-forces-training-establishments",
+        "samuel-tarson"
       ],
       "workPackage": "E01 A08",
       "sources": [
@@ -507,7 +550,11 @@
         "archon-combat-support-company",
         "archon-military-communications",
         "faith-magic",
-        "military-institutions"
+        "military-institutions",
+        "archon-air-station-establishments",
+        "archon-river-stations",
+        "archon-industrial-supply",
+        "keldran-central-stores"
       ],
       "workPackage": "E01 A09",
       "sources": [
@@ -620,7 +667,22 @@
         "archon-regiment",
         "archon-infantry-doctrine",
         "gnomish-military-golems",
-        "archon-armoured-battalion"
+        "archon-armoured-battalion",
+        "fa-97-pattern-landship",
+        "fa-33-iron-hull",
+        "fa-42-boars",
+        "fa-97c",
+        "fa-97a",
+        "fa-18-rampart",
+        "fa-97b",
+        "fc-12-reed",
+        "fc-24-stoneback",
+        "fc-51-courier",
+        "fx-08-feather",
+        "fx-16-lantern",
+        "fx-21-atlas",
+        "archon-military-manufacturers",
+        "ferida-korilane"
       ],
       "workPackage": "E01 A09.2-armour",
       "sources": [
@@ -639,6 +701,14 @@
         {
           "source": "Author's explicit nomenclature correction, current conversation",
           "decision": "All Archon armoured vehicles receive the F designation; the previously proposed TFC designation is superseded. No expansion of F or model numbers established."
+        },
+        {
+          "source": "Author's AF03 armoured vehicle design direction, current conversation",
+          "decision": "Many Archon tanks resemble late Great War era vehicles, reflecting infantry-focused approach; most vehicle field guns for anti-personnel work, cannon-equipped variants short-range and short-barrelled. Real-world visual comparison translated into in-universe early industrial-war terminology. No specific models, calibre, range figures or mechanical designs inferred."
+        },
+        {
+          "source": "Author's explicit AF03 designation system, current conversation",
+          "decision": "Fa standard core domestically produced tanks; Fc foreign-procured tanks filling niches or specialised formations; Fx experimental armoured vehicles not widely adopted but still fielded in specialised roles. Preserve exact case and distinctions; no letter etymologies or unapproved codes assigned."
         }
       ],
       "withheld": [
@@ -654,7 +724,8 @@
         "archon-armed-forces",
         "archon-infantry-battalion",
         "military-institutions",
-        "archon-artillery-battalion"
+        "archon-artillery-battalion",
+        "ferida-korilane"
       ],
       "workPackage": "E01 A09.2-battalion-framework",
       "sources": [
@@ -688,7 +759,11 @@
         "archon-armed-forces",
         "archon-infantry-battalion",
         "military-institutions",
-        "archon-armoured-battalion"
+        "archon-armoured-battalion",
+        "ka63-yukon-field-artillery-pattern-1608",
+        "ka81-tebetlin-heavy-field-gun",
+        "ka116-swindon-long-range-artillery-platform",
+        "ka204-stonebell"
       ],
       "workPackage": "E01 A09.2-battalion-framework",
       "sources": [
@@ -723,7 +798,13 @@
         "archon-sphere",
         "arkos-empire",
         "archon-general-headquarters",
-        "military-institutions"
+        "military-institutions",
+        "archon-military-honours-and-decorations",
+        "archon-campaign-and-service-medals",
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "garuda-rifles",
+        "8th-colour-company"
       ],
       "workPackage": "E01 A10",
       "sources": [
@@ -742,6 +823,2510 @@
       ],
       "withheld": [
         "Original approved insignia and uniform artwork not present as image files in repository; no visual reproduction or gallery alteration. Exact uniform colours beyond established officer shoulder boards, fabric patterns, ceremonial dress, formal honours and medals, named ceremonies, oaths, march music, heraldic colour specifications and individual insignia geometry not established. Emblem description retained from prior attributed author-summary record, not independently verified against original image."
+      ]
+    },
+    "archon-land-forces": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-sphere",
+        "archon-general-headquarters",
+        "archon-infantry-doctrine",
+        "archon-regiment",
+        "archon-division",
+        "archon-corps-and-field-army-headquarters",
+        "archon-military-equipment",
+        "military-institutions",
+        "fa-97-pattern-landship",
+        "fa-33-iron-hull",
+        "fa-42-boars",
+        "fa-97c",
+        "fa-97a",
+        "fa-18-rampart",
+        "fa-97b",
+        "fc-12-reed",
+        "fc-24-stoneback",
+        "fc-51-courier",
+        "fx-08-feather",
+        "fx-16-lantern",
+        "fx-21-atlas",
+        "archon-land-forces-training-establishments",
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "27th-assault-company",
+        "garuda-rifles",
+        "11th-rodrot-rifles",
+        "8th-colour-company"
+      ],
+      "workPackage": "AF02",
+      "sources": [
+        {
+          "source": "E01 flagship and supporting articles",
+          "decision": "Consolidate existing army history, command, infantry organisation, conditional reference establishments, equipment nomenclature and common personnel standards. Preserve the author-established specialised platoon structure and DSR/CSR distinction."
+        },
+        {
+          "source": "Author-approved AF editorial direction and continuation",
+          "decision": "Original historical encyclopaedic lead, clear section headings and readable narrative. No new personnel totals or military equipment models assigned."
+        }
+      ],
+      "withheld": [
+        "Exact independent branch founding date, branch commander title and grade, total service strength, named formations, individual equipment models and inventories, detailed equipment-specific personnel complements and original artwork."
+      ]
+    },
+    "fa-97-pattern-landship": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "archon-armoured-vehicles",
+        "archon-land-forces",
+        "fa-97c",
+        "fa-97a",
+        "levina-lorkurt"
+      ],
+      "workPackage": "AF03 — domestic vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's explicit vehicle descriptions, current conversation",
+          "decision": "First Archon tank; designer Dr. Levina Lorkurt, Elven Matriarch at Fornstein University of Science; Fornstein capital; two tracks, central box hull, front and side machine guns, sloped armour, exposed rear engine."
+        },
+        {
+          "source": "Established AF03 designation system and historical chronology",
+          "decision": "First tank means first indigenous Archon tank, consistent with earlier Loretician first in 1617. Fa-97c direct modernisation; no sequence or shared design ancestry inferred for Fa-33 and Fa-42."
+        },
+        {
+          "source": "Author's current delegation to assign production dates and specifications",
+          "decision": "New proposed production period 1623–1646, nominal crew, mass, dimensions, road speed and general armament classification; preserve author's established appearance and role."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "fa-33-iron-hull": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "archon-armoured-vehicles",
+        "archon-land-forces"
+      ],
+      "workPackage": "AF03 — domestic vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's explicit vehicle descriptions, current conversation",
+          "decision": "Mainstay Fa-33 Iron Hull; Sherman-like visual character, heavily shortened main cannon and lower overall height. Real-world visual comparison paraphrased in public in-universe prose."
+        },
+        {
+          "source": "Established AF03 designation system and historical chronology",
+          "decision": "First tank means first indigenous Archon tank, consistent with earlier Loretician first in 1617. Fa-97c direct modernisation; no sequence or shared design ancestry inferred for Fa-33 and Fa-42."
+        },
+        {
+          "source": "Author's current delegation to assign production dates and specifications",
+          "decision": "New proposed production period 1732–present, nominal crew, mass, dimensions, road speed and general armament classification; preserve author's established appearance and role."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "fa-42-boars": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "archon-armoured-vehicles",
+        "archon-land-forces",
+        "fa-18-rampart"
+      ],
+      "workPackage": "AF03 — domestic vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's explicit vehicle descriptions, current conversation",
+          "decision": "Mainstay Fa-42 Boars; stout vehicle, two machine guns on either side and flat shield-like front. Exact phrase preserved; no total weapon count inferred."
+        },
+        {
+          "source": "Established AF03 designation system and historical chronology",
+          "decision": "First tank means first indigenous Archon tank, consistent with earlier Loretician first in 1617. Fa-97c direct modernisation; no sequence or shared design ancestry inferred for Fa-33 and Fa-42."
+        },
+        {
+          "source": "Author's current delegation to assign production dates and specifications",
+          "decision": "New proposed production period 1738–present, nominal crew, mass, dimensions, road speed and general armament classification; preserve author's established appearance and role."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "fa-97c": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "archon-armoured-vehicles",
+        "archon-land-forces",
+        "fa-97-pattern-landship",
+        "fa-97b"
+      ],
+      "workPackage": "AF03 — domestic vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's explicit vehicle descriptions, current conversation",
+          "decision": "Mainstay modernised Fa-97 variant, longer cannon, protected engine, accommodation to deploy a Riflemen Team from rear; no unapproved nickname or original-model cannon inferred."
+        },
+        {
+          "source": "Established AF03 designation system and historical chronology",
+          "decision": "First tank means first indigenous Archon tank, consistent with earlier Loretician first in 1617. Fa-97c direct modernisation; no sequence or shared design ancestry inferred for Fa-33 and Fa-42."
+        },
+        {
+          "source": "Author's current delegation to assign production dates and specifications",
+          "decision": "New proposed production period 1744–present, nominal crew, mass, dimensions, road speed and general armament classification; preserve author's established appearance and role."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "fa-97a": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armoured-vehicles",
+        "archon-military-equipment",
+        "archon-land-forces",
+        "fa-97-pattern-landship",
+        "fa-97b"
+      ],
+      "workPackage": "AF03 — expanded vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+          "decision": "New fictional model Fa-97a, production 1647–1681, broad nominal catalogue characteristics and history. The first substantial refinement of the Pattern Landship, with an enclosed engine and improved accommodations for its crew."
+        },
+        {
+          "source": "Existing armoured vehicle tradition and respective supplier lore",
+          "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "fa-18-rampart": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armoured-vehicles",
+        "archon-military-equipment",
+        "archon-land-forces",
+        "fa-42-boars"
+      ],
+      "workPackage": "AF03 — expanded vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+          "decision": "New fictional model Fa-18 Rampart, production 1678–1716, broad nominal catalogue characteristics and history. A compact, broad-fronted domestic infantry-support vehicle and the conceptual predecessor of the Fa-42 Boars."
+        },
+        {
+          "source": "Existing armoured vehicle tradition and respective supplier lore",
+          "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "fa-97b": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armoured-vehicles",
+        "archon-military-equipment",
+        "archon-land-forces",
+        "fa-97a",
+        "fa-97c"
+      ],
+      "workPackage": "AF03 — expanded vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+          "decision": "New fictional model Fa-97b, production 1695–1735, broad nominal catalogue characteristics and history. The intermediate cannon-equipped landship, retaining the protected engine of the Fa-97a."
+        },
+        {
+          "source": "Existing armoured vehicle tradition and respective supplier lore",
+          "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "fc-12-reed": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armoured-vehicles",
+        "archon-military-equipment",
+        "archon-land-forces"
+      ],
+      "workPackage": "AF03 — expanded vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+          "decision": "New fictional model Fc-12 Reed, archon procurement 1731–1737, broad nominal catalogue characteristics and history. Compact Misan-procured tracked tank associated with the Republic's riverland automotive engineering."
+        },
+        {
+          "source": "Existing armoured vehicle tradition and respective supplier lore",
+          "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "fc-24-stoneback": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armoured-vehicles",
+        "archon-military-equipment",
+        "archon-land-forces"
+      ],
+      "workPackage": "AF03 — expanded vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+          "decision": "New fictional model Fc-24 Stoneback, archon procurement 1740–1748, broad nominal catalogue characteristics and history. A heavy, robust tank commissioned from Dwarven manufacturers, notable for its substantial hull and industrial workmanship."
+        },
+        {
+          "source": "Existing armoured vehicle tradition and respective supplier lore",
+          "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "fc-51-courier": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armoured-vehicles",
+        "archon-military-equipment",
+        "archon-land-forces"
+      ],
+      "workPackage": "AF03 — expanded vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+          "decision": "New fictional model Fc-51 Courier, archon procurement 1749–1755, broad nominal catalogue characteristics and history. A small, comparatively mobile armoured vehicle acquired through Algonian procurement channels."
+        },
+        {
+          "source": "Existing armoured vehicle tradition and respective supplier lore",
+          "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "fx-08-feather": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armoured-vehicles",
+        "archon-military-equipment",
+        "archon-land-forces"
+      ],
+      "workPackage": "AF03 — expanded vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+          "decision": "New fictional model Fx-08 Feather, limited production 1742–1746, broad nominal catalogue characteristics and history. Experimental armoured vehicle associated with inscription-based weight-reduction research."
+        },
+        {
+          "source": "Existing armoured vehicle tradition and respective supplier lore",
+          "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "fx-16-lantern": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armoured-vehicles",
+        "archon-military-equipment",
+        "archon-land-forces"
+      ],
+      "workPackage": "AF03 — expanded vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+          "decision": "New fictional model Fx-16 Lantern, limited production 1750–1754, broad nominal catalogue characteristics and history. An experimental armoured observation and communications vehicle distinguished by its raised compartment."
+        },
+        {
+          "source": "Existing armoured vehicle tradition and respective supplier lore",
+          "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "fx-21-atlas": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armoured-vehicles",
+        "archon-military-equipment",
+        "archon-land-forces"
+      ],
+      "workPackage": "AF03 — expanded vehicle catalogue",
+      "sources": [
+        {
+          "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+          "decision": "New fictional model Fx-21 Atlas, limited production 1756–1760, broad nominal catalogue characteristics and history. A large experimental armoured engineering vehicle with a distinctive broad hull."
+        },
+        {
+          "source": "Existing armoured vehicle tradition and respective supplier lore",
+          "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+        }
+      ],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ]
+    },
+    "ka63-yukon-field-artillery-pattern-1608": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "artillery-of-the-known-world",
+        "archon-artillery-battalion"
+      ],
+      "workPackage": "AF04 — supplementary artillery",
+      "sources": [
+        {
+          "source": "Current author direction",
+          "decision": "Dedicated artillery is additive to established organic mortar and field gun teams, not a doctrinal necessity."
+        },
+        {
+          "source": "Delegated model creation",
+          "decision": "New fictional Ka63 Yukon Field Artillery Pattern 1608, Towed field gun, 1608–1642 A.Di.; Archon Sphere. Broad historical and visual characteristics only."
+        },
+        {
+          "source": "Author's explicit AF04 naming corrections",
+          "decision": "Replaces provisional Ka63 Fornstein Pattern with Ka63 Yukon Field Artillery Pattern 1608. Yukon is defunct; founding and dissolution dates unspecified."
+        }
+      ],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ]
+    },
+    "ka81-tebetlin-heavy-field-gun": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "artillery-of-the-known-world",
+        "archon-artillery-battalion"
+      ],
+      "workPackage": "AF04 — supplementary artillery",
+      "sources": [
+        {
+          "source": "Current author direction",
+          "decision": "Dedicated artillery is additive to established organic mortar and field gun teams, not a doctrinal necessity."
+        },
+        {
+          "source": "Delegated model creation",
+          "decision": "New fictional Ka81 Tebetlin Heavy Field Gun, Towed field howitzer, 1698–1762 A.Di. (ongoing); Archon Sphere; Tebetlin. Broad historical and visual characteristics only."
+        },
+        {
+          "source": "Author's explicit AF04 naming corrections",
+          "decision": "Replaces provisional Ka81 Tebetlin Field Howitzer with Ka81 Tebetlin Heavy Field Gun. Use Heavy Field Gun, interpreting the user's 'Fun' as Gun."
+        }
+      ],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ]
+    },
+    "ka116-swindon-long-range-artillery-platform": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "artillery-of-the-known-world",
+        "archon-artillery-battalion"
+      ],
+      "workPackage": "AF04 — supplementary artillery",
+      "sources": [
+        {
+          "source": "Current author direction",
+          "decision": "Dedicated artillery is additive to established organic mortar and field gun teams, not a doctrinal necessity."
+        },
+        {
+          "source": "Delegated model creation",
+          "decision": "New fictional Ka116 Swindon Long Range Artillery Platform, Towed heavy field gun, 1734–1762 A.Di. (ongoing); Archon Sphere; Rudinsger. Broad historical and visual characteristics only."
+        },
+        {
+          "source": "Author's explicit AF04 naming corrections",
+          "decision": "Replaces provisional Ka116 Rudinsger Field Gun with Ka116 Swindon Long Range Artillery Platform. Swindon replaces Rudinsger for this model."
+        }
+      ],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ]
+    },
+    "ka204-stonebell": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "artillery-of-the-known-world",
+        "archon-artillery-battalion"
+      ],
+      "workPackage": "AF04 — supplementary artillery",
+      "sources": [
+        {
+          "source": "Current author direction",
+          "decision": "Dedicated artillery is additive to established organic mortar and field gun teams, not a doctrinal necessity."
+        },
+        {
+          "source": "Delegated model creation",
+          "decision": "New fictional Ka204 Stonebell, Towed heavy howitzer, 1742–1751 A.Di.; Dwarven city-state workshops. Broad historical and visual characteristics only."
+        },
+        {
+          "source": "AF04 author terminology preference",
+          "decision": "Use heavy artillery piece instead of howitzer in Archon-specific equipment terminology; no change to name or foreign origin."
+        }
+      ],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ]
+    },
+    "archon-military-manufacturers": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-equipment",
+        "archon-sphere",
+        "industrial-development-and-technical-exchange",
+        "archon-armoured-vehicles",
+        "archon-general-headquarters",
+        "yukon-artillery-works",
+        "rothschild-arms-company",
+        "tebetlin-engineering-company",
+        "rudinsger-precision-industries",
+        "swindon-mechanical-works",
+        "kesselmann-motor-works",
+        "varnholt-industrial-company",
+        "archon-military-aircraft",
+        "avren-aeronautical-works",
+        "nessel-and-vale-aviation",
+        "archon-military-watercraft",
+        "dunmere-riverworks",
+        "archon-industrial-supply",
+        "drevik-commercial-motors",
+        "orlenschau-optical-company",
+        "halden-and-rusk-electrical",
+        "miravell-inscription-laboratories",
+        "alderwick-energy-instruments",
+        "brannock-textile-cooperative"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "yukon-artillery-works": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "rothschild-arms-company": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "tebetlin-engineering-company": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "rudinsger-precision-industries": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "swindon-mechanical-works": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "kesselmann-motor-works": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "varnholt-industrial-company": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF04.2 — military manufacturers",
+      "sources": [
+        {
+          "source": "Author's established company names and current delegation",
+          "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+        }
+      ],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ]
+    },
+    "archon-military-aircraft": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-aerial-forces",
+        "archon-military-equipment",
+        "powered-aviation",
+        "volume-engine",
+        "archon-military-manufacturers",
+        "a-06-larkspur",
+        "a-19-glasswing",
+        "a-38-morrow",
+        "a-44-stormglass",
+        "a-31-vigil",
+        "a-52-longwake",
+        "a-61-wayfarer",
+        "avren-aeronautical-works",
+        "nessel-and-vale-aviation",
+        "archon-aerial-squadrons-and-flights"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "avren-aeronautical-works": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-military-manufacturers"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "nessel-and-vale-aviation": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-military-manufacturers"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-06-larkspur": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-19-glasswing": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-38-morrow": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-44-stormglass": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-31-vigil": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-52-longwake": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "a-61-wayfarer": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-aircraft",
+        "archon-aerial-forces"
+      ],
+      "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+      "sources": [
+        {
+          "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+          "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+        },
+        {
+          "source": "Author's continuation of delegated AF development",
+          "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        }
+      ],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ]
+    },
+    "archon-aerial-squadrons-and-flights": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-aerial-forces",
+        "archon-military-aircraft",
+        "archon-military-ranks-and-uniforms",
+        "archon-aviation-groups",
+        "14th-kestrel-squadron"
+      ],
+      "workPackage": "AF05.2 — aviation organisation",
+      "sources": [
+        {
+          "source": "Existing Aerial Forces, GHQ, ranks, training and support articles",
+          "decision": "Preserve permanent squadron and group concept, independent ground support, shared rank and professional system and GHQ national oversight."
+        },
+        {
+          "source": "Delegated continuation of AF05",
+          "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        }
+      ],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ]
+    },
+    "archon-aviation-groups": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-aerial-forces",
+        "archon-general-headquarters",
+        "archon-aerial-squadrons-and-flights",
+        "archon-air-station-establishments"
+      ],
+      "workPackage": "AF05.2 — aviation organisation",
+      "sources": [
+        {
+          "source": "Existing Aerial Forces, GHQ, ranks, training and support articles",
+          "decision": "Preserve permanent squadron and group concept, independent ground support, shared rank and professional system and GHQ national oversight."
+        },
+        {
+          "source": "Delegated continuation of AF05",
+          "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        }
+      ],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ]
+    },
+    "archon-air-station-establishments": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-aerial-forces",
+        "archon-military-support-institutions",
+        "archon-aviation-groups",
+        "archon-aviation-training-establishments",
+        "westmere-air-station"
+      ],
+      "workPackage": "AF05.2 — aviation organisation",
+      "sources": [
+        {
+          "source": "Existing Aerial Forces, GHQ, ranks, training and support articles",
+          "decision": "Preserve permanent squadron and group concept, independent ground support, shared rank and professional system and GHQ national oversight."
+        },
+        {
+          "source": "Delegated continuation of AF05",
+          "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        }
+      ],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ]
+    },
+    "archon-aviation-training-establishments": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-aerial-forces",
+        "archon-military-training-and-education",
+        "archon-air-station-establishments"
+      ],
+      "workPackage": "AF05.2 — aviation organisation",
+      "sources": [
+        {
+          "source": "Existing Aerial Forces, GHQ, ranks, training and support articles",
+          "decision": "Preserve permanent squadron and group concept, independent ground support, shared rank and professional system and GHQ national oversight."
+        },
+        {
+          "source": "Delegated continuation of AF05",
+          "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        }
+      ],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ]
+    },
+    "archon-military-watercraft": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-maritime-forces",
+        "archon-military-equipment",
+        "military-transport-and-mechanisation",
+        "archon-military-manufacturers",
+        "dunmere-riverworks",
+        "v-04-waypost",
+        "v-17-lockward",
+        "v-26-watchreed",
+        "v-32-ferryhand",
+        "v-41-millback",
+        "v-45-loadmere",
+        "v-53-crosswell",
+        "archon-maritime-flotillas-and-detachments"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "dunmere-riverworks": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-military-manufacturers"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-04-waypost": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-17-lockward": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-26-watchreed": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-32-ferryhand": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-41-millback": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-45-loadmere": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-53-crosswell": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "archon-maritime-flotillas-and-detachments": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-maritime-forces",
+        "archon-military-watercraft",
+        "archon-military-ranks-and-uniforms",
+        "archon-waterway-commands",
+        "6th-lockkeepers-flotilla"
+      ],
+      "workPackage": "AF06.2 — Maritime Forces organisation",
+      "sources": [
+        {
+          "source": "Established inland maritime service, GHQ, military rank and support articles",
+          "decision": "Preserve landlocked geography, variable detachments and flotillas, common ranks, distinct shore and professional establishments."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        }
+      ],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ]
+    },
+    "archon-waterway-commands": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-maritime-forces",
+        "archon-general-headquarters",
+        "archon-maritime-flotillas-and-detachments",
+        "archon-river-stations"
+      ],
+      "workPackage": "AF06.2 — Maritime Forces organisation",
+      "sources": [
+        {
+          "source": "Established inland maritime service, GHQ, military rank and support articles",
+          "decision": "Preserve landlocked geography, variable detachments and flotillas, common ranks, distinct shore and professional establishments."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        }
+      ],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ]
+    },
+    "archon-river-stations": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-maritime-forces",
+        "archon-military-support-institutions",
+        "archon-waterway-commands",
+        "archon-maritime-training-establishments",
+        "stillbank-river-station"
+      ],
+      "workPackage": "AF06.2 — Maritime Forces organisation",
+      "sources": [
+        {
+          "source": "Established inland maritime service, GHQ, military rank and support articles",
+          "decision": "Preserve landlocked geography, variable detachments and flotillas, common ranks, distinct shore and professional establishments."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        }
+      ],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ]
+    },
+    "archon-maritime-training-establishments": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-maritime-forces",
+        "archon-military-training-and-education",
+        "archon-river-stations"
+      ],
+      "workPackage": "AF06.2 — Maritime Forces organisation",
+      "sources": [
+        {
+          "source": "Established inland maritime service, GHQ, military rank and support articles",
+          "decision": "Preserve landlocked geography, variable detachments and flotillas, common ranks, distinct shore and professional establishments."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        }
+      ],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ]
+    },
+    "archon-industrial-supply": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment",
+        "archon-military-support-institutions",
+        "industrial-development-and-technical-exchange",
+        "archon-sphere",
+        "drevik-commercial-motors",
+        "orlenschau-optical-company",
+        "halden-and-rusk-electrical",
+        "miravell-inscription-laboratories",
+        "alderwick-energy-instruments",
+        "brannock-textile-cooperative"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "drevik-commercial-motors": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "automobiles"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "orlenschau-optical-company": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "halden-and-rusk-electrical": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "radio-communications"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "miravell-inscription-laboratories": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "aux-communications-networks"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "alderwick-energy-instruments": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "mana-containers"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "brannock-textile-cooperative": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "archon-standard-rifleman-equipment"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "archon-enlisted-career-progression": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-personnel-and-recruitment",
+        "archon-military-training-and-education",
+        "archon-military-ranks-and-uniforms",
+        "archon-armed-forces",
+        "11th-rodrot-rifles"
+      ],
+      "workPackage": "AF08 — military education and career progression",
+      "sources": [
+        {
+          "source": "Published E01 personnel, rank, Richvern and training articles; AF05.2 and AF06.2 service education",
+          "decision": "Retain all contractual terms, rank distinctions, racial eligibility, service qualifications and GHQ oversight."
+        },
+        {
+          "source": "Delegated continuation of AF08",
+          "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+        }
+      ],
+      "withheld": [
+        "Exact course durations, promotion intervals, mandatory time-in-grade, named schools other than Richvern, founding dates, salaries, promotion quotas and new military grades remain unspecified. No alteration to established service bonds, ranks, formations or constitutional authority."
+      ]
+    },
+    "archon-officer-career-development": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-personnel-and-recruitment",
+        "archon-military-training-and-education",
+        "richvern-military-academy",
+        "archon-military-ranks-and-uniforms",
+        "archon-general-headquarters"
+      ],
+      "workPackage": "AF08 — military education and career progression",
+      "sources": [
+        {
+          "source": "Published E01 personnel, rank, Richvern and training articles; AF05.2 and AF06.2 service education",
+          "decision": "Retain all contractual terms, rank distinctions, racial eligibility, service qualifications and GHQ oversight."
+        },
+        {
+          "source": "Delegated continuation of AF08",
+          "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+        }
+      ],
+      "withheld": [
+        "Exact course durations, promotion intervals, mandatory time-in-grade, named schools other than Richvern, founding dates, salaries, promotion quotas and new military grades remain unspecified. No alteration to established service bonds, ranks, formations or constitutional authority."
+      ]
+    },
+    "archon-land-forces-training-establishments": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-land-forces",
+        "archon-military-training-and-education",
+        "archon-military-personnel-and-recruitment",
+        "archon-general-headquarters",
+        "harrowmere-training-grounds"
+      ],
+      "workPackage": "AF08 — military education and career progression",
+      "sources": [
+        {
+          "source": "Published E01 personnel, rank, Richvern and training articles; AF05.2 and AF06.2 service education",
+          "decision": "Retain all contractual terms, rank distinctions, racial eligibility, service qualifications and GHQ oversight."
+        },
+        {
+          "source": "Delegated continuation of AF08",
+          "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+        }
+      ],
+      "withheld": [
+        "Exact course durations, promotion intervals, mandatory time-in-grade, named schools other than Richvern, founding dates, salaries, promotion quotas and new military grades remain unspecified. No alteration to established service bonds, ranks, formations or constitutional authority."
+      ]
+    },
+    "archon-military-honours-and-decorations": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-identity-and-traditions",
+        "archon-general-headquarters",
+        "archon-military-ranks-and-uniforms",
+        "archon-military-personnel-and-recruitment",
+        "archon-campaign-and-service-medals",
+        "archon-formation-honours",
+        "elara-renn"
+      ],
+      "workPackage": "AF09 — honours and distinctions",
+      "sources": [
+        {
+          "source": "E01 Archon identity, historical reconstruction, constitutional authority and personnel canon",
+          "decision": "Preserve merit, common grades, racial equality and distinction between award and appointment."
+        },
+        {
+          "source": "Delegated AF09 development",
+          "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+        }
+      ],
+      "withheld": [
+        "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
+      ]
+    },
+    "archon-campaign-and-service-medals": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-honours-and-decorations",
+        "archon-military-identity-and-traditions",
+        "archon-military-personnel-and-recruitment",
+        "first-loretician-archon-war",
+        "second-loretician-archon-war"
+      ],
+      "workPackage": "AF09 — honours and distinctions",
+      "sources": [
+        {
+          "source": "E01 Archon identity, historical reconstruction, constitutional authority and personnel canon",
+          "decision": "Preserve merit, common grades, racial equality and distinction between award and appointment."
+        },
+        {
+          "source": "Delegated AF09 development",
+          "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+        }
+      ],
+      "withheld": [
+        "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
+      ]
+    },
+    "archon-formation-honours": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-honours-and-decorations",
+        "archon-military-identity-and-traditions",
+        "archon-land-forces",
+        "archon-aerial-forces",
+        "archon-maritime-forces",
+        "archon-named-military-formations",
+        "27th-assault-company",
+        "garuda-rifles",
+        "11th-rodrot-rifles",
+        "8th-colour-company",
+        "14th-kestrel-squadron",
+        "6th-lockkeepers-flotilla"
+      ],
+      "workPackage": "AF09 — honours and distinctions",
+      "sources": [
+        {
+          "source": "E01 Archon identity, historical reconstruction, constitutional authority and personnel canon",
+          "decision": "Preserve merit, common grades, racial equality and distinction between award and appointment."
+        },
+        {
+          "source": "Delegated AF09 development",
+          "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+        }
+      ],
+      "withheld": [
+        "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
+      ]
+    },
+    "archon-named-military-formations": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-land-forces",
+        "archon-aerial-forces",
+        "archon-maritime-forces",
+        "archon-formation-honours",
+        "archon-military-identity-and-traditions",
+        "27th-assault-company",
+        "garuda-rifles",
+        "11th-rodrot-rifles",
+        "8th-colour-company",
+        "14th-kestrel-squadron",
+        "6th-lockkeepers-flotilla",
+        "19th-valour-battalion",
+        "34th-alder-battalion",
+        "12th-ironbound-battalion",
+        "41st-thunderbell-battalion",
+        "7th-concord-regiment",
+        "23rd-thornwood-regiment",
+        "3rd-bastion-division",
+        "9th-embercrest-division",
+        "ii-crownshield-corps",
+        "5th-skylark-aviation-group",
+        "3rd-stillwater-command"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "27th-assault-company": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "garuda-rifles",
+        "archon-land-forces",
+        "archon-infantry-company",
+        "archon-formation-honours",
+        "19th-valour-battalion"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "garuda-rifles": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "27th-assault-company",
+        "archon-land-forces",
+        "archon-formation-honours",
+        "archon-military-identity-and-traditions",
+        "edric-veyr",
+        "first-loretician-archon-war"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "11th-rodrot-rifles": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "archon-land-forces",
+        "archon-infantry-company",
+        "archon-formation-honours",
+        "archon-enlisted-career-progression",
+        "34th-alder-battalion"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "8th-colour-company": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "archon-land-forces",
+        "archon-infantry-company",
+        "archon-formation-honours",
+        "archon-military-identity-and-traditions",
+        "19th-valour-battalion"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "14th-kestrel-squadron": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "archon-aerial-forces",
+        "archon-aerial-squadrons-and-flights",
+        "archon-formation-honours",
+        "5th-skylark-aviation-group",
+        "westmere-air-station",
+        "celene-arkwright",
+        "second-loretician-archon-war"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "6th-lockkeepers-flotilla": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "archon-maritime-forces",
+        "archon-maritime-flotillas-and-detachments",
+        "archon-formation-honours",
+        "3rd-stillwater-command",
+        "stillbank-river-station",
+        "mira-dalen"
+      ],
+      "workPackage": "AF10 — named formations",
+      "sources": [
+        {
+          "source": "Author direction AF10",
+          "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+        },
+        {
+          "source": "Delegated AF10 development; master chronology and reference organisation",
+          "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        }
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "19th-valour-battalion": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "7th-concord-regiment",
+        "27th-assault-company",
+        "8th-colour-company",
+        "valour-barracks"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "34th-alder-battalion": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "23rd-thornwood-regiment",
+        "11th-rodrot-rifles"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "12th-ironbound-battalion": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "7th-concord-regiment",
+        "dorren-feldrik"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "41st-thunderbell-battalion": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "7th-concord-regiment"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "7th-concord-regiment": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "3rd-bastion-division",
+        "19th-valour-battalion",
+        "12th-ironbound-battalion",
+        "41st-thunderbell-battalion"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "23rd-thornwood-regiment": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "9th-embercrest-division",
+        "34th-alder-battalion"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "3rd-bastion-division": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "ii-crownshield-corps",
+        "7th-concord-regiment"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "9th-embercrest-division": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "ii-crownshield-corps",
+        "23rd-thornwood-regiment"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "ii-crownshield-corps": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "3rd-bastion-division",
+        "9th-embercrest-division"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "5th-skylark-aviation-group": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "14th-kestrel-squadron"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "3rd-stillwater-command": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "6th-lockkeepers-flotilla"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "fornstein-defence-house": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-installations",
+        "archon-general-headquarters"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "valour-barracks": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-installations",
+        "19th-valour-battalion"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "harrowmere-training-grounds": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-installations",
+        "archon-land-forces-training-establishments"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "westmere-air-station": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-installations",
+        "14th-kestrel-squadron",
+        "archon-air-station-establishments"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "stillbank-river-station": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-installations",
+        "6th-lockkeepers-flotilla",
+        "archon-river-stations"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "keldran-central-stores": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-installations",
+        "archon-military-support-institutions"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "archon-military-installations": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-sphere",
+        "fornstein-defence-house",
+        "valour-barracks",
+        "harrowmere-training-grounds",
+        "westmere-air-station",
+        "stillbank-river-station",
+        "keldran-central-stores"
+      ],
+      "workPackage": "AF11 — military installations",
+      "sources": [
+        {
+          "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+          "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+        },
+        {
+          "source": "Delegated AF11 development",
+          "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        }
+      ],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ]
+    },
+    "edric-veyr": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "garuda-rifles",
+        "first-loretician-archon-war"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "maereth-voss": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "second-loretician-archon-war"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "levina-lorkurt": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "fa-97-pattern-landship",
+        "second-loretician-archon-war"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "celene-arkwright": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "14th-kestrel-squadron",
+        "second-loretician-archon-war"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "dorren-feldrik": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "12th-ironbound-battalion"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "elara-renn": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "archon-military-honours-and-decorations"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "mira-dalen": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "6th-lockkeepers-flotilla"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "archon-military-historical-figures": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "characters-and-historical-figures",
+        "archon-armed-forces",
+        "edric-veyr",
+        "maereth-voss",
+        "levina-lorkurt",
+        "celene-arkwright",
+        "dorren-feldrik",
+        "elara-renn",
+        "mira-dalen",
+        "lorraine-voltrune",
+        "samuel-tarson",
+        "ferida-korilane"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "first-loretician-archon-war": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "garuda-rifles",
+        "edric-veyr",
+        "archon-campaign-and-service-medals",
+        "second-loretician-archon-war"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "second-loretician-archon-war": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "14th-kestrel-squadron",
+        "maereth-voss",
+        "celene-arkwright",
+        "levina-lorkurt",
+        "archon-campaign-and-service-medals",
+        "first-loretician-archon-war",
+        "samuel-tarson"
+      ],
+      "workPackage": "AF12 — campaigns and distinguished personnel",
+      "sources": [
+        {
+          "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+          "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+        },
+        {
+          "source": "Delegated AF12 development",
+          "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        }
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "lorraine-voltrune": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "archon-general-headquarters",
+        "archon-military-personnel-and-recruitment",
+        "archon-military-ranks-and-uniforms",
+        "archon-armed-forces"
+      ],
+      "workPackage": "AF12.2 — author-directed military personalities",
+      "sources": [
+        {
+          "source": "Author direction AF12.2",
+          "decision": "Elf Matriarch, first Grand Marshal following formation of Sphere, spearheaded inclusion and racial equality."
+        },
+        {
+          "source": "Delegated development",
+          "decision": "Expanded biography, proposed written works, Voltrune maxim and doctrine name, institutional reception; historical title and prior company service interpreted conservatively."
+        }
+      ],
+      "withheld": [
+        "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
+      ]
+    },
+    "samuel-tarson": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "second-loretician-archon-war",
+        "archon-infantry-doctrine",
+        "archon-military-training-and-education"
+      ],
+      "workPackage": "AF12.2 — author-directed military personalities",
+      "sources": [
+        {
+          "source": "Author direction AF12.2",
+          "decision": "Lieutenant Samuel Tarson, leading modern war theorist after Second Loretician–Archon War."
+        },
+        {
+          "source": "Delegated development",
+          "decision": "Expanded biography, proposed written works, Voltrune maxim and doctrine name, institutional reception; historical title and prior company service interpreted conservatively."
+        }
+      ],
+      "withheld": [
+        "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
+      ]
+    },
+    "ferida-korilane": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "archon-armoured-battalion",
+        "archon-infantry-doctrine",
+        "archon-armoured-vehicles"
+      ],
+      "workPackage": "AF12.2 — author-directed military personalities",
+      "sources": [
+        {
+          "source": "Author direction AF12.2",
+          "decision": "Colonel Ferida Korilane, Elf, armoured-company background and regular advocate for armour."
+        },
+        {
+          "source": "Delegated development",
+          "decision": "Expanded biography, proposed written works, Voltrune maxim and doctrine name, institutional reception; historical title and prior company service interpreted conservatively."
+        }
+      ],
+      "withheld": [
+        "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
       ]
     }
   },

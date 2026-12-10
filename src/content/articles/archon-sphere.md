@@ -5,6 +5,7 @@ section: nations
 status: placeholder
 infobox:
   "Established": "852 A.Di."
+  "Capital": "Fornstein"
   "Predecessor": "Arkos Empire"
   "Government": "Multiracial Matriarch Council"
   "Presiding office": "Archon (female High Elf)"
@@ -59,6 +60,10 @@ related:
   - archon-maritime-forces
   - archon-military-personnel-and-recruitment
   - archon-military-identity-and-traditions
+  - archon-land-forces
+  - archon-military-manufacturers
+  - archon-industrial-supply
+  - archon-military-installations
 ---
 The **Archon Sphere** is a major multiracial political entity of the Known World, established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/). It is governed by a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -110,7 +115,11 @@ The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects histori
 
 The Archon Sphere occupies the central region of the known continental area. It is landlocked: the Mesomaic buffer zone and mainland coastal possessions separate its territory from the southern ocean. Its territory encompasses extensive forests, rolling hills and open plains. The [Cradle](/Galatonia/articles/the-cradle/) lies to the east, the Algonian Tri-City Kingdom to the southeast and the [Misan Republic](/Galatonia/articles/misan-republic/) to the west.
 
+Fornstein is the capital of the Archon Sphere.
+
 ## Industry and technology
+
+The Fornstein University of Science is associated with the development of the Sphere's first domestic tank, the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), designed by the Elven Matriarch Dr. Levina Lorkurt.
 
 Archon industry combines conventional engineering with magical applications. Its technological development encompasses firearms, artillery, automobiles, aircraft and radio communications.
 
@@ -124,7 +133,11 @@ Archon aviation employs the [Volume Engine](/Galatonia/articles/volume-engine/),
 
 ### Military manufacturing
 
+The [Archon military manufacturers](/Galatonia/articles/archon-military-manufacturers/) include firms originating in civilian machinery, precision metalworking and specialised military production. Academic research, domestic contractors and international procurement contribute to the Armed Forces' equipment.
+
 Archon military technology combines conventional mechanical systems with selective applications of [Inked Magic](/Galatonia/articles/inked-magic/), including material preservation, heat management and recoil mitigation.
+
+The [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/) network links the wider commercial economy with military procurement.
 
 ## Military
 
@@ -146,7 +159,7 @@ Regular military recruitment is based upon voluntary contractual service, with f
 
 ### Land forces
 
-The land forces are organised into platoons, companies, battalions, [regiments](/Galatonia/articles/archon-regiment/), [divisions](/Galatonia/articles/archon-division/) and corps. The [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) is the smallest formal tactical unit, with smaller teams organised according to operational requirements.
+The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) are organised into platoons, companies, battalions, [regiments](/Galatonia/articles/archon-regiment/), [divisions](/Galatonia/articles/archon-division/) and corps. The [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) is the smallest formal tactical unit, with smaller teams organised according to operational requirements.
 
 The standard infantry company comprises 140 military personnel and the standard infantry battalion comprises 1,118, excluding seconded Faith Healers. A typical regiment comprises three infantry and two specialised battalions, while each division contains four principal regiments and a separate fifth Divisional Support Regiment. Higher formation strengths vary; Field Army Headquarters are staff-based institutions rather than a further permanent standardised formation.
 
@@ -183,3 +196,11 @@ The Sphere shares the central continental region with Misan and Gnomish civilisa
 ## Contemporary civilisation
 
 By 1762 A.Di., the Archon Sphere has existed for 910 years. Its multiracial government, High Elven presiding office, industrial capabilities and military establishment distinguish it from its imperial predecessor and neighbouring civilisations.
+
+The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue records the historical and contemporary aircraft associated with the Sphere's military aviation tradition.
+
+The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue describes the historical and contemporary inland military vessels of the Maritime Forces.
+
+## Military premises
+
+Selected military premises, including those in the capital, are described in [Archon Military Installations](/Galatonia/articles/archon-military-installations/).

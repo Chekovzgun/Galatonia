@@ -1731,3 +1731,155 @@ assert.match(flagshipA11,/Military Aux networks are isolated/);
 assert.match(flagshipA11,/Vaelthirs/);
 assert.match(flagshipA11,/receive the F designation/);
 assert.match(flagshipA11,/neither national personnel totals nor universal equipment inventories/);
+
+// AF02 — dedicated Land Forces flagship and approved editorial lead.
+const landAF02=await sourceArticle('archon-land-forces');
+assert.match(landAF02,/The \*\*Archon Land Forces\*\* are the land warfare branch/);
+for (const h of ['History','Role and command','Organisation','Doctrine and military culture','Personnel and training','Equipment','Logistics and medical support']) assert.ok(landAF02.includes('## '+h));
+assert.match(landAF02,/two vehicle teams of three vehicles each/);
+assert.match(landAF02,/separate \[Divisional Support Regiment\]/);
+assert.match(landAF02,/illustrative military strength of 4,940/);
+assert.match(landAF02,/combined divisional strength of 22,660/);
+assert.match(landAF02,/45 and a wartime establishment of 963/);
+assert.match(await sourceArticle('archon-armed-forces'),/The \*\*Archon Armed Forces\*\* \(AAF\) are the national military forces/);
+assert.match(await sourceArticle('archon-armed-forces'),/\[Land Forces\]\(\/Galatonia\/articles\/archon-land-forces\/\)/);
+
+// AF03 — author-defined infantry-support armour tradition.
+const armourAF03=await sourceArticle('archon-armoured-vehicles');
+assert.match(armourAF03,/## Design tradition/);
+assert.match(armourAF03,/Anti-personnel field guns predominate/);
+assert.match(armourAF03,/short-barrelled and intended for relatively short-range work/);
+assert.match(await sourceArticle('archon-land-forces'),/character of early industrial-war armour/);
+
+// AF03 — author-defined Fa, Fc and Fx nomenclature.
+const nomenclatureAF03 = await sourceArticle('archon-armoured-vehicles');
+assert.match(nomenclatureAF03,/\| Fa \| Standard domestically produced tanks \|/);
+assert.match(nomenclatureAF03,/\| Fc \| Tanks procured from other nations \|/);
+assert.match(nomenclatureAF03,/\| Fx \| Experimental armoured vehicles not adopted on a widespread basis \|/);
+assert.match(await sourceArticle('archon-armed-forces'),/core domestic Fa tanks, foreign-procured Fc tanks and limited-adoption experimental Fx vehicles/);
+
+// AF03 — author-established domestic armoured catalogue.
+const landshipAF03=await sourceArticle('fa-97-pattern-landship');
+assert.match(landshipAF03,/first domestically produced tank/);
+assert.match(landshipAF03,/Dr\. Levina Lorkurt/);
+assert.match(landshipAF03,/Fornstein University of Science/);
+assert.match(landshipAF03,/exposed at the rear/);
+assert.match(await sourceArticle('fa-33-iron-hull'),/heavily shortened main cannon/);
+assert.match(await sourceArticle('fa-42-boars'),/two machine guns on either side/);
+assert.match(await sourceArticle('fa-97c'),/a longer cannon, a protected engine and accommodation for a Riflemen Team/);
+assert.match(await sourceArticle('archon-sphere'),/"Capital": "Fornstein"/);
+for (const id of ["fa-97-pattern-landship","fa-33-iron-hull","fa-42-boars","fa-97c"]) assert.ok((await sourceArticle('archon-armoured-vehicles')).includes('/Galatonia/articles/'+id+'/'));
+
+// AF03 — expanded vehicle catalogue and documented production periods.
+const expandedCatalogueAF03=await sourceArticle('archon-armoured-vehicles');
+for (const id of ["fa-97-pattern-landship","fa-97a","fa-18-rampart","fa-97b","fa-33-iron-hull","fa-42-boars","fa-97c","fc-12-reed","fc-24-stoneback","fc-51-courier","fx-08-feather","fx-16-lantern","fx-21-atlas"]) {assert.ok(expandedCatalogueAF03.includes('/Galatonia/articles/'+id+'/')); assert.match(await sourceArticle(id),/Reference specifications|reference specifications/);}
+assert.match(await sourceArticle('fa-97-pattern-landship'),/Production began in 1623 A\.Di\./);
+assert.match(await sourceArticle('fa-97c'),/1744 A\.Di\./);
+assert.match(expandedCatalogueAF03,/Model numbers are equipment identifiers rather than a chronological sequence/);
+
+// AF04 — supplementary artillery, independent of organic infantry support.
+const artilleryAF04=await sourceArticle('archon-artillery-battalion');
+assert.match(artilleryAF04,/rather than treating a dedicated artillery battalion as a doctrinal necessity/);
+for(const id of ["ka63-yukon-field-artillery-pattern-1608","ka81-tebetlin-heavy-field-gun","ka116-swindon-long-range-artillery-platform","ka204-stonebell"]) { assert.ok(artilleryAF04.includes('/Galatonia/articles/'+id+'/')); assert.match(await sourceArticle(id),/Dedicated artillery supplements the permanent mortar and field gun elements/); }
+assert.match(await sourceArticle('archon-combat-support-company'),/remain permanent even where the parent regiment has no dedicated artillery battalion/);
+
+// AF04 — author-approved model nomenclature.
+assert.match(await sourceArticle('ka63-yukon-field-artillery-pattern-1608'),/Yukon \(defunct\)/);
+assert.match(await sourceArticle('ka81-tebetlin-heavy-field-gun'),/Ka81 Tebetlin Heavy Field Gun/);
+assert.match(await sourceArticle('ka116-swindon-long-range-artillery-platform'),/Ka116 Swindon Long Range Artillery Platform/);
+
+// AF04.2 — manufacturer catalogue.
+const manufacturerAF04=await sourceArticle('archon-military-manufacturers');
+for(const id of ["yukon-artillery-works","rothschild-arms-company","tebetlin-engineering-company","rudinsger-precision-industries","swindon-mechanical-works","kesselmann-motor-works","varnholt-industrial-company"]) assert.ok(manufacturerAF04.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('yukon-artillery-works'),/ceased trading in 1684 A\.Di\./);
+assert.match(await sourceArticle('varnholt-industrial-company'),/Dr\. Levina Lorkurt/);
+
+// AF05 — aircraft catalogue and aviation manufacturers.
+const aircraftAF05=await sourceArticle('archon-military-aircraft');
+assert.match(aircraftAF05,/Military aircraft receive the A designation/);
+for(const id of ["a-06-larkspur","a-19-glasswing","a-38-morrow","a-44-stormglass","a-31-vigil","a-52-longwake","a-61-wayfarer"]) assert.ok(aircraftAF05.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('a-61-wayfarer'),/sixteen passengers/);
+
+// AF05.2 — reference flying formations and distinct air station administration.
+const flyingAF05=await sourceArticle('archon-aerial-squadrons-and-flights');
+assert.match(flyingAF05,/three aircraft per flight and three flights per squadron/);
+assert.match(await sourceArticle('archon-aviation-groups'),/No universal personnel establishment or aircraft total/);
+assert.match(await sourceArticle('archon-air-station-establishments'),/distinguished from an aviation group/);
+assert.match(await sourceArticle('archon-aviation-training-establishments'),/A flying qualification does not itself confer commissioned rank/);
+
+// AF06 — inland military watercraft catalogue.
+const watercraftAF06=await sourceArticle('archon-military-watercraft');
+assert.match(watercraftAF06,/Military watercraft receive the V designation/);
+for(const id of ["v-04-waypost","v-17-lockward","v-26-watchreed","v-32-ferryhand","v-41-millback","v-45-loadmere","v-53-crosswell"]) assert.ok(watercraftAF06.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('v-45-loadmere'),/no permanent onboard crew establishment/);
+
+// AF06.2 — inland waterway administration.
+assert.match(await sourceArticle('archon-maritime-flotillas-and-detachments'),/does not prescribe a universal number of vessels/);
+assert.match(await sourceArticle('archon-waterway-commands'),/does not acquire civilian policing jurisdiction/);
+assert.match(await sourceArticle('archon-river-stations'),/distinct from a flotilla/);
+assert.match(await sourceArticle('archon-maritime-training-establishments'),/A watercraft qualification is distinct from military rank/);
+
+// AF07 — commercial industrial supply.
+const industryAF07=await sourceArticle('archon-industrial-supply');
+for(const id of ["drevik-commercial-motors","orlenschau-optical-company","halden-and-rusk-electrical","miravell-inscription-laboratories","alderwick-energy-instruments","brannock-textile-cooperative"]) assert.ok(industryAF07.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('alderwick-energy-instruments'),/Container manufacture does not create mana/);
+assert.match(await sourceArticle('halden-and-rusk-electrical'),/Conventional radio remains distinct/);
+assert.match(industryAF07,/Military Aux networks remain isolated/);
+
+// AF08 — professional education and progression.
+const enlistedAF08=await sourceArticle('archon-enlisted-career-progression');
+assert.match(enlistedAF08,/initial five-year service contract/);
+assert.match(enlistedAF08,/Neither qualification renewal nor completion of a service contract guarantees promotion/);
+const officerAF08=await sourceArticle('archon-officer-career-development');
+assert.match(officerAF08,/additional three years of bonded service/);
+assert.match(officerAF08,/2LT, 1LT, LT, CPT/);
+assert.match(officerAF08,/MAJ, LTC, COL/);
+assert.match(officerAF08,/BGEN, MGEN, LTGEN, GEN/);
+assert.match(await sourceArticle('archon-land-forces-training-establishments'),/rather than a universal school organisation or a prescribed course timetable/);
+
+// AF09 — personal, service and collective honours.
+const honoursAF09=await sourceArticle('archon-military-honours-and-decorations');
+assert.match(honoursAF09,/Aureate Shield is the highest gallantry decoration/);
+assert.match(honoursAF09,/A decoration confers neither military rank nor hereditary privilege/);
+assert.match(await sourceArticle('archon-campaign-and-service-medals'),/honourable completion of an initial five-year service obligation/);
+assert.match(await sourceArticle('archon-formation-honours'),/belong to the recognised formation rather than its commander alone/);
+
+// AF10 — named formations and historical continuity.
+const namedAF10=await sourceArticle('archon-named-military-formations');
+for(const id of ["27th-assault-company","garuda-rifles","11th-rodrot-rifles","8th-colour-company","14th-kestrel-squadron","6th-lockkeepers-flotilla"]) assert.ok(namedAF10.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('27th-assault-company'),/traces its lineage to the/);
+assert.match(await sourceArticle('garuda-rifles'),/served with distinction against the Loreticians/);
+assert.match(await sourceArticle('11th-rodrot-rifles'),/not assigned to a specific geographical locality/);
+assert.match(await sourceArticle('8th-colour-company'),/not make it an exclusively ceremonial guard/);
+assert.match(await sourceArticle('14th-kestrel-squadron'),/does not establish the Kestrels' actual aircraft allocation/);
+assert.match(await sourceArticle('6th-lockkeepers-flotilla'),/no specific inventory is established/);
+
+// AF10.2 — named higher formations.
+const higherAF10=await sourceArticle('archon-named-military-formations');
+for(const id of ["19th-valour-battalion","34th-alder-battalion","12th-ironbound-battalion","41st-thunderbell-battalion","7th-concord-regiment","23rd-thornwood-regiment","3rd-bastion-division","9th-embercrest-division","ii-crownshield-corps","5th-skylark-aviation-group","3rd-stillwater-command"]) assert.ok(higherAF10.includes('/Galatonia/articles/'+id+'/'));
+for(const [id,parent] of [["27th-assault-company","19th-valour-battalion"],["8th-colour-company","19th-valour-battalion"],["11th-rodrot-rifles","34th-alder-battalion"],["19th-valour-battalion","7th-concord-regiment"],["12th-ironbound-battalion","7th-concord-regiment"],["41st-thunderbell-battalion","7th-concord-regiment"],["34th-alder-battalion","23rd-thornwood-regiment"],["7th-concord-regiment","3rd-bastion-division"],["23rd-thornwood-regiment","9th-embercrest-division"],["3rd-bastion-division","ii-crownshield-corps"],["9th-embercrest-division","ii-crownshield-corps"],["14th-kestrel-squadron","5th-skylark-aviation-group"],["6th-lockkeepers-flotilla","3rd-stillwater-command"]]) {assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+parent+'/'));assert.ok((await sourceArticle(parent)).includes('/Galatonia/articles/'+id+'/'));}
+assert.match(await sourceArticle('ii-crownshield-corps'),/not establish an exhaustive corps composition/);
+
+// AF11 — installation directory and distinct site administration.
+const installationsAF11=await sourceArticle('archon-military-installations');
+for(const id of ["fornstein-defence-house","valour-barracks","harrowmere-training-grounds","westmere-air-station","stillbank-river-station","keldran-central-stores"]) assert.ok(installationsAF11.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('fornstein-defence-house'),/located in Fornstein/);
+assert.match(await sourceArticle('westmere-air-station'),/Station administration is distinct/);
+assert.match(await sourceArticle('stillbank-river-station'),/does not constitute a sovereign coastal port/);
+assert.match(await sourceArticle('keldran-central-stores'),/complements rather than replaces organic formation logistics/);
+
+// AF12 — historical campaigns and distinguished personnel.
+const personnelAF12=await sourceArticle('archon-military-historical-figures');
+for(const id of ["edric-veyr","maereth-voss","levina-lorkurt","celene-arkwright","dorren-feldrik","elara-renn","mira-dalen"]) assert.ok(personnelAF12.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('first-loretician-archon-war'),/1274 to 1282 A\.Di\./);
+assert.match(await sourceArticle('second-loretician-archon-war'),/1612 to 1620 A\.Di\./);
+assert.match(await sourceArticle('levina-lorkurt'),/first domestically produced Archon tank/);
+assert.match(await sourceArticle('elara-renn'),/received the Silver Lantern/);
+assert.match(await sourceArticle('maereth-voss'),/not an official military rank/);
+
+// AF12.2 — author-directed military personalities.
+const addedPersonalitiesAF12=await sourceArticle('archon-military-historical-figures');
+for(const id of ["lorraine-voltrune","samuel-tarson","ferida-korilane"]) assert.ok(addedPersonalitiesAF12.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('lorraine-voltrune'),/first Grand Marshal of the Archon Sphere/);
+assert.match(await sourceArticle('samuel-tarson'),/following the \[Second Loretician–Archon War\]/);
+assert.match(await sourceArticle('ferida-korilane'),/standard Armoured Company command appointment remains Captain/);

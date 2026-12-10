@@ -19,6 +19,10 @@ related:
   - archon-military-communications
   - faith-magic
   - military-institutions
+  - archon-air-station-establishments
+  - archon-river-stations
+  - archon-industrial-supply
+  - keldran-central-stores
 ---
 The **Archon military support institutions** comprise the administrative and professional establishments responsible for sustaining the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). They encompass conventional logistics, magical equipment support, engineering, medicine and communications across the land, maritime and aerial branches. Support establishments form part of the existing service and formation organisation rather than constituting additional independent service branches.
 
@@ -48,6 +52,12 @@ The standard [Archon Logistics Company](/Galatonia/articles/archon-logistics-com
 The military's conventional equipment creates requirements for mechanical maintenance, spare components and professional technical qualifications. Its magical equipment creates additional responsibilities for the administration of mana supplies, inspection of magical components and maintenance of inscribed equipment. Mana sustainment is a distinct function in the Logistics Company and is not synonymous with communications or conventional maintenance.
 
 The Maritime Forces and Aerial Forces have their own technical and shore or airfield establishments. Their support requirements differ according to the equipment and facilities they administer. GHQ's common standards do not imply identical support establishments or personnel strengths across the three services.
+
+[Archon Air Station Establishments](/Galatonia/articles/archon-air-station-establishments/) administer common ground services independently of flying group and squadron command.
+
+[Archon River Stations](/Galatonia/articles/archon-river-stations/) provide common shore services independently of flotilla command.
+
+The [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/) network provides commercial and specialist equipment to the military through authorised procurement arrangements. Industrial supply is distinct from the military establishments responsible for its receipt and sustainment.
 
 ## Engineering institutions
 
@@ -86,3 +96,9 @@ The common framework enables the three branches to maintain professional standar
 The land forces possess permanent support companies and specialist formations, with administrative functions distributed across their formation hierarchy. The Maritime Forces maintain inland shore and watercraft establishments. The Aerial Forces maintain aviation facilities and technical establishments. These responsibilities belong to the respective branches within the unified military institution.
 
 The [Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/) is a separate fifth divisional regiment of 2,300 military personnel. The [Corps Sustainment Regiment](/Galatonia/articles/archon-corps-sustainment-regiment/) has 3,160 military personnel. Both contain five permanent [specialised support battalions](/Galatonia/articles/archon-specialised-support-battalions/) with establishments distinct from the standard infantry battalion. The national administrative remit of GHQ remains distinct from the implementation responsibilities of individual support establishments.
+
+The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.
+
+## Military premises
+
+[Keldran Central Stores](/Galatonia/articles/keldran-central-stores/) forms part of the military's permanent premises. Facility administration remains distinct from formation command.

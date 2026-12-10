@@ -46,3 +46,7 @@ Universal allocation, manufacturer identity, procurement totals and introduction
 The [standardisation of firearms](/Galatonia/history/#event-136) and the expansion of military manufacturing provide the broader historical context for the Archon equipment tradition. Subsequent military modernisation and the mechanised arms race further contextualise the industrial landscape of 1762 A.Di.
 
 The development, adoption and production dates of the Ka279 remain unknown. See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) for the comparative history.
+
+## Industrial association
+
+The model is associated with [Rothschild Arms Company](/Galatonia/articles/rothschild-arms-company/) within the Archon military industry.

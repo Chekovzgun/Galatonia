@@ -30,6 +30,12 @@ related:
   - archon-military-personnel-and-recruitment
   - richvern-military-academy
   - archon-military-identity-and-traditions
+  - archon-aerial-squadrons-and-flights
+  - archon-maritime-flotillas-and-detachments
+  - archon-enlisted-career-progression
+  - archon-officer-career-development
+  - archon-military-honours-and-decorations
+  - lorraine-voltrune
 ---
 **Archon military ranks and uniforms** identify grades and appointments within the military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Enlisted personnel and commissioned officers use distinct insignia systems, with ranks displayed upon shoulder epaulettes.
 
@@ -89,12 +95,24 @@ Field uniforms distinguish enlisted personnel from commissioned officers.
 
 The common emblem incorporates two crossed swords beneath a golden shield bearing an oak wreath and central star. Its identifying function is distinct from the shoulder insignia of a particular grade and the separate tunic pin of the Company Sergeant Major. The [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) article describes the broader institutional context.
 
+Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/).
+
 ## Entry and professional advancement
 
 Enlisted and commissioned personnel follow distinct professional recruitment pathways within the same military grade system. The [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/) provides an educational pathway into commissioned service alongside direct-entry recruitment. Eligibility for rank and appointment depends upon professional assessment rather than purchased commissions, ancestry or the mere completion of a service bond. See [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/).
+
+Aviation uses the common rank system. Reference flying appointments include a Lieutenant commanding a flight, a Major commanding a squadron and a Lieutenant Colonel commanding an aviation group; see [Archon Aerial Squadrons and Flights](/Galatonia/articles/archon-aerial-squadrons-and-flights/).
+
+Maritime appointments use the common rank system. Reference grades include Lieutenant for Watercraft Detachment Commander, Major for Flotilla Commander and Lieutenant Colonel for Waterway Command Commander. See [Archon Maritime Flotillas and Detachments](/Galatonia/articles/archon-maritime-flotillas-and-detachments/).
+
+The educational and professional requirements associated with advancement are described in [Archon Enlisted Career Progression](/Galatonia/articles/archon-enlisted-career-progression/) and [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/).
 
 ## Institutional context
 
 Rank and appointment must be distinguished from the organisational structures of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The CSM tunic distinction is an example of an appointment marker that does not alter the underlying shoulder rank insignia.
 
 Higher land-force command appointments include the Colonel commanding a regiment, Major General commanding a division, Lieutenant General commanding a corps and General commanding a Field Army Headquarters. The rank system operates within the institutions of the Archon military, whose national constitutional foundations date from the [foundation of the Archon Sphere](/Galatonia/history/#event-116) in 852 A.Di. The introduction date of the rank system is unknown.
+
+## Historical titles
+
+[Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/) held the title of first Grand Marshal following the foundation of the Sphere. The historical title is distinct from the documented contemporary commissioned grade chart.

@@ -23,10 +23,13 @@ related:
   - archon-armoured-vehicles
   - archon-armoured-battalion
   - archon-artillery-battalion
+  - archon-land-forces
 ---
 The **Archon Regiment** is a permanent land-force formation of the [Archon Sphere](/Galatonia/articles/archon-sphere/). The typical regiment comprises three infantry battalions and two specialised battalions, with the specialised formations augmenting the infantry-heavy regimental structure.
 
 The regiment occupies the organisational level between the battalion and division in the established hierarchy of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
+
+The regiment forms the principal permanent regimental echelon of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/).
 
 ## Typical organisation
 
@@ -38,7 +41,7 @@ The regiment occupies the organisational level between the battalion and divisio
 
 The three infantry battalions form the infantry component of the typical regiment. The two specialised battalions are augmentative formations, which may include armour, artillery or other specialisations. The specialised composition varies between regiments.
 
-The five-battalion arrangement is typical rather than a universal establishment. Specialised armoured battalions employ the indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition, while specialised artillery battalions reflect the separate towed artillery tradition. Neither type is a mandatory component of every principal regiment. The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) and [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) each have a five-company institutional model, including three specialist companies and dedicated headquarters and logistics and technical support companies. Their personnel establishments vary according to equipment and authorised professional complements.
+The five-battalion arrangement is typical rather than a universal establishment. Specialised armoured battalions employ the indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition, while specialised artillery battalions reflect the separate towed artillery tradition. Neither type is a mandatory component of every principal regiment. Dedicated artillery in particular supplements the permanent mortar and field gun elements of the infantry battalions and is not a doctrinal necessity in every regiment. The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) and [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) each have a five-company institutional model, including three specialist companies and dedicated headquarters and logistics and technical support companies. Their personnel establishments vary according to equipment and authorised professional complements.
 
 Specialised weapon-platform platoons comprise two three-vehicle teams, for a total of six vehicles, with at least one accompanying Riflemen Team per vehicle team. The platoon Lieutenant is assigned to the leading vehicle and the Platoon Sergeant or Executive Officer to the riflemen. See [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/) for the vehicle tradition and [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) for the common organisational principle.
 

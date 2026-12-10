@@ -55,6 +55,7 @@ related:
   - archon-armoured-battalion
   - archon-artillery-battalion
   - archon-military-identity-and-traditions
+  - archon-land-forces
 ---
 **Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
@@ -150,6 +151,7 @@ Their collective representation coexists with the autonomy of individual Matriar
 | Article | Scope |
 | --- | --- |
 | [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) | Service branches and institutional hierarchy |
+| [Archon Land Forces](/Galatonia/articles/archon-land-forces/) | Army history, role, organisation and equipment |
 | [Archon General Headquarters](/Galatonia/articles/archon-general-headquarters/) | National defence, service coordination and mobilisation |
 | [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) | Military aviation and service establishments |
 | [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) | Inland-waterway service and military watercraft |

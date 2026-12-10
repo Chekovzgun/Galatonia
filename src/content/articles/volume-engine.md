@@ -19,6 +19,7 @@ related:
   - master-historical-chronology
   - military-transport-and-mechanisation
   - archon-aerial-forces
+  - archon-military-aircraft
 ---
 The **Volume Engine** is a hybrid aviation propulsion system developed by the Archon Sphere to address the limitations of earlier Gnomish magical flight. Its purpose is to provide adequate thrust for larger aviation operations while retaining propeller-driven propulsion.
 
@@ -50,3 +51,5 @@ The Volume Engine was developed to support greater aviation scale and thrust tha
 The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) draw upon the Sphere's hybrid aviation engineering tradition. The service's institutional organisation is distinct from the engine's technical design.
 
 Different civilian industries may employ Gnomish propulsion, Archon hybrid propulsion or combinations suited to their requirements. Passenger flight remains expensive, while particular applications such as crop dusting may favour mana-powered Gnomish systems. Airships using conventional lifting gases coexist with these aircraft traditions; see [Powered Aviation](/Galatonia/articles/powered-aviation/).
+
+The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue records the historical and contemporary aircraft associated with the Sphere's military aviation tradition.

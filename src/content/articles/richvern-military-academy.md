@@ -15,6 +15,7 @@ related:
   - archon-general-headquarters
   - archon-military-ranks-and-uniforms
   - archon-military-personnel-and-recruitment
+  - archon-officer-career-development
 ---
 **Richvern Military Academy** is a military educational institution of the Archon Sphere and a principal pathway into the commissioned officer establishment of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). It combines academic education with professional preparation for military appointments. Candidates undertaking the academy pathway are bonded to the military for five years of service.
 
@@ -41,6 +42,8 @@ Assessment encompasses educational attainment and professional suitability. The 
 The academy pathway carries a five-year military service bond. Candidates complete the required education and professional assessment before receiving commissioned appointments. The service bond concerns military service associated with the academy pathway; attendance does not itself constitute the holding of a commissioned rank.
 
 Graduates enter the officer establishment and undertake the professional preparation appropriate to their service and assigned appointment. Branch-specific qualifications remain distinct from the academy's common educational role, particularly in technical occupations.
+
+The academy's graduates continue their professional education throughout commissioned service. See [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/) for the distinction between junior, field and general officer responsibilities.
 
 ## Relationship to direct-entry recruitment
 

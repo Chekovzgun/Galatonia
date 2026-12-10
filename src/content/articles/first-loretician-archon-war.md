@@ -1,0 +1,32 @@
+---
+title: "First Loretician–Archon War"
+summary: "The 1274–1282 A.Di. conflict between the Loretician Empire and Archon Sphere and its influence on firearm-equipped infantry and military administration."
+section: history
+status: placeholder
+infobox:
+  "Period": "1274–1282 A.Di."
+  "Belligerents": "Loretician Empire; Archon Sphere"
+  "Outcome": "Negotiated settlement; no decisive victory"
+  "Historical significance": "Transition towards firearm-dominated infantry"
+related:
+  - archon-armed-forces
+  - garuda-rifles
+  - edric-veyr
+  - archon-campaign-and-service-medals
+  - second-loretician-archon-war
+---
+The **First Loretician–Archon War** was a conflict between the Loretician Empire and the Archon Sphere from 1274 to 1282 A.Di. It marked a decisive period in the transition towards firearm-dominated infantry and accelerated the development of permanent military supply and common equipment standards.
+
+## Origins
+
+The war followed the longstanding frontier rivalry between the two states, including the [frontier disputes of 1001–1040 A.Di.](/Galatonia/history/#event-126). The invention of gunpowder in 1127 A.Di., the introduction of the Pattern 1178 musket and Archon's domestic Rekia Pattern Rifle of 1236 A.Di. changed the technological setting of the conflict.
+
+## Military history
+
+The [war](/Galatonia/history/#event-140) demonstrated the importance of firearms, logistics, industrial production and fortifications. The [Garuda Rifles](/Galatonia/articles/garuda-rifles/) served with distinction during this period. Their commander [Edric Veyr](/Galatonia/articles/edric-veyr/) became remembered for his concern with discipline and the responsibilities of officers. The formation's heritage was subsequently inherited by the 27th Assault Company.
+
+## Settlement and consequences
+
+Neither belligerent secured a decisive victory. The negotiated settlement of 1282 A.Di. ended the fighting. The subsequent [expansion of military manufacturing](/Galatonia/history/#event-141) from 1283 to 1320 A.Di. provided an industrial foundation for continued military reform.
+
+The conflict remains part of the historical identity of the Archon Armed Forces. The Musket War Service Medal commemorates qualifying recorded service in the conflict; its institution date and detailed eligibility rules are not specified. The later [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) occurred in a substantially different industrial environment.

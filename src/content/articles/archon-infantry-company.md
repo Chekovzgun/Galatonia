@@ -22,6 +22,9 @@ related:
   - archon-specialist-platoon
   - archon-infantry-battalion
   - ra9-reap
+  - 27th-assault-company
+  - 11th-rodrot-rifles
+  - 8th-colour-company
 ---
 The **Archon Infantry Company** is a permanent infantry formation of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), comprising a reinforced Headquarters Element and subordinate infantry and specialist platoons. The standard establishment contains 140 military personnel.
 
@@ -72,3 +75,7 @@ See [Military Institutions of the Known World](/Galatonia/articles/military-inst
 ## Historical context
 
 The [Second Loretician–Archon War](/Galatonia/history/#event-167) of 1612 A.Di. and subsequent industrial modernisation shaped the historical environment of contemporary infantry formations. The precise introduction date of the 140-person company remains unknown.
+
+## Selected formation histories
+
+Selected formations and their associated traditions are described in [27th Assault Company](/Galatonia/articles/27th-assault-company/), [11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/), [8th Colour Company](/Galatonia/articles/8th-colour-company/).

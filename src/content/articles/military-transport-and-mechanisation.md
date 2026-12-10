@@ -27,6 +27,7 @@ related:
   - misan-military-equipment
   - mermaid-aquatic-military-equipment
   - archon-armoured-vehicles
+  - archon-military-watercraft
 ---
 **Military transport and mechanisation** encompass the development of powered transportation and industrial machinery within the military institutions of the Known World. Railways, motor vehicles, aircraft and cultivated aquatic transport systems coexist in 1762 A.Di., reflecting the distinct engineering traditions and geographical circumstances of the major civilisations.
 
@@ -60,7 +61,9 @@ The Loretician designation for these vehicles is *Vaelthir*, approximately trans
 
 The [development of combined-arms operations](/Galatonia/history/#event-172) in 1618 A.Di. followed the introduction of these vehicles. Their subsequent development formed part of the wider mechanised arms race of 1721–1740 A.Di.
 
-The Archon Sphere subsequently developed its own crewed tracked armoured vehicle tradition, drawing upon domestic automotive engineering and experience of the war. Its crewed armoured vehicles receive the F designation, differing institutionally from Gnomish remotely operated constructs and in nomenclature from Loretician Vaelthirs. See [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/).
+The Archon Sphere subsequently developed its own crewed tracked armoured vehicle tradition, drawing upon domestic automotive engineering and experience of the war. Its crewed armoured vehicles receive the F designation, differing institutionally from Gnomish remotely operated constructs and in nomenclature from Loretician Vaelthirs. The Archon infantry-first tradition is reflected in the continued prevalence of early industrial-war vehicle forms, anti-personnel field guns and short-barrelled cannons. See [Archon Armoured Vehicles](/Galatonia/articles/archon-armoured-vehicles/).
+
+The first domestic Archon tank was the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), designed by Dr. Levina Lorkurt at the Fornstein University of Science and placed in production in 1623 A.Di.
 
 ## Magical equipment integration
 
@@ -101,3 +104,5 @@ The [Mechanised Arms Race](/Galatonia/history/#event-186) between 1721 and 1740 
 Mechanised capabilities vary among civilisations.
 
 See [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) for the wider equipment collection.
+
+The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue describes the historical and contemporary inland military vessels of the Maritime Forces.

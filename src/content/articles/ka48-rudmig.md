@@ -41,3 +41,7 @@ Personnel strength alone does not establish equipment quantities.
 The [standardisation of firearms and artillery](/Galatonia/history/#event-136), expansion of military manufacturing and later Archon industrial modernisation provide historical context for the Ka48's equipment tradition.
 
 See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) for the comparative history. The design, adoption and introduction dates of the Ka48 remain unknown.
+
+## Industrial association
+
+The model is associated with [Rudinsger Precision Industries](/Galatonia/articles/rudinsger-precision-industries/) within the Archon military industry.

@@ -19,8 +19,11 @@ related:
   - archon-infantry-battalion
   - military-institutions
   - archon-artillery-battalion
+  - ferida-korilane
 ---
-The **Archon Armoured Battalion** is a specialised formation of a principal [Archon Regiment](/Galatonia/articles/archon-regiment/). It administers the indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition within the infantry-heavy land establishment. Its permanent organisation distinguishes vehicle personnel, accompanying riflemen and supporting technical personnel. Its equipment belongs to the F designation of Archon military nomenclature.
+The **Archon Armoured Battalion** is a specialised formation of a principal [Archon Regiment](/Galatonia/articles/archon-regiment/). It administers the indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition within the infantry-heavy land establishment. Its permanent organisation distinguishes vehicle personnel, accompanying riflemen and supporting technical personnel. Its equipment belongs to the F designation of Archon military nomenclature. The core domestic Fa tanks are complemented by Fc tanks procured from other nations and Fx experimental vehicles retained in specialised service. The classification does not establish a uniform allocation of each category to every battalion. The prevalent infantry-support character of Archon armour is reflected in the widespread use of anti-personnel field guns and short-barrelled, short-range cannons on its fighting vehicles.
+
+The historical domestic series began in 1623 A.Di. The mainstay domestic vehicle catalogue includes the [Fa-33 Iron Hull](/Galatonia/articles/fa-33-iron-hull/), [Fa-42 Boars](/Galatonia/articles/fa-42-boars/) and [Fa-97c](/Galatonia/articles/fa-97c/). Their presence in the catalogue does not prescribe a uniform allocation of models to battalions.
 
 ## Institutional organisation
 
@@ -82,3 +85,9 @@ These appointments are incorporated within the respective headquarters and plato
 Vehicle and technical qualifications remain distinct from military grade. Battalion headquarters and technical support personnel maintain the records, professional standards and administrative requirements appropriate to equipment in service. The battalion personnel establishment varies with its authorised vehicle crew complements, accompanying riflemen and support establishments; it does not inherit the 1,118-person infantry battalion establishment.
 
 The regiment may incorporate an Armoured Battalion alongside an [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) or other specialised formations. The combination varies between principal regiments.
+
+The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.
+
+## Related military thinkers
+
+[Ferida Korilane](/Galatonia/articles/ferida-korilane/) contributed to professional discussion of military organisation and technological change.

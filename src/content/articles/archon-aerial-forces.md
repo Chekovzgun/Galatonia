@@ -18,8 +18,23 @@ related:
   - powered-aviation
   - volume-engine
   - military-institutions
+  - archon-military-aircraft
+  - a-06-larkspur
+  - a-19-glasswing
+  - a-38-morrow
+  - a-44-stormglass
+  - a-31-vigil
+  - a-52-longwake
+  - a-61-wayfarer
+  - archon-aerial-squadrons-and-flights
+  - archon-aviation-groups
+  - archon-air-station-establishments
+  - archon-aviation-training-establishments
+  - archon-formation-honours
+  - archon-named-military-formations
+  - 14th-kestrel-squadron
 ---
-The **Archon Aerial Forces** constitute the aerial service branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The service provides military aviation and administers its associated flying and ground establishments. Its responsibilities include air defence, reconnaissance, aerial support and military transportation. It combines the Sphere's aviation engineering tradition with the professional and multiracial character of the wider military institution.
+The **Archon Aerial Forces** are the aerial warfare branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for air defence, reconnaissance, aerial support and military transportation. Emerging from the early aviation experiments of the late sixteenth century A.Di., the service took shape during the Second Loretician–Archon War, particularly the Air War of 1616 A.Di. By 1762 A.Di., it operates a distinct fleet of propeller-driven aircraft drawing on the Sphere's hybrid Volume Engine tradition, supported by professional flying, engineering and ground personnel.
 
 The Aerial Forces are a distinct service rather than a collection of aircraft owned exclusively by the land forces. They operate within the national defence policy of the Matriarch Council and the common institutional framework of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).
 
@@ -57,11 +72,22 @@ The service maintains its own professional aviation standards within the common 
 
 ## Organisation
 
-The Aerial Forces distinguish flying formations from the ground establishments necessary to administer and sustain military aviation. Squadrons constitute the principal flying formations; groups provide higher administrative coordination where several squadrons share an institutional responsibility. The size and composition of flying formations vary according to their aircraft and personnel requirements.
+The Aerial Forces distinguish flying formations, ground establishments and training establishments. Aerial Forces Headquarters provides service-wide administration. Squadrons constitute the principal flying formations; groups provide higher administrative coordination. Squadrons are the principal permanent flying formations of the service. Air stations administer facilities and common support independently of the command of flying formations.
+
+| Formation | Reference organisation | Typical commander |
+| --- | --- | --- |
+| Flight | Three aircraft | Lieutenant |
+| Squadron | Three flights; nine aircraft | Major |
+| Aviation Group | Multiple squadrons | Lieutenant Colonel |
+| Aerial Forces Headquarters | Service headquarters and staff | Senior appointed officer |
+
+The reference flight and squadron arrangements provide a common administrative model; the authorised aircraft and personnel establishments vary according to the role and equipment of the formation. See [Archon Aerial Squadrons and Flights](/Galatonia/articles/archon-aerial-squadrons-and-flights/) and [Archon Aviation Groups](/Galatonia/articles/archon-aviation-groups/).
 
 Airfield establishments are responsible for the administration of aviation facilities and the provision of supporting services. Their personnel are not necessarily counted within a flying squadron. Training establishments maintain aviation instruction and professional qualifications. Technical establishments are concerned with aircraft maintenance, inspection and the continued suitability of equipment for service.
 
 The service authority oversees these establishments under national military policy. It does not reproduce the land forces' platoon-to-corps hierarchy as a universal flying organisation. The same military grades may be used in different professional appointments without implying identical establishment sizes or duties.
+
+Air station and instructional responsibilities are described in [Archon Air Station Establishments](/Galatonia/articles/archon-air-station-establishments/) and [Archon Aviation Training Establishments](/Galatonia/articles/archon-aviation-training-establishments/). Ground staffing is facility-dependent rather than a fixed multiple of aircraft or crew numbers.
 
 ## Personnel and professional qualifications
 
@@ -81,6 +107,20 @@ Fighter, bomber, reconnaissance and transport roles represent differing aviation
 
 The [Powered Aviation](/Galatonia/articles/powered-aviation/) article describes the broader technical history and civilian applications of flight.
 
+### Aircraft catalogue
+
+| Model | Production (A.Di.) | Role | Status |
+| --- | --- | --- | --- |
+| [A-06 Larkspur](/Galatonia/articles/a-06-larkspur/) | 1607–1634 | Early observation aircraft | Historical; retired |
+| [A-19 Glasswing](/Galatonia/articles/a-19-glasswing/) | 1669–1712 | General-purpose aircraft | Historical; retired |
+| [A-38 Morrow](/Galatonia/articles/a-38-morrow/) | 1725–1762 (ongoing) | Training aircraft | Current service |
+| [A-44 Stormglass](/Galatonia/articles/a-44-stormglass/) | 1734–1762 (ongoing) | Fighter aircraft | Current service |
+| [A-31 Vigil](/Galatonia/articles/a-31-vigil/) | 1738–1762 (ongoing) | Reconnaissance aircraft | Current service |
+| [A-52 Longwake](/Galatonia/articles/a-52-longwake/) | 1746–1762 (ongoing) | Bomber aircraft | Current service |
+| [A-61 Wayfarer](/Galatonia/articles/a-61-wayfarer/) | 1752–1762 (ongoing) | Military transport aircraft | Current service |
+
+The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue describes the individual aircraft and their manufacturers. Aircraft model numbers do not establish chronological order or squadron strength.
+
 ## Ground establishments and sustainment
 
 Military aviation depends upon airfields, workshops, storage and administrative facilities. Aircraft inspection and maintenance are specialised professional responsibilities, supported by industrial manufacturers and the military's logistical institutions. Conventional materials, mechanical components and the requirements of magical engineering belong to the same sustainment establishment.
@@ -94,3 +134,11 @@ The aviation establishments form part of the wider [Archon Military Support Inst
 The service's professional leadership administers aviation establishments and advises GHQ on aviation requirements. GHQ retains national responsibility for defence policy implementation, procurement oversight, institutional training, mobilisation and coordination between branches. Senior appointments follow the military's common assessment and constitutional approval arrangements.
 
 The Aerial Forces retain their distinct professional identity within a unified multiracial armed institution. They contribute to national defence without constituting a separate constitutional authority.
+
+The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.
+
+Further detail on military recognition appears in [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).
+
+## Selected formation histories
+
+Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/).

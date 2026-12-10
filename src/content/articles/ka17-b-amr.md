@@ -48,3 +48,7 @@ For the wider equipment classification, see [Anti-Armour Technology](/Galatonia/
 The [standardisation of firearms and artillery](/Galatonia/history/#event-136), expansion of military manufacturing and later Archon modernisation establish the general industrial context of the Ka17-b. The weapon's design, adoption and introduction dates remain unknown.
 
 See [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) for comparative historical context.
+
+## Industrial association
+
+The model is associated with [Rudinsger Precision Industries](/Galatonia/articles/rudinsger-precision-industries/) within the Archon military industry.
