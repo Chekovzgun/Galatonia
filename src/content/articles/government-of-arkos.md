@@ -19,6 +19,7 @@ related:
   - pre-imperial-arkos
   - arkosian-peerage
   - arkosian-settlements-and-urban-society
+  - fornstein
 ---
 The **government of the Arkos Empire** combined a permanent Imperial House, elective imperial leadership and the ancestral authority of the Castle Clans. The Imperial Matriarch governed the Empire with the cooperation of the Twelve Great Clans, while individual Clan Matriarchs retained substantial authority within their domains.
 
@@ -46,6 +47,8 @@ Decisions fundamental to the political settlement required the agreement of the 
 Imperial authority was exercised within the common political framework; local Matriarchs remained responsible for their domains. The distinction did not prevent overlapping jurisdiction or disagreements over obligations. Imperial taxes collected through Castle administrations could place burdens on local inhabitants and generate disputes over the distribution of resources.
 
 Towns and cities developed under appointed officials, with varying degrees of local administrative autonomy under their governing Clans and the wider imperial framework. Tribute obligations connected urban government to the Great Clans. See [Arkosian Settlements and Urban Society](/Galatonia/articles/arkosian-settlements-and-urban-society/).
+
+The Imperial House founded [Fornstein](/Galatonia/articles/fornstein/) during the middle to later imperial period as a directly administered capital, providing a distinct base of imperial influence in response to the increasing institutional power of the Great Clans. Its creation did not remove their established constitutional rights.
 
 ## Aristocracy and social hierarchy
 

@@ -2857,7 +2857,8 @@
       "status": "placeholder",
       "related": [
         "archon-military-installations",
-        "archon-general-headquarters"
+        "archon-general-headquarters",
+        "fornstein"
       ],
       "workPackage": "AF11 — military installations",
       "sources": [
@@ -3403,7 +3404,8 @@
         "imperial-house-of-arkos",
         "government-of-arkos",
         "arkosian-peerage",
-        "arkosian-settlements-and-urban-society"
+        "arkosian-settlements-and-urban-society",
+        "fornstein"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3468,7 +3470,8 @@
         "twelve-founding-clans",
         "government-of-arkos",
         "pre-imperial-arkos",
-        "arkosian-peerage"
+        "arkosian-peerage",
+        "fornstein"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3493,7 +3496,8 @@
         "archon-sphere",
         "pre-imperial-arkos",
         "arkosian-peerage",
-        "arkosian-settlements-and-urban-society"
+        "arkosian-settlements-and-urban-society",
+        "fornstein"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3544,7 +3548,8 @@
         "twelve-founding-clans",
         "veyrath-system",
         "archon-sphere",
-        "pre-imperial-arkos"
+        "pre-imperial-arkos",
+        "fornstein"
       ],
       "workPackage": "AS02.6–7 — territorial administration and urban society",
       "sources": [
@@ -3555,6 +3560,30 @@
       ],
       "withheld": [
         "Specific cities, founding dates, charter names, jurisdictional boundaries, tribute rates, occupational and demographic statistics, appointment procedures and modern administrative continuity remain unspecified. Imperial household and court development remains open."
+      ]
+    },
+    "fornstein": {
+      "section": "geography",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "imperial-house-of-arkos",
+        "government-of-arkos",
+        "twelve-founding-clans",
+        "arkosian-settlements-and-urban-society",
+        "archon-sphere",
+        "archon-territories",
+        "fornstein-defence-house"
+      ],
+      "workPackage": "AS02.5.1 — Fornstein and imperial influence",
+      "sources": [
+        {
+          "source": "Author approvals and clarification, Phase VI AS02.5",
+          "decision": "Fornstein was created by the Imperial House in the middle to later imperial era to establish its own sphere of influence and political distinction from the increasingly monolithic Great Clans. It served as directly administered imperial capital and was retained as the capital of the Archon Sphere."
+        }
+      ],
+      "withheld": [
+        "Exact founding date, founding Matriarch, prior imperial seat, land acquisition, location, urban plan, named imperial institutions, modern institutional and building continuities remain unspecified. No Castle or Branch, transfer from Clan Veyrath, constitutional expansion or university foundation date inferred."
       ]
     }
   },
@@ -4161,6 +4190,30 @@
       ],
       "withheld": [
         "Specific cities, founding dates, charter names, jurisdictional boundaries, tribute rates, occupational and demographic statistics, appointment procedures and modern administrative continuity remain unspecified. Imperial household and court development remains open."
+      ]
+    },
+    "AS02.5.1": {
+      "newArticles": [
+        "fornstein"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "imperial-house-of-arkos",
+        "government-of-arkos",
+        "twelve-founding-clans",
+        "arkosian-settlements-and-urban-society",
+        "archon-sphere",
+        "archon-territories",
+        "fornstein-defence-house"
+      ],
+      "sources": [
+        {
+          "source": "Author approvals and clarification, Phase VI AS02.5",
+          "decision": "Fornstein was created by the Imperial House in the middle to later imperial era to establish its own sphere of influence and political distinction from the increasingly monolithic Great Clans. It served as directly administered imperial capital and was retained as the capital of the Archon Sphere."
+        }
+      ],
+      "withheld": [
+        "Exact founding date, founding Matriarch, prior imperial seat, land acquisition, location, urban plan, named imperial institutions, modern institutional and building continuities remain unspecified. No Castle or Branch, transfer from Clan Veyrath, constitutional expansion or university foundation date inferred."
       ]
     }
   }

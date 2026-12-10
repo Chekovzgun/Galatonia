@@ -32,6 +32,7 @@ related:
   - mesomaic-coastal-territories
   - archon-maritime-forces
   - arkosian-castle-clans
+  - fornstein
 ---
 The **Archon Territories** encompass the central continental region administered by the Archon Sphere.
 
@@ -80,6 +81,8 @@ The [Arkos Empire](/Galatonia/articles/arkos-empire/) developed around a system 
 These castles constituted the foundations of its political organisation, which was characterised by an established racial hierarchy.
 
 The [Castle Clans](/Galatonia/articles/arkosian-castle-clans/) originated in fortified Branch sanctuaries whose settlements became domains under Clan Matriarchs. These centres of authority endured through unsuccessful regional consolidation attempts.
+
+During the middle to later imperial period, the Imperial House established [Fornstein](/Galatonia/articles/fornstein/) as a directly administered capital and a distinct centre of influence. The city remained the capital of the successor Sphere; its original site and historical territorial boundaries are not specified.
 
 ### Third Arkos Civil War
 

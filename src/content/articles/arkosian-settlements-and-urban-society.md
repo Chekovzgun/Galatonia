@@ -17,6 +17,7 @@ related:
   - veyrath-system
   - archon-sphere
   - pre-imperial-arkos
+  - fornstein
 ---
 The **settlements and urban society of Arkos** developed from the expansion of Castle domains into a network of rural communities, towns and cities. Commerce and interregional contact drew different peoples into shared centres of economic life. Urban government operated under appointed officials, while settlements rendered tribute to their governing Great Clans. The growing importance of urban working populations increasingly conflicted with the racial and political hierarchy of the Empire.
 
@@ -38,6 +39,8 @@ Developed settlements could receive charters of administration from their govern
 | Civilian personnel | Administrative records, commerce, revenues and maintenance. |
 
 Governmental appointments were personal rather than automatically hereditary, as established within the [Arkosian peerage](/Galatonia/articles/arkosian-peerage/). The existence of an appointed town government did not imply representative democracy, universal citizenship or independence from the aristocratic order.
+
+[Fornstein](/Galatonia/articles/fornstein/) was a distinct case of urban development: a directly administered capital founded by the Imperial House in the middle to later imperial period to cultivate its own sphere of influence, rather than a town administered under the exclusive territorial authority of a Great Clan.
 
 ## Trade and mixed urban populations
 

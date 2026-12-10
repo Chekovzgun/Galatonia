@@ -15,6 +15,7 @@ related:
   - government-of-arkos
   - pre-imperial-arkos
   - arkosian-peerage
+  - fornstein
 ---
 The **Imperial House of Arkos** was the permanent dynastic institution from which the Imperial Matriarch was elected. Established through the victory of Clan Veyrath during the [formation of the Empire](/Galatonia/history/#event-076) (311–375 A.Di.), it developed an identity distinct from its founding Clan. Its ancestry became intertwined with that of the Twelve Great Clans.
 
@@ -35,6 +36,8 @@ Marriages between members of the Imperial House and the Great Clans developed in
 Over successive generations, intermarriage could connect an individual imperial candidate to several ancestral Clans. These ties did not confer an automatic right to office or guarantee the support of any particular Clan. Repeated marriages into one House could strengthen its influence and provoke concern among rivals.
 
 The Imperial House could confer titles, tithe entitlements, estates and appointments, including recognition of ordinary Elves. Imperial grants generally offered a wider range of benefits than those available through an individual Great Clan, whose patronage was limited by its own resources and influence. The [Arkosian peerage](/Galatonia/articles/arkosian-peerage/) distinguished hereditary grants from personal governmental appointments.
+
+During the middle to later imperial period, the Imperial House founded [Fornstein](/Galatonia/articles/fornstein/) to establish its own sphere of influence and reinforce its political distinction from the Twelve Great Clans. The capital provided a direct institutional and territorial base as the Great Clans' networks grew increasingly powerful in their respective spheres.
 
 ## Relationship to government
 

@@ -2269,3 +2269,11 @@ assert.match(as0267,/governed by appointed officials/);
 assert.match(as0267,/paid tribute to their governing Clans/);
 assert.match(as0267,/multiracial centres of settlement and exchange/);
 assert.match(as0267,/dependent on employment, income, exchange and the wider economy/);
+
+// AS02.5.1 — distinguish the planned imperial capital from ancestral Clan seats.
+const as0251=await sourceArticle('fornstein');
+assert.match(as0251,/Founded by the Imperial House during the middle to later imperial period/);
+assert.match(as0251,/distinct sphere of imperial influence/);
+assert.match(as0251,/directly administered by the imperial establishment/);
+assert.match(as0251,/Fornstein continued as the capital of the Archon Sphere/);
+assert.match(as0251,/precise founding year/);
