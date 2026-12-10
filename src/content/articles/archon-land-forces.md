@@ -54,11 +54,11 @@ By 1762 A.Di., a professional multiracial army organised around permanent regime
 
 ### Imperial inheritance and reconstruction
 
-The early history of the Land Forces lies in the military of the [Arkos Empire](/Galatonia/articles/arkos-empire/). The Imperial Formations reflected the Empire's castle system and aristocratic hierarchy, with much of the officer corps drawn from Elven noble families. Members of other peoples made up a substantial part of the enlisted ranks. During successive civil wars, portions of that enlisted establishment assisted the opposition, and former military veterans became a prominent part of the rebel movement known as the Browncoats.
+The Land Forces descend from the [Arkos Empire](/Galatonia/articles/arkos-empire/)'s Imperial Formations, whose aristocratic officer corps was predominantly Elven. Enlisted personnel and former veterans increasingly supported the opposition during the civil wars, including the Browncoats.
 
-The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) ended with the collapse of imperial rule. The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal caste privilege, and the [foundation of the Archon Sphere](/Galatonia/history/#event-116) in 852 A.Di. brought the reconstruction of its military. Suitable former imperial personnel were retained alongside Browncoat veterans, while purchased commissions and racial restrictions on military service were abolished.
+The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) ended imperial rule. Following the [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. and the [foundation of the Archon Sphere](/Galatonia/history/#event-116) in 852 A.Di., suitable former imperial personnel and Browncoat veterans formed a military without purchased commissions or racial restrictions.
 
-In the centuries before gunpowder, large formations of shield- and spear-bearing infantry formed the core of the Archon army. Cavalry, archers and magical specialists supplemented the infantry. The traditions and technical knowledge of the Sphere's Elven, Human, Dwarven and Gnomish populations were brought together within common military formations rather than organised into exclusive racial branches.
+Before gunpowder, shield- and spear-bearing infantry formed the army's core, supported by cavalry, archers and magical specialists. Elven, Human, Dwarven and Gnomish traditions were integrated within common formations.
 
 ### The introduction of gunpowder
 
@@ -97,11 +97,11 @@ The infantry establishments are standard strengths. The composition of specialis
 
 ### Infantry
 
-The [standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) contains a ten-person Headquarters Riflemen Team, a nine-person Riflemen Team and two four-person Heavy Gun Teams. The Lieutenant commands the platoon, assisted by a Platoon Sergeant usually holding the rank of First Sergeant. The two heavy gun teams have their own enlisted leadership appointments.
+The [standard Infantry Platoon](/Galatonia/articles/archon-standard-infantry-platoon/) has two Riflemen Teams and two Heavy Gun Teams, commanded by a Lieutenant assisted by a Platoon Sergeant, usually a First Sergeant.
 
-The [Infantry Company](/Galatonia/articles/archon-infantry-company/) comprises a 32-person Headquarters Element and four 27-person platoons. The usual allocation includes two Assault Platoons, one Specialist Platoon and one Reserve Platoon; Assault and Reserve are assignments rather than distinct permanent platoon types.
+The [Infantry Company](/Galatonia/articles/archon-infantry-company/) has a 32-person Headquarters Element and four subordinate platoons, including a specialist platoon. Assault and Reserve are assignments rather than separate types.
 
-The [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) forms the principal permanent infantry component of the regiment. Its 1,118 personnel are distributed among a Headquarters Company of 133, four Infantry Companies totalling 560, a Combat Support Company of 231 and a Logistics Company of 194. The battalion's organic reconnaissance, mortar, field gun and engineering elements are distinct from independent specialised battalions.
+The [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) contains 1,118 personnel across seven companies, including its own headquarters, combat support and logistics companies. Organic support is distinct from independent specialised battalions.
 
 ### Armour and artillery
 
@@ -142,9 +142,7 @@ The Land Forces share the wider Armed Forces' commitment to professional merit a
 
 The army recruits through the common voluntary contractual system of the Armed Forces. Enlisted personnel enter an initial five-year bond and may seek further contracts after completing their obligations. Officers enter through Richvern Military Academy or direct-entry recruitment. Direct-entry officers completing military-sponsored further education incur an additional three years of bonded service.
 
-The Land Forces maintain occupational qualifications appropriate to infantry, engineering, armour, artillery, administration and technical support. These qualifications are distinct from military rank. Training and personnel administration follow common GHQ standards, with branch-specific professional preparation.
-
-Branch-specific preparation is provided through the Land Forces Training Establishments.
+Occupational qualifications cover infantry, engineering, armour, artillery, administration and technical support, distinct from rank. Branch training follows GHQ standards.
 
 Further detail on military recognition appears in [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).
 

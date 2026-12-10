@@ -1911,3 +1911,14 @@ for (const [id, record] of Object.entries(ux06.articles)) {
     for (const row of edit.rows) assert.ok(detail.includes(row), id + ': retained catalogue row');
   }
 }
+
+// UX07 — preserve stable headings and all existing distinct article and chronology links.
+const ux07 = JSON.parse(await readFile(new URL('../sources/editorial/phase-4-repetition.json', import.meta.url),'utf8'));
+for (const [id, record] of Object.entries(ux07.articles)) {
+  const source = await sourceArticle(id);
+  const articleBody = source.split(/^---$/m)[2];
+  assert.deepEqual(articleBody.split('\n').filter(line=>/^#{2,3} /.test(line)), record.headings);
+  for (const link of record.links) assert.ok(articleBody.includes(link), id + ': preserved link ' + link);
+  assert.ok(record.after < record.before);
+  for (const edit of record.edits) for (const destination of edit.destinations) assert.ok((await sourceArticle(destination)).length > 0);
+}

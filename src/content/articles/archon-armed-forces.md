@@ -74,21 +74,21 @@ As of 1762 A.Di., the Armed Forces maintain a professional volunteer establishme
 
 ### Imperial heritage and the civil wars
 
-The Archon Armed Forces trace their institutional heritage directly to the dismantled Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/). The imperial military reflected the social order of the castle system. Positions of leadership and authority were held predominantly by Elves, while the other peoples constituted much of the lower enlisted establishment. The officer corps was closely associated with the nobility and peerage; most officers traced their lineage to the castle-based aristocracy. Appointments were frequently purchased rather than earned through professional attainment, although capable and experienced imperial officers also served within the system.
+The dismantled Imperial Formations of the [Arkos Empire](/Galatonia/articles/arkos-empire/) reflected its castle-based aristocracy. Elves dominated leadership and the nobility supplied most officers, while other peoples filled much of the lower enlisted establishment. Purchased appointments were common, although experienced and capable imperial officers also served.
 
 During the [First](/Galatonia/history/#event-082) (376–430 A.Di.) and [Second Arkos Civil Wars](/Galatonia/history/#event-100) (686–720 A.Di.), substantial portions of the enlisted establishment assisted rebel movements. Successive concessions opened selected positions provisionally to non-Elven personnel, but did not eliminate the racial and aristocratic character of the imperial military.
 
-By the [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.), disgruntled former military veterans constituted the predominant element of the rebellion, informally known as the Browncoats on account of their distinctive brown coats. Their military experience distinguished an important part of the opposition from civilian resistance movements. The collapse of the imperial political order ended the system of Imperial Formations.
+During the [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.), former military veterans predominated among the rebels known as Browncoats, named for their distinctive coats. The collapse of imperial rule ended the Imperial Formations.
 
 ### Reconstruction and professionalisation
 
 *Further information: [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/)*
 
-The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges, and the [Archon Sphere was founded](/Galatonia/history/#event-116) in 852 A.Di. The new state reconstructed the military as a unified institution representative of its diverse population. Suitable former imperial officers and enlisted personnel were retained alongside integrated Browncoat veterans; personnel unsuitable for continued service were discharged. The reconstruction preserved professional experience without preserving the privileges of the former imperial establishment.
+The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges. When the [Archon Sphere was founded](/Galatonia/history/#event-116) in 852 A.Di., suitable imperial personnel and Browncoat veterans formed a unified military; unsuitable personnel were discharged.
 
 Purchased commissions were abolished. Professional competence and merit replaced wealth and hereditary privilege as the principles governing appointments. No racial bars restrict entry into service branches or commissioned ranks. Transitional appointments drew upon demonstrated experience, while professional education and assessment became increasingly formalised over time.
 
-During the early reform period, the Archon and her Human advisor championed a committee to review military processes and practices. Initially a temporary review body, it became permanent as recurrent administrative and institutional questions required continued oversight. Its gradual development produced [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ), rather than a single founding act establishing all of its present responsibilities. GHQ increasingly assessed officer suitability and appointments, alongside its other administrative duties.
+A temporary review committee championed by the Archon and her Human advisor gradually developed into [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ), gaining permanent oversight of military administration and officer suitability rather than being established in its modern form by a single founding act.
 
 ### Early military tradition
 
@@ -138,11 +138,11 @@ By 1762 A.Di., infantry remained the foundation of the land-force establishment,
 
 ## Constitutional authority
 
-The Armed Forces serve the Archon Sphere as a whole rather than an individual officeholder, noble house or racial community. This principle derives from the institutional reconstruction following the Great Settlement. Constitutional authority over national defence rests with the Matriarch Council, presided over by the Archon. The Council determines national defence policy and authorises the commitment of the Armed Forces to war, while the Archon represents the Council's authority in its dealings with the military. The Archon does not hold military rank by virtue of her civil office.
+The Armed Forces serve the Sphere rather than an officeholder, noble house or racial community. Constitutional authority over national defence rests with the Matriarch Council, presided over by the Archon. The Council sets defence policy and authorises war; the Archon represents its authority. The Archon does not hold military rank by virtue of her civil office.
 
-The Council approves the resources allocated to the military and receives assessments of its condition and requirements from General Headquarters. Military officers advise the government on defence matters but exercise their professional authority within the constitutional order. The Council does not ordinarily determine individual postings, training arrangements or the internal administration of formations.
+The Council approves military resources and receives GHQ assessments and professional advice, without ordinarily determining individual postings, training or formation administration.
 
-General Headquarters implements national defence policy and maintains common military standards. The professional heads of the three service branches administer their respective services within this framework. Command appointments confer authority over the institutions or formations to which officers are assigned; military grade alone does not confer unrestricted authority throughout the Armed Forces.
+GHQ implements defence policy and common standards; service heads administer their branches. Authority over formations derives from appointments, not military grade alone.
 
 ## Central military administration
 
@@ -152,9 +152,9 @@ General Headquarters implements national defence policy and maintains common mil
 
 GHQ assesses officer suitability and appointments. It also monitors racial representation within units, service branches and departments through discretionary personnel management rather than fixed racial quotas. Although the practice is widely understood, it is not publicly articulated by GHQ. Natural demographic concentrations are distinguished from exclusive enclaves and patronage networks.
 
-The senior coordinating officer of GHQ is appointed by the Matriarch Council on the recommendation of the Archon. Senior service appointments are subject to Council approval following professional assessment by GHQ. The headquarters maintains functional responsibilities for personnel, doctrine and education, readiness and mobilisation, procurement, finance and administrative inspection, and inter-service coordination. These responsibilities are maintained through a comparatively lean peacetime establishment rather than a fixed wartime staff roster.
+The Matriarch Council appoints GHQ's senior coordinating officer on the Archon's recommendation and approves senior service appointments following GHQ assessment. A lean peacetime staff oversees personnel, education, readiness, procurement, finance, inspection and coordination.
 
-During wartime, personnel from General Headquarters may be reassigned to Field Army Headquarters. GHQ retains its national administrative and coordinating responsibilities; field headquarters exercise authority over the formations assigned to them rather than assuming control of the entire military institution.
+During wartime, GHQ may reassign staff to Field Army Headquarters while retaining national responsibilities. Field headquarters command only their assigned formations.
 
 ## Land forces
 
@@ -164,7 +164,7 @@ During wartime, personnel from General Headquarters may be reassigned to Field A
 
 ### Institutional character
 
-The land forces embody the infantry-first tradition that predates the Age of Gunpowder. Infantry formations constitute the central permanent component of the land establishment, supported by specialised battalions and dedicated administrative and logistical institutions. The land service authorities administer branch-specific matters within the common standards of General Headquarters. Command appointments within formations remain distinct from national military administration.
+Infantry has formed the core of the land service since before the Age of Gunpowder. Specialised battalions and permanent support establishments supplement it; branch administration and field command remain distinct.
 
 ### Formation hierarchy
 
@@ -188,13 +188,13 @@ The standard personnel figures describe military establishments and exclude inde
 
 ### Infantry and supporting institutions
 
-The standard Infantry Platoon contains a ten-person Headquarters Riflemen Team, a nine-person Riflemen Team and two four-person Heavy Gun Teams. The Lieutenant commands the platoon; its Platoon Sergeant is usually a First Sergeant. The senior and junior Heavy Gun Teams are led by a Second Sergeant and Corporal respectively. Smaller team subdivisions do not constitute an additional permanent squad echelon.
+The standard Infantry Platoon has two Riflemen Teams and two Heavy Gun Teams under a Lieutenant, assisted by a Platoon Sergeant. Detailed team strengths and leadership appointments appear in the [standard infantry platoon](/Galatonia/articles/archon-standard-infantry-platoon/) article.
 
-The standard [Infantry Company](/Galatonia/articles/archon-infantry-company/) includes a 32-person Headquarters Element and four subordinate 27-person platoons. Its standard allocation comprises two Assault platoons, one Specialist Platoon and one Reserve platoon. The Assault and Reserve designations are assignments rather than separate permanent platoon types.
+The standard [Infantry Company](/Galatonia/articles/archon-infantry-company/) comprises a 32-person Headquarters Element and four 27-person platoons; Assault and Reserve are assignments, not separate permanent platoon types.
 
-The standard [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) has a 133-person Headquarters Company, four Infantry Companies accounting for 560 personnel, a 231-person Combat Support Company and a 194-person Logistics Company. Headquarters, communications, medical, specialist support and sustainment responsibilities are represented within this permanent establishment. The Combat Support Company is not equivalent to an independent specialised artillery battalion, and the Logistics Company is distinct from the headquarters' logistical planning responsibilities.
+The standard [Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/) contains seven companies. Its organic combat support and logistics are distinct from specialised artillery battalions and headquarters planning.
 
-The battalion command appointments are Lieutenant Colonel, Major and Master Sergeant, respectively serving as commander, executive officer and Battalion Sergeant Major. Its Headquarters Company contains 36 command and administrative personnel, 27 security personnel, 30 communications personnel and 40 medical personnel. These are included in the established 133-person company, not additional to it.
+The battalion's principal command appointments and its 133-person Headquarters Company are included in the battalion total, not additional to it.
 
 ### Specialised weapon-platform platoons
 
@@ -210,7 +210,7 @@ Using the reference establishments of 750 for an Armoured Battalion and 676 for 
 
 A division ordinarily has responsibility for a battlefront or broad area of operations and may undertake major assignments in lieu of a corps or field army. Corps comprise multiple divisions without a universal number, with a permanent 1,000-person Corps Headquarters and a 3,160-person [Corps Sustainment Regiment](/Galatonia/articles/archon-corps-sustainment-regiment/). [Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/) are staff institutions, usually accommodated within an existing constituent corps structure. Their relationship with General Headquarters reflects the distinction between wartime field command and continuing national administration.
 
-The higher headquarters and support establishments are distinct from the principal regiments and subordinate formations. Their documented military personnel establishments are summarised below.
+The higher headquarters and support establishments have the following reference strengths:
 
 | Institution | Military personnel | Commander |
 | --- | ---: | --- |
@@ -221,7 +221,7 @@ The higher headquarters and support establishments are distinct from the princip
 | Divisional Support Regiment | 2,300 | Colonel |
 | Corps Sustainment Regiment | 3,160 | Colonel |
 
-Field Army Headquarters is an establishment of staff appointments, normally accommodated within a constituent corps. Its personnel are distinct from the corps and divisions assigned to its authority. GHQ's national responsibilities continue during wartime.
+Field Army Headquarters normally occupies a constituent corps' premises; its staff are distinct from assigned formations.
 
 ## Maritime forces
 
@@ -280,7 +280,7 @@ The [Archon Military Support Institutions](/Galatonia/articles/archon-military-s
 
 Conventional maintenance and mana sustainment are distinct professional functions. Medical establishments employ conventional medical personnel alongside independently seconded Faith Healers, usually two to three per medical element, who are excluded from military personnel totals. Maritime and aerial support establishments possess branch-specific responsibilities rather than replicating land-force personnel establishments.
 
-The divisional and corps support regiments maintain dedicated supply, transportation, maintenance, medical and mana sustainment battalions. Corps-level responsibilities include broader reserve, workshop and hospital administration. These permanent support formations supplement the Logistics Companies of subordinate infantry battalions rather than absorbing them. Their medical personnel remain distinct from religious practitioners attached from independent religious institutions.
+The divisional and corps support regiments maintain supply, transportation, maintenance, medical and mana sustainment battalions. Corps support also encompasses reserves, workshops and hospitals. They supplement rather than absorb battalion logistics.
 
 ## Military administration and technology
 
@@ -314,11 +314,9 @@ Enlisted and commissioned personnel maintain separate shoulder insignia within t
 
 *Main article: [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/)*
 
-The [rank and uniform system](/Galatonia/articles/archon-military-ranks-and-uniforms/) distinguishes enlisted personnel from commissioned officers. Enlisted shoulder epaulettes employ downward chevrons, a golden circle and upper rockers; the Sergeant Major of the Army instead bears a star with an oak wreath. The Company Sergeant Major retains Master Sergeant shoulder insignia with a separate tunic pin. Commissioned officers are divided into Junior Officers (2LT–CPT), Field Officers (MAJ–COL) and General Officers (BGEN–GEN), using golden bars, stars and stars with oak leaves respectively.
+The common [rank and uniform system](/Galatonia/articles/archon-military-ranks-and-uniforms/) distinguishes enlisted grades from Junior, Field and General Officers. Shoulder insignia, special distinctions and appointment pins are detailed in the rank charts.
 
 Enlisted infantry wear steel helmets, while officers' field uniform includes a folded visorless cap. Body armour is not standard issue for the ordinary infantry rifleman. Specialist occupations possess their own professional equipment requirements.
-
-Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/).
 
 ## Institutional scope
 
