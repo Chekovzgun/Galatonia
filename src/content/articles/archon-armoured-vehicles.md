@@ -36,6 +36,7 @@ related:
   - fx-16-lantern
   - fx-21-atlas
   - archon-military-manufacturers
+  - ferida-korilane
 ---
 **Archon armoured vehicles** encompass the domestically produced, foreign-procured and limited-adoption experimental vehicles of the Archon Sphere. Armoured vehicles receive the F designation under the Archon military equipment nomenclature. Tracked armoured fighting vehicles represent a principal category within this tradition. They are crewed mechanical vehicles, distinct from the remotely operated military Golems of the Cradle and from the Loretician designation *Vaelthir*.
 
@@ -146,3 +147,7 @@ The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) 
 The presence of armoured formations complements the infantry-heavy regimental organisation rather than creating a universal armoured establishment for every regiment. Armoured vehicle personnel and maintenance specialists enter the same professional personnel system as the other land-force occupations.
 
 See [Archon Regiment](/Galatonia/articles/archon-regiment/) and [Archon Military Equipment](/Galatonia/articles/archon-military-equipment/) for the institutional and technical context.
+
+## Related military thinkers
+
+[Ferida Korilane](/Galatonia/articles/ferida-korilane/) contributed to professional discussion of military organisation and technological change.

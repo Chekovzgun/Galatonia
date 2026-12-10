@@ -35,6 +35,7 @@ related:
   - archon-enlisted-career-progression
   - archon-officer-career-development
   - archon-military-honours-and-decorations
+  - lorraine-voltrune
 ---
 **Archon military ranks and uniforms** identify grades and appointments within the military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Enlisted personnel and commissioned officers use distinct insignia systems, with ranks displayed upon shoulder epaulettes.
 
@@ -111,3 +112,7 @@ The educational and professional requirements associated with advancement are de
 Rank and appointment must be distinguished from the organisational structures of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The CSM tunic distinction is an example of an appointment marker that does not alter the underlying shoulder rank insignia.
 
 Higher land-force command appointments include the Colonel commanding a regiment, Major General commanding a division, Lieutenant General commanding a corps and General commanding a Field Army Headquarters. The rank system operates within the institutions of the Archon military, whose national constitutional foundations date from the [foundation of the Archon Sphere](/Galatonia/history/#event-116) in 852 A.Di. The introduction date of the rank system is unknown.
+
+## Historical titles
+
+[Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/) held the title of first Grand Marshal following the foundation of the Sphere. The historical title is distinct from the documented contemporary commissioned grade chart.

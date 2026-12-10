@@ -1876,3 +1876,10 @@ assert.match(await sourceArticle('second-loretician-archon-war'),/1612 to 1620 A
 assert.match(await sourceArticle('levina-lorkurt'),/first domestically produced Archon tank/);
 assert.match(await sourceArticle('elara-renn'),/received the Silver Lantern/);
 assert.match(await sourceArticle('maereth-voss'),/not an official military rank/);
+
+// AF12.2 — author-directed military personalities.
+const addedPersonalitiesAF12=await sourceArticle('archon-military-historical-figures');
+for(const id of ["lorraine-voltrune","samuel-tarson","ferida-korilane"]) assert.ok(addedPersonalitiesAF12.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('lorraine-voltrune'),/first Grand Marshal of the Archon Sphere/);
+assert.match(await sourceArticle('samuel-tarson'),/following the \[Second Loretician–Archon War\]/);
+assert.match(await sourceArticle('ferida-korilane'),/standard Armoured Company command appointment remains Captain/);

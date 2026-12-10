@@ -26,6 +26,8 @@ related:
   - archon-military-training-and-education
   - archon-armoured-vehicles
   - archon-land-forces
+  - samuel-tarson
+  - ferida-korilane
 ---
 **Archon infantry doctrine** is the established infantry tradition of the [Archon Sphere](/Galatonia/articles/archon-sphere/), characterised by the complementary principles of sustained firepower and manoeuvre. Its organisational identity rests upon the platoon as the smallest formal tactical unit and the division of responsibilities between Riflemen Teams and Heavy Gun Teams.
 
@@ -72,3 +74,7 @@ The [First Loretician–Archon War](/Galatonia/history/#event-140) and the subse
 The development of combined-arms operations in 1618 A.Di., the postwar debates over modern warfare and the mechanised arms race provide broader context for the military institutions of 1762 A.Di.
 
 The precise date of adoption of the contemporary doctrine and platoon organisation remains unknown.
+
+## Military intellectual debate
+
+[Samuel Tarson](/Galatonia/articles/samuel-tarson/) became a leading theorist after the Second Loretician–Archon War, examining the relationship between industrial change and military institutions. [Ferida Korilane](/Galatonia/articles/ferida-korilane/) advocates greater professional recognition of armour within the Land Forces. Their writings form part of professional debate, not a replacement for established doctrine.

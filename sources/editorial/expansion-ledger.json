@@ -447,7 +447,8 @@
         "archon-officer-career-development",
         "archon-land-forces-training-establishments",
         "archon-military-honours-and-decorations",
-        "archon-campaign-and-service-medals"
+        "archon-campaign-and-service-medals",
+        "lorraine-voltrune"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -509,7 +510,8 @@
         "archon-maritime-training-establishments",
         "archon-enlisted-career-progression",
         "archon-officer-career-development",
-        "archon-land-forces-training-establishments"
+        "archon-land-forces-training-establishments",
+        "samuel-tarson"
       ],
       "workPackage": "E01 A08",
       "sources": [
@@ -679,7 +681,8 @@
         "fx-08-feather",
         "fx-16-lantern",
         "fx-21-atlas",
-        "archon-military-manufacturers"
+        "archon-military-manufacturers",
+        "ferida-korilane"
       ],
       "workPackage": "E01 A09.2-armour",
       "sources": [
@@ -721,7 +724,8 @@
         "archon-armed-forces",
         "archon-infantry-battalion",
         "military-institutions",
-        "archon-artillery-battalion"
+        "archon-artillery-battalion",
+        "ferida-korilane"
       ],
       "workPackage": "E01 A09.2-battalion-framework",
       "sources": [
@@ -3179,7 +3183,10 @@
         "celene-arkwright",
         "dorren-feldrik",
         "elara-renn",
-        "mira-dalen"
+        "mira-dalen",
+        "lorraine-voltrune",
+        "samuel-tarson",
+        "ferida-korilane"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3231,7 +3238,8 @@
         "celene-arkwright",
         "levina-lorkurt",
         "archon-campaign-and-service-medals",
-        "first-loretician-archon-war"
+        "first-loretician-archon-war",
+        "samuel-tarson"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3246,6 +3254,79 @@
       ],
       "withheld": [
         "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ]
+    },
+    "lorraine-voltrune": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "archon-general-headquarters",
+        "archon-military-personnel-and-recruitment",
+        "archon-military-ranks-and-uniforms",
+        "archon-armed-forces"
+      ],
+      "workPackage": "AF12.2 — author-directed military personalities",
+      "sources": [
+        {
+          "source": "Author direction AF12.2",
+          "decision": "Elf Matriarch, first Grand Marshal following formation of Sphere, spearheaded inclusion and racial equality."
+        },
+        {
+          "source": "Delegated development",
+          "decision": "Expanded biography, proposed written works, Voltrune maxim and doctrine name, institutional reception; historical title and prior company service interpreted conservatively."
+        }
+      ],
+      "withheld": [
+        "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
+      ]
+    },
+    "samuel-tarson": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "second-loretician-archon-war",
+        "archon-infantry-doctrine",
+        "archon-military-training-and-education"
+      ],
+      "workPackage": "AF12.2 — author-directed military personalities",
+      "sources": [
+        {
+          "source": "Author direction AF12.2",
+          "decision": "Lieutenant Samuel Tarson, leading modern war theorist after Second Loretician–Archon War."
+        },
+        {
+          "source": "Delegated development",
+          "decision": "Expanded biography, proposed written works, Voltrune maxim and doctrine name, institutional reception; historical title and prior company service interpreted conservatively."
+        }
+      ],
+      "withheld": [
+        "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
+      ]
+    },
+    "ferida-korilane": {
+      "section": "history",
+      "status": "placeholder",
+      "related": [
+        "archon-military-historical-figures",
+        "archon-armoured-battalion",
+        "archon-infantry-doctrine",
+        "archon-armoured-vehicles"
+      ],
+      "workPackage": "AF12.2 — author-directed military personalities",
+      "sources": [
+        {
+          "source": "Author direction AF12.2",
+          "decision": "Colonel Ferida Korilane, Elf, armoured-company background and regular advocate for armour."
+        },
+        {
+          "source": "Delegated development",
+          "decision": "Expanded biography, proposed written works, Voltrune maxim and doctrine name, institutional reception; historical title and prior company service interpreted conservatively."
+        }
+      ],
+      "withheld": [
+        "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
       ]
     }
   },

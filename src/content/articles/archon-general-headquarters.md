@@ -37,6 +37,7 @@ related:
   - archon-land-forces-training-establishments
   - archon-military-honours-and-decorations
   - fornstein-defence-house
+  - lorraine-voltrune
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -136,3 +137,7 @@ By 1762 A.Di., General Headquarters forms part of the established Archon militar
 ## Military premises
 
 [Fornstein Defence House](/Galatonia/articles/fornstein-defence-house/) forms part of the military's permanent premises. Facility administration remains distinct from formation command.
+
+## Founding military leadership
+
+[Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), an Elven Matriarch and the first Grand Marshal of the Sphere, spearheaded the practical implementation of racial equality and military inclusion following the foundation of the Archon Sphere in 852 A.Di. Her legacy is associated with professional common service rather than hereditary standing.

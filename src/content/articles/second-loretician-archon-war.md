@@ -15,6 +15,7 @@ related:
   - levina-lorkurt
   - archon-campaign-and-service-medals
   - first-loretician-archon-war
+  - samuel-tarson
 ---
 The **Second Loretician–Archon War** was an industrial military conflict between the Loretician Empire and the Archon Sphere from 1612 to 1620 A.Di. It exposed both powers to the demands of industrial warfare and accelerated the development of military aviation, tracked armoured vehicles and professional administration.
 
@@ -33,3 +34,7 @@ Archon's provisional alliance with the War Munition Bloc within the Cradle provi
 The war ended in 1620 A.Di. Subsequent reforms continued to shape military administration, industrial supply and professional education. [Maereth Voss](/Galatonia/articles/maereth-voss/) is remembered for her administrative thought, while the work of [Dr. Levina Lorkurt](/Galatonia/articles/levina-lorkurt/) contributed to the first indigenous Archon tank, which entered production in 1623 A.Di.
 
 The Iron War Service Medal commemorates qualifying recorded service in the conflict, while the Air War Clasp recognises qualifying aviation-related service during the 1616 A.Di. period. Detailed eligibility and dates of institution are not specified. These distinctions recognise service rather than automatically constituting gallantry awards.
+
+## Related military thinkers
+
+[Samuel Tarson](/Galatonia/articles/samuel-tarson/) contributed to professional discussion of military organisation and technological change.

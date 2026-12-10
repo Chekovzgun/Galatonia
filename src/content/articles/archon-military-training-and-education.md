@@ -20,6 +20,7 @@ related:
   - archon-enlisted-career-progression
   - archon-officer-career-development
   - archon-land-forces-training-establishments
+  - samuel-tarson
 ---
 **Archon military training and education** comprises the institutions and professional standards through which the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) prepare personnel for military service. The system combines common military education, branch-specific qualifications and continuing professional development. [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) oversees institutional standards and doctrine, while the individual services administer preparation for their professional occupations.
 
@@ -96,3 +97,7 @@ The professional qualifications of logistical, engineering, medical and communic
 The educational system operates within the constitutional and professional framework of the Armed Forces. GHQ oversees common standards, officer suitability and inter-service coordination. The service authorities administer their own instructional establishments and report professional requirements through the national military institution.
 
 The distinction between common standards and branch qualifications allows the military to retain a unified professional identity without imposing a single educational programme upon every occupation.
+
+## Related military thinkers
+
+[Samuel Tarson](/Galatonia/articles/samuel-tarson/) contributed to professional discussion of military organisation and technological change.

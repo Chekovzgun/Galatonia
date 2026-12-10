@@ -58,6 +58,7 @@ related:
   - archon-military-historical-figures
   - first-loretician-archon-war
   - second-loretician-archon-war
+  - lorraine-voltrune
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/), responsible for the defence of its territory, sovereignty and national interests. Comprising the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/), the Armed Forces operate under the constitutional authority of the Matriarch Council, with [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) overseeing military administration, mobilisation and coordination between the three services.
 
@@ -310,3 +311,7 @@ The permanent premises supporting national administration, training and the thre
 ## Historical accounts
 
 [Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/), [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/), [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) provides further historical context for the associated personnel, formations and military development.
+
+## Founding military leadership
+
+[Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), an Elven Matriarch and the first Grand Marshal of the Sphere, spearheaded the practical implementation of racial equality and military inclusion following the foundation of the Archon Sphere in 852 A.Di. Her legacy is associated with professional common service rather than hereditary standing.

@@ -918,6 +918,40 @@
       "withheld": [
         "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
       ]
+    },
+    "AF12.2": {
+      "status": "three author-directed historical personalities implemented",
+      "newArticles": [
+        "lorraine-voltrune",
+        "samuel-tarson",
+        "ferida-korilane"
+      ],
+      "revisedArticles": [
+        "archon-military-historical-figures",
+        "archon-general-headquarters",
+        "archon-military-personnel-and-recruitment",
+        "archon-military-ranks-and-uniforms",
+        "archon-armed-forces",
+        "second-loretician-archon-war",
+        "archon-infantry-doctrine",
+        "archon-military-training-and-education",
+        "archon-armoured-battalion",
+        "archon-armoured-vehicles"
+      ],
+      "authorDecisions": [
+        "Lorraine Voltrune, Elf Matriarch, first Grand Marshal after foundation of the Archon Sphere; spearheaded inclusion and racial equality.",
+        "Lieutenant Samuel Tarson, leading modern war theorist after Second Loretician–Archon War.",
+        "Colonel Ferida Korilane, Elf, armoured-company background, regularly advocates importance of armour."
+      ],
+      "decisions": [
+        "Historical Grand Marshal title provisionally interpreted as an appointment; existing modern officer rank chart unchanged.",
+        "Tarson's proposed works and later reception; no assumed race or lifespan.",
+        "Korilane's company service interpreted as earlier career; current rank Colonel; proposed writings do not supersede established doctrine.",
+        "Voltrune Doctrine of Common Service and attributed maxim newly proposed, not recovered canon."
+      ],
+      "withheld": [
+        "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
+      ]
     }
   }
 }

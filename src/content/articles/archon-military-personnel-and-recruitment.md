@@ -25,6 +25,7 @@ related:
   - archon-land-forces-training-establishments
   - archon-military-honours-and-decorations
   - archon-campaign-and-service-medals
+  - lorraine-voltrune
 ---
 **Archon military personnel and recruitment** encompasses the professional service arrangements of the land, maritime and aerial branches of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The regular establishment recruits volunteers through contractual service, offering remuneration, signing bonuses, educational opportunities and welfare benefits. Enlisted personnel and commissioned officers enter distinct professional career pathways within a common multiracial military institution.
 
@@ -100,3 +101,7 @@ Further detail on military recognition appears in [Archon Military Honours and D
 The ordinary conclusion of a five-year enlisted contract provides personnel with a choice between leaving the regular military establishment and seeking a further contract. Officers likewise fulfil their applicable service obligations, including additional educational bonds where these apply. Personnel administration records the completion of obligations and processes subsequent service or release.
 
 The regular contractual recruitment system is distinct from GHQ's responsibility for national mobilisation. The existence of voluntary regular service does not in itself determine the constitutional arrangements applicable to wartime mobilisation.
+
+## Founding military leadership
+
+[Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), an Elven Matriarch and the first Grand Marshal of the Sphere, spearheaded the practical implementation of racial equality and military inclusion following the foundation of the Archon Sphere in 852 A.Di. Her legacy is associated with professional common service rather than hereditary standing.

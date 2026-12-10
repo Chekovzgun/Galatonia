@@ -19,6 +19,7 @@ related:
   - archon-infantry-battalion
   - military-institutions
   - archon-artillery-battalion
+  - ferida-korilane
 ---
 The **Archon Armoured Battalion** is a specialised formation of a principal [Archon Regiment](/Galatonia/articles/archon-regiment/). It administers the indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition within the infantry-heavy land establishment. Its permanent organisation distinguishes vehicle personnel, accompanying riflemen and supporting technical personnel. Its equipment belongs to the F designation of Archon military nomenclature. The core domestic Fa tanks are complemented by Fc tanks procured from other nations and Fx experimental vehicles retained in specialised service. The classification does not establish a uniform allocation of each category to every battalion. The prevalent infantry-support character of Archon armour is reflected in the widespread use of anti-personnel field guns and short-barrelled, short-range cannons on its fighting vehicles.
 
@@ -86,3 +87,7 @@ Vehicle and technical qualifications remain distinct from military grade. Battal
 The regiment may incorporate an Armoured Battalion alongside an [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) or other specialised formations. The combination varies between principal regiments.
 
 The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.
+
+## Related military thinkers
+
+[Ferida Korilane](/Galatonia/articles/ferida-korilane/) contributed to professional discussion of military organisation and technological change.

@@ -17,6 +17,9 @@ related:
   - dorren-feldrik
   - elara-renn
   - mira-dalen
+  - lorraine-voltrune
+  - samuel-tarson
+  - ferida-korilane
 ---
 The **distinguished personnel of the Archon Armed Forces** include officers, enlisted personnel and civilian contributors whose work is remembered in the military's historical records. Professional achievement encompasses command, administration, technical education, aviation, inland maritime service and the preservation of life.
 
@@ -31,6 +34,10 @@ The **distinguished personnel of the Archon Armed Forces** include officers, enl
 | [Dorren Feldrik](/Galatonia/articles/dorren-feldrik/) | Not documented | Master Sergeant; technical specialist |
 | [Elara Renn](/Galatonia/articles/elara-renn/) | Not documented | Second Sergeant; military medical specialist |
 | [Mira Dalen](/Galatonia/articles/mira-dalen/) | 1644–1715 A.Di. | Captain; maritime officer |
+
+| [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/) | Not documented | First Grand Marshal; military integration and racial equality |
+| [Samuel Tarson](/Galatonia/articles/samuel-tarson/) | Not documented | Lieutenant; modern military theorist |
+| [Ferida Korilane](/Galatonia/articles/ferida-korilane/) | Not documented | Colonel; armoured forces advocate |
 
 The collection distinguishes civilian contributors from commissioned and enlisted service. Dr. Levina Lorkurt's research at the Fornstein University of Science does not establish that she held military rank. Distinctions and historical reputation do not confer hereditary privileges or automatic promotion.
 
