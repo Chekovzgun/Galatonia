@@ -35,6 +35,7 @@ related:
   - archon-waterway-commands
   - archon-officer-career-development
   - archon-land-forces-training-establishments
+  - archon-military-honours-and-decorations
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -84,6 +85,8 @@ The regular Armed Forces recruit through voluntary contractual service. Enlisted
 GHQ maintains common standards of recruit education, professional qualifications, leadership preparation and continuing military education. Branch authorities administer their own instructional establishments and identify occupational requirements. GHQ reviews institutional experience and educational deficiencies, coordinating revisions to common standards and doctrine with the services. The [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) system distinguishes professional preparation from military grade and appointment.
 
 Common officer standards and land-service instructional oversight are described further in [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/) and [Archon Land Forces Training Establishments](/Galatonia/articles/archon-land-forces-training-establishments/).
+
+Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/).
 
 ## Personnel integration
 

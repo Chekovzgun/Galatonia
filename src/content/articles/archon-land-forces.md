@@ -37,6 +37,7 @@ related:
   - fx-16-lantern
   - fx-21-atlas
   - archon-land-forces-training-establishments
+  - archon-formation-honours
 ---
 The **Archon Land Forces** are the land warfare branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) and form the foundation of the Sphere's military power. Characterised by a longstanding emphasis on infantry, the Land Forces combine conventional infantry formations with armour, artillery, military engineering and a dedicated network of logistical and medical support.
 
@@ -133,6 +134,8 @@ The army recruits through the common voluntary contractual system of the Armed F
 The Land Forces maintain occupational qualifications appropriate to infantry, engineering, armour, artillery, administration and technical support. These qualifications are distinct from military rank. Training and personnel administration follow common GHQ standards, with branch-specific professional preparation.
 
 The [Archon Land Forces Training Establishments](/Galatonia/articles/archon-land-forces-training-establishments/) provide the branch-specific preparation required for land-service occupations.
+
+Further detail on military recognition appears in [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).
 
 ## Equipment
 

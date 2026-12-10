@@ -29,6 +29,7 @@ related:
   - archon-waterway-commands
   - archon-river-stations
   - archon-maritime-training-establishments
+  - archon-formation-honours
 ---
 The **Archon Maritime Forces** are the inland-waterway service branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for military waterborne transportation, patrol, engineering support and the administration of inland military vessels. Descended from the waterborne capabilities of the Arkos Imperial Formations, the service developed alongside the reconstruction and industrialisation of the Archon military. By 1762 A.Di., its fleet consists of patrol craft, transports, tugs, barges and specialist engineering vessels, supported by permanent shore establishments under the national coordination of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).
 
@@ -126,3 +127,5 @@ The service's professional leadership administers military watercraft and inland
 The Maritime Forces maintain a distinct institutional identity while supporting the wider Armed Forces. Their geographical remit reflects the continental position of the Archon Sphere and the separate political authority of neighbouring riverine and maritime civilisations.
 
 The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.
+
+Further detail on military recognition appears in [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).

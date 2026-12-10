@@ -19,6 +19,9 @@ related:
   - arkos-empire
   - archon-general-headquarters
   - military-institutions
+  - archon-military-honours-and-decorations
+  - archon-campaign-and-service-medals
+  - archon-formation-honours
 ---
 **Archon military identity and traditions** encompass the common professional culture of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), their historical inheritance and the institutional symbols through which personnel identify with the military. The land, maritime and aerial branches possess distinct professional responsibilities within a unified national institution.
 
@@ -67,6 +70,8 @@ The historical reconstruction of the military informs the professional education
 Commemorative observances and institutional histories preserve the memory of earlier service personnel and the military's transformation. Formation records distinguish historical inheritance from present-day appointments. Recognition of service, professional accomplishment and individual distinction belongs to the common institutional culture; such recognition is distinct from military promotion.
 
 The military's traditions are shared across its service branches, while individual formations and establishments retain their own professional histories. These arrangements do not establish a uniform ceremonial practice for every branch or formation.
+
+Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/) and [Archon Campaign and Service Medals](/Galatonia/articles/archon-campaign-and-service-medals/) and [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).
 
 ## Education and continuity
 

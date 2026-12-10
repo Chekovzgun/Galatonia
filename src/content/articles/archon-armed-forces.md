@@ -52,6 +52,7 @@ related:
   - archon-military-identity-and-traditions
   - archon-land-forces
   - archon-enlisted-career-progression
+  - archon-military-honours-and-decorations
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/), responsible for the defence of its territory, sovereignty and national interests. Comprising the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/), the Armed Forces operate under the constitutional authority of the Matriarch Council, with [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) overseeing military administration, mobilisation and coordination between the three services.
 
@@ -280,6 +281,8 @@ Enlisted and commissioned personnel maintain separate shoulder insignia within t
 The [rank and uniform system](/Galatonia/articles/archon-military-ranks-and-uniforms/) distinguishes enlisted personnel from commissioned officers. Enlisted shoulder epaulettes employ downward chevrons, a golden circle and upper rockers; the Sergeant Major of the Army instead bears a star with an oak wreath. The Company Sergeant Major retains Master Sergeant shoulder insignia with a separate tunic pin. Commissioned officers are divided into Junior Officers (2LT–CPT), Field Officers (MAJ–COL) and General Officers (BGEN–GEN), using golden bars, stars and stars with oak leaves respectively.
 
 Enlisted infantry wear steel helmets, while officers' field uniform includes a folded visorless cap. Body armour is not standard issue for the ordinary infantry rifleman. Specialist occupations possess their own professional equipment requirements.
+
+Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/).
 
 ## Institutional scope
 

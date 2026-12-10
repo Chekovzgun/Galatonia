@@ -23,6 +23,8 @@ related:
   - archon-enlisted-career-progression
   - archon-officer-career-development
   - archon-land-forces-training-establishments
+  - archon-military-honours-and-decorations
+  - archon-campaign-and-service-medals
 ---
 **Archon military personnel and recruitment** encompasses the professional service arrangements of the land, maritime and aerial branches of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The regular establishment recruits volunteers through contractual service, offering remuneration, signing bonuses, educational opportunities and welfare benefits. Enlisted personnel and commissioned officers enter distinct professional career pathways within a common multiracial military institution.
 
@@ -90,6 +92,8 @@ The common [Archon military identity](/Galatonia/articles/archon-military-identi
 GHQ establishes common personnel standards, assesses officer suitability and oversees appointments within the military's constitutional framework. The service authorities administer recruitment and occupational qualifications appropriate to their branches. Personnel records distinguish military grade, professional qualifications, appointments and contractual obligations.
 
 The reconstructed military imposes no racial bars on entry to a service branch or attainment of commissioned rank. GHQ monitors racial representation within formations, departments and branches to prevent the development of exclusive enclaves. The practice is widely understood within the Sphere but not publicly communicated by GHQ. Representation is managed through discretion rather than fixed racial quotas, recognising that recruitment patterns and professional interests may produce natural demographic concentrations.
+
+Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/) and [Archon Campaign and Service Medals](/Galatonia/articles/archon-campaign-and-service-medals/).
 
 ## Completion of service
 

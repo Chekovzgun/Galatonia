@@ -1836,3 +1836,10 @@ assert.match(officerAF08,/2LT, 1LT, LT, CPT/);
 assert.match(officerAF08,/MAJ, LTC, COL/);
 assert.match(officerAF08,/BGEN, MGEN, LTGEN, GEN/);
 assert.match(await sourceArticle('archon-land-forces-training-establishments'),/rather than a universal school organisation or a prescribed course timetable/);
+
+// AF09 — personal, service and collective honours.
+const honoursAF09=await sourceArticle('archon-military-honours-and-decorations');
+assert.match(honoursAF09,/Aureate Shield is the highest gallantry decoration/);
+assert.match(honoursAF09,/A decoration confers neither military rank nor hereditary privilege/);
+assert.match(await sourceArticle('archon-campaign-and-service-medals'),/honourable completion of an initial five-year service obligation/);
+assert.match(await sourceArticle('archon-formation-honours'),/belong to the recognised formation rather than its commander alone/);

@@ -34,6 +34,7 @@ related:
   - archon-maritime-flotillas-and-detachments
   - archon-enlisted-career-progression
   - archon-officer-career-development
+  - archon-military-honours-and-decorations
 ---
 **Archon military ranks and uniforms** identify grades and appointments within the military institutions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Enlisted personnel and commissioned officers use distinct insignia systems, with ranks displayed upon shoulder epaulettes.
 
@@ -92,6 +93,8 @@ Field uniforms distinguish enlisted personnel from commissioned officers.
 ## Common emblem and appointment distinctions
 
 The common emblem incorporates two crossed swords beneath a golden shield bearing an oak wreath and central star. Its identifying function is distinct from the shoulder insignia of a particular grade and the separate tunic pin of the Company Sergeant Major. The [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) article describes the broader institutional context.
+
+Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/).
 
 ## Entry and professional advancement
 

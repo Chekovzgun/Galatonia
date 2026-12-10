@@ -354,7 +354,8 @@
         "archon-aerial-squadrons-and-flights",
         "archon-aviation-groups",
         "archon-air-station-establishments",
-        "archon-aviation-training-establishments"
+        "archon-aviation-training-establishments",
+        "archon-formation-honours"
       ],
       "workPackage": "E01 A05",
       "sources": [
@@ -406,7 +407,8 @@
         "archon-maritime-flotillas-and-detachments",
         "archon-waterway-commands",
         "archon-river-stations",
-        "archon-maritime-training-establishments"
+        "archon-maritime-training-establishments",
+        "archon-formation-honours"
       ],
       "workPackage": "E01 A06",
       "sources": [
@@ -439,7 +441,9 @@
         "richvern-military-academy",
         "archon-enlisted-career-progression",
         "archon-officer-career-development",
-        "archon-land-forces-training-establishments"
+        "archon-land-forces-training-establishments",
+        "archon-military-honours-and-decorations",
+        "archon-campaign-and-service-medals"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -785,7 +789,10 @@
         "archon-sphere",
         "arkos-empire",
         "archon-general-headquarters",
-        "military-institutions"
+        "military-institutions",
+        "archon-military-honours-and-decorations",
+        "archon-campaign-and-service-medals",
+        "archon-formation-honours"
       ],
       "workPackage": "E01 A10",
       "sources": [
@@ -832,7 +839,8 @@
         "fx-08-feather",
         "fx-16-lantern",
         "fx-21-atlas",
-        "archon-land-forces-training-establishments"
+        "archon-land-forces-training-establishments",
+        "archon-formation-honours"
       ],
       "workPackage": "AF02",
       "sources": [
@@ -2320,6 +2328,81 @@
       ],
       "withheld": [
         "Exact course durations, promotion intervals, mandatory time-in-grade, named schools other than Richvern, founding dates, salaries, promotion quotas and new military grades remain unspecified. No alteration to established service bonds, ranks, formations or constitutional authority."
+      ]
+    },
+    "archon-military-honours-and-decorations": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-identity-and-traditions",
+        "archon-general-headquarters",
+        "archon-military-ranks-and-uniforms",
+        "archon-military-personnel-and-recruitment",
+        "archon-campaign-and-service-medals",
+        "archon-formation-honours"
+      ],
+      "workPackage": "AF09 — honours and distinctions",
+      "sources": [
+        {
+          "source": "E01 Archon identity, historical reconstruction, constitutional authority and personnel canon",
+          "decision": "Preserve merit, common grades, racial equality and distinction between award and appointment."
+        },
+        {
+          "source": "Delegated AF09 development",
+          "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+        }
+      ],
+      "withheld": [
+        "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
+      ]
+    },
+    "archon-campaign-and-service-medals": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-honours-and-decorations",
+        "archon-military-identity-and-traditions",
+        "archon-military-personnel-and-recruitment"
+      ],
+      "workPackage": "AF09 — honours and distinctions",
+      "sources": [
+        {
+          "source": "E01 Archon identity, historical reconstruction, constitutional authority and personnel canon",
+          "decision": "Preserve merit, common grades, racial equality and distinction between award and appointment."
+        },
+        {
+          "source": "Delegated AF09 development",
+          "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+        }
+      ],
+      "withheld": [
+        "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
+      ]
+    },
+    "archon-formation-honours": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-honours-and-decorations",
+        "archon-military-identity-and-traditions",
+        "archon-land-forces",
+        "archon-aerial-forces",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF09 — honours and distinctions",
+      "sources": [
+        {
+          "source": "E01 Archon identity, historical reconstruction, constitutional authority and personnel canon",
+          "decision": "Preserve merit, common grades, racial equality and distinction between award and appointment."
+        },
+        {
+          "source": "Delegated AF09 development",
+          "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+        }
+      ],
+      "withheld": [
+        "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
       ]
     }
   },
