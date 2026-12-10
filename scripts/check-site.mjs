@@ -2242,3 +2242,9 @@ assert.match(as022House,/female High Elven members of the Imperial House/);
 assert.match(as022House,/unwritten political convention/);
 assert.match(as022Gov,/declarations of war, significant changes to imperial taxation/);
 assert.match(await sourceArticle('twelve-founding-clans'),/^title: "Twelve Great Clans of Arkos"$/m);
+
+// AS02.3: distinguish initial mobility from later entrenched economic disparities.
+const as023=await sourceArticle('veyrath-system');
+for(const stage of ['Administrative stratification','Institutional stratification','Socioeconomic stratification','Entrenched racial inequality']) assert.ok(as023.includes(stage));
+assert.match(as023,/not universally enslaved or bound to the land/);
+assert.match(as023,/disparities produced by the system/);

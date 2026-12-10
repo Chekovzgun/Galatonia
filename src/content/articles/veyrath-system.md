@@ -46,6 +46,27 @@ Gnomes and Dwarves entered the imperial order under different historical circums
 
 Negotiated commercial and residency arrangements recognised established trade, specialised expertise and independent connections, contributing to the intermediate position of Gnomes and Dwarves. Their arrangements were not necessarily identical. Early Gnomish negotiations involved individuals, communities, enterprises and unions, not a mature Cradle Parliament acting as a sovereign government. Dwarven acceptance of their own residency terms did not imply endorsement of Human subordination; their support for Human self-determination remained part of Dwarven historical tradition.
 
+## Political status and economic mobility
+
+In its earlier form, the Veyrath System distinguished legal and political standing from individual wealth and occupation. Human subjects were not universally enslaved or bound to the land: some could establish independent livelihoods in commerce, crafts, agriculture or professional service. A prosperous member of a lower stratum could possess greater wealth than an inhabitant of a higher stratum without acquiring equivalent political rights. Early inequality was nevertheless real, and local obligations and freedom varied between Castle domains.
+
+Over the imperial period, institutional restrictions increasingly narrowed the opportunities available to lower strata. Eligibility for public office, military commissions and professional advancement, together with unequal access to education, property and economic opportunities, produced widening disparities in income, wealth and social position. These barriers did not arise everywhere at once, nor did they eliminate all individual exceptions. The existing record does not establish identical restrictions or the precise statutes governing each domain.
+
+## The reproduction of racial inequality
+
+The development of the system may be understood through four overlapping tendencies.
+
+| Development | Social consequences |
+| --- | --- |
+| Administrative stratification | Unequal obligations and privileges, with comparatively flexible economic mobility. |
+| Institutional stratification | Racial status increasingly constrains access to positions, resources and opportunities. |
+| Socioeconomic stratification | Accumulated barriers widen disparities in income, wealth and social position between populations. |
+| Entrenched racial inequality | Racial stigma and racism reinforce institutional restrictions; resulting disparities are used to justify the existing hierarchy. |
+
+Over successive generations, the consequences of restricted opportunity became grounds for further discrimination. Lower-stratum populations were disproportionately represented among poorer and dependent communities, while access to influential positions and resources reinforced the advantages of the higher strata. Some inhabitants came to interpret the disparities produced by the system as evidence of inherent racial differences, rather than recognising their institutional origins. Such prejudice was not an inevitable attribute of every member of a higher stratum, and opposition to the hierarchy could arise within the Elven aristocracy itself.
+
+The original administrative rationale therefore cannot account for the entire later history of the Veyrath System. Political stratification increasingly shaped economic circumstances and social identities, which in turn reinforced the governing hierarchy. By the later imperial period, legal reform alone confronted deeply established material inequalities and social prejudices.
+
 ## From administrative hierarchy to entrenched inequality
 
 Human defenders fought alongside Elves during the Age of Catastrophe, but the Great Peace of 1 B.A. left their demands for political recognition incompletely addressed. Veyrath's victory and imperial formalisation reinforced unequal status even where a subject's wealth, occupation or service differed from those of their ancestors.

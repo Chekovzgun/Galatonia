@@ -3439,6 +3439,10 @@
         {
           "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
           "decision": "Existing chronology anchors retained; regional history expanded."
+        },
+        {
+          "source": "Author clarification in Phase VI, AS02.3",
+          "decision": "Initially more flexible occupation and economic mobility coexist with unequal political standing. Increasing institutional hard stops, racial stigma and racism progressively produce wide income and social disparities that reinforce stratification."
         }
       ],
       "withheld": [
@@ -4010,6 +4014,23 @@
       ],
       "withheld": [
         "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
+      ]
+    },
+    "AS02.3": {
+      "newArticles": [],
+      "revisedArticles": [
+        "veyrath-system",
+        "arkos-empire",
+        "government-of-arkos"
+      ],
+      "sources": [
+        {
+          "source": "Author clarification in Phase VI, AS02.3",
+          "decision": "Initially more flexible occupation and economic mobility coexist with unequal political standing. Increasing institutional hard stops, racial stigma and racism progressively produce wide income and social disparities that reinforce stratification."
+        }
+      ],
+      "withheld": [
+        "Specific statutes, dates of individual restrictions, quantified income gaps and domain-by-domain practices remain unspecified; overlapping stages are an analytical framework rather than dated historical events."
       ]
     }
   }

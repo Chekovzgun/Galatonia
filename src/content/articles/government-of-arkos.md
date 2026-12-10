@@ -49,6 +49,8 @@ The Twelve Great Clans possessed a privileged political position within the aris
 
 The Imperial House's customary marriages into the Great Clans reinforced its dynastic links with the founding families. The political settlement depended on their cooperation, even when their interests diverged. A Matriarch seeking major reform could encounter resistance from Clans whose authority or privileges would be affected.
 
+The distinction between noble rank, racial status and economic standing became increasingly consequential. Over successive generations, institutional restrictions on lower strata widened material and social disparities. Racial prejudice could then reinforce the very restrictions that had produced those disparities. Imperial reform consequently threatened established advantages as well as formal political arrangements.
+
 ## Civil wars and constitutional succession
 
 The First Arkos Civil War (376–430 A.Di.) exposed tensions over taxation, racial privilege and political authority. Subsequent civil wars challenged an imperial order whose institutions protected both aristocratic and racial privileges. The opposition was not exclusively Human; Gnomish, Dwarven and Elven reformist interests also contributed to the final struggle.

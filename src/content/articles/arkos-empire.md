@@ -73,6 +73,8 @@ Human communities occupied the lowest position within the imperial order. Their 
 
 The [Veyrath System](/Galatonia/articles/veyrath-system/) began as a three-tier administrative framework for scarce resources and distinct populations. Its imperial formalisation incorporated Gnomish and Dwarven communities into an intermediate position. Hereditary and legal restrictions entrenched inequality; the original administrative rationale does not erase those consequences.
 
+Racial status did not initially dictate every subject's occupation or wealth. Over time, institutional barriers to opportunity widened disparities in income, social position and economic mobility, while racial stigma and prejudice reinforced the restrictions that produced them. The hierarchy thus developed from an administrative and political framework into a more deeply entrenched socioeconomic order. Variation between domains and individual exceptions persisted.
+
 ## Imperial Formations
 
 The Imperial Formations were closely associated with the nobility and peerage of the castle system. Leadership positions were predominantly held by Elves, while other peoples generally served in the lower enlisted ranks. Most officers traced their lineage to the aristocracy, and purchased appointments were common, although the system also produced capable and experienced officers. Enlisted personnel assisted rebel movements during the civil wars, prompting successive concessions that provisionally opened selected appointments to non-Elves.
