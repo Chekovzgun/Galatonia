@@ -2204,3 +2204,18 @@ for(const record of [...le096.edits,...le096.integrations]) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
   for(const event of record.events) assert.ok(le096Events.some(e=>e.id===event));
 }
+
+
+// LE09.7: preserve the contemporary geopolitical overview and chronology.
+const le097=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-present.json',import.meta.url),'utf8'));
+const le097Source=await sourceArticle(le097.article);
+const le097Body=le097Source.split(/^---$/m)[2];
+assert.deepEqual(le097Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le097.originalHeadings);
+for(const link of [...le097.originalLinks,...le097.newContextualLinks]) assert.ok(le097Source.includes(link));
+const le097Timeline=JSON.parse(await readFile(new URL('../'+le097.chronologySource,import.meta.url),'utf8'));
+const le097Events=Array.isArray(le097Timeline)?le097Timeline:le097Timeline.events;
+for(const record of [...le097.edits,...le097.integrations]) {
+  assert.ok(le097Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le097Events.some(e=>e.id===event));
+}

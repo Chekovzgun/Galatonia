@@ -1,0 +1,274 @@
+{
+  "baseline": "833e5c75676280d6ce0311afe853278cd98267fa",
+  "article": "galatonia-in-1762",
+  "before": 739,
+  "after": 1579,
+  "edits": [
+    {
+      "original": "In **1762 A.Di.**, approximately 8,760 years after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.",
+      "replacement": "In **1762 A.Di.**, approximately 8,760 years after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.\n\nNo single civilisation governs the Known World. Its principal continental region contains imperial states, republics, autonomous subterranean cities, a small Human kingdom and the Gnomish communities of the Cradle. Oceanic Mermaid rulers govern maritime territories and coastal possessions, while River Mermaid Matriarchies inhabit inland waterways. The [Uneasy Peace](/Galatonia/history/#event-199) of 1761 A.Di. describes a period of relative political continuity despite longstanding rivalries. Railways, radio, magical computing and powered aircraft have transformed the ways in which communities communicate, travel and produce goods, without erasing their inherited cultures.",
+      "sources": [
+        "geography-of-the-known-world",
+        "science-and-technology",
+        "nations-and-civilisations"
+      ],
+      "events": [
+        "event-199"
+      ],
+      "reason": "Orient readers to the political, technological and historical present."
+    }
+  ],
+  "integrations": [
+    {
+      "placement": "## Geopolitical landscape\n",
+      "added": "The [regional atlas](/Galatonia/articles/atlas-of-the-known-world/) depicts the known continental region rather than the whole planet. The landlocked Archon Sphere occupies the centre, with the northern Loretician Empire, western Misan Republic, eastern Cradle and southeastern Algonian cities and Dwarven mountain settlements. Mesomaic coastal territories separate the Sphere from the southern ocean. These geographical relationships shape trade, communications and political interests; they do not correspond to an exclusive division of territory among the five peoples.",
+      "sources": [
+        "geography-of-the-known-world",
+        "archon-sphere",
+        "atlas-of-the-known-world"
+      ],
+      "events": [],
+      "limits": "No new borders, territorial claims or measurements.",
+      "after": true
+    },
+    {
+      "placement": "The Empire has fought two wars against the Archon Sphere and an armed conflict with Gnomish civilisation.",
+      "added": "The [Loretician Empire](/Galatonia/articles/loretician-empire/) retains powerful noble houses and a respected magical tradition. Its magical research includes geographical mana surveying, while Lumos specialists contribute to its intellectual and technical life. These associations do not imply that Lumos constitute a separate political state.",
+      "sources": [
+        "loretician-empire",
+        "mana-density-mapping",
+        "lumos"
+      ],
+      "events": [
+        "event-092"
+      ],
+      "limits": "No new political rights or claims of uniform belief.",
+      "after": true
+    },
+    {
+      "placement": "It maintains close ties with Algonia.",
+      "added": "The [Archon Sphere](/Galatonia/articles/archon-sphere/) combines elements of High Elven political tradition with the rejection of the racial hierarchy of Arkos. Fornstein, its capital, contains the Fornstein University of Science and Fornstein Defence House. The latter has served as the permanent premises of General Headquarters since its construction in 1538 A.Di.",
+      "sources": [
+        "archon-sphere",
+        "fornstein-defence-house"
+      ],
+      "events": [],
+      "limits": "No invented officeholders or civic institutions.",
+      "after": true
+    },
+    {
+      "placement": "Communities of the Thalassian Concord inhabit waterways within its geographical boundaries.",
+      "added": "The [Misan Republic](/Galatonia/articles/misan-republic/) elects a governing political party, which selects council presiders and the Presider. Commerce along the Misantha River remains important to its economy. Its shared waterways with the Concord bring terrestrial and aquatic communities into commercial relations and territorial disputes without establishing political subordination of the River Matriarchies.",
+      "sources": [
+        "misan-republic",
+        "thalassian-concord",
+        "misantha-river"
+      ],
+      "events": [
+        "event-107"
+      ],
+      "limits": "No new election procedures or territorial arrangements.",
+      "after": true
+    },
+    {
+      "placement": "Gnomish civilisation is distinguished by its competitive economic culture, engineering, golem technology and magical computing.",
+      "added": "The [Cradle Parliament](/Galatonia/articles/cradle-parliament/) coordinates collective interests and foreign diplomacy through specialist representation. Its influence depends upon professional expertise and voluntary deference rather than uniform territorial administration. Independent enterprises and associations remain important to the organisation of Gnomish industry.",
+      "sources": [
+        "cradle-parliament",
+        "gnomish-magi-technology"
+      ],
+      "events": [],
+      "limits": "No assertion of centralised sovereign government.",
+      "after": true
+    },
+    {
+      "placement": "Algonia is ideologically opposed to Gnomish culture and supports Human resistance movements within Gnomish territories.",
+      "added": "The history of the [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) connects Human self-determination with the loss of Sofogos coastal territories after the War of the Seas. Founded by Algion, the kingdom retains Rukia as both capital and an important holy city of Selemina. Its relationships with the Dwarven cities and Archon Sphere form part of the political circumstances sustaining its independence.",
+      "sources": [
+        "algonian-tri-city-kingdom",
+        "algion",
+        "seleminism"
+      ],
+      "events": [
+        "event-097"
+      ],
+      "limits": "No new treaties, trade figures or territorial claims.",
+      "after": true
+    },
+    {
+      "placement": "Human communities have also found refuge and adopted communal traditions in Dwarven cities.",
+      "added": "The [Dwarven City-States](/Galatonia/articles/dwarven-city-states/) govern themselves through local Councils of Elders. Their Council of City Elders addresses matters of common concern without abolishing the independence of individual cities. Underground railways connect elements of their industrial and residential environments, while surface settlements provide points of contact with other peoples.",
+      "sources": [
+        "dwarven-city-states",
+        "council-of-city-elders",
+        "dwarven-railways"
+      ],
+      "events": [],
+      "limits": "No universal law or invented transport routes.",
+      "after": true
+    },
+    {
+      "placement": "The Debate of the Worthy Challenger in 947 A.Di. reaffirmed that Humans may theoretically pursue challenges, subject to Mermaid-controlled authorisation.",
+      "added": "The [Mesomaic Matriarchy](/Galatonia/articles/mesomaic-matriarchy/) is governed by the Quintessa through a hierarchy of Hexadoras, Quadridoras and Matriarchs. Its underwater settlements employ cultivated biological infrastructure alongside selected industrial technologies. The coastal territories constitute an important part of its contemporary security policy; cultural integration of their Human inhabitants has not removed their political subordination.",
+      "sources": [
+        "mesomaic-matriarchy",
+        "mermaid-biological-technology",
+        "mesomaic-coastal-territories"
+      ],
+      "events": [
+        "event-185"
+      ],
+      "limits": "No new hierarchy, challenge rules or claims of Human equality.",
+      "after": true
+    },
+    {
+      "placement": "Its geographical interests are closely connected to the waterways of the Misan Republic.",
+      "added": "Unlike the Oceanic Matriarchy, the [Thalassian Concord](/Galatonia/articles/thalassian-concord/) has no permanent supreme ruler. Commercial relations, alliances and disputes reflect the circumstances of its individual communities. Their common political identity and the Confluence Assembly provide means of consultation while preserving the autonomy of each Matriarchy.",
+      "sources": [
+        "thalassian-concord"
+      ],
+      "events": [],
+      "limits": "No sovereign central government or Misan annexation.",
+      "after": true
+    },
+    {
+      "placement": "## Technology\n",
+      "added": "*Main article: [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/)*",
+      "sources": [
+        "science-and-technology"
+      ],
+      "events": [],
+      "limits": "Overview links to specialist coverage.",
+      "after": true
+    },
+    {
+      "placement": "Incantation, Formulaic Magic, Inked Magic and Faith Magic support varied technologies according to each civilisation's traditions.",
+      "added": "Different technologies serve different needs. Dwarven railways support underground industry and passenger movement, while road vehicles originated to meet surface transport requirements. Aux systems exchange writing and diagrams; radio transmits voice, and Gnomish optical systems provide live images in specialised remote operations. Stored mana enables applications beyond a practitioner's immediate reserves, but charging, regulation and access to supplies constrain its use. For the underlying disciplines, see [Magic and Mana of the Known World](/Galatonia/articles/magic-and-mana/).",
+      "sources": [
+        "dwarven-railways",
+        "automobiles",
+        "communications-technology",
+        "mana-containers",
+        "magic-and-mana"
+      ],
+      "events": [],
+      "limits": "No invented availability rates, travel speeds or universal access.",
+      "after": true
+    },
+    {
+      "placement": "Mesomaic maritime policy included the [Doctrine of Established Waters](/Galatonia/history/#event-185) of 1712 A.Di.",
+      "added": "The Doctrine of Established Waters marked a shift towards defending and administering existing Mesomaic possessions rather than continued expansion. Meanwhile, the arms race and later strategic competition increased the importance of military planning and industrial investment. Misan balances commercial interests against regional security concerns, while the Cradle's specialist Blocs coordinate common interests. Relative continuity since 1761 A.Di. does not imply the resolution of these rivalries.",
+      "sources": [
+        "mesomaic-matriarchy",
+        "misan-republic",
+        "cradle-parliament"
+      ],
+      "events": [
+        "event-185",
+        "event-186",
+        "event-195",
+        "event-199"
+      ],
+      "limits": "No predictions, invented conflicts or claim of universal peace.",
+      "after": true
+    },
+    {
+      "placement": "Military doctrine varies according to geography, industry and magical traditions.",
+      "added": "The [Mechanised Arms Race](/Galatonia/history/#event-186) increased the significance of motor vehicles, aircraft and radio communications in military modernisation. The same developments did not produce identical institutions: Misan's river geography and mercenary traditions differ from the Archon Sphere's organised land forces, while the Dwarven cities maintain locally organised defence. The [comparative equipment collection](/Galatonia/articles/military-technology-and-equipment/) documents these technological differences in greater detail.",
+      "sources": [
+        "military-institutions",
+        "misan-republic",
+        "archon-armed-forces",
+        "dwarven-communal-militias",
+        "military-technology-and-equipment"
+      ],
+      "events": [
+        "event-186"
+      ],
+      "limits": "No new force totals, operational doctrine or equipment.",
+      "after": true
+    },
+    {
+      "placement": "Elves include century-lived Elves and High Elves; Mermaids include Oceanic and River populations.",
+      "added": "The [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/) and subsequent movement of peoples help explain why cultural and political boundaries differ. Lumos communities participate in Loretician society, while Paradisians are found among several civilisations and Sofogos communities include those displaced by the loss of the League's coastal territories.\n\nReligious traditions similarly extend beyond political boundaries. High Elven reverence for the surviving World Tree Branches, the Gorgonian faith, the Paradisian Pantheon, Seleminism and the Mermaid Tidal Pantheon preserve distinct cultural associations. The Church of the One-Eyed Serpent spans Human and Mermaid communities. These associations do not imply universal adherence; see [Religion and Pantheons](/Galatonia/articles/religion-and-pantheons/) for their historical development.",
+      "sources": [
+        "great-human-diaspora",
+        "lumos",
+        "paradisians",
+        "sofogos",
+        "religion-and-pantheons"
+      ],
+      "events": [
+        "event-097"
+      ],
+      "limits": "No new religious demographics or universal adherence.",
+      "after": true
+    }
+  ],
+  "originalHeadings": [
+    "## Geopolitical landscape",
+    "### Loretician Empire",
+    "### Archon Sphere",
+    "### Misan Republic",
+    "### Cradle Parliament",
+    "### Algonian Tri-City Kingdom",
+    "### Dwarven city-states",
+    "### Mesomaic Matriarchy",
+    "### Thalassian Concord",
+    "## Former political entities",
+    "## International relations",
+    "## Technology",
+    "## Military development",
+    "## Peoples and society"
+  ],
+  "currentHeadings": [
+    "## Geopolitical landscape",
+    "### Loretician Empire",
+    "### Archon Sphere",
+    "### Misan Republic",
+    "### Cradle Parliament",
+    "### Algonian Tri-City Kingdom",
+    "### Dwarven city-states",
+    "### Mesomaic Matriarchy",
+    "### Thalassian Concord",
+    "## Former political entities",
+    "## International relations",
+    "## Technology",
+    "## Military development",
+    "## Peoples and society"
+  ],
+  "originalLinks": [
+    "/Galatonia/articles/military-institutions/",
+    "/Galatonia/articles/powered-aviation/",
+    "/Galatonia/history/#event-185",
+    "/Galatonia/history/#event-186",
+    "/Galatonia/history/#event-195",
+    "/Galatonia/history/#event-199"
+  ],
+  "newContextualLinks": [
+    "/Galatonia/articles/algonian-tri-city-kingdom/",
+    "/Galatonia/articles/archon-sphere/",
+    "/Galatonia/articles/atlas-of-the-known-world/",
+    "/Galatonia/articles/cradle-parliament/",
+    "/Galatonia/articles/dwarven-city-states/",
+    "/Galatonia/articles/great-human-diaspora/",
+    "/Galatonia/articles/loretician-empire/",
+    "/Galatonia/articles/magic-and-mana/",
+    "/Galatonia/articles/mesomaic-matriarchy/",
+    "/Galatonia/articles/military-technology-and-equipment/",
+    "/Galatonia/articles/misan-republic/",
+    "/Galatonia/articles/religion-and-pantheons/",
+    "/Galatonia/articles/science-and-technology/",
+    "/Galatonia/articles/thalassian-concord/"
+  ],
+  "originalTableRows": [],
+  "chronologySource": "src/data/timeline.json",
+  "decisions": [
+    "Preserve all original passages, headings, dates and metadata.",
+    "Use concise in-world descriptions and specialist destinations for contemporary political, technological and cultural context."
+  ],
+  "deferred": [
+    "Approved atlas and original artwork recovery",
+    "Unestablished population, economic output and current officeholders"
+  ]
+}
