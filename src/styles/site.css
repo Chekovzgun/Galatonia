@@ -359,3 +359,9 @@ footer > div { flex-wrap: wrap; }
 .article-body .prose p.article-hatnote { font: italic .88rem/1.5 var(--sans); color: var(--muted); padding-inline-start: .8rem; border-inline-start: 2px solid var(--line); margin: .45rem 0; }
 .article-hatnote a { color: var(--accent); text-underline-offset: .15em; }
 .article-body .prose p.article-hatnote + p:not(.article-hatnote) { margin-top: .85rem; }
+
+/* UX08 — section results retain the existing Pagefind theme and stable anchor links. */
+#search .pagefind-ui__result-nested { margin-inline-start: .85rem; padding-inline-start: .7rem; border-inline-start: 2px solid var(--line); }
+#search .pagefind-ui__result-link { overflow-wrap: anywhere; }
+#search mark { color: var(--ink); background: var(--tint); text-decoration: underline; text-underline-offset: .12em; }
+.article-body .prose :is(h2,h3,h4,h5,h6):target, .article-side h2:target { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .2em; }

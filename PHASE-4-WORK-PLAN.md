@@ -9,7 +9,7 @@ Baseline: Phase III, 270 articles, merge 1ad9ec2. Preserve canon, content, illus
 - UX05: main article and further information links — 44 explicit Markdown hatnotes across four flagship articles, linking existing registered related targets. Accessible without JavaScript; styling enhanced in browser. No prose removed. Implemented and validated after corrective commit (CI 48469993727).
 - UX06: flagship article condensation — conservative first pass across four articles; 10077 to 9125 Markdown body tokens. Exact table duplication checked against specialist catalogues, heading IDs and distinct links preserved. Full original passages retained in editorial ledger. Implemented and validated (CI 48470207226).
 - UX07: remove redundant prose with source-preservation checks — deeper pass on Armed Forces and Land Forces, 6474 to 5748 Markdown body tokens. Preserved all original headings, distinct links, table rows and frontmatter. Detailed originals and specialist destinations recorded in repetition ledger. Implemented; CI pending.
-- UX08: search and section navigation integration.
+- UX08: search and section navigation integration — enable Pagefind heading-level sub-results; retain existing index and article-level links. Fragment navigation reveals the relevant section, nested reference tables and infobox facts; real index and mobile browser tests added. Implemented; CI pending.
 - UX09: whole-site visual and functional testing.
 - UX10: release and production deployment following author approval.
 

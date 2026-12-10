@@ -326,4 +326,30 @@ const hasSide = Boolean(data.figure || facts.length);
     if (!/^(Main article|Further information): /.test(emphasis.textContent || '') || !emphasis.querySelector('a')) continue;
     paragraph.classList.add('article-hatnote');
   }
+  // UX08: search sub-results use the existing stable heading fragments.
+  // Reveal nested reference tables and facts as well as the parent section.
+  function revealSearchDestination() {
+    if (!location.hash) return;
+    let id: string;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    const target = document.getElementById(id);
+    if (!target || !target.closest('.article-layout')) return;
+    for (let node = target.parentElement; node; node = node.parentElement) {
+      if (node instanceof HTMLDetailsElement) node.open = true;
+    }
+    if (target.id === 'article-facts') {
+      document.querySelectorAll<HTMLDetailsElement>('.article-facts-more').forEach(panel => panel.open = true);
+    } else if (target instanceof HTMLHeadingElement && target.closest('.prose')) {
+      const depth = Number(target.tagName.slice(1));
+      const following = (node: Element) => Boolean(target.compareDocumentPosition(node) & Node.DOCUMENT_POSITION_FOLLOWING);
+      const boundary = Array.from(document.querySelectorAll<HTMLHeadingElement>('.prose h2, .prose h3, .prose h4, .prose h5, .prose h6'))
+        .find(heading => following(heading) && Number(heading.tagName.slice(1)) <= depth);
+      for (const table of document.querySelectorAll<HTMLDetailsElement>('.article-long-table')) {
+        if (following(table) && (!boundary || Boolean(table.compareDocumentPosition(boundary) & Node.DOCUMENT_POSITION_FOLLOWING))) table.open = true;
+      }
+    }
+    requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+  }
+  window.addEventListener('hashchange', revealSearchDestination);
+  revealSearchDestination();
 </script>
