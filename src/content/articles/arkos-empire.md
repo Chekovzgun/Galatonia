@@ -50,6 +50,7 @@ related:
   - arkosian-human-political-movements
   - third-arkos-civil-war
   - arkosian-fiscal-crisis
+  - great-settlement
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -142,11 +143,11 @@ Dwarven populations also established themselves within Arkos territories, follow
 
 ## Collapse and succession
 
-The collapse of Arkos following the Third Civil War culminated in the establishment of the Archon Sphere.
+The collapse of Arkos following the Third Civil War culminated in the establishment of the Archon Sphere. Revolutionary demands precipitated internal warfare within the Imperial House; its youngest daughter, Tekan, emerged as the survivor, assumed control and opened dialogue with the opposition.
 
 The successor polity adopted a multiracial political identity and a council of matriarchs presided over by a female High Elven Archon. The dismantled Imperial Formations provided the institutional heritage of the reconstructed [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), which integrated suitable former imperial personnel and Browncoat veterans while abolishing racial restrictions and purchased commissions.
 
-Although High Elves retained an important governing role, the new political arrangement represented a departure from the earlier imperial racial order. The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges and recognised broader political participation, reserving the highest office for a female High Elf. The [Archon Sphere](/Galatonia/articles/archon-sphere/) was founded in 852 A.Di.
+Although High Elves retained an important governing role, the new political arrangement represented a departure from the earlier imperial racial order. The [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. abolished formal racial caste privileges and recognised broader political participation, reserving the highest office for a female High Elf. The [Archon Sphere](/Galatonia/articles/archon-sphere/) was founded in 852 A.Di., with Tekan as its first Archon.
 
 The legacy of the Browncoats and the professional inheritance of the Imperial Formations are distinct components of the modern [Archon military identity](/Galatonia/articles/archon-military-identity-and-traditions/). Neither historical descent nor membership of the former imperial establishment determines eligibility for contemporary military rank.
 

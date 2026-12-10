@@ -3468,7 +3468,8 @@
         "arkosian-imperial-military-service",
         "second-arkos-civil-war",
         "third-arkos-civil-war",
-        "arkosian-fiscal-crisis"
+        "arkosian-fiscal-crisis",
+        "great-settlement"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3503,13 +3504,19 @@
         "queen-toura",
         "arkosian-inquisition",
         "arkosian-fiscal-crisis",
-        "siege-of-rosenfeld"
+        "siege-of-rosenfeld",
+        "tekan",
+        "imperial-house-civil-war"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
         {
           "source": "Author direction and approvals, Phase VI, 10 December 2026",
           "decision": "Twelve Great Clans designation; elective dynastic matriarchy; permanent Imperial House with inter-Clan marriage convention; conditional executive authority with Great Clan agreement on fundamental decisions."
+        },
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
         }
       ],
       "withheld": [
@@ -3537,7 +3544,8 @@
         "queen-toura",
         "arkosian-inquisition",
         "arkosian-fiscal-crisis",
-        "imperial-assembly-of-arkos"
+        "imperial-assembly-of-arkos",
+        "great-settlement"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -4088,7 +4096,9 @@
         "hawthorn-spears",
         "black-talvoss-guard",
         "siege-of-rosenfeld",
-        "arkosian-revolutionary-council"
+        "arkosian-revolutionary-council",
+        "imperial-house-civil-war",
+        "great-settlement"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4135,6 +4145,10 @@
         {
           "source": "Author approval and addition, AS02.13.17",
           "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        },
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
         }
       ],
       "withheld": [
@@ -4532,7 +4546,9 @@
         "siege-of-rosenfeld",
         "third-arkos-civil-war",
         "browncoats",
-        "arkosian-human-political-movements"
+        "arkosian-human-political-movements",
+        "imperial-house-civil-war",
+        "great-settlement"
       ],
       "workPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
       "sources": [
@@ -4547,10 +4563,92 @@
         {
           "source": "Editorial implementation",
           "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+        },
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
         }
       ],
       "withheld": [
         "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+      ]
+    },
+    "tekan": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "imperial-house-civil-war",
+        "great-settlement",
+        "imperial-house-of-arkos",
+        "archon-sphere",
+        "characters-and-historical-figures"
+      ],
+      "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
+      "sources": [
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+        },
+        {
+          "source": "Master chronology events 114–116",
+          "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+        }
+      ],
+      "withheld": [
+        "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+      ]
+    },
+    "imperial-house-civil-war": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "tekan",
+        "great-settlement",
+        "third-arkos-civil-war",
+        "arkosian-revolutionary-council",
+        "imperial-house-of-arkos"
+      ],
+      "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
+      "sources": [
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+        },
+        {
+          "source": "Master chronology events 114–116",
+          "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+        }
+      ],
+      "withheld": [
+        "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+      ]
+    },
+    "great-settlement": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "tekan",
+        "imperial-house-civil-war",
+        "third-arkos-civil-war",
+        "arkosian-revolutionary-council",
+        "arkos-empire",
+        "archon-sphere",
+        "government-of-arkos",
+        "veyrath-system"
+      ],
+      "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
+      "sources": [
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+        },
+        {
+          "source": "Master chronology events 114–116",
+          "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+        }
+      ],
+      "withheld": [
+        "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
       ]
     }
   },
@@ -5598,6 +5696,36 @@
       ],
       "withheld": [
         "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+      ]
+    },
+    "AS02.13.18": {
+      "newArticles": [
+        "tekan",
+        "imperial-house-civil-war",
+        "great-settlement"
+      ],
+      "revisedArticles": [
+        "third-arkos-civil-war",
+        "arkosian-revolutionary-council",
+        "imperial-house-of-arkos",
+        "arkos-empire",
+        "archon-sphere",
+        "government-of-arkos",
+        "veyrath-system",
+        "characters-and-historical-figures"
+      ],
+      "sources": [
+        {
+          "source": "Author decision, AS02.13.18",
+          "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+        },
+        {
+          "source": "Master chronology events 114–116",
+          "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+        }
+      ],
+      "withheld": [
+        "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
       ]
     }
   }

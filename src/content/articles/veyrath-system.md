@@ -29,6 +29,7 @@ related:
   - second-arkos-civil-war
   - third-arkos-civil-war
   - arkosian-fiscal-crisis
+  - great-settlement
 ---
 The **Veyrath System** was the stratified system of administration formalised by Clan Veyrath and adopted as an imperial governing principle following its victory. Its original classifications reflected differing relationships to the Castle and the allocation of limited resources. Their formalisation eventually entrenched racial inequality.
 
@@ -99,3 +100,5 @@ Economic crisis precipitated the [Second Arkos Civil War](/Galatonia/articles/se
 The Imperial House's disproportionate increase in taxation across racial strata was the principal cause of the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/). Specific fiscal rates and liabilities remain unspecified.
 
 During the [Arkosian fiscal crisis](/Galatonia/articles/arkosian-fiscal-crisis/), additional fiscal burdens were directed disproportionately towards the lower strata while the Great Clans and Elves enjoyed greater voting influence than Humans, whose representation was disproportionately small relative to their population. Exact tax rates and voting allocations remain unspecified.
+
+The [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. abolished formal racial caste privileges after negotiations made possible by the collapse of the imperial order and Tekan's opening of dialogue with the revolutionary opposition. The legal abolition of caste privileges did not itself eliminate accumulated social and economic inequalities.

@@ -5,6 +5,7 @@ section: nations
 status: placeholder
 infobox:
   "Established": "852 A.Di."
+  "First Archon": "Tekan"
   "Capital": "Fornstein"
   "Predecessor": "Arkos Empire"
   "Government": "Multiracial Matriarch Council"
@@ -71,6 +72,8 @@ related:
   - arkosian-settlements-and-urban-society
   - fornstein
   - arkosian-imperial-civil-service
+  - tekan
+  - great-settlement
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -227,6 +230,10 @@ The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) administer
 ## Military premises
 
 Selected military premises, including those in the capital, are described in [Archon Military Installations](/Galatonia/articles/archon-military-installations/).
+
+## Founding Archon
+
+[Tekan](/Galatonia/articles/tekan/), the youngest daughter of the Imperial House of Arkos, survived its internal civil war and opened dialogue with the revolutionary opposition. She assisted the reforms embodied in the [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. and became the first Archon when the Sphere was founded in 852 A.Di. Her imperial ancestry did not establish a hereditary right to the new office.
 
 ## Contemporary civilisation
 

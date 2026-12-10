@@ -2392,3 +2392,13 @@ assert.match(as021317Siege,/approximately half the population had starved/);
 assert.match(as021317Council,/civilian opposition leaders/);
 assert.match(as021316Bosch,/politically ignored/);
 assert.match(as021316Bosch,/their occurrence and nature are not established/);
+
+// AS02.13.18 — negotiated transition, Tekan and preserved chronology.
+const as021318Tekan=await sourceArticle('tekan');
+const as021318Fracture=await sourceArticle('imperial-house-civil-war');
+const as021318Settlement=await sourceArticle('great-settlement');
+assert.match(as021318Tekan,/youngest daughter/);
+assert.match(as021318Tekan,/first Archon/);
+assert.match(as021318Fracture,/not a fourth Arkos Civil War/);
+assert.match(as021318Settlement,/abolished formal racial caste privileges/);
+assert.match(as021318Settlement,/852 A.Di./);

@@ -26,6 +26,8 @@ related:
   - black-talvoss-guard
   - siege-of-rosenfeld
   - arkosian-revolutionary-council
+  - imperial-house-civil-war
+  - great-settlement
 ---
 The **Third Arkos Civil War** (843–851 A.Di.) destroyed the imperial political order of [Arkos](/Galatonia/articles/arkos-empire/). Its principal cause was the Imperial House's disproportionate increase in taxation across the racial strata. The political repression associated with the Inquisition contributed to the outbreak.
 
@@ -67,8 +69,12 @@ The [Siege of Rosenfeld](/Galatonia/articles/siege-of-rosenfeld/) was an imperia
 
 The massacre at Tavern Bosch, by contrast, was politically ignored while Human opposition movements fought for equality and sought to gain ground against the loyalists. Possible private disciplinary or corrective measures remain unconfirmed.
 
+## Collapse of the Imperial House
+
+The Revolutionary Council's demands provoked an [internal civil war within the Imperial House](/Galatonia/articles/imperial-house-civil-war/). Its youngest daughter, the High Elf Tekan, emerged as the survivor, assumed control of the House and opened dialogue with the opposition. She assisted the reforms that ended the imperial political order.
+
 ## Settlement and succession
 
-The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges and recognised broader political participation, retaining a female High Elf as the highest officeholder. The [foundation of the Archon Sphere](/Galatonia/history/#event-116) followed in 852 A.Di.
+The [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. abolished formal racial caste privileges and recognised broader political participation, retaining a female High Elf as the highest officeholder. The [foundation of the Archon Sphere](/Galatonia/history/#event-116) followed in 852 A.Di., with Tekan as its first Archon.
 
 Specific party alignments, further leaders and the detailed course of the war remain to be established. See [Arkosian Human Political Movements](/Galatonia/articles/arkosian-human-political-movements/).

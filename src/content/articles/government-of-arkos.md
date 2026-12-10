@@ -28,6 +28,7 @@ related:
   - arkosian-inquisition
   - arkosian-fiscal-crisis
   - imperial-assembly-of-arkos
+  - great-settlement
 ---
 The **government of the Arkos Empire** combined a permanent Imperial House, elective imperial leadership and the ancestral authority of the Castle Clans. The Imperial Matriarch governed the Empire with the cooperation of the Twelve Great Clans, while individual Clan Matriarchs retained substantial authority within their domains.
 
@@ -85,3 +86,5 @@ The decentralised Second Civil War prompted [Queen Toura](/Galatonia/articles/qu
 The [Inquisition](/Galatonia/articles/arkosian-inquisition/) was created during the later imperial period in response to growing political distrust. Its establishment contributed to the crisis preceding the Third Civil War; the precise legal authority and institutional structure remain unspecified.
 
 By the late imperial period, some Human representation existed in deliberations on taxation. During the [Arkosian fiscal crisis](/Galatonia/articles/arkosian-fiscal-crisis/), Humans possessed disproportionately few representative votes relative to their population, while the Great Clans and Elves held greater voting power. This does not establish Human participation in electing the Imperial Matriarch or the existence of a general representative legislature. The [Imperial Assembly of Arkos](/Galatonia/articles/imperial-assembly-of-arkos/) was established under Queen Toura following the Second Civil War to deliberate on taxation, petitions and institutional reform. Its representation reflected institutional standing rather than population. Exact franchise, distribution of votes and constitutional procedures remain unspecified.
+
+The final crisis of the Imperial House culminated in Tekan's assumption of control and dialogue with the revolutionary opposition. The [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. ended the imperial political order; Tekan subsequently became the first Archon. Exact transition and appointment procedures remain unspecified.

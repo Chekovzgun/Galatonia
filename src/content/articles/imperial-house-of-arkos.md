@@ -21,6 +21,8 @@ related:
   - arkosian-inquisition
   - arkosian-fiscal-crisis
   - siege-of-rosenfeld
+  - tekan
+  - imperial-house-civil-war
 ---
 The **Imperial House of Arkos** was the permanent dynastic institution from which the Imperial Matriarch was elected. Established through the victory of Clan Veyrath during the [formation of the Empire](/Galatonia/history/#event-076) (311–375 A.Di.), it developed an identity distinct from its founding Clan. Its ancestry became intertwined with that of the Twelve Great Clans.
 
@@ -50,7 +52,7 @@ The development of a more merit-oriented [imperial civil service](/Galatonia/art
 
 The Imperial Matriarch exercised substantive executive authority, but fundamental imperial decisions required the agreement of the Great Clans. See [Government of the Arkos Empire](/Galatonia/articles/government-of-arkos/) for the allocation of imperial and Castle authority.
 
-The Imperial House and the Twelve Great Clans operated in tandem. Kinship reinforced their shared interests without eliminating political rivalry. The collapse of imperial government in 851 A.Di. does not establish the fate of individual members of the House or their descendants. No specific imperial genealogy or succession list is established.
+The Imperial House and the Twelve Great Clans operated in tandem. Kinship reinforced their shared interests without eliminating political rivalry. The collapse of imperial government in 851 A.Di. followed an internal dynastic struggle. The full imperial genealogy and succession list remain unspecified.
 
 During the Second Civil War, [Queen Toura](/Galatonia/articles/queen-toura/) tightened her political circle and reinforced insulation within Fornstein and the Great Clans. The specific measures and consequences for the imperial constitution remain to be established.
 
@@ -59,3 +61,7 @@ Successive Queens after the Second Civil War became increasingly distrustful of 
 The [Arkosian fiscal crisis](/Galatonia/articles/arkosian-fiscal-crisis/) arose from increasing imperial expenditure and reluctance to antagonise the Great Clans through greater fiscal obligations. The Imperial House imposed disproportionate tax increases across the racial strata after a vote characterised by unequal representative influence. The crisis became the principal catalyst of the final civil war.
 
 During the Third Civil War, the Imperial House placed a town housing Browncoats under siege. The resulting starvation crisis, described in [Siege of Rosenfeld](/Galatonia/articles/siege-of-rosenfeld/), catalysed revolutionary political coordination. The exact orders and individual responsibility beyond the established commander remain unspecified.
+
+## Final dynastic crisis
+
+The Revolutionary Council's demands precipitated the [Imperial House civil war](/Galatonia/articles/imperial-house-civil-war/). [Tekan](/Galatonia/articles/tekan/), the youngest daughter and surviving member of the immediate dynastic struggle, assumed control of the House and opened dialogue with the opposition. She assisted the reforms and became the first Archon of the successor state. Her assumption of control does not establish a formal imperial election or hereditary succession to the office of Archon.
