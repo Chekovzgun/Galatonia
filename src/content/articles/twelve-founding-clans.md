@@ -1,5 +1,5 @@
 ---
-title: "Twelve Founding Clans of Arkos"
+title: "Twelve Great Clans of Arkos"
 summary: "The twelve High Elven Houses constituting the highest families of imperial Arkos."
 section: organisations
 status: canon
@@ -7,15 +7,17 @@ infobox:
   "Number of founding clans": "12"
   "Tradition": "High Elven clan-based matriarchy"
   "Formation period": "311–375 A.Di."
-  "Leading House": "Clan Veyrath"
+  "Founding House": "Clan Veyrath"
 related:
   - arkos-empire
   - archon-sphere
   - pre-imperial-arkos
   - arkosian-castle-clans
   - veyrath-system
+  - imperial-house-of-arkos
+  - government-of-arkos
 ---
-The **Twelve Founding Clans of Arkos** were the High Elven Houses whose participation in imperial consolidation established the highest families of Arkosian nobility. They were not the only clans possessing Castles or territorial domains.
+The **Twelve Great Clans of Arkos** were the High Elven Houses whose participation in imperial consolidation established the highest families of Arkosian nobility. They were not the only clans possessing Castles or territorial domains.
 
 ## Founding families
 
@@ -39,6 +41,8 @@ The **Twelve Founding Clans of Arkos** were the High Elven Houses whose particip
 The Houses arose within the matriarchal [Castle tradition](/Galatonia/articles/arkosian-castle-clans/), in which clan authority developed from the protection of a World Tree Branch and its surrounding communities. Their authority predated imperial government; they were not made noble by the Empire.
 
 Clan Veyrath prevailed during the [imperial formation period](/Galatonia/history/#event-076) (311–375 A.Di.). Its settlement preserved local Castle authority within a common imperial political order, drawing upon alliances, negotiated accommodation and the results of military competition. Not all founding Houses entered this arrangement under the same circumstances.
+
+The Great Clans worked in tandem with the [Imperial House](/Galatonia/articles/imperial-house-of-arkos/), electing an eligible female High Elven member of that family as Imperial Matriarch. Their agreement was required for fundamental imperial decisions. The customary expectation that imperial family members marry within the Great Clans reinforced inter-house allegiance and the representative flow of Clan ancestry. See [Government of the Arkos Empire](/Galatonia/articles/government-of-arkos/).
 
 ## Place in imperial society
 

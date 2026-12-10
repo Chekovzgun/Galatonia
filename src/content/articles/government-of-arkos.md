@@ -1,0 +1,56 @@
+---
+title: "Government of the Arkos Empire"
+summary: "The elective dynastic matriarchy of Arkos and the division of authority between the Imperial House, the Twelve Great Clans and Castle domains."
+section: history
+status: canon
+infobox:
+  "System": "Elective dynastic matriarchy"
+  "Executive": "Imperial Matriarch"
+  "Electoral authority": "Twelve Great Clans"
+  "Local administration": "Castle Matriarchs"
+  "Imperial period": "311–375 A.Di. consolidation; ended 851 A.Di."
+related:
+  - arkos-empire
+  - imperial-house-of-arkos
+  - twelve-founding-clans
+  - arkosian-castle-clans
+  - veyrath-system
+  - archon-sphere
+  - pre-imperial-arkos
+---
+The **government of the Arkos Empire** combined a permanent Imperial House, elective imperial leadership and the ancestral authority of the Castle Clans. The Imperial Matriarch governed the Empire with the cooperation of the Twelve Great Clans, while individual Clan Matriarchs retained substantial authority within their domains.
+
+## Formation and political character
+
+Clan Veyrath's victory during the [imperial consolidation](/Galatonia/history/#event-076) of 311–375 A.Di. established a common imperial authority without abolishing the Castle system. Previous attempts at centralisation or loose federation had failed to reconcile the competing interests of the Clans. The imperial settlement recognised ancestral domains and established common institutions above them.
+
+The resulting system was an elective dynastic matriarchy. Only eligible female High Elven members of the [Imperial House](/Galatonia/articles/imperial-house-of-arkos/) could occupy the throne, but succession required election by the Twelve Great Clans rather than automatic inheritance. The Great Clans constituted the founding aristocracy and worked in tandem with the Imperial House; they were not an institution called the Imperial Conclaves.
+
+## The Imperial Matriarch
+
+Once elected, the Imperial Matriarch possessed substantive executive authority. She administered imperial institutions, appointed imperial officials, conducted diplomacy and implemented common imperial policy. She was neither an absolute sovereign nor a merely ceremonial representative.
+
+Decisions fundamental to the political settlement required the agreement of the [Twelve Great Clans](/Galatonia/articles/twelve-founding-clans/). These included declarations of war, significant changes to imperial taxation, alterations to ancestral territorial rights and fundamental constitutional reform. The exact procedures by which agreement was obtained are not established.
+
+## Castle and imperial authority
+
+| Imperial responsibilities | Castle responsibilities |
+| --- | --- |
+| External diplomacy and common defence | Administration of ancestral domains and Branches |
+| Imperial military obligations | Local defensive establishments |
+| Imperial taxation and common law | Local taxation, resources and customary administration |
+| Inter-Clan disputes and interregional commerce | Settlement administration and territorial holdings |
+
+Imperial authority was exercised within the common political framework; local Matriarchs remained responsible for their domains. The distinction did not prevent overlapping jurisdiction or disagreements over obligations. Imperial taxes collected through Castle administrations could place burdens on local inhabitants and generate disputes over the distribution of resources.
+
+## Aristocracy and social hierarchy
+
+The Twelve Great Clans possessed a privileged political position within the aristocracy. Lesser and subordinate Castle Clans did not acquire equivalent standing merely because their members were High Elves. This hierarchy of noble status was distinct from the racial strata of the [Veyrath System](/Galatonia/articles/veyrath-system/). High Elven ancestry did not itself grant the authority of a Great Clan Matriarch.
+
+The Imperial House's customary marriages into the Great Clans reinforced its dynastic links with the founding families. The political settlement depended on their cooperation, even when their interests diverged. A Matriarch seeking major reform could encounter resistance from Clans whose authority or privileges would be affected.
+
+## Civil wars and constitutional succession
+
+The First Arkos Civil War (376–430 A.Di.) exposed tensions over taxation, racial privilege and political authority. Subsequent civil wars challenged an imperial order whose institutions protected both aristocratic and racial privileges. The opposition was not exclusively Human; Gnomish, Dwarven and Elven reformist interests also contributed to the final struggle.
+
+The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges and established broader political participation. The [Archon Sphere](/Galatonia/articles/archon-sphere/) was founded in 852 A.Di., with a multiracial Matriarch Council and a female High Elven Archon. This preserved elements of High Elven presiding authority without establishing that the new office remained restricted to the Imperial House or that the Great Clans retained their exclusive electoral rights.

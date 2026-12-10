@@ -2234,3 +2234,11 @@ assert.match(await sourceArticle('veyrath-system'),/347 A\.Di\./);
 assert.match(await sourceArticle('veyrath-system'),/not a mature Cradle Parliament/);
 assert.match(await sourceArticle('pre-imperial-arkos'),/311–375 A\.Di\./);
 assert.match(await sourceArticle('pre-imperial-arkos'),/Misantha societies/);
+
+// AS02.2 — preserve the agreed constitutional distinction and naming.
+const as022House=await sourceArticle('imperial-house-of-arkos');
+const as022Gov=await sourceArticle('government-of-arkos');
+assert.match(as022House,/female High Elven members of the Imperial House/);
+assert.match(as022House,/unwritten political convention/);
+assert.match(as022Gov,/declarations of war, significant changes to imperial taxation/);
+assert.match(await sourceArticle('twelve-founding-clans'),/^title: "Twelve Great Clans of Arkos"$/m);

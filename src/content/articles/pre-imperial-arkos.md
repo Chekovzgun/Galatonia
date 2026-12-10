@@ -16,6 +16,8 @@ related:
   - arkosian-castle-clans
   - twelve-founding-clans
   - veyrath-system
+  - imperial-house-of-arkos
+  - government-of-arkos
 ---
 The **pre-imperial history of Arkos** encompasses the evolution of Branch sanctuaries into territorial Castle domains, the fragmentation of Daelilai, unsuccessful projects of regional unification and the establishment of the Arkos Empire. Arkos denotes the region and its societies, not a single enduring state throughout this period. Clan Veyrath ultimately prevailed by combining established Castle authority with a common system of administration.
 
@@ -64,7 +66,9 @@ After Aurora's disappearance in 1 A.Di., regional rivalries resumed. Rebuilding 
 
 During the [formation of the Arkos Empire](/Galatonia/history/#event-076) (311–375 A.Di.), Veyrath prevailed through military competition, alliance-building and negotiated accommodation. Some Houses became allies, while others accepted the settlement after resistance or to preserve ancestral authority. The winning House itself practised the Castle system, which became the basis of local imperial government rather than an institution abolished by unification.
 
-The [Twelve Founding Clans](/Galatonia/articles/twelve-founding-clans/) constituted the highest families of the imperial nobility. Veyrath's hierarchy became an imperial governing principle; Gnomes and Dwarves occupied an intermediate position. The [expansion of Dwarven communities abroad](/Galatonia/history/#event-080) in 347 A.Di. took place during this consolidation. The [First Arkos Civil War](/Galatonia/history/#event-082) began in 376 A.Di., exposing unresolved disputes over taxation, status and political authority.
+The [Twelve Great Clans](/Galatonia/articles/twelve-founding-clans/) constituted the highest families of the imperial nobility. Veyrath's hierarchy became an imperial governing principle; Gnomes and Dwarves occupied an intermediate position. The [expansion of Dwarven communities abroad](/Galatonia/history/#event-080) in 347 A.Di. took place during this consolidation. The [First Arkos Civil War](/Galatonia/history/#event-082) began in 376 A.Di., exposing unresolved disputes over taxation, status and political authority.
+
+The resulting [imperial government](/Galatonia/articles/government-of-arkos/) combined Castle autonomy with common executive authority. Clan Veyrath established the [Imperial House](/Galatonia/articles/imperial-house-of-arkos/), whose eligible members were elected to the throne by the Twelve Great Clans. Its later marriage convention bound the imperial family to the founding aristocracy without granting Veyrath permanent exclusive entitlement to rule.
 
 ## Legacy
 

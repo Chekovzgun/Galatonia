@@ -3340,7 +3340,9 @@
         "great-human-diaspora",
         "arkosian-castle-clans",
         "twelve-founding-clans",
-        "veyrath-system"
+        "veyrath-system",
+        "imperial-house-of-arkos",
+        "government-of-arkos"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3368,7 +3370,8 @@
         "archon-territories",
         "pre-imperial-arkos",
         "twelve-founding-clans",
-        "veyrath-system"
+        "veyrath-system",
+        "government-of-arkos"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3393,7 +3396,9 @@
         "archon-sphere",
         "pre-imperial-arkos",
         "arkosian-castle-clans",
-        "veyrath-system"
+        "veyrath-system",
+        "imperial-house-of-arkos",
+        "government-of-arkos"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3422,7 +3427,8 @@
         "dwarves",
         "pre-imperial-arkos",
         "arkosian-castle-clans",
-        "twelve-founding-clans"
+        "twelve-founding-clans",
+        "government-of-arkos"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3437,6 +3443,49 @@
       ],
       "withheld": [
         "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ]
+    },
+    "imperial-house-of-arkos": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "twelve-founding-clans",
+        "government-of-arkos",
+        "pre-imperial-arkos"
+      ],
+      "workPackage": "AS02.2 — imperial constitution",
+      "sources": [
+        {
+          "source": "Author direction and approvals, Phase VI, 10 December 2026",
+          "decision": "Twelve Great Clans designation; elective dynastic matriarchy; permanent Imperial House with inter-Clan marriage convention; conditional executive authority with Great Clan agreement on fundamental decisions."
+        }
+      ],
+      "withheld": [
+        "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
+      ]
+    },
+    "government-of-arkos": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkos-empire",
+        "imperial-house-of-arkos",
+        "twelve-founding-clans",
+        "arkosian-castle-clans",
+        "veyrath-system",
+        "archon-sphere",
+        "pre-imperial-arkos"
+      ],
+      "workPackage": "AS02.2 — imperial constitution",
+      "sources": [
+        {
+          "source": "Author direction and approvals, Phase VI, 10 December 2026",
+          "decision": "Twelve Great Clans designation; elective dynastic matriarchy; permanent Imperial House with inter-Clan marriage convention; conditional executive authority with Great Clan agreement on fundamental decisions."
+        }
+      ],
+      "withheld": [
+        "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
       ]
     }
   },
@@ -3938,6 +3987,29 @@
       ],
       "withheld": [
         "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ]
+    },
+    "AS02.2": {
+      "newArticles": [
+        "imperial-house-of-arkos",
+        "government-of-arkos"
+      ],
+      "revisedArticles": [
+        "arkos-empire",
+        "twelve-founding-clans",
+        "pre-imperial-arkos",
+        "arkosian-castle-clans",
+        "veyrath-system",
+        "archon-sphere"
+      ],
+      "sources": [
+        {
+          "source": "Phase VI author approval",
+          "decision": "Consolidate agreed constitutional framework; retain old twelve-founding-clans URL for continuity, rename displayed title."
+        }
+      ],
+      "withheld": [
+        "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
       ]
     }
   }

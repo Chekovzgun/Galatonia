@@ -19,6 +19,7 @@ related:
   - pre-imperial-arkos
   - arkosian-castle-clans
   - twelve-founding-clans
+  - government-of-arkos
 ---
 The **Veyrath System** was the stratified system of administration formalised by Clan Veyrath and adopted as an imperial governing principle following its victory. Its original classifications reflected differing relationships to the Castle and the allocation of limited resources. Their formalisation eventually entrenched racial inequality.
 

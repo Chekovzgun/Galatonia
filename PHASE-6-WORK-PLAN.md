@@ -37,4 +37,4 @@ Preserve the master chronology, regional atlas geography, all previously approve
 
 ## Current status
 
-AS01 validated (CI 48521095401). AS02.1: author-approved pre-imperial Arkos canon, four new articles and cross-linked existing entries committed; CI pending. Master timeline remains unchanged; regional historical supplement created. AS02 remains open for subsequent imperial history and civil wars. AS03–AS10 not yet started.
+AS01 validated (CI 48521095401). AS02.1: author-approved pre-imperial Arkos canon, four new articles and cross-linked existing entries committed; CI pending. Master timeline remains unchanged; regional historical supplement created. AS02.1 CI passed (48531520739). AS02.2: author-approved elective Imperial House, Twelve Great Clans and conditional imperial executive committed; CI pending. AS02 remains open for subsequent imperial history and civil wars. AS03–AS10 not yet started.

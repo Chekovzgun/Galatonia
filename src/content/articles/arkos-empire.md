@@ -35,6 +35,8 @@ related:
   - arkosian-castle-clans
   - twelve-founding-clans
   - veyrath-system
+  - imperial-house-of-arkos
+  - government-of-arkos
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -46,13 +48,15 @@ The destruction of the [Daelilai](/Galatonia/articles/daelilai/) fragmented its 
 
 The Empire developed around High Elven castles, establishing a political order distinct from the earlier loose association of Elven clans. The Empire [formed in 311–375 A.Di.](/Galatonia/history/#event-076) through the consolidation of several Daelilai successor territories.
 
-The [pre-imperial history of Arkos](/Galatonia/articles/pre-imperial-arkos/) traces the competing Castle domains and failed successor states. Clan Veyrath prevailed in 311–375 A.Di.; its settlement preserved local Castle authority and recognised the [Twelve Founding Clans](/Galatonia/articles/twelve-founding-clans/) as the highest noble families.
+The [pre-imperial history of Arkos](/Galatonia/articles/pre-imperial-arkos/) traces the competing Castle domains and failed successor states. Clan Veyrath prevailed in 311–375 A.Di.; its settlement preserved local Castle authority and recognised the [Twelve Great Clans](/Galatonia/articles/twelve-founding-clans/) as the highest noble families.
 
 ## Political organisation
 
 The High Elven castle system constituted the foundation of Arkos political organisation. High Elves occupied the highest positions within the imperial racial hierarchy.
 
 The [Arkosian Castle Clans](/Galatonia/articles/arkosian-castle-clans/) originally formed around fortified World Tree Branches. Their territorial authority arose from their protection of surrounding communities and the leadership of High Elven Clan Matriarchs.
+
+The [imperial government](/Galatonia/articles/government-of-arkos/) was an elective dynastic matriarchy. The Twelve Great Clans elected the Imperial Matriarch from eligible High Elven women of the [Imperial House](/Galatonia/articles/imperial-house-of-arkos/), which developed a distinct identity through intermarriage with the founding families. The Matriarch exercised executive authority while requiring Great Clan agreement on war, major taxation changes, ancestral territorial rights and constitutional reform.
 
 ## Racial hierarchy
 

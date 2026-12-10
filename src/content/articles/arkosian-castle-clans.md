@@ -16,6 +16,7 @@ related:
   - pre-imperial-arkos
   - twelve-founding-clans
   - veyrath-system
+  - government-of-arkos
 ---
 The **Arkosian Castle Clans** were High Elven matriarchal communities whose fortified sanctuaries became centres of territorial authority. The Castle originally protected a World Tree Branch and its dependent High Elves, rather than serving as a residence built to assert control over an already established territory.
 
@@ -37,4 +38,6 @@ Human settlements received differing treatment from individual Castles, ranging 
 
 ## Imperial nobility
 
-The [pre-imperial rivalries](/Galatonia/articles/pre-imperial-arkos/) culminated in the victory of Clan Veyrath during 311–375 A.Di. The Castle became the basis of local aristocratic government within the [Arkos Empire](/Galatonia/articles/arkos-empire/). The [Twelve Founding Clans](/Galatonia/articles/twelve-founding-clans/) acquired the highest standing, while other Clans remained in varied positions within the wider nobility. The [Veyrath System](/Galatonia/articles/veyrath-system/) furnished the common social hierarchy.
+The [pre-imperial rivalries](/Galatonia/articles/pre-imperial-arkos/) culminated in the victory of Clan Veyrath during 311–375 A.Di. The Castle became the basis of local aristocratic government within the [Arkos Empire](/Galatonia/articles/arkos-empire/). The [Twelve Great Clans](/Galatonia/articles/twelve-founding-clans/) acquired the highest standing, while other Clans remained in varied positions within the wider nobility. The [Veyrath System](/Galatonia/articles/veyrath-system/) furnished the common social hierarchy.
+
+Within the [imperial political order](/Galatonia/articles/government-of-arkos/), Castle Matriarchs retained authority over local administration, ancestral Branches and domestic resources, subject to common imperial obligations.
