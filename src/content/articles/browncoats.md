@@ -1,0 +1,39 @@
+---
+title: "Browncoats"
+summary: "The movement arising from enlisted and veteran associations within imperial Arkos, later a major element of the opposition in the Third Civil War."
+section: history
+status: canon
+infobox:
+  "Origins": "Serving and former enlisted personnel"
+  "Early aims": "Professional recognition, welfare and protection of rights"
+  "Later role": "Opposition in the Third Arkos Civil War (843–851 A.Di.)"
+  "Legacy": "Integration of suitable veterans into the Archon Armed Forces"
+related:
+  - arkosian-imperial-military-service
+  - arkosian-imperial-formations
+  - arkos-empire
+  - archon-military-identity-and-traditions
+---
+The **Browncoats** were a historical opposition movement of the Arkos Empire, whose predominant element by the Third Arkos Civil War consisted of disaffected former military veterans. Their informal name referred to their distinctive brown coats. Their origins lay in associations of serving and former enlisted personnel rather than an explicitly revolutionary organisation.
+
+## Military origins
+
+The [Imperial Formations](/Galatonia/articles/arkosian-imperial-formations/) became predominantly professional standing forces while retaining racial restrictions, purchased commissions and substantial aristocratic influence. Personnel serving alongside one another developed shared professional experience and relationships across racial and territorial distinctions.
+
+The conditions of [imperial military service](/Galatonia/articles/arkosian-imperial-military-service/) contributed to common grievances. These included restricted opportunities for advancement, informal influence exercised by predominantly Elven personal retinues, uneven veteran benefits and difficulties returning to civilian employment. Military pride and criticism of the aristocratic establishment could coexist.
+
+## Early associations
+
+Early associations of serving and former enlisted personnel sought professional recognition, improved welfare and protection of their rights. Their shared military background offered an identity and basis for collective representation that extended beyond individual Castle domains and civilian occupations. They were not initially defined by a programme to overthrow the Empire. Their precise founding dates, names, organisational structures and relationship to individual military formations remain unspecified.
+
+## Political transformation
+
+Successive civil wars exposed the limits of imperial military reform. Portions of the enlisted establishment assisted opposition movements, and selected appointments were provisionally opened to non-Elves through successive concessions. The precise progression from early associations to the revolutionary opposition, including their role in the Second Civil War, remains to be established.
+
+By the [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.), disgruntled former military veterans constituted the predominant element of the Browncoat rebellion. Human opposition was supported by Gnomish, Dwarven and Elven reformist interests. The Browncoat movement did not encompass every opponent of the Empire or every former imperial soldier.
+
+## Historical inheritance
+
+After the [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di., suitable Browncoat veterans and former imperial personnel entered the reconstructed Archon Armed Forces. The modern institution preserves useful military experience while rejecting purchased commissions and racial restrictions. The Browncoats are part of its historical heritage, not a modern rank or service branch. See [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/).
+
+The exact origin of the brown coats, early association names, historical leaders and the dates and circumstances of radicalisation remain open.

@@ -1,0 +1,24 @@
+{
+  "baseline": "1a5c3421166811b951711c9997e07cc3b8f1c1c6",
+  "authorDecisions": [
+    {
+      "source": "Author approval, Phase VI AS02.11.2",
+      "decision": "Fixed renewable service contracts, conditional veteran welfare and unequal benefits; Elven Clan, collateral and subordinate House retinues accompany patrons or join service, often without formal ranks but with informal power; shared enlisted identity and origins of Browncoats in serving and former personnel associations seeking recognition, welfare and rights."
+    }
+  ],
+  "withheld": [
+    "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+  ],
+  "newArticles": [
+    "arkosian-imperial-military-service",
+    "browncoats"
+  ],
+  "revisedArticles": [
+    "arkosian-imperial-formations",
+    "arkosian-peerage",
+    "arkos-empire",
+    "veyrath-system",
+    "archon-military-identity-and-traditions"
+  ],
+  "masterTimelineChanges": 0
+}

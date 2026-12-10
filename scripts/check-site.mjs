@@ -2301,3 +2301,11 @@ const as02111=await sourceArticle('arkosian-imperial-formations');
 assert.match(as02111,/predominantly professional standing military/);
 assert.match(as02111,/Territorial obligations, retainer service and voluntary remunerated enlistment/);
 assert.match(as02111,/Purchased commissions were common/);
+
+// AS02.11.2 — distinguish personal patronage from formal rank and early associations from revolution.
+const as02112Service=await sourceArticle('arkosian-imperial-military-service');
+const as02112Brown=await sourceArticle('browncoats');
+assert.match(as02112Service,/without holding formal military rank/);
+assert.match(as02112Service,/Veteran welfare was conditional/);
+assert.match(as02112Brown,/rather than an explicitly revolutionary organisation/);
+assert.match(as02112Brown,/professional recognition, improved welfare and protection of their rights/);

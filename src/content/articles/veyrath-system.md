@@ -25,6 +25,7 @@ related:
   - arkosian-imperial-civil-service
   - first-arkos-civil-war
   - arkosian-articles-of-settlement
+  - arkosian-imperial-military-service
 ---
 The **Veyrath System** was the stratified system of administration formalised by Clan Veyrath and adopted as an imperial governing principle following its victory. Its original classifications reflected differing relationships to the Castle and the allocation of limited resources. Their formalisation eventually entrenched racial inequality.
 
@@ -87,3 +88,5 @@ Disputes over taxation, racial privilege and political authority led to the [Fir
 In the [First Arkos Civil War](/Galatonia/articles/first-arkos-civil-war/), racial grievances became entangled in a wider conflict over aristocratic interests, taxation and territorial authority. The later development of entrenched socioeconomic inequality should not be projected uniformly onto the early imperial period.
 
 The negotiated [Arkosian Articles of Settlement](/Galatonia/articles/arkosian-articles-of-settlement/) of 430 A.Di. largely resolved aristocratic and territorial grievances while preserving the racial hierarchy. Limited concessions left the concerns of subordinate populations inadequately addressed.
+
+The [imperial military service system](/Galatonia/articles/arkosian-imperial-military-service/) illustrates the contrast between professional experience and legal standing. Soldiers could gain skills and remuneration during service while facing restricted opportunities and racial prejudice upon returning to civilian life.

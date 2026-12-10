@@ -16,6 +16,8 @@ related:
   - government-of-arkos
   - arkosian-peerage
   - archon-military-identity-and-traditions
+  - arkosian-imperial-military-service
+  - browncoats
 ---
 The **Imperial Formations** were the military establishment of the [Arkos Empire](/Galatonia/articles/arkos-empire/). Their origins lay in the military institutions of the Castle domains. Across the imperial period, the Formations evolved towards a predominantly professional standing military while retaining substantial aristocratic influence and racial restrictions.
 
@@ -37,7 +39,7 @@ The [Arkosian Articles of Settlement](/Galatonia/articles/arkosian-articles-of-s
 
 Territorial obligations, retainer service and voluntary remunerated enlistment coexisted as recruitment traditions. Their relative importance changed as the Empire's economy and institutions developed. In the later Empire, standing professional personnel formed the predominant element of the military establishment. This did not establish that territorial service or Clan forces had disappeared.
 
-The precise terms of enlistment, rates of pay, benefits, mobilisation arrangements and conditions of discharge are not established.
+Professional enlisted service employed fixed renewable contracts with remuneration and material provisions. Discharged personnel could receive conditional gratuities, pensions or other benefits, with discrepancies between commissioned and enlisted personnel. See [Arkosian Imperial Military Service](/Galatonia/articles/arkosian-imperial-military-service/). Exact contract lengths, rates and eligibility rules remain unspecified.
 
 ## Command and social standing
 
@@ -45,9 +47,11 @@ The officer establishment remained predominantly Elven and closely associated wi
 
 Professional organisation did not remove the racial and familial barriers to advancement. Enlisted personnel could acquire considerable experience without gaining the opportunities available to members of the established officer class. During the civil wars, portions of the enlisted establishment assisted opposition movements; successive concessions provisionally opened selected appointments to non-Elves.
 
+Elven Clans, collateral lineages and subordinate Houses maintained personal retinues that accompanied their patrons or entered military service alongside them. Often Elven and frequently without formal rank, retainers could exercise informal influence through their patrons, contributing to grievances over authority and accountability.
+
 ## Institutional inheritance
 
-The late imperial military provided part of the professional background of the Browncoats, whose predominant element by the Third Arkos Civil War consisted of disaffected former military veterans. The precise origins of their name, veteran organisations and political demands require separate historical development.
+The late imperial military provided part of the professional background of the Browncoats, whose predominant element by the Third Arkos Civil War consisted of disaffected former military veterans. The [Browncoats](/Galatonia/articles/browncoats/) originated in associations of serving and former enlisted personnel seeking professional recognition, welfare and protection of rights rather than initially pursuing revolution. The precise origins of their name, early association structures and subsequent radicalisation remain open.
 
 Following the collapse of Arkos, suitable former imperial personnel and Browncoat veterans were incorporated into the reconstructed Archon Armed Forces. Purchased commissions and racial restrictions were abolished without discarding useful military experience. See [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/).
 

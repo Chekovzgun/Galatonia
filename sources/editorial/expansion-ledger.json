@@ -805,7 +805,8 @@
         "archon-named-military-formations",
         "garuda-rifles",
         "8th-colour-company",
-        "arkosian-imperial-formations"
+        "arkosian-imperial-formations",
+        "browncoats"
       ],
       "workPackage": "E01 A10",
       "sources": [
@@ -3449,7 +3450,8 @@
         "arkosian-settlements-and-urban-society",
         "arkosian-imperial-civil-service",
         "first-arkos-civil-war",
-        "arkosian-articles-of-settlement"
+        "arkosian-articles-of-settlement",
+        "arkosian-imperial-military-service"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3535,7 +3537,8 @@
         "veyrath-system",
         "arkosian-settlements-and-urban-society",
         "arkosian-imperial-civil-service",
-        "arkosian-imperial-formations"
+        "arkosian-imperial-formations",
+        "arkosian-imperial-military-service"
       ],
       "workPackage": "AS02.4 — Arkosian peerage and Clan networks",
       "sources": [
@@ -3692,7 +3695,9 @@
         "arkosian-articles-of-settlement",
         "government-of-arkos",
         "arkosian-peerage",
-        "archon-military-identity-and-traditions"
+        "archon-military-identity-and-traditions",
+        "arkosian-imperial-military-service",
+        "browncoats"
       ],
       "workPackage": "AS02.11.1 — origins and professionalisation",
       "sources": [
@@ -3703,10 +3708,55 @@
         {
           "source": "Author assent, Phase VI AS02.11.1",
           "decision": "Interpret brief assent as acceptance of proposed mixed recruitment evolving from Castle guards, retinues and levies towards predominantly professional standing service with continued aristocratic influence."
+        },
+        {
+          "source": "Author approval, Phase VI AS02.11.2",
+          "decision": "Fixed renewable service contracts, conditional veteran welfare and unequal benefits; Elven Clan, collateral and subordinate House retinues accompany patrons or join service, often without formal ranks but with informal power; shared enlisted identity and origins of Browncoats in serving and former personnel associations seeking recognition, welfare and rights."
         }
       ],
       "withheld": [
-        "Specific service terms, occupational assignments by race, remuneration, veteran benefits, ranks, formation organisation, reforms and Browncoat origins remain open. No dates beyond established 430 A.Di. settlement assigned."
+        "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+      ]
+    },
+    "arkosian-imperial-military-service": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "arkosian-imperial-formations",
+        "arkosian-peerage",
+        "arkos-empire",
+        "veyrath-system",
+        "browncoats"
+      ],
+      "workPackage": "AS02.11.2 — military service and Browncoat origins",
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.11.2",
+          "decision": "Fixed renewable service contracts, conditional veteran welfare and unequal benefits; Elven Clan, collateral and subordinate House retinues accompany patrons or join service, often without formal ranks but with informal power; shared enlisted identity and origins of Browncoats in serving and former personnel associations seeking recognition, welfare and rights."
+        }
+      ],
+      "withheld": [
+        "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+      ]
+    },
+    "browncoats": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "arkosian-imperial-military-service",
+        "arkosian-imperial-formations",
+        "arkos-empire",
+        "archon-military-identity-and-traditions"
+      ],
+      "workPackage": "AS02.11.2 — military service and Browncoat origins",
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.11.2",
+          "decision": "Fixed renewable service contracts, conditional veteran welfare and unequal benefits; Elven Clan, collateral and subordinate House retinues accompany patrons or join service, often without formal ranks but with informal power; shared enlisted identity and origins of Browncoats in serving and former personnel associations seeking recognition, welfare and rights."
+        }
+      ],
+      "withheld": [
+        "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
       ]
     }
   },
@@ -4437,6 +4487,28 @@
       ],
       "withheld": [
         "Specific service terms, occupational assignments by race, remuneration, veteran benefits, ranks, formation organisation, reforms and Browncoat origins remain open. No dates beyond established 430 A.Di. settlement assigned."
+      ]
+    },
+    "AS02.11.2": {
+      "newArticles": [
+        "arkosian-imperial-military-service",
+        "browncoats"
+      ],
+      "revisedArticles": [
+        "arkosian-imperial-formations",
+        "arkosian-peerage",
+        "arkos-empire",
+        "veyrath-system",
+        "archon-military-identity-and-traditions"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, Phase VI AS02.11.2",
+          "decision": "Fixed renewable service contracts, conditional veteran welfare and unequal benefits; Elven Clan, collateral and subordinate House retinues accompany patrons or join service, often without formal ranks but with informal power; shared enlisted identity and origins of Browncoats in serving and former personnel associations seeking recognition, welfare and rights."
+        }
+      ],
+      "withheld": [
+        "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
       ]
     }
   }

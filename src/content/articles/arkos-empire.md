@@ -44,6 +44,8 @@ related:
   - first-arkos-civil-war
   - arkosian-articles-of-settlement
   - arkosian-imperial-formations
+  - arkosian-imperial-military-service
+  - browncoats
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -95,6 +97,8 @@ The growth of [Arkosian towns and cities](/Galatonia/articles/arkosian-settlemen
 The Imperial Formations were closely associated with the nobility and peerage of the castle system. Leadership positions were predominantly held by Elves, while other peoples generally served in the lower enlisted ranks. Most officers traced their lineage to the aristocracy, and purchased appointments were common, although the system also produced capable and experienced officers. Enlisted personnel assisted rebel movements during the civil wars, prompting successive concessions that provisionally opened selected appointments to non-Elves.
 
 The [Imperial Formations](/Galatonia/articles/arkosian-imperial-formations/) evolved from Castle guards, noble retinues and territorial obligations towards a predominantly professional standing military during the imperial period. The formalisation of Clan contributions in 430 A.Di. formed part of this development. Aristocratic influence and racial barriers to advancement persisted despite professionalisation.
+
+The [terms of imperial military service](/Galatonia/articles/arkosian-imperial-military-service/) included renewable professional contracts and conditional veteran welfare. Personal retinues associated with Elven noble families often accompanied their patrons, exercising informal influence even without formal military rank. The resulting grievances contributed to the early enlisted and veteran associations from which the [Browncoats](/Galatonia/articles/browncoats/) developed.
 
 ## The Arkos Civil Wars
 
