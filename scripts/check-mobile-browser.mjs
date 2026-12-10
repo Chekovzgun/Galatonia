@@ -6,7 +6,7 @@ const routes = [
   ['home',''],['history','history/'],['geography','geography/'],['calendar','calendar/'],
   ['archives','archives/'],['search','search/'],['nation','articles/archon-sphere/'],
   ['lore','articles/world-tree/'],['formation','articles/archon-standard-infantry-platoon/'],
-  ['chronology','articles/master-historical-chronology/'],
+  ['chronology','articles/master-historical-chronology/'],['flagship','articles/archon-armed-forces/'],
 ];
 const viewports=[{width:320,height:720},{width:390,height:844},{width:768,height:1024}];
 export async function checkMobileLayout(browser,origin,base) {
@@ -67,6 +67,34 @@ export async function checkMobileLayout(browser,origin,base) {
             assert.ok(layout.prose.top>=layout.facts.bottom-1,'article text overlaps fact panel');
           }
           assert.equal(layout.wrappedTables,layout.tableCount);
+          if(layout.prose) {
+            const reading=await page.evaluate(()=>{
+              const prose=document.querySelector('.article-body .prose'),style=getComputedStyle(prose);
+              const main=document.querySelector('main'), title=document.querySelector('.article-top h1');
+              const summaries=[...document.querySelectorAll('.article-section > summary')];
+              return {font:parseFloat(style.fontSize),lineHeight:parseFloat(style.lineHeight),
+                inset:main.getBoundingClientRect().left+parseFloat(getComputedStyle(main).paddingLeft),
+                titleSize:parseFloat(getComputedStyle(title).fontSize),
+                tapHeights:summaries.map(node=>node.getBoundingClientRect().height)};
+            });
+            assert.ok(reading.font>=16,'readable mobile prose');
+            assert.ok(reading.lineHeight/reading.font>=1.55,'comfortable line spacing');
+            assert.ok(reading.inset<=30,'excessive mobile reading gutters');
+            assert.ok(reading.titleSize<=43,'oversized article heading');
+            assert.ok(reading.tapHeights.every(height=>height>=43),'undersized section touch targets');
+          }
+          if(name==='flagship') {
+            const panels=page.locator('.article-section');
+            await page.locator('.prose[data-sections-ready="true"]').waitFor();
+            assert.ok(await panels.count()>5);
+            assert.equal(await panels.evaluateAll(nodes=>nodes.every(n=>!n.open)),true);
+            const summary=panels.first().locator('summary');
+            await summary.tap();
+            assert.equal(await panels.first().evaluate(n=>n.open),true);
+            await page.screenshot({path:resolve(directory,prefix+'-expanded.png'),animations:'disabled'});
+            await summary.tap();
+            assert.equal(await panels.first().evaluate(n=>n.open),false);
+          }
           if(name==='home') {
             const nav=page.locator('#navigation');
             await nav.locator('summary').tap();
@@ -121,5 +149,5 @@ export async function checkMobileLayout(browser,origin,base) {
   }
   await writeFile(resolve(directory,'layout-report.json'),JSON.stringify({results,failures},null,2)+'\n');
   assert.deepEqual(failures,[],'mobile layout checks');
-  console.log('Verified 30 mobile/tablet layout configurations and touch navigation; captured screenshots for separate visual inspection.');
+  console.log('Verified 33 mobile/tablet layout configurations and touch navigation; captured screenshots for separate visual inspection.');
 }
