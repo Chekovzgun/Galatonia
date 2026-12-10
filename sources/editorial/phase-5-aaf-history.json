@@ -1,0 +1,145 @@
+{
+  "baseline": "71934ccd2ff26c028ec6d3f45e500b15a7685fc2",
+  "article": "archon-armed-forces",
+  "before": 3805,
+  "after": 4170,
+  "originalLinks": [
+    "/Galatonia/articles/archon-aerial-forces/",
+    "/Galatonia/articles/archon-armoured-battalion/",
+    "/Galatonia/articles/archon-armoured-vehicles/",
+    "/Galatonia/articles/archon-artillery-battalion/",
+    "/Galatonia/articles/archon-corps-and-field-army-headquarters/",
+    "/Galatonia/articles/archon-corps-sustainment-regiment/",
+    "/Galatonia/articles/archon-division/",
+    "/Galatonia/articles/archon-divisional-support-regiment/",
+    "/Galatonia/articles/archon-enlisted-career-progression/",
+    "/Galatonia/articles/archon-general-headquarters/",
+    "/Galatonia/articles/archon-infantry-battalion/",
+    "/Galatonia/articles/archon-infantry-company/",
+    "/Galatonia/articles/archon-infantry-doctrine/",
+    "/Galatonia/articles/archon-land-forces/",
+    "/Galatonia/articles/archon-maritime-forces/",
+    "/Galatonia/articles/archon-military-aircraft/",
+    "/Galatonia/articles/archon-military-communications/",
+    "/Galatonia/articles/archon-military-equipment/",
+    "/Galatonia/articles/archon-military-historical-figures/",
+    "/Galatonia/articles/archon-military-honours-and-decorations/",
+    "/Galatonia/articles/archon-military-identity-and-traditions/",
+    "/Galatonia/articles/archon-military-installations/",
+    "/Galatonia/articles/archon-military-personnel-and-recruitment/",
+    "/Galatonia/articles/archon-military-ranks-and-uniforms/",
+    "/Galatonia/articles/archon-military-support-institutions/",
+    "/Galatonia/articles/archon-military-training-and-education/",
+    "/Galatonia/articles/archon-military-watercraft/",
+    "/Galatonia/articles/archon-named-military-formations/",
+    "/Galatonia/articles/archon-regiment/",
+    "/Galatonia/articles/archon-specialised-support-battalions/",
+    "/Galatonia/articles/archon-sphere/",
+    "/Galatonia/articles/archon-standard-infantry-platoon/",
+    "/Galatonia/articles/archon-waterway-commands/",
+    "/Galatonia/articles/arkos-empire/",
+    "/Galatonia/articles/first-loretician-archon-war/",
+    "/Galatonia/articles/galatonia-in-1762/",
+    "/Galatonia/articles/lorraine-voltrune/",
+    "/Galatonia/articles/military-transport-and-mechanisation/",
+    "/Galatonia/articles/powered-aviation/",
+    "/Galatonia/articles/radio-communications/",
+    "/Galatonia/articles/richvern-military-academy/",
+    "/Galatonia/articles/science-and-technology/",
+    "/Galatonia/articles/second-loretician-archon-war/",
+    "/Galatonia/history/#event-082",
+    "/Galatonia/history/#event-100",
+    "/Galatonia/history/#event-114",
+    "/Galatonia/history/#event-115",
+    "/Galatonia/history/#event-116",
+    "/Galatonia/history/#event-126",
+    "/Galatonia/history/#event-131",
+    "/Galatonia/history/#event-135",
+    "/Galatonia/history/#event-140",
+    "/Galatonia/history/#event-141",
+    "/Galatonia/history/#event-161",
+    "/Galatonia/history/#event-163",
+    "/Galatonia/history/#event-165",
+    "/Galatonia/history/#event-167",
+    "/Galatonia/history/#event-170",
+    "/Galatonia/history/#event-171",
+    "/Galatonia/history/#event-172",
+    "/Galatonia/history/#event-174",
+    "/Galatonia/history/#event-182",
+    "/Galatonia/history/#event-186"
+  ],
+  "newContextualLinks": [
+    "/Galatonia/articles/14th-kestrel-squadron/",
+    "/Galatonia/articles/27th-assault-company/",
+    "/Galatonia/articles/celene-arkwright/",
+    "/Galatonia/articles/edric-veyr/",
+    "/Galatonia/articles/fa-97-pattern-landship/",
+    "/Galatonia/articles/garuda-rifles/",
+    "/Galatonia/articles/levina-lorkurt/",
+    "/Galatonia/articles/maereth-voss/",
+    "/Galatonia/articles/samuel-tarson/"
+  ],
+  "records": [
+    {
+      "placement": "Purchased commissions were abolished.",
+      "added": "The first Grand Marshal of the Sphere, [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), was an Elven Matriarch who led the practical implementation of these reforms. Her efforts to open recruitment and commissioned appointments met resistance from officers accustomed to imperial privilege and distrust among some opposition veterans. The philosophy remembered as the Voltrune Doctrine of Common Service rejected both imperial pedigree and revolutionary affiliation as measures of professional suitability.",
+      "sources": [
+        "lorraine-voltrune"
+      ],
+      "limitations": "Historical Grand Marshal appointment, not a contemporary rank; no invented term of office, powers or direct GHQ founding claim."
+    },
+    {
+      "placement": "The [First Loretician–Archon War](/Galatonia/history/#event-140)",
+      "added": "Among the formations that served with distinction were the [Garuda Rifles](/Galatonia/articles/garuda-rifles/), established in 1258 A.Di. as firearms gained importance in the army. Their commander, the Human officer [Edric Veyr](/Galatonia/articles/edric-veyr/) (1237–1301 A.Di.), is remembered for his concern with discipline and the welfare of his soldiers. His writings on officers' responsibilities passed into the formation's historical collection.",
+      "sources": [
+        "garuda-rifles",
+        "edric-veyr",
+        "first-loretician-archon-war"
+      ],
+      "limitations": "No named battle, award, exact historical rank insignia or individual weapon allocation inferred."
+    },
+    {
+      "placement": "The [Air War](/Galatonia/history/#event-170)",
+      "added": "The modern [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/) traces its origins to that year. Among the early aviators associated with its history was [Celene Arkwright](/Galatonia/articles/celene-arkwright/) (1589–1651 A.Di.), who advocated recognition of the ground engineers and technical personnel whose work sustained flying operations. Her writings and recollections are preserved in the Kestrels' historical records.",
+      "sources": [
+        "14th-kestrel-squadron",
+        "celene-arkwright",
+        "second-loretician-archon-war"
+      ],
+      "limitations": "No exact wartime mission, victory, aircraft complement or squadron command attributed."
+    },
+    {
+      "placement": "Archon subsequently developed an indigenous armoured vehicle industry",
+      "added": "At the Fornstein University of Science, the Elven Matriarch [Dr. Levina Lorkurt](/Galatonia/articles/levina-lorkurt/) designed the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), the Sphere's first domestically produced tank. Production began in 1623 A.Di. Her design illustrates the role of civilian academic research in military modernisation; its lineage survives in the contemporary Fa-97c.",
+      "sources": [
+        "levina-lorkurt",
+        "fa-97-pattern-landship"
+      ],
+      "limitations": "First domestically produced Archon tank, not the first tank worldwide; no academic title beyond established Dr., birth date or precise appointment inferred."
+    },
+    {
+      "placement": "At the Fornstein University of Science,",
+      "added": "Industrial warfare also prompted debate over the people and institutions required to sustain modern armies. The Elven general [Maereth Voss](/Galatonia/articles/maereth-voss/) (1582–1663 A.Di.), informally known as the Marshal of the Pen, emphasised reliable administration, education and competent personnel. Lieutenant [Samuel Tarson](/Galatonia/articles/samuel-tarson/), a theorist who emerged after the war, questioned the assumption that new machinery alone constituted military progress. He argued that professional education and the ability to sustain equipment mattered as much as equipment itself.",
+      "sources": [
+        "maereth-voss",
+        "samuel-tarson"
+      ],
+      "limitations": "No claim of sole reform authorship, official Marshal rank, meetings or personal relationship."
+    },
+    {
+      "placement": "The war's institutional and industrial lessons informed subsequent military reform.",
+      "added": "Tarson's writings became influential in military education and informed later discussion during the 1686–1700 A.Di. debate. The continuity of military heritage was also visible in the [27th Assault Company](/Galatonia/articles/27th-assault-company/), which inherited the Garuda Rifles' name, records and traditions in 1632 A.Di. The modern company's lineage reaches back to the musket era without implying an unchanged organisation across those centuries.",
+      "sources": [
+        "samuel-tarson",
+        "27th-assault-company",
+        "garuda-rifles"
+      ],
+      "limitations": "Later reception of Tarson's works does not establish that he lived through the 1686–1700 debate. Lineage is not an uninterrupted unchanged organisation."
+    }
+  ],
+  "otherEdit": {
+    "original": "The register records active formations and their historical predecessors, including inherited traditions.",
+    "replacement": "The register traces the history of formations such as the Garudas and Kestrels, whose contemporary identities preserve earlier military traditions. It distinguishes historical lineage from present-day organisation."
+  },
+  "scope": "Existing published canon only. Contextual body links added without changing frozen reciprocal related metadata. No new articles, artworks, chronology entries or invented biographies."
+}

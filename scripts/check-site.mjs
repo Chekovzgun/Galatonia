@@ -1932,3 +1932,12 @@ for (const [id, record] of Object.entries(ux07.articles)) {
   assert.ok(record.after < record.before);
   for (const edit of record.edits) for (const destination of edit.destinations) assert.ok((await sourceArticle(destination)).length > 0);
 }
+
+// LE03: historical narrative integrations must remain linked to the established sources.
+const le03=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-aaf-history.json',import.meta.url),'utf8'));
+const le03Article=await sourceArticle(le03.article);
+for(const record of le03.records) {
+  assert.ok(le03Article.includes(record.added),'Missing historical integration: '+record.placement);
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0,'Missing historical source: '+source);
+}
+for(const link of [...le03.originalLinks,...le03.newContextualLinks]) assert.ok(le03Article.includes(link),'Missing historical context link: '+link);

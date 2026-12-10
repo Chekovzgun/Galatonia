@@ -92,6 +92,8 @@ The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished for
 
 Purchased commissions were abolished. Professional competence and merit replaced wealth and hereditary privilege as the principles governing appointments. No racial bars restrict entry into service branches or commissioned ranks. Transitional appointments drew upon demonstrated experience, while professional education and assessment became increasingly formalised over time.
 
+The first Grand Marshal of the Sphere, [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), was an Elven Matriarch who led the practical implementation of these reforms. Her efforts to open recruitment and commissioned appointments met resistance from officers accustomed to imperial privilege and distrust among some opposition veterans. The philosophy remembered as the Voltrune Doctrine of Common Service rejected both imperial pedigree and revolutionary affiliation as measures of professional suitability.
+
 A temporary review committee championed by the Archon and her Human advisor gradually developed into [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ), gaining permanent oversight of military administration and officer suitability rather than being established in its modern form by a single founding act.
 
 ### Early military tradition
@@ -105,6 +107,8 @@ The [Loretician–Archon frontier disputes](/Galatonia/history/#event-126) of 10
 Following the [invention of gunpowder](/Galatonia/history/#event-131) in 1127 A.Di., the earliest Archon gunpowder equipment consisted principally of cannons and hand cannons. The Pattern 1178, a musket developed in the Cradle in 1178 A.Di., was subsequently acquired for ranged formations during the [international spread of gunpowder](/Galatonia/history/#event-135). The increasing prevalence of firearms encouraged domestic development. In 1236 A.Di., Archon introduced the Rekia Pattern Rifle, also known as the Rapier, its first indigenous rifle. The designation Ka1 was assigned retrospectively under modern military nomenclature.
 
 The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di. marked the decisive transition towards firearm-dominated infantry. Neither side secured a decisive victory, and a negotiated settlement ended the fighting in 1282. The conflict demonstrated the importance of industrial production, logistics and fortifications, without displacing infantry from its central institutional position.
+
+Among the formations that served with distinction were the [Garuda Rifles](/Galatonia/articles/garuda-rifles/), established in 1258 A.Di. as firearms gained importance in the army. Their commander, the Human officer [Edric Veyr](/Galatonia/articles/edric-veyr/) (1237–1301 A.Di.), is remembered for his concern with discipline and the welfare of his soldiers. His writings on officers' responsibilities passed into the formation's historical collection.
 
 The war accelerated the consolidation of procurement oversight, permanent supply institutions and common equipment and training standards. These administrative developments strengthened the evolving military review institution. The [expansion of military manufacturing](/Galatonia/history/#event-141) of 1283–1320 A.Di. provided a broader industrial foundation for continuing reform.
 
@@ -120,6 +124,8 @@ The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 161
 
 The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. accelerated the development of military aviation and distinct fighter and bomber roles.
 
+The modern [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/) traces its origins to that year. Among the early aviators associated with its history was [Celene Arkwright](/Galatonia/articles/celene-arkwright/) (1589–1651 A.Di.), who advocated recognition of the ground engineers and technical personnel whose work sustained flying operations. Her writings and recollections are preserved in the Kestrels' historical records.
+
 During the war, a provisional alliance with the War Munition Bloc within the Cradle brought rudimentary anti-personnel Golems into Archon service. Loretician attempts to emulate these constructs contributed to the emergence of an alternative tracked armoured vehicle tradition, associated with the [introduction of tanks](/Galatonia/history/#event-171) in 1617 A.Di. Loretician vehicles became known as Vaelthirs, approximately translated as Iron Beasts. Their emergence followed unsuccessful attempts to reproduce bipedal and quadrupedal construct locomotion. The arrangement with the Bloc was distinct from the participation of the Cradle as a whole in the war. See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/).
 
 The [development of combined-arms operations](/Galatonia/history/#event-172) in 1618 A.Di. reflected the increasing interdependence of infantry, supporting equipment and other military capabilities. The [armistice](/Galatonia/history/#event-174) of 1620 A.Di. ended the war without resolving the underlying rivalry.
@@ -128,7 +134,13 @@ The [development of combined-arms operations](/Galatonia/history/#event-172) in 
 
 Archon subsequently developed an indigenous armoured vehicle industry drawing upon its domestic automotive engineering and wartime experience. Its [armoured vehicles](/Galatonia/articles/archon-armoured-vehicles/) receive the F designation and developed as crewed vehicles rather than remotely controlled Golems. Specialised armoured formations developed within the infantry-heavy land establishment. Dedicated artillery was likewise developed or procured as supplementary equipment rather than a doctrinal necessity for every principal regiment. Many of their vehicles retain the character of early industrial-war armour, with an emphasis on anti-personnel field guns and short-barrelled, short-range cannons rather than armour conceived principally for fighting other armoured vehicles.
 
+At the Fornstein University of Science, the Elven Matriarch [Dr. Levina Lorkurt](/Galatonia/articles/levina-lorkurt/) designed the [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/), the Sphere's first domestically produced tank. Production began in 1623 A.Di. Her design illustrates the role of civilian academic research in military modernisation; its lineage survives in the contemporary Fa-97c.
+
+Industrial warfare also prompted debate over the people and institutions required to sustain modern armies. The Elven general [Maereth Voss](/Galatonia/articles/maereth-voss/) (1582–1663 A.Di.), informally known as the Marshal of the Pen, emphasised reliable administration, education and competent personnel. Lieutenant [Samuel Tarson](/Galatonia/articles/samuel-tarson/), a theorist who emerged after the war, questioned the assumption that new machinery alone constituted military progress. He argued that professional education and the ability to sustain equipment mattered as much as equipment itself.
+
 The war's institutional and industrial lessons informed subsequent military reform. The [debate over modern warfare](/Galatonia/history/#event-182) of 1686–1700 A.Di. examined the relative roles of infantry, fortifications, mechanisation, artillery and airpower. The [mechanised arms race](/Galatonia/history/#event-186) of 1721–1740 A.Di. further increased the importance of modern equipment, radio communications and specialised support institutions.
+
+Tarson's writings became influential in military education and informed later discussion during the 1686–1700 A.Di. debate. The continuity of military heritage was also visible in the [27th Assault Company](/Galatonia/articles/27th-assault-company/), which inherited the Garuda Rifles' name, records and traditions in 1632 A.Di. The modern company's lineage reaches back to the musket era without implying an unchanged organisation across those centuries.
 
 By 1762 A.Di., infantry remained the foundation of the land-force establishment, while armour, artillery, aviation and other specialist capabilities formed part of its wider military organisation. The contemporary [infantry doctrine](/Galatonia/articles/archon-infantry-doctrine/) preserves the principle of infantry supported by specialised capabilities, despite the transformation of the equipment and institutions employed since the pre-gunpowder period.
 
@@ -332,7 +344,7 @@ The divisional and corps support regiments maintain supply, transportation, main
 
 *Main article: [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/)*
 
-The register records active formations and their historical predecessors, including inherited traditions.
+The register traces the history of formations such as the Garudas and Kestrels, whose contemporary identities preserve earlier military traditions. It distinguishes historical lineage from present-day organisation.
 
 ### Military premises
 

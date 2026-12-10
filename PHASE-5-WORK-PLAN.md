@@ -9,8 +9,8 @@ Baseline: Phase IV merge 5beec61076757b7c8706c19766d8fb7d91dbd164; production CI
 | Package | Scope | Acceptance gate | Status |
 | --- | --- | --- | --- |
 | LE01 | Definitive editorial standard and pilot brief | Record voice, article hierarchy, visual and documentary rules, canon safeguards, measurable reader checks | Implemented and validated (CI 48482019832) |
-| LE02 | Reconstruct the AAF flagship | Standalone coherent lead, logically grouped major topics, useful summaries; preserve every established fact and original link destination, including compatible old heading anchors | Implemented; CI pending (8 major topics, legacy heading labels retained) |
-| LE03 | Historical personalities, events and institutions | Integrate verified named people and formations into historical narrative; explain cause and consequence; preserve master chronology | Pending |
+| LE02 | Reconstruct the AAF flagship | Standalone coherent lead, logically grouped major topics, useful summaries; preserve every established fact and original link destination, including compatible old heading anchors | Implemented and validated (CI 48482675945; 8 major topics, legacy heading labels retained) |
+| LE03 | Historical personalities, events and institutions | Integrate verified named people and formations into historical narrative; explain cause and consequence; preserve master chronology | Implemented; CI pending (6 historical integrations; source ledger) |
 | LE04 | Military identity and culture | Enrich established traditions and everyday service; record proposed new oath, motto, ceremonies, public reputation or culture separately for author review | Pending |
 | LE05 | Visual standard and artwork inventory | Inventory actual asset files and provenance; verify existing approved designs; identify gaps and propose era-appropriate artwork | Pending |
 | LE06 | Illustrations, captions, maps and diagrams | Integrate approved, relevant assets with captions, alt text, accessible responsive layouts and provenance; no public placeholder images | Pending |
