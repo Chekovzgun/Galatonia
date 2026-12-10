@@ -42,6 +42,7 @@ related:
   - fornstein
   - arkosian-imperial-civil-service
   - first-arkos-civil-war
+  - arkosian-articles-of-settlement
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -101,6 +102,8 @@ The Empire experienced three civil wars concerning racial politics.
 The [First Arkos Civil War](/Galatonia/history/#event-082) (376–430 A.Di.) arose from disputes over taxation, racial privilege and political authority. The imperial hierarchy survived, but the grievances remained unresolved.
 
 The [First Arkos Civil War](/Galatonia/articles/first-arkos-civil-war/) principally concerned competing aristocratic and territorial interests and the unresolved terms of imperial unification. Human and other civilian grievances became entangled in that struggle, distinguishing its character from the later revolution.
+
+The negotiated [Arkosian Articles of Settlement](/Galatonia/articles/arkosian-articles-of-settlement/) of 430 A.Di. clarified imperial and territorial authority, taxation and military obligations. They preserved ancestral Castle jurisdiction and the Veyrath hierarchy, largely addressing aristocratic grievances while leaving the concerns of subordinate populations unresolved.
 
 ### Second Arkos Civil War
 

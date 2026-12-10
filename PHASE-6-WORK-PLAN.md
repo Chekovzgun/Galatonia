@@ -73,3 +73,5 @@ AS02.6–7 initial settlement framework CI passed (48540395759). AS02.5.1: Forns
 AS02.5.1 Fornstein CI passed (48541227284). AS02.8.1: limited merit-oriented imperial civil service canonised, retaining racial stigma and discriminatory recruitment; one new article and eight reciprocal integrations. Author directs next exploration to AS02.13 civil war causes and successive outcomes. Remaining institutional packages are open, not cancelled. CI pending.
 
 AS02.8.1 CI passed (48541879036). AS02.13.1: author-approved principal character of the First Arkos Civil War integrated into one new article and five reciprocal entries; specific settlement and concessions await approval. CI pending.
+
+AS02.13.1 CI passed (48542489279). AS02.13.2: negotiated Arkosian Articles of Settlement of 430 A.Di. established; one new article and five reciprocal integrations. Specific signatories, detailed terms and Second Civil War outcomes remain open. CI pending.

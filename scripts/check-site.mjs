@@ -2289,3 +2289,9 @@ const as02131=await sourceArticle('first-arkos-civil-war');
 assert.match(as02131,/376–430 A.Di./);
 assert.match(as02131,/competing aristocratic and territorial interests/);
 assert.match(as02131,/grievances unresolved/);
+
+// AS02.13.2 — early settlement must remain distinct from the Great Settlement.
+const as02132=await sourceArticle('arkosian-articles-of-settlement');
+assert.match(as02132,/negotiated agreement of 430 A.Di./);
+assert.match(as02132,/Retained the Veyrath System/);
+assert.match(as02132,/distinct from the \[Great Settlement\]/);

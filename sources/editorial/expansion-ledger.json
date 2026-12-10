@@ -3407,7 +3407,8 @@
         "arkosian-peerage",
         "arkosian-settlements-and-urban-society",
         "fornstein",
-        "first-arkos-civil-war"
+        "first-arkos-civil-war",
+        "arkosian-articles-of-settlement"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3445,7 +3446,8 @@
         "arkosian-peerage",
         "arkosian-settlements-and-urban-society",
         "arkosian-imperial-civil-service",
-        "first-arkos-civil-war"
+        "first-arkos-civil-war",
+        "arkosian-articles-of-settlement"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3504,7 +3506,8 @@
         "arkosian-settlements-and-urban-society",
         "fornstein",
         "arkosian-imperial-civil-service",
-        "first-arkos-civil-war"
+        "first-arkos-civil-war",
+        "arkosian-articles-of-settlement"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3628,7 +3631,8 @@
         "government-of-arkos",
         "pre-imperial-arkos",
         "veyrath-system",
-        "twelve-founding-clans"
+        "twelve-founding-clans",
+        "arkosian-articles-of-settlement"
       ],
       "workPackage": "AS02.13.1 — First Civil War origins",
       "sources": [
@@ -3639,10 +3643,39 @@
         {
           "source": "Author approval, Phase VI AS02.13.1",
           "decision": "First Civil War principally involves competing aristocratic and territorial interests with Human and other population grievances entangled; conflict over terms of unification rather than an exclusively Human-led revolution."
+        },
+        {
+          "source": "Author acceptance, Phase VI AS02.13.2",
+          "decision": "Negotiated settlement primarily resolves aristocratic and territorial grievances while neglecting lower-stratum concerns; adopt proposed Arkosian Articles of Settlement and broad constitutional and administrative concessions."
         }
       ],
       "withheld": [
-        "Specific factions, named leaders, military chronology, settlements, concrete concessions, reforms, and causes of the Second Civil War beyond existing canon are not yet approved."
+        "Specific factions, named leaders, military chronology, precise terms and signatories of the Articles of Settlement and causes of the Second Civil War beyond existing canon remain open."
+      ]
+    },
+    "arkosian-articles-of-settlement": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "first-arkos-civil-war",
+        "arkos-empire",
+        "government-of-arkos",
+        "twelve-founding-clans",
+        "veyrath-system"
+      ],
+      "workPackage": "AS02.13.2 — settlement of 430 A.Di.",
+      "sources": [
+        {
+          "source": "Master historical chronology, event-082",
+          "decision": "First Civil War ends in 430 A.Di.; hierarchy survives and underlying grievances remain unresolved."
+        },
+        {
+          "source": "Author acceptance, Phase VI AS02.13.2",
+          "decision": "Negotiated settlement primarily resolves aristocratic and territorial grievances while neglecting lower-stratum concerns; adopt proposed Arkosian Articles of Settlement and broad constitutional and administrative concessions."
+        }
+      ],
+      "withheld": [
+        "Precise treaty text, signatories, individual concessions, fiscal rates and military quotas remain unspecified. No second-war proposals canonised."
       ]
     }
   },
@@ -4322,6 +4355,31 @@
       ],
       "withheld": [
         "Specific factions, named leaders, military chronology, settlements, concrete concessions, reforms, and causes of the Second Civil War beyond existing canon are not yet approved."
+      ]
+    },
+    "AS02.13.2": {
+      "newArticles": [
+        "arkosian-articles-of-settlement"
+      ],
+      "revisedArticles": [
+        "first-arkos-civil-war",
+        "arkos-empire",
+        "government-of-arkos",
+        "twelve-founding-clans",
+        "veyrath-system"
+      ],
+      "sources": [
+        {
+          "source": "Master historical chronology, event-082",
+          "decision": "First Civil War ends in 430 A.Di.; hierarchy survives and underlying grievances remain unresolved."
+        },
+        {
+          "source": "Author acceptance, Phase VI AS02.13.2",
+          "decision": "Negotiated settlement primarily resolves aristocratic and territorial grievances while neglecting lower-stratum concerns; adopt proposed Arkosian Articles of Settlement and broad constitutional and administrative concessions."
+        }
+      ],
+      "withheld": [
+        "Precise treaty text, signatories, individual concessions, fiscal rates and military quotas remain unspecified. No second-war proposals canonised."
       ]
     }
   }
