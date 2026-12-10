@@ -2450,3 +2450,12 @@ assert.match(as02146,/Since its inception/);
 assert.match(as02146,/Humans constitute a substantial proportion/);
 assert.match(as02146,/distributing personnel of different peoples across its establishments/);
 assert.match(as02146,/No particular numerical target or achieved ratio/);
+
+// AS02.14.7–9 — unified policing and distinct wartime civilian intelligence institution.
+const as02149=await sourceArticle('directorate-of-state-intelligence');
+assert.match(as02146,/unified national police institution with decentralised regional commands/);
+assert.match(as02146,/Municipalities do not maintain independent police forces/);
+assert.match(as02149,/1274–1282 A.Di./);
+assert.match(as02149,/no ordinary arrest powers/);
+assert.match(as02149,/No direct institutional or personnel succession/);
+assert.match(as02149,/without a prescribed racial ratio/);

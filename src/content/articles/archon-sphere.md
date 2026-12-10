@@ -79,6 +79,7 @@ related:
   - archonian-civilian-government
   - archonian-civil-service
   - archonian-constabulary
+  - directorate-of-state-intelligence
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -142,7 +143,9 @@ The Archon is elected by at least two-thirds of the 120 ordinary councillors, fo
 
 The [civilian government](/Galatonia/articles/archonian-civilian-government/) is coordinated through the Executive Secretariat under the Archon, headed by a Chief Secretary. Eleven principal departments administer public policy through the permanent [Archonian Civil Service](/Galatonia/articles/archonian-civil-service/). Departmental Secretaries are professional officials rather than serving councillors; senior appointments require Council approval on the Archon's recommendation. General Headquarters retains separate responsibility for military administration.
 
-The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) performs civilian policing. Since its inception it has pursued balanced racial representation, although voluntary recruitment has produced a substantial Human constituency. The Constabulary seeks to distribute personnel of different peoples across its establishments as widely as practicable.
+The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) performs civilian policing. Since its inception it has pursued balanced racial representation, although voluntary recruitment has produced a substantial Human constituency. The Constabulary seeks to distribute personnel of different peoples across its establishments as widely as practicable. It operates as a unified national service with decentralised regional commands rather than independent municipal police forces.
+
+The [Directorate of State Intelligence (DSI)](/Galatonia/articles/directorate-of-state-intelligence/) was established in response to the First Loretician–Archon War (1274–1282 A.Di.). It reports to the Archon, remains accountable to the Council and performs civilian national security intelligence independently of the Constabulary and General Headquarters.
 
 ## Population and society
 

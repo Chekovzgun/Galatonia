@@ -3216,7 +3216,8 @@
         "garuda-rifles",
         "edric-veyr",
         "archon-campaign-and-service-medals",
-        "second-loretician-archon-war"
+        "second-loretician-archon-war",
+        "directorate-of-state-intelligence"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -4068,7 +4069,8 @@
         "third-arkos-civil-war",
         "imperial-house-of-arkos",
         "government-of-arkos",
-        "great-walkout"
+        "great-walkout",
+        "directorate-of-state-intelligence"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4720,7 +4722,8 @@
         "archonian-electoral-system",
         "archonian-civilian-government",
         "archonian-civil-service",
-        "archonian-constabulary"
+        "archonian-constabulary",
+        "directorate-of-state-intelligence"
       ],
       "workPackage": "AS02.14.2 — mixed representation and mandatory ratios",
       "sources": [
@@ -4782,7 +4785,8 @@
         "matriarch-council",
         "archon-general-headquarters",
         "great-settlement",
-        "archonian-constabulary"
+        "archonian-constabulary",
+        "directorate-of-state-intelligence"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -4823,7 +4827,8 @@
         "archon-sphere",
         "archonian-civilian-government",
         "archonian-civil-service",
-        "matriarch-council"
+        "matriarch-council",
+        "directorate-of-state-intelligence"
       ],
       "workPackage": "AS02.14.6 — Constabulary identity and representation",
       "sources": [
@@ -4834,10 +4839,49 @@
         {
           "source": "Editorial interpretation and previously approved Home Affairs portfolio",
           "decision": "Normalise dictated name 'Archon Ian Constabulary' to Archonian Constabulary; interpret spreading the ratio as distributing personnel across establishments, without inventing numerical targets, restrictions or command structure."
+        },
+        {
+          "source": "Author approval, AS02.14.7",
+          "decision": "Unified national Constabulary with decentralised regional commands rather than independent municipal forces."
+        },
+        {
+          "source": "Author approval, AS02.14.8–9",
+          "decision": "Option B: separate civilian intelligence organisation. Accepted Directorate of State Intelligence framework and foundation in response to First Loretician–Archon War, not immediate Great Settlement."
         }
       ],
       "withheld": [
-        "Exact foundation date, achieved demographics, numeric targets, whether any binding staffing minimums exist, precise recruitment and posting mechanisms, national and local command, ranks, powers, oversight and police historical development remain open. Judiciary proposal AS02.14.5 remains unapproved."
+        "Exact foundation date, historical stages, achieved demographics and numerical targets, local command details, ranks, powers, recruitment requirements and oversight remain open. National model and separation of intelligence now established."
+      ]
+    },
+    "directorate-of-state-intelligence": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-constabulary",
+        "archon-sphere",
+        "archonian-civilian-government",
+        "matriarch-council",
+        "archon-general-headquarters",
+        "first-loretician-archon-war",
+        "arkosian-inquisition"
+      ],
+      "workPackage": "AS02.14.8–9 — separate civilian intelligence and wartime origins",
+      "sources": [
+        {
+          "source": "Author approval, AS02.14.7",
+          "decision": "Unified national Constabulary with decentralised regional commands rather than independent municipal forces."
+        },
+        {
+          "source": "Author approval, AS02.14.8–9",
+          "decision": "Option B: separate civilian intelligence organisation. Accepted Directorate of State Intelligence framework and foundation in response to First Loretician–Archon War, not immediate Great Settlement."
+        },
+        {
+          "source": "Previously proposed and accepted DSI framework",
+          "decision": "Direct reporting to Archon; Council oversight; Director-General; distinct from Constabulary and GHQ; no ordinary arrest powers; national and foreign intelligence, counterintelligence and information protection; no prescribed racial ratio."
+        }
+      ],
+      "withheld": [
+        "Exact DSI founding year, founding officials, statutes, oversight and appointment mechanisms, powers beyond absence of ordinary arrest powers, internal structure and operations; Constabulary rank ladder, functional divisions, precise municipal liaison powers and local command details; AS02.14.5 judiciary not yet explicitly approved."
       ]
     }
   },
@@ -6037,6 +6081,37 @@
       ],
       "withheld": [
         "Exact foundation date, achieved demographics, numeric targets, whether any binding staffing minimums exist, precise recruitment and posting mechanisms, national and local command, ranks, powers, oversight and police historical development remain open. Judiciary proposal AS02.14.5 remains unapproved."
+      ]
+    },
+    "AS02.14.7–9": {
+      "newArticles": [
+        "directorate-of-state-intelligence"
+      ],
+      "revisedArticles": [
+        "archonian-constabulary",
+        "archon-sphere",
+        "archonian-civilian-government",
+        "matriarch-council",
+        "archon-general-headquarters",
+        "first-loretician-archon-war",
+        "arkosian-inquisition"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.14.7",
+          "decision": "Unified national Constabulary with decentralised regional commands rather than independent municipal forces."
+        },
+        {
+          "source": "Author approval, AS02.14.8–9",
+          "decision": "Option B: separate civilian intelligence organisation. Accepted Directorate of State Intelligence framework and foundation in response to First Loretician–Archon War, not immediate Great Settlement."
+        },
+        {
+          "source": "Previously proposed and accepted DSI framework",
+          "decision": "Direct reporting to Archon; Council oversight; Director-General; distinct from Constabulary and GHQ; no ordinary arrest powers; national and foreign intelligence, counterintelligence and information protection; no prescribed racial ratio."
+        }
+      ],
+      "withheld": [
+        "Exact DSI founding year, founding officials, statutes, oversight and appointment mechanisms, powers beyond absence of ordinary arrest powers, internal structure and operations; Constabulary rank ladder, functional divisions, precise municipal liaison powers and local command details; AS02.14.5 judiciary not yet explicitly approved."
       ]
     }
   }

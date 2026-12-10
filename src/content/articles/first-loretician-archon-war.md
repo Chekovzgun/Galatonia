@@ -14,6 +14,7 @@ related:
   - edric-veyr
   - archon-campaign-and-service-medals
   - second-loretician-archon-war
+  - directorate-of-state-intelligence
 ---
 The **First Loretician–Archon War** was a conflict between the Loretician Empire and the Archon Sphere from 1274 to 1282 A.Di. It marked a decisive period in the transition towards firearm-dominated infantry and accelerated the development of permanent military supply and common equipment standards.
 
@@ -30,3 +31,5 @@ The [war](/Galatonia/history/#event-140) demonstrated the importance of firearms
 Neither belligerent secured a decisive victory. The negotiated settlement of 1282 A.Di. ended the fighting. The subsequent [expansion of military manufacturing](/Galatonia/history/#event-141) from 1283 to 1320 A.Di. provided an industrial foundation for continued military reform.
 
 The conflict remains part of the historical identity of the Archon Armed Forces. The Musket War Service Medal commemorates qualifying recorded service in the conflict; its institution date and detailed eligibility rules are not specified. The later [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) occurred in a substantially different industrial environment.
+
+The conflict also prompted the establishment of the [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state-intelligence/), a permanent civilian national security intelligence institution separate from the Constabulary and military command. Its exact foundation date remains unspecified.

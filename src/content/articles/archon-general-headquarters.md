@@ -39,6 +39,7 @@ related:
   - fornstein-defence-house
   - lorraine-voltrune
   - archonian-civilian-government
+  - directorate-of-state-intelligence
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -58,7 +59,7 @@ A senior coordinating officer heads GHQ, appointed by the Matriarch Council on t
 
 The leadership of GHQ provides institutional coordination without replacing the authority of officers appointed to command particular formations. The organisation distinguishes military rank from appointment, and national administration from field command.
 
-The [civilian government](/Galatonia/articles/archonian-civilian-government/) is coordinated separately by the Executive Secretariat. General Headquarters remains accountable to the Council through the Archon and is not subordinated to a conventional Department of Defence.
+The [civilian government](/Galatonia/articles/archonian-civilian-government/) is coordinated separately by the Executive Secretariat. General Headquarters remains accountable to the Council through the Archon and is not subordinated to a conventional Department of Defence. The [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state-intelligence/) performs separate civilian national security intelligence; GHQ retains military intelligence responsibilities.
 
 ## Institutional responsibilities
 
