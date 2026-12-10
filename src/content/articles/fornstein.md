@@ -21,6 +21,7 @@ related:
   - fornstein-defence-house
   - arkosian-imperial-civil-service
   - queen-toura
+  - archonian-territorial-government
 ---
 **Fornstein** is the capital of the [Archon Sphere](/Galatonia/articles/archon-sphere/) and the former imperial capital of Arkos. Founded by the Imperial House during the middle to later imperial period, the city was intended to establish a distinct sphere of imperial influence in response to the increasing concentration of political, administrative and economic power within the networks of the Twelve Great Clans.
 
@@ -51,3 +52,5 @@ Following the collapse of the Empire and the [Great Settlement](/Galatonia/histo
 Fornstein is the capital of the central continental civilisation described in [Archon Territories](/Galatonia/articles/archon-territories/). Its established institutions include the Fornstein University of Science and [Fornstein Defence House](/Galatonia/articles/fornstein-defence-house/), the permanent General Headquarters premises established in 1538 A.Di. The university's research contributed to the Sphere's engineering tradition.
 
 The foundation histories of the university and other civilian institutions, the survival or repurposing of imperial buildings, city districts and precise geography remain to be established. The existence of contemporary institutions does not itself establish their imperial ancestry.
+
+The Sphere's general [territorial government](/Galatonia/articles/archonian-territorial-government/) framework combines regional representation and professional administration. Fornstein's precise contemporary administrative status and relationship to ordinary territorial and municipal institutions remain open.

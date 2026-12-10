@@ -21,6 +21,7 @@ related:
   - arkosian-imperial-civil-service
   - second-arkos-civil-war
   - estates-affair
+  - archonian-territorial-government
 ---
 The **settlements and urban society of Arkos** developed from the expansion of Castle domains into a network of rural communities, towns and cities. Commerce and interregional contact drew different peoples into shared centres of economic life. Urban government operated under appointed officials, while settlements rendered tribute to their governing Great Clans. The growing importance of urban working populations increasingly conflicted with the racial and political hierarchy of the Empire.
 
@@ -68,3 +69,5 @@ The [Estates Affair](/Galatonia/articles/estates-affair/) of 685 A.Di. symbolise
 The growth of towns, markets and appointed administrations provided an institutional and material foundation for the civilisation inherited by the [Archon Sphere](/Galatonia/articles/archon-sphere/) in 852 A.Di. The successor state did not begin with an uninhabited landscape or an absence of civilian expertise. The abolition of formal racial caste privileges in [851 A.Di.](/Galatonia/history/#event-115) did not immediately eliminate the socioeconomic disparities accumulated during imperial rule.
 
 The precise histories of individual settlements, charters, public institutions, tribute arrangements and their continuity into the modern Sphere remain distinct matters of historical development.
+
+Contemporary [Archonian territorial government](/Galatonia/articles/archonian-territorial-government/) combines elected territorial assemblies with nationally appointed professional administrators rather than preserving hereditary jurisdiction. The detailed historical conversion of individual Castle domains and settlements into modern administrative subdivisions remains unspecified.

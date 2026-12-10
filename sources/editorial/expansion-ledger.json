@@ -3617,7 +3617,8 @@
         "fornstein",
         "arkosian-imperial-civil-service",
         "second-arkos-civil-war",
-        "estates-affair"
+        "estates-affair",
+        "archonian-territorial-government"
       ],
       "workPackage": "AS02.6–7 — territorial administration and urban society",
       "sources": [
@@ -3643,7 +3644,8 @@
         "archon-territories",
         "fornstein-defence-house",
         "arkosian-imperial-civil-service",
-        "queen-toura"
+        "queen-toura",
+        "archonian-territorial-government"
       ],
       "workPackage": "AS02.5.1 — Fornstein and imperial influence",
       "sources": [
@@ -4786,7 +4788,8 @@
         "archon-general-headquarters",
         "great-settlement",
         "archonian-constabulary",
-        "directorate-of-state-intelligence"
+        "directorate-of-state-intelligence",
+        "archonian-territorial-government"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -4828,7 +4831,8 @@
         "archonian-civilian-government",
         "archonian-civil-service",
         "matriarch-council",
-        "directorate-of-state-intelligence"
+        "directorate-of-state-intelligence",
+        "archonian-territorial-government"
       ],
       "workPackage": "AS02.14.6 — Constabulary identity and representation",
       "sources": [
@@ -4882,6 +4886,28 @@
       ],
       "withheld": [
         "Exact DSI founding year, founding officials, statutes, oversight and appointment mechanisms, powers beyond absence of ordinary arrest powers, internal structure and operations; Constabulary rank ladder, functional divisions, precise municipal liaison powers and local command details; AS02.14.5 judiciary not yet explicitly approved."
+      ]
+    },
+    "archonian-territorial-government": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archon-territories",
+        "archonian-civilian-government",
+        "arkosian-settlements-and-urban-society",
+        "fornstein",
+        "archonian-constabulary"
+      ],
+      "workPackage": "AS02.15.1 — mixed territorial government",
+      "sources": [
+        {
+          "source": "Author approval, AS02.15.1",
+          "decision": "Option C: mixed territorial government with elected assemblies and nationally appointed professional administrators overseeing implementation, legal compliance and coordination; general territorial, district and municipal framework without independent territorial sovereignty."
+        }
+      ],
+      "withheld": [
+        "Exact territorial counts, names, borders, capital administrative status, fiscal and legislative powers, electoral mechanisms and racial allocations at territorial level, appointment titles and terms, municipal representation and executive arrangements, police liaison, dates of reforms remain open. No map edits or new border claims."
       ]
     }
   },
@@ -6112,6 +6138,28 @@
       ],
       "withheld": [
         "Exact DSI founding year, founding officials, statutes, oversight and appointment mechanisms, powers beyond absence of ordinary arrest powers, internal structure and operations; Constabulary rank ladder, functional divisions, precise municipal liaison powers and local command details; AS02.14.5 judiciary not yet explicitly approved."
+      ]
+    },
+    "AS02.15.1": {
+      "newArticles": [
+        "archonian-territorial-government"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archon-territories",
+        "archonian-civilian-government",
+        "arkosian-settlements-and-urban-society",
+        "fornstein",
+        "archonian-constabulary"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.15.1",
+          "decision": "Option C: mixed territorial government with elected assemblies and nationally appointed professional administrators overseeing implementation, legal compliance and coordination; general territorial, district and municipal framework without independent territorial sovereignty."
+        }
+      ],
+      "withheld": [
+        "Exact territorial counts, names, borders, capital administrative status, fiscal and legislative powers, electoral mechanisms and racial allocations at territorial level, appointment titles and terms, municipal representation and executive arrangements, police liaison, dates of reforms remain open. No map edits or new border claims."
       ]
     }
   }

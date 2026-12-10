@@ -1,0 +1,25 @@
+{
+  "baseline": "48f496dc83994b2d1678fc9041c8ad131267f52d",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.15.1",
+      "decision": "Option C: mixed territorial government with elected assemblies and nationally appointed professional administrators overseeing implementation, legal compliance and coordination; general territorial, district and municipal framework without independent territorial sovereignty."
+    }
+  ],
+  "withheld": [
+    "Exact territorial counts, names, borders, capital administrative status, fiscal and legislative powers, electoral mechanisms and racial allocations at territorial level, appointment titles and terms, municipal representation and executive arrangements, police liaison, dates of reforms remain open. No map edits or new border claims."
+  ],
+  "newArticles": [
+    "archonian-territorial-government"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archon-territories",
+    "archonian-civilian-government",
+    "arkosian-settlements-and-urban-society",
+    "fornstein",
+    "archonian-constabulary"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

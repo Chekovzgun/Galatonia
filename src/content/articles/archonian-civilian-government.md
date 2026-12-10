@@ -17,6 +17,7 @@ related:
   - great-settlement
   - archonian-constabulary
   - directorate-of-state-intelligence
+  - archonian-territorial-government
 ---
 The **civilian government of the Archon Sphere** implements national policy through a permanent professional administrative establishment. The [Matriarch Council](/Galatonia/articles/matriarch-council/) determines legislation, national policy and expenditure; the Archon coordinates execution and represents the state. Neither departmental officials nor the Secretariat exercise independent sovereign authority.
 
@@ -50,7 +51,9 @@ The [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state
 
 Departmental Secretaries lead individual departments; Deputy Secretaries oversee administrative continuity; Directors manage functional divisions; Commissioners administer specialised statutory responsibilities; Civil Officers perform professional implementation and public administration. These are appointments rather than a universal rank ladder. Secretaries are professional civil servants, not serving members of the Matriarch Council. The Archon recommends senior departmental appointments for Council approval. Their suitability rests on relevant experience, competence and institutional knowledge, not ancestry or hereditary entitlement.
 
-The permanent [Archonian Civil Service](/Galatonia/articles/archonian-civil-service/) carries out lawful government policy across electoral cycles. The Council retains policy and budgetary oversight. Detailed appointment terms, nomination and dismissal procedures, reporting structures, departmental subdivisions and local-government jurisdiction remain unspecified.
+The permanent [Archonian Civil Service](/Galatonia/articles/archonian-civil-service/) carries out lawful government policy across electoral cycles. The Council retains policy and budgetary oversight. Detailed appointment terms, nomination and dismissal procedures, reporting structures, departmental subdivisions and detailed local-government jurisdiction remain unspecified.
+
+[Archonian territorial government](/Galatonia/articles/archonian-territorial-government/) combines elected territorial representation with nationally appointed professional administration. The general framework comprises territories, districts and municipalities; specific local powers and appointments remain to be established.
 
 ## Military and civilian administration
 

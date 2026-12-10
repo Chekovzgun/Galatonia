@@ -2459,3 +2459,12 @@ assert.match(as02149,/1274–1282 A.Di./);
 assert.match(as02149,/no ordinary arrest powers/);
 assert.match(as02149,/No direct institutional or personnel succession/);
 assert.match(as02149,/without a prescribed racial ratio/);
+
+// AS02.15.1 — preserve the approved mixed territorial model without inventing subdivisions.
+const as02151=await sourceArticle('archonian-territorial-government');
+assert.match(as02151,/elected territorial assemblies with nationally appointed professional administrators/);
+assert.match(as02151,/Regional assemblies do not possess independent sovereignty/);
+assert.match(as02151,/number, names and boundaries of these subdivisions/);
+assert.match(as02151,/\| Territories \|/);
+assert.match(as02151,/\| Districts \|/);
+assert.match(as02151,/\| Municipalities \|/);
