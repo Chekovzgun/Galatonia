@@ -1,0 +1,70 @@
+{
+  "baseline": "7ee3f0d065f10722c3b1e84e3c3779c2bdb186ee",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.14.4",
+      "decision": "Proceed with proposed civilian government: Council policy, Archon executive coordination, Executive Secretariat under Chief Secretary, eleven departments, professional Departmental Secretaries distinct from serving councillors, senior appointments on Archon recommendation and Council approval, permanent merit-oriented Civil Service; no separate Defence Department; GHQ retains constitutional position."
+    }
+  ],
+  "departments": [
+    {
+      "name": "Home Affairs",
+      "responsibilities": "Citizenship, civil registration, domestic administration and policing."
+    },
+    {
+      "name": "Treasury",
+      "responsibilities": "Taxation, national revenue, expenditure and financial regulation."
+    },
+    {
+      "name": "Foreign Affairs",
+      "responsibilities": "Diplomacy, treaties and international representation."
+    },
+    {
+      "name": "Justice",
+      "responsibilities": "Legal administration, public prosecution and correctional institutions; adjudication is distinct."
+    },
+    {
+      "name": "Commerce and Industry",
+      "responsibilities": "Trade, manufacturing, business regulation and industrial development."
+    },
+    {
+      "name": "Agriculture and Resources",
+      "responsibilities": "Food production, forestry, mining and resource management."
+    },
+    {
+      "name": "Public Works",
+      "responsibilities": "Infrastructure, roads, bridges, waterways and public construction."
+    },
+    {
+      "name": "Education and Scholarship",
+      "responsibilities": "Schools, universities, academic standards and historical preservation."
+    },
+    {
+      "name": "Health and Welfare",
+      "responsibilities": "Healthcare, public sanitation, social assistance and civilian healing services."
+    },
+    {
+      "name": "Labour and Employment",
+      "responsibilities": "Working conditions, employment standards and industrial relations."
+    },
+    {
+      "name": "Science and Advancement",
+      "responsibilities": "Scientific and magical research, technological innovation and national research programmes."
+    }
+  ],
+  "withheld": [
+    "Founding dates and historical evolution of departments, specific statutory appointments and dismissal rules, civil service grades and compensation, exact disciplinary and equality oversight mechanisms, municipal jurisdiction, judiciary and police organisation remain open."
+  ],
+  "newArticles": [
+    "archonian-civilian-government",
+    "archonian-civil-service"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "matriarch-council",
+    "archon-general-headquarters",
+    "great-settlement",
+    "arkosian-imperial-civil-service"
+  ],
+  "masterTimelineChanges": 0
+}

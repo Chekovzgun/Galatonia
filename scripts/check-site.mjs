@@ -2432,3 +2432,14 @@ assert.match(as02142,/at least 61 affirmative votes/);
 assert.match(as02142,/at least 80 affirmative votes/);
 assert.match(as02142,/no ordinary vote, casting vote or unilateral legislative veto/);
 assert.match(as02143Article,/No Great Clan or other family possesses hereditary representation/);
+
+// AS02.14.4 — approved civilian structure and preserved military distinction.
+const as02144=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-civilian-government.json',import.meta.url),'utf8'));
+const as02144Gov=await sourceArticle('archonian-civilian-government');
+const as02144Service=await sourceArticle('archonian-civil-service');
+assert.equal(as02144.departments.length,11);
+assert.equal(new Set(as02144.departments.map(x=>x.name)).size,11);
+for(const d of as02144.departments)assert.ok(as02144Gov.includes('| '+d.name+' | '+d.responsibilities+' |'));
+assert.match(as02144Gov,/no separate conventional Department of Defence/);
+assert.match(as02144Gov,/not serving members of the Matriarch Council/);
+assert.match(as02144Service,/no racial restrictions or hereditary entitlement/);

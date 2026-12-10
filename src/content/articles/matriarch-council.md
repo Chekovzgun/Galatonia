@@ -16,6 +16,8 @@ related:
   - imperial-assembly-of-arkos
   - arkosian-revolutionary-council
   - archonian-electoral-system
+  - archonian-civilian-government
+  - archonian-civil-service
 ---
 The **Matriarch Council** is the principal governing institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Established with the successor state in 852 A.Di., it represents the constituent Elven, Human, Dwarven and Gnomish peoples through mixed territorial and community representation. Its composition must abide by strict racial ratios.
 
@@ -44,7 +46,7 @@ The requirement for strict racial ratios does not establish separate fixed racia
 
 ## Presiding office and responsibilities
 
-The Archon, a female High Elf, presides over the Council. The Council authorises war and approves national defence resources; the Archon represents its authority without holding a military commission by virtue of her office. The Archon is elected by the Council with at least 80 affirmative votes from its 120 ordinary seats. She serves a renewable twelve-year term, limited to two consecutive terms. She presides, coordinates the execution of Council decisions and represents the state, but has no ordinary vote, casting vote or unilateral legislative veto. The Council retains legislative authority, approval of public expenditure and authorisation of war. Further executive appointments, emergency powers and the detailed constitutional succession arrangements remain open. Tekan's historical accession procedure and term of office are not retrospectively inferred from the established system.
+The Archon, a female High Elf, presides over the Council. The Council authorises war and approves national defence resources; the Archon represents its authority without holding a military commission by virtue of her office. The Archon is elected by the Council with at least 80 affirmative votes from its 120 ordinary seats. She serves a renewable twelve-year term, limited to two consecutive terms. She presides, coordinates the execution of Council decisions and represents the state, but has no ordinary vote, casting vote or unilateral legislative veto. The Council retains legislative authority, approval of public expenditure and authorisation of war. The [civilian government](/Galatonia/articles/archonian-civilian-government/) operates through the Executive Secretariat and eleven departments. Senior departmental appointments are recommended by the Archon and approved by the Council. Departmental Secretaries belong to the professional [Archonian Civil Service](/Galatonia/articles/archonian-civil-service/), not the serving Council. Emergency powers, detailed appointment procedures and constitutional succession arrangements remain open. Tekan's historical accession procedure and term of office are not retrospectively inferred from the established system.
 
 ## Deliberation and constitutional safeguards
 

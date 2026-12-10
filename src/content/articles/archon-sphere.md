@@ -76,6 +76,8 @@ related:
   - postwar-fate-of-the-great-clans
   - matriarch-council
   - archonian-electoral-system
+  - archonian-civilian-government
+  - archonian-civil-service
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -136,6 +138,8 @@ The Archon is the presiding member of the Matriarch Council. The office is held 
 The distinction between the presiding office and the Council is central to the settlement: the Archon retains a specifically High Elven role, while the Council represents the four constituent peoples. In national defence, the Council authorises war and approves resources; the Archon represents its authority rather than holding a military commission by virtue of her office.
 
 The Archon is elected by at least two-thirds of the 120 ordinary councillors, for a renewable twelve-year term limited to two consecutive terms. She presides outside the ordinary seat allocation, represents the state and coordinates implementation of Council decisions without an ordinary or casting vote. The exact history of these procedures, including Tekan's accession, remains to be documented.
+
+The [civilian government](/Galatonia/articles/archonian-civilian-government/) is coordinated through the Executive Secretariat under the Archon, headed by a Chief Secretary. Eleven principal departments administer public policy through the permanent [Archonian Civil Service](/Galatonia/articles/archonian-civil-service/). Departmental Secretaries are professional officials rather than serving councillors; senior appointments require Council approval on the Archon's recommendation. General Headquarters retains separate responsibility for military administration.
 
 ## Population and society
 

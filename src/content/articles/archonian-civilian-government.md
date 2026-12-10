@@ -1,0 +1,55 @@
+---
+title: "Archonian Civilian Government"
+summary: "The Executive Secretariat, eleven principal civilian departments and professional departmental leadership of the Archon Sphere."
+section: organisations
+status: canon
+infobox:
+  "Political authority": "Matriarch Council"
+  "Executive coordination": "Office of the Archon"
+  "Civilian coordinating institution": "Executive Secretariat"
+  "Senior administrative adviser": "Chief Secretary"
+  "Principal departments": "11"
+related:
+  - archonian-civil-service
+  - archon-sphere
+  - matriarch-council
+  - archon-general-headquarters
+  - great-settlement
+---
+The **civilian government of the Archon Sphere** implements national policy through a permanent professional administrative establishment. The [Matriarch Council](/Galatonia/articles/matriarch-council/) determines legislation, national policy and expenditure; the Archon coordinates execution and represents the state. Neither departmental officials nor the Secretariat exercise independent sovereign authority.
+
+## Executive Secretariat
+
+The Executive Secretariat operates under the Office of the Archon. It coordinates departments, assists policy preparation, monitors implementation, maintains executive records, manages government communications and reports to the Council. The Chief Secretary is the Archon's principal civilian administrative adviser and coordinates the professional administration without superseding departmental statutory responsibilities.
+
+## Principal departments
+
+The contemporary government has eleven principal civilian departments. Their institutional predecessors and the dates at which their present designations and portfolios emerged remain open; their modern functions are not projected unchanged back to 852 A.Di.
+
+| Department | Responsibilities |
+| --- | --- |
+| Home Affairs | Citizenship, civil registration, domestic administration and policing. |
+| Treasury | Taxation, national revenue, expenditure and financial regulation. |
+| Foreign Affairs | Diplomacy, treaties and international representation. |
+| Justice | Legal administration, public prosecution and correctional institutions; adjudication is distinct. |
+| Commerce and Industry | Trade, manufacturing, business regulation and industrial development. |
+| Agriculture and Resources | Food production, forestry, mining and resource management. |
+| Public Works | Infrastructure, roads, bridges, waterways and public construction. |
+| Education and Scholarship | Schools, universities, academic standards and historical preservation. |
+| Health and Welfare | Healthcare, public sanitation, social assistance and civilian healing services. |
+| Labour and Employment | Working conditions, employment standards and industrial relations. |
+| Science and Advancement | Scientific and magical research, technological innovation and national research programmes. |
+
+## Leadership and accountability
+
+Departmental Secretaries lead individual departments; Deputy Secretaries oversee administrative continuity; Directors manage functional divisions; Commissioners administer specialised statutory responsibilities; Civil Officers perform professional implementation and public administration. These are appointments rather than a universal rank ladder. Secretaries are professional civil servants, not serving members of the Matriarch Council. The Archon recommends senior departmental appointments for Council approval. Their suitability rests on relevant experience, competence and institutional knowledge, not ancestry or hereditary entitlement.
+
+The permanent [Archonian Civil Service](/Galatonia/articles/archonian-civil-service/) carries out lawful government policy across electoral cycles. The Council retains policy and budgetary oversight. Detailed appointment terms, nomination and dismissal procedures, reporting structures, departmental subdivisions and local-government jurisdiction remain unspecified.
+
+## Military and civilian administration
+
+[General Headquarters](/Galatonia/articles/archon-general-headquarters/) remains the central military administrative and coordinating institution, accountable to the Council through the Archon. There is no separate conventional Department of Defence. The Executive Secretariat and GHQ coordinate civilian and military administration respectively, without either possessing independent political authority. The Treasury administers authorised public finances without assuming military command or GHQ procurement responsibilities.
+
+The Department of Justice is responsible for legal administration, prosecution and correctional institutions rather than adjudication. The precise structure and constitutional safeguards of the judiciary remain for separate treatment.
+
+The [Great Settlement](/Galatonia/articles/great-settlement/) provides the historical basis for the reconstruction of civilian authority. The present arrangement describes the contemporary Sphere; the specific institutional changes across its history remain to be established.

@@ -17,6 +17,7 @@ related:
   - veyrath-system
   - arkosian-settlements-and-urban-society
   - archon-sphere
+  - archonian-civil-service
 ---
 The **Arkosian imperial civil service** developed a distinct professional tradition alongside the administrative networks of the Great Clans. Its increasing emphasis on demonstrated competence served the Imperial House's interest in establishing an independent source of administrative personnel. It remained subject to the racial hierarchy and social prejudices of the Empire.
 
@@ -41,3 +42,5 @@ Unequal educational opportunities and material resources could further constrain
 ## Historical significance
 
 The imperial administrative tradition illustrates both the capacity of Arkos to develop useful civilian institutions and the limitations imposed by its social order. Its professional knowledge and methods formed part of the administrative inheritance available to the [Archon Sphere](/Galatonia/articles/archon-sphere/) after the Great Settlement of 851 A.Di. The precise transfer of particular offices, personnel, examination systems and institutional names remains to be established.
+
+The contemporary [Archonian Civil Service](/Galatonia/articles/archonian-civil-service/) employs competitive examinations, qualifications and experience without racial restrictions or hereditary entitlement. The continuity of useful professional methods does not establish the uninterrupted survival of particular imperial offices.

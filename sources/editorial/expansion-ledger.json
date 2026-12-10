@@ -3666,7 +3666,8 @@
         "arkosian-peerage",
         "veyrath-system",
         "arkosian-settlements-and-urban-society",
-        "archon-sphere"
+        "archon-sphere",
+        "archonian-civil-service"
       ],
       "workPackage": "AS02.8.1 — imperial civil service",
       "sources": [
@@ -4654,7 +4655,8 @@
         "veyrath-system",
         "postwar-fate-of-the-great-clans",
         "matriarch-council",
-        "archonian-electoral-system"
+        "archonian-electoral-system",
+        "archonian-civilian-government"
       ],
       "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "sources": [
@@ -4715,7 +4717,9 @@
         "government-of-arkos",
         "imperial-assembly-of-arkos",
         "arkosian-revolutionary-council",
-        "archonian-electoral-system"
+        "archonian-electoral-system",
+        "archonian-civilian-government",
+        "archonian-civil-service"
       ],
       "workPackage": "AS02.14.2 — mixed representation and mandatory ratios",
       "sources": [
@@ -4734,6 +4738,10 @@
         {
           "source": "Editorial constitutional design under delegated authority",
           "decision": "120 ordinary seats; 80 territorial and 40 community; 30:25:15:15:15 with both category allocations exact; two votes, independent electoral commission, four-year renewable Council terms, equal vote, no hereditary or separate institutional seats, gender-neutral Matriarch title. Archon separately elected by 80 ordinary votes, twelve-year term renewable once consecutively, no ordinary/casting vote or unilateral veto, coordinates implementation. Quorum 80 with half each community; ordinary 61, war and amendments 80; representation amendments also majority of each community."
+        },
+        {
+          "source": "Author approval, AS02.14.4",
+          "decision": "Proceed with proposed civilian government: Council policy, Archon executive coordination, Executive Secretariat under Chief Secretary, eleven departments, professional Departmental Secretaries distinct from serving councillors, senior appointments on Archon recommendation and Council approval, permanent merit-oriented Civil Service; no separate Defence Department; GHQ retains constitutional position."
         }
       ],
       "withheld": [
@@ -4762,6 +4770,47 @@
       ],
       "withheld": [
         "Actual district boundaries, election age, ballot/counting procedures, mixed-ancestry registration adjudication, commission appointment, removal and acting succession, judicial review and detailed executive organisation, Tekan's accession procedure and tenure, and precise historical implementation dates remain open. No claim that every procedural detail operated unchanged since 852."
+      ]
+    },
+    "archonian-civilian-government": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-civil-service",
+        "archon-sphere",
+        "matriarch-council",
+        "archon-general-headquarters",
+        "great-settlement"
+      ],
+      "workPackage": "AS02.14.4 — civilian government and civil service",
+      "sources": [
+        {
+          "source": "Author approval, AS02.14.4",
+          "decision": "Proceed with proposed civilian government: Council policy, Archon executive coordination, Executive Secretariat under Chief Secretary, eleven departments, professional Departmental Secretaries distinct from serving councillors, senior appointments on Archon recommendation and Council approval, permanent merit-oriented Civil Service; no separate Defence Department; GHQ retains constitutional position."
+        }
+      ],
+      "withheld": [
+        "Founding dates and historical evolution of departments, specific statutory appointments and dismissal rules, civil service grades and compensation, exact disciplinary and equality oversight mechanisms, municipal jurisdiction, judiciary and police organisation remain open."
+      ]
+    },
+    "archonian-civil-service": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-civilian-government",
+        "arkosian-imperial-civil-service",
+        "archon-sphere",
+        "matriarch-council"
+      ],
+      "workPackage": "AS02.14.4 — civilian government and civil service",
+      "sources": [
+        {
+          "source": "Author approval, AS02.14.4",
+          "decision": "Proceed with proposed civilian government: Council policy, Archon executive coordination, Executive Secretariat under Chief Secretary, eleven departments, professional Departmental Secretaries distinct from serving councillors, senior appointments on Archon recommendation and Council approval, permanent merit-oriented Civil Service; no separate Defence Department; GHQ retains constitutional position."
+        }
+      ],
+      "withheld": [
+        "Founding dates and historical evolution of departments, specific statutory appointments and dismissal rules, civil service grades and compensation, exact disciplinary and equality oversight mechanisms, municipal jurisdiction, judiciary and police organisation remain open."
       ]
     }
   },
@@ -5915,6 +5964,28 @@
       ],
       "withheld": [
         "Actual district boundaries, election age, ballot/counting procedures, mixed-ancestry registration adjudication, commission appointment, removal and acting succession, judicial review and detailed executive organisation, Tekan's accession procedure and tenure, and precise historical implementation dates remain open. No claim that every procedural detail operated unchanged since 852."
+      ]
+    },
+    "AS02.14.4": {
+      "newArticles": [
+        "archonian-civilian-government",
+        "archonian-civil-service"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "matriarch-council",
+        "archon-general-headquarters",
+        "great-settlement",
+        "arkosian-imperial-civil-service"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.14.4",
+          "decision": "Proceed with proposed civilian government: Council policy, Archon executive coordination, Executive Secretariat under Chief Secretary, eleven departments, professional Departmental Secretaries distinct from serving councillors, senior appointments on Archon recommendation and Council approval, permanent merit-oriented Civil Service; no separate Defence Department; GHQ retains constitutional position."
+        }
+      ],
+      "withheld": [
+        "Founding dates and historical evolution of departments, specific statutory appointments and dismissal rules, civil service grades and compensation, exact disciplinary and equality oversight mechanisms, municipal jurisdiction, judiciary and police organisation remain open."
       ]
     }
   }
