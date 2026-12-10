@@ -2476,3 +2476,14 @@ assert.match(as02151,/National Capital Territory outside the ordinary territoria
 const as02153=await sourceArticle('fornstein');
 assert.match(as02153,/Fornstein constitutes the National Capital Territory/);
 assert.match(as02153,/its own elected municipal council/);
+
+// AS02.16.1 — independent unified judiciary and constitutional authority.
+const as02161=await sourceArticle('archonian-judiciary');
+const as02161Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-judiciary.json',import.meta.url),'utf8'));
+assert.match(as02161,/independent unified national court system/);
+for(const court of ['Supreme Court','Territorial Courts of Appeal','District Courts','Municipal Courts']) assert.ok(as02161.includes('| '+court+' |'));
+assert.match(as02161,/reviews government action against constitutional requirements/);
+assert.match(as02161,/does not exercise adjudicative authority/);
+assert.equal(as02161Record.masterTimelineChanges,0);
+assert.equal(as02161Record.atlasChanges,0);
+for(const id of as02161Record.revisedArticles) assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-judiciary/'));

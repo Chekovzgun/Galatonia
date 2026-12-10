@@ -17,6 +17,7 @@ related:
   - fornstein
   - archonian-constabulary
   - archonian-electoral-system
+  - archonian-judiciary
 ---
 **Archonian territorial government** combines elected territorial assemblies with nationally appointed professional administrators. The assemblies represent regional interests, while appointed administrators oversee implementation, legal compliance and administrative coordination within the national framework of the [Archon Sphere](/Galatonia/articles/archon-sphere/).
 
@@ -46,6 +47,6 @@ Territorial Assemblies reflect regional population demographics while guaranteei
 
 ## National institutions and local administration
 
-National authority remains with the constitutional institutions of the Sphere. Regional assemblies do not possess independent sovereignty. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) operates nationally through decentralised regional commands rather than independent municipal police forces. The precise arrangements for liaison with elected assemblies and appointed administrators remain open.
+National authority remains with the constitutional institutions of the Sphere. Regional assemblies do not possess independent sovereignty. The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) forms a unified national court system, including territorial, district and municipal courts; adjudication is independent of territorial political and administrative institutions. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) operates nationally through decentralised regional commands rather than independent municipal police forces. The precise arrangements for liaison with elected assemblies and appointed administrators remain open.
 
 [Fornstein](/Galatonia/articles/fornstein/) constitutes a National Capital Territory outside the ordinary territorial framework, directly answerable to national government while possessing its own elected municipal council. Its boundaries, council composition, precise statutory powers and administrative appointments remain unspecified. The approved regional atlas and geographical account of the [Archon Territories](/Galatonia/articles/archon-territories/) are unchanged.

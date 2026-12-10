@@ -20,6 +20,7 @@ related:
   - archonian-civil-service
   - archonian-constabulary
   - directorate-of-state-intelligence
+  - archonian-judiciary
 ---
 The **Matriarch Council** is the principal governing institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Established with the successor state in 852 A.Di., it represents the constituent Elven, Human, Dwarven and Gnomish peoples through mixed territorial and community representation. Its composition must abide by strict racial ratios.
 
@@ -56,4 +57,4 @@ The [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state
 
 Ordinary legislation and expenditure require at least 61 affirmative votes of the 120 authorised voting seats. The quorum is 80 ordinary councillors, including at least half of the authorised seats of each electoral community. A tie or failure to reach the required threshold defeats a proposal. War authorisation and constitutional amendments require at least 80 affirmative votes. Any alteration of the racial allocations or the guaranteed representation framework additionally requires a majority of the authorised seats of every electoral community. The Archon's election and these thresholds do not confer a separate racial veto on ordinary legislation.
 
-The constitutional seat allocations remain fixed during temporary vacancies. The legal procedure for judicial review, removal of the Archon, acting succession and detailed administration of elections remain open. These arrangements describe the established constitutional model; the precise dates of individual procedural reforms are not yet recorded.
+The constitutional seat allocations remain fixed during temporary vacancies. The independent [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) culminates in a Supreme Court with ordinary appellate and constitutional authority, including review of government action for conformity with constitutional requirements. Detailed judicial review procedures, removal of the Archon, acting succession and detailed administration of elections remain open. These arrangements describe the established constitutional model; the precise dates of individual procedural reforms are not yet recorded.

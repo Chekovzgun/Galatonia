@@ -22,6 +22,7 @@ related:
   - matriarch-council
   - archonian-electoral-system
   - archonian-civilian-government
+  - archonian-judiciary
 ---
 The **Great Settlement** of 851 A.Di. concluded the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) and provided the basis for the establishment of the Archon Sphere in 852 A.Di. It is distinct from the Arkosian Articles of Settlement of 430 A.Di., which had preserved the imperial racial hierarchy.
 
@@ -42,3 +43,5 @@ The Settlement established a constitutional break with the former order without 
 The constitutional reconstruction established mixed territorial and community representation within the [Matriarch Council](/Galatonia/articles/matriarch-council/), with strict mandatory racial ratios. The established [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/) fixes the Council's 120 seats at 30% Human, 25% ordinary Elf and 15% each High Elf, Dwarf and Gnome. The precise timing of individual procedural reforms and the implementation of the first elections remain unspecified.
 
 The contemporary [civilian government](/Galatonia/articles/archonian-civilian-government/) retains useful administrative traditions while distinguishing professional appointments from hereditary authority and elected office. The individual historical stages of departmental development remain open.
+
+The contemporary independent [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) provides an institutional means of enforcing constitutional protections. Its precise founding instruments and historical stages of development remain unspecified.

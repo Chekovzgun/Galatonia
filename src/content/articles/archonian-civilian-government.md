@@ -18,6 +18,7 @@ related:
   - archonian-constabulary
   - directorate-of-state-intelligence
   - archonian-territorial-government
+  - archonian-judiciary
 ---
 The **civilian government of the Archon Sphere** implements national policy through a permanent professional administrative establishment. The [Matriarch Council](/Galatonia/articles/matriarch-council/) determines legislation, national policy and expenditure; the Archon coordinates execution and represents the state. Neither departmental officials nor the Secretariat exercise independent sovereign authority.
 
@@ -59,6 +60,6 @@ The permanent [Archonian Civil Service](/Galatonia/articles/archonian-civil-serv
 
 [General Headquarters](/Galatonia/articles/archon-general-headquarters/) remains the central military administrative and coordinating institution, accountable to the Council through the Archon. There is no separate conventional Department of Defence. The Executive Secretariat and GHQ coordinate civilian and military administration respectively, without either possessing independent political authority. The Treasury administers authorised public finances without assuming military command or GHQ procurement responsibilities.
 
-The Department of Justice is responsible for legal administration, prosecution and correctional institutions rather than adjudication. The precise structure and constitutional safeguards of the judiciary remain for separate treatment.
+The Department of Justice is responsible for legal administration, prosecution and correctional institutions rather than adjudication. The independent [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) comprises Municipal Courts, District Courts, Territorial Courts of Appeal and the Supreme Court, which exercises ordinary appellate and constitutional authority. Detailed judicial safeguards and procedures remain for separate treatment.
 
 The [Great Settlement](/Galatonia/articles/great-settlement/) provides the historical basis for the reconstruction of civilian authority. The present arrangement describes the contemporary Sphere; the specific institutional changes across its history remain to be established.

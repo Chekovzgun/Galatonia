@@ -1,0 +1,45 @@
+---
+title: "Archonian Judiciary"
+summary: "The independent unified national court system of the Archon Sphere, culminating in a Supreme Court with appellate and constitutional authority."
+section: organisations
+status: canon
+infobox:
+  "Polity": "Archon Sphere"
+  "System": "Independent unified national judiciary"
+  "Highest court": "Supreme Court"
+  "Subordinate courts": "Territorial Courts of Appeal, District Courts and Municipal Courts"
+  "Constitutional authority": "Supreme Court"
+related:
+  - archon-sphere
+  - matriarch-council
+  - archonian-civilian-government
+  - archonian-territorial-government
+  - archonian-constabulary
+  - great-settlement
+---
+The **Archonian judiciary** is the independent unified national court system of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It culminates in a Supreme Court with authority over ordinary appeals and constitutional interpretation. Courts exercise adjudicative authority distinct from the legislative functions of the [Matriarch Council](/Galatonia/articles/matriarch-council/) and the executive responsibilities of the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/).
+
+## Historical context
+
+The [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. abolished formal imperial racial caste privileges and preceded the establishment of the Sphere in 852 A.Di. The contemporary judiciary provides an institutional means of enforcing constitutional protections within the political order that succeeded Arkos. The dates and precise stages of the court system's establishment and reform remain unspecified; its contemporary organisation is not projected unchanged back to the founding of the Sphere.
+
+## Court hierarchy
+
+| Court | General function |
+| --- | --- |
+| Supreme Court | Highest court for ordinary appeals and constitutional interpretation. |
+| Territorial Courts of Appeal | Intermediate appellate courts within the national judicial system. |
+| District Courts | Courts operating at the district level. |
+| Municipal Courts | Courts operating at the municipal level. |
+
+The hierarchy forms a single national judiciary rather than separate sovereign territorial court systems. Its geographic organisation exists alongside [Archonian territorial government](/Galatonia/articles/archonian-territorial-government/), without placing adjudication under elected assemblies or appointed territorial administrators. The precise allocation of original jurisdiction, routes of appeal, court locations and special jurisdiction for Fornstein remain unspecified.
+
+## Constitutional authority
+
+The Supreme Court interprets the constitution, reviews government action against constitutional requirements and enforces constitutional protections. The Council retains legislative authority and its established constitutional voting thresholds; judicial review concerns the conformity of government action with the constitution rather than the transfer of legislative power to judges.
+
+## Relationship with legal administration
+
+The Department of Justice administers legal services, public prosecution and correctional institutions, but does not exercise adjudicative authority. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) performs civilian policing separately from the courts. These distinctions preserve the independence of judicial decisions from the bodies responsible for administration, investigation and prosecution.
+
+Judicial appointments, tenure and removal, racial representation among judges, specialised chambers, detailed review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established.
