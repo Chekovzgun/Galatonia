@@ -2127,3 +2127,19 @@ for(const record of [...le091.edits,...le091.integrations]) {
   for(const event of record.events) assert.ok(le091Events.some(e=>e.id===event));
 }
 assert.ok(le091Source.includes('The cause of the Closing remains unknown.'));
+
+// LE09.2: preserve Catastrophe chronology, original headings and historical evidence.
+const le092=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-catastrophe.json',import.meta.url),'utf8'));
+const le092Source=await sourceArticle(le092.article);
+const le092Body=le092Source.split(/^---$/m)[2];
+assert.deepEqual(le092Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le092.currentHeadings);
+assert.deepEqual(le092.currentHeadings.filter(h=>!le092.addedHeadings.includes(h)),le092.originalHeadings);
+assert.deepEqual(le092Body.split('\n').filter(l=>l.startsWith('|')).sort(),le092.originalTableRows);
+for(const link of [...le092.originalLinks,...le092.newContextualLinks]) assert.ok(le092Source.includes(link));
+const le092Timeline=JSON.parse(await readFile(new URL('../'+le092.chronologySource,import.meta.url),'utf8'));
+const le092Events=Array.isArray(le092Timeline)?le092Timeline:le092Timeline.events;
+for(const record of [...le092.edits,...le092.integrations]) {
+  assert.ok(le092Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le092Events.some(e=>e.id===event));
+}
