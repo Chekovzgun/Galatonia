@@ -2080,3 +2080,19 @@ for(const record of [...le086.edits,...le086.integrations]) {
   for(const event of record.events) assert.ok(le086Events.some(e=>e.id===event));
 }
 assert.ok(le086Source.includes('Attendance is voluntary, but affected city-states accept the resulting decision'));
+
+// LE08.7: preserve Mesomaic political distinctions and chronology evidence.
+const le087=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-mesomaic.json',import.meta.url),'utf8'));
+const le087Source=await sourceArticle(le087.article);
+const le087Body=le087Source.split(/^---$/m)[2];
+assert.deepEqual(le087Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le087.currentHeadings);
+assert.deepEqual([...le087.currentHeadings].sort(),[...le087.originalHeadings].sort());
+assert.deepEqual(le087Body.split('\n').filter(l=>l.startsWith('|')).sort(),le087.originalTableRows);
+for(const link of [...le087.originalLinks,...le087.newContextualLinks]) assert.ok(le087Source.includes(link));
+const le087Timeline=JSON.parse(await readFile(new URL('../'+le087.chronologySource,import.meta.url),'utf8'));
+const le087Events=Array.isArray(le087Timeline)?le087Timeline:le087Timeline.events;
+for(const record of [...le087.edits,...le087.integrations]) {
+  assert.ok(le087Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le087Events.some(e=>e.id===event));
+}
