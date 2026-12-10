@@ -109,4 +109,78 @@ const hasSide = Boolean(data.figure || facts.length);
       window.addEventListener('resize', syncTableScroll);
     }
   }
+  // UX01: progressively enhance the original, indexed article markup.
+  const prose = document.querySelector<HTMLElement>('.article-body > .prose');
+  if (prose) {
+    const headings = Array.from(prose.children).filter((node): node is HTMLHeadingElement => node instanceof HTMLHeadingElement && node.tagName === 'H2');
+    const panels: HTMLDetailsElement[] = [];
+    const narrow = window.matchMedia('(max-width: 899px)');
+    for (const heading of headings) {
+      const panel = document.createElement('details');
+      panel.className = 'article-section';
+      panel.open = !narrow.matches;
+      const summary = document.createElement('summary');
+      const body = document.createElement('div');
+      body.className = 'article-section-content';
+      heading.before(panel);
+      let next = heading.nextSibling;
+      summary.append(heading);
+      while (next && !(next instanceof HTMLHeadingElement && next.tagName === 'H2')) {
+        const following = next.nextSibling;
+        body.append(next);
+        next = following;
+      }
+      panel.append(summary, body);
+      panels.push(panel);
+    }
+    if (panels.length) {
+      const controls = document.createElement('div');
+      controls.className = 'article-section-controls';
+      controls.setAttribute('data-pagefind-ignore', 'all');
+      const expand = document.createElement('button');
+      expand.type = 'button';
+      expand.textContent = 'Expand all sections';
+      const collapse = document.createElement('button');
+      collapse.type = 'button';
+      collapse.textContent = 'Collapse all sections';
+      controls.append(expand, collapse);
+      panels[0].before(controls);
+      expand.addEventListener('click', () => panels.forEach(panel => panel.open = true));
+      collapse.addEventListener('click', () => panels.forEach(panel => panel.open = false));
+
+      // Deep links retain the original heading IDs, including nested subsections.
+      function revealFragment() {
+        if (!location.hash) return;
+        let id: string;
+        try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+        const target = document.getElementById(id);
+        const panel = target?.closest<HTMLDetailsElement>('details.article-section');
+        if (target && panel) {
+          panel.open = true;
+          requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+        }
+      }
+      window.addEventListener('hashchange', revealFragment);
+      document.querySelector('.article-contents')?.addEventListener('click', event => {
+        const link = (event.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
+        if (link) {
+          let id: string;
+          try { id = decodeURIComponent(link.hash.slice(1)); } catch { return; }
+          const target = document.getElementById(id);
+          const panel = target?.closest<HTMLDetailsElement>('details.article-section');
+          if (panel) panel.open = true;
+        }
+      });
+      revealFragment();
+      // Let readers print the complete article, then restore their reading state.
+      let printState: boolean[] = [];
+      window.addEventListener('beforeprint', () => {
+        printState = panels.map(panel => panel.open);
+        panels.forEach(panel => panel.open = true);
+      });
+      window.addEventListener('afterprint', () => panels.forEach((panel, index) => panel.open = printState[index] ?? panel.open));
+      prose.dataset.sectionsReady = 'true';
+    }
+  }
+
 </script>

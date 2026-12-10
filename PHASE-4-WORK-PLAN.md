@@ -1,0 +1,16 @@
+# Phase IV — Reading experience and information architecture
+
+Baseline: Phase III, 270 articles, merge 1ad9ec2. Preserve canon, content, illustrations, source records, chronology and map data.
+
+- UX01: shared article sections — native disclosures, mobile collapsed, desktop expanded, visible introduction, expand/collapse all, deep links, no-JavaScript and print fallback. Implemented; CI pending.
+- UX02: mobile layout and spacing.
+- UX03: desktop/mobile contents navigation.
+- UX04: compact infoboxes and reference tables.
+- UX05: main article and further information links.
+- UX06: flagship article condensation.
+- UX07: remove redundant prose with source-preservation checks.
+- UX08: search and section navigation integration.
+- UX09: whole-site visual and functional testing.
+- UX10: release and production deployment following author approval.
+
+UX01 uses progressive enhancement rather than rewriting article markdown or changing the indexed static HTML. Existing H2/H3 IDs, links, table contents and theme variables are preserved. The layout breakpoint is 900 px, aligned with the site's navigation breakpoint. All sections remain available without JavaScript. Only top-level H2 headings are collapsible at this stage. No lore edits.

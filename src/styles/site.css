@@ -269,3 +269,17 @@ footer > div { flex-wrap: wrap; }
   .article-table-scroll table:has(tr > :nth-child(3)) { min-width: 28rem; }
   .article-table-scroll th { overflow-wrap: normal; }
 }
+
+/* Phase IV UX01 — native article disclosures, retaining the parchment palette. */
+.article-section-controls { display: flex; flex-wrap: wrap; gap: .45rem .9rem; justify-content: flex-end; margin: 1rem 0 .3rem; }
+.article-section-controls button { color: var(--accent); background: transparent; border: 0; padding: .45rem .15rem; min-height: 44px; font: 600 .85rem/1.4 var(--sans); text-decoration: underline; text-underline-offset: .2em; }
+.article-section { border-bottom: 1px solid var(--rule); min-width: 0; }
+.article-section > summary { display: flex; align-items: center; gap: .65rem; min-height: 44px; padding: .85rem 0; list-style: none; }
+.article-section > summary::-webkit-details-marker { display: none; }
+.article-section > summary::before { content: ''; flex: 0 0 .55rem; width: .55rem; height: .55rem; border-inline-end: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(45deg); margin: 0 .15rem .25rem .2rem; }
+.article-section[open] > summary::before { transform: rotate(225deg); margin-bottom: -.25rem; }
+.prose .article-section > summary h2 { margin: 0; padding: 0; border: 0; min-width: 0; overflow-wrap: anywhere; }
+.article-section-content { padding: 0 0 .8rem; min-width: 0; }
+.article-section-content > :first-child { margin-top: .25rem; }
+.article-section > summary:focus-visible, .article-section-controls button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media print { .article-section-controls { display: none; } .article-section > summary::before { display: none; } }

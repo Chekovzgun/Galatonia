@@ -80,6 +80,7 @@ export async function checkMobileLayout(browser,origin,base) {
           }
           if(name==='formation') {
             const table=page.locator('.article-table-scroll').first();
+            await table.evaluate(node=>{const panel=node.closest('details.article-section');if(panel)panel.open=true;});
             await table.scrollIntoViewIfNeeded();
             if(viewport.width<650) {
               const hint=page.locator('.article-table-hint').first();
