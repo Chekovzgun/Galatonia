@@ -2255,3 +2255,10 @@ assert.match(as024,/Ordinary Elves could obtain recognition/);
 assert.match(as024,/not automatically inherited/);
 assert.match(as024,/Certain entitlements could be hereditary/);
 assert.match(as024,/rather than through a fixed allocation of offices/);
+
+// AS02.4.1 — twelve approved Clan reputations, not exclusive portfolios.
+const as0241=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-great-clan-reputations.json',import.meta.url),'utf8'));
+const as0241Article=await sourceArticle('twelve-founding-clans');
+assert.equal(Object.keys(as0241.profiles).length,12);
+for(const [clan,reputation] of Object.entries(as0241.profiles)) assert.ok(as0241Article.split('\n').some(line=>line.startsWith('| Clan '+clan+' |')&&line.endsWith('| '+reputation+' |')));
+assert.match(as0241Article,/not constitutionally assigned portfolios/);

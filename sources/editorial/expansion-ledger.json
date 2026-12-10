@@ -3411,6 +3411,10 @@
         {
           "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
           "decision": "Existing chronology anchors retained; regional history expanded."
+        },
+        {
+          "source": "Author approval, AS02.4, current Phase VI discussion",
+          "decision": "Approved all twelve Great Clan reputations as historical spheres of influence rather than exclusive institutional portfolios; individual occupations may differ and Clan fortunes may change."
         }
       ],
       "withheld": [
@@ -4088,6 +4092,21 @@
       ],
       "withheld": [
         "Exact noble titles, precedence, individual House names, specific Clan spheres, amounts of tithes, inheritance conditions and post-imperial legal treatment remain unspecified. No conferral eligibility for other peoples inferred. No claim that every appointment creates a hereditary House."
+      ]
+    },
+    "AS02.4.1": {
+      "newArticles": [],
+      "revisedArticles": [
+        "twelve-founding-clans"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.4, current Phase VI discussion",
+          "decision": "Approved all twelve Great Clan reputations as historical spheres of influence rather than exclusive institutional portfolios; individual occupations may differ and Clan fortunes may change."
+        }
+      ],
+      "withheld": [
+        "Specific territories, Castles, subordinate Houses, individual institutional foundations, historical personalities, genealogy and post-imperial continuity await development. Garuda Rifles connection not inferred."
       ]
     }
   }

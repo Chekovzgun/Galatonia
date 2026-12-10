@@ -22,20 +22,22 @@ The **Twelve Great Clans of Arkos** were the High Elven Houses whose participati
 
 ## Founding families
 
-| Clan | Historical position |
-| --- | --- |
-| Clan Eludo | Founding High Elven House. |
-| Clan Setia | Founding High Elven House. |
-| Clan Frontor | Founding High Elven House. |
-| Clan Garuda | Founding High Elven House. |
-| Clan Gaston | Founding High Elven House. |
-| Clan Veyrath | Victorious House; formalised the governing hierarchy and led imperial consolidation. |
-| Clan Ordelain | Founding High Elven House. |
-| Clan Caldris | Founding High Elven House. |
-| Clan Merenault | Founding High Elven House. |
-| Clan Asterin | Founding High Elven House. |
-| Clan Talvoss | Founding High Elven House. |
-| Clan Evrane | Founding High Elven House. |
+| Clan | Historical position | Established reputation |
+| --- | --- | --- |
+| Clan Eludo | Founding High Elven House. | Agriculture, estate management and food security |
+| Clan Setia | Founding High Elven House. | Diplomacy, jurisprudence and mediation |
+| Clan Frontor | Founding High Elven House. | Fortifications, construction and civil engineering |
+| Clan Garuda | Founding High Elven House. | Military leadership and martial traditions |
+| Clan Gaston | Founding High Elven House. | Commerce, markets and financial administration |
+| Clan Veyrath | Victorious House; formalised the governing hierarchy and led imperial consolidation. | Governance, administration and state formation |
+| Clan Ordelain | Founding High Elven House. | Scholarship, education and historical preservation |
+| Clan Caldris | Founding High Elven House. | Metallurgy, craftsmanship and manufacturing |
+| Clan Merenault | Founding High Elven House. | Inland waterways, transportation and logistics |
+| Clan Asterin | Founding High Elven House. | Magical scholarship and research |
+| Clan Talvoss | Founding High Elven House. | Frontier settlement and territorial development |
+| Clan Evrane | Founding High Elven House. | Medicine, healing and public welfare |
+
+These reputations reflect the accumulated experience, resources, professional relationships and influence of the Clans and their associated Houses. They are historical spheres of prominence, not constitutionally assigned portfolios or exclusive rights to particular occupations. Individual members could pursue other professions, and the relative influence of the Clans changed over the imperial period.
 
 ## Political settlement
 
