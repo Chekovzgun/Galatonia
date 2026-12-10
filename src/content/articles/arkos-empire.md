@@ -49,6 +49,7 @@ related:
   - second-arkos-civil-war
   - arkosian-human-political-movements
   - third-arkos-civil-war
+  - arkosian-fiscal-crisis
 ---
 The **Arkos Empire** was a historical Elven empire organised around a system of High Elven castles and a formal racial hierarchy. Its political development was associated with the successor societies of the Daelilai.
 
@@ -130,6 +131,8 @@ The [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) inv
 Algonian support for resistance movements within Arkos formed part of the wider history of Human self-determination. Algonian advisers also assisted Human enclaves in advocating for an improved political position within the emerging Archon Sphere.
 
 The principal cause of the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) was the Imperial House's disproportionate increase in taxation across the racial strata, compounded by political persecution.
+
+The [Arkosian fiscal crisis](/Galatonia/articles/arkosian-fiscal-crisis/) arose from increasing imperial expenditure and the reluctance to impose greater obligations on the Great Clans. Human representatives possessed disproportionately few votes relative to their population when the taxation decision was called to a vote; the Great Clans and Elves held greater voting power.
 
 ## Foreign relations
 

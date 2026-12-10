@@ -28,6 +28,7 @@ related:
   - arkosian-imperial-military-service
   - second-arkos-civil-war
   - third-arkos-civil-war
+  - arkosian-fiscal-crisis
 ---
 The **Veyrath System** was the stratified system of administration formalised by Clan Veyrath and adopted as an imperial governing principle following its victory. Its original classifications reflected differing relationships to the Castle and the allocation of limited resources. Their formalisation eventually entrenched racial inequality.
 
@@ -96,3 +97,5 @@ The [imperial military service system](/Galatonia/articles/arkosian-imperial-mil
 Economic crisis precipitated the [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/) of 686–720 A.Di., bringing the accumulated consequences of entrenched inequality into renewed conflict.
 
 The Imperial House's disproportionate increase in taxation across racial strata was the principal cause of the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/). Specific fiscal rates and liabilities remain unspecified.
+
+During the [Arkosian fiscal crisis](/Galatonia/articles/arkosian-fiscal-crisis/), additional fiscal burdens were directed disproportionately towards the lower strata while the Great Clans and Elves enjoyed greater voting influence than Humans, whose representation was disproportionately small relative to their population. Exact tax rates and voting allocations remain unspecified.

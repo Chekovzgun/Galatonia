@@ -26,6 +26,7 @@ related:
   - arkosian-imperial-formations
   - queen-toura
   - arkosian-inquisition
+  - arkosian-fiscal-crisis
 ---
 The **government of the Arkos Empire** combined a permanent Imperial House, elective imperial leadership and the ancestral authority of the Castle Clans. The Imperial Matriarch governed the Empire with the cooperation of the Twelve Great Clans, while individual Clan Matriarchs retained substantial authority within their domains.
 
@@ -81,3 +82,5 @@ The [First Arkos Civil War](/Galatonia/articles/first-arkos-civil-war/) was prin
 The decentralised Second Civil War prompted [Queen Toura](/Galatonia/articles/queen-toura/) to tighten her political circle and reinforce insulation within Fornstein and the Great Clans. The specific institutional measures and postwar arrangements remain to be established.
 
 The [Inquisition](/Galatonia/articles/arkosian-inquisition/) was created during the later imperial period in response to growing political distrust. Its establishment contributed to the crisis preceding the Third Civil War; the precise legal authority and institutional structure remain unspecified.
+
+By the late imperial period, some Human representation existed in deliberations on taxation. During the [Arkosian fiscal crisis](/Galatonia/articles/arkosian-fiscal-crisis/), Humans possessed disproportionately few representative votes relative to their population, while the Great Clans and Elves held greater voting power. This does not establish Human participation in electing the Imperial Matriarch or the existence of a general representative legislature. The exact body, franchise, distribution of votes and constitutional procedure remain unspecified.

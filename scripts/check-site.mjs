@@ -2332,3 +2332,9 @@ const as021367War=await sourceArticle('third-arkos-civil-war');
 assert.match(as021367Reforms,/first meaningful opening of commissioned military service to non-Elves/);
 assert.match(as021367Inq,/root out political dissidents as traitors/);
 assert.match(as021367War,/principal cause was the Imperial House's disproportionate increase in taxation across the racial strata/);
+
+// AS02.13.8 — fiscal motivation and unequal representation without inventing seat allocations.
+const as02138=await sourceArticle('arkosian-fiscal-crisis');
+assert.match(as02138,/reluctant to antagonise the Great Clans/);
+assert.match(as02138,/limited number of representative votes in comparison to their population size/);
+assert.match(as02138,/Great Clans and Elven representatives held greater voting power/);

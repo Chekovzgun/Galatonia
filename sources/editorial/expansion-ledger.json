@@ -3455,7 +3455,8 @@
         "arkosian-articles-of-settlement",
         "arkosian-imperial-military-service",
         "second-arkos-civil-war",
-        "third-arkos-civil-war"
+        "third-arkos-civil-war",
+        "arkosian-fiscal-crisis"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3488,7 +3489,8 @@
         "fornstein",
         "arkosian-imperial-civil-service",
         "queen-toura",
-        "arkosian-inquisition"
+        "arkosian-inquisition",
+        "arkosian-fiscal-crisis"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3520,7 +3522,8 @@
         "arkosian-articles-of-settlement",
         "arkosian-imperial-formations",
         "queen-toura",
-        "arkosian-inquisition"
+        "arkosian-inquisition",
+        "arkosian-fiscal-crisis"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3955,7 +3958,8 @@
         "arkosian-inquisition",
         "third-arkos-civil-war",
         "second-arkos-civil-war",
-        "arkos-empire"
+        "arkos-empire",
+        "arkosian-fiscal-crisis"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4013,7 +4017,8 @@
         "veyrath-system",
         "arkosian-human-political-movements",
         "arkosian-inquisition",
-        "browncoats"
+        "browncoats",
+        "arkosian-fiscal-crisis"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4028,10 +4033,36 @@
         {
           "source": "Master historical chronology events 100, 110, 113–116",
           "decision": "Preserve established dates and outcomes."
+        },
+        {
+          "source": "Author approval and addition, Phase VI AS02.13.8",
+          "decision": "Increasing cost of imperial military, bureaucracy, Inquisition, infrastructure and security, and reluctance to tax Great Clans more heavily, motivated disproportionate taxation. When called to a vote, Humans had disproportionately few representative votes relative to population; Great Clans and Elves held greater voting power."
         }
       ],
       "withheld": [
         "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+      ]
+    },
+    "arkosian-fiscal-crisis": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "third-arkos-civil-war",
+        "government-of-arkos",
+        "arkosian-human-political-movements",
+        "veyrath-system",
+        "imperial-house-of-arkos",
+        "arkos-empire"
+      ],
+      "workPackage": "AS02.13.8 — fiscal crisis and unequal representation",
+      "sources": [
+        {
+          "source": "Author approval and addition, Phase VI AS02.13.8",
+          "decision": "Increasing cost of imperial military, bureaucracy, Inquisition, infrastructure and security, and reluctance to tax Great Clans more heavily, motivated disproportionate taxation. When called to a vote, Humans had disproportionately few representative votes relative to population; Great Clans and Elves held greater voting power."
+        }
+      ],
+      "withheld": [
+        "Exact tax rates and instruments, date and name of representative body, appointment or election procedures, Gnomish and Dwarven votes, voting tally, constitutional relation to existing Great Clan agreement and individual positions remain unspecified. No proportional figures or new timeline dates assigned."
       ]
     }
   },
@@ -4872,6 +4903,28 @@
       ],
       "withheld": [
         "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+      ]
+    },
+    "AS02.13.8": {
+      "newArticles": [
+        "arkosian-fiscal-crisis"
+      ],
+      "revisedArticles": [
+        "third-arkos-civil-war",
+        "government-of-arkos",
+        "arkosian-human-political-movements",
+        "veyrath-system",
+        "imperial-house-of-arkos",
+        "arkos-empire"
+      ],
+      "sources": [
+        {
+          "source": "Author approval and addition, Phase VI AS02.13.8",
+          "decision": "Increasing cost of imperial military, bureaucracy, Inquisition, infrastructure and security, and reluctance to tax Great Clans more heavily, motivated disproportionate taxation. When called to a vote, Humans had disproportionately few representative votes relative to population; Great Clans and Elves held greater voting power."
+        }
+      ],
+      "withheld": [
+        "Exact tax rates and instruments, date and name of representative body, appointment or election procedures, Gnomish and Dwarven votes, voting tally, constitutional relation to existing Great Clan agreement and individual positions remain unspecified. No proportional figures or new timeline dates assigned."
       ]
     }
   }
