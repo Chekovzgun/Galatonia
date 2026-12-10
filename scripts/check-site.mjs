@@ -2158,3 +2158,18 @@ for(const record of [...le093.edits,...le093.integrations]) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
   for(const event of record.events) assert.ok(le093Events.some(e=>e.id===event));
 }
+
+// LE09.4: preserve religious classifications, source evidence and historical references.
+const le094=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-religion.json',import.meta.url),'utf8'));
+const le094Source=await sourceArticle(le094.article);
+const le094Body=le094Source.split(/^---$/m)[2];
+assert.deepEqual(le094Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le094.originalHeadings);
+assert.deepEqual(le094Body.split('\n').filter(l=>l.startsWith('|')).sort(),le094.originalTableRows);
+for(const link of [...le094.originalLinks,...le094.newContextualLinks]) assert.ok(le094Source.includes(link));
+const le094Timeline=JSON.parse(await readFile(new URL('../'+le094.chronologySource,import.meta.url),'utf8'));
+const le094Events=Array.isArray(le094Timeline)?le094Timeline:le094Timeline.events;
+for(const record of [...le094.edits,...le094.integrations]) {
+  assert.ok(le094Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le094Events.some(e=>e.id===event));
+}
