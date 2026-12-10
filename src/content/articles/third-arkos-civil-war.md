@@ -24,6 +24,8 @@ related:
   - public-execution-of-yulia-merenault
   - hawthorn-spears
   - black-talvoss-guard
+  - siege-of-rosenfeld
+  - arkosian-revolutionary-council
 ---
 The **Third Arkos Civil War** (843–851 A.Di.) destroyed the imperial political order of [Arkos](/Galatonia/articles/arkos-empire/). Its principal cause was the Imperial House's disproportionate increase in taxation across the racial strata. The political repression associated with the Inquisition contributed to the outbreak.
 
@@ -58,6 +60,12 @@ The opposition was not politically unified. Hardline Human extremist factions, i
 | [Public Execution of Yulia Merenault](/Galatonia/articles/public-execution-of-yulia-merenault/) | Execution of an Elven Civil Education Committee member who had made false promises of greater Human educational opportunities. |
 
 These events illustrate the destruction of aristocratic establishments, racial persecution and political violence within the final civil war. Exact dates remain unspecified. The [Black Talvoss Guard](/Galatonia/articles/black-talvoss-guard/) defended Talvoss against the unsuccessful Browncoat operation; surviving Browncoats perpetrated the massacre at Tavern Bosch. Responsibility for the other named incidents remains unspecified.
+
+## Revolutionary political coordination
+
+The [Siege of Rosenfeld](/Galatonia/articles/siege-of-rosenfeld/) was an imperial siege of a town sheltering Browncoats. Its commander, [Taren Frontor](/Galatonia/articles/taren-frontor/), did not lift the siege until approximately half the population had starved. The catastrophe catalysed the emergence of the [Arkosian Revolutionary Council](/Galatonia/articles/arkosian-revolutionary-council/) during the latter half of the conflict, bringing together civilian opposition, Browncoat and aristocratic reformist representatives.
+
+The massacre at Tavern Bosch, by contrast, was politically ignored while Human opposition movements fought for equality and sought to gain ground against the loyalists. Possible private disciplinary or corrective measures remain unconfirmed.
 
 ## Settlement and succession
 

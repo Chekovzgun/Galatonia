@@ -2383,3 +2383,12 @@ const as021315Mass=await sourceArticle('massacre-of-tavern-bosch');
 assert.match(as021315Guard,/ended in a Browncoat defeat/);
 assert.match(as021315Mass,/Survivors of the defeated Browncoat force subsequently perpetrated the retaliatory massacre/);
 assert.match(as021315Mass,/command responsibility/);
+
+// AS02.13.16–17 — distinguish confirmed political silence from possible private discipline; siege and council.
+const as021317Siege=await sourceArticle('siege-of-rosenfeld');
+const as021317Council=await sourceArticle('arkosian-revolutionary-council');
+const as021316Bosch=await sourceArticle('massacre-of-tavern-bosch');
+assert.match(as021317Siege,/approximately half the population had starved/);
+assert.match(as021317Council,/civilian opposition leaders/);
+assert.match(as021316Bosch,/politically ignored/);
+assert.match(as021316Bosch,/their occurrence and nature are not established/);

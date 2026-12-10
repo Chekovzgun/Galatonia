@@ -3420,7 +3420,8 @@
         "aelandra-garuda",
         "massacre-of-tavern-bosch",
         "yulia-merenault",
-        "black-talvoss-guard"
+        "black-talvoss-guard",
+        "taren-frontor"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3501,7 +3502,8 @@
         "arkosian-imperial-civil-service",
         "queen-toura",
         "arkosian-inquisition",
-        "arkosian-fiscal-crisis"
+        "arkosian-fiscal-crisis",
+        "siege-of-rosenfeld"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3799,7 +3801,9 @@
         "isabelle-terio",
         "garuda-abstention",
         "hawthorn-spears",
-        "massacre-of-tavern-bosch"
+        "massacre-of-tavern-bosch",
+        "siege-of-rosenfeld",
+        "arkosian-revolutionary-council"
       ],
       "workPackage": "AS02.11.2 — military service and Browncoat origins",
       "sources": [
@@ -3830,6 +3834,14 @@
         {
           "source": "Author clarification, Phase VI AS02.13.15",
           "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        },
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
         }
       ],
       "withheld": [
@@ -4005,7 +4017,8 @@
         "second-arkos-civil-war",
         "arkos-empire",
         "arkosian-fiscal-crisis",
-        "great-walkout"
+        "great-walkout",
+        "arkosian-revolutionary-council"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4073,7 +4086,9 @@
         "massacre-of-tavern-bosch",
         "public-execution-of-yulia-merenault",
         "hawthorn-spears",
-        "black-talvoss-guard"
+        "black-talvoss-guard",
+        "siege-of-rosenfeld",
+        "arkosian-revolutionary-council"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4112,6 +4127,14 @@
         {
           "source": "Author clarification, Phase VI AS02.13.15",
           "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        },
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
         }
       ],
       "withheld": [
@@ -4323,6 +4346,14 @@
         {
           "source": "Author clarification, Phase VI AS02.13.15",
           "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        },
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
         }
       ],
       "withheld": [
@@ -4436,6 +4467,90 @@
       ],
       "withheld": [
         "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
+      ]
+    },
+    "siege-of-rosenfeld": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "taren-frontor",
+        "arkosian-revolutionary-council",
+        "third-arkos-civil-war",
+        "imperial-house-of-arkos",
+        "browncoats"
+      ],
+      "workPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
+      "sources": [
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        },
+        {
+          "source": "Editorial implementation",
+          "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+        }
+      ],
+      "withheld": [
+        "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+      ]
+    },
+    "taren-frontor": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "siege-of-rosenfeld",
+        "twelve-founding-clans",
+        "characters-and-historical-figures"
+      ],
+      "workPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
+      "sources": [
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        },
+        {
+          "source": "Editorial implementation",
+          "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+        }
+      ],
+      "withheld": [
+        "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+      ]
+    },
+    "arkosian-revolutionary-council": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "siege-of-rosenfeld",
+        "third-arkos-civil-war",
+        "browncoats",
+        "arkosian-human-political-movements"
+      ],
+      "workPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
+      "sources": [
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        },
+        {
+          "source": "Editorial implementation",
+          "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+        }
+      ],
+      "withheld": [
+        "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
       ]
     }
   },
@@ -5450,6 +5565,39 @@
       ],
       "withheld": [
         "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
+      ]
+    },
+    "AS02.13.16–17": {
+      "newArticles": [
+        "siege-of-rosenfeld",
+        "taren-frontor",
+        "arkosian-revolutionary-council"
+      ],
+      "revisedArticles": [
+        "third-arkos-civil-war",
+        "imperial-house-of-arkos",
+        "browncoats",
+        "twelve-founding-clans",
+        "characters-and-historical-figures",
+        "arkosian-human-political-movements",
+        "massacre-of-tavern-bosch"
+      ],
+      "sources": [
+        {
+          "source": "Author clarification, AS02.13.16",
+          "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+        },
+        {
+          "source": "Author approval and addition, AS02.13.17",
+          "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        },
+        {
+          "source": "Editorial implementation",
+          "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+        }
+      ],
+      "withheld": [
+        "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
       ]
     }
   }

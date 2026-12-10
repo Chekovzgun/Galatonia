@@ -1,0 +1,35 @@
+{
+  "baseline": "ff773d0a5a675a328a95aefd94d70c740ef22cbc",
+  "authorDecisions": [
+    {
+      "source": "Author clarification, AS02.13.16",
+      "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+    },
+    {
+      "source": "Author approval and addition, AS02.13.17",
+      "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+    },
+    {
+      "source": "Editorial implementation",
+      "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+    }
+  ],
+  "withheld": [
+    "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+  ],
+  "newArticles": [
+    "siege-of-rosenfeld",
+    "taren-frontor",
+    "arkosian-revolutionary-council"
+  ],
+  "revisedArticles": [
+    "third-arkos-civil-war",
+    "imperial-house-of-arkos",
+    "browncoats",
+    "twelve-founding-clans",
+    "characters-and-historical-figures",
+    "arkosian-human-political-movements",
+    "massacre-of-tavern-bosch"
+  ],
+  "masterTimelineChanges": 0
+}

@@ -99,3 +99,5 @@ AS02.13.12 CI passed (48554742593). AS02.13.13: three author-established wartime
 AS02.13.13 CI passed (48555752971). AS02.13.14: Dare Cliffs, Hawthorn Spears and revolutionary infighting canonised in two new articles and five related integrations; date and specific attributions withheld. CI pending.
 
 AS02.13.14 CI passed (48556716848). AS02.13.15: Black Talvoss Guard and corrected Browncoat responsibility for Tavern Bosch, imperial alignment of Talvoss and the failed operation canonised. One new article and six revised articles. Exact date, command responsibility and aftermath remain open. CI pending.
+
+AS02.13.15 CI passed (48557527125). AS02.13.16–17: Tavern Bosch public political disregard, possible unconfirmed private measures, imperial siege, Taren Frontor and revolutionary political coordination established. Three new articles and seven revised articles. Rosenfeld and council titles editorial working names; exact year and programme open. CI pending.

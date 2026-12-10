@@ -19,6 +19,8 @@ related:
   - garuda-abstention
   - hawthorn-spears
   - massacre-of-tavern-bosch
+  - siege-of-rosenfeld
+  - arkosian-revolutionary-council
 ---
 The **Browncoats** were a historical opposition movement of the Arkos Empire, whose predominant element by the Third Arkos Civil War consisted of disaffected former military veterans. Their informal name referred to their distinctive brown coats. Their origins lay in associations of serving and former enlisted personnel rather than an explicitly revolutionary organisation.
 
@@ -48,7 +50,9 @@ Many Garuda Elves assisted their former soldiers during the Third Civil War, ref
 
 ## Revolutionary infighting
 
-The Browncoats exterminated rival Human opposition groups whose views they regarded as excessively extremist and incompatible with their own. One such group was the [Hawthorn Spears](/Galatonia/articles/hawthorn-spears/), former veterans who developed an indiscriminately anti-Elven ideology after their dishonourable discharge following the defeat at the Dare Cliffs. The [Massacre of Tavern Bosch](/Galatonia/articles/massacre-of-tavern-bosch/) was perpetrated by surviving Browncoats in retaliation for their defeat during an operation against an imperial-aligned Talvoss trading hub. Members of the predominantly Human Black Talvoss Guard were killed as alleged race traitors. The massacre exposed racial extremism within the Browncoat movement itself and was a major ideological dividing point within the revolutionary opposition. Its individual perpetrators and command responsibility remain unspecified. The Browncoats' destruction of rival groups forms a controversial part of their history, distinct from their later contribution to the reconstructed armed forces.
+The Browncoats exterminated rival Human opposition groups whose views they regarded as excessively extremist and incompatible with their own. One such group was the [Hawthorn Spears](/Galatonia/articles/hawthorn-spears/), former veterans who developed an indiscriminately anti-Elven ideology after their dishonourable discharge following the defeat at the Dare Cliffs. The [Massacre of Tavern Bosch](/Galatonia/articles/massacre-of-tavern-bosch/) was perpetrated by surviving Browncoats in retaliation for their defeat during an operation against an imperial-aligned Talvoss trading hub. Members of the predominantly Human Black Talvoss Guard were killed as alleged race traitors. The massacre exposed racial extremism within the Browncoat movement itself and was a major ideological dividing point within the revolutionary opposition. Its individual perpetrators and command responsibility remain unspecified. The massacre was politically ignored while Human opposition movements fought for equality and sought to gain ground against the loyalists. Private punishments or corrective measures may have occurred, but are not established. The Browncoats' destruction of rival groups forms a controversial part of their history, distinct from their later contribution to the reconstructed armed forces.
+
+The [Siege of Rosenfeld](/Galatonia/articles/siege-of-rosenfeld/) subsequently catalysed the establishment of the [Arkosian Revolutionary Council](/Galatonia/articles/arkosian-revolutionary-council/), in which Browncoat representatives participated alongside civilian opposition and aristocratic reformist interests.
 
 ## Historical inheritance
 

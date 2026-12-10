@@ -20,6 +20,7 @@ related:
   - queen-toura
   - arkosian-inquisition
   - arkosian-fiscal-crisis
+  - siege-of-rosenfeld
 ---
 The **Imperial House of Arkos** was the permanent dynastic institution from which the Imperial Matriarch was elected. Established through the victory of Clan Veyrath during the [formation of the Empire](/Galatonia/history/#event-076) (311–375 A.Di.), it developed an identity distinct from its founding Clan. Its ancestry became intertwined with that of the Twelve Great Clans.
 
@@ -56,3 +57,5 @@ During the Second Civil War, [Queen Toura](/Galatonia/articles/queen-toura/) tig
 Successive Queens after the Second Civil War became increasingly distrustful of political dissidents. The [Inquisition](/Galatonia/articles/arkosian-inquisition/) was established to root out such dissidents as traitors; its formation backfired and contributed to the final civil war.
 
 The [Arkosian fiscal crisis](/Galatonia/articles/arkosian-fiscal-crisis/) arose from increasing imperial expenditure and reluctance to antagonise the Great Clans through greater fiscal obligations. The Imperial House imposed disproportionate tax increases across the racial strata after a vote characterised by unequal representative influence. The crisis became the principal catalyst of the final civil war.
+
+During the Third Civil War, the Imperial House placed a town housing Browncoats under siege. The resulting starvation crisis, described in [Siege of Rosenfeld](/Galatonia/articles/siege-of-rosenfeld/), catalysed revolutionary political coordination. The exact orders and individual responsibility beyond the established commander remain unspecified.
