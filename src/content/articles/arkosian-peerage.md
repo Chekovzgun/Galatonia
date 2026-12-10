@@ -20,6 +20,7 @@ related:
   - arkosian-imperial-formations
   - arkosian-imperial-military-service
   - burning-of-house-chantelle
+  - postwar-fate-of-the-great-clans
 ---
 The **Arkosian peerage** comprised the ancestral High Elven Castle Clans, their collateral lineages and subordinate Houses, and families whose standing derived from recognition by the Great Clans or the Imperial House. Its highest families were the Twelve Great Clans. The nobility combined inherited standing with conferred privileges, and supplied personnel to the Empire's civil, political and military institutions.
 
@@ -69,7 +70,7 @@ The [Imperial Formations](/Galatonia/articles/arkosian-imperial-formations/) bec
 
 The aristocratic networks preserved professional knowledge and relationships across generations and supplied experienced officials to the [imperial government](/Galatonia/articles/government-of-arkos/). They also concentrated access to positions and opportunities among established families. As the [Veyrath System](/Galatonia/articles/veyrath-system/) grew more restrictive, inherited advantages and preferential access to institutions could reinforce socioeconomic inequality.
 
-Professional competence and aristocratic privilege were not identical. An officeholder might be highly capable while benefiting from connections unavailable to other subjects. The peerage's institutional legacy must therefore be distinguished from its legal and political privileges. The post-imperial fate of particular Houses, estates, titles and tithe entitlements is not established by the general abolition of formal racial caste privileges in 851 A.Di.
+Professional competence and aristocratic privilege were not identical. An officeholder might be highly capable while benefiting from connections unavailable to other subjects. The peerage's institutional legacy must therefore be distinguished from its legal and political privileges. The [postwar fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/) distinguished the abolition of hereditary governmental authority from the survival of families and useful civilian institutions. The specific disposition of lesser Houses, individual estates, titles and tithe entitlements remains unspecified.
 
 Elven Clans, collateral lineages and subordinate Houses maintained personal martial retinues that could accompany their patrons into the Imperial Formations. Their informal influence could exceed their formal military standing. See [Arkosian Imperial Military Service](/Galatonia/articles/arkosian-imperial-military-service/).
 

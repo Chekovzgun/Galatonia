@@ -1,0 +1,91 @@
+{
+  "baseline": "01b531fba3ede9addf65a79a0438ba258d7b3648",
+  "authorDecisions": [
+    {
+      "source": "Author delegation and approval, AS02.14.1",
+      "decision": "Imperial-aligned Clans faced censure and loss of power or individual positions; survival depended upon necessity and contribution to new order; author delegated individual outcomes and approved continuation."
+    },
+    {
+      "source": "Editorial decisions in prior session",
+      "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
+    }
+  ],
+  "outcomes": [
+    {
+      "clan": "Veyrath",
+      "fate": "Dissolved",
+      "basis": "Dynastic collapse; Tekan's appointment did not restore the founding Clan's former status."
+    },
+    {
+      "clan": "Eludo",
+      "fate": "Survived; censured",
+      "basis": "Imperial-aligned; agricultural expertise and food production were important to reconstruction. Former estate authority was curtailed."
+    },
+    {
+      "clan": "Setia",
+      "fate": "Survived",
+      "basis": "Reformist clanswomen contributed to constitutional negotiations through diplomacy and jurisprudence."
+    },
+    {
+      "clan": "Frontor",
+      "fate": "Dissolved",
+      "basis": "Prominent loyalist leadership and association with the Siege of Rosenfeld contributed to institutional censure; individual engineers retained opportunities to serve."
+    },
+    {
+      "clan": "Garuda",
+      "fate": "Survived",
+      "basis": "Abstention, assistance to former soldiers and military traditions supported reconciliation and military reconstruction."
+    },
+    {
+      "clan": "Gaston",
+      "fate": "Dissolved",
+      "basis": "Support for disproportionate imperial taxation brought political and economic censure; financial institutions were reorganised."
+    },
+    {
+      "clan": "Ordelain",
+      "fate": "Dissolved",
+      "basis": "Scholarly institutions, libraries and archives passed into independent civilian administration."
+    },
+    {
+      "clan": "Caldris",
+      "fate": "Survived",
+      "basis": "Internally divided; manufacturing expertise and Dwarven professional relationships supported conditional reconciliation and reconstruction."
+    },
+    {
+      "clan": "Merenault",
+      "fate": "Dissolved",
+      "basis": "Internal division and loss of confidence in leadership; transport enterprises and professional expertise survived independently."
+    },
+    {
+      "clan": "Asterin",
+      "fate": "Dissolved",
+      "basis": "Fragmentation among loyalists, neutral scholars and reformists; magical scholarship continued through individuals and research establishments."
+    },
+    {
+      "clan": "Talvoss",
+      "fate": "Survived; heavily censured",
+      "basis": "Imperial-aligned; settlement administration and commerce remained valuable, while the suffering of its Human soldiers at Tavern Bosch complicated collective punishment."
+    },
+    {
+      "clan": "Evrane",
+      "fate": "Survived",
+      "basis": "Humanitarian service and medical assistance across political allegiances supported its retention."
+    }
+  ],
+  "withheld": [
+    "Exact dates, individual censure and sanctions, confiscation inventories, lesser Houses, Branch custodianship arrangements, present-day family fortunes and detailed political or legal implementation remain open."
+  ],
+  "newArticles": [
+    "postwar-fate-of-the-great-clans"
+  ],
+  "revisedArticles": [
+    "twelve-founding-clans",
+    "great-settlement",
+    "arkosian-peerage",
+    "imperial-house-of-arkos",
+    "black-talvoss-guard",
+    "garuda-abstention",
+    "archon-sphere"
+  ],
+  "masterTimelineChanges": 0
+}

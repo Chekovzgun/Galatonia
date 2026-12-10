@@ -16,6 +16,7 @@ related:
   - isabelle-terio
   - archon-military-identity-and-traditions
   - aelandra-garuda
+  - postwar-fate-of-the-great-clans
 ---
 The **Garuda abstention** describes the refusal of Garuda Elves to involve themselves on behalf of the imperial establishment during the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/). Many aided former soldiers with whom they had shared military service. Their famous declaration expressed the intention to abstain and allow the determination of will to decide the fate of the Empire.
 
@@ -44,3 +45,5 @@ The Garuda position is part of the military history from which the [Browncoats](
 The abstention illustrates the distinction between allegiance to an aristocratic political order and solidarity arising from shared military service. See [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/).
 
 The precise day, venue and archival particulars of the declaration, individual defections, nature of assistance and institutional relationship to the modern Garuda Rifles remain unspecified. The designation of the event is descriptive rather than an established contemporary formal title.
+
+Garuda survived as a recognised historical family without hereditary governmental authority. Its wartime position and professional military contributions supported postwar reconciliation. See [Postwar Fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/).

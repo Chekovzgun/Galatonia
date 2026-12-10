@@ -18,6 +18,7 @@ related:
   - archon-sphere
   - government-of-arkos
   - veyrath-system
+  - postwar-fate-of-the-great-clans
 ---
 The **Great Settlement** of 851 A.Di. concluded the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) and provided the basis for the establishment of the Archon Sphere in 852 A.Di. It is distinct from the Arkosian Articles of Settlement of 430 A.Di., which had preserved the imperial racial hierarchy.
 
@@ -33,4 +34,4 @@ As recorded in the [master chronology](/Galatonia/history/#event-115), the Settl
 
 The [Arkos Empire](/Galatonia/articles/arkos-empire/) gave way to the [Archon Sphere](/Galatonia/articles/archon-sphere/), founded in 852 A.Di. with a multiracial Matriarch Council and Tekan as its first Archon. The reconstructed armed forces incorporated suitable former imperial and Browncoat personnel while abolishing racial restrictions and purchased commissions. The precise legal instruments and implementation sequence remain open.
 
-The Settlement established a constitutional break with the former order without requiring the rejection of all imperial administrative, material or professional inheritance. The fate of individual aristocratic Houses, titles, estates, wartime accountability arrangements and the detailed constitutional distribution of powers remain unspecified.
+The Settlement established a constitutional break with the former order without requiring the rejection of all imperial administrative, material or professional inheritance. Hereditary governmental authority was abolished, but the [postwar fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/) varied according to their wartime conduct and contribution to reconstruction. Six retained their family institutions and six were dissolved. Exact property settlements, individual sanctions, the fate of lesser Houses, wartime accountability arrangements and the detailed constitutional distribution of powers remain unspecified.

@@ -23,6 +23,7 @@ related:
   - siege-of-rosenfeld
   - tekan
   - imperial-house-civil-war
+  - postwar-fate-of-the-great-clans
 ---
 The **Imperial House of Arkos** was the permanent dynastic institution from which the Imperial Matriarch was elected. Established through the victory of Clan Veyrath during the [formation of the Empire](/Galatonia/history/#event-076) (311–375 A.Di.), it developed an identity distinct from its founding Clan. Its ancestry became intertwined with that of the Twelve Great Clans.
 
@@ -65,3 +66,5 @@ During the Third Civil War, the Imperial House placed a town housing Browncoats 
 ## Final dynastic crisis
 
 The Revolutionary Council's demands precipitated the [Imperial House civil war](/Galatonia/articles/imperial-house-civil-war/). [Tekan](/Galatonia/articles/tekan/), the youngest daughter and surviving member of the immediate dynastic struggle, assumed control of the House and opened dialogue with the opposition. She assisted the reforms and became the first Archon of the successor state. Her assumption of control does not establish a formal imperial election or hereditary succession to the office of Archon.
+
+Clan Veyrath was among the six Great Clan establishments dissolved in the postwar transition. Tekan's appointment as Archon did not restore its former constitutional standing. See [Postwar Fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/).

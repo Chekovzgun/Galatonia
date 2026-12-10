@@ -3421,7 +3421,8 @@
         "massacre-of-tavern-bosch",
         "yulia-merenault",
         "black-talvoss-guard",
-        "taren-frontor"
+        "taren-frontor",
+        "postwar-fate-of-the-great-clans"
       ],
       "workPackage": "AS02.1 — pre-imperial Arkos",
       "sources": [
@@ -3440,6 +3441,14 @@
         {
           "source": "Author clarification, Phase VI AS02.13.15",
           "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+        },
+        {
+          "source": "Author delegation and approval, AS02.14.1",
+          "decision": "Imperial-aligned Clans faced censure and loss of power or individual positions; survival depended upon necessity and contribution to new order; author delegated individual outcomes and approved continuation."
+        },
+        {
+          "source": "Editorial decisions in prior session",
+          "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
         }
       ],
       "withheld": [
@@ -3506,7 +3515,8 @@
         "arkosian-fiscal-crisis",
         "siege-of-rosenfeld",
         "tekan",
-        "imperial-house-civil-war"
+        "imperial-house-civil-war",
+        "postwar-fate-of-the-great-clans"
       ],
       "workPackage": "AS02.2 — imperial constitution",
       "sources": [
@@ -3572,7 +3582,8 @@
         "arkosian-imperial-civil-service",
         "arkosian-imperial-formations",
         "arkosian-imperial-military-service",
-        "burning-of-house-chantelle"
+        "burning-of-house-chantelle",
+        "postwar-fate-of-the-great-clans"
       ],
       "workPackage": "AS02.4 — Arkosian peerage and Clan networks",
       "sources": [
@@ -4273,7 +4284,8 @@
         "arkosian-imperial-formations",
         "isabelle-terio",
         "archon-military-identity-and-traditions",
-        "aelandra-garuda"
+        "aelandra-garuda",
+        "postwar-fate-of-the-great-clans"
       ],
       "workPackage": "AS02.13.11 — Garuda abstention and military fracture",
       "sources": [
@@ -4470,7 +4482,8 @@
         "massacre-of-tavern-bosch",
         "twelve-founding-clans",
         "arkosian-imperial-formations",
-        "third-arkos-civil-war"
+        "third-arkos-civil-war",
+        "postwar-fate-of-the-great-clans"
       ],
       "workPackage": "AS02.13.15 — Talvoss and Tavern Bosch",
       "sources": [
@@ -4634,7 +4647,8 @@
         "arkos-empire",
         "archon-sphere",
         "government-of-arkos",
-        "veyrath-system"
+        "veyrath-system",
+        "postwar-fate-of-the-great-clans"
       ],
       "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "sources": [
@@ -4645,10 +4659,45 @@
         {
           "source": "Master chronology events 114–116",
           "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+        },
+        {
+          "source": "Author delegation and approval, AS02.14.1",
+          "decision": "Imperial-aligned Clans faced censure and loss of power or individual positions; survival depended upon necessity and contribution to new order; author delegated individual outcomes and approved continuation."
+        },
+        {
+          "source": "Editorial decisions in prior session",
+          "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
         }
       ],
       "withheld": [
         "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+      ]
+    },
+    "postwar-fate-of-the-great-clans": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "twelve-founding-clans",
+        "great-settlement",
+        "arkosian-peerage",
+        "imperial-house-of-arkos",
+        "black-talvoss-guard",
+        "garuda-abstention",
+        "archon-sphere"
+      ],
+      "workPackage": "AS02.14.1 — postwar Great Clan outcomes",
+      "sources": [
+        {
+          "source": "Author delegation and approval, AS02.14.1",
+          "decision": "Imperial-aligned Clans faced censure and loss of power or individual positions; survival depended upon necessity and contribution to new order; author delegated individual outcomes and approved continuation."
+        },
+        {
+          "source": "Editorial decisions in prior session",
+          "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
+        }
+      ],
+      "withheld": [
+        "Exact dates, individual censure and sanctions, confiscation inventories, lesser Houses, Branch custodianship arrangements, present-day family fortunes and detailed political or legal implementation remain open."
       ]
     }
   },
@@ -5726,6 +5775,33 @@
       ],
       "withheld": [
         "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+      ]
+    },
+    "AS02.14.1": {
+      "newArticles": [
+        "postwar-fate-of-the-great-clans"
+      ],
+      "revisedArticles": [
+        "twelve-founding-clans",
+        "great-settlement",
+        "arkosian-peerage",
+        "imperial-house-of-arkos",
+        "black-talvoss-guard",
+        "garuda-abstention",
+        "archon-sphere"
+      ],
+      "sources": [
+        {
+          "source": "Author delegation and approval, AS02.14.1",
+          "decision": "Imperial-aligned Clans faced censure and loss of power or individual positions; survival depended upon necessity and contribution to new order; author delegated individual outcomes and approved continuation."
+        },
+        {
+          "source": "Editorial decisions in prior session",
+          "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
+        }
+      ],
+      "withheld": [
+        "Exact dates, individual censure and sanctions, confiscation inventories, lesser Houses, Branch custodianship arrangements, present-day family fortunes and detailed political or legal implementation remain open."
       ]
     }
   }

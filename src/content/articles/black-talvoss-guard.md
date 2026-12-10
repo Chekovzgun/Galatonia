@@ -13,6 +13,7 @@ related:
   - twelve-founding-clans
   - arkosian-imperial-formations
   - third-arkos-civil-war
+  - postwar-fate-of-the-great-clans
 ---
 The **Black Talvoss Guard** was a predominantly Talvoss-raised Human military formation associated with Clan Talvoss during the Third Arkos Civil War. Tavern Bosch was its imperial barracks. Clan Talvoss remained aligned with the imperial establishment.
 
@@ -26,4 +27,4 @@ Surviving Browncoats subsequently committed the [Massacre of Tavern Bosch](/Gala
 
 The Guard's service illustrates that Human ancestry did not determine political or military allegiance during the civil war. Its members' loyalties and experiences must be distinguished from the racial categories of the imperial hierarchy.
 
-The formation's foundation date, strength, command structure, precise institutional relationship to the [Imperial Formations](/Galatonia/articles/arkosian-imperial-formations/), and fate after the massacre remain unspecified. The wartime alignment of Clan Talvoss is established, but individual motivations and the postwar fate of the Clan remain open. See [Twelve Great Clans of Arkos](/Galatonia/articles/twelve-founding-clans/).
+The formation's foundation date, strength, command structure, precise institutional relationship to the [Imperial Formations](/Galatonia/articles/arkosian-imperial-formations/), and fate after the massacre remain unspecified. Clan Talvoss survived as a diminished family institution under substantial censure; the Guard's experience at Tavern Bosch complicated demands for collective punishment. Individual motivations and the Guard's own postwar fate remain open. See [Postwar Fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/). See [Twelve Great Clans of Arkos](/Galatonia/articles/twelve-founding-clans/).

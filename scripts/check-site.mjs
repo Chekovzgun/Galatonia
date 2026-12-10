@@ -2402,3 +2402,13 @@ assert.match(as021318Tekan,/first Archon/);
 assert.match(as021318Fracture,/not a fourth Arkos Civil War/);
 assert.match(as021318Settlement,/abolished formal racial caste privileges/);
 assert.match(as021318Settlement,/852 A.Di./);
+
+// AS02.14.1 — preserve author-delegated outcomes and distinguish family from former privileges.
+const as02141=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-great-clan-outcomes.json',import.meta.url),'utf8'));
+const as02141Article=await sourceArticle('postwar-fate-of-the-great-clans');
+assert.equal(as02141.outcomes.length,12);
+assert.equal(new Set(as02141.outcomes.map(x=>x.clan)).size,12);
+assert.equal(as02141.outcomes.filter(x=>x.fate.startsWith('Survived')).length,6);
+assert.equal(as02141.outcomes.filter(x=>x.fate==='Dissolved').length,6);
+for(const x of as02141.outcomes) assert.ok(as02141Article.includes('| Clan '+x.clan+' | '+x.fate+' |'));
+assert.match(as02141Article,/did not imply extermination/);

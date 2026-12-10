@@ -29,6 +29,7 @@ related:
   - yulia-merenault
   - black-talvoss-guard
   - taren-frontor
+  - postwar-fate-of-the-great-clans
 ---
 The **Twelve Great Clans of Arkos** were the High Elven Houses whose participation in imperial consolidation established the highest families of Arkosian nobility. They were not the only clans possessing Castles or territorial domains.
 
@@ -77,6 +78,10 @@ Founding status distinguished the twelve from lesser and subordinate Clans. Thei
 
 Individual territories, relative precedence, accession terms, heraldry and the names of founding Matriarchs remain unspecified. Nor does founding status alone establish the conduct of each House in the later civil wars or its position in the modern Archon Sphere. The shared name of Clan Garuda and the Garuda Rifles does not establish a historical relationship.
 
-During the Third Civil War, the [Massacre of Tavern Bosch](/Galatonia/articles/massacre-of-tavern-bosch/) concerned the predominantly Talvoss-raised Human Black Talvoss Guard. [Yulia Merenault](/Galatonia/articles/yulia-merenault/), an Elven clanswoman of the Civil Education Committee, was publicly executed. Clan Talvoss remained aligned with the imperial establishment. The [Black Talvoss Guard](/Galatonia/articles/black-talvoss-guard/) defended its interests against a Browncoat operation directed at a Talvoss trading hub; surviving Browncoats subsequently perpetrated the massacre at Tavern Bosch. Clan Merenault's overall wartime alignment and the postwar fate of both Clans remain unspecified.
+During the Third Civil War, the [Massacre of Tavern Bosch](/Galatonia/articles/massacre-of-tavern-bosch/) concerned the predominantly Talvoss-raised Human Black Talvoss Guard. [Yulia Merenault](/Galatonia/articles/yulia-merenault/), an Elven clanswoman of the Civil Education Committee, was publicly executed. Clan Talvoss remained aligned with the imperial establishment. The [Black Talvoss Guard](/Galatonia/articles/black-talvoss-guard/) defended its interests against a Browncoat operation directed at a Talvoss trading hub; surviving Browncoats subsequently perpetrated the massacre at Tavern Bosch. Clan Merenault experienced internal political divisions. Talvoss survived under substantial censure, whereas Merenault's Clan establishment was dissolved.
 
-[Taren Frontor](/Galatonia/articles/taren-frontor/), an Elven imperial commander, maintained the siege of an imperial town sheltering Browncoats until approximately half its population had starved. This does not establish the collective wartime alignment of Clan Frontor.
+[Taren Frontor](/Galatonia/articles/taren-frontor/), an Elven imperial commander, maintained the siege of an imperial town sheltering Browncoats until approximately half its population had starved. Taren's conduct and Frontor's prominent loyalist leadership contributed to the Clan's dissolution; individual members' conduct and sanctions remain distinct.
+
+## Postwar fate
+
+The Great Settlement abolished hereditary governmental authority. Garuda, Setia, Evrane, Caldris, Eludo and Talvoss survived as family institutions, the latter two under censure. Veyrath, Frontor, Gaston, Merenault, Ordelain and Asterin ceased to exist as recognised Clan establishments. See [Postwar Fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/) for the individual historical grounds and the distinction between institutional dissolution and familial survival.
