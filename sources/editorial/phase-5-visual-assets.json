@@ -1,0 +1,29 @@
+{
+  "baseline": "08432471fe3a3441b1c4e1722e50c1f363d3a860",
+  "assets": [
+    {
+      "id": "VIS04",
+      "type": "editorial reference diagram",
+      "path": "public/images/diagrams/archon-national-defence.svg",
+      "article": "archon-armed-forces",
+      "anchor": "figure-archon-national-defence",
+      "section": "central-military-administration",
+      "width": 480,
+      "height": 500,
+      "alt": "Matriarch Council sets defence policy and oversees General Headquarters, which coordinates the Land, Maritime and Aerial Forces. Service heads administer their branches; operational command rests with appointed commanders.",
+      "caption": "National defence administration in 1762 A.Di. The Matriarch Council exercises constitutional authority; General Headquarters coordinates the three services. Operational command remains with appointed commanders. Reference diagram.",
+      "period": "1762 A.Di.",
+      "provenance": "Original vector source derived from existing canonical articles, not a historical artefact or recovered artwork.",
+      "sources": [
+        "archon-armed-forces",
+        "archon-general-headquarters"
+      ],
+      "limits": "Connectors denote constitutional oversight and service coordination, not an operational chain of command. No new insignia, portrait, map, or historical attribution."
+    }
+  ],
+  "recovery": {
+    "originalArtworkIntegrated": 0,
+    "status": "blocked; raw original files not accessible, as recorded in LE05"
+  },
+  "placementPolicy": "Static semantic figure, intrinsic dimensions, native caption and alt text; no JS required. Further assets require verified files and provenance."
+}

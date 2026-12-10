@@ -1951,3 +1951,18 @@ for(const record of le04.records) {
 }
 for(const link of [...le04.originalLinks,...le04.newContextualLinks]) assert.ok(le04Article.includes(link),'Missing culture context link: '+link);
 for(const phrase of ['Many Peoples, One Duty.','One Sphere, Common Service.','I pledge my service to the Archon Sphere','Common Service Day']) assert.ok(!le04Article.includes(phrase),'Unapproved cultural proposal in flagship: '+phrase);
+
+// LE06: validate actual editorial figure assets, metadata and static placement.
+const le06=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-visual-assets.json',import.meta.url),'utf8'));
+for (const asset of le06.assets) {
+  const filename=asset.path.replace(/^public\\//,'');
+  const html=await readFile(new URL('articles/'+asset.article+'/index.html',root),'utf8');
+  const original=await readFile(new URL('../'+asset.path,import.meta.url),'utf8');
+  assert.equal(await readFile(new URL(filename,root),'utf8'),original);
+  assert.ok(html.includes('id="'+asset.anchor+'"'));
+  assert.ok(html.includes('src="'+base+filename+'"'));
+  assert.ok(html.includes('alt="'+asset.alt+'"'));
+  assert.ok(html.includes(asset.caption));
+  assert.ok(original.includes('<title id="title">')&&original.includes('<desc id="desc">'));
+  for(const source of asset.sources) assert.ok((await sourceArticle(source)).length>0);
+}

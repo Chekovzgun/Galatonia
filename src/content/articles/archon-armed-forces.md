@@ -166,6 +166,8 @@ The Matriarch Council appoints GHQ's senior coordinating officer on the Archon's
 
 During wartime, GHQ may reassign staff to Field Army Headquarters while retaining national responsibilities. Field headquarters command only their assigned formations.
 
+<figure class="article-illustration" id="figure-archon-national-defence"><img src="/Galatonia/images/diagrams/archon-national-defence.svg" alt="Matriarch Council sets defence policy and oversees General Headquarters, which coordinates the Land, Maritime and Aerial Forces. Service heads administer their branches; operational command rests with appointed commanders." width="480" height="500" loading="lazy" decoding="async" /><figcaption>National defence administration in 1762 A.Di. The Matriarch Council exercises constitutional authority; General Headquarters coordinates the three services. Operational command remains with appointed commanders. Reference diagram.</figcaption></figure>
+
 ### Service branches
 
 | Branch | Institutional scope |

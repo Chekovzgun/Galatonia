@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="500" viewBox="0 0 480 500" role="img" aria-labelledby="title desc">
+<title id="title">Archon national defence administration</title>
+<desc id="desc">Matriarch Council sets defence policy and oversees General Headquarters, which coordinates the Land, Maritime and Aerial Forces. Service heads administer their branches; operational command rests with appointed commanders.</desc>
+<rect width="480" height="500" rx="8" fill="#f9edcf"/>
+<g font-family="Georgia,serif" text-anchor="middle" fill="#392c21">
+<text x="240" y="30" font-size="17" font-weight="bold" letter-spacing="1">NATIONAL DEFENCE</text>
+<text x="240" y="49" font-size="13">Archon Sphere · 1762 A.Di.</text>
+<rect x="50" y="66" width="380" height="89" rx="5" fill="#4e3627"/>
+<g fill="#fff3d9"><text x="240" y="92" font-size="23" font-weight="bold">Matriarch Council</text><text x="240" y="115" font-size="16">Presided over by the Archon</text><text x="240" y="138" font-size="15">Defence policy · war · resources</text></g>
+<path d="M240 155 V202" stroke="#76563a" stroke-width="2.4" fill="none"/>
+<path d="M234 195 L240 203 L246 195" stroke="#76563a" stroke-width="2.4" fill="none"/>
+<rect x="257" y="166" width="207" height="28" fill="#f9edcf"/><text x="258" y="184" text-anchor="start" font-size="14">Constitutional oversight</text>
+<rect x="50" y="205" width="380" height="88" rx="5" fill="#e4cda0" stroke="#94764e" stroke-width="1.5"/>
+<text x="240" y="232" font-size="22" font-weight="bold">General Headquarters</text><text x="240" y="256" font-size="16">Administration · common standards</text><text x="240" y="277" font-size="15">Mobilisation · procurement</text>
+<path d="M240 293 V331 M84 354 V331 H396 V354 M240 331 V354" stroke="#76563a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<rect x="146" y="303" width="188" height="22" fill="#f9edcf"/><text x="240" y="319" font-size="15">Service coordination</text>
+<rect x="14" y="355" width="140" height="67" rx="5" fill="#fff6df" stroke="#94764e" stroke-width="1.5"/><text x="84" y="381" font-size="21" font-weight="bold">Land</text><text x="84" y="403" font-size="20">Forces</text>
+<rect x="170" y="355" width="140" height="67" rx="5" fill="#fff6df" stroke="#94764e" stroke-width="1.5"/><text x="240" y="381" font-size="21" font-weight="bold">Maritime</text><text x="240" y="403" font-size="20">Forces</text>
+<rect x="326" y="355" width="140" height="67" rx="5" fill="#fff6df" stroke="#94764e" stroke-width="1.5"/><text x="396" y="381" font-size="21" font-weight="bold">Aerial</text><text x="396" y="403" font-size="20">Forces</text>
+<text x="240" y="449" font-size="15">Service heads administer their branches.</text>
+<path d="M45 461 H435" stroke="#bda57b"/>
+<text x="240" y="479" font-size="14">Field command follows appointed authority.</text>
+</g></svg>

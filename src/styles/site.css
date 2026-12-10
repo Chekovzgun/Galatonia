@@ -368,3 +368,9 @@ footer > div { flex-wrap: wrap; }
 
 /* LE02: retain former subsection links when the pilot groups related topics. */
 .article-contents .nested-deep { margin-inline-start: 1.8rem; padding-inline-start: .55rem; }
+
+/* LE06: self-contained editorial figures, independent of the gallery and scripts. */
+.prose figure.article-illustration { box-sizing:border-box; max-width:32rem; margin:1.3rem auto; padding:.65rem; border:1px solid var(--line); background:var(--surface); border-radius:.25rem; scroll-margin-top:1rem; break-inside:avoid; }
+.prose figure.article-illustration img { display:block; width:100%; height:auto; max-width:100%; margin:0 auto; border-radius:.15rem; }
+.prose figure.article-illustration figcaption { font:normal .9rem/1.5 var(--sans); color:var(--muted); margin:.65rem .2rem .1rem; overflow-wrap:anywhere; }
+@media(max-width:899px) { .prose figure.article-illustration { padding:.4rem; margin:1rem auto; } }

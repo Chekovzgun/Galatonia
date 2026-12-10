@@ -57,6 +57,27 @@ export async function checkReadingModes(browser,origin,base) {
     await page.locator('.prose[data-sections-ready="true"]').waitFor();
     assert.ok(await page.locator('.article-section').count()>2);
     assert.equal(await page.locator('.article-section').evaluateAll(nodes=>nodes.every(n=>n.open)),true);
+    // LE06: actual reference image, native caption and mobile fragment navigation.
+    const diagram=page.locator('#figure-archon-national-defence');
+    await diagram.scrollIntoViewIfNeeded();
+    await page.waitForFunction(()=>document.querySelector('#figure-archon-national-defence img')?.naturalWidth>0);
+    assert.ok(await diagram.locator('figcaption').isVisible());
+    await diagram.screenshot({path:resolve(directory,'aaf-reference-diagram-desktop.png')});
+    await page.setViewportSize({width:390,height:844});
+    await go('articles/archon-armed-forces/#figure-archon-national-defence');
+    await diagram.waitFor({state:'visible'});
+    await page.waitForFunction(()=>document.querySelector('#figure-archon-national-defence img')?.naturalWidth>0);
+    assert.equal(await diagram.evaluate(n=>n.closest('details.article-section').open),true);
+    assert.ok(await diagram.evaluate(n=>n.scrollWidth<=n.clientWidth+1));
+    await diagram.screenshot({path:resolve(directory,'aaf-reference-diagram-mobile.png')});
+    await toggle.focus();
+    await page.keyboard.press('Enter');
+    assert.equal(await theme(),'dark');
+    await diagram.screenshot({path:resolve(directory,'aaf-reference-diagram-dark-mobile.png')});
+    await toggle.focus();
+    await page.keyboard.press('Enter');
+    assert.equal(await theme(),'light');
+    await page.setViewportSize({width:1440,height:1000});
     await go('articles/master-historical-chronology/');
     assert.equal(await theme(),'light');
     const toc=page.locator('.article-contents details');
@@ -197,6 +218,11 @@ export async function checkReadingModes(browser,origin,base) {
     assert.equal(await p.locator('.article-side dt').count(),14);
     assert.equal(await p.locator('.article-facts-more').count(),0);
     assert.ok(await p.locator('.article-side').getByText('8 km/h',{exact:true}).isVisible());
-    console.log('Verified readable article and native navigation fallback without JavaScript.');
+    assert.equal((await p.goto(origin+base+'articles/archon-armed-forces/#figure-archon-national-defence')).status(),200);
+    const plainFigure=p.locator('#figure-archon-national-defence');
+    await plainFigure.scrollIntoViewIfNeeded();
+    await p.waitForFunction(()=>document.querySelector('#figure-archon-national-defence img')?.naturalWidth>0);
+    assert.ok(await plainFigure.locator('figcaption').isVisible());
+    console.log('Verified readable article and native navigation fallback without JavaScript, including the reference diagram.');
   } finally {await nojs.close();}
 }
