@@ -113,6 +113,8 @@ The opposition brought together Human rebels, Gnomish and Dwarven interests and 
 
 The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges and established broader political participation while preserving a High Elven presiding office. The [foundation of the Archon Sphere](/Galatonia/history/#event-116) followed in 852 A.Di.
 
+[Tekan](/Galatonia/articles/tekan/), the youngest daughter of the Imperial House of Arkos, survived its internal civil war and opened dialogue with the revolutionary opposition. She assisted the reforms embodied in the [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. and became the first Archon when the Sphere was founded in 852 A.Di. Her imperial ancestry did not establish a hereditary right to the new office.
+
 The reconstruction of the military illustrates how the new political order affected professional life. [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), the first Grand Marshal of the Sphere, led efforts to open recruitment and commissioned appointments to the constituent peoples. Former imperial personnel and Browncoat veterans entered a common service, with advancement based on professional suitability rather than ancestry or former political affiliation.
 
 ## Government
@@ -230,10 +232,6 @@ The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) administer
 ## Military premises
 
 Selected military premises, including those in the capital, are described in [Archon Military Installations](/Galatonia/articles/archon-military-installations/).
-
-## Founding Archon
-
-[Tekan](/Galatonia/articles/tekan/), the youngest daughter of the Imperial House of Arkos, survived its internal civil war and opened dialogue with the revolutionary opposition. She assisted the reforms embodied in the [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. and became the first Archon when the Sphere was founded in 852 A.Di. Her imperial ancestry did not establish a hereditary right to the new office.
 
 ## Contemporary civilisation
 
