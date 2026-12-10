@@ -2173,3 +2173,18 @@ for(const record of [...le094.edits,...le094.integrations]) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
   for(const event of record.events) assert.ok(le094Events.some(e=>e.id===event));
 }
+
+// LE09.5: preserve the four-discipline system, resource constraints and source evidence.
+const le095=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-foundation-magic.json',import.meta.url),'utf8'));
+const le095Source=await sourceArticle(le095.article);
+const le095Body=le095Source.split(/^---$/m)[2];
+assert.deepEqual(le095Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le095.originalHeadings);
+assert.deepEqual(le095Body.split('\n').filter(l=>l.startsWith('|')).sort(),le095.originalTableRows);
+for(const link of [...le095.originalLinks,...le095.newContextualLinks]) assert.ok(le095Source.includes(link));
+const le095Timeline=JSON.parse(await readFile(new URL('../'+le095.chronologySource,import.meta.url),'utf8'));
+const le095Events=Array.isArray(le095Timeline)?le095Timeline:le095Timeline.events;
+for(const record of [...le095.edits,...le095.integrations]) {
+  assert.ok(le095Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le095Events.some(e=>e.id===event));
+}
