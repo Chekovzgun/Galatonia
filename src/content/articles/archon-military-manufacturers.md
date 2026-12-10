@@ -26,6 +26,13 @@ related:
   - nessel-and-vale-aviation
   - archon-military-watercraft
   - dunmere-riverworks
+  - archon-industrial-supply
+  - drevik-commercial-motors
+  - orlenschau-optical-company
+  - halden-and-rusk-electrical
+  - miravell-inscription-laboratories
+  - alderwick-energy-instruments
+  - brannock-textile-cooperative
 ---
 The **military manufacturers of the Archon Sphere** comprise a diverse collection of industrial firms whose products range from infantry equipment to armoured vehicles and supplementary artillery. Many began in civilian manufacturing and subsequently entered military production. Others established reputations through specialised equipment associated with the infantry-first tradition of the Land Forces.
 
@@ -59,6 +66,19 @@ The development of the Fa-97 Pattern Landship illustrates the distinction betwee
 ## Inland vessel manufacturers
 
 [Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/), founded in 1564 A.Di., is a civilian working-boat manufacturer and principal military watercraft contractor.
+
+## Commercial and specialist suppliers
+
+| Company | Founded (A.Di.) | Principal industry |
+| --- | --- | --- |
+| [Drevik Commercial Motors](/Galatonia/articles/drevik-commercial-motors/) | 1604 | Utility vehicles and freight transport |
+| [Orlenschau Optical Company](/Galatonia/articles/orlenschau-optical-company/) | 1516 | Optical instruments and lenses |
+| [Halden & Rusk Electrical](/Galatonia/articles/halden-and-rusk-electrical/) | 1638 | Radio and electrical equipment |
+| [Miravell Inscription Laboratories](/Galatonia/articles/miravell-inscription-laboratories/) | 1674 | Inked components and Aux equipment |
+| [Alderwick Energy Instruments](/Galatonia/articles/alderwick-energy-instruments/) | 1652 | Mana containers and industrial regulators |
+| [Brannock Textile Cooperative](/Galatonia/articles/brannock-textile-cooperative/) | 1547 | Clothing, canvas and personal equipment |
+
+See [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/) for their histories and the distinction between principal equipment manufacturers and commercial suppliers.
 
 ## Procurement and industrial relationships
 

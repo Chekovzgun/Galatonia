@@ -24,6 +24,7 @@ related:
   - master-historical-chronology
   - industrial-development-and-technical-exchange
   - military-transport-and-mechanisation
+  - drevik-commercial-motors
 ---
 **Automobiles** are self-propelled road vehicles developed by Dwarven engineers for transportation beyond fixed railway networks. Their invention emerged from earlier locomotive engineering and the particular requirements of Dwarven surface settlements.
 
@@ -106,3 +107,5 @@ Between 1751 and 1755 A.Di., Dwarven manufacturers continued improving engines, 
 By 1762 A.Di., automobiles coexist with railway networks, powered aviation and other forms of mechanical and magical transportation. Their adoption reflects the technological exchange between Dwarven city-states and the wider Known World while preserving differences between industrial traditions.
 
 For the associated societies and historical development, see [Dwarven City-States](/Galatonia/articles/dwarven-city-states/) and [Dwarven Historical Chronology](/Galatonia/articles/dwarven-historical-chronology/). For the broader contemporary setting, see [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/) and [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/).
+
+[Drevik Commercial Motors](/Galatonia/articles/drevik-commercial-motors/) is an Archon commercial supplier associated with utility vehicles and freight transport. Its industrial association does not establish exclusive supply.

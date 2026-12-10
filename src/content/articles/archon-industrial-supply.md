@@ -1,0 +1,51 @@
+---
+title: "Archon Industrial Supply"
+summary: "The civilian industrial suppliers and commercial equipment supporting the Archon Armed Forces."
+section: military
+status: placeholder
+infobox:
+  "Civilisation": "Archon Sphere"
+  "Industrial character": "Commercial suppliers and specialist contractors"
+  "Military oversight": "General Headquarters"
+  "Reference year": "1762 A.Di."
+related:
+  - archon-military-manufacturers
+  - archon-military-equipment
+  - archon-military-support-institutions
+  - industrial-development-and-technical-exchange
+  - archon-sphere
+  - drevik-commercial-motors
+  - orlenschau-optical-company
+  - halden-and-rusk-electrical
+  - miravell-inscription-laboratories
+  - alderwick-energy-instruments
+  - brannock-textile-cooperative
+---
+The **industrial supply network of the Archon Sphere** connects the Armed Forces with commercial manufacturers of transport, optical instruments, conventional electrical equipment, inscribed components, mana storage equipment and personal supplies. Many of these enterprises serve civilian customers as their principal business and undertake military orders alongside commercial production.
+
+## Industrial development
+
+International machinery trade, the mechanisation of military transport and postwar industrial expansion helped establish the contemporary supply industries. Commercial enterprises contributed to military equipment without necessarily becoming specialist arms manufacturers. Their development reflects the coexistence of civilian industry, academic research, magical engineering and conventional machinery.
+
+## Commercial suppliers
+
+| Company | Founded (A.Di.) | Principal industry |
+| --- | --- | --- |
+| [Drevik Commercial Motors](/Galatonia/articles/drevik-commercial-motors/) | 1604 | Utility vehicles and freight transport |
+| [Orlenschau Optical Company](/Galatonia/articles/orlenschau-optical-company/) | 1516 | Optical instruments and lenses |
+| [Halden & Rusk Electrical](/Galatonia/articles/halden-and-rusk-electrical/) | 1638 | Radio and electrical equipment |
+| [Miravell Inscription Laboratories](/Galatonia/articles/miravell-inscription-laboratories/) | 1674 | Inked components and Aux equipment |
+| [Alderwick Energy Instruments](/Galatonia/articles/alderwick-energy-instruments/) | 1652 | Mana containers and industrial regulators |
+| [Brannock Textile Cooperative](/Galatonia/articles/brannock-textile-cooperative/) | 1547 | Clothing, canvas and personal equipment |
+
+## Industrial relationships
+
+Principal equipment manufacturers and commercial component suppliers occupy distinct positions within the industrial economy. The association of a supplier with a category does not establish an exclusive contract or a particular model's manufacturer. General Headquarters oversees military procurement and common standards; service and formation establishments administer their authorised equipment and support requirements.
+
+Conventional maintenance and magical sustainment remain separate professional responsibilities. Radio and Aux equipment likewise belong to distinct technical traditions. Military Aux networks remain isolated through their inscriptions; civilian suppliers do not administer their military connections. Mana containers remain dependent on established charging methods and finite supplies.
+
+## Civilian and military demand
+
+Commercial production helps explain the continuity of industrial firms between periods of military expansion. The end of a contract does not necessarily end a manufacturer's civilian business. The supply network also encompasses international purchases and industrial expertise, without requiring every component to be produced domestically.
+
+See [Archon Military Manufacturers](/Galatonia/articles/archon-military-manufacturers/) for the principal military firms and [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/) for the military establishments receiving and maintaining equipment.

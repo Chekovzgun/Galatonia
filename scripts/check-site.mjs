@@ -1818,3 +1818,10 @@ assert.match(await sourceArticle('archon-maritime-flotillas-and-detachments'),/d
 assert.match(await sourceArticle('archon-waterway-commands'),/does not acquire civilian policing jurisdiction/);
 assert.match(await sourceArticle('archon-river-stations'),/distinct from a flotilla/);
 assert.match(await sourceArticle('archon-maritime-training-establishments'),/A watercraft qualification is distinct from military rank/);
+
+// AF07 — commercial industrial supply.
+const industryAF07=await sourceArticle('archon-industrial-supply');
+for(const id of ["drevik-commercial-motors","orlenschau-optical-company","halden-and-rusk-electrical","miravell-inscription-laboratories","alderwick-energy-instruments","brannock-textile-cooperative"]) assert.ok(industryAF07.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('alderwick-energy-instruments'),/Container manufacture does not create mana/);
+assert.match(await sourceArticle('halden-and-rusk-electrical'),/Conventional radio remains distinct/);
+assert.match(industryAF07,/Military Aux networks remain isolated/);

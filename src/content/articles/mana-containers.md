@@ -26,6 +26,7 @@ related:
   - powered-aviation
   - volume-engine
   - gnomish-military-golems
+  - alderwick-energy-instruments
 ---
 **Mana containers** are artificial devices that store mana for subsequent use. Their construction is complex, and their existence enables the development of more advanced magical technologies.
 
@@ -90,3 +91,5 @@ Modern military Golems carry internal mana containers to supply their operating 
 The established charging methods do not make artificial mana storage an inexhaustible supply. Direct charging involves mages with finite internal reserves, conversion of ambient mana takes a long time, and extraction reduces the concentrated mana available from natural deposits.
 
 For the broader relationship between magical disciplines, mana acquisition and technology, see [Magic and Mana of the Known World](/Galatonia/articles/magic-and-mana/).
+
+[Alderwick Energy Instruments](/Galatonia/articles/alderwick-energy-instruments/) is an Archon commercial supplier associated with mana containers and industrial regulators. Its industrial association does not establish exclusive supply.

@@ -39,6 +39,8 @@ related:
 
 Military Aux networks are isolated from the ordinary interconnected Aux network by means of localised inscriptions. This separation prevents military communications from depending upon the generally unencrypted civilian network. The distinction concerns written Aux communications; conventional radio remains the means of voice communication.
 
+[Halden & Rusk Electrical](/Galatonia/articles/halden-and-rusk-electrical/) is associated with conventional radio supply, while [Miravell Inscription Laboratories](/Galatonia/articles/miravell-inscription-laboratories/) supplies inscribed components and Aux equipment. Military network administration remains a distinct responsibility.
+
 ## Communications personnel
 
 Communications responsibilities occur at several organisational levels, from individual specialists to dedicated teams and institutional elements.

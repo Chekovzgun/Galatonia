@@ -546,6 +546,66 @@
       "withheld": [
         "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
       ]
+    },
+    "AF07": {
+      "status": "commercial industrial supply directory implemented",
+      "newArticles": [
+        "archon-industrial-supply",
+        "drevik-commercial-motors",
+        "orlenschau-optical-company",
+        "halden-and-rusk-electrical",
+        "miravell-inscription-laboratories",
+        "alderwick-energy-instruments",
+        "brannock-textile-cooperative"
+      ],
+      "revisedArticles": [
+        "archon-military-manufacturers",
+        "archon-military-equipment",
+        "archon-military-support-institutions",
+        "industrial-development-and-technical-exchange",
+        "archon-sphere",
+        "archon-military-communications",
+        "automobiles",
+        "radio-communications",
+        "aux-communications-networks",
+        "mana-containers",
+        "archon-standard-rifleman-equipment"
+      ],
+      "decisions": [
+        {
+          "name": "Drevik Commercial Motors",
+          "founded": "1604",
+          "industry": "Utility vehicles and freight transport"
+        },
+        {
+          "name": "Orlenschau Optical Company",
+          "founded": "1516",
+          "industry": "Optical instruments and lenses"
+        },
+        {
+          "name": "Halden & Rusk Electrical",
+          "founded": "1638",
+          "industry": "Radio and electrical equipment"
+        },
+        {
+          "name": "Miravell Inscription Laboratories",
+          "founded": "1674",
+          "industry": "Inked components and Aux equipment"
+        },
+        {
+          "name": "Alderwick Energy Instruments",
+          "founded": "1652",
+          "industry": "Mana containers and industrial regulators"
+        },
+        {
+          "name": "Brannock Textile Cooperative",
+          "founded": "1547",
+          "industry": "Clothing, canvas and personal equipment"
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
     }
   }
 }

@@ -20,6 +20,7 @@ related:
   - ka279-raw
   - master-historical-chronology
   - archon-military-identity-and-traditions
+  - brannock-textile-cooperative
 ---
 **Archon Standard Rifleman Equipment** describes the personal equipment of the ordinary infantry rifleman of the Archon Sphere.
 
@@ -56,3 +57,5 @@ The [Ka279 RAW](/Galatonia/articles/ka279-raw/) is a separately documented rifle
 ## Historical context
 
 The [standardisation of firearms](/Galatonia/history/#event-136), expansion of military manufacturing and later Archon industrial modernisation contextualise the development of contemporary equipment. The precise adoption dates of the standard kit and uniform remain unknown.
+
+[Brannock Textile Cooperative](/Galatonia/articles/brannock-textile-cooperative/) is an Archon commercial supplier associated with clothing, canvas and personal equipment. Its industrial association does not establish exclusive supply.

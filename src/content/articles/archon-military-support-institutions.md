@@ -21,6 +21,7 @@ related:
   - military-institutions
   - archon-air-station-establishments
   - archon-river-stations
+  - archon-industrial-supply
 ---
 The **Archon military support institutions** comprise the administrative and professional establishments responsible for sustaining the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). They encompass conventional logistics, magical equipment support, engineering, medicine and communications across the land, maritime and aerial branches. Support establishments form part of the existing service and formation organisation rather than constituting additional independent service branches.
 
@@ -54,6 +55,8 @@ The Maritime Forces and Aerial Forces have their own technical and shore or airf
 [Archon Air Station Establishments](/Galatonia/articles/archon-air-station-establishments/) administer common ground services independently of flying group and squadron command.
 
 [Archon River Stations](/Galatonia/articles/archon-river-stations/) provide common shore services independently of flotilla command.
+
+The [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/) network provides commercial and specialist equipment to the military through authorised procurement arrangements. Industrial supply is distinct from the military establishments responsible for its receipt and sustainment.
 
 ## Engineering institutions
 

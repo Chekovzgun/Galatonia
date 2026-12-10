@@ -24,6 +24,7 @@ related:
   - industrial-development-and-technical-exchange
   - archon-armed-forces
   - archon-military-communications
+  - halden-and-rusk-electrical
 ---
 **Radio communications** in the Known World employ ordinary radio waves rather than relying upon magical written transmission. Conventional radio constitutes an important component of modern communications technology, particularly within military establishments.
 
@@ -81,3 +82,5 @@ See [Communications Technology](/Galatonia/articles/communications-technology/) 
 In 1762 A.Di., conventional radio coexists with the industrial, magical and biological technologies of the Known World.
 
 For the broader contemporary landscape, see [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/) and [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/).
+
+[Halden & Rusk Electrical](/Galatonia/articles/halden-and-rusk-electrical/) is an Archon commercial supplier associated with radio and electrical equipment. Its industrial association does not establish exclusive supply.

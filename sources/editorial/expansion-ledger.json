@@ -535,7 +535,8 @@
         "faith-magic",
         "military-institutions",
         "archon-air-station-establishments",
-        "archon-river-stations"
+        "archon-river-stations",
+        "archon-industrial-supply"
       ],
       "workPackage": "E01 A09",
       "sources": [
@@ -1293,7 +1294,14 @@
         "avren-aeronautical-works",
         "nessel-and-vale-aviation",
         "archon-military-watercraft",
-        "dunmere-riverworks"
+        "dunmere-riverworks",
+        "archon-industrial-supply",
+        "drevik-commercial-motors",
+        "orlenschau-optical-company",
+        "halden-and-rusk-electrical",
+        "miravell-inscription-laboratories",
+        "alderwick-energy-instruments",
+        "brannock-textile-cooperative"
       ],
       "workPackage": "AF04.2 — military manufacturers",
       "sources": [
@@ -2062,6 +2070,175 @@
       ],
       "withheld": [
         "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ]
+    },
+    "archon-industrial-supply": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-manufacturers",
+        "archon-military-equipment",
+        "archon-military-support-institutions",
+        "industrial-development-and-technical-exchange",
+        "archon-sphere",
+        "drevik-commercial-motors",
+        "orlenschau-optical-company",
+        "halden-and-rusk-electrical",
+        "miravell-inscription-laboratories",
+        "alderwick-energy-instruments",
+        "brannock-textile-cooperative"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "drevik-commercial-motors": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "automobiles"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "orlenschau-optical-company": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "archon-military-equipment"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "halden-and-rusk-electrical": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "radio-communications"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "miravell-inscription-laboratories": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "aux-communications-networks"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "alderwick-energy-instruments": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "mana-containers"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ]
+    },
+    "brannock-textile-cooperative": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "archon-standard-rifleman-equipment"
+      ],
+      "workPackage": "AF07 — wider industrial supply",
+      "sources": [
+        {
+          "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+          "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+        },
+        {
+          "source": "Delegated continuation of AF07",
+          "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        }
+      ],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
       ]
     }
   },

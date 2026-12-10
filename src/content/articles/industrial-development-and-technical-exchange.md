@@ -26,6 +26,7 @@ related:
   - military-technology-and-equipment
   - military-transport-and-mechanisation
   - archon-military-manufacturers
+  - archon-industrial-supply
 ---
 **Industrial development and technical exchange** describe the historical transformation of production and engineering in the Known World through the recovery of ancestral knowledge, mechanisation, professional cooperation and the exchange of technologies between civilisations.
 
@@ -146,3 +147,5 @@ By 1762 A.Di., the Known World is increasingly interconnected, but technological
 For the broader technological and contemporary setting, see [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/) and [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/).
 
 The [Archon military manufacturers](/Galatonia/articles/archon-military-manufacturers/) illustrate the relationship between civilian engineering, academic research, procurement and international technical exchange.
+
+The [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/) network illustrates the relationship between civilian manufacturing and military demand.

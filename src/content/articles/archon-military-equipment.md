@@ -65,6 +65,8 @@ related:
   - varnholt-industrial-company
   - archon-military-aircraft
   - archon-military-watercraft
+  - archon-industrial-supply
+  - orlenschau-optical-company
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
@@ -91,6 +93,8 @@ During the Second Loretician–Archon War, the Archon Sphere obtained rudimentar
 | [Varnholt Industrial Company](/Galatonia/articles/varnholt-industrial-company/) | 1619 | Tracked machinery and armoured landships | Active |
 
 See [Archon Military Manufacturers](/Galatonia/articles/archon-military-manufacturers/) for the industrial histories and equipment associations.
+
+The [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/) network includes civilian suppliers of utility vehicles, optical instruments, radio and electrical equipment, inscribed components, mana containers and textile goods. These associations do not establish exclusive manufacture of individual equipment models.
 
 ## Industrial and magical engineering
 
