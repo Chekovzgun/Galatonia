@@ -2063,3 +2063,20 @@ for(const record of [...le085.edits,...le085.integrations]) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
   for(const event of record.events) assert.ok(le085Events.some(e=>e.id===event));
 }
+
+// LE08.6: preserve Dwarven institutional distinctions, historical evidence and source references.
+const le086=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-dwarves.json',import.meta.url),'utf8'));
+const le086Source=await sourceArticle(le086.article);
+const le086Body=le086Source.split(/^---$/m)[2];
+assert.deepEqual(le086Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le086.currentHeadings);
+assert.deepEqual([...le086.currentHeadings].sort(),[...le086.originalHeadings].sort());
+assert.deepEqual(le086Body.split('\n').filter(l=>l.startsWith('|')).sort(),le086.originalTableRows);
+for(const link of [...le086.originalLinks,...le086.newContextualLinks]) assert.ok(le086Source.includes(link));
+const le086Timeline=JSON.parse(await readFile(new URL('../'+le086.chronologySource,import.meta.url),'utf8'));
+const le086Events=Array.isArray(le086Timeline)?le086Timeline:le086Timeline.events;
+for(const record of [...le086.edits,...le086.integrations]) {
+  assert.ok(le086Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le086Events.some(e=>e.id===event));
+}
+assert.ok(le086Source.includes('Attendance is voluntary, but affected city-states accept the resulting decision'));
