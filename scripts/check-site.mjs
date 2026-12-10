@@ -2015,3 +2015,19 @@ for(const record of [...le082.edits,...le082.integrations]) {
   assert.ok(le082Source.includes(record.replacement??record.added));
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
 }
+
+// LE08.3: preserve Misan heading labels, source links and canonical chronology references.
+const le083=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-misan.json',import.meta.url),'utf8'));
+const le083Source=await sourceArticle(le083.article);
+const le083Body=le083Source.split(/^---$/m)[2];
+assert.deepEqual(le083Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le083.currentHeadings);
+assert.deepEqual([...le083.currentHeadings].sort(),[...le083.originalHeadings].sort());
+assert.deepEqual(le083Body.split('\n').filter(l=>l.startsWith('|')).sort(),le083.originalTableRows);
+for(const link of [...le083.originalLinks,...le083.newContextualLinks]) assert.ok(le083Source.includes(link));
+const le083Timeline=JSON.parse(await readFile(new URL('../'+le083.chronologySource,import.meta.url),'utf8'));
+const le083Events=Array.isArray(le083Timeline)?le083Timeline:le083Timeline.events;
+for(const record of [...le083.edits,...le083.integrations]) {
+  assert.ok(le083Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le083Events.some(e=>e.id===event));
+}

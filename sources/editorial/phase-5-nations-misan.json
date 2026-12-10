@@ -1,0 +1,233 @@
+{
+  "baseline": "898031b525e2b869deeb938fe69e12c3e5cd4094",
+  "article": "misan-republic",
+  "before": 950,
+  "after": 1451,
+  "edits": [
+    {
+      "original": "The **Misan Republic** is a riverine political entity of the Known World, [established in 761 A.Di.](/Galatonia/history/#event-107) following the successful resistance against the [Second Demonic Incursion](/Galatonia/history/#event-106) (751–760 A.Di.) along the Misantha River.\n\nDescended from Elven river-fishing communities, the Republic developed into a commercially oriented democracy characterised by party-based governance, capitalist economic structures, mercenary military traditions and distinctive communal family arrangements.\n\nIts geography, economy and cultural development remain closely associated with the rivers and inland waterways upon which its ancestral communities depended.",
+      "replacement": "The **Misan Republic** is a riverine trading democracy in the western region of the Known World. [Established in 761 A.Di.](/Galatonia/history/#event-107) after the successful defence of the [Misantha River](/Galatonia/articles/misantha-river/) during the [Second Demonic Incursion](/Galatonia/history/#event-106) (751–760 A.Di.), it grew from Elven fishing settlements into a major commercial power. Its electorate chooses a governing political party, which selects council presiders and the Presider.\n\nIn 1762 A.Di., the Republic retains a capitalist economy, flexible family arrangements and a military tradition reliant substantially on mercenary forces. Its Elven and Human communities share the regional waterways with the autonomous River Mermaid Matriarchies of the [Thalassian Concord](/Galatonia/articles/thalassian-concord/). Trade and local disputes alike reflect the overlapping interests of aquatic and terrestrial societies.",
+      "sources": [
+        "misantha-river",
+        "thalassian-concord",
+        "misan-military-institutions"
+      ],
+      "events": [
+        "event-106",
+        "event-107",
+        "event-108"
+      ],
+      "reason": "Lead establishes distinctive geography, commercial identity and representative institutions."
+    },
+    {
+      "original": "The origins of the Misan Republic can be traced to Elven clans that established settlements along the Misantha River during pre-recorded history.\n\nUnlike the raiding societies of the Lorelei Conclaves, these communities developed livelihoods closely associated with fishing and riverine resources.\n\nOver successive generations, the settlements developed distinctive social and economic traditions that subsequently formed the cultural foundations of the Republic.",
+      "replacement": "The Republic traces its origins to Elven river-fishing clans. During the [growth of the Misantha settlements](/Galatonia/history/#event-020) in 3500–2900 B.A., agriculture, fishing and commerce supported increasingly prosperous communities. Unlike the raiding societies of the Lorelei Conclaves, their livelihoods depended upon the river and its resources. Raids by River Mermaid packs and dangerous aquatic creatures encouraged communal defence and collective childrearing, traditions that helped shape the later Republic.",
+      "sources": [
+        "misantha-river",
+        "misan-military-institutions"
+      ],
+      "events": [
+        "event-020"
+      ],
+      "reason": "Replace generalities with documented livelihoods, threats and social consequences."
+    }
+  ],
+  "integrations": [
+    {
+      "placement": "The waterways of the region formed",
+      "added": "The [Misantha Crisis](/Galatonia/history/#event-054) of 45 B.A. brought terrestrial defenders and River Mermaid Matriarchies into cooperation against the Demons, helping prepare the foundations of Aurora's later alliance. River Mermaid contributions included control of waterways, transportation and logistical support. Participation varied among independent communities.",
+      "sources": [
+        "misantha-river",
+        "river-mermaids",
+        "thalassian-concord"
+      ],
+      "events": [
+        "event-054"
+      ],
+      "limits": "No claim that all River Mermaid packs participated."
+    },
+    {
+      "placement": "Following the defeat of the Demons,",
+      "added": "During the [expansion of the Misantha trading cities](/Galatonia/history/#event-086) in 431–490 A.Di., settlements strengthened their commercial networks and civic institutions. Their political culture increasingly diverged from the hierarchical traditions of Arkos and the Lorelei, while communal childrearing and flexible social arrangements remained important.",
+      "sources": [
+        "misantha-river"
+      ],
+      "events": [
+        "event-086"
+      ],
+      "limits": "No unestablished city names or precise civic institutions."
+    },
+    {
+      "placement": "Paradisian soldiers distinguished themselves",
+      "added": "The crisis accelerated the political consolidation of the river communities. During the [consolidation of the Republic](/Galatonia/history/#event-108) between 762 and 810 A.Di., political parties competed for influence, merchant associations acquired greater economic importance, and Paradisian mercenary companies developed substantial political influence.",
+      "sources": [
+        "misan-military-institutions",
+        "paradisians"
+      ],
+      "events": [
+        "event-106",
+        "event-107",
+        "event-108"
+      ],
+      "limits": "No unestablished party, merchant association or mercenary company names."
+    },
+    {
+      "placement": "The electorate therefore determines",
+      "added": "This system distinguishes the Republic from both hereditary imperial government and the professional-bloc representation of the [Cradle Parliament](/Galatonia/articles/cradle-parliament/). The Presider is indirectly selected through the governing party rather than necessarily elected by a separate popular vote.",
+      "sources": [
+        "misan-republic",
+        "cradle-parliament"
+      ],
+      "events": [
+        "event-107"
+      ],
+      "limits": "Do not infer electoral terms, franchise, legislative powers or executive succession."
+    },
+    {
+      "placement": "Its economic organisation developed",
+      "added": "Commercial cooperation predates the Republic by many centuries. In 900 B.A., [mixed river markets](/Galatonia/history/#event-044) developed at locations accessible to both aquatic and terrestrial traders. Participation remained voluntary and dependent upon local political conditions. The [Confluence Trade Agreements](/Galatonia/history/#event-112) of 829 A.Di. later expanded trade in biological products, machinery and specialised craftsmanship between Misanese merchants and participating Thalassian Matriarchies.",
+      "sources": [
+        "misantha-river",
+        "thalassian-concord"
+      ],
+      "events": [
+        "event-044",
+        "event-112"
+      ],
+      "limits": "No universal market treaty, currency, tax or trade volume inferred."
+    },
+    {
+      "placement": "The upbringing of children may involve",
+      "added": "The practice has roots in the shared responsibilities of the early fishing settlements, where communal defence and childrearing developed together in response to the hazards of riverine life. These arrangements persisted during the expansion of the trading cities and into the Republic's foundation.",
+      "sources": [
+        "misantha-river"
+      ],
+      "events": [
+        "event-020",
+        "event-086",
+        "event-107"
+      ],
+      "limits": "No universal household model, legal kinship system or mandatory communal care."
+    },
+    {
+      "placement": "The waterways within the Republic's geographical boundaries",
+      "added": "The [River Mermaids](/Galatonia/articles/river-mermaids/) maintain their own territorial packs and Matriarchs. Their freshwater biological husbandry and exchanges with terrestrial populations form part of the region's wider cultural and economic life. Residence within the Republic's geographical boundaries does not in itself establish Misanese citizenship or a common government.",
+      "sources": [
+        "river-mermaids",
+        "thalassian-concord"
+      ],
+      "events": [],
+      "limits": "Distinguish geographical residence, ethnocultural identity and political allegiance."
+    },
+    {
+      "placement": "Mercenary service is a defining feature",
+      "added": "Paradisian mercenary organisations acquired influence during the Republic's consolidation, following the contribution of Paradisian soldiers to the defence of the Misantha. This historical association does not mean that all mercenaries are Paradisian or that all Paradisians undertake military service. The precise division of responsibilities between contracted formations and government-controlled forces remains unestablished.",
+      "sources": [
+        "misan-military-institutions",
+        "paradisians"
+      ],
+      "events": [
+        "event-108"
+      ],
+      "limits": "No new military hierarchy or force size."
+    },
+    {
+      "placement": "The [Misantha Passage Conflicts]",
+      "added": "The earlier passage conflicts concerned navigation, fishing rights and control of river passages. Relations did not become uniform after the commercial agreements of 829 A.Di. During the [River Wars of Three Currents](/Galatonia/history/#event-125) (981–1014 A.Di.), the Republic supported selected Mermaid allies while opposing others. As recently as the [Misantha Border Incidents](/Galatonia/history/#event-196) of 1757 A.Di., disputes with several Matriarchies coexisted with peaceful trade and alliances maintained by other communities.\n\nThe Confluence Assembly provides a forum for negotiation among autonomous Matriarchies but cannot impose a collective settlement. Misanese relations with individual communities therefore cannot be treated as a single permanent alliance or conflict with the entire Concord.",
+      "sources": [
+        "thalassian-concord",
+        "misan-military-institutions",
+        "misantha-river"
+      ],
+      "events": [
+        "event-043",
+        "event-112",
+        "event-125",
+        "event-196"
+      ],
+      "limits": "No universal treaty, claim of political subordination, or named local participants."
+    }
+  ],
+  "originalHeadings": [
+    "## Historical origins",
+    "### River-fishing clans",
+    "### Age of Catastrophe",
+    "### Second Demonic Incursion",
+    "## Political organisation",
+    "### Political parties",
+    "### Council presiders",
+    "### Presider",
+    "## Economy",
+    "## Society and culture",
+    "### Family structures",
+    "### Communal childrearing",
+    "### Relationships and marriage",
+    "## Population",
+    "## Geography",
+    "## Military institutions",
+    "### Riverine defence",
+    "### Artillery",
+    "## International relations",
+    "### Thalassian Concord",
+    "### Archon Sphere",
+    "## Contemporary civilisation"
+  ],
+  "currentHeadings": [
+    "## Geography",
+    "## Historical origins",
+    "### River-fishing clans",
+    "### Age of Catastrophe",
+    "### Second Demonic Incursion",
+    "## Political organisation",
+    "### Political parties",
+    "### Council presiders",
+    "### Presider",
+    "## Economy",
+    "## Society and culture",
+    "### Family structures",
+    "### Communal childrearing",
+    "### Relationships and marriage",
+    "## Population",
+    "## International relations",
+    "### Thalassian Concord",
+    "### Archon Sphere",
+    "## Military institutions",
+    "### Riverine defence",
+    "### Artillery",
+    "## Contemporary civilisation"
+  ],
+  "originalLinks": [
+    "/Galatonia/articles/archon-sphere/",
+    "/Galatonia/articles/misan-military-equipment/",
+    "/Galatonia/articles/misan-military-institutions/",
+    "/Galatonia/articles/paradisians/",
+    "/Galatonia/history/#event-043",
+    "/Galatonia/history/#event-106",
+    "/Galatonia/history/#event-107",
+    "/Galatonia/history/#event-112"
+  ],
+  "newContextualLinks": [
+    "/Galatonia/articles/cradle-parliament/",
+    "/Galatonia/articles/misantha-river/",
+    "/Galatonia/articles/river-mermaids/",
+    "/Galatonia/articles/thalassian-concord/",
+    "/Galatonia/history/#event-020",
+    "/Galatonia/history/#event-044",
+    "/Galatonia/history/#event-054",
+    "/Galatonia/history/#event-086",
+    "/Galatonia/history/#event-108",
+    "/Galatonia/history/#event-125",
+    "/Galatonia/history/#event-196"
+  ],
+  "originalTableRows": [],
+  "chronologySource": "src/data/timeline.json",
+  "decisions": [
+    "Geography first and relations before military; original heading labels retained.",
+    "Foreground river commerce and communal social history; preserve original military details.",
+    "No new institutions, proper names, dates, religious practices or artwork."
+  ],
+  "deferred": [
+    "Specific parties, city names, electoral procedures and economic statistics",
+    "Original map and artwork recovery"
+  ]
+}
