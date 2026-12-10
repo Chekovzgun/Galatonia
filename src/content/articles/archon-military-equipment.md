@@ -64,6 +64,7 @@ related:
   - kesselmann-motor-works
   - varnholt-industrial-company
   - archon-military-aircraft
+  - archon-military-watercraft
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
@@ -179,6 +180,20 @@ The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) co
 | [A-31 Vigil](/Galatonia/articles/a-31-vigil/) | 1738–1762 (ongoing) | Reconnaissance aircraft | Current service |
 | [A-52 Longwake](/Galatonia/articles/a-52-longwake/) | 1746–1762 (ongoing) | Bomber aircraft | Current service |
 | [A-61 Wayfarer](/Galatonia/articles/a-61-wayfarer/) | 1752–1762 (ongoing) | Military transport aircraft | Current service |
+
+## Military watercraft
+
+The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue records the inland vessels of the Maritime Forces.
+
+| Vessel | Production (A.Di.) | Role | Status |
+| --- | --- | --- | --- |
+| [V-04 Waypost](/Galatonia/articles/v-04-waypost/) | 1579–1631 | Mechanically propelled river launch | Historical; retired |
+| [V-17 Lockward](/Galatonia/articles/v-17-lockward/) | 1692–1730 | River patrol launch | Historical; retired |
+| [V-26 Watchreed](/Galatonia/articles/v-26-watchreed/) | 1736–1762 (ongoing) | River patrol craft | Current service |
+| [V-32 Ferryhand](/Galatonia/articles/v-32-ferryhand/) | 1741–1762 (ongoing) | Personnel and equipment transport | Current service |
+| [V-41 Millback](/Galatonia/articles/v-41-millback/) | 1748–1762 (ongoing) | Inland tug | Current service |
+| [V-45 Loadmere](/Galatonia/articles/v-45-loadmere/) | 1750–1762 (ongoing) | Unpowered cargo barge | Current service |
+| [V-53 Crosswell](/Galatonia/articles/v-53-crosswell/) | 1755–1762 (ongoing) | Engineering support craft | Current service |
 
 ## Transport, communications and sustainment
 

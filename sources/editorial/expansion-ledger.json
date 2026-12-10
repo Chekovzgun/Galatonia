@@ -394,7 +394,15 @@
         "archon-sphere",
         "archon-territories",
         "mesomaic-coastal-territories",
-        "military-institutions"
+        "military-institutions",
+        "archon-military-watercraft",
+        "v-04-waypost",
+        "v-17-lockward",
+        "v-26-watchreed",
+        "v-32-ferryhand",
+        "v-41-millback",
+        "v-45-loadmere",
+        "v-53-crosswell"
       ],
       "workPackage": "E01 A06",
       "sources": [
@@ -1277,7 +1285,9 @@
         "varnholt-industrial-company",
         "archon-military-aircraft",
         "avren-aeronautical-works",
-        "nessel-and-vale-aviation"
+        "nessel-and-vale-aviation",
+        "archon-military-watercraft",
+        "dunmere-riverworks"
       ],
       "workPackage": "AF04.2 — military manufacturers",
       "sources": [
@@ -1742,6 +1752,214 @@
       ],
       "withheld": [
         "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ]
+    },
+    "archon-military-watercraft": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-maritime-forces",
+        "archon-military-equipment",
+        "military-transport-and-mechanisation",
+        "archon-military-manufacturers",
+        "dunmere-riverworks",
+        "v-04-waypost",
+        "v-17-lockward",
+        "v-26-watchreed",
+        "v-32-ferryhand",
+        "v-41-millback",
+        "v-45-loadmere",
+        "v-53-crosswell"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "dunmere-riverworks": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-military-manufacturers"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-04-waypost": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-17-lockward": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-26-watchreed": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-32-ferryhand": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-41-millback": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-45-loadmere": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
+    },
+    "v-53-crosswell": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-military-watercraft",
+        "archon-maritime-forces"
+      ],
+      "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+      "sources": [
+        {
+          "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+          "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+        },
+        {
+          "source": "Delegated continuation of AF06",
+          "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        }
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
       ]
     }
   },

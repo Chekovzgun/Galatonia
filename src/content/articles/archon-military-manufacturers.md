@@ -24,6 +24,8 @@ related:
   - archon-military-aircraft
   - avren-aeronautical-works
   - nessel-and-vale-aviation
+  - archon-military-watercraft
+  - dunmere-riverworks
 ---
 The **military manufacturers of the Archon Sphere** comprise a diverse collection of industrial firms whose products range from infantry equipment to armoured vehicles and supplementary artillery. Many began in civilian manufacturing and subsequently entered military production. Others established reputations through specialised equipment associated with the infantry-first tradition of the Land Forces.
 
@@ -53,6 +55,10 @@ The development of the Fa-97 Pattern Landship illustrates the distinction betwee
 | --- | --- | --- |
 | [Avren Aeronautical Works](/Galatonia/articles/avren-aeronautical-works/) | 1590 | Early aircraft, training and observation aircraft |
 | [Nessel & Vale Aviation](/Galatonia/articles/nessel-and-vale-aviation/) | 1672 | Civil aviation, modern fighters and larger aircraft |
+
+## Inland vessel manufacturers
+
+[Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/), founded in 1564 A.Di., is a civilian working-boat manufacturer and principal military watercraft contractor.
 
 ## Procurement and industrial relationships
 

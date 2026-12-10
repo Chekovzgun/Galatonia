@@ -69,7 +69,7 @@ The service maintains its own professional aviation standards within the common 
 
 ## Organisation
 
-The Aerial Forces distinguish flying formations, ground establishments and training establishments. Aerial Forces Headquarters provides service-wide administration, while squadrons constitute the principal permanent flying formations and groups provide higher administrative coordination. Air stations administer facilities and common support independently of the command of flying formations.
+The Aerial Forces distinguish flying formations, ground establishments and training establishments. Aerial Forces Headquarters provides service-wide administration. Squadrons constitute the principal flying formations; groups provide higher administrative coordination. Squadrons are the principal permanent flying formations of the service. Air stations administer facilities and common support independently of the command of flying formations.
 
 | Formation | Reference organisation | Typical commander |
 | --- | --- | --- |

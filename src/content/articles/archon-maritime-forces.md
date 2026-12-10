@@ -17,8 +17,16 @@ related:
   - archon-territories
   - mesomaic-coastal-territories
   - military-institutions
+  - archon-military-watercraft
+  - v-04-waypost
+  - v-17-lockward
+  - v-26-watchreed
+  - v-32-ferryhand
+  - v-41-millback
+  - v-45-loadmere
+  - v-53-crosswell
 ---
-The **Archon Maritime Forces** constitute the inland-waterway service branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The service administers military watercraft and associated facilities, provides waterborne transport and maintains military security responsibilities on inland waterways. It operates within the common constitutional and administrative framework of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).
+The **Archon Maritime Forces** are the inland-waterway service of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for military waterborne transportation, patrol, engineering support and the administration of inland military vessels. Descended from the waterborne capabilities of the Arkos Imperial Formations, the service developed alongside the reconstruction and industrialisation of the Archon military. By 1762 A.Di., its fleet consists of patrol craft, transports, tugs, barges and specialist engineering vessels, supported by permanent shore establishments under the national coordination of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).
 
 Unlike an ocean-going navy, the Maritime Forces are shaped by the landlocked geography of the Archon Sphere. Their service identity derives from their professional responsibilities in aquatic environments, rather than possession of a sovereign coastline.
 
@@ -70,6 +78,20 @@ The service authority administers these establishments within the common standar
 The Maritime Forces employ vessels suited to inland navigation. Their broad equipment categories comprise river patrol craft, transports, barges and specialist engineering vessels. The categories describe professional responsibilities rather than universal vessel designs, inventories or crew strengths.
 
 Industrial machinery and selected magical engineering applications form part of the wider Archon manufacturing tradition. Watercraft maintenance depends upon suitable mechanical components, materials, workshops and trained personnel. The service's inland-waterway responsibilities do not imply a fleet of ocean-going capital ships.
+
+### Watercraft catalogue
+
+| Vessel | Production (A.Di.) | Role | Status |
+| --- | --- | --- | --- |
+| [V-04 Waypost](/Galatonia/articles/v-04-waypost/) | 1579–1631 | Mechanically propelled river launch | Historical; retired |
+| [V-17 Lockward](/Galatonia/articles/v-17-lockward/) | 1692–1730 | River patrol launch | Historical; retired |
+| [V-26 Watchreed](/Galatonia/articles/v-26-watchreed/) | 1736–1762 (ongoing) | River patrol craft | Current service |
+| [V-32 Ferryhand](/Galatonia/articles/v-32-ferryhand/) | 1741–1762 (ongoing) | Personnel and equipment transport | Current service |
+| [V-41 Millback](/Galatonia/articles/v-41-millback/) | 1748–1762 (ongoing) | Inland tug | Current service |
+| [V-45 Loadmere](/Galatonia/articles/v-45-loadmere/) | 1750–1762 (ongoing) | Unpowered cargo barge | Current service |
+| [V-53 Crosswell](/Galatonia/articles/v-53-crosswell/) | 1755–1762 (ongoing) | Engineering support craft | Current service |
+
+See [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) for individual vessel histories and the V-series designation.
 
 ## Personnel
 

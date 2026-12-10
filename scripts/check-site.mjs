@@ -1806,3 +1806,9 @@ assert.match(flyingAF05,/three aircraft per flight and three flights per squadro
 assert.match(await sourceArticle('archon-aviation-groups'),/No universal personnel establishment or aircraft total/);
 assert.match(await sourceArticle('archon-air-station-establishments'),/distinguished from an aviation group/);
 assert.match(await sourceArticle('archon-aviation-training-establishments'),/A flying qualification does not itself confer commissioned rank/);
+
+// AF06 — inland military watercraft catalogue.
+const watercraftAF06=await sourceArticle('archon-military-watercraft');
+assert.match(watercraftAF06,/Military watercraft receive the V designation/);
+for(const id of ["v-04-waypost","v-17-lockward","v-26-watchreed","v-32-ferryhand","v-41-millback","v-45-loadmere","v-53-crosswell"]) assert.ok(watercraftAF06.includes('/Galatonia/articles/'+id+'/'));
+assert.match(await sourceArticle('v-45-loadmere'),/no permanent onboard crew establishment/);

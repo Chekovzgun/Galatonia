@@ -491,6 +491,36 @@
       "withheld": [
         "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
       ]
+    },
+    "AF06": {
+      "status": "watercraft catalogue implemented",
+      "newArticles": [
+        "archon-military-watercraft",
+        "dunmere-riverworks",
+        "v-04-waypost",
+        "v-17-lockward",
+        "v-26-watchreed",
+        "v-32-ferryhand",
+        "v-41-millback",
+        "v-45-loadmere",
+        "v-53-crosswell"
+      ],
+      "revisedArticles": [
+        "archon-maritime-forces",
+        "archon-military-equipment",
+        "military-transport-and-mechanisation",
+        "archon-military-manufacturers",
+        "archon-armed-forces",
+        "archon-sphere",
+        "archon-aerial-forces"
+      ],
+      "decisions": [
+        "V-series military watercraft; seven models including two retired and five active; Dunmere Riverworks founded 1564. New dates, crews and names delegated.",
+        "Restored legacy aviation assertion phrase without changing AF05.2 organisation."
+      ],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ]
     }
   }
 }

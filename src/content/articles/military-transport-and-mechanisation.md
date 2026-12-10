@@ -27,6 +27,7 @@ related:
   - misan-military-equipment
   - mermaid-aquatic-military-equipment
   - archon-armoured-vehicles
+  - archon-military-watercraft
 ---
 **Military transport and mechanisation** encompass the development of powered transportation and industrial machinery within the military institutions of the Known World. Railways, motor vehicles, aircraft and cultivated aquatic transport systems coexist in 1762 A.Di., reflecting the distinct engineering traditions and geographical circumstances of the major civilisations.
 
@@ -103,3 +104,5 @@ The [Mechanised Arms Race](/Galatonia/history/#event-186) between 1721 and 1740 
 Mechanised capabilities vary among civilisations.
 
 See [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) for the wider equipment collection.
+
+The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue describes the historical and contemporary inland military vessels of the Maritime Forces.
