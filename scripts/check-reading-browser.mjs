@@ -64,6 +64,8 @@ export async function checkReadingModes(browser,origin,base) {
     assert.ok(await diagram.locator('figcaption').isVisible());
     await diagram.screenshot({path:resolve(directory,'aaf-reference-diagram-desktop.png')});
     await page.setViewportSize({width:390,height:844});
+    // Navigate from a different document so the deep link tests a full page load, not a same-document hash change.
+    await go('articles/archon-sphere/');
     await go('articles/archon-armed-forces/#figure-archon-national-defence');
     await diagram.waitFor({state:'visible'});
     await page.waitForFunction(()=>document.querySelector('#figure-archon-national-defence img')?.naturalWidth>0);

@@ -32,6 +32,14 @@ Every published visual has a verified asset path, descriptive alternative text, 
 
 ## References and historical evidence
 
+### Quotation citations
+
+Author direction: present historical quotations using a conventional source line rather than the stock wording 'attributed to'. Identify the speaker or author by full name and documented title or rank at the time, followed by the exact source (speech, work, correspondence, record or linked biographical section), and the date or year when established. Include a historical occasion when useful and supported. Do not turn a historical period into an exact quotation date. Where a primary source or date is unknown, link the actual surviving reference and omit unsupported details. Distinguish uncertain authorship from a verified primary-source quotation in the surrounding prose when necessary; a clean citation format must not imply stronger evidence than exists. Do not present a named doctrine as a published book or speech without evidence.
+
+For the established Voltrune maxim, use a citation identifying Grand Marshal Lorraine Voltrune and linking to the 'Doctrine of Common Service' section of her biography. The exact occasion, date and primary document remain unspecified. This is a citation to an existing biographical record, not a new historical source. Follow the same convention for all later articles.
+
+### Historical evidence and provenance
+
 Use existing chronology links near substantive dated statements and contextual links to people, places, wars, technologies and primary institutions. Use actual established in-world works where relevant; a work's existence does not establish its publication date, content or exact quotations. Attribute claims and interpretations only to sources that support them. Do not fabricate an archival catalogue, historian, bibliography, source numbering, quotation or document simply to imitate scholarship. New in-world documents are separate proposed lore until accepted.
 
 Keep two layers distinct: reader-facing historical references and author-facing provenance (original discussions, canon records, decision ledgers, Git commits). Public prose must not mention project batches, assistant proposals, missing source inventory or validation scripts. Sensitive or non-public in-world practices must not be described as officially published policies; preserve established distinctions and mark inference carefully. Unknown facts should be omitted or explicitly described as unknown when useful, not silently completed.
