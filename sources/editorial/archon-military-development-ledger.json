@@ -695,6 +695,123 @@
       "withheld": [
         "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
       ]
+    },
+    "AF10.2": {
+      "status": "higher formation collection implemented",
+      "newArticles": [
+        "19th-valour-battalion",
+        "34th-alder-battalion",
+        "12th-ironbound-battalion",
+        "41st-thunderbell-battalion",
+        "7th-concord-regiment",
+        "23rd-thornwood-regiment",
+        "3rd-bastion-division",
+        "9th-embercrest-division",
+        "ii-crownshield-corps",
+        "5th-skylark-aviation-group",
+        "3rd-stillwater-command"
+      ],
+      "revisedArticles": [
+        "archon-named-military-formations",
+        "27th-assault-company",
+        "8th-colour-company",
+        "11th-rodrot-rifles",
+        "14th-kestrel-squadron",
+        "6th-lockkeepers-flotilla"
+      ],
+      "decisions": [
+        {
+          "name": "19th Valour Battalion",
+          "established": 1632,
+          "parent": "7th Concord Regiment",
+          "selectedConstituents": [
+            "27th Assault Company",
+            "8th Colour Company"
+          ]
+        },
+        {
+          "name": "34th Alder Battalion",
+          "established": 1578,
+          "parent": "23rd Thornwood Regiment",
+          "selectedConstituents": [
+            "11th Rodrot Rifles"
+          ]
+        },
+        {
+          "name": "12th Ironbound Battalion",
+          "established": 1638,
+          "parent": "7th Concord Regiment",
+          "selectedConstituents": []
+        },
+        {
+          "name": "41st Thunderbell Battalion",
+          "established": 1641,
+          "parent": "7th Concord Regiment",
+          "selectedConstituents": []
+        },
+        {
+          "name": "7th Concord Regiment",
+          "established": 1512,
+          "parent": "3rd Bastion Division",
+          "selectedConstituents": [
+            "19th Valour Battalion",
+            "12th Ironbound Battalion",
+            "41st Thunderbell Battalion"
+          ]
+        },
+        {
+          "name": "23rd Thornwood Regiment",
+          "established": 1561,
+          "parent": "9th Embercrest Division",
+          "selectedConstituents": [
+            "34th Alder Battalion"
+          ]
+        },
+        {
+          "name": "3rd Bastion Division",
+          "established": 1604,
+          "parent": "II Crownshield Corps",
+          "selectedConstituents": [
+            "7th Concord Regiment"
+          ]
+        },
+        {
+          "name": "9th Embercrest Division",
+          "established": 1615,
+          "parent": "II Crownshield Corps",
+          "selectedConstituents": [
+            "23rd Thornwood Regiment"
+          ]
+        },
+        {
+          "name": "II Crownshield Corps",
+          "established": 1648,
+          "parent": null,
+          "selectedConstituents": [
+            "3rd Bastion Division",
+            "9th Embercrest Division"
+          ]
+        },
+        {
+          "name": "5th Skylark Aviation Group",
+          "established": 1689,
+          "parent": null,
+          "selectedConstituents": [
+            "14th Kestrel Squadron"
+          ]
+        },
+        {
+          "name": "3rd Stillwater Waterway Command",
+          "established": 1706,
+          "parent": null,
+          "selectedConstituents": [
+            "6th Lockkeepers Flotilla"
+          ]
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
     }
   }
 }

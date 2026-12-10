@@ -1853,3 +1853,9 @@ assert.match(await sourceArticle('11th-rodrot-rifles'),/not assigned to a specif
 assert.match(await sourceArticle('8th-colour-company'),/not make it an exclusively ceremonial guard/);
 assert.match(await sourceArticle('14th-kestrel-squadron'),/does not establish the Kestrels' actual aircraft allocation/);
 assert.match(await sourceArticle('6th-lockkeepers-flotilla'),/no specific inventory is established/);
+
+// AF10.2 — named higher formations.
+const higherAF10=await sourceArticle('archon-named-military-formations');
+for(const id of ["19th-valour-battalion","34th-alder-battalion","12th-ironbound-battalion","41st-thunderbell-battalion","7th-concord-regiment","23rd-thornwood-regiment","3rd-bastion-division","9th-embercrest-division","ii-crownshield-corps","5th-skylark-aviation-group","3rd-stillwater-command"]) assert.ok(higherAF10.includes('/Galatonia/articles/'+id+'/'));
+for(const [id,parent] of [["27th-assault-company","19th-valour-battalion"],["8th-colour-company","19th-valour-battalion"],["11th-rodrot-rifles","34th-alder-battalion"],["19th-valour-battalion","7th-concord-regiment"],["12th-ironbound-battalion","7th-concord-regiment"],["41st-thunderbell-battalion","7th-concord-regiment"],["34th-alder-battalion","23rd-thornwood-regiment"],["7th-concord-regiment","3rd-bastion-division"],["23rd-thornwood-regiment","9th-embercrest-division"],["3rd-bastion-division","ii-crownshield-corps"],["9th-embercrest-division","ii-crownshield-corps"],["14th-kestrel-squadron","5th-skylark-aviation-group"],["6th-lockkeepers-flotilla","3rd-stillwater-command"]]) {assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+parent+'/'));assert.ok((await sourceArticle(parent)).includes('/Galatonia/articles/'+id+'/'));}
+assert.match(await sourceArticle('ii-crownshield-corps'),/not establish an exhaustive corps composition/);

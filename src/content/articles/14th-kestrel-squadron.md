@@ -16,6 +16,7 @@ related:
   - archon-aerial-forces
   - archon-aerial-squadrons-and-flights
   - archon-formation-honours
+  - 5th-skylark-aviation-group
 ---
 The **14th Kestrel Squadron** is a reconnaissance flying formation of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/). Its name recalls the watchful character of its professional duties. Its traditional motto is *Above the Horizon.*
 
@@ -28,3 +29,7 @@ The squadron traces its origins to 1616 A.Di., during the [Air War](/Galatonia/h
 The squadron maintains a tradition of careful observation, accurate reporting and professional cooperation between flying and ground personnel. Its identity is associated with the contribution of the entire formation rather than that of its pilots alone.
 
 The [reference squadron organisation](/Galatonia/articles/archon-aerial-squadrons-and-flights/) contains three flights of three aircraft under a Major. This model does not establish the Kestrels' actual aircraft allocation, availability or personnel strength.
+
+## Current parent formation
+
+In 1762 A.Di., the formation belongs to the [5th Skylark Aviation Group](/Galatonia/articles/5th-skylark-aviation-group/). This assignment does not establish its parentage throughout its earlier history.

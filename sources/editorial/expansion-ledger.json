@@ -2442,7 +2442,18 @@
         "11th-rodrot-rifles",
         "8th-colour-company",
         "14th-kestrel-squadron",
-        "6th-lockkeepers-flotilla"
+        "6th-lockkeepers-flotilla",
+        "19th-valour-battalion",
+        "34th-alder-battalion",
+        "12th-ironbound-battalion",
+        "41st-thunderbell-battalion",
+        "7th-concord-regiment",
+        "23rd-thornwood-regiment",
+        "3rd-bastion-division",
+        "9th-embercrest-division",
+        "ii-crownshield-corps",
+        "5th-skylark-aviation-group",
+        "3rd-stillwater-command"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2467,7 +2478,8 @@
         "garuda-rifles",
         "archon-land-forces",
         "archon-infantry-company",
-        "archon-formation-honours"
+        "archon-formation-honours",
+        "19th-valour-battalion"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2517,7 +2529,8 @@
         "archon-land-forces",
         "archon-infantry-company",
         "archon-formation-honours",
-        "archon-enlisted-career-progression"
+        "archon-enlisted-career-progression",
+        "34th-alder-battalion"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2542,7 +2555,8 @@
         "archon-land-forces",
         "archon-infantry-company",
         "archon-formation-honours",
-        "archon-military-identity-and-traditions"
+        "archon-military-identity-and-traditions",
+        "19th-valour-battalion"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2566,7 +2580,8 @@
         "archon-named-military-formations",
         "archon-aerial-forces",
         "archon-aerial-squadrons-and-flights",
-        "archon-formation-honours"
+        "archon-formation-honours",
+        "5th-skylark-aviation-group"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2590,7 +2605,8 @@
         "archon-named-military-formations",
         "archon-maritime-forces",
         "archon-maritime-flotillas-and-detachments",
-        "archon-formation-honours"
+        "archon-formation-honours",
+        "3rd-stillwater-command"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2605,6 +2621,214 @@
       ],
       "withheld": [
         "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ]
+    },
+    "19th-valour-battalion": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "7th-concord-regiment",
+        "27th-assault-company",
+        "8th-colour-company"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "34th-alder-battalion": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "23rd-thornwood-regiment",
+        "11th-rodrot-rifles"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "12th-ironbound-battalion": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "7th-concord-regiment"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "41st-thunderbell-battalion": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "7th-concord-regiment"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "7th-concord-regiment": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "3rd-bastion-division",
+        "19th-valour-battalion",
+        "12th-ironbound-battalion",
+        "41st-thunderbell-battalion"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "23rd-thornwood-regiment": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "9th-embercrest-division",
+        "34th-alder-battalion"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "3rd-bastion-division": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "ii-crownshield-corps",
+        "7th-concord-regiment"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "9th-embercrest-division": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "ii-crownshield-corps",
+        "23rd-thornwood-regiment"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "ii-crownshield-corps": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "3rd-bastion-division",
+        "9th-embercrest-division"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "5th-skylark-aviation-group": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "14th-kestrel-squadron"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ]
+    },
+    "3rd-stillwater-command": {
+      "section": "military",
+      "status": "placeholder",
+      "related": [
+        "archon-named-military-formations",
+        "6th-lockkeepers-flotilla"
+      ],
+      "workPackage": "AF10.2 — higher named formations",
+      "sources": [
+        {
+          "source": "Author request for higher formations; AF10 and existing organisation models",
+          "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+        }
+      ],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
       ]
     }
   },
