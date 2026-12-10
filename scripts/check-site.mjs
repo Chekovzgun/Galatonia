@@ -2096,3 +2096,18 @@ for(const record of [...le087.edits,...le087.integrations]) {
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
   for(const event of record.events) assert.ok(le087Events.some(e=>e.id===event));
 }
+
+// LE08.8: preserve Thalassian autonomy, historical evidence and comparative table.
+const le088=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-thalassian.json',import.meta.url),'utf8'));
+const le088Source=await sourceArticle(le088.article);
+const le088Body=le088Source.split(/^---$/m)[2];
+assert.deepEqual(le088Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le088.originalHeadings);
+assert.deepEqual(le088Body.split('\n').filter(l=>l.startsWith('|')).sort(),le088.originalTableRows);
+for(const link of [...le088.originalLinks,...le088.newContextualLinks]) assert.ok(le088Source.includes(link));
+const le088Timeline=JSON.parse(await readFile(new URL('../'+le088.chronologySource,import.meta.url),'utf8'));
+const le088Events=Array.isArray(le088Timeline)?le088Timeline:le088Timeline.events;
+for(const record of [...le088.edits,...le088.integrations]) {
+  assert.ok(le088Source.includes(record.replacement??record.added));
+  for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
+  for(const event of record.events) assert.ok(le088Events.some(e=>e.id===event));
+}
