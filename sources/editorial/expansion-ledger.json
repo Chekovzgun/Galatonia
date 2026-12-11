@@ -5444,7 +5444,8 @@
         "archonian-electoral-system",
         "judicial-appointments-commission",
         "archonian-citizenship-and-legal-identity",
-        "archonian-military-justice"
+        "archonian-military-justice",
+        "archonian-religion"
       ],
       "workPackage": "AS02.18 — constitutional rights and civil liberties",
       "sources": [
@@ -5459,6 +5460,10 @@
         {
           "source": "Author approval, consolidated AS02.20 Option C",
           "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
+        },
+        {
+          "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+          "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
         }
       ],
       "withheld": [
@@ -5654,7 +5659,8 @@
         "archonian-commerce-and-labour",
         "archonian-research-institutions",
         "archonian-healthcare-and-welfare",
-        "archonian-language"
+        "archonian-language",
+        "archonian-religious-institutions"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5665,6 +5671,10 @@
         {
           "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
           "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+        },
+        {
+          "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+          "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
         }
       ],
       "withheld": [
@@ -5679,13 +5689,18 @@
         "archon-sphere",
         "archonian-civilian-government",
         "archonian-education-system",
-        "archonian-commerce-and-labour"
+        "archonian-commerce-and-labour",
+        "archonian-religious-institutions"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
         {
           "source": "Author approval, consolidated AS02.21 civilian institutions package",
           "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        },
+        {
+          "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+          "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
         }
       ],
       "withheld": [
@@ -6140,7 +6155,8 @@
         "archonian-peoples",
         "archonian-cultural-traditions",
         "archonian-regional-cultures",
-        "archonian-language"
+        "archonian-language",
+        "archonian-religion"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6151,6 +6167,10 @@
         {
           "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
           "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+        },
+        {
+          "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+          "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
         }
       ],
       "withheld": [
@@ -6168,7 +6188,8 @@
         "archonian-national-identity",
         "archonian-regional-cultures",
         "archonian-linguistic-traditions",
-        "archonian-naming-conventions"
+        "archonian-naming-conventions",
+        "archonian-civilian-worship"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6179,6 +6200,10 @@
         {
           "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
           "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+        },
+        {
+          "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+          "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
         }
       ],
       "withheld": [
@@ -6278,6 +6303,74 @@
       ],
       "withheld": [
         "Exact grammar, alphabet, ancestral language names, linguistic origins and demographics, dates of linguistic reforms, precise etymologies and detailed name registration rules remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-religion": {
+      "section": "religion",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-national-identity",
+        "constitutional-rights-of-the-archon-sphere",
+        "religion-and-pantheons",
+        "archonian-civilian-worship",
+        "archonian-religious-institutions"
+      ],
+      "workPackage": "AS05.3 — religion, faith and civilian worship",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+          "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+        }
+      ],
+      "withheld": [
+        "Religious demographics, named worship sites or religious institutions, clergy structures, particular ceremonies, festivals, funding, historical implementation dates, Dwarven and Gnomish religious traditions and specific healing deities remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-civilian-worship": {
+      "section": "religion",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-cultural-traditions",
+        "archonian-religion",
+        "archonian-religious-institutions",
+        "faith-magic"
+      ],
+      "workPackage": "AS05.3 — religion, faith and civilian worship",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+          "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+        }
+      ],
+      "withheld": [
+        "Religious demographics, named worship sites or religious institutions, clergy structures, particular ceremonies, festivals, funding, historical implementation dates, Dwarven and Gnomish religious traditions and specific healing deities remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-religious-institutions": {
+      "section": "religion",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-religion",
+        "archonian-civilian-worship",
+        "archonian-healthcare-and-welfare",
+        "archonian-education-system",
+        "faith-magic"
+      ],
+      "workPackage": "AS05.3 — religion, faith and civilian worship",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+          "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+        }
+      ],
+      "withheld": [
+        "Religious demographics, named worship sites or religious institutions, clergy structures, particular ceremonies, festivals, funding, historical implementation dates, Dwarven and Gnomish religious traditions and specific healing deities remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -8130,6 +8223,33 @@
       ],
       "withheld": [
         "Exact grammar, alphabet, ancestral language names, linguistic origins and demographics, dates of linguistic reforms, precise etymologies and detailed name registration rules remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS05.3": {
+      "newArticles": [
+        "archonian-religion",
+        "archonian-civilian-worship",
+        "archonian-religious-institutions"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-national-identity",
+        "constitutional-rights-of-the-archon-sphere",
+        "religion-and-pantheons",
+        "archonian-cultural-traditions",
+        "faith-magic",
+        "archonian-healthcare-and-welfare",
+        "archonian-education-system"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+          "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+        }
+      ],
+      "withheld": [
+        "Religious demographics, named worship sites or religious institutions, clergy structures, particular ceremonies, festivals, funding, historical implementation dates, Dwarven and Gnomish religious traditions and specific healing deities remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }

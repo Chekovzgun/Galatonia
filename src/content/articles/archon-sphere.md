@@ -115,6 +115,9 @@ related:
   - archonian-language
   - archonian-linguistic-traditions
   - archonian-naming-conventions
+  - archonian-religion
+  - archonian-civilian-worship
+  - archonian-religious-institutions
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -197,6 +200,8 @@ The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) operates as 
 The [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/) distinguish individual legal equality from collective constitutional representation. The Sphere is a multiracial constitutional republic with guaranteed communal representation. It protects personal liberty, civil liberties, lawful property and occupational freedom, electoral participation under established constitutional arrangements and access to independent courts. Constitutional restrictions must have a lawful basis, serve a legitimate public purpose and remain subject to judicial review. Emergency authority is temporary, requires Council authorisation and does not displace judicial oversight.
 
 ## Population and society
+
+The Sphere has no official state religion. Ancestral traditions and personal convictions coexist within its religiously plural constitutional order. Independent religious institutions may cooperate with public services; the office of Archon does not automatically confer religious leadership. See [Religion in the Archon Sphere](/Galatonia/articles/archonian-religion/), [Archonian Civilian Worship](/Galatonia/articles/archonian-civilian-worship/), [Archonian Religious Institutions](/Galatonia/articles/archonian-religious-institutions/).
 
 Standard Archonian is the common working language, descended from imperial Arkosian and shaped by cultural convergence. Ancestral languages, regional speech and diverse naming conventions coexist with it. See [Archonian Language](/Galatonia/articles/archonian-language/), [Archonian Linguistic Traditions](/Galatonia/articles/archonian-linguistic-traditions/), [Archonian Naming Conventions](/Galatonia/articles/archonian-naming-conventions/).
 

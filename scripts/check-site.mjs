@@ -2967,3 +2967,24 @@ assert.ok(as0502Record.editorialLanguageConvention.includes('does not establish 
 for(const item of as0502Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0502Record.masterTimelineChanges,0);
 assert.equal(as0502Record.atlasChanges,0);
+
+// AS05.3 — religion, faith and civilian worship.
+const as0503Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-religion.json',import.meta.url),'utf8'));
+assert.equal(as0503Record.model,'Option C — religiously plural constitutional state');
+assert.equal(as0503Record.officialStateReligion,false);
+assert.equal(as0503Record.archonAutomaticReligiousLeader,false);
+assert.equal(as0503Record.newArticles.length,3);
+assert.equal(as0503Record.revisedArticles.length,8);
+const as0503Religion=await sourceArticle('archonian-religion');
+const as0503Worship=await sourceArticle('archonian-civilian-worship');
+const as0503Institutions=await sourceArticle('archonian-religious-institutions');
+for(const n of as0503Record.traditions)assert.ok(as0503Religion.includes('| '+n+' |'));
+for(const n of as0503Record.civilianCooperation)assert.ok(as0503Institutions.includes('| '+n+' |'));
+assert.ok(as0503Religion.includes('no official state religion'));
+assert.ok(as0503Religion.includes('does not automatically confer religious leadership'));
+assert.ok(as0503Religion.includes('does not establish Mermaids as a sixth constitutionally represented community'));
+assert.ok(as0503Worship.includes('Worship and magical ability are distinct'));
+assert.ok(as0503Institutions.includes('Independently seconded Faith Healers'));
+for(const item of as0503Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0503Record.masterTimelineChanges,0);
+assert.equal(as0503Record.atlasChanges,0);

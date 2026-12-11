@@ -11,10 +11,13 @@ related:
   - archonian-civilian-government
   - archonian-education-system
   - archonian-commerce-and-labour
+  - archonian-religious-institutions
 ---
 The Department of Health and Welfare within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) oversees healthcare, public sanitation, social assistance and civilian healing services in the [Archon Sphere](/Galatonia/articles/archon-sphere/). The mixed healthcare establishment combines public hospitals, private practitioners, charitable institutions and religious healing services.
 
 ## Healthcare
+
+Independent religious institutions may cooperate with civilian healthcare and welfare within the existing mixed establishment. Religious affiliation does not define a national system of worship. See [Archonian Religious Institutions](/Galatonia/articles/archonian-religious-institutions/).
 
 Conventional medicine and magical healing are complementary disciplines. Healthcare institutions must accommodate the physiological differences of the Sphere's constituent peoples. Professional preparation intersects with the [Archonian Education System](/Galatonia/articles/archonian-education-system/); employment-related injuries intersect with the protections of [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/).
 

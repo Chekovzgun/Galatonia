@@ -14,10 +14,13 @@ related:
   - archonian-regional-cultures
   - archonian-linguistic-traditions
   - archonian-naming-conventions
+  - archonian-civilian-worship
 ---
 **Archonian cultural traditions** reflect centuries of interaction among the constituent peoples. Ancestral customs coexist with shared national traditions; cultural convergence does not require their abandonment.
 
 ## Cultural exchange
+
+Ancestral religious traditions and individual spiritual convictions coexist with shared Archonian civilian life. No compulsory national religious observance is established. See [Archonian Civilian Worship](/Galatonia/articles/archonian-civilian-worship/).
 
 Ancestral languages and naming customs coexist with national linguistic practices; families may preserve or adapt their traditions. See [Archonian Linguistic Traditions](/Galatonia/articles/archonian-linguistic-traditions/), [Archonian Naming Conventions](/Galatonia/articles/archonian-naming-conventions/).
 
