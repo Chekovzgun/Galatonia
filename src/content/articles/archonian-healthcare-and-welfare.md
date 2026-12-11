@@ -12,6 +12,8 @@ related:
   - archonian-education-system
   - archonian-commerce-and-labour
   - archonian-religious-institutions
+  - archonian-marriage-and-adoption
+  - archonian-community-institutions
 ---
 The Department of Health and Welfare within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) oversees healthcare, public sanitation, social assistance and civilian healing services in the [Archon Sphere](/Galatonia/articles/archon-sphere/). The mixed healthcare establishment combines public hospitals, private practitioners, charitable institutions and religious healing services.
 
@@ -22,6 +24,8 @@ Independent religious institutions may cooperate with civilian healthcare and we
 Conventional medicine and magical healing are complementary disciplines. Healthcare institutions must accommodate the physiological differences of the Sphere's constituent peoples. Professional preparation intersects with the [Archonian Education System](/Galatonia/articles/archonian-education-system/); employment-related injuries intersect with the protections of [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/).
 
 ## Social welfare
+
+Lawful adoption arrangements take account of appropriate welfare considerations. Voluntary mutual assistance societies and other community institutions complement established public welfare. See [Archonian Marriage and Adoption](/Galatonia/articles/archonian-marriage-and-adoption/), [Archonian Community Institutions](/Galatonia/articles/archonian-community-institutions/).
 
 Social welfare includes provision for disability, occupational injury, vulnerable children, poverty and individuals unable to support themselves. The existence of public welfare does not imply that every institution is state-owned or that every service is provided without charge.
 

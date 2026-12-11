@@ -3679,7 +3679,9 @@
         "archonian-transportation-networks",
         "archonian-railway-system",
         "archonian-cultural-traditions",
-        "archonian-regional-cultures"
+        "archonian-regional-cultures",
+        "archonian-family-and-household-life",
+        "archonian-community-institutions"
       ],
       "workPackage": "AS02.5.1 — Fornstein and imperial influence",
       "sources": [
@@ -3710,6 +3712,10 @@
         {
           "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
           "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
+        },
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
         }
       ],
       "withheld": [
@@ -4773,7 +4779,8 @@
         "imperial-house-of-arkos",
         "black-talvoss-guard",
         "garuda-abstention",
-        "archon-sphere"
+        "archon-sphere",
+        "archonian-family-and-household-life"
       ],
       "workPackage": "AS02.14.1 — postwar Great Clan outcomes",
       "sources": [
@@ -4784,6 +4791,10 @@
         {
           "source": "Editorial decisions in prior session",
           "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
+        },
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
         }
       ],
       "withheld": [
@@ -5482,7 +5493,8 @@
         "archonian-judiciary",
         "archonian-peoples",
         "archonian-national-identity",
-        "archonian-naming-conventions"
+        "archonian-naming-conventions",
+        "archonian-marriage-and-adoption"
       ],
       "workPackage": "AS02.19 — integrated citizenship and legal identity",
       "sources": [
@@ -5497,6 +5509,10 @@
         {
           "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
           "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+        },
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
         }
       ],
       "withheld": [
@@ -5660,7 +5676,8 @@
         "archonian-research-institutions",
         "archonian-healthcare-and-welfare",
         "archonian-language",
-        "archonian-religious-institutions"
+        "archonian-religious-institutions",
+        "archonian-intergenerational-relations"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5675,6 +5692,10 @@
         {
           "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
           "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
         }
       ],
       "withheld": [
@@ -5690,7 +5711,9 @@
         "archonian-civilian-government",
         "archonian-education-system",
         "archonian-commerce-and-labour",
-        "archonian-religious-institutions"
+        "archonian-religious-institutions",
+        "archonian-marriage-and-adoption",
+        "archonian-community-institutions"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5701,6 +5724,10 @@
         {
           "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
           "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
         }
       ],
       "withheld": [
@@ -6127,7 +6154,9 @@
         "archonian-national-identity",
         "archonian-cultural-traditions",
         "archonian-linguistic-traditions",
-        "archonian-naming-conventions"
+        "archonian-naming-conventions",
+        "archonian-family-and-household-life",
+        "archonian-intergenerational-relations"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6138,6 +6167,10 @@
         {
           "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
           "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+        },
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
         }
       ],
       "withheld": [
@@ -6189,7 +6222,9 @@
         "archonian-regional-cultures",
         "archonian-linguistic-traditions",
         "archonian-naming-conventions",
-        "archonian-civilian-worship"
+        "archonian-civilian-worship",
+        "archonian-family-and-household-life",
+        "archonian-community-institutions"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6204,6 +6239,10 @@
         {
           "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
           "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
         }
       ],
       "withheld": [
@@ -6371,6 +6410,99 @@
       ],
       "withheld": [
         "Religious demographics, named worship sites or religious institutions, clergy structures, particular ceremonies, festivals, funding, historical implementation dates, Dwarven and Gnomish religious traditions and specific healing deities remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-family-and-household-life": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-peoples",
+        "archonian-cultural-traditions",
+        "postwar-fate-of-the-great-clans",
+        "fornstein",
+        "archonian-marriage-and-adoption",
+        "archonian-intergenerational-relations",
+        "archonian-community-institutions"
+      ],
+      "workPackage": "AS05.4 — family, households and community life",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        }
+      ],
+      "withheld": [
+        "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-marriage-and-adoption": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-citizenship-and-legal-identity",
+        "archonian-healthcare-and-welfare",
+        "archonian-family-and-household-life",
+        "archonian-intergenerational-relations"
+      ],
+      "workPackage": "AS05.4 — family, households and community life",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        }
+      ],
+      "withheld": [
+        "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-intergenerational-relations": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-peoples",
+        "archonian-education-system",
+        "archonian-family-and-household-life",
+        "archonian-marriage-and-adoption",
+        "archonian-community-institutions"
+      ],
+      "workPackage": "AS05.4 — family, households and community life",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        }
+      ],
+      "withheld": [
+        "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-community-institutions": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-cultural-traditions",
+        "archonian-healthcare-and-welfare",
+        "fornstein",
+        "archonian-family-and-household-life",
+        "archonian-intergenerational-relations"
+      ],
+      "workPackage": "AS05.4 — family, households and community life",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        }
+      ],
+      "withheld": [
+        "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -8250,6 +8382,34 @@
       ],
       "withheld": [
         "Religious demographics, named worship sites or religious institutions, clergy structures, particular ceremonies, festivals, funding, historical implementation dates, Dwarven and Gnomish religious traditions and specific healing deities remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS05.4": {
+      "newArticles": [
+        "archonian-family-and-household-life",
+        "archonian-marriage-and-adoption",
+        "archonian-intergenerational-relations",
+        "archonian-community-institutions"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-peoples",
+        "archonian-cultural-traditions",
+        "archonian-citizenship-and-legal-identity",
+        "archonian-healthcare-and-welfare",
+        "archonian-education-system",
+        "postwar-fate-of-the-great-clans",
+        "fornstein"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        }
+      ],
+      "withheld": [
+        "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }

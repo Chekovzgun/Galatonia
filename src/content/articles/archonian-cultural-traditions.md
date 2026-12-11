@@ -15,10 +15,14 @@ related:
   - archonian-linguistic-traditions
   - archonian-naming-conventions
   - archonian-civilian-worship
+  - archonian-family-and-household-life
+  - archonian-community-institutions
 ---
 **Archonian cultural traditions** reflect centuries of interaction among the constituent peoples. Ancestral customs coexist with shared national traditions; cultural convergence does not require their abandonment.
 
 ## Cultural exchange
+
+Diverse family and household traditions coexist with shared civic life. Voluntary community organisations support cultural continuity, mutual assistance and local cooperation. See [Archonian Family and Household Life](/Galatonia/articles/archonian-family-and-household-life/), [Archonian Community Institutions](/Galatonia/articles/archonian-community-institutions/).
 
 Ancestral religious traditions and individual spiritual convictions coexist with shared Archonian civilian life. No compulsory national religious observance is established. See [Archonian Civilian Worship](/Galatonia/articles/archonian-civilian-worship/).
 
@@ -26,7 +30,7 @@ Ancestral languages and naming customs coexist with national linguistic practice
 
 Schools, workplaces, scholarship, commerce, civilian institutions and neighbourhoods connect people of different ancestries. Professional dignity and institutional belonging are common ideals. The metropolitan society of Fornstein illustrates the coexistence of communal institutions and shared civic life. Cultural exchange varies among regions, households and settlements.
 
-The development of a common culture has not eliminated differences in ancestral practices or social experience. Specific ancestral language names, religious observances, festivals, household practices and artistic traditions remain unspecified.
+The development of a common culture has not eliminated differences in ancestral practices or social experience. Specific ancestral language names, religious observances, festivals, specific household customs and artistic traditions remain unspecified.
 
 ## Related context
 

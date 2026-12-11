@@ -2988,3 +2988,25 @@ assert.ok(as0503Institutions.includes('Independently seconded Faith Healers'));
 for(const item of as0503Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0503Record.masterTimelineChanges,0);
 assert.equal(as0503Record.atlasChanges,0);
+
+// AS05.4 — family, households and community life.
+const as0504Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-family.json',import.meta.url),'utf8'));
+assert.equal(as0504Record.model,'Option C — common legal framework, diverse household traditions');
+assert.equal(as0504Record.newArticles.length,4);
+assert.equal(as0504Record.revisedArticles.length,8);
+const as0504Family=await sourceArticle('archonian-family-and-household-life');
+const as0504Marriage=await sourceArticle('archonian-marriage-and-adoption');
+const as0504Generations=await sourceArticle('archonian-intergenerational-relations');
+const as0504Community=await sourceArticle('archonian-community-institutions');
+for(const n of as0504Record.households)assert.ok(as0504Family.includes('| '+n+' |'));
+for(const n of as0504Record.marriage)assert.ok(as0504Marriage.includes('| '+n+' |'));
+for(const n of as0504Record.intergenerational)assert.ok(as0504Generations.includes('| '+n+' |'));
+for(const n of as0504Record.community)assert.ok(as0504Community.includes('| '+n+' |'));
+assert.ok(as0504Marriage.includes('consenting, legally eligible adults regardless of race'));
+assert.ok(as0504Marriage.includes('Not assumed to be biologically possible'));
+assert.ok(as0504Marriage.includes('Marriage does not automatically confer or remove citizenship'));
+assert.ok(as0504Family.includes('without restoring the former institutions or privileges'));
+assert.ok(as0504Community.includes('rather than additional branches of government'));
+for(const item of as0504Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0504Record.masterTimelineChanges,0);
+assert.equal(as0504Record.atlasChanges,0);

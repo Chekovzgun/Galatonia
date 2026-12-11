@@ -14,10 +14,13 @@ related:
   - archonian-healthcare-and-welfare
   - archonian-language
   - archonian-religious-institutions
+  - archonian-intergenerational-relations
 ---
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed educational establishment under the standards administered by the Department of Education and Scholarship within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/). Public, private and community educational institutions may coexist under recognised educational standards.
 
 ## Educational levels
+
+Differences in maturation and lifespan influence intergenerational relationships and mentorship. Educational progression accommodates these differences without establishing a uniform age of legal adulthood. See [Archonian Intergenerational Relations](/Galatonia/articles/archonian-intergenerational-relations/).
 
 Independent religious institutions may cooperate with civilian education within the established mixed educational framework and recognised standards. The Sphere has no official state religion. See [Archonian Religious Institutions](/Galatonia/articles/archonian-religious-institutions/).
 

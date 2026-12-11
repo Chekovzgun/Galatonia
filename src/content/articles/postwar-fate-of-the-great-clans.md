@@ -17,6 +17,7 @@ related:
   - black-talvoss-guard
   - garuda-abstention
   - archon-sphere
+  - archonian-family-and-household-life
 ---
 The **postwar fate of the Great Clans** was determined during the transition from Arkos to the Archon Sphere. The [Great Settlement](/Galatonia/articles/great-settlement/) abolished the former Clans' hereditary governmental authority. Their survival as recognised historical families depended on wartime conduct, contributions to reconstruction and the necessity of their institutional expertise. Some imperial loyalist Clans survived despite substantial censure.
 
@@ -38,6 +39,8 @@ The **postwar fate of the Great Clans** was determined during the transition fro
 | Clan Evrane | Survived | Humanitarian service and medical assistance across political allegiances supported its retention. |
 
 ## Censure and continuity
+
+Surviving Clan identities may retain social and cultural significance without hereditary authority or automatic public appointments. Individual descendants of dissolved Clans may participate in civilian society without restoring dissolved institutions or their former privileges. See [Archonian Family and Household Life](/Galatonia/articles/archonian-family-and-household-life/).
 
 Dissolution of a Clan establishment did not imply extermination of its members or automatic loss of the family surname. Former Clan members could continue to participate in society, subject to individual censure, removal from appointments or other sanctions where applicable. Some assets were subject to confiscation, redistribution or reorganisation; precise holdings and legal instruments remain unspecified.
 
