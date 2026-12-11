@@ -4830,7 +4830,8 @@
         "great-settlement",
         "imperial-assembly-of-arkos",
         "archonian-territorial-government",
-        "constitutional-rights-of-the-archon-sphere"
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-citizenship-and-legal-identity"
       ],
       "workPackage": "AS02.14.3 — electoral and Council constitutional framework",
       "sources": [
@@ -4845,6 +4846,10 @@
         {
           "source": "Author approval, consolidated AS02.18 constitutional rights package",
           "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+        },
+        {
+          "source": "Author approval, consolidated AS02.19 Option C",
+          "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
         }
       ],
       "withheld": [
@@ -4867,7 +4872,8 @@
         "judicial-appointments-commission",
         "archonian-public-prosecution-service",
         "archonian-correctional-service",
-        "constitutional-rights-of-the-archon-sphere"
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-citizenship-and-legal-identity"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -4918,6 +4924,10 @@
         {
           "source": "Author approval, consolidated AS02.18 constitutional rights package",
           "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+        },
+        {
+          "source": "Author approval, consolidated AS02.19 Option C",
+          "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
         }
       ],
       "withheld": [
@@ -5055,7 +5065,8 @@
         "fornstein",
         "archonian-constabulary",
         "archonian-electoral-system",
-        "archonian-judiciary"
+        "archonian-judiciary",
+        "archonian-citizenship-and-legal-identity"
       ],
       "workPackage": "AS02.15.1 — mixed territorial government",
       "sources": [
@@ -5074,6 +5085,10 @@
         {
           "source": "Author approval, AS02.16.1",
           "decision": "Option B: independent unified national judiciary, culminating in a Supreme Court with ordinary appellate and constitutional interpretation authority, supported by Territorial Courts of Appeal, District Courts and Municipal Courts; judicial review of government action and enforcement of constitutional protections. Adjudication remains distinct from executive legal administration, prosecution and corrections."
+        },
+        {
+          "source": "Author approval, consolidated AS02.19 Option C",
+          "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
         }
       ],
       "withheld": [
@@ -5094,7 +5109,8 @@
         "independent-judicial-disciplinary-tribunal",
         "archonian-public-prosecution-service",
         "archonian-correctional-service",
-        "constitutional-rights-of-the-archon-sphere"
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-citizenship-and-legal-identity"
       ],
       "workPackage": "AS02.16.1 — independent unified judiciary",
       "sources": [
@@ -5165,6 +5181,10 @@
         {
           "source": "Author approval, consolidated AS02.18 constitutional rights package",
           "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+        },
+        {
+          "source": "Author approval, consolidated AS02.19 Option C",
+          "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
         }
       ],
       "withheld": [
@@ -5317,17 +5337,45 @@
         "directorate-of-state-intelligence",
         "great-settlement",
         "archonian-electoral-system",
-        "judicial-appointments-commission"
+        "judicial-appointments-commission",
+        "archonian-citizenship-and-legal-identity"
       ],
       "workPackage": "AS02.18 — constitutional rights and civil liberties",
       "sources": [
         {
           "source": "Author approval, consolidated AS02.18 constitutional rights package",
           "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+        },
+        {
+          "source": "Author approval, consolidated AS02.19 Option C",
+          "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
         }
       ],
       "withheld": [
         "Precise adoption dates, emergency declaration and renewal vote thresholds and duration, detailed statutory limits and procedures, individual remedy implementation, citizenship eligibility and legal identity, military justice, capital punishment and prison labour policy remain unresolved. Arbitrary execution prohibition does not determine the separate unresolved question of judicial capital punishment."
+      ]
+    },
+    "archonian-citizenship-and-legal-identity": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "constitutional-rights-of-the-archon-sphere",
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-electoral-system",
+        "archonian-territorial-government",
+        "archonian-judiciary"
+      ],
+      "workPackage": "AS02.19 — integrated citizenship and legal identity",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.19 Option C",
+          "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+        }
+      ],
+      "withheld": [
+        "Dual nationality, mixed-ancestry classification, species-specific legal adulthood, statutory residence periods and detailed eligibility, historical adoption dates and procedural implementation remain unspecified.",
+        "Previously unresolved capital punishment and prison labour policy remain unchanged."
       ]
     }
   },
@@ -6933,6 +6981,29 @@
       ],
       "withheld": [
         "Precise adoption dates, emergency declaration and renewal vote thresholds and duration, detailed statutory limits and procedures, individual remedy implementation, citizenship eligibility and legal identity, military justice, capital punishment and prison labour policy remain unresolved. Arbitrary execution prohibition does not determine the separate unresolved question of judicial capital punishment."
+      ]
+    },
+    "AS02.19": {
+      "newArticles": [
+        "archonian-citizenship-and-legal-identity"
+      ],
+      "revisedArticles": [
+        "constitutional-rights-of-the-archon-sphere",
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-electoral-system",
+        "archonian-territorial-government",
+        "archonian-judiciary"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.19 Option C",
+          "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+        }
+      ],
+      "withheld": [
+        "Dual nationality, mixed-ancestry classification, species-specific legal adulthood, statutory residence periods and detailed eligibility, historical adoption dates and procedural implementation remain unspecified.",
+        "Previously unresolved capital punishment and prison labour policy remain unchanged."
       ]
     }
   }

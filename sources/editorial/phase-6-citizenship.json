@@ -1,0 +1,101 @@
+{
+  "baseline": "29b615fca24ee8d6b6b9018b93cbf90bda1a905a",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS02.19 Option C",
+      "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+    }
+  ],
+  "approvedOption": "C",
+  "statuses": [
+    [
+      "Archonian citizens",
+      "Full civic and political rights, subject to established constitutional eligibility requirements."
+    ],
+    [
+      "Permanent residents",
+      "Recognised long-term residence, employment, property ownership and applicable civil protections without automatic national voting rights."
+    ],
+    [
+      "Temporary residents",
+      "Foreign nationals lawfully residing within the Sphere for employment, education, commerce or other authorised purposes."
+    ],
+    [
+      "Protected persons",
+      "Refugees, asylum seekers and stateless individuals granted lawful protection."
+    ]
+  ],
+  "routes": [
+    [
+      "Parentage",
+      "Children of Archonian citizens qualify for citizenship."
+    ],
+    [
+      "Birth",
+      "Children born within the Sphere may qualify under statutory conditions."
+    ],
+    [
+      "Naturalisation",
+      "Lawful residents may apply after demonstrating established ties and satisfying legal requirements."
+    ],
+    [
+      "Exceptional grant",
+      "Citizenship may be granted for exceptional humanitarian circumstances or contributions to the Sphere."
+    ],
+    [
+      "Statelessness prevention",
+      "Special provisions protect children who would otherwise be stateless."
+    ]
+  ],
+  "records": [
+    [
+      "Birth registration",
+      "Establishment of legal identity"
+    ],
+    [
+      "Citizenship register",
+      "Verification of nationality"
+    ],
+    [
+      "Residence register",
+      "Administrative residence records"
+    ],
+    [
+      "National identity documents",
+      "Proof of legal identity and status"
+    ],
+    [
+      "Marriage and family records",
+      "Recognition of lawful family relationships"
+    ],
+    [
+      "Death registration",
+      "Closure of civil records and estate administration"
+    ]
+  ],
+  "administrativeAuthority": "Department of Home Affairs",
+  "commonCitizenship": true,
+  "communalRepresentationPreserved": true,
+  "fundamentalRightsIndependentOfCitizenship": true,
+  "judicialReview": true,
+  "automaticCitizenshipThroughMarriage": false,
+  "criminalConvictionAloneExtinguishesCitizenship": false,
+  "arbitraryRevocationPermitted": false,
+  "newArticles": [
+    "archonian-citizenship-and-legal-identity"
+  ],
+  "revisedArticles": [
+    "constitutional-rights-of-the-archon-sphere",
+    "archon-sphere",
+    "archonian-civilian-government",
+    "archonian-electoral-system",
+    "archonian-territorial-government",
+    "archonian-judiciary"
+  ],
+  "withheld": [
+    "Dual nationality, mixed-ancestry classification, species-specific legal adulthood, statutory residence periods and detailed eligibility, historical adoption dates and procedural implementation remain unspecified.",
+    "Previously unresolved capital punishment and prison labour policy remain unchanged."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

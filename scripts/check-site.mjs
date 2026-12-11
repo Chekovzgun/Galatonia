@@ -2819,3 +2819,25 @@ assert.match(as0218,/Supreme Court retains its established constitutional review
 for(const id of as0218Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/constitutional-rights-of-the-archon-sphere/'));
 assert.equal(as0218Record.masterTimelineChanges,0);
 assert.equal(as0218Record.atlasChanges,0);
+
+// AS02.19 — integrated citizenship and civil registration.
+const as0219=await sourceArticle('archonian-citizenship-and-legal-identity');
+const as0219Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-citizenship.json',import.meta.url),'utf8'));
+assert.equal(as0219Record.approvedOption,'C');
+assert.equal(as0219Record.statuses.length,4);
+assert.equal(as0219Record.routes.length,5);
+assert.equal(as0219Record.records.length,6);
+for(const row of [...as0219Record.statuses,...as0219Record.routes,...as0219Record.records])assert.ok(as0219.includes('| '+row.join(' | ')+' |'));
+assert.equal(as0219Record.administrativeAuthority,'Department of Home Affairs');
+for(const key of ['commonCitizenship','communalRepresentationPreserved','fundamentalRightsIndependentOfCitizenship','judicialReview'])assert.equal(as0219Record[key],true);
+for(const key of ['automaticCitizenshipThroughMarriage','criminalConvictionAloneExtinguishesCitizenship','arbitraryRevocationPermitted'])assert.equal(as0219Record[key],false);
+assert.match(as0219,/Nationality, race and ethnocultural identity are distinct/);
+assert.match(as0219,/does not establish different grades of citizenship/);
+assert.match(as0219,/Citizenship is not a prerequisite for protection against torture, arbitrary detention or slavery/);
+assert.match(as0219,/Naturalisation does not require abandonment of racial identity, cultural traditions or religious beliefs/);
+assert.match(as0219,/Citizenship cannot be arbitrarily revoked on racial, religious or political grounds/);
+assert.match(as0219,/Marriage does not automatically confer or remove citizenship, and criminal conviction alone does not extinguish citizenship/);
+assert.match(as0219,/Decisions concerning nationality and legal status remain subject to lawful judicial review/);
+for(const id of as0219Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-citizenship-and-legal-identity/'));
+assert.equal(as0219Record.masterTimelineChanges,0);
+assert.equal(as0219Record.atlasChanges,0);

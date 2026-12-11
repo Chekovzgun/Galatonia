@@ -19,6 +19,7 @@ related:
   - great-settlement
   - archonian-electoral-system
   - judicial-appointments-commission
+  - archonian-citizenship-and-legal-identity
 ---
 The **constitutional rights of the Archon Sphere** distinguish individual legal equality from collective constitutional representation. The [Archon Sphere](/Galatonia/articles/archon-sphere/) is a multiracial constitutional republic with guaranteed communal representation, shaped by the abolition of hereditary racial caste privilege following the [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. Its contemporary constitutional order protects individual rights without abolishing the constitutionally guaranteed representation of its constituent peoples.
 
@@ -67,3 +68,5 @@ Citizens and other persons possessing applicable legal rights may challenge unla
 ## Constitutional character
 
 The constitutional framework combines individual legal equality with guaranteed communal representation and professional public institutions. Constitutional guarantees are not evidence that racial prejudice, corruption or institutional failures have ceased to exist. The precise historical adoption of individual protections, detailed emergency declaration and renewal thresholds, statutory limitations and procedural implementation of remedies remain unspecified.
+
+Under the framework of [Archonian citizenship and legal identity](/Galatonia/articles/archonian-citizenship-and-legal-identity/), citizens, permanent residents, temporary residents and protected persons retain applicable fundamental legal protections. Citizenship is not a prerequisite for protection against torture, arbitrary detention or slavery. National political participation remains subject to established constitutional eligibility requirements.

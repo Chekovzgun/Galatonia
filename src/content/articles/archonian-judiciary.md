@@ -21,6 +21,7 @@ related:
   - archonian-public-prosecution-service
   - archonian-correctional-service
   - constitutional-rights-of-the-archon-sphere
+  - archonian-citizenship-and-legal-identity
 ---
 The **Archonian judiciary** is the independent unified national court system of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It culminates in a Supreme Court with authority over ordinary appeals and constitutional interpretation. Courts exercise adjudicative authority distinct from the legislative functions of the [Matriarch Council](/Galatonia/articles/matriarch-council/) and the executive responsibilities of the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/).
 
@@ -164,3 +165,5 @@ The Commission elects its Chief Commissioner and Deputy Chief Commissioner inter
 The Commission maintains professional qualifications and ethical standards, investigates allegations of judicial misconduct and refers serious cases to an independent disciplinary process. It appoints and promotes subordinate judges and nominates Supreme Court candidates. Commissioners cannot participate in decisions concerning their own judicial appointments. The Archon, serving councillors and departmental officials exercising executive authority cannot concurrently serve on the Commission. It cannot direct or reverse judicial rulings or determine individual case outcomes.
 
 The Commission's specific eligible nominating institutions, eligibility review administration, remaining internal procedures and detailed disciplinary powers, remaining court leadership and procedural details, tribunal roster appointments, detailed sanctions and appeal procedures, detailed recusal and review procedures and remedies, detailed prosecutorial safeguards and remaining criminal procedures, detailed implementation of civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.
+
+Decisions concerning nationality and legal status under [Archonian citizenship and legal identity](/Galatonia/articles/archonian-citizenship-and-legal-identity/) are subject to lawful judicial review. Citizenship cannot be arbitrarily revoked on racial, religious or political grounds; criminal conviction alone does not extinguish citizenship.

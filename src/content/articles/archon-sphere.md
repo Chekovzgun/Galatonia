@@ -87,6 +87,7 @@ related:
   - archonian-public-prosecution-service
   - archonian-correctional-service
   - constitutional-rights-of-the-archon-sphere
+  - archonian-citizenship-and-legal-identity
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -273,3 +274,5 @@ By 1762 A.Di., the Archon Sphere has existed for 910 years. The political settle
 The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue records the historical and contemporary aircraft associated with the Sphere's military aviation tradition.
 
 The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue describes the historical and contemporary inland military vessels of the Maritime Forces.
+
+The integrated system of [Archonian citizenship and legal identity](/Galatonia/articles/archonian-citizenship-and-legal-identity/) recognises citizenship through parentage, qualifying birth within the Sphere, naturalisation or exceptional grant. Nationality, race and ethnocultural identity are distinct; racial classification relevant to communal representation does not create different grades of citizenship.

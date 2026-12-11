@@ -23,6 +23,7 @@ related:
   - archonian-public-prosecution-service
   - archonian-correctional-service
   - constitutional-rights-of-the-archon-sphere
+  - archonian-citizenship-and-legal-identity
 ---
 The **civilian government of the Archon Sphere** implements national policy through a permanent professional administrative establishment. The [Matriarch Council](/Galatonia/articles/matriarch-council/) determines legislation, national policy and expenditure; the Archon coordinates execution and represents the state. Neither departmental officials nor the Secretariat exercise independent sovereign authority.
 
@@ -69,3 +70,5 @@ The Department of Justice is responsible for legal administration, prosecution a
 Civilian administration is bound by the [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/). Restrictions on protected rights require a lawful basis and legitimate public purpose and remain subject to independent judicial review. Lawful acquisition of private property for public purposes requires appropriate compensation. During Council-authorised emergencies, the Archon and established institutions implement only measures necessary for the emergency; judicial oversight is retained.
 
 The [Great Settlement](/Galatonia/articles/great-settlement/) provides the historical basis for the reconstruction of civilian authority. The present arrangement describes the contemporary Sphere; the specific institutional changes across its history remain to be established.
+
+The Department of Home Affairs administers [Archonian citizenship and legal identity](/Galatonia/articles/archonian-citizenship-and-legal-identity/) through a unified national civil registration system, maintaining birth, nationality, residence, identity, marriage and family, and death records through conventional documentation and appropriate administrative Aux systems.
