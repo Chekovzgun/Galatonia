@@ -60,7 +60,7 @@ The Conclaves acquired resources through raiding and pillaging, in contrast to t
 
 ### The Age of Catastrophe
 
-During the Age of Catastrophe, the Lorelei Conclaves existed among the Elven societies threatened by the emergence of the Demons.
+During the Age of Catastrophe, the Lorelei Conclaves were among the Elven societies threatened by the emergence of the Demons.
 
 Lumos engineers associated with the Conclaves contributed to the allied resistance, although cooperation with their Gnomish counterparts was sometimes strained.
 
@@ -124,7 +124,7 @@ Rather than abandoning magic following the introduction of gunpowder, Loretician
 
 Incantation Magic traditionally occupies a prominent position within Elven civilisation.
 
-The Empire employs incantations in both direct magical applications and technological systems.
+The Empire employs incantations both in direct magical applications and in technological systems.
 
 Early Loretician firearms employed incantation-based ignition mechanisms before the development of more practical inked alternatives.
 
@@ -158,7 +158,7 @@ The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 
 
 Loretician relations with Gnomish civilisation encompass technological interaction, competition and armed conflict.
 
-The two civilisations have historically employed different approaches to magical engineering.
+Historically, the two civilisations have employed different approaches to magical engineering.
 
 The Empire has fought a limited regional conflict against Gnomish forces.
 

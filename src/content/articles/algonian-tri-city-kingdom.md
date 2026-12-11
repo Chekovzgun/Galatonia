@@ -64,7 +64,7 @@ The coastal principalities developed between 3600 and 2900 B.A., combining marit
 
 The League suffered a decisive defeat against the Mesomaic Matriarchy in the [War of the Seas](/Galatonia/history/#event-097) in 676 A.Di. Coastal territorial losses, reparations, continued inland pressure and competition between constituent princes undermined its political cohesion.
 
-The League continued to exist after its defeat, but its deteriorating political circumstances preceded the emergence of Algion.
+The League survived its defeat, but its deteriorating political circumstances preceded the emergence of Algion.
 
 During the [Great Coastal Displacement](/Galatonia/history/#event-098) of 677–690 A.Di., many Sofogos fled the lost coastal territories, while others remained under Mesomaic authority. The surviving League institutions struggled to coordinate the displaced population. The [Inland Encroachment Wars](/Galatonia/history/#event-101) of 691–705 A.Di. brought refugees into conflict with neighbouring Elven and Gnomish powers over territory and settlement rights.
 
@@ -80,7 +80,7 @@ During the [consolidation of Algonia](/Galatonia/history/#event-105) in 720–75
 
 ## Geography and constituent cities
 
-Algonia is located southeast of the Archon Sphere. Unlike the extensive territories of neighbouring civilisations, its political identity centres upon three constituent cities. Its three fortified hilltop cities include Rukia, the capital.
+Algonia lies southeast of the Archon Sphere. Unlike the extensive territories of neighbouring civilisations, its political identity centres upon three constituent cities. Its three fortified hilltop cities include Rukia, the capital.
 
 The three cities belong to one kingdom rather than forming independent sovereign city-states. Rukia has both political and religious importance. Sodono and Revitide share the Kingdom's history of consolidation and fortified settlement. The date 719 A.Di. marks their incorporation into the new kingdom, not a documented foundation date for each city.
 
@@ -142,7 +142,7 @@ Commercial and diplomatic ties deepened in 890–960 A.Di. as Dwarven industry p
 
 Algonia remains ideologically opposed to Gnomish culture, particularly in the context of the historical treatment of Human communities within Gnomish territories.
 
-It frequently funds resistance movements in Gnomish civilisation. Such opposition should be distinguished from hostility towards every individual Gnome.
+It frequently funds resistance movements in Gnomish civilisation. Such opposition does not imply hostility towards every individual Gnome.
 
 ### Mesomaic Matriarchy
 

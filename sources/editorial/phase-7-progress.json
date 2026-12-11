@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 34,
-  "articlesRemaining": 400,
+  "articlesFullyReviewed": 39,
+  "articlesRemaining": 395,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -208,14 +208,20 @@
           "id": "ER05.3",
           "title": "Historical political entities and comparative overview",
           "articles": 5,
-          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
-          "record": "sources/editorial/phase-7-er05-3-review.json"
+          "status": "validated",
+          "record": "sources/editorial/phase-7-er05-3-review.json",
+          "head": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+          "ci": 362,
+          "runId": 48801945818,
+          "visualArtifactId": 16530613836,
+          "acceptedArticles": 5
         },
         {
           "id": "ER05.4",
           "title": "Loretician Empire, Misan and Algonia",
           "articles": 3,
-          "status": "pending"
+          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
+          "record": "sources/editorial/phase-7-er05-4-review.json"
         },
         {
           "id": "ER05.5",
@@ -275,8 +281,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER05.3 exact-head CI and rendered acceptance before ER05.4; explicit production release approval required",
-  "visualReview": "ER03, ER04, ER05.1 and ER05.2 accepted; ER05.3 evidence pending; ER11 presentation polish outstanding",
-  "articlesSourceReviewed": 39,
-  "articlesEdited": 36
+  "approvalGate": "ER05.4 exact-head CI and rendered acceptance before ER05.5; explicit production release approval required",
+  "visualReview": "ER03, ER04 and ER05.1–ER05.3 accepted; ER05.4 rendered evidence pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 42,
+  "articlesEdited": 38
 }

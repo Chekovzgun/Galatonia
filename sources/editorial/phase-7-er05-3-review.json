@@ -142,7 +142,28 @@
         "protectedPassagesPreserved": 6,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+        "ci": 362,
+        "runId": 48801945818,
+        "visualArtifactId": 16530613836,
+        "canonPass": true,
+        "score": 95,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Direct inspection of 4 default viewport images in both themes across desktop and mobile for each article. No blocking defect observed. Opening placement, tall contents panels and introductory repetition remain ER11 polish. Expanded screenshots retained, not individually inspected."
+      }
     },
     {
       "id": "daelilai",
@@ -214,7 +235,28 @@
         "protectedPassagesPreserved": 5,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+        "ci": 362,
+        "runId": 48801945818,
+        "visualArtifactId": 16530613836,
+        "canonPass": true,
+        "score": 96,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Direct inspection of 4 default viewport images in both themes across desktop and mobile for each article. No blocking defect observed. Opening placement, tall contents panels and introductory repetition remain ER11 polish. Expanded screenshots retained, not individually inspected."
+      }
     },
     {
       "id": "lorelei-conclaves",
@@ -286,7 +328,28 @@
         "protectedPassagesPreserved": 5,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+        "ci": 362,
+        "runId": 48801945818,
+        "visualArtifactId": 16530613836,
+        "canonPass": true,
+        "score": 95,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Direct inspection of 4 default viewport images in both themes across desktop and mobile for each article. No blocking defect observed. Opening placement, tall contents panels and introductory repetition remain ER11 polish. Expanded screenshots retained, not individually inspected."
+      }
     },
     {
       "id": "arkos-empire",
@@ -386,7 +449,28 @@
         "protectedPassagesPreserved": 8,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+        "ci": 362,
+        "runId": 48801945818,
+        "visualArtifactId": 16530613836,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Direct inspection of 4 default viewport images in both themes across desktop and mobile for each article. No blocking defect observed. Opening placement, tall contents panels and introductory repetition remain ER11 polish. Expanded screenshots retained, not individually inspected."
+      }
     },
     {
       "id": "league-of-principalities",
@@ -494,8 +578,40 @@
         "protectedPassagesPreserved": 6,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+        "ci": 362,
+        "runId": 48801945818,
+        "visualArtifactId": 16530613836,
+        "canonPass": true,
+        "score": 95,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Direct inspection of 4 default viewport images in both themes across desktop and mobile for each article. No blocking defect observed. Opening placement, tall contents panels and introductory repetition remain ER11 polish. Expanded screenshots retained, not individually inspected."
+      }
     }
   ],
-  "limitations": "No new lore. Existing chronology, institutional relationships, links, tables and immutable pilots unchanged. Exact-head CI and rendered acceptance pending."
+  "limitations": "Five articles accepted; all canonical checks passed; no corrective maintenance. Shared opening placement and contents-panel height deferred to ER11.",
+  "acceptance": {
+    "head": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+    "ci": 362,
+    "runId": 48801945818,
+    "visualArtifactId": 16530613836,
+    "screenshots": 40,
+    "directlyInspected": 20,
+    "articles": 5,
+    "automatedBrowserChecks": "passed",
+    "note": "All 20 default viewport views inspected via contact sheets; 20 expanded screenshots retained in archive."
+  }
 }

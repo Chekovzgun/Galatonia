@@ -1,0 +1,404 @@
+{
+  "package": "ER05.4",
+  "option": "C",
+  "parent": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+  "approvedScope": [
+    "loretician-empire",
+    "misan-republic",
+    "algonian-tri-city-kingdom"
+  ],
+  "articleCount": 3,
+  "articlesEdited": 2,
+  "articlesRetainedVerbatim": 1,
+  "passageCount": 6,
+  "historicalMappingCount": 44,
+  "protectedPhaseVPassages": 34,
+  "records": [
+    {
+      "id": "loretician-empire",
+      "path": "src/content/articles/loretician-empire.md",
+      "baselineBlob": "645790cb6e282b99c6d86d33a329de88c5eb65cf",
+      "passages": [
+        {
+          "before": "During the Age of Catastrophe, the Lorelei Conclaves existed among the Elven societies threatened by the emergence of the Demons.",
+          "after": "During the Age of Catastrophe, the Lorelei Conclaves were among the Elven societies threatened by the emergence of the Demons.",
+          "rationale": "Simplify awkward verb choice without changing the historical claim.",
+          "originalLine": 63,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The Empire employs incantations in both direct magical applications and technological systems.",
+          "after": "The Empire employs incantations both in direct magical applications and in technological systems.",
+          "rationale": "Improve parallel structure.",
+          "originalLine": 127,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The two civilisations have historically employed different approaches to magical engineering.",
+          "after": "Historically, the two civilisations have employed different approaches to magical engineering.",
+          "rationale": "Improve flow; retain comparative claim.",
+          "originalLine": 161,
+          "classification": "editorial expression only"
+        }
+      ],
+      "retainedVerbatim": false,
+      "protectedPassages": [
+        "The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.\n\nLoretician civilisation combines the martial inheritance of the Conclaves, the respected position of Elven mages and the intellectual and technological traditions of its Lumos Human communities. In 1762 A.Di., its magical engineering extends from geographical surveying to industrial equipment and military technology. Its relationship with neighbouring civilisations encompasses both technical exchange and longstanding rivalry.",
+        "The Conclaves acquired resources through raiding and pillaging, in contrast to the trade federations of the [Daelilai](/Galatonia/articles/daelilai/). Repeated raids and territorial encroachment weakened the Daelilai; internal conflict within that society also contributed to its destruction. The two traditions of Elven political life subsequently produced different successor states.",
+        "The [Lorelei Frontier Campaigns](/Galatonia/history/#event-089) of 491–540 A.Di. extended into the [Direwolf Forests](/Galatonia/articles/direwolf-forests/) and [Aglecian Mountain Range](/Galatonia/articles/aglecian-mountain-range/). These campaigns preceded the establishment of the Loretician Empire in 567 A.Di.",
+        "The Empire occupies the northern region of the known continent. The Direwolf Forests and Aglecian Mountain Range are landmarks of its imperial formation, linked by the history of the Lorelei Frontier Campaigns. The northern forests are geographically distinct from the forests of the central Archon Territories.\n\nThe Empire's southern neighbour, the Archon Sphere, occupies the central continental region. Their frontier became the subject of prolonged disputes, while the mountainous Cradle formed another area of competition and technical exchange.",
+        "During the [construction of the Great Wall](/Galatonia/history/#event-058) between 25 and 5 B.A., Lumos and Gnomish engineers disagreed over technical approaches and proposed labour arrangements. Their cooperation nevertheless formed part of the wider allied undertaking against the Demons.",
+        "Unlike the castle-based racial hierarchy of the [Arkos Empire](/Galatonia/articles/arkos-empire/) or the multiracial council of the [Archon Sphere](/Galatonia/articles/archon-sphere/), Loretician government retains the hereditary imperial office established through the transformation of the Conclaves. Its noble houses are part of this political inheritance; their precise contemporary authority over the Mage Corps is not established.",
+        "The integration of Lumos partners, spouses and servants into Lorelei society preceded the imperial period. They became valued for intellectual ability and practical problem-solving, while retaining a distinct ethnocultural and religious identity.",
+        "The [Gorgonian faith](/Galatonia/articles/gorgonian-faith/) expresses that relationship between religion and technological ingenuity. Gorgonian Priests practise Faith Magic associated with expanded intellectual capabilities and the acceleration of Human processes. The association of this faith with the Lumos does not imply uniform individual adherence or an official imperial religion.",
+        "A significant non-military example is [Mana Density Mapping](/Galatonia/articles/mana-density-mapping/), a geographical surveying technique that uses Formulaic Magic to collect information about environmental mana and an Aux Computer to interpret it. The technique was later adapted for military detection, illustrating how expertise developed for surveying could acquire a different application.",
+        "The artillery corps belongs to the Mage Corps. This distinguishes the corps from an institution concerned only with direct magical support, and does not imply the absence of conventional artillery. See [Loretician military institutions](/Galatonia/articles/loretician-military-institutions/) for the wider institutional arrangements.",
+        "The Empire's [specialised magical ammunition](/Galatonia/articles/loretician-magical-ammunition/) is distinct from ordinary magical ignition; its monopoly concerns this particular technology, rather than firearms generally. [Loretician firearms](/Galatonia/articles/loretician-firearms/) also benefited from Dwarven metallurgical expertise, showing how technical exchange persisted despite older cultural differences.",
+        "The Bushfire War ended with [Loretician withdrawal from contested territories](/Galatonia/history/#event-154), without extinguishing the independence of Gnomish communities. The [Cradle Parliament](/Galatonia/articles/cradle-parliament/) represents a different tradition of professional and economic coordination from Loretician hereditary government."
+      ],
+      "phaseVRecord": "sources/editorial/phase-5-nations-loretician.json",
+      "originalHistoricalReferences": [
+        {
+          "date": "1850–1500 B.A.",
+          "title": "The Expansion of the Lorelei Conclaves",
+          "id": "event-035"
+        },
+        {
+          "date": "491–540 A.Di.",
+          "title": "The Lorelei Frontier Campaigns",
+          "id": "event-089"
+        },
+        {
+          "date": "537–566 A.Di.",
+          "title": "The Consolidation of Imperial and Industrial Institutions",
+          "id": "event-091"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "626–685 A.Di.",
+          "title": "The Loretician Expansion",
+          "id": "event-096"
+        },
+        {
+          "date": "901–950 A.Di.",
+          "title": "The Age of Three Continental Powers",
+          "id": "event-121"
+        },
+        {
+          "date": "1001–1040 A.Di.",
+          "title": "The Loretician–Archon Frontier Disputes",
+          "id": "event-126"
+        },
+        {
+          "date": "1251–1273 A.Di.",
+          "title": "The Armed Peace",
+          "id": "event-139"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1400–1470 A.Di.",
+          "title": "The Expansion of Industrial Competition",
+          "id": "event-148"
+        },
+        {
+          "date": "1461–1470 A.Di.",
+          "title": "The Approach of the Bushfire War",
+          "id": "event-150"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1756–1761 A.Di.",
+          "title": "The Intensification of Strategic Competition",
+          "id": "event-195"
+        }
+      ],
+      "withheld": [
+        "Exact imperial government composition, administration, succession arrangements, borders, settlements and Dwarven diplomatic arrangements unspecified. No operational histories or equipment specifications introduced. Restored historical overview table header."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "phaseVPassagesPreserved": 12,
+        "phaseVStructurePreserved": true,
+        "immutableER03Pilot": false,
+        "immutablePilotBaselineMatch": null,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full article and Phase V record reviewed; only restrained grammar and sentence-level refinements outside protected passages. Exact dates, governmental distinctions, cultural affiliations, international relationships and all genuine uncertainties retained."
+    },
+    {
+      "id": "misan-republic",
+      "path": "src/content/articles/misan-republic.md",
+      "baselineBlob": "6112b18884b60144521c72f6ff2e026d6f7cd81c",
+      "passages": [],
+      "retainedVerbatim": true,
+      "protectedPassages": [
+        "The **Misan Republic** is a riverine trading democracy in the western region of the Known World. [Established in 761 A.Di.](/Galatonia/history/#event-107) after the successful defence of the [Misantha River](/Galatonia/articles/misantha-river/) during the [Second Demonic Incursion](/Galatonia/history/#event-106) (751–760 A.Di.), it grew from Elven fishing settlements into a major commercial power. Its electorate chooses a governing political party, which selects council presiders and the Presider.\n\nIn 1762 A.Di., the Republic retains a capitalist economy, flexible family arrangements and a military tradition reliant substantially on mercenary forces. Its Elven and Human communities share the regional waterways with the autonomous River Mermaid Matriarchies of the [Thalassian Concord](/Galatonia/articles/thalassian-concord/). Trade and local disputes alike reflect the overlapping interests of aquatic and terrestrial societies.",
+        "The Republic traces its origins to Elven river-fishing clans. During the [growth of the Misantha settlements](/Galatonia/history/#event-020) in 3500–2900 B.A., agriculture, fishing and commerce supported increasingly prosperous communities. Unlike the raiding societies of the Lorelei Conclaves, their livelihoods depended upon the river and its resources. Raids by River Mermaid packs and dangerous aquatic creatures encouraged communal defence and collective childrearing, traditions that helped shape the later Republic.",
+        "The [Misantha Crisis](/Galatonia/history/#event-054) of 45 B.A. brought terrestrial defenders and River Mermaid Matriarchies into cooperation against the Demons, helping prepare the foundations of Aurora's later alliance. River Mermaid contributions included control of waterways, transportation and logistical support. Participation varied among independent communities.",
+        "During the [expansion of the Misantha trading cities](/Galatonia/history/#event-086) in 431–490 A.Di., settlements strengthened their commercial networks and civic institutions. Their political culture increasingly diverged from the hierarchical traditions of Arkos and the Lorelei, while communal childrearing and flexible social arrangements remained important.",
+        "The crisis accelerated the political consolidation of the river communities. During the [consolidation of the Republic](/Galatonia/history/#event-108) between 762 and 810 A.Di., political parties competed for influence, merchant associations acquired greater economic importance, and Paradisian mercenary companies developed substantial political influence.",
+        "This system distinguishes the Republic from both hereditary imperial government and the professional-bloc representation of the [Cradle Parliament](/Galatonia/articles/cradle-parliament/). The Presider is indirectly selected through the governing party rather than necessarily elected by a separate popular vote.",
+        "Commercial cooperation predates the Republic by many centuries. In 900 B.A., [mixed river markets](/Galatonia/history/#event-044) developed at locations accessible to both aquatic and terrestrial traders. Participation remained voluntary and dependent upon local political conditions. The [Confluence Trade Agreements](/Galatonia/history/#event-112) of 829 A.Di. later expanded trade in biological products, machinery and specialised craftsmanship between Misanese merchants and participating Thalassian Matriarchies.",
+        "The practice has roots in the shared responsibilities of the early fishing settlements, where communal defence and childrearing developed together in response to the hazards of riverine life. These arrangements persisted during the expansion of the trading cities and into the Republic's foundation.",
+        "The [River Mermaids](/Galatonia/articles/river-mermaids/) maintain their own territorial packs and Matriarchs. Their freshwater biological husbandry and exchanges with terrestrial populations form part of the region's wider cultural and economic life. Residence within the Republic's geographical boundaries does not in itself establish Misanese citizenship or a common government.",
+        "Paradisian mercenary organisations acquired influence during the Republic's consolidation, following the contribution of Paradisian soldiers to the defence of the Misantha. This historical association does not mean that all mercenaries are Paradisian or that all Paradisians undertake military service. The precise division of responsibilities between contracted formations and government-controlled forces remains unestablished.",
+        "The earlier passage conflicts concerned navigation, fishing rights and control of river passages. Relations did not become uniform after the commercial agreements of 829 A.Di. During the [River Wars of Three Currents](/Galatonia/history/#event-125) (981–1014 A.Di.), the Republic supported selected Mermaid allies while opposing others. As recently as the [Misantha Border Incidents](/Galatonia/history/#event-196) of 1757 A.Di., disputes with several Matriarchies coexisted with peaceful trade and alliances maintained by other communities.\n\nThe Confluence Assembly provides a forum for negotiation among autonomous Matriarchies but cannot impose a collective settlement. Misanese relations with individual communities therefore cannot be treated as a single permanent alliance or conflict with the entire Concord."
+      ],
+      "phaseVRecord": "sources/editorial/phase-5-nations-misan.json",
+      "originalHistoricalReferences": [
+        {
+          "date": "3500–2900 B.A.",
+          "title": "The Growth of the Misantha Settlements",
+          "id": "event-020"
+        },
+        {
+          "date": "1250–950 B.A.",
+          "title": "The Consolidation of the Daelilai Successor States",
+          "id": "event-042"
+        },
+        {
+          "date": "1100–950 B.A.",
+          "title": "The Misantha Passage Conflicts",
+          "id": "event-043"
+        },
+        {
+          "date": "900 B.A.",
+          "title": "The Establishment of Mixed River Markets",
+          "id": "event-044"
+        },
+        {
+          "date": "45 B.A.",
+          "title": "The Misantha Crisis",
+          "id": "event-054"
+        },
+        {
+          "date": "431–490 A.Di.",
+          "title": "The Expansion of the Misantha Trading Cities",
+          "id": "event-086"
+        },
+        {
+          "date": "751–760 A.Di.",
+          "title": "The Second Demonic Incursion",
+          "id": "event-106"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "762–810 A.Di.",
+          "title": "The Consolidation of the Misan Republic",
+          "id": "event-108"
+        },
+        {
+          "date": "783–816 A.Di.",
+          "title": "The Republican River Skirmishes",
+          "id": "event-109"
+        },
+        {
+          "date": "829 A.Di.",
+          "title": "The Confluence Trade Agreements",
+          "id": "event-112"
+        },
+        {
+          "date": "981–1014 A.Di.",
+          "title": "The River Wars of Three Currents",
+          "id": "event-125"
+        },
+        {
+          "date": "1757 A.Di.",
+          "title": "The Misantha Border Incidents",
+          "id": "event-196"
+        }
+      ],
+      "withheld": [
+        "Earlier draft accounts of dangerous aquatic creatures and Mermaid hunting parties were explicitly unverified and are withheld, not rejected as canon. Exact council portfolios, Presider term and succession, government/mercenary division of responsibilities, procurement, mercenary organisations, Concord agreements and Archon diplomacy remain unspecified. No contemporary hostility inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "phaseVPassagesPreserved": 11,
+        "phaseVStructurePreserved": true,
+        "immutableER03Pilot": true,
+        "immutablePilotBaselineMatch": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full article and Phase V record reviewed; retain entire original article verbatim to preserve immutable ER02 comparative baseline. Repetition deferred to later presentation review rather than weakening safeguards."
+    },
+    {
+      "id": "algonian-tri-city-kingdom",
+      "path": "src/content/articles/algonian-tri-city-kingdom.md",
+      "baselineBlob": "82361ce3e348787ddff65e6e4fc97c27cccecb33",
+      "passages": [
+        {
+          "before": "Algonia is located southeast of the Archon Sphere.",
+          "after": "Algonia lies southeast of the Archon Sphere.",
+          "rationale": "More concise geographical description.",
+          "originalLine": 83,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The League continued to exist after its defeat, but its deteriorating political circumstances preceded the emergence of Algion.",
+          "after": "The League survived its defeat, but its deteriorating political circumstances preceded the emergence of Algion.",
+          "rationale": "Remove circumlocution while retaining the sequence of events.",
+          "originalLine": 67,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Such opposition should be distinguished from hostility towards every individual Gnome.",
+          "after": "Such opposition does not imply hostility towards every individual Gnome.",
+          "rationale": "Express the existing distinction directly without changing the political position.",
+          "originalLine": 145,
+          "classification": "editorial expression only"
+        }
+      ],
+      "retainedVerbatim": false,
+      "protectedPassages": [
+        "The **Algonian Tri-City Kingdom**, commonly referred to as Algonia, is the sole exclusively Human kingdom of the contemporary Known World. Founded by the Hero [Algion](/Galatonia/articles/algion/) in 719 A.Di., it arose from the displacement of Sofogos communities and the dissolution of the League of Principalities. Its territory lies southeast of the Archon Sphere and centres upon the fortified hilltop cities of Rukia, Sodono and Revitide, with Rukia as its capital and an important holy city of Selemina.\n\nIn 1762 A.Di., Algonia retains a political identity centred on Human self-determination, preservation of Sofogos traditions and opposition to Gnomish indenture and culture. Its specialised military tradition and close diplomatic and commercial relationships with the Archon Sphere and Dwarven city-states contribute to its continued sovereignty.",
+        "The coastal principalities developed between 3600 and 2900 B.A., combining maritime commerce, fortifications and naval traditions. Their [formation of the League](/Galatonia/history/#event-024) in 2900–2500 B.A. provided a framework for collective defence under the Principality of Princes, without abolishing the autonomy of individual princes. Rivalry among them complicated coordinated action.",
+        "During the [Great Coastal Displacement](/Galatonia/history/#event-098) of 677–690 A.Di., many Sofogos fled the lost coastal territories, while others remained under Mesomaic authority. The surviving League institutions struggled to coordinate the displaced population. The [Inland Encroachment Wars](/Galatonia/history/#event-101) of 691–705 A.Di. brought refugees into conflict with neighbouring Elven and Gnomish powers over territory and settlement rights.",
+        "The [Campaigns of Algion](/Galatonia/history/#event-103) of 706–714 A.Di. united substantial portions of the displaced Sofogos population, establishing the foundations of a sovereign kingdom. His historical importance lies in that political achievement as well as his military victories.",
+        "During the [consolidation of Algonia](/Galatonia/history/#event-105) in 720–750 A.Di., the new kingdom strengthened its institutions and fortifications, developed close relations with Dwarven city-states and articulated opposition to Gnomish indenture and Human political subordination.",
+        "The three cities belong to one kingdom rather than forming independent sovereign city-states. Rukia has both political and religious importance. Sodono and Revitide share the Kingdom's history of consolidation and fortified settlement. The date 719 A.Di. marks their incorporation into the new kingdom, not a documented foundation date for each city.",
+        "The [Sofogos](/Galatonia/articles/sofogos/) originated principally among coastal populations whose traditions combined technology and faith. The loss of coastal territory divided their political circumstances: some became inhabitants of the Algonian kingdom, while others remained under Mesomaic authority. Shared heritage does not establish a single nationality or political allegiance.",
+        "[Seleminism](/Galatonia/articles/seleminism/) connects the Kingdom with a religious tradition that predates its foundation. The significance of Rukia as a holy city therefore extends beyond its role as capital. Sofogos ancestry, Algonian citizenship and adherence to Seleminism remain distinct.",
+        "The [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) emerged during the prolonged conflicts between the League and Mesomaic powers. It attracted both Human and Mermaid adherents and remains present in Algonia. Its shared religious following illustrates cultural interaction across political divisions without implying a common political allegiance.",
+        "Commercial and diplomatic ties deepened in 890–960 A.Di. as Dwarven industry provided opportunities for trade and technical cooperation. The [strengthening of Algonian–Dwarven friendship](/Galatonia/history/#event-188) in 1734 A.Di. reaffirmed the continued importance of these relationships to Algonian independence.",
+        "The [development of Algonian specialised forces](/Galatonia/history/#event-124) in 960–1040 A.Di. reflected the limitations of the Kingdom's territory and population. Its military tradition consequently differs from the large permanent establishments of neighbouring powers. See [Algonian Military Institutions](/Galatonia/articles/algonian-military-institutions/) for the historical and institutional context."
+      ],
+      "phaseVRecord": "sources/editorial/phase-5-nations-algonia.json",
+      "originalHistoricalReferences": [
+        {
+          "date": "3600–2900 B.A.",
+          "title": "The Development of the Sofogos Principalities",
+          "id": "event-019"
+        },
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        },
+        {
+          "date": "790–842 A.Di.",
+          "title": "The Growth of Resistance in Arkos",
+          "id": "event-110"
+        },
+        {
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "id": "event-114"
+        },
+        {
+          "date": "853–900 A.Di.",
+          "title": "The First Archonal Reforms",
+          "id": "event-117"
+        },
+        {
+          "date": "890–960 A.Di.",
+          "title": "The Deepening of Algonian–Dwarven Relations",
+          "id": "event-120"
+        },
+        {
+          "date": "960–1040 A.Di.",
+          "title": "The Development of Algonian Specialised Forces",
+          "id": "event-124"
+        },
+        {
+          "date": "1734 A.Di.",
+          "title": "The Strengthening of Algonian–Dwarven Friendship",
+          "id": "event-188"
+        }
+      ],
+      "withheld": [
+        "Working geography placing Rukia on middle hill is not master-chronology-confirmed. Exact city boundaries, municipal responsibilities, economic specialisations, royal succession, current officeholders, religious status within Algonia, resistance arrangements, current bloc diplomacy, force establishments, equipment specifications and classified projects remain unspecified. No current war inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "phaseVPassagesPreserved": 11,
+        "phaseVStructurePreserved": true,
+        "immutableER03Pilot": false,
+        "immutablePilotBaselineMatch": null,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full article and Phase V record reviewed; only restrained grammar and sentence-level refinements outside protected passages. Exact dates, governmental distinctions, cultural affiliations, international relationships and all genuine uncertainties retained."
+    }
+  ],
+  "limitations": "Misan Republic immutable ER03 pilot retained verbatim. All original Phase V protections, validation scripts and original provenance unchanged. No new lore. Exact-head CI and rendered acceptance pending."
+}

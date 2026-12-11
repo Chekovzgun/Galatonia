@@ -398,8 +398,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-4-review.json"
     },
     {
       "id": "anti-armour-technology",
@@ -2342,7 +2342,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-3-review.json"
     },
     {
@@ -2786,7 +2786,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-3-review.json"
     },
     {
@@ -3890,7 +3890,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-3-review.json"
     },
     {
@@ -3938,7 +3938,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-3-review.json"
     },
     {
@@ -3962,8 +3962,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-4-review.json"
     },
     {
       "id": "loretician-firearms",
@@ -4358,8 +4358,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-4-review.json"
     },
     {
       "id": "misantha-river",
@@ -4394,7 +4394,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-3-review.json"
     },
     {
