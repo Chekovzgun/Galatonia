@@ -78,8 +78,30 @@
         "immutableER03Pilot": false,
         "expansionLedgerRelationshipsPreserved": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and expansion provenance reviewed. Changes confined to nontechnical phrasing and historical or institutional context. All existing equipment descriptions, classifications, technical limitations, manufacturing distinctions and withheld material remain unchanged outside the explicitly recorded expression-only passages."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and expansion provenance reviewed. Changes confined to nontechnical phrasing and historical or institutional context. All existing equipment descriptions, classifications, technical limitations, manufacturing distinctions and withheld material remain unchanged outside the explicitly recorded expression-only passages.",
+      "reviewedBlob": "082f2c152293ecffefc707d9b4d306d9d7309bcb",
+      "acceptance": {
+        "validatedHead": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
+        "ci": 380,
+        "runId": 48846624301,
+        "visualArtifactId": 16555602860,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default views inspected in paired light/dark contact sheets at 1440 and 390 widths. Manifest: 3 headings, 1 prose table. No blocking layout defects. Repetitive summaries and mobile infobox footprint deferred to ER11; long desktop contents panel on Magical Firearm Engineering. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "magical-artillery-ammunition",
@@ -120,8 +142,30 @@
         "immutableER03Pilot": false,
         "expansionLedgerRelationshipsPreserved": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and expansion provenance reviewed. Changes confined to nontechnical phrasing and historical or institutional context. All existing equipment descriptions, classifications, technical limitations, manufacturing distinctions and withheld material remain unchanged outside the explicitly recorded expression-only passages."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and expansion provenance reviewed. Changes confined to nontechnical phrasing and historical or institutional context. All existing equipment descriptions, classifications, technical limitations, manufacturing distinctions and withheld material remain unchanged outside the explicitly recorded expression-only passages.",
+      "reviewedBlob": "f699925289037add7bb118c3eeb0f1bc00af1e9e",
+      "acceptance": {
+        "validatedHead": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
+        "ci": 380,
+        "runId": 48846624301,
+        "visualArtifactId": 16555602860,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default views inspected in paired light/dark contact sheets at 1440 and 390 widths. Manifest: 3 headings, 1 prose table. No blocking layout defects. Repetitive summaries and mobile infobox footprint deferred to ER11; long desktop contents panel on Magical Firearm Engineering. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "magical-firearm-engineering",
@@ -193,8 +237,30 @@
         "immutableER03Pilot": false,
         "expansionLedgerRelationshipsPreserved": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and expansion provenance reviewed. Changes confined to nontechnical phrasing and historical or institutional context. All existing equipment descriptions, classifications, technical limitations, manufacturing distinctions and withheld material remain unchanged outside the explicitly recorded expression-only passages."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and expansion provenance reviewed. Changes confined to nontechnical phrasing and historical or institutional context. All existing equipment descriptions, classifications, technical limitations, manufacturing distinctions and withheld material remain unchanged outside the explicitly recorded expression-only passages.",
+      "reviewedBlob": "4f0c402e920d82e7eb0bbff37f27e02b5a9da189",
+      "acceptance": {
+        "validatedHead": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
+        "ci": 380,
+        "runId": 48846624301,
+        "visualArtifactId": 16555602860,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Four default views inspected in paired light/dark contact sheets at 1440 and 390 widths. Manifest: 11 headings, 1 prose table. No blocking layout defects. Repetitive summaries and mobile infobox footprint deferred to ER11; long desktop contents panel on Magical Firearm Engineering. Expanded views archived, not individually inspected."
+      }
     }
   ],
   "foundationPreservation": {
@@ -219,5 +285,16 @@
       "assessment": "Retain established national and Dwarven manufacturing distinctions. No new engineering details, procedures, performance or capabilities."
     }
   ],
-  "limitations": "Expression-only review of fictional encyclopaedic reference articles. Exact-head CI and rendered acceptance required. All source outside five recorded nontechnical passages preserved verbatim; no new technical or operational detail. No modifications to original ledgers, chronology, atlas, presentation pilots or validation scripts. Existing withheld matters remain unresolved."
+  "limitations": "Three fictional reference articles accepted after expression-only review. All technical descriptions unchanged; expanded views not individually inspected. Existing withheld material and ER11 presentation follow-up remain.",
+  "acceptance": {
+    "head": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
+    "ci": 380,
+    "runId": 48846624301,
+    "visualArtifactId": 16555602860,
+    "screenshots": 24,
+    "directlyInspected": 12,
+    "articles": 3,
+    "automatedBrowserChecks": "passed",
+    "note": "12 default views directly inspected in six contact sheets; 12 expanded views archived but not individually inspected. Manifest: 17 headings and three prose tables. Archive contains 224 PNGs including 200 immutable comparative screenshots."
+  }
 }

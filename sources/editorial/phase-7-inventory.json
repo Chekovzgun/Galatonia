@@ -410,7 +410,7 @@
       "originPackage": "T07",
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-7-review.json"
     },
     {
@@ -4070,7 +4070,7 @@
       "originPackage": "T07",
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-7-review.json"
     },
     {
@@ -4082,7 +4082,7 @@
       "originPackage": "T05",
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-7-review.json"
     },
     {

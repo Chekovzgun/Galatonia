@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 111,
-  "articlesRemaining": 323,
+  "articlesFullyReviewed": 114,
+  "articlesRemaining": 320,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -373,7 +373,7 @@
     },
     {
       "id": "ER07",
-      "status": "in-progress",
+      "status": "validated",
       "proposal": "sources/editorial/phase-7-er07-proposal.json",
       "articles": 43,
       "recommendedOption": "C",
@@ -472,19 +472,129 @@
           "id": "ER07.7",
           "title": "Military technology reference articles",
           "articles": 3,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er07-7-review.json",
           "sourceReviewedArticles": 3,
           "sourceChanges": 3,
-          "retainedPassages": 5
+          "retainedPassages": 5,
+          "head": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
+          "ci": 380,
+          "runId": 48846624301,
+          "visualArtifactId": 16555602860,
+          "acceptedArticles": 3
         }
       ],
       "option": "C",
-      "acceptedArticles": 40
+      "acceptedArticles": 43,
+      "head": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
+      "ci": 380,
+      "runId": 48846624301,
+      "consolidationRecord": "sources/editorial/phase-7-er07-consolidation.json"
     },
     {
       "id": "ER08",
-      "status": "pending"
+      "status": "awaiting-author-approval",
+      "proposal": "sources/editorial/phase-7-er08-proposal.json",
+      "articles": 160,
+      "recommendedOption": "C",
+      "cohorts": [
+        {
+          "id": "ER08.1",
+          "title": "Comparative military reference articles",
+          "articles": 5,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.2",
+          "title": "Non-Archonian military institutions",
+          "articles": 7,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.3",
+          "title": "Non-Archonian equipment and specialist institutions",
+          "articles": 9,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.4",
+          "title": "Archon Armed Forces flagship and service institutions",
+          "articles": 6,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.5",
+          "title": "Personnel, education and military justice",
+          "articles": 7,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.6",
+          "title": "Archon land formations and institutional organisation",
+          "articles": 10,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.7",
+          "title": "Support institutions and specialised formations",
+          "articles": 9,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.8",
+          "title": "Maritime and aerial organisation",
+          "articles": 6,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.9",
+          "title": "Training and installations",
+          "articles": 8,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.10",
+          "title": "History, identity, honours and predecessor formations",
+          "articles": 12,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.11",
+          "title": "Named formations",
+          "articles": 16,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.12",
+          "title": "Industrial and procurement institutions",
+          "articles": 20,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.13",
+          "title": "Archon equipment and historical catalogues",
+          "articles": 15,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.14",
+          "title": "Armoured vehicle catalogue",
+          "articles": 14,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.15",
+          "title": "Aviation catalogue",
+          "articles": 8,
+          "status": "pending"
+        },
+        {
+          "id": "ER08.16",
+          "title": "Watercraft catalogue",
+          "articles": 8,
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "ER09",
@@ -518,8 +628,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER07.7 exact-head CI and rendered evidence before acceptance and ER07 consolidation; explicit production release approval required",
-  "visualReview": "ER03–ER06 and ER07.1–ER07.6 accepted; ER07.7 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "approvalGate": "Verify ER07 consolidation CI and obtain author approval for ER08 before reader-facing edits; explicit production release approval required",
+  "visualReview": "ER03–ER07 accepted; ER08 proposal awaiting author approval; ER11 shared presentation polish outstanding",
   "articlesSourceReviewed": 114,
   "articlesEdited": 106
 }

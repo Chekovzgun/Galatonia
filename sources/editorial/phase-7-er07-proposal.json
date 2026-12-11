@@ -1,6 +1,6 @@
 {
   "package": "ER07",
-  "status": "approved-in-progress",
+  "status": "validated",
   "recommendedOption": "C",
   "primaryArticles": 43,
   "cohorts": [
@@ -153,12 +153,19 @@
     "B": "Extensive structural rewriting, with elevated risk of changing technical, religious and magical constraints.",
     "C": "Controlled comprehensive editorial review: check source provenance and cross-article consistency, preserve protected text and immutable pilots, refine only justified passages, consolidate per cohort, require exact-head CI and rendered acceptance."
   },
-  "limitations": "Proposal only. No ER07 reader-facing changes authorised or performed. Verify consolidation CI before implementing approved option. AS07–AS10 paused.",
+  "limitations": "All 43 articles accepted. Consolidation checkpoint requires CI. Existing withheld technical material and provenance limitations retained; ER11 presentation polish deferred.",
   "option": "C",
   "approval": {
     "scope": "ER07 Option C; ER07.1 implementation authorised",
     "validatedParent": "7ecf5882eac69fed416908a30d58881fc54211d3",
     "ci": 373,
     "runId": 48830360719
+  },
+  "completion": {
+    "head": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
+    "ci": 380,
+    "runId": 48846624301,
+    "acceptedArticles": 43,
+    "consolidationRecord": "sources/editorial/phase-7-er07-consolidation.json"
   }
 }
