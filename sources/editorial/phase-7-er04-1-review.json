@@ -66,7 +66,28 @@
         "ledgerMappingsMatchTimeline": true
       },
       "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
     },
     {
       "id": "racial-interpretations-of-the-amalgamation",
@@ -125,7 +146,28 @@
         "ledgerMappingsMatchTimeline": true
       },
       "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
     },
     {
       "id": "pre-recorded-history",
@@ -252,7 +294,28 @@
         "ledgerMappingsMatchTimeline": true
       },
       "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 95,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
     },
     {
       "id": "great-human-diaspora",
@@ -385,7 +448,28 @@
         "ledgerMappingsMatchTimeline": true
       },
       "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 95,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
     },
     {
       "id": "age-of-catastrophe",
@@ -482,7 +566,28 @@
         "ledgerMappingsMatchTimeline": true
       },
       "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
     },
     {
       "id": "aurora",
@@ -587,7 +692,28 @@
         "ledgerMappingsMatchTimeline": true
       },
       "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
     },
     {
       "id": "beginning-of-recorded-history",
@@ -624,7 +750,28 @@
         "ledgerMappingsMatchTimeline": true
       },
       "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
     },
     {
       "id": "age-of-gunpowder",
@@ -717,10 +864,31 @@
         "ledgerMappingsMatchTimeline": true
       },
       "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci"
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
     }
   ],
-  "limitations": "Eight complete sources reviewed; 17 retained refinements; Age of Catastrophe retained verbatim after protected passage rollback. Source review does not imply a rewrite is required. Rendered evidence and individual acceptance remain pending.",
+  "limitations": "Eight articles accepted; seven retained changes, one retained verbatim. No canon amendment.",
   "correctiveMaintenance": [
     {
       "failedCI": 351,
@@ -799,5 +967,16 @@
       ],
       "resolution": "Restored all seven overlapping refinements in their entirety; verified every LE09.1 and LE09.2 protected passage exists verbatim; no test or original approval ledger changes."
     }
-  ]
+  ],
+  "acceptance": {
+    "head": "8638e27e15b3496dffce622cac8bd76912ed4457",
+    "ci": 353,
+    "runId": 48770719918,
+    "visualArtifactId": 16517485893,
+    "screenshots": 64,
+    "directlyInspected": 24,
+    "articles": 8,
+    "automatedBrowserChecks": "passed",
+    "note": "Representative inspection of three screenshot views per article; 64 generated and checked by CI. No blocking defect. Accepted within Phase VII standards; ER11 broader design polish remains."
+  }
 }

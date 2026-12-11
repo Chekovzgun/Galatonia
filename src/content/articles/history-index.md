@@ -13,11 +13,11 @@ The history of the Known World spans the separate ancestral realities, the Amalg
 
 ## Timeline records
 
-The [interactive historical timeline](/Galatonia/history/#timeline) contains 200 historical entries across fifteen eras. Entries may be browsed by era or continuous start-date order, searched by title and description, and filtered by year, people, civilisation and topic. Historical periods may overlap or cross era boundaries.
+The [interactive historical timeline](/Galatonia/history/#timeline) contains 200 historical entries across fifteen eras. Readers can browse entries by era or continuous start-date order, search by title and description, and filter by year, people, civilisation and topic. Historical periods may overlap or cross era boundaries.
 
 B.A. means Before Aurora's Disappearance. A.Di. means Anno Discessionis. There is no year zero. Year-only records do not specify a month or day.
 
-For a regional expansion of the early historical record, see [Pre-imperial Arkos](/Galatonia/articles/pre-imperial-arkos/), including the Castle domains, failed unification projects and Veyrath's imperial consolidation.
+For a regional account of early history, see [Pre-imperial Arkos](/Galatonia/articles/pre-imperial-arkos/), including the Castle domains, failed unification projects and Veyrath's imperial consolidation.
 
 ## Extended chronology
 

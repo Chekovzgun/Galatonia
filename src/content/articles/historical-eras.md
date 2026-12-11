@@ -95,7 +95,7 @@ Daelilai fragments into successor states. Cradle diplomacy gains recognition, Mi
 
 **650 B.A.–1 B.A.**
 
-Demonic threats drive regional coalitions toward collective defence. Aurora forms her alliance, while Oceanic powers fight independently. The Great Wall is constructed, the principal Demonic forces are defeated, and the Great Peace concludes the era.
+Demonic threats drive regional coalitions towards collective defence. Aurora forms her alliance, while Oceanic powers fight independently. The Great Wall is constructed, the principal Demonic forces are defeated, and the Great Peace concludes the era.
 
 [View this era in the interactive timeline](/Galatonia/history/#era-05).
 
@@ -181,4 +181,4 @@ Modern industry and mechanised military competition intensify. The major powers 
 
 ## Chronological conventions
 
-B.A. means Before Aurora's Disappearance; A.Di. means Anno Discessionis. The transition is directly from 1 B.A. to 1 A.Di. The five B.A. eras and ten A.Di. eras encompass overlapping historical developments; individual events may extend beyond the boundaries of an era. The Age of Gunpowder spans 1127–1282 A.Di. The contemporary era is the Modern Age.
+B.A. means Before Aurora's Disappearance; A.Di. means Anno Discessionis. The calendar passes directly from 1 B.A. to 1 A.Di. The five B.A. eras and ten A.Di. eras encompass overlapping historical developments; individual events may extend beyond the boundaries of an era. The Age of Gunpowder spans 1127–1282 A.Di. The contemporary era is the Modern Age.

@@ -314,7 +314,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
@@ -326,7 +326,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
@@ -2510,7 +2510,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
@@ -2594,7 +2594,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
@@ -3314,8 +3314,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-2-review.json"
     },
     {
       "id": "galatonia",
@@ -3326,8 +3326,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-2-review.json"
     },
     {
       "id": "garuda-abstention",
@@ -3470,7 +3470,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
@@ -3554,8 +3554,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-2-review.json"
     },
     {
       "id": "history-index",
@@ -3566,8 +3566,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-2-review.json"
     },
     {
       "id": "human-historical-chronology",
@@ -4526,7 +4526,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
@@ -4586,7 +4586,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
@@ -4922,7 +4922,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {

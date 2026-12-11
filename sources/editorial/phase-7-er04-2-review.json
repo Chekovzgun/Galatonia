@@ -1,0 +1,385 @@
+{
+  "package": "ER04.2",
+  "option": "C",
+  "parent": "8638e27e15b3496dffce622cac8bd76912ed4457",
+  "approvedScope": [
+    "galatonia",
+    "galatonia-in-1762",
+    "historical-eras",
+    "history-index"
+  ],
+  "articleCount": 4,
+  "passageCount": 16,
+  "historicalMappingCount": 32,
+  "timelineEvents": 200,
+  "timelineEras": 15,
+  "protectedPhaseVPassages": 15,
+  "records": [
+    {
+      "id": "galatonia",
+      "path": "src/content/articles/galatonia.md",
+      "baselineBlob": "fc43b83b34edf1a1a58a76f843a6f58203d3cc71",
+      "passages": [
+        {
+          "before": "Aurora's disappearance marks the beginning of recorded history in 1 A.Di. The Misan Republic",
+          "after": "Aurora's disappearance marks the beginning of recorded history in 1 A.Di.\n\nThe Misan Republic",
+          "rationale": "Separate pre-recorded and recorded chronology into coherent paragraphs.",
+          "originalLine": 43,
+          "classification": "editorial expression; facts and qualifications retained"
+        },
+        {
+          "before": "Political boundaries do not necessarily correspond to racial or ethnocultural boundaries.",
+          "after": "Political boundaries do not necessarily coincide with racial or ethnocultural boundaries.",
+          "rationale": "Improve phrasing without changing the relationship.",
+          "originalLine": 49,
+          "classification": "editorial expression; facts and qualifications retained"
+        }
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "650 B.A.",
+          "title": "The Beginning of the Age of Catastrophe",
+          "id": "event-047"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "1 A.Di.",
+          "title": "Aurora's Disappearance",
+          "id": "event-062"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Galatonia is the encyclopaedia title, not an established geographical name; article remains overview of Known World.",
+        "Remove Reference year metadata and storyline framing; preserve existing chronological facts, replace redundant table with selected prose links."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "dateExpressionsIdentical": true,
+        "ledgerMappingsMatchTimeline": true,
+        "protectedPhaseVPassagesPreserved": 0
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Complete source inspected. Exact-text test references and relevant Phase V passage records reviewed; all 15 protected present-world passages retained. Full mandatory CI remains required."
+    },
+    {
+      "id": "galatonia-in-1762",
+      "path": "src/content/articles/galatonia-in-1762.md",
+      "baselineBlob": "e31a99c0f5c6831ef946251d53b75bb06bb32279",
+      "passages": [
+        {
+          "before": "## Geopolitical landscape\n\n\n",
+          "after": "## Geopolitical landscape\n\n",
+          "rationale": "Remove redundant blank line outside protected passage.",
+          "originalLine": 71,
+          "classification": "editorial expression; facts and qualifications retained"
+        },
+        {
+          "before": "five peoples.\n### Loretician Empire",
+          "after": "five peoples.\n\n### Loretician Empire",
+          "rationale": "Separate subsection heading from preceding paragraph.",
+          "originalLine": 74,
+          "classification": "editorial expression; facts and qualifications retained"
+        },
+        {
+          "before": "A hereditary Elven empire established in 567 A.Di. under the Imperial Matriarch from the Lorelei Conclaves, distinguished by its magical and military-industrial traditions.",
+          "after": "The hereditary Elven empire was established in 567 A.Di. under the Imperial Matriarch from the Lorelei Conclaves and is distinguished by its magical and military-industrial traditions.",
+          "rationale": "Repair sentence fragment; preserve foundation, authority and character.",
+          "originalLine": 77,
+          "classification": "editorial expression; facts and qualifications retained"
+        },
+        {
+          "before": "Established in 852 A.Di. following the Third Arkos Civil War (843–851 A.Di.) and Great Settlement (851 A.Di.).",
+          "after": "The Sphere was established in 852 A.Di. following the Third Arkos Civil War (843–851 A.Di.) and Great Settlement (851 A.Di.).",
+          "rationale": "Repair sentence fragment; preserve dates and events.",
+          "originalLine": 83,
+          "classification": "editorial expression; facts and qualifications retained"
+        },
+        {
+          "before": "Established in 761 A.Di. following the Second Demonic Incursion of 751–760 A.Di.",
+          "after": "The Republic was established in 761 A.Di. following the Second Demonic Incursion of 751–760 A.Di.",
+          "rationale": "Repair sentence fragment.",
+          "originalLine": 89,
+          "classification": "editorial expression; facts and qualifications retained"
+        },
+        {
+          "before": "The principal Gnomish representative institution, organised through professional parties and blocs rather than as a conventional territorial nation-state.",
+          "after": "The Parliament is the principal Gnomish representative institution, organised through professional parties and blocs rather than as a conventional territorial nation-state.",
+          "rationale": "Repair sentence fragment, preserve constitutional distinction.",
+          "originalLine": 95,
+          "classification": "editorial expression; facts and qualifications retained"
+        },
+        {
+          "before": "Independent city-states, predominantly subterranean, with surface settlements facilitating diplomacy and trade.",
+          "after": "The independent city-states are predominantly subterranean, with surface settlements facilitating diplomacy and trade.",
+          "rationale": "Repair sentence fragment.",
+          "originalLine": 107,
+          "classification": "editorial expression; facts and qualifications retained"
+        },
+        {
+          "before": "A loose confederation of River Mermaid communities, formally recognised in 1 B.A., whose constituent Matriarchies retain considerable autonomy.",
+          "after": "The Concord is a loose confederation of River Mermaid communities, formally recognised in 1 B.A., whose constituent Matriarchies retain considerable autonomy.",
+          "rationale": "Repair sentence fragment; preserve date and autonomy.",
+          "originalLine": 119,
+          "classification": "editorial expression; facts and qualifications retained"
+        },
+        {
+          "before": "## Technology\n\n\n",
+          "after": "## Technology\n\n",
+          "rationale": "Remove redundant blank line.",
+          "originalLine": 133,
+          "classification": "editorial expression; facts and qualifications retained"
+        },
+        {
+          "before": "Industrial technology coexists with magical disciplines. Dwarven-developed trains and automobiles, propeller-driven aircraft, Gnomish levitation, conventional radio, Aux Letter Senders and Aux Computers coexist.",
+          "after": "Industrial technology coexists with magical disciplines. Examples include Dwarven-developed trains and automobiles, propeller-driven aircraft, Gnomish levitation, conventional radio, Aux Letter Senders and Aux Computers.",
+          "rationale": "Remove repeated verb, preserve complete technology list.",
+          "originalLine": 137,
+          "classification": "editorial expression; facts and qualifications retained"
+        }
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1712 A.Di.",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "id": "event-185"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1756–1761 A.Di.",
+          "title": "The Intensification of Strategic Competition",
+          "id": "event-195"
+        },
+        {
+          "date": "1761 A.Di.",
+          "title": "The Uneasy Peace",
+          "id": "event-199"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Retitle display as The Known World in 1762 A.Di. without changing route; Galatonia remains encyclopaedia title.",
+        "Remove out-of-world Earth comparison and storyline framing; preserve geopolitical and technological descriptions; no inference of ongoing war from historical rivalry.",
+        "Fourteen original historical references retained internally; selected recent events linked in prose."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "dateExpressionsIdentical": true,
+        "ledgerMappingsMatchTimeline": true,
+        "protectedPhaseVPassagesPreserved": 15
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Complete source inspected. Exact-text test references and relevant Phase V passage records reviewed; all 15 protected present-world passages retained. Full mandatory CI remains required."
+    },
+    {
+      "id": "historical-eras",
+      "path": "src/content/articles/historical-eras.md",
+      "baselineBlob": "0a3cfe8c4582061e70cdf51ac195c93b28c8752f",
+      "passages": [
+        {
+          "before": "Demonic threats drive regional coalitions toward collective defence.",
+          "after": "Demonic threats drive regional coalitions towards collective defence.",
+          "rationale": "British usage.",
+          "originalLine": 98,
+          "classification": "editorial expression; facts and qualifications retained"
+        },
+        {
+          "before": "The transition is directly from 1 B.A. to 1 A.Di.",
+          "after": "The calendar passes directly from 1 B.A. to 1 A.Di.",
+          "rationale": "Clarify subject; preserve exact years.",
+          "originalLine": 184,
+          "classification": "editorial expression; facts and qualifications retained"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "withheld": [
+        "Retain all fifteen era names, ranges, counts and summaries, and timeline anchors; remove editorial supersession, storyline and Earth comparison.",
+        "Preserve overlap of historical events without changing source-era assignments."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "dateExpressionsIdentical": true,
+        "ledgerMappingsMatchTimeline": true,
+        "protectedPhaseVPassagesPreserved": 0,
+        "all15EraRowsVerified": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Complete source inspected. Exact-text test references and relevant Phase V passage records reviewed; all 15 protected present-world passages retained. Full mandatory CI remains required."
+    },
+    {
+      "id": "history-index",
+      "path": "src/content/articles/history-index.md",
+      "baselineBlob": "f8f30c7b38b31f84b38e3d118de67a934ac62172",
+      "passages": [
+        {
+          "before": "Entries may be browsed by era or continuous start-date order, searched by title and description, and filtered by year, people, civilisation and topic.",
+          "after": "Readers can browse entries by era or continuous start-date order, search by title and description, and filter by year, people, civilisation and topic.",
+          "rationale": "Active wording; all search and filter options retained.",
+          "originalLine": 16,
+          "classification": "editorial expression; facts and qualifications retained"
+        },
+        {
+          "before": "For a regional expansion of the early historical record, see",
+          "after": "For a regional account of early history, see",
+          "rationale": "Remove development-like phrasing while retaining regional scope and link.",
+          "originalLine": 20,
+          "classification": "editorial expression; facts and qualifications retained"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "withheld": [],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "dateExpressionsIdentical": true,
+        "ledgerMappingsMatchTimeline": true,
+        "protectedPhaseVPassagesPreserved": 0
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Complete source inspected. Exact-text test references and relevant Phase V passage records reviewed; all 15 protected present-world passages retained. Full mandatory CI remains required."
+    }
+  ],
+  "limitations": "No substantive rewriting of protected paragraphs. Historical records guide has no original refinement-ledger article record; baseline source and links retained. Existing exact-text and all other safeguards unchanged. Rendered and CI acceptance pending."
+}

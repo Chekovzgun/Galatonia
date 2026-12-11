@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 0,
-  "articlesRemaining": 434,
+  "articlesFullyReviewed": 8,
+  "articlesRemaining": 426,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -79,7 +79,7 @@
       "cohorts": [
         {
           "id": "ER04.1",
-          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
+          "status": "validated",
           "articles": 8,
           "record": "sources/editorial/phase-7-er04-1-review.json",
           "correction": {
@@ -89,12 +89,18 @@
             ],
             "reason": "Restored protected chronology sentence and seven Phase V passage edits; all previous assertions retained; cohort screenshot capture added",
             "retainedPassages": 17
-          }
+          },
+          "head": "8638e27e15b3496dffce622cac8bd76912ed4457",
+          "ci": 353,
+          "runId": 48770719918,
+          "visualArtifactId": 16517485893,
+          "acceptedArticles": 8
         },
         {
           "id": "ER04.2",
-          "status": "pending",
-          "articles": 4
+          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
+          "articles": 4,
+          "record": "sources/editorial/phase-7-er04-2-review.json"
         },
         {
           "id": "ER04.3",
@@ -156,8 +162,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER04.1 exact-head CI and individual rendered review required before ER04.2; production release separately approved",
-  "visualReview": "ER03 pilot accepted; article-specific visual review and ER11 narrow label/contents polish outstanding",
-  "articlesSourceReviewed": 8,
-  "articlesEdited": 7
+  "approvalGate": "ER04.2 exact-head CI and individual rendered review required before ER04.3; explicit production release approval required",
+  "visualReview": "ER03 and ER04.1 accepted; ER04.2 visual evidence pending; ER11 cosmetic polish outstanding",
+  "articlesSourceReviewed": 12,
+  "articlesEdited": 11
 }
