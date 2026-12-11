@@ -85,8 +85,29 @@
         "expansionLedgerRelationshipsPreserved": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim.",
+      "acceptance": {
+        "validatedHead": "99b0bfbcc9271861ce77fe0b8ad5c222cc5a1f06",
+        "ci": 371,
+        "runId": 48828285409,
+        "visualArtifactId": 16545328046,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in light and dark themes, using paired contact sheets. Manifest: one article heading and no prose tables. No blocking defect observed. Repetitive summary metadata, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "rosenfeld",
@@ -161,8 +182,29 @@
         "expansionLedgerRelationshipsPreserved": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim.",
+      "acceptance": {
+        "validatedHead": "99b0bfbcc9271861ce77fe0b8ad5c222cc5a1f06",
+        "ci": 371,
+        "runId": 48828285409,
+        "visualArtifactId": 16545328046,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in light and dark themes, using paired contact sheets. Manifest: one article heading and no prose tables. No blocking defect observed. Repetitive summary metadata, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "stillbank",
@@ -234,8 +276,29 @@
         "expansionLedgerRelationshipsPreserved": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim.",
+      "acceptance": {
+        "validatedHead": "99b0bfbcc9271861ce77fe0b8ad5c222cc5a1f06",
+        "ci": 371,
+        "runId": 48828285409,
+        "visualArtifactId": 16545328046,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in light and dark themes, using paired contact sheets. Manifest: one article heading and no prose tables. No blocking defect observed. Repetitive summary metadata, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "eisenbruck",
@@ -314,8 +377,29 @@
         "expansionLedgerRelationshipsPreserved": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim.",
+      "acceptance": {
+        "validatedHead": "99b0bfbcc9271861ce77fe0b8ad5c222cc5a1f06",
+        "ci": 371,
+        "runId": 48828285409,
+        "visualArtifactId": 16545328046,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in light and dark themes, using paired contact sheets. Manifest: one article heading and no prose tables. No blocking defect observed. Repetitive summary metadata, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "marenthal",
@@ -385,8 +469,29 @@
         "expansionLedgerRelationshipsPreserved": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim.",
+      "acceptance": {
+        "validatedHead": "99b0bfbcc9271861ce77fe0b8ad5c222cc5a1f06",
+        "ci": 371,
+        "runId": 48828285409,
+        "visualArtifactId": 16545328046,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in light and dark themes, using paired contact sheets. Manifest: one article heading and no prose tables. No blocking defect observed. Repetitive summary metadata, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
     }
   ],
   "atlasPreservation": {
@@ -427,5 +532,16 @@
       "assessment": "Five exact approved city identities and urban paragraphs preserved; corridors remain functional, not surveyed routes."
     }
   ],
-  "limitations": "Source review complete; exact-head CI and rendered acceptance required. The five articles are expansion-ledger entries, not original refinement-ledger historical mapping entries. Existing Phase V files, immutable pilots, atlas, chronology, provenance and validation scripts unchanged. Original map artwork unverified. Frontmatter retained verbatim; repetitive summary wording reserved for ER11."
+  "limitations": "Five major regional cities accepted. Expanded views not individually inspected. Original master map artwork unverified; ER11 summary and shared presentation polish outstanding.",
+  "acceptance": {
+    "head": "99b0bfbcc9271861ce77fe0b8ad5c222cc5a1f06",
+    "ci": 371,
+    "runId": 48828285409,
+    "visualArtifactId": 16545328046,
+    "screenshots": 40,
+    "directlyInspected": 20,
+    "articles": 5,
+    "automatedBrowserChecks": "passed",
+    "note": "All 20 default viewports inspected in ten light/dark pairs. 20 expanded views archived, not individually inspected. Manifest: five article headings, no prose tables. Archive contained 240 PNGs in total, including 200 immutable comparative screenshots."
+  }
 }

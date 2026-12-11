@@ -2678,8 +2678,8 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-6-review.json"
     },
     {
       "id": "celene-arkwright",
@@ -2978,7 +2978,7 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er06-5-review.json"
     },
     {
@@ -4142,7 +4142,7 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er06-5-review.json"
     },
     {
@@ -4418,7 +4418,7 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er06-5-review.json"
     },
     {
@@ -4658,8 +4658,8 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-6-review.json"
     },
     {
       "id": "river-mermaids",
@@ -4682,7 +4682,7 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er06-5-review.json"
     },
     {
@@ -4838,7 +4838,7 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er06-5-review.json"
     },
     {
@@ -5090,8 +5090,8 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-6-review.json"
     },
     {
       "id": "valour-barracks",
@@ -5126,8 +5126,8 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-6-review.json"
     },
     {
       "id": "veyrath-system",
@@ -5186,8 +5186,8 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-6-review.json"
     },
     {
       "id": "world-tree-worship",

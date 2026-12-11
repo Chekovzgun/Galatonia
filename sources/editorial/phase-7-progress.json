@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 61,
-  "articlesRemaining": 373,
+  "articlesFullyReviewed": 66,
+  "articlesRemaining": 368,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -332,20 +332,29 @@
           "id": "ER06.5",
           "title": "Major Archonian regional cities",
           "articles": 5,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er06-5-review.json",
           "sourceReviewedArticles": 5,
           "sourceChanges": 5,
-          "retainedPassages": 10
+          "retainedPassages": 10,
+          "head": "99b0bfbcc9271861ce77fe0b8ad5c222cc5a1f06",
+          "ci": 371,
+          "runId": 48828285409,
+          "visualArtifactId": 16545328046,
+          "acceptedArticles": 5
         },
         {
           "id": "ER06.6",
           "title": "Other named Archonian settlements",
           "articles": 5,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er06-6-review.json",
+          "sourceReviewedArticles": 5,
+          "sourceChanges": 5,
+          "retainedPassages": 10
         }
       ],
-      "acceptedArticles": 14
+      "acceptedArticles": 19
     },
     {
       "id": "ER07",
@@ -387,8 +396,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER06.5 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER05 and ER06.1–ER06.4 accepted; ER06.5 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 66,
-  "articlesEdited": 59
+  "approvalGate": "Verify ER06.6 exact-head CI and rendered evidence before acceptance and ER06 consolidation; explicit production release approval required",
+  "visualReview": "ER03–ER05 and ER06.1–ER06.5 accepted; ER06.6 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 71,
+  "articlesEdited": 64
 }
