@@ -2726,3 +2726,24 @@ assert.match(as02171,/burden of proving guilt beyond reasonable doubt/);
 for(const id of as02173Record.revisedArticles)assert.match(await sourceArticle(id),/(?:without|does not employ) citizen juries/);
 assert.equal(as02173Record.masterTimelineChanges,0);
 assert.equal(as02173Record.atlasChanges,0);
+
+// AS02.17.4 — uniform law with individualised sentencing.
+const as02174Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-criminal-sentencing.json',import.meta.url),'utf8'));
+assert.equal(as02174Record.approvedOption,'C');
+assert.equal(as02174Record.uniformStatutoryFramework,true);
+assert.equal(as02174Record.individualisedJudicialDiscretion,true);
+assert.equal(as02174Record.raceAloneAggravatingOrMitigating,false);
+assert.equal(as02174Record.raceBasedSentencingTables,false);
+assert.equal(as02174Record.reasonedSentences,true);
+assert.equal(as02174Record.appellateReview,true);
+assert.equal(as02174Record.independentNonjudicialSentenceIncrease,false);
+assert.equal(as02174Record.objectives.length,5);
+assert.equal(as02174Record.sentences.length,7);
+for(const row of [...as02174Record.objectives,...as02174Record.sentences])assert.ok(as02161.includes('| '+row.name+' | '+row.purpose+' |'));
+assert.match(as02161,/Race alone cannot constitute an aggravating or mitigating circumstance/);
+assert.match(as02161,/Separate race-based sentencing tables are not employed/);
+assert.match(as02161,/Judges must provide reasons for their sentences/);
+assert.match(as02161,/Neither prosecutors nor correctional authorities may independently increase a judicial sentence/);
+for(const id of as02174Record.revisedArticles)assert.match(await sourceArticle(id),/uniform statutory sentencing framework applicable to all races/);
+assert.equal(as02174Record.masterTimelineChanges,0);
+assert.equal(as02174Record.atlasChanges,0);

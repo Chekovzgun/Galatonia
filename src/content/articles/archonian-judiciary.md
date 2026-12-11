@@ -78,7 +78,31 @@ Criminal trials observe the following fundamental safeguards:
 - Protection against coerced confessions.
 - Access to lawful appellate proceedings.
 
-The allocation of particular offences among courts, the number of judges required for individual criminal trials, detailed evidentiary rules, sentencing categories and exceptional proceedings remain unspecified. Existing Supreme Court appellate and constitutional procedures remain distinct from the organisation of criminal trials at first instance.
+The allocation of particular offences among courts, the number of judges required for individual criminal trials, detailed evidentiary rules and exceptional proceedings remain unspecified. Existing Supreme Court appellate and constitutional procedures remain distinct from the organisation of criminal trials at first instance.
+
+## Criminal sentencing
+
+The Archon Sphere maintains a uniform statutory sentencing framework applicable to all races. Within statutory limits, judges may consider relevant personal circumstances and the practical severity of punishment for the individual. Race alone cannot constitute an aggravating or mitigating circumstance. Separate race-based sentencing tables are not employed.
+
+| Sentencing objective | Purpose |
+| --- | --- |
+| Accountability | Punishment proportionate to the severity of the offence |
+| Public protection | Protection of society from individuals who pose a continuing danger |
+| Deterrence | Discouragement of criminal conduct |
+| Rehabilitation | Reintegration into lawful civilian society where possible |
+| Restitution | Compensation or restoration for harm suffered by victims |
+
+| Sentence | General purpose |
+| --- | --- |
+| Judicial reprimand | Minor offences |
+| Financial penalty | Punitive fines |
+| Restitution order | Compensation for harm |
+| Compulsory community service | Non-custodial punishment |
+| Supervised release | Conditional liberty under supervision |
+| Fixed-term imprisonment | Custodial punishment |
+| Life imprisonment | Indefinite incarceration for particularly serious offences |
+
+Judges must provide reasons for their sentences, which remain subject to lawful appellate review. Neither prosecutors nor correctional authorities may independently increase a judicial sentence. Precise statutory sentencing ranges, treatment of lifespan disparities, parole eligibility and the question of capital punishment remain unspecified.
 
 ## Judicial appointments and independence
 

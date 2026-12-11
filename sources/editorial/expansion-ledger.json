@@ -4885,6 +4885,10 @@
         {
           "source": "Author approval, AS02.17.3",
           "decision": "Option A: professional judicial adjudication for criminal trials; qualified judges determine guilt and impose lawful sentences, without citizen juries. General safeguards applicable regardless of trial model retained: presumption of innocence, prosecution burden of proof beyond reasonable doubt, legal representation, examination and challenge of evidence, silence not itself establishing guilt, protection against coerced confessions, lawful appellate proceedings. Proposed mixed and jury-based systems, jury composition and jury voting thresholds not adopted."
+        },
+        {
+          "source": "Author approval, AS02.17.4",
+          "decision": "Option C: uniform statutory sentencing framework for all races, with relevant individual circumstances and practical severity considered within statutory limits. Race alone cannot aggravate or mitigate; no separate race-based sentencing tables. Objectives: accountability, public protection, deterrence, rehabilitation, restitution. Categories: judicial reprimand, financial penalty, restitution order, compulsory community service, supervised release, fixed-term imprisonment, life imprisonment. Judges provide reasons; lawful appeal; neither prosecutors nor correctional authorities independently increase judicial sentences."
         }
       ],
       "withheld": [
@@ -5099,10 +5103,14 @@
         {
           "source": "Author approval, AS02.17.3",
           "decision": "Option A: professional judicial adjudication for criminal trials; qualified judges determine guilt and impose lawful sentences, without citizen juries. General safeguards applicable regardless of trial model retained: presumption of innocence, prosecution burden of proof beyond reasonable doubt, legal representation, examination and challenge of evidence, silence not itself establishing guilt, protection against coerced confessions, lawful appellate proceedings. Proposed mixed and jury-based systems, jury composition and jury voting thresholds not adopted."
+        },
+        {
+          "source": "Author approval, AS02.17.4",
+          "decision": "Option C: uniform statutory sentencing framework for all races, with relevant individual circumstances and practical severity considered within statutory limits. Race alone cannot aggravate or mitigate; no separate race-based sentencing tables. Objectives: accountability, public protection, deterrence, rehabilitation, restitution. Categories: judicial reprimand, financial penalty, restitution order, compulsory community service, supervised release, fixed-term imprisonment, life imprisonment. Judges provide reasons; lawful appeal; neither prosecutors nor correctional authorities independently increase judicial sentences."
         }
       ],
       "withheld": [
-        "Tribunal roster appointments, appeal procedures, detailed sanctions and procedures, commissioner misconduct, remaining recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, detailed prosecutorial safeguards and remaining criminal procedures, including trial jurisdiction and bench composition, broader civil rights, military justice and historical implementation remain open."
+        "Tribunal roster appointments, appeal procedures, detailed sanctions and procedures, commissioner misconduct, remaining recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, detailed prosecutorial safeguards and remaining criminal procedures, including trial jurisdiction, bench composition, detailed sentencing ranges, treatment of lifespan disparities, parole and capital punishment, broader civil rights, military justice and historical implementation remain open."
       ]
     },
     "judicial-appointments-commission": {
@@ -5190,10 +5198,14 @@
         {
           "source": "Author approval, AS02.17.3",
           "decision": "Option A: professional judicial adjudication for criminal trials; qualified judges determine guilt and impose lawful sentences, without citizen juries. General safeguards applicable regardless of trial model retained: presumption of innocence, prosecution burden of proof beyond reasonable doubt, legal representation, examination and challenge of evidence, silence not itself establishing guilt, protection against coerced confessions, lawful appellate proceedings. Proposed mixed and jury-based systems, jury composition and jury voting thresholds not adopted."
+        },
+        {
+          "source": "Author approval, AS02.17.4",
+          "decision": "Option C: uniform statutory sentencing framework for all races, with relevant individual circumstances and practical severity considered within statutory limits. Race alone cannot aggravate or mitigate; no separate race-based sentencing tables. Objectives: accountability, public protection, deterrence, rehabilitation, restitution. Categories: judicial reprimand, financial penalty, restitution order, compulsory community service, supervised release, fixed-term imprisonment, life imprisonment. Judges provide reasons; lawful appeal; neither prosecutors nor correctional authorities independently increase judicial sentences."
         }
       ],
       "withheld": [
-        "Precise independent removal procedure, detailed prosecutorial review mechanisms, detailed criminal evidentiary rules, qualifications and case allocation details, remaining criminal trial and appeal procedures, sentencing, correctional policies, locations, foundation date and historical stages remain open."
+        "Precise independent removal procedure, detailed prosecutorial review mechanisms, detailed criminal evidentiary rules, qualifications and case allocation details, remaining criminal trial and appeal procedures, detailed sentencing ranges, correctional policies, locations, foundation date and historical stages remain open."
       ]
     }
   },
@@ -6715,6 +6727,24 @@
       ],
       "withheld": [
         "Allocation of offences among courts, number and composition of trial judges for particular proceedings, detailed evidentiary rules, pretrial and exceptional procedures, detailed appeal routes, sentencing and correctional policies, broader civil rights, citizenship and military justice, historical implementation remain open."
+      ]
+    },
+    "AS02.17.4": {
+      "newArticles": [],
+      "revisedArticles": [
+        "archonian-judiciary",
+        "archonian-public-prosecution-service",
+        "archon-sphere",
+        "archonian-civilian-government"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.17.4",
+          "decision": "Option C: uniform statutory sentencing framework for all races, with relevant individual circumstances and practical severity considered within statutory limits. Race alone cannot aggravate or mitigate; no separate race-based sentencing tables. Objectives: accountability, public protection, deterrence, rehabilitation, restitution. Categories: judicial reprimand, financial penalty, restitution order, compulsory community service, supervised release, fixed-term imprisonment, life imprisonment. Judges provide reasons; lawful appeal; neither prosecutors nor correctional authorities independently increase judicial sentences."
+        }
+      ],
+      "withheld": [
+        "Precise statutory sentencing ranges, specific treatment of lifespan disparities, parole eligibility, capital punishment, correctional organisation, detailed trial and appellate procedures, and historical implementation remain open."
       ]
     }
   }
