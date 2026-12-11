@@ -4735,7 +4735,8 @@
         "archonian-civil-service",
         "archonian-constabulary",
         "directorate-of-state-intelligence",
-        "archonian-judiciary"
+        "archonian-judiciary",
+        "judicial-appointments-commission"
       ],
       "workPackage": "AS02.14.2 — mixed representation and mandatory ratios",
       "sources": [
@@ -4774,6 +4775,10 @@
         {
           "source": "Author approval, AS02.16.4",
           "decision": "Option C: Supreme Court comprises fifteen judges with three seats (20%) for each of the five recognised racial communities: Humans, Ordinary Elves, High Elves, Dwarves and Gnomes. All judges have equal judicial authority and are not racial or political delegates. Subordinate judicial appointments are merit-based without mandatory numerical quotas, with an institutional commitment towards balanced representation. Judicial Appointments Commission must include all five communities; exact membership remains open."
+        },
+        {
+          "source": "Author approval, AS02.16.5",
+          "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
         }
       ],
       "withheld": [
@@ -4817,7 +4822,8 @@
         "archonian-constabulary",
         "directorate-of-state-intelligence",
         "archonian-territorial-government",
-        "archonian-judiciary"
+        "archonian-judiciary",
+        "judicial-appointments-commission"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -4836,6 +4842,10 @@
         {
           "source": "Author approval, AS02.16.4",
           "decision": "Option C: Supreme Court comprises fifteen judges with three seats (20%) for each of the five recognised racial communities: Humans, Ordinary Elves, High Elves, Dwarves and Gnomes. All judges have equal judicial authority and are not racial or political delegates. Subordinate judicial appointments are merit-based without mandatory numerical quotas, with an institutional commitment towards balanced representation. Judicial Appointments Commission must include all five communities; exact membership remains open."
+        },
+        {
+          "source": "Author approval, AS02.16.5",
+          "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
         }
       ],
       "withheld": [
@@ -4978,7 +4988,8 @@
         "archonian-civilian-government",
         "archonian-territorial-government",
         "archonian-constabulary",
-        "great-settlement"
+        "great-settlement",
+        "judicial-appointments-commission"
       ],
       "workPackage": "AS02.16.1 — independent unified judiciary",
       "sources": [
@@ -4997,10 +5008,34 @@
         {
           "source": "Author approval, AS02.16.4",
           "decision": "Option C: Supreme Court comprises fifteen judges with three seats (20%) for each of the five recognised racial communities: Humans, Ordinary Elves, High Elves, Dwarves and Gnomes. All judges have equal judicial authority and are not racial or political delegates. Subordinate judicial appointments are merit-based without mandatory numerical quotas, with an institutional commitment towards balanced representation. Judicial Appointments Commission must include all five communities; exact membership remains open."
+        },
+        {
+          "source": "Author approval, AS02.16.5",
+          "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
         }
       ],
       "withheld": [
-        "Commission membership numbers, professional categories and selection procedures, qualifications, Supreme Court confirmation threshold, court leadership and voting procedures, detailed removal and discipline, retirement requirements, staggering, vacancies and incomplete terms, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
+        "Commission appointment and internal procedures, detailed qualifications, Supreme Court confirmation threshold, court leadership and voting procedures, detailed removal and discipline, retirement requirements, staggering, vacancies and incomplete terms, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
+      ]
+    },
+    "judicial-appointments-commission": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-judiciary",
+        "matriarch-council",
+        "archon-sphere",
+        "archonian-civilian-government"
+      ],
+      "workPackage": "AS02.16.5 — mixed professional Judicial Appointments Commission",
+      "sources": [
+        {
+          "source": "Author approval, AS02.16.5",
+          "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
+        }
+      ],
+      "withheld": [
+        "Commissioner nomination and appointment mechanism, detailed qualifications, chairmanship, voting, vacancy and staggering procedures, removal and detailed disciplinary powers, Supreme Court confirmation threshold and leadership, court procedures, civil rights, military justice, founding date and historical stages remain open."
       ]
     }
   },
@@ -6351,6 +6386,26 @@
       ],
       "withheld": [
         "Commission membership numbers, professional categories and selection procedures, qualifications, Supreme Court confirmation threshold, court leadership and voting procedures, detailed removal and discipline, retirement requirements, staggering, vacancies and incomplete terms, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
+      ]
+    },
+    "AS02.16.5": {
+      "newArticles": [
+        "judicial-appointments-commission"
+      ],
+      "revisedArticles": [
+        "archonian-judiciary",
+        "matriarch-council",
+        "archon-sphere",
+        "archonian-civilian-government"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.16.5",
+          "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
+        }
+      ],
+      "withheld": [
+        "Commissioner nomination and appointment mechanism, detailed qualifications, chairmanship, voting, vacancy and staggering procedures, removal and detailed disciplinary powers, Supreme Court confirmation threshold and leadership, court procedures, civil rights, military justice, founding date and historical stages remain open."
       ]
     }
   }

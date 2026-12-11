@@ -1,0 +1,59 @@
+---
+title: "Judicial Appointments Commission"
+summary: "The independent fifteen-member professional institution responsible for judicial appointments, nominations, qualifications and ethical standards in the Archon Sphere."
+section: organisations
+status: canon
+infobox:
+  "Polity": "Archon Sphere"
+  "Institution": "Independent professional commission"
+  "Membership": "15 commissioners"
+  "Representation": "Three members from each of five recognised racial communities"
+  "Term": "Six years, non-renewable"
+related:
+  - archonian-judiciary
+  - matriarch-council
+  - archon-sphere
+  - archonian-civilian-government
+---
+The **Judicial Appointments Commission** is an independent institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/) responsible for recruitment, appointments and professional standards within the [Archonian judiciary](/Galatonia/articles/archonian-judiciary/). It directly appoints and promotes subordinate judges and nominates Supreme Court candidates for confirmation by the [Matriarch Council](/Galatonia/articles/matriarch-council/). It does not exercise adjudicative authority.
+
+## Membership
+
+The Commission comprises fifteen commissioners drawn from the judiciary, legal profession, legal scholarship and independent civic life.
+
+| Professional category | Members |
+| --- | ---: |
+| Serving or former judges | 5 |
+| Legal practitioners | 5 |
+| Legal scholars | 3 |
+| Independent civic representatives | 2 |
+| **Total** | **15** |
+
+Its composition must concurrently satisfy equal racial representation.
+
+| Racial community | Members | Share |
+| --- | ---: | ---: |
+| Humans | 3 | 20% |
+| Ordinary Elves | 3 | 20% |
+| High Elves | 3 | 20% |
+| Dwarves | 3 | 20% |
+| Gnomes | 3 | 20% |
+| **Total** | **15** | **100%** |
+
+These professional and racial allocations apply to the same fifteen seats rather than separate membership pools. Commissioners serve six-year non-renewable terms.
+
+## Responsibilities
+
+The Commission assesses judicial candidates, administers professional qualifications and maintains judicial professional and ethical standards. It appoints and promotes judges of the Municipal Courts, District Courts and Territorial Courts of Appeal. It nominates qualified candidates for the Supreme Court, whose appointments require Council confirmation.
+
+It monitors racial representation without compromising professional competence. Supreme Court nominations must comply with the court's mandatory racial allocations, whereas subordinate judicial appointments remain merit-based without mandatory numerical quotas.
+
+The Commission investigates allegations of judicial misconduct and refers serious cases to an independent disciplinary process. The precise powers, procedures and institutional arrangements for discipline remain unspecified.
+
+## Independence and safeguards
+
+The Archon, serving Matriarch councillors and departmental officials exercising executive authority cannot concurrently serve as commissioners. The Commission is distinct from the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/) and its executive departmental appointment system.
+
+Commissioners cannot participate in decisions concerning their own judicial appointments. The Commission cannot direct court rulings, reverse judicial decisions or determine the outcome of individual cases. Its responsibility for judicial appointments and professional standards does not confer appellate or constitutional authority.
+
+The appointment mechanism for commissioners, their specific qualifications, chairmanship, voting procedures, vacancies and term staggering, removal procedures and the detailed powers of the independent disciplinary process remain unspecified. The foundation date and historical stages of institutional development have not yet been established.

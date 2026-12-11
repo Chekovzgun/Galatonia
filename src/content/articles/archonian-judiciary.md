@@ -16,6 +16,7 @@ related:
   - archonian-territorial-government
   - archonian-constabulary
   - great-settlement
+  - judicial-appointments-commission
 ---
 The **Archonian judiciary** is the independent unified national court system of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It culminates in a Supreme Court with authority over ordinary appeals and constitutional interpretation. Courts exercise adjudicative authority distinct from the legislative functions of the [Matriarch Council](/Galatonia/articles/matriarch-council/) and the executive responsibilities of the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/).
 
@@ -78,6 +79,8 @@ The Supreme Court comprises fifteen judges, with three seats allocated to each o
 
 All Supreme Court judges exercise equal judicial authority irrespective of ancestry. They are not delegates or political representatives of their racial communities. The racial allocations distinguish the composition of the court from the professional suitability required for judicial appointment.
 
-Subordinate judicial appointments remain merit-based without mandatory numerical quotas, alongside an institutional commitment towards balanced representation. The Judicial Appointments Commission must include all five recognised communities, although its precise membership and selection procedures remain unspecified.
+Subordinate judicial appointments remain merit-based without mandatory numerical quotas, alongside an institutional commitment towards balanced representation. The Judicial Appointments Commission must include all five recognised communities, with three commissioners from each community. The [Judicial Appointments Commission](/Galatonia/articles/judicial-appointments-commission/) comprises fifteen members: five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives. These professional and racial allocations apply concurrently. Commissioners serve six-year non-renewable terms.
 
-The Commission's detailed composition and selection procedures, Supreme Court confirmation threshold, court leadership and voting procedures, grounds and procedures for removal and discipline, specialised chambers, detailed review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.
+The Commission maintains professional qualifications and ethical standards, investigates allegations of judicial misconduct and refers serious cases to an independent disciplinary process. It appoints and promotes subordinate judges and nominates Supreme Court candidates. Commissioners cannot participate in decisions concerning their own judicial appointments. The Archon, serving councillors and departmental officials exercising executive authority cannot concurrently serve on the Commission. It cannot direct or reverse judicial rulings or determine individual case outcomes.
+
+The Commission's appointment mechanism and detailed disciplinary powers, Supreme Court confirmation threshold, court leadership and voting procedures, grounds and procedures for removal and discipline, specialised chambers, detailed review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.

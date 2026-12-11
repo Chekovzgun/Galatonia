@@ -2523,3 +2523,24 @@ assert.match(as02161,/Judicial Appointments Commission must include all five rec
 for(const id of as02164Record.revisedArticles)assert.match(await sourceArticle(id),/fifteen judges|fifteen seats/);
 assert.equal(as02164Record.masterTimelineChanges,0);
 assert.equal(as02164Record.atlasChanges,0);
+
+// AS02.16.5 — mixed professional Commission with concurrent equal community representation.
+const as02165=await sourceArticle('judicial-appointments-commission');
+const as02165Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-judicial-appointments-commission.json',import.meta.url),'utf8'));
+assert.equal(as02165Record.professionalSeats.length,4);
+assert.equal(as02165Record.professionalSeats.reduce((n,x)=>n+x.seats,0),15);
+assert.deepEqual(as02165Record.professionalSeats.map(x=>x.seats),[5,5,3,2]);
+for(const row of as02165Record.professionalSeats)assert.ok(as02165.includes('| '+row.category+' | '+row.seats+' |'));
+assert.equal(as02165Record.communitySeats.length,5);
+assert.equal(as02165Record.communitySeats.reduce((n,x)=>n+x.seats,0),15);
+for(const row of as02165Record.communitySeats){assert.equal(row.seats,3);assert.equal(row.share,20);assert.ok(as02165.includes('| '+row.community+' | 3 | 20% |'));}
+assert.equal(as02165Record.termYears,6);
+assert.equal(as02165Record.renewable,false);
+assert.match(as02165,/six-year non-renewable terms/);
+assert.match(as02165,/refers serious cases to an independent disciplinary process/);
+assert.match(as02165,/cannot concurrently serve as commissioners/);
+assert.match(as02165,/cannot participate in decisions concerning their own judicial appointments/);
+assert.match(as02165,/cannot direct court rulings, reverse judicial decisions or determine the outcome of individual cases/);
+for(const id of as02165Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/judicial-appointments-commission/'));
+assert.equal(as02165Record.masterTimelineChanges,0);
+assert.equal(as02165Record.atlasChanges,0);
