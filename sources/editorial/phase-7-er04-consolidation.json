@@ -1,0 +1,179 @@
+{
+  "package": "ER04",
+  "status": "validated",
+  "option": "C",
+  "validatedHead": "b9a59a88b67825354f53c06da8d1ab25bc95362b",
+  "ci": 357,
+  "runId": 48774651368,
+  "articlesAccepted": 22,
+  "articlesWithEdits": 20,
+  "articlesRetainedVerbatim": 2,
+  "passageRefinements": 47,
+  "recordedHistoricalMappingsAndOccurrences": 787,
+  "masterEvents": 200,
+  "racialEventOccurrences": 475,
+  "uniqueHistoricalEvents": 200,
+  "historicalEras": 15,
+  "cohortScreenshots": 176,
+  "reviewRecords": [
+    "sources/editorial/phase-7-er04-1-review.json",
+    "sources/editorial/phase-7-er04-2-review.json",
+    "sources/editorial/phase-7-er04-3-review.json",
+    "sources/editorial/phase-7-er04-4-master-review.json",
+    "sources/editorial/phase-7-er04-4-racial-review.json"
+  ],
+  "scores": [
+    {
+      "id": "the-amalgamation",
+      "score": 92,
+      "ci": 353,
+      "canonPass": true
+    },
+    {
+      "id": "racial-interpretations-of-the-amalgamation",
+      "score": 96,
+      "ci": 353,
+      "canonPass": true
+    },
+    {
+      "id": "pre-recorded-history",
+      "score": 95,
+      "ci": 353,
+      "canonPass": true
+    },
+    {
+      "id": "great-human-diaspora",
+      "score": 95,
+      "ci": 353,
+      "canonPass": true
+    },
+    {
+      "id": "age-of-catastrophe",
+      "score": 92,
+      "ci": 353,
+      "canonPass": true
+    },
+    {
+      "id": "aurora",
+      "score": 96,
+      "ci": 353,
+      "canonPass": true
+    },
+    {
+      "id": "beginning-of-recorded-history",
+      "score": 96,
+      "ci": 353,
+      "canonPass": true
+    },
+    {
+      "id": "age-of-gunpowder",
+      "score": 96,
+      "ci": 353,
+      "canonPass": true
+    },
+    {
+      "id": "galatonia",
+      "score": 94,
+      "ci": 354,
+      "canonPass": true
+    },
+    {
+      "id": "galatonia-in-1762",
+      "score": 92,
+      "ci": 354,
+      "canonPass": true
+    },
+    {
+      "id": "historical-eras",
+      "score": 96,
+      "ci": 354,
+      "canonPass": true
+    },
+    {
+      "id": "history-index",
+      "score": 97,
+      "ci": 354,
+      "canonPass": true
+    },
+    {
+      "id": "concordant-calendar",
+      "score": 95,
+      "ci": 355,
+      "canonPass": true
+    },
+    {
+      "id": "dating-conventions",
+      "score": 97,
+      "ci": 355,
+      "canonPass": true
+    },
+    {
+      "id": "months-of-the-year",
+      "score": 97,
+      "ci": 355,
+      "canonPass": true
+    },
+    {
+      "id": "days-of-the-week",
+      "score": 96,
+      "ci": 355,
+      "canonPass": true
+    },
+    {
+      "id": "master-historical-chronology",
+      "score": 94,
+      "ci": 356,
+      "canonPass": true
+    },
+    {
+      "id": "elven-historical-chronology",
+      "score": 94,
+      "ci": 357,
+      "canonPass": true
+    },
+    {
+      "id": "human-historical-chronology",
+      "score": 94,
+      "ci": 357,
+      "canonPass": true
+    },
+    {
+      "id": "gnomish-historical-chronology",
+      "score": 94,
+      "ci": 357,
+      "canonPass": true
+    },
+    {
+      "id": "dwarven-historical-chronology",
+      "score": 94,
+      "ci": 357,
+      "canonPass": true
+    },
+    {
+      "id": "mermaid-historical-chronology",
+      "score": 94,
+      "ci": 357,
+      "canonPass": true
+    }
+  ],
+  "previousCorrectiveCI": [
+    351,
+    352
+  ],
+  "preservation": "All approved canonical records, event order, dates, calendar, provenance, protected passages, relationships, original validations and assets unchanged. Exact-text protections restored during ER04.1; no safeguards weakened. All later cohorts passed on first run.",
+  "limitations": [
+    "No exhaustive full-height pixel inspection of chronologies; representative visual samples used alongside full browser regression.",
+    "Protected wording retained even when diagnostics suggest stylistic refinements.",
+    "Long contents navigation, introduction overlap and occasional infobox wrapping reserved for ER11.",
+    "Production remains unchanged; separate release approval required."
+  ],
+  "counters": {
+    "articlesFullyReviewed": 22,
+    "articlesSourceReviewed": 22,
+    "articlesEdited": 20,
+    "articlesRemaining": 412,
+    "packagesValidated": 4,
+    "newCodices": 0,
+    "canonAmendments": 0
+  }
+}

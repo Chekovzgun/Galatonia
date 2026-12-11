@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 17,
-  "articlesRemaining": 417,
+  "articlesFullyReviewed": 22,
+  "articlesRemaining": 412,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -74,7 +74,7 @@
     },
     {
       "id": "ER04",
-      "status": "in-progress",
+      "status": "validated",
       "option": "C",
       "cohorts": [
         {
@@ -120,10 +120,10 @@
         },
         {
           "id": "ER04.4",
-          "status": "in-progress",
+          "status": "validated",
           "articles": 6,
           "sourceReviewedArticles": 6,
-          "acceptedArticles": 1,
+          "acceptedArticles": 6,
           "subcohorts": [
             {
               "id": "ER04.4-master",
@@ -139,18 +139,34 @@
             },
             {
               "id": "ER04.4-racial",
-              "status": "edited-awaiting-exact-head-ci-and-rendered-review",
+              "status": "validated",
               "articles": 5,
               "record": "sources/editorial/phase-7-er04-4-racial-review.json",
-              "sourceChanges": 5
+              "sourceChanges": 5,
+              "head": "b9a59a88b67825354f53c06da8d1ab25bc95362b",
+              "ci": 357,
+              "runId": 48774651368,
+              "visualArtifactId": 16518595683,
+              "acceptedArticles": 5
             }
-          ]
+          ],
+          "head": "b9a59a88b67825354f53c06da8d1ab25bc95362b",
+          "ci": 357,
+          "runId": 48774651368
         }
-      ]
+      ],
+      "head": "b9a59a88b67825354f53c06da8d1ab25bc95362b",
+      "ci": 357,
+      "runId": 48774651368,
+      "acceptedArticles": 22,
+      "consolidationRecord": "sources/editorial/phase-7-er04-consolidation.json"
     },
     {
       "id": "ER05",
-      "status": "pending"
+      "status": "proposed-awaiting-author-approval",
+      "proposal": "sources/editorial/phase-7-er05-proposal.json",
+      "articles": 25,
+      "recommendedOption": "C"
     },
     {
       "id": "ER06",
@@ -196,8 +212,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER04.4 racial chronology exact-head CI and rendered acceptance required before ER04 consolidation and ER05; explicit production release approval required",
-  "visualReview": "ER03, ER04.1–ER04.3 and master chronology accepted; five racial chronologies pending rendered evidence; ER11 shared presentation polish outstanding",
+  "approvalGate": "ER05 author approval required; verify exact-head consolidation CI before ER05 implementation; explicit production release approval required",
+  "visualReview": "ER03 and all ER04 cohorts accepted; shared long-contents, introduction overlap and infobox label wrapping remain ER11 polish",
   "articlesSourceReviewed": 22,
   "articlesEdited": 20
 }

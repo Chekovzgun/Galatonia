@@ -1391,8 +1391,29 @@
         "approvedEvent200AdaptationPreserved": true,
         "canonicalDataAndProvenanceUnchanged": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and approved event selection compared against canonical records. Only navigational introduction grammar refined; no changes to historical event text or relationships. Exact-head CI and rendered evidence outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and approved event selection compared against canonical records. Only navigational introduction grammar refined; no changes to historical event text or relationships. Exact-head CI and rendered evidence outstanding.",
+      "acceptance": {
+        "validatedHead": "b9a59a88b67825354f53c06da8d1ab25bc95362b",
+        "ci": 357,
+        "runId": 48774651368,
+        "visualArtifactId": 16518595683,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 15,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 94,
+        "canonPass": true,
+        "judgement": "Complete event-by-event source preservation and exact-head CI passed. Direct inspection of four default viewport screenshots (1440 and 390 pixels, both themes) and five representative vertical crops from expanded 390px dark screenshot for this article. No blocking defect observed. Long contents navigation, introductory overlap and occasional infobox label wrapping remain ER11 polish; protected event descriptions retained."
+      }
     },
     {
       "id": "human-historical-chronology",
@@ -2822,8 +2843,29 @@
         "approvedEvent200AdaptationPreserved": true,
         "canonicalDataAndProvenanceUnchanged": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and approved event selection compared against canonical records. Only navigational introduction grammar refined; no changes to historical event text or relationships. Exact-head CI and rendered evidence outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and approved event selection compared against canonical records. Only navigational introduction grammar refined; no changes to historical event text or relationships. Exact-head CI and rendered evidence outstanding.",
+      "acceptance": {
+        "validatedHead": "b9a59a88b67825354f53c06da8d1ab25bc95362b",
+        "ci": 357,
+        "runId": 48774651368,
+        "visualArtifactId": 16518595683,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 15,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 94,
+        "canonPass": true,
+        "judgement": "Complete event-by-event source preservation and exact-head CI passed. Direct inspection of four default viewport screenshots (1440 and 390 pixels, both themes) and five representative vertical crops from expanded 390px dark screenshot for this article. No blocking defect observed. Long contents navigation, introductory overlap and occasional infobox label wrapping remain ER11 polish; protected event descriptions retained."
+      }
     },
     {
       "id": "gnomish-historical-chronology",
@@ -3992,8 +4034,29 @@
         "approvedEvent200AdaptationPreserved": true,
         "canonicalDataAndProvenanceUnchanged": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and approved event selection compared against canonical records. Only navigational introduction grammar refined; no changes to historical event text or relationships. Exact-head CI and rendered evidence outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and approved event selection compared against canonical records. Only navigational introduction grammar refined; no changes to historical event text or relationships. Exact-head CI and rendered evidence outstanding.",
+      "acceptance": {
+        "validatedHead": "b9a59a88b67825354f53c06da8d1ab25bc95362b",
+        "ci": 357,
+        "runId": 48774651368,
+        "visualArtifactId": 16518595683,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 15,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 94,
+        "canonPass": true,
+        "judgement": "Complete event-by-event source preservation and exact-head CI passed. Direct inspection of four default viewport screenshots (1440 and 390 pixels, both themes) and five representative vertical crops from expanded 390px dark screenshot for this article. No blocking defect observed. Long contents navigation, introductory overlap and occasional infobox label wrapping remain ER11 polish; protected event descriptions retained."
+      }
     },
     {
       "id": "dwarven-historical-chronology",
@@ -5177,8 +5240,29 @@
         "approvedEvent200AdaptationPreserved": true,
         "canonicalDataAndProvenanceUnchanged": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and approved event selection compared against canonical records. Only navigational introduction grammar refined; no changes to historical event text or relationships. Exact-head CI and rendered evidence outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and approved event selection compared against canonical records. Only navigational introduction grammar refined; no changes to historical event text or relationships. Exact-head CI and rendered evidence outstanding.",
+      "acceptance": {
+        "validatedHead": "b9a59a88b67825354f53c06da8d1ab25bc95362b",
+        "ci": 357,
+        "runId": 48774651368,
+        "visualArtifactId": 16518595683,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 15,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 94,
+        "canonPass": true,
+        "judgement": "Complete event-by-event source preservation and exact-head CI passed. Direct inspection of four default viewport screenshots (1440 and 390 pixels, both themes) and five representative vertical crops from expanded 390px dark screenshot for this article. No blocking defect observed. Long contents navigation, introductory overlap and occasional infobox label wrapping remain ER11 polish; protected event descriptions retained."
+      }
     },
     {
       "id": "mermaid-historical-chronology",
@@ -6587,9 +6671,41 @@
         "approvedEvent200AdaptationPreserved": true,
         "canonicalDataAndProvenanceUnchanged": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and approved event selection compared against canonical records. Only navigational introduction grammar refined; no changes to historical event text or relationships. Exact-head CI and rendered evidence outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and approved event selection compared against canonical records. Only navigational introduction grammar refined; no changes to historical event text or relationships. Exact-head CI and rendered evidence outstanding.",
+      "acceptance": {
+        "validatedHead": "b9a59a88b67825354f53c06da8d1ab25bc95362b",
+        "ci": 357,
+        "runId": 48774651368,
+        "visualArtifactId": 16518595683,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 15,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 94,
+        "canonPass": true,
+        "judgement": "Complete event-by-event source preservation and exact-head CI passed. Direct inspection of four default viewport screenshots (1440 and 390 pixels, both themes) and five representative vertical crops from expanded 390px dark screenshot for this article. No blocking defect observed. Long contents navigation, introductory overlap and occasional infobox label wrapping remain ER11 polish; protected event descriptions retained."
+      }
     }
   ],
-  "limitations": "All event descriptions, original approved selections, era assignments and chronology bodies retained verbatim. Only one shared introductory grammar refinement per article. CI and rendered review remain required."
+  "limitations": "Five racial chronology articles accepted. 475 approved event blocks across 200 unique canonical events preserved; 15 diagnostic candidates retained. Shared long-contents and infobox wrapping refinements deferred to ER11.",
+  "acceptance": {
+    "head": "b9a59a88b67825354f53c06da8d1ab25bc95362b",
+    "ci": 357,
+    "runId": 48774651368,
+    "visualArtifactId": 16518595683,
+    "screenshots": 40,
+    "directlyInspected": 25,
+    "articles": 5,
+    "automatedBrowserChecks": "passed",
+    "note": "20 default-viewport images plus five expanded mobile dark images sampled at five vertical positions each. Expanded images were not inspected exhaustively. All original browser checks retained."
+  }
 }

@@ -1,0 +1,118 @@
+{
+  "package": "ER05",
+  "status": "proposed-awaiting-author-approval",
+  "recommendedOption": "C",
+  "primaryArticles": 25,
+  "cohorts": [
+    {
+      "id": "ER05.1",
+      "title": "Principal peoples and comparative overview",
+      "articles": [
+        "races-and-peoples",
+        "elves",
+        "humans",
+        "gnomes",
+        "dwarves",
+        "mermaids"
+      ]
+    },
+    {
+      "id": "ER05.2",
+      "title": "Ethnocultural identities and biological variants",
+      "articles": [
+        "high-elves",
+        "lumos",
+        "paradisians",
+        "sofogos",
+        "oceanic-mermaids",
+        "river-mermaids"
+      ]
+    },
+    {
+      "id": "ER05.3",
+      "title": "Historical political entities and comparative overview",
+      "articles": [
+        "nations-and-civilisations",
+        "daelilai",
+        "lorelei-conclaves",
+        "arkos-empire",
+        "league-of-principalities"
+      ]
+    },
+    {
+      "id": "ER05.4",
+      "title": "Loretician Empire, Misan and Algonia",
+      "articles": [
+        "loretician-empire",
+        "misan-republic",
+        "algonian-tri-city-kingdom"
+      ]
+    },
+    {
+      "id": "ER05.5",
+      "title": "Cradle, Dwarven and Mermaid political institutions",
+      "articles": [
+        "cradle-parliament",
+        "dwarven-city-states",
+        "mesomaic-matriarchy",
+        "thalassian-concord"
+      ]
+    },
+    {
+      "id": "ER05.6",
+      "title": "Archon Sphere flagship",
+      "articles": [
+        "archon-sphere"
+      ]
+    }
+  ],
+  "diagnostic": {
+    "runId": 48774651368,
+    "artifactId": 16517469515,
+    "findings": 58,
+    "articlesWithFindings": 19,
+    "categories": {
+      "qualification": 27,
+      "repetition": 11,
+      "duplicate-lead": 7,
+      "abstract-language": 6,
+      "development-language": 2,
+      "dense-paragraph": 2,
+      "long-sentence": 2,
+      "table-density": 1
+    },
+    "interpretation": "Advisory screening candidates, not confirmed errors."
+  },
+  "protectedPhaseVRecords": {
+    "count": 95,
+    "files": [
+      "sources/editorial/phase-5-nations-algonia.json",
+      "sources/editorial/phase-5-nations-archon.json",
+      "sources/editorial/phase-5-nations-cradle.json",
+      "sources/editorial/phase-5-nations-dwarves.json",
+      "sources/editorial/phase-5-nations-loretician.json",
+      "sources/editorial/phase-5-nations-mesomaic.json",
+      "sources/editorial/phase-5-nations-misan.json",
+      "sources/editorial/phase-5-nations-thalassian.json"
+    ],
+    "note": "Counts edits plus integrations; check exact passages, headings, links, table rows and all other relevant safeguards before each cohort."
+  },
+  "options": {
+    "A": "Conservative copy-editing only.",
+    "B": "Extensive structural rewriting; unsuitable where exact passages are protected.",
+    "C": "Controlled comprehensive editorial refinement with protected-passage preflight, individual source review, contextual preservation, one consolidated commit per cohort and mandatory exact-head CI plus actual rendered acceptance."
+  },
+  "mandatoryDistinctions": [
+    "Five principal peoples are not five sovereign states.",
+    "Lumos, Paradisians and Sofogos are Human ethnocultural groups, not nations.",
+    "High Elven longevity depends on surviving World Tree Branches.",
+    "Oceanic and River Mermaids are variants of one species.",
+    "Cradle Parliament is not a centralised sovereign government.",
+    "Dwarven city-states retain independence.",
+    "Thalassian Concord is decentralised; River Matriarchies retain autonomy.",
+    "Mesomaic coastal territories and maritime authority are distinct from the Concord.",
+    "Historical succession and foundation dates remain exact.",
+    "Archon constitutional rules and established racial distinctions remain intact."
+  ],
+  "limitations": "Proposal only. No ER05 reader-facing edits authorised or performed; verify consolidation CI and obtain explicit author approval before implementation. AS07–AS10 paused."
+}
