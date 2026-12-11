@@ -2153,7 +2153,9 @@
         "halden-and-rusk-electrical",
         "miravell-inscription-laboratories",
         "alderwick-energy-instruments",
-        "brannock-textile-cooperative"
+        "brannock-textile-cooperative",
+        "archonian-economy",
+        "archonian-commercial-enterprises"
       ],
       "workPackage": "AF07 — wider industrial supply",
       "sources": [
@@ -2164,6 +2166,10 @@
         {
           "source": "Delegated continuation of AF07",
           "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        },
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
         }
       ],
       "withheld": [
@@ -4998,7 +5004,8 @@
         "archonian-public-infrastructure",
         "archonian-education-system",
         "archonian-healthcare-and-welfare",
-        "archonian-research-institutions"
+        "archonian-research-institutions",
+        "archonian-economic-governance"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -5057,6 +5064,10 @@
         {
           "source": "Author approval, consolidated AS02.21 civilian institutions package",
           "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        },
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
         }
       ],
       "withheld": [
@@ -5600,13 +5611,19 @@
         "archonian-civilian-government",
         "matriarch-council",
         "archon-general-headquarters",
-        "archonian-commerce-and-labour"
+        "archonian-commerce-and-labour",
+        "archonian-public-enterprises",
+        "archonian-economic-governance"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
         {
           "source": "Author approval, consolidated AS02.21 civilian institutions package",
           "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        },
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
         }
       ],
       "withheld": [
@@ -5656,7 +5673,11 @@
         "archonian-cinema-and-popular-entertainment",
         "archonian-social-mobility",
         "archonian-wealth-and-class-relations",
-        "archonian-civilian-associations"
+        "archonian-civilian-associations",
+        "archonian-economy",
+        "archonian-commercial-enterprises",
+        "archonian-cooperative-enterprises",
+        "archonian-economic-governance"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5679,6 +5700,10 @@
         {
           "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
           "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        },
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
         }
       ],
       "withheld": [
@@ -5720,7 +5745,9 @@
         "archonian-transportation-networks",
         "archonian-railway-system",
         "archonian-housing-and-domestic-life",
-        "archonian-domestic-technology"
+        "archonian-domestic-technology",
+        "archonian-public-enterprises",
+        "archonian-economic-governance"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5735,6 +5762,10 @@
         {
           "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
           "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        },
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
         }
       ],
       "withheld": [
@@ -7079,13 +7110,19 @@
         "postwar-fate-of-the-great-clans",
         "archonian-wealth-and-class-relations",
         "archonian-social-mobility",
-        "archonian-contemporary-social-tensions"
+        "archonian-contemporary-social-tensions",
+        "archonian-economy",
+        "archonian-cooperative-enterprises"
       ],
       "workPackage": "AS05.8 — social classes and contemporary tensions",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
           "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        },
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
         }
       ],
       "withheld": [
@@ -7128,13 +7165,19 @@
         "archonian-commerce-and-labour",
         "archonian-social-structure",
         "archonian-social-mobility",
-        "archonian-contemporary-social-tensions"
+        "archonian-contemporary-social-tensions",
+        "archonian-economy",
+        "archonian-commercial-enterprises"
       ],
       "workPackage": "AS05.8 — social classes and contemporary tensions",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
           "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        },
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
         }
       ],
       "withheld": [
@@ -7188,6 +7231,124 @@
       ],
       "withheld": [
         "Exact wealth distributions, poverty rates, wages, taxation, inheritance and retirement policy, detailed economic regulations, named political factions and disputes, organisation names and demographic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-economy": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-commerce-and-labour",
+        "archonian-social-structure",
+        "archonian-wealth-and-class-relations",
+        "archon-industrial-supply",
+        "archonian-commercial-enterprises",
+        "archonian-cooperative-enterprises",
+        "archonian-public-enterprises",
+        "archonian-economic-governance"
+      ],
+      "workPackage": "AS06.1 — economic structure and enterprise",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        }
+      ],
+      "withheld": [
+        "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-commercial-enterprises": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-commerce-and-labour",
+        "archonian-wealth-and-class-relations",
+        "archon-industrial-supply",
+        "archonian-economy",
+        "archonian-economic-governance"
+      ],
+      "workPackage": "AS06.1 — economic structure and enterprise",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        }
+      ],
+      "withheld": [
+        "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-cooperative-enterprises": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-commerce-and-labour",
+        "archonian-social-structure",
+        "archonian-economy",
+        "archonian-economic-governance"
+      ],
+      "workPackage": "AS06.1 — economic structure and enterprise",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        }
+      ],
+      "withheld": [
+        "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-public-enterprises": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-public-infrastructure",
+        "archonian-public-finance",
+        "archonian-economy",
+        "archonian-economic-governance"
+      ],
+      "workPackage": "AS06.1 — economic structure and enterprise",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        }
+      ],
+      "withheld": [
+        "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-economic-governance": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-commerce-and-labour",
+        "archonian-public-finance",
+        "archonian-public-infrastructure",
+        "archonian-economy",
+        "archonian-commercial-enterprises",
+        "archonian-cooperative-enterprises",
+        "archonian-public-enterprises"
+      ],
+      "workPackage": "AS06.1 — economic structure and enterprise",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        }
+      ],
+      "withheld": [
+        "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -9219,6 +9380,35 @@
       ],
       "withheld": [
         "Exact wealth distributions, poverty rates, wages, taxation, inheritance and retirement policy, detailed economic regulations, named political factions and disputes, organisation names and demographic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS06.1": {
+      "newArticles": [
+        "archonian-economy",
+        "archonian-commercial-enterprises",
+        "archonian-cooperative-enterprises",
+        "archonian-public-enterprises",
+        "archonian-economic-governance"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-commerce-and-labour",
+        "archonian-civilian-government",
+        "archonian-public-finance",
+        "archonian-public-infrastructure",
+        "archonian-social-structure",
+        "archonian-wealth-and-class-relations",
+        "archon-industrial-supply"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+          "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        }
+      ],
+      "withheld": [
+        "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }

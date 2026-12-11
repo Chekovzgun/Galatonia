@@ -1,0 +1,135 @@
+{
+  "baseline": "99dbcb789f438ac5c3de59acf72c3e3905f23a7a",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+      "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+    }
+  ],
+  "model": "Option C — strategic mixed market economy",
+  "enterprise": [
+    "Independent proprietorship",
+    "Commercial partnership",
+    "Incorporated company",
+    "Family enterprise",
+    "Cooperative enterprise",
+    "Public enterprise",
+    "Mixed-ownership enterprise"
+  ],
+  "participation": [
+    "Regulation",
+    "Public investment",
+    "Strategic coordination",
+    "Public ownership",
+    "Government procurement"
+  ],
+  "existingManufacturers": [
+    [
+      "Orlenschau Optical Company",
+      1516
+    ],
+    [
+      "Brannock Textile Cooperative",
+      1547
+    ],
+    [
+      "Drevik Commercial Motors",
+      1604
+    ],
+    [
+      "Halden & Rusk Electrical",
+      1638
+    ],
+    [
+      "Alderwick Energy Instruments",
+      1652
+    ],
+    [
+      "Miravell Inscription Laboratories",
+      1674
+    ]
+  ],
+  "newArticles": [
+    "archonian-economy",
+    "archonian-commercial-enterprises",
+    "archonian-cooperative-enterprises",
+    "archonian-public-enterprises",
+    "archonian-economic-governance"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-commerce-and-labour",
+    "archonian-civilian-government",
+    "archonian-public-finance",
+    "archonian-public-infrastructure",
+    "archonian-social-structure",
+    "archonian-wealth-and-class-relations",
+    "archon-industrial-supply"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-economy",
+      "related": [
+        "archon-sphere",
+        "archonian-commerce-and-labour",
+        "archonian-social-structure",
+        "archonian-wealth-and-class-relations",
+        "archon-industrial-supply",
+        "archonian-commercial-enterprises",
+        "archonian-cooperative-enterprises",
+        "archonian-public-enterprises",
+        "archonian-economic-governance"
+      ]
+    },
+    {
+      "id": "archonian-commercial-enterprises",
+      "related": [
+        "archon-sphere",
+        "archonian-commerce-and-labour",
+        "archonian-wealth-and-class-relations",
+        "archon-industrial-supply",
+        "archonian-economy",
+        "archonian-economic-governance"
+      ]
+    },
+    {
+      "id": "archonian-cooperative-enterprises",
+      "related": [
+        "archonian-commerce-and-labour",
+        "archonian-social-structure",
+        "archonian-economy",
+        "archonian-economic-governance"
+      ]
+    },
+    {
+      "id": "archonian-public-enterprises",
+      "related": [
+        "archon-sphere",
+        "archonian-public-infrastructure",
+        "archonian-public-finance",
+        "archonian-economy",
+        "archonian-economic-governance"
+      ]
+    },
+    {
+      "id": "archonian-economic-governance",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-commerce-and-labour",
+        "archonian-public-finance",
+        "archonian-public-infrastructure",
+        "archonian-economy",
+        "archonian-commercial-enterprises",
+        "archonian-cooperative-enterprises",
+        "archonian-public-enterprises"
+      ]
+    }
+  ],
+  "withheld": [
+    "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

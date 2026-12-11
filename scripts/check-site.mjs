@@ -3081,3 +3081,18 @@ assert.equal(new Set(as0508Record.consolidation.packages.flatMap(p=>p.newArticle
 for(const p of as0508Record.consolidation.packages){assert.deepEqual(p.newArticles,as0508Ledger.workPackages[p.id].newArticles);assert.deepEqual(p.revisedArticles,as0508Ledger.workPackages[p.id].revisedArticles);for(const id of p.newArticles)assert.match(await sourceArticle(id),/^status: canon$/m);}
 assert.equal(as0508Record.masterTimelineChanges,0);
 assert.equal(as0508Record.atlasChanges,0);
+
+// AS06.1 — strategic mixed market economy.
+const as0601Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-economy.json',import.meta.url),'utf8'));
+assert.equal(as0601Record.model,'Option C — strategic mixed market economy');
+assert.equal(as0601Record.newArticles.length,5);
+assert.equal(as0601Record.revisedArticles.length,8);
+for(const [field,id] of [['enterprise','archonian-economy'],['participation','archonian-economic-governance']]){const article=await sourceArticle(id);for(const n of as0601Record[field])assert.ok(article.includes('| '+n+' |'));}
+assert.ok((await sourceArticle('archonian-economy')).includes('common commercial law rather than separate racial economic systems'));
+assert.ok((await sourceArticle('archonian-economic-governance')).includes('Government procurement does not automatically transfer ownership or management'));
+assert.ok((await sourceArticle('archonian-economic-governance')).includes('General Headquarters retains military procurement oversight'));
+const as0601Supply=await sourceArticle('archon-industrial-supply');
+for(const [name,year] of as0601Record.existingManufacturers)assert.ok(as0601Supply.includes('['+name+']')&&as0601Supply.includes(' | '+year+' |'));
+for(const item of as0601Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0601Record.masterTimelineChanges,0);
+assert.equal(as0601Record.atlasChanges,0);

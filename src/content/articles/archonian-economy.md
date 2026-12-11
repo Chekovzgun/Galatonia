@@ -1,0 +1,42 @@
+---
+title: "Economy of the Archon Sphere"
+summary: "The strategic mixed market economy and its civilian enterprise structure."
+section: organisations
+status: canon
+infobox:
+  "Civilisation": "Archon Sphere"
+  "Reference year": "1762 A.Di."
+related:
+  - archon-sphere
+  - archonian-commerce-and-labour
+  - archonian-social-structure
+  - archonian-wealth-and-class-relations
+  - archon-industrial-supply
+  - archonian-commercial-enterprises
+  - archonian-cooperative-enterprises
+  - archonian-public-enterprises
+  - archonian-economic-governance
+---
+The **economy of the Archon Sphere** is a strategic mixed market economy in which independent commercial enterprises, cooperatives and selected public enterprises coexist. Government coordinates national infrastructure, strategic resources, industrial standards and economic development without controlling all civilian production.
+
+## Enterprise structure
+
+| Enterprise type | Principal characteristics |
+| --- | --- |
+| Independent proprietorship | Small shops, workshops, farms and professional services. |
+| Commercial partnership | Businesses jointly operated by several owners. |
+| Incorporated company | Larger enterprises with ownership distinct from management. |
+| Family enterprise | Commercial interests maintained across generations. |
+| Cooperative enterprise | Collectively owned production or commercial establishments. |
+| Public enterprise | Government-owned organisations providing selected services. |
+| Mixed-ownership enterprise | Public and private investment within the same undertaking. |
+
+These arrangements operate under common commercial law rather than separate racial economic systems. The categories may overlap; a family enterprise may also be incorporated. Social class does not determine a person's legal entitlement to participate in the economy.
+
+Civilian industry includes consumer goods, professional services, agriculture, transport and technical production. Military supply is one component of this wider economy, not its exclusive purpose. Existing commercial manufacturers and their recorded specialisations remain part of the civilian industrial base.
+
+Exact national economic statistics, ownership percentages and detailed commercial law remain unspecified.
+
+## Related context
+
+[Archon Sphere](/Galatonia/articles/archon-sphere/); [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/); [Archonian Social Structure](/Galatonia/articles/archonian-social-structure/); [Archonian Wealth and Class Relations](/Galatonia/articles/archonian-wealth-and-class-relations/); [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/); [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/); [Archonian Cooperative Enterprises](/Galatonia/articles/archonian-cooperative-enterprises/); [Archonian Public Enterprises](/Galatonia/articles/archonian-public-enterprises/); [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).

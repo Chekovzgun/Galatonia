@@ -16,10 +16,14 @@ related:
   - archonian-railway-system
   - archonian-housing-and-domestic-life
   - archonian-domestic-technology
+  - archonian-public-enterprises
+  - archonian-economic-governance
 ---
 The Department of Public Works within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) coordinates national infrastructure in the [Archon Sphere](/Galatonia/articles/archon-sphere/) alongside territorial administrations and private contractors.
 
 ## Responsibilities
+
+Selected public enterprises and mixed-ownership undertakings may provide utilities, infrastructure and essential services alongside independent contractors. National coordination does not require comprehensive state ownership. See [Archonian Public Enterprises](/Galatonia/articles/archonian-public-enterprises/), [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).
 
 Developed settlements may support municipal water and electric lighting, while rural access varies. Residential amenities and wired communication are not universally available. See [Archonian Housing and Domestic Life](/Galatonia/articles/archonian-housing-and-domestic-life/), [Archonian Domestic Technology](/Galatonia/articles/archonian-domestic-technology/).
 

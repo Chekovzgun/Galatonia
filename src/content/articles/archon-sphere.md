@@ -138,6 +138,10 @@ related:
   - archonian-wealth-and-class-relations
   - archonian-contemporary-social-tensions
   - archonian-civilian-associations
+  - archonian-economy
+  - archonian-commercial-enterprises
+  - archonian-public-enterprises
+  - archonian-economic-governance
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -256,6 +260,8 @@ The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects histori
 [Gnomish](/Galatonia/articles/gnomes/) communities are represented within the Matriarch Council. Their participation distinguishes Archon political identity from the professional and economic institutions of the Gnomish Cradle.
 
 ## Industry and technology
+
+The Sphere maintains a strategic mixed market economy. Independent enterprises, cooperatives, selected public enterprises and mixed-ownership undertakings coexist with national economic coordination. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/), [Archonian Public Enterprises](/Galatonia/articles/archonian-public-enterprises/), [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).
 
 The Fornstein University of Science contributed to the Sphere's engineering tradition through research such as that of the Elven Matriarch [Dr. Levina Lorkurt](/Galatonia/articles/levina-lorkurt/). Her [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/) entered production in 1623 A.Di. as the first domestically produced Archon tank, illustrating the relationship between academic research and industrial development.
 

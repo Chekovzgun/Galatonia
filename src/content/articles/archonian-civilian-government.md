@@ -32,6 +32,7 @@ related:
   - archonian-education-system
   - archonian-healthcare-and-welfare
   - archonian-research-institutions
+  - archonian-economic-governance
 ---
 The **civilian government of the Archon Sphere** implements national policy through a permanent professional administrative establishment. The [Matriarch Council](/Galatonia/articles/matriarch-council/) determines legislation, national policy and expenditure; the Archon coordinates execution and represents the state. Neither departmental officials nor the Secretariat exercise independent sovereign authority.
 
@@ -64,6 +65,8 @@ The [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state
 The remaining portfolios administer [Archonian Public Finance](/Galatonia/articles/archonian-public-finance/), the [Archonian Diplomatic Service](/Galatonia/articles/archonian-diplomatic-service/), [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/), [Archonian Agriculture and Resources](/Galatonia/articles/archonian-agriculture-and-resources/), [Archonian Public Infrastructure](/Galatonia/articles/archonian-public-infrastructure/), the [Archonian Education System](/Galatonia/articles/archonian-education-system/), [Archonian Healthcare and Welfare](/Galatonia/articles/archonian-healthcare-and-welfare/) and [Archonian Research Institutions](/Galatonia/articles/archonian-research-institutions/). Their distinct responsibilities operate within the existing eleven-department structure; no additional principal departments are established.
 
 ## Leadership and accountability
+
+Economic coordination operates within the established eleven principal civilian departments. Regulation, investment, strategic coordination, selected public ownership and procurement do not establish comprehensive control of civilian production. See [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).
 
 Departmental Secretaries lead individual departments; Deputy Secretaries oversee administrative continuity; Directors manage functional divisions; Commissioners administer specialised statutory responsibilities; Civil Officers perform professional implementation and public administration. These are appointments rather than a universal rank ladder. Secretaries are professional civil servants, not serving members of the Matriarch Council. The Archon recommends senior departmental appointments for Council approval. Their suitability rests on relevant experience, competence and institutional knowledge, not ancestry or hereditary entitlement.
 

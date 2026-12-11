@@ -26,10 +26,16 @@ related:
   - archonian-social-mobility
   - archonian-wealth-and-class-relations
   - archonian-civilian-associations
+  - archonian-economy
+  - archonian-commercial-enterprises
+  - archonian-cooperative-enterprises
+  - archonian-economic-governance
 ---
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed market economy in which private enterprise, cooperative production and selected public enterprises coexist. The Departments of Commerce and Industry and Labour and Employment within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) administer their respective economic and employment responsibilities.
 
 ## Economic institutions
+
+Common commercial law accommodates seven descriptive enterprise types, including independent proprietorships, partnerships, incorporated companies, family enterprises, cooperatives, public enterprises and mixed-ownership undertakings. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/), [Archonian Cooperative Enterprises](/Galatonia/articles/archonian-cooperative-enterprises/), [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).
 
 Publishing, journalism, broadcasting and film production form part of the mixed civilian economy, with independent and commercial establishments. See [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Mass Media and Journalism](/Galatonia/articles/archonian-mass-media-and-journalism/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/).
 

@@ -14,10 +14,14 @@ related:
   - archonian-wealth-and-class-relations
   - archonian-social-mobility
   - archonian-contemporary-social-tensions
+  - archonian-economy
+  - archonian-cooperative-enterprises
 ---
 The **social structure of the Archon Sphere** reflects an uneven but socially mobile industrial republic. Individual legal equality and opportunities for advancement coexist with inherited advantages, unequal material circumstances and institutional imperfections.
 
 ## Socioeconomic groupings
+
+The mixed market economy accommodates independent, commercial, cooperative and public forms of enterprise without establishing separate racial economic systems or legal class privileges. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Cooperative Enterprises](/Galatonia/articles/archonian-cooperative-enterprises/).
 
 | Social grouping | Principal characteristics |
 | --- | --- |
