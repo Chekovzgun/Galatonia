@@ -53,7 +53,7 @@ related:
 
 ## Historical dating
 
-Events before Aurora's disappearance are retrospectively dated using B.A. notation. The date of the Amalgamation is approximate. There is no year zero between 1 B.A. and 1 A.Di. Individual peoples retained histories before the establishment of this common chronological reference.
+Events before Aurora's disappearance are retrospectively dated using B.A. notation. The date of the Amalgamation is approximate. There is no intervening year zero between 1 B.A. and 1 A.Di. Individual peoples retained histories before the establishment of this common chronological reference.
 
 ## Aftermath of the Amalgamation
 

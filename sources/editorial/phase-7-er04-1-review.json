@@ -13,7 +13,7 @@
     "age-of-gunpowder"
   ],
   "articleCount": 8,
-  "passageCount": 25,
+  "passageCount": 24,
   "historicalMappingCount": 80,
   "timelineEvents": 200,
   "timelineEras": 15,
@@ -153,13 +153,6 @@
       "path": "src/content/articles/pre-recorded-history.md",
       "baselineBlob": "2a2653b4b37b77ca502e9eacd0fe07bfe33d5fec",
       "passages": [
-        {
-          "before": "There is no intervening year zero between 1 B.A. and 1 A.Di.",
-          "after": "There is no year zero between 1 B.A. and 1 A.Di.",
-          "rationale": "Remove redundant adjective.",
-          "classification": "editorial expression; substantive limitations retained",
-          "originalLine": 56
-        },
         {
           "before": "The foundations of their engineering and professional traditions developed across generations.",
           "after": "Over successive generations, they laid the foundations of their engineering and professional traditions.",
@@ -777,5 +770,20 @@
       "reviewStatus": "edited-awaiting-rendered-review-and-ci"
     }
   ],
-  "limitations": "Source-level review complete for eight articles. Individual scoring and rendered visual evidence remain pending; no completed article count until acceptance. All exact existing tests retained. No historical dates, rows or links modified."
+  "limitations": "Eight complete sources reviewed; 24 retained passage refinements. Rendered evidence and individual acceptance scores remain pending. Added cohort screenshot capture to existing ER03 browser harness without removing any checks.",
+  "correctiveMaintenance": [
+    {
+      "failedCI": 351,
+      "runId": 48769562596,
+      "failedAssertion": "scripts/check-site.mjs:878 — exact protected wording of no intervening year zero",
+      "revertedPassage": {
+        "before": "There is no intervening year zero between 1 B.A. and 1 A.Di.",
+        "after": "There is no year zero between 1 B.A. and 1 A.Di.",
+        "rationale": "Remove redundant adjective.",
+        "classification": "editorial expression; substantive limitations retained",
+        "originalLine": 56
+      },
+      "resolution": "Restore original sentence exactly. No test changes. No canon change."
+    }
+  ]
 }

@@ -79,4 +79,41 @@ try{
  }
  await writeFile(resolve(output,'manifest.json'),JSON.stringify({pilotCount:presentationPilots.length,viewportCount:5,themeCount:2,screenshotCount:rows.length,semanticChecks:'passed',rows},null,2));
  console.log('ER03 visual pilots: '+JSON.stringify({articles:presentationPilots.length,screenshots:rows.length,viewports:5,themes:2,noJavaScriptSemanticComparison:'passed'}));
+
+ // Phase VII: capture individually edited cohort pages in both reading themes
+ // at desktop and mobile widths. The original comparative pilot checks above
+ // remain mandatory and unchanged.
+ const progress=JSON.parse(await readFile(resolve('sources/editorial/phase-7-progress.json'),'utf8'));
+ const inventory=JSON.parse(await readFile(resolve('sources/editorial/phase-7-inventory.json'),'utf8'));
+ const pending=inventory.articles.filter(a=>a.reviewStatus==='edited-awaiting-rendered-review-and-ci');
+ const cohortRows=[];
+ for(const viewport of [widths[0],widths[3]])for(const theme of ['light','dark']){
+   const context=await browser.newContext({viewport,colorScheme:theme,deviceScaleFactor:1});
+   await context.addInitScript(t=>localStorage.setItem('galatonia-theme',t),theme);
+   const page=await context.newPage();
+   const errors=[];page.on('pageerror',e=>errors.push(e.message));
+   for(const article of pending){
+     errors.length=0;
+     const id=article.id,response=await page.goto(candidate.origin+base+'articles/'+id+'/');
+     assert.equal(response.status(),200);
+     await page.locator('.article-layout[data-references-ready="true"]').waitFor();
+     await page.evaluate(()=>document.fonts.ready);
+     const s=await state(page);
+     assert.equal(s.h1,1);assert.equal(s.theme,theme);assert.ok(s.leadVisible);
+     assert.ok(s.width<=viewport.width+2&&s.bodyWidth<=viewport.width+2,id+' cohort overflow '+viewport.width);
+     assert.ok(s.mainLeft>=0&&s.mainRight<=viewport.width+1,id+' cohort sheet outside viewport');
+     assert.deepEqual(errors,[],id+' cohort browser errors');
+     const file='cohort-'+viewport.width+'-'+theme+'-'+id+'.png';
+     await page.screenshot({path:resolve(output,file),animations:'disabled'});
+     // Capture the expanded reading surface too, including sections and tables.
+     await page.locator('details.article-section,details.article-long-table,details.article-facts-more').evaluateAll(nodes=>nodes.forEach(n=>n.open=true));
+     const fullFile='cohort-expanded-'+viewport.width+'-'+theme+'-'+id+'.png';
+     await page.screenshot({path:resolve(output,fullFile),animations:'disabled',fullPage:true});
+     cohortRows.push({id,viewport:viewport.width,theme,file,fullFile,headings:s.headings.length,tables:s.tables.length});
+   }
+   await context.close();
+ }
+ assert.equal(cohortRows.length,pending.length*4);
+ await writeFile(resolve(output,'cohort-manifest.json'),JSON.stringify({articleCount:pending.length,screenshotCount:cohortRows.length*2,rows:cohortRows,phase:progress.phase},null,2));
+ console.log('Phase VII cohort visual evidence: '+JSON.stringify({articleCount:pending.length,screenshotCount:cohortRows.length*2}));
 }finally{await browser.close();await Promise.all([baseline,candidate].map(x=>new Promise(ok=>x.server.close(ok))));}

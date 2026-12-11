@@ -81,7 +81,12 @@
           "id": "ER04.1",
           "status": "edited-awaiting-exact-head-ci-and-rendered-review",
           "articles": 8,
-          "record": "sources/editorial/phase-7-er04-1-review.json"
+          "record": "sources/editorial/phase-7-er04-1-review.json",
+          "correction": {
+            "ci": 351,
+            "reason": "Protected wording restored; additional cohort visual evidence added",
+            "retainedPassages": 24
+          }
         },
         {
           "id": "ER04.2",
