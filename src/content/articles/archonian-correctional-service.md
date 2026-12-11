@@ -47,4 +47,19 @@ Individuals awaiting trial remain legally presumed innocent and are ordinarily a
 
 Education, vocational training and supervised work may form part of rehabilitation. Prisoners retain access to lawful judicial proceedings concerning their detention. Correctional personnel are recruited on professional merit, with a commitment towards balanced racial representation.
 
-Parole arrangements, prison labour regulations, capital punishment, detailed institutional oversight and the appointment and tenure of the Commissioner of Corrections remain unspecified. The foundation date, individual facilities and historical stages of the Service have not yet been established.
+## Parole and conditional release
+
+The professional Parole Review Board within the ACS assesses eligible prisoners and submits recommendations to the appropriate court. The Board cannot independently release prisoners or alter judicial sentences. Eligibility does not guarantee release.
+
+| Consideration | Purpose |
+| --- | --- |
+| Minimum custodial period | Prescribed portion of the sentence served |
+| Institutional conduct | Behaviour during incarceration |
+| Rehabilitation | Demonstrated progress |
+| Public safety | Likelihood of further offending |
+| Reintegration prospects | Accommodation, employment and community support |
+| Victim representations | Relevant concerns of victims |
+
+Parole constitutes conditional liberty rather than cancellation of a sentence. Released individuals remain under the supervision of the Correctional Service, subject to lawful, proportionate and individually determined conditions. Alleged violations may be referred to the judiciary for determination and possible revocation. Race alone cannot determine parole eligibility. Correctional authorities cannot independently extend the original judicial sentence.
+
+Precise minimum custodial periods, review of life imprisonment, Board membership, detailed revocation procedures, prison labour regulations, capital punishment, detailed institutional oversight and the appointment and tenure of the Commissioner of Corrections remain unspecified. The foundation date, individual facilities and historical stages of the Service have not yet been established.

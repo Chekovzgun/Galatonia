@@ -2778,3 +2778,25 @@ assert.match(as02175,/recruited on professional merit, with a commitment towards
 for(const id of as02175Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-correctional-service/'));
 assert.equal(as02175Record.masterTimelineChanges,0);
 assert.equal(as02175Record.atlasChanges,0);
+
+// AS02.17 consolidated checkpoint — judicially authorised conditional release.
+const as02176Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-criminal-justice-consolidation.json',import.meta.url),'utf8'));
+assert.equal(as02176Record.approvedParoleOption,'C');
+assert.equal(as02176Record.courtFinalAuthority,true);
+assert.equal(as02176Record.boardIndependentReleaseAuthority,false);
+assert.equal(as02176Record.eligibilityGuaranteesRelease,false);
+assert.equal(as02176Record.conditionalLiberty,true);
+assert.equal(as02176Record.raceAloneDeterminesEligibility,false);
+assert.equal(as02176Record.independentSentenceExtension,false);
+assert.equal(as02176Record.considerations.length,6);
+for(const row of as02176Record.considerations)assert.ok(as02175.includes('| '+row.join(' | ')+' |'));
+assert.match(as02175,/Parole Review Board within the ACS assesses eligible prisoners and submits recommendations to the appropriate court/);
+assert.match(as02175,/Board cannot independently release prisoners or alter judicial sentences/);
+assert.match(as02175,/Eligibility does not guarantee release/);
+assert.match(as02175,/Parole constitutes conditional liberty rather than cancellation of a sentence/);
+assert.match(as02175,/lawful, proportionate and individually determined conditions/);
+assert.match(as02175,/Race alone cannot determine parole eligibility/);
+assert.match(as02175,/judiciary for determination and possible revocation/);
+for(const id of as02176Record.revisedArticles)assert.match(await sourceArticle(id),/Parole Review Board/);
+assert.equal(as02176Record.masterTimelineChanges,0);
+assert.equal(as02176Record.atlasChanges,0);

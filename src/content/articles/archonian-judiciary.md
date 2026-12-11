@@ -103,7 +103,7 @@ The Archon Sphere maintains a uniform statutory sentencing framework applicable 
 | Fixed-term imprisonment | Custodial punishment |
 | Life imprisonment | Indefinite incarceration for particularly serious offences |
 
-Judges must provide reasons for their sentences, which remain subject to lawful appellate review. Neither prosecutors nor correctional authorities may independently increase a judicial sentence. Precise statutory sentencing ranges, treatment of lifespan disparities, parole eligibility and the question of capital punishment remain unspecified.
+Judges must provide reasons for their sentences, which remain subject to lawful appellate review. Neither prosecutors nor correctional authorities may independently increase a judicial sentence. The Parole Review Board of the Archonian Correctional Service assesses eligibility and recommends conditional release; the competent court retains final authority over release and judicial determination of alleged violations, including possible revocation. Parole does not cancel a judicial sentence. Precise statutory sentencing ranges, treatment of lifespan disparities, minimum parole eligibility periods, life imprisonment review and the question of capital punishment remain unspecified.
 
 ## Judicial appointments and independence
 
