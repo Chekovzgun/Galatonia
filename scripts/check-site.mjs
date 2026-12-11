@@ -2918,3 +2918,20 @@ assert.match(as0401,/legally enforced racial residential segregation is inconsis
 assert.match(as0401,/socioeconomic problems persist/);
 assert.equal(as0403Record.masterTimelineChanges,0);
 assert.equal(as0403Record.atlasChanges,0);
+
+// AS04.4 — consolidated civilian transportation networks.
+const as0404Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-transportation-networks.json',import.meta.url),'utf8'));
+const as0404=await sourceArticle('archonian-transportation-networks');
+assert.equal(as0404Record.newArticles.length,4);
+assert.equal(as0404Record.modes.length,4);
+assert.equal(as0404Record.corridors.length,5);
+assert.equal(as0404Record.ownership.length,6);
+assert.equal(as0404Record.urban.length,4);
+for(const row of [...as0404Record.modes,...as0404Record.corridors,...as0404Record.ownership,...as0404Record.urban])assert.ok(as0404.includes('| '+row.join(' | ')+' |'));
+assert.equal(as0404Record.passengerCapacityApproximateUpperEnd,20);
+assert.equal(as0404Record.functionalNotSurveyed,true);
+assert.equal(as0404Record.militaryCivilianDistinct,true);
+assert.equal(as0404Record.capitalExclusiveHub,false);
+for(const item of as0404Record.institutions){const a=await sourceArticle(item.id);for(const check of item.checks)assert.ok(a.includes(check),item.id+': '+check);for(const id of item.related){assert.ok(a.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0404Record.masterTimelineChanges,0);
+assert.equal(as0404Record.atlasChanges,0);

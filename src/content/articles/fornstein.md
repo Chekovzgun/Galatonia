@@ -22,6 +22,8 @@ related:
   - arkosian-imperial-civil-service
   - queen-toura
   - archonian-territorial-government
+  - archonian-transportation-networks
+  - archonian-railway-system
 ---
 **Fornstein** is the capital of the [Archon Sphere](/Galatonia/articles/archon-sphere/) and the former imperial capital of Arkos. Founded by the Imperial House during the middle to later imperial period, the city was intended to establish a distinct sphere of imperial influence in response to the increasing concentration of political, administrative and economic power within the networks of the Twelve Great Clans.
 
@@ -86,3 +88,5 @@ Three broad architectural layers reflect the city's imperial inheritance, consti
 ## Urban society
 
 Residential, commercial and industrial neighbourhoods coexist. Racial communities may maintain distinct cultural traditions and communal institutions, but legally enforced racial residential segregation is inconsistent with the constitutional foundation of the Sphere. Neighbourhoods differ in wealth, infrastructure and population composition. Exact boundaries, population figures and individual monument histories remain unspecified.
+
+The capital is a major hub of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) and the [Archonian Railway System](/Galatonia/articles/archonian-railway-system/), with railway terminals and distribution facilities in the Central Exchange. Tramways, motor buses, suburban rail, taxis and motorcars form the urban transport framework according to local demand and infrastructure; exact individual routes remain unspecified.

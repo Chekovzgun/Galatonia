@@ -44,6 +44,8 @@ related:
   - velstara
   - marenthal
   - calden
+  - archonian-transportation-networks
+  - archonian-inland-commerce
 ---
 The **Archon Territories** encompass the central continental region administered by the Archon Sphere.
 
@@ -234,6 +236,8 @@ Their participation in the Sphere's political institutions distinguishes them fr
 The Archon Sphere possesses established industrial capabilities encompassing conventional engineering, magical applications, transportation, communications and military manufacturing.
 
 Its contemporary technologies include automobiles, propeller-driven aircraft, conventional radio and Aux systems employed for written communication and administration.
+
+The five regional identities also describe the functional corridors of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/). Inland waterways support [Archonian Inland Commerce](/Galatonia/articles/archonian-inland-commerce/), while rail and road networks connect regional settlements. The corridors do not assign exact geographical routes, distances or new boundaries.
 
 ## The Wall
 

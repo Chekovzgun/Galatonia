@@ -32,6 +32,7 @@ related:
   - archon-formation-honours
   - archon-named-military-formations
   - 6th-lockkeepers-flotilla
+  - archonian-inland-commerce
 ---
 The **Archon Maritime Forces** are the inland-waterway service branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for military waterborne transportation, patrol, engineering support and the administration of inland military vessels. Descended from the waterborne capabilities of the Arkos Imperial Formations, the service developed alongside the reconstruction and industrialisation of the Archon military. By 1762 A.Di., its fleet consists of patrol craft, transports, tugs, barges and specialist engineering vessels, supported by permanent shore establishments under the national coordination of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).
 
@@ -135,3 +136,5 @@ Further detail on military recognition appears in [Archon Formation Honours](/Ga
 ## Selected formation histories
 
 Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [6th Lockkeepers Flotilla](/Galatonia/articles/6th-lockkeepers-flotilla/).
+
+Civilian shipping and [Archonian Inland Commerce](/Galatonia/articles/archonian-inland-commerce/) remain distinct from the military remit of the Maritime Forces. The use of civilian transport infrastructure by the Armed Forces is subject to lawful arrangements.

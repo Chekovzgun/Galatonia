@@ -12,6 +12,8 @@ related:
   - archonian-territorial-government
   - archonian-commerce-and-labour
   - archonian-agriculture-and-resources
+  - archonian-transportation-networks
+  - archonian-railway-system
 ---
 The Department of Public Works within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) coordinates national infrastructure in the [Archon Sphere](/Galatonia/articles/archon-sphere/) alongside territorial administrations and private contractors.
 
@@ -27,4 +29,6 @@ The Department of Public Works within the [Archonian Civilian Government](/Galat
 
 National standards coexist with local administration through [Archonian Territorial Government](/Galatonia/articles/archonian-territorial-government/). Public infrastructure need not be universally state-owned. Private contractors and public enterprises participate within the wider system of [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/). Waterway infrastructure intersects with [Archonian Agriculture and Resources](/Galatonia/articles/archonian-agriculture-and-resources/) without replacing its resource-management responsibilities.
 
-Exact ownership arrangements, transport networks, local powers, service standards and historical construction programmes remain unspecified.
+Exact operator ownership arrangements, route alignments, local powers, service standards and historical construction programmes remain unspecified.
+
+The [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) employ mixed public-private operations under national infrastructure coordination by Public Works. Railway operations may be public or private; urban transport may be municipal or contracted. National standards coexist with local variation. See [Archonian Railway System](/Galatonia/articles/archonian-railway-system/).

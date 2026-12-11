@@ -417,7 +417,8 @@
         "archon-maritime-training-establishments",
         "archon-formation-honours",
         "archon-named-military-formations",
-        "6th-lockkeepers-flotilla"
+        "6th-lockkeepers-flotilla",
+        "archonian-inland-commerce"
       ],
       "workPackage": "E01 A06",
       "sources": [
@@ -432,6 +433,10 @@
         {
           "source": "Existing master chronology and GHQ articles",
           "decision": "Preserved reconstruction and industrialisation milestones; constitutional accountability, racial equality and professional assessment retained."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -3670,7 +3675,9 @@
         "fornstein-defence-house",
         "arkosian-imperial-civil-service",
         "queen-toura",
-        "archonian-territorial-government"
+        "archonian-territorial-government",
+        "archonian-transportation-networks",
+        "archonian-railway-system"
       ],
       "workPackage": "AS02.5.1 — Fornstein and imperial influence",
       "sources": [
@@ -3693,6 +3700,10 @@
         {
           "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
           "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -5543,13 +5554,18 @@
         "archonian-public-infrastructure",
         "archonian-education-system",
         "archonian-research-institutions",
-        "archonian-healthcare-and-welfare"
+        "archonian-healthcare-and-welfare",
+        "archonian-transportation-networks"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
         {
           "source": "Author approval, consolidated AS02.21 civilian institutions package",
           "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -5587,13 +5603,19 @@
         "archonian-civilian-government",
         "archonian-territorial-government",
         "archonian-commerce-and-labour",
-        "archonian-agriculture-and-resources"
+        "archonian-agriculture-and-resources",
+        "archonian-transportation-networks",
+        "archonian-railway-system"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
         {
           "source": "Author approval, consolidated AS02.21 civilian institutions package",
           "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -5674,7 +5696,8 @@
       "related": [
         "archon-territories",
         "archon-sphere",
-        "siege-of-rosenfeld"
+        "siege-of-rosenfeld",
+        "archonian-transportation-networks"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -5685,6 +5708,10 @@
         {
           "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
           "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -5698,7 +5725,8 @@
       "related": [
         "archon-territories",
         "archon-sphere",
-        "richvern-military-academy"
+        "richvern-military-academy",
+        "archonian-transportation-networks"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -5709,6 +5737,10 @@
         {
           "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
           "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -5721,7 +5753,8 @@
       "status": "canon",
       "related": [
         "archon-territories",
-        "archon-sphere"
+        "archon-sphere",
+        "archonian-transportation-networks"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -5732,6 +5765,10 @@
         {
           "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
           "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -5744,7 +5781,8 @@
       "status": "canon",
       "related": [
         "archon-territories",
-        "archon-sphere"
+        "archon-sphere",
+        "archonian-transportation-networks"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -5755,6 +5793,10 @@
         {
           "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
           "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -5768,7 +5810,10 @@
       "related": [
         "archon-territories",
         "archon-sphere",
-        "westmere-air-station"
+        "westmere-air-station",
+        "archonian-transportation-networks",
+        "archonian-inland-commerce",
+        "archonian-civilian-aviation"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -5779,6 +5824,10 @@
         {
           "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
           "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -5792,7 +5841,9 @@
       "related": [
         "archon-territories",
         "archon-sphere",
-        "stillbank-river-station"
+        "stillbank-river-station",
+        "archonian-transportation-networks",
+        "archonian-inland-commerce"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -5803,6 +5854,10 @@
         {
           "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
           "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -5815,7 +5870,9 @@
       "status": "canon",
       "related": [
         "archon-territories",
-        "archon-sphere"
+        "archon-sphere",
+        "archonian-transportation-networks",
+        "archonian-railway-system"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -5826,6 +5883,10 @@
         {
           "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
           "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -5838,7 +5899,8 @@
       "status": "canon",
       "related": [
         "archon-territories",
-        "archon-sphere"
+        "archon-sphere",
+        "archonian-transportation-networks"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -5849,6 +5911,10 @@
         {
           "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
           "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -5861,7 +5927,8 @@
       "status": "canon",
       "related": [
         "archon-territories",
-        "archon-sphere"
+        "archon-sphere",
+        "archonian-transportation-networks"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -5872,6 +5939,10 @@
         {
           "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
           "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
@@ -5884,7 +5955,8 @@
       "status": "canon",
       "related": [
         "archon-territories",
-        "archon-sphere"
+        "archon-sphere",
+        "archonian-transportation-networks"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -5895,11 +5967,113 @@
         {
           "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
           "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
         }
       ],
       "withheld": [
         "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-transportation-networks": {
+      "section": "technology",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archon-territories",
+        "archonian-public-infrastructure",
+        "archonian-commerce-and-labour",
+        "archonian-railway-system",
+        "archonian-inland-commerce",
+        "archonian-civilian-aviation",
+        "fornstein",
+        "rosenfeld",
+        "richvern",
+        "northgarde",
+        "valdren",
+        "westmere",
+        "stillbank",
+        "eisenbruck",
+        "velstara",
+        "marenthal",
+        "calden"
+      ],
+      "workPackage": "AS04.4 — transportation and settlement networks",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        }
+      ],
+      "withheld": [
+        "Individual operators, railway gauges and propulsion arrangements, vehicle models, route alignments, distances, schedules, fares, facility locations, construction dates and detailed regulations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved from Part II."
+      ]
+    },
+    "archonian-railway-system": {
+      "section": "technology",
+      "status": "canon",
+      "related": [
+        "archonian-transportation-networks",
+        "archonian-public-infrastructure",
+        "fornstein",
+        "eisenbruck"
+      ],
+      "workPackage": "AS04.4 — transportation and settlement networks",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        }
+      ],
+      "withheld": [
+        "Individual operators, railway gauges and propulsion arrangements, vehicle models, route alignments, distances, schedules, fares, facility locations, construction dates and detailed regulations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved from Part II."
+      ]
+    },
+    "archonian-inland-commerce": {
+      "section": "technology",
+      "status": "canon",
+      "related": [
+        "archonian-transportation-networks",
+        "archon-territories",
+        "archon-maritime-forces",
+        "stillbank",
+        "westmere"
+      ],
+      "workPackage": "AS04.4 — transportation and settlement networks",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        }
+      ],
+      "withheld": [
+        "Individual operators, railway gauges and propulsion arrangements, vehicle models, route alignments, distances, schedules, fares, facility locations, construction dates and detailed regulations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved from Part II."
+      ]
+    },
+    "archonian-civilian-aviation": {
+      "section": "technology",
+      "status": "canon",
+      "related": [
+        "archonian-transportation-networks",
+        "powered-aviation",
+        "westmere"
+      ],
+      "workPackage": "AS04.4 — transportation and settlement networks",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        }
+      ],
+      "withheld": [
+        "Individual operators, railway gauges and propulsion arrangements, vehicle models, route alignments, distances, schedules, fares, facility locations, construction dates and detailed regulations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved from Part II."
       ]
     }
   },
@@ -7664,6 +7838,43 @@
       "withheld": [
         "Exact population figures, founding years, city rank ordering, district boundaries, coordinates, individual monument and institutional histories remain unspecified.",
         "Unresolved capital punishment and prison labour policies unchanged."
+      ]
+    },
+    "AS04.4": {
+      "newArticles": [
+        "archonian-transportation-networks",
+        "archonian-railway-system",
+        "archonian-inland-commerce",
+        "archonian-civilian-aviation"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archon-territories",
+        "archonian-public-infrastructure",
+        "archonian-commerce-and-labour",
+        "powered-aviation",
+        "archon-maritime-forces",
+        "fornstein",
+        "rosenfeld",
+        "richvern",
+        "northgarde",
+        "valdren",
+        "westmere",
+        "stillbank",
+        "eisenbruck",
+        "velstara",
+        "marenthal",
+        "calden"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        }
+      ],
+      "withheld": [
+        "Individual operators, railway gauges and propulsion arrangements, vehicle models, route alignments, distances, schedules, fares, facility locations, construction dates and detailed regulations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved from Part II."
       ]
     }
   }

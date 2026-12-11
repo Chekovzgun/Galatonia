@@ -28,6 +28,7 @@ related:
   - military-transport-and-mechanisation
   - archon-aerial-forces
   - archon-military-aircraft
+  - archonian-civilian-aviation
 ---
 **Powered aviation** comprises the technologies developed to sustain and propel aircraft within the Known World. Its emergence is dated to 1551–1575 A.Di., when Gnomish aerodynamic experimentation and Dwarven engine technology contributed to the development of powered aircraft.
 
@@ -112,3 +113,5 @@ The coexistence of the Gnomish and Archon approaches allows different aviation i
 For the broader context, see [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/) and [Galatonia in 1762](/Galatonia/articles/galatonia-in-1762/).
 
 The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue records the historical and contemporary aircraft associated with the Sphere's military aviation tradition.
+
+The [Archonian Civilian Aviation](/Galatonia/articles/archonian-civilian-aviation/) article describes premium travel, urgent cargo and specialised civilian flight in the Sphere, retaining the established expense and passenger-capacity constraints.

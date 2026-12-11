@@ -15,6 +15,7 @@ related:
   - archonian-education-system
   - archonian-research-institutions
   - archonian-healthcare-and-welfare
+  - archonian-transportation-networks
 ---
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed market economy in which private enterprise, cooperative production and selected public enterprises coexist. The Departments of Commerce and Industry and Labour and Employment within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) administer their respective economic and employment responsibilities.
 
@@ -38,3 +39,5 @@ Employment protections address working conditions, occupational safety, contract
 Exact employment standards, industrial dispute procedures, ownership rules, economic statistics and historical implementation remain unspecified.
 
 Related institutional responsibilities include [Archonian Healthcare and Welfare](/Galatonia/articles/archonian-healthcare-and-welfare/).
+
+The [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) operate through a mixture of public enterprises, commercial operators, cooperatives and independent operators. This arrangement reflects the established mixed market economy.

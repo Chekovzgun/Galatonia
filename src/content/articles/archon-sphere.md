@@ -107,6 +107,7 @@ related:
   - velstara
   - marenthal
   - calden
+  - archonian-transportation-networks
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -235,6 +236,8 @@ The [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/) ne
 Civilian institutions extend beyond the constitutional and military establishments. The Treasury administers [Archonian Public Finance](/Galatonia/articles/archonian-public-finance/), Foreign Affairs maintains the [Archonian Diplomatic Service](/Galatonia/articles/archonian-diplomatic-service/), and the mixed market economy is supported by [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/) and [Archonian Agriculture and Resources](/Galatonia/articles/archonian-agriculture-and-resources/). National and territorial administration coordinate [Archonian Public Infrastructure](/Galatonia/articles/archonian-public-infrastructure/).
 
 The [Archonian Education System](/Galatonia/articles/archonian-education-system/) accommodates differing racial maturation rates. The mixed establishment of [Archonian Healthcare and Welfare](/Galatonia/articles/archonian-healthcare-and-welfare/) combines conventional medicine and magical healing, while [Archonian Research Institutions](/Galatonia/articles/archonian-research-institutions/) connect universities, enterprises and public research programmes.
+
+The [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) combine railways as the national passenger and freight backbone, inland waterways for bulk commerce, road transportation for regional distribution and premium [Archonian Civilian Aviation](/Galatonia/articles/archonian-civilian-aviation/). Public and private operators participate in the [Archonian Railway System](/Galatonia/articles/archonian-railway-system/) and [Archonian Inland Commerce](/Galatonia/articles/archonian-inland-commerce/); Fornstein is a major hub rather than the sole route for regional commerce.
 
 ## International relations
 
