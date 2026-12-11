@@ -58,6 +58,22 @@ Candidates undergo eligibility review to ensure that the professional and racial
 
 Once appointed, commissioners serve in their individual professional capacity rather than as representatives of their nominating institutions. Neither the Council nor the nominating institutions may recall commissioners at discretion.
 
+## Leadership and decision-making
+
+The commissioners elect a Chief Commissioner and Deputy Chief Commissioner from within their fifteen-member establishment. Both serve three-year leadership terms without extending their underlying six-year non-renewable membership. The Chief and Deputy must belong to different recognised racial communities. Each commissioner possesses one vote; the Chief Commissioner has no casting vote. The Chief Commissioner coordinates the institution without unilateral judicial appointment authority.
+
+| Decision | Affirmative votes required |
+| --- | ---: |
+| Ordinary administrative decisions | 8 of 15 |
+| Subordinate judicial appointments and promotions | 10 of 15 |
+| Supreme Court nominations | 10 of 15 |
+| Serious misconduct referrals | 10 of 15 |
+| Election of Commission leadership | 10 of 15 |
+
+Quorum requires ten eligible commissioners, including at least one from each of the five recognised racial communities. Recusals and vacancies do not reduce the required affirmative voting thresholds.
+
+A permanent non-voting Secretariat administers records, examinations, applications and institutional correspondence. It exercises neither voting nor adjudicative authority.
+
 ## Responsibilities
 
 The Commission assesses judicial candidates, administers professional qualifications and maintains judicial professional and ethical standards. It appoints and promotes judges of the Municipal Courts, District Courts and Territorial Courts of Appeal. It nominates qualified candidates for the Supreme Court, whose appointments require Council confirmation.
@@ -72,4 +88,4 @@ The Archon, serving Matriarch councillors and departmental officials exercising 
 
 Commissioners cannot participate in decisions concerning their own judicial appointments. The Commission cannot direct court rulings, reverse judicial decisions or determine the outcome of individual cases. Its responsibility for judicial appointments and professional standards does not confer appellate or constitutional authority.
 
-The specific institutions eligible to nominate commissioners, administration of eligibility reviews, detailed qualifications, chairmanship, voting procedures, vacancies and term staggering, lawful removal procedures and the detailed powers of the independent disciplinary process remain unspecified. The foundation date and historical stages of institutional development have not yet been established.
+The specific institutions eligible to nominate commissioners, administration of eligibility reviews, detailed qualifications, leadership succession and re-election arrangements, vacancies and term staggering, lawful removal procedures and the detailed powers of the independent disciplinary process remain unspecified. The foundation date and historical stages of institutional development have not yet been established.

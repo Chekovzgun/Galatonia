@@ -2562,3 +2562,29 @@ assert.match(as02165,/Neither the Council nor the nominating institutions may re
 for(const id of as02166Record.revisedArticles){const article=await sourceArticle(id);assert.match(article,/80/);assert.match(article,/120/);}
 assert.equal(as02166Record.masterTimelineChanges,0);
 assert.equal(as02166Record.atlasChanges,0);
+
+// AS02.16.7 — internal elective leadership, fixed thresholds and inclusive quorum.
+const as02167Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-commission-leadership.json',import.meta.url),'utf8'));
+assert.equal(as02167Record.authorisedMembers,15);
+assert.equal(as02167Record.leadershipTermYears,3);
+assert.equal(as02167Record.underlyingMembershipTermYears,6);
+assert.equal(as02167Record.leadershipDifferentCommunities,true);
+assert.equal(as02167Record.votesPerMember,1);
+assert.equal(as02167Record.castingVote,false);
+assert.deepEqual(as02167Record.thresholds.map(x=>x.votes),[8,10,10,10,10]);
+for(const row of as02167Record.thresholds)assert.ok(as02165.includes('| '+row.decision+' | '+row.votes+' of 15 |'));
+assert.equal(as02167Record.quorum,10);
+assert.equal(as02167Record.minimumEligiblePerCommunity,1);
+assert.equal(as02167Record.thresholdsReducedByVacancyOrRecusal,false);
+assert.equal(as02167Record.secretariatVoting,false);
+assert.match(as02165,/elect a Chief Commissioner and Deputy Chief Commissioner from within their fifteen-member establishment/);
+assert.match(as02165,/three-year leadership terms without extending their underlying six-year non-renewable membership/);
+assert.match(as02165,/Chief and Deputy must belong to different recognised racial communities/);
+assert.match(as02165,/Chief Commissioner has no casting vote/);
+assert.match(as02165,/without unilateral judicial appointment authority/);
+assert.match(as02165,/Quorum requires ten eligible commissioners, including at least one from each of the five recognised racial communities/);
+assert.match(as02165,/Recusals and vacancies do not reduce the required affirmative voting thresholds/);
+assert.match(as02165,/permanent non-voting Secretariat/);
+for(const id of as02167Record.revisedArticles)assert.match(await sourceArticle(id),/three-year leadership terms/);
+assert.equal(as02167Record.masterTimelineChanges,0);
+assert.equal(as02167Record.atlasChanges,0);
