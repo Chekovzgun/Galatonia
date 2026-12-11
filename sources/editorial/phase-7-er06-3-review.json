@@ -141,8 +141,29 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; six expression-only edits. Preserve five descriptive regions, ten regional table rows, eleven settlement entries, five major cities, five specialised settlements, constitutional hierarchy, exact historical references and all limits on geography."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; six expression-only edits. Preserve five descriptive regions, ten regional table rows, eleven settlement entries, five major cities, five specialised settlements, constitutional hierarchy, exact historical references and all limits on geography.",
+      "acceptance": {
+        "validatedHead": "a880c8dffb9e9021f1268f6dd307db442edde0c4",
+        "ci": 369,
+        "runId": 48820180449,
+        "visualArtifactId": 16543170701,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in light and dark themes; manifest records 31 headings and 3 tables. No blocking defect observed in inspected views. Introductory duplication, mobile infobox height and regional table density deferred to ER11. Expanded screenshots archived, not individually inspected."
+      }
     },
     {
       "id": "fornstein",
@@ -283,8 +304,29 @@
         "approvedArchitecturalLayers": 3,
         "ledgerSourceDecisionsPreserved": 11
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Fornstein source matches the immutable ER02 comparison baseline blob exactly. All approved expansion decisions remain unchanged. Seven thematic passage-level consistency decisions; preserve whole source and defer any visual hierarchy improvements to ER11."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Fornstein source matches the immutable ER02 comparison baseline blob exactly. All approved expansion decisions remain unchanged. Seven thematic passage-level consistency decisions; preserve whole source and defer any visual hierarchy improvements to ER11.",
+      "acceptance": {
+        "validatedHead": "a880c8dffb9e9021f1268f6dd307db442edde0c4",
+        "ci": 369,
+        "runId": 48820180449,
+        "visualArtifactId": 16543170701,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in light and dark themes; manifest records 7 headings and 2 tables. No blocking defect observed in inspected views. Introductory duplication, mobile infobox height and desktop contents footprint deferred to ER11. Expanded screenshots archived, not individually inspected."
+      }
     }
   ],
   "atlasPreservation": {
@@ -297,5 +339,16 @@
     },
     "worldGeographyProtectedPassagesPreserved": 12
   },
-  "limitations": "Source review complete; exact-head CI and rendered acceptance mandatory. No new geography or lore; original approved map artwork remains unverified and uninstalled. All Phase V files, atlas, chronology, provenance ledgers, existing safeguards and presentation pilots untouched."
+  "limitations": "Both articles accepted; expanded views not individually inspected. Fornstein immutable source retained verbatim. Original approved map artwork remains unverified and uninstalled. ER11 shared presentation polish outstanding.",
+  "acceptance": {
+    "head": "a880c8dffb9e9021f1268f6dd307db442edde0c4",
+    "ci": 369,
+    "runId": 48820180449,
+    "visualArtifactId": 16543170701,
+    "screenshots": 16,
+    "directlyInspected": 8,
+    "articles": 2,
+    "automatedBrowserChecks": "passed",
+    "note": "Eight default screenshots inspected in four light/dark comparison pairs; eight expanded views retained, not individually inspected. Manifest: 38 headings and five tables."
+  }
 }

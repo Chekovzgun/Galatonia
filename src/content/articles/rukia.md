@@ -42,12 +42,12 @@ The Hero [Algion](/Galatonia/articles/algion/) established the Kingdom in [719 A
 
 ## Religious significance
 
-Selemina occupies an important position within Sofogos religious traditions. Followers attribute the creation of the world and the Amalgamation to their deity, a religious interpretation of the world's origins.
+Selemina is an important deity in Sofogos religious traditions. Followers attribute the creation of the world and the Amalgamation to their deity, a religious interpretation of the world's origins.
 
 [Faith Magic](/Galatonia/articles/faith-magic/) associated with Selemina strengthens the courage and will of affected individuals. Rukia's status as a holy city reflects the importance of [Seleminism](/Galatonia/articles/seleminism/) within Sofogos culture.
 
 ## Political and cultural significance
 
-As the capital of the exclusively Human kingdom, Rukia forms an important part of Algonia's political identity. Its cultural environment is closely associated with the [Sofogos](/Galatonia/articles/sofogos/) ethnocultural community, although Algonian nationality and residence in Rukia do not necessarily determine ethnocultural identity or religious affiliation.
+As the capital of the exclusively Human kingdom, Rukia is central to Algonia's political identity. Its cultural environment is closely associated with the [Sofogos](/Galatonia/articles/sofogos/) ethnocultural community, although Algonian nationality and residence in Rukia do not necessarily determine ethnocultural identity or religious affiliation.
 
 By 1762 A.Di., Rukia remains the capital of Algonia and a holy city of Selemina.

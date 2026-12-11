@@ -28,7 +28,7 @@ related:
 
 The [League of Principalities](/Galatonia/articles/league-of-principalities/) suffered a decisive defeat against the Mesomaic Matriarchy in the War of the Seas in 676 A.Di. Reparations and territorial concessions contributed to the Great Coastal Displacement of 677–690 A.Di.
 
-Many [Sofogos](/Galatonia/articles/sofogos/) migrated inland, while others remained under Mermaid authority. The surviving League institutions struggled to coordinate displaced communities. During the Inland Encroachment Wars of 691–705 A.Di., displaced Sofogos populations came into conflict with neighbouring Elven and Gnomish powers. Algion's personal involvement in these earlier events remains unknown.
+Many [Sofogos](/Galatonia/articles/sofogos/) migrated inland, while others remained under Mermaid authority. The surviving institutions of the League struggled to coordinate displaced communities. During the Inland Encroachment Wars of 691–705 A.Di., displaced Sofogos populations came into conflict with neighbouring Elven and Gnomish powers. Algion's personal involvement in these earlier events remains unknown.
 
 ## The Campaigns of Algion
 
@@ -44,7 +44,7 @@ Rukia became the capital and an important holy centre of Selemina. The Kingdom d
 
 During the consolidation of Algonia between 720 and 750 A.Di., the Kingdom strengthened its institutions and fortifications, developed close relations with Dwarven city-states and articulated opposition to Gnomish indenture and Human political subordination. Algion's personal responsibility for later policies and his role during this period remain unconfirmed.
 
-His historical importance lies principally in the establishment of Sofogos sovereignty. See the [Human historical chronology](/Galatonia/articles/human-historical-chronology/) for the wider context.
+His principal historical achievement was the establishment of Sofogos sovereignty. See the [Human historical chronology](/Galatonia/articles/human-historical-chronology/) for the wider context.
 
 ## Personal biography
 
