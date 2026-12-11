@@ -398,7 +398,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-4-review.json"
     },
     {
@@ -2774,8 +2774,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-5-review.json"
     },
     {
       "id": "daelilai",
@@ -2882,8 +2882,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-5-review.json"
     },
     {
       "id": "dwarven-communal-militias",
@@ -3962,7 +3962,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-4-review.json"
     },
     {
@@ -4250,8 +4250,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-5-review.json"
     },
     {
       "id": "mesomaic-military-institutions",
@@ -4358,7 +4358,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-4-review.json"
     },
     {
@@ -4898,8 +4898,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-5-review.json"
     },
     {
       "id": "thalassian-military-institutions",

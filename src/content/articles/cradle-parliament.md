@@ -50,7 +50,7 @@ Unlike a conventional territorial government, the Parliament derives its influen
 
 The origins of the Parliament can be traced to the [Cradle Forum](/Galatonia/history/#event-029) of 2300–2000 B.A., an informal system of communication between individual Gnomes that also provided a means of addressing foreign exploitation. Written proposals circulated between settlements, and participants' responses were compiled into collective diplomatic positions.
 
-Gnomes employed messenger golems to carry written questions to individuals possessing relevant expertise. These golems would subsequently return with answers.
+Gnomes employed messenger golems to carry written questions to individuals possessing relevant expertise. The golems then returned with answers.
 
 The system allowed individuals to consult one another without establishing formal relationships of authority or subordination.
 
@@ -100,7 +100,7 @@ These parties represented particular professional interests, ideological positio
 
 Individual parties appointed speakers to represent their positions during parliamentary deliberations.
 
-A party speaker did not necessarily constitute the leader of that party. The position principally concerned the representation and articulation of its collective views.
+A party speaker was not necessarily the leader of that party. The position principally concerned the representation and articulation of its collective views.
 
 ## Formation of blocs
 
@@ -166,7 +166,7 @@ These circumstances concern the economic and political practices of Gnomish comm
 
 The development of specialist blocs allowed the Cradle Parliament to establish representative bodies responsible for interactions with foreign civilisations.
 
-Diplomatic representation depends upon the nature of the matter under consideration.
+Diplomatic representation depends upon the matter under consideration.
 
 A military matter may involve representatives associated with the War Bloc, whereas commercial negotiations may require representatives possessing economic or entrepreneurial expertise.
 

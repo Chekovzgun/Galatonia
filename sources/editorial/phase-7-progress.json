@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 39,
-  "articlesRemaining": 395,
+  "articlesFullyReviewed": 42,
+  "articlesRemaining": 392,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -220,14 +220,20 @@
           "id": "ER05.4",
           "title": "Loretician Empire, Misan and Algonia",
           "articles": 3,
-          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
-          "record": "sources/editorial/phase-7-er05-4-review.json"
+          "status": "validated",
+          "record": "sources/editorial/phase-7-er05-4-review.json",
+          "head": "421ece810cb75fcd7831491f80d4a8ffbd69d05a",
+          "ci": 363,
+          "runId": 48803141149,
+          "visualArtifactId": 16531996186,
+          "acceptedArticles": 3
         },
         {
           "id": "ER05.5",
           "title": "Cradle, Dwarven and Mermaid political institutions",
           "articles": 4,
-          "status": "pending"
+          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
+          "record": "sources/editorial/phase-7-er05-5-review.json"
         },
         {
           "id": "ER05.6",
@@ -281,8 +287,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER05.4 exact-head CI and rendered acceptance before ER05.5; explicit production release approval required",
-  "visualReview": "ER03, ER04 and ER05.1–ER05.3 accepted; ER05.4 rendered evidence pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 42,
-  "articlesEdited": 38
+  "approvalGate": "ER05.5 exact-head CI and rendered acceptance before ER05.6; explicit production release approval required",
+  "visualReview": "ER03, ER04 and ER05.1–ER05.4 accepted; ER05.5 rendered evidence pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 46,
+  "articlesEdited": 42
 }

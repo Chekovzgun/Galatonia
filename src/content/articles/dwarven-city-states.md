@@ -127,7 +127,7 @@ Attendance is voluntary, but affected city-states accept the resulting decision,
 
 ### Communal responsibility
 
-Dwarven society places considerable importance upon the contribution of individuals to their communities.
+Dwarven society places considerable importance upon individual contributions to their communities.
 
 The survival of the Dwarven peoples following the Amalgamation depended extensively upon cooperation between individuals possessing different capabilities.
 
@@ -167,7 +167,7 @@ These disciplines constitute the foundations of ordinary Dwarven manufacturing. 
 
 Industrial machinery may assist Dwarven craftsmen, but specialised craftsmanship remains essential to [Dwarven manufacturing and metallurgy](/Galatonia/articles/dwarven-manufacturing-and-metallurgy/), particularly in the production of extraordinary materials.
 
-The products of Dwarven industry constitute important commodities in their trading relationships with surface civilisations.
+The products of Dwarven industry are important commodities in their trading relationships with surface civilisations.
 
 The exchange of metallurgical knowledge among reunited communities in 6500–6000 B.A. laid the foundations of a shared manufacturing culture. Ancestral identities remain associated with the three arts, but practice is not restricted exclusively to the originating people. Common measurements and manufacturing standards developed between 592 and 648 A.Di.; the [first mechanised production complexes](/Galatonia/history/#event-102) in 704 A.Di. integrated multiple processes without replacing the specialised abilities of qualified craftsmen.
 
@@ -177,7 +177,7 @@ The exchange of metallurgical knowledge among reunited communities in 6500–600
 
 The extensive underground environments inhabited by the Dwarves encouraged the development of railway transportation.
 
-Dwarven railway technology progressed through several technological stages, including:
+Dwarven railway technology progressed through several stages, including:
 
 - Steam-powered engines.
 - Ink-based heating systems.

@@ -159,8 +159,29 @@
         "immutablePilotBaselineMatch": null,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full article and Phase V record reviewed; only restrained grammar and sentence-level refinements outside protected passages. Exact dates, governmental distinctions, cultural affiliations, international relationships and all genuine uncertainties retained."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full article and Phase V record reviewed; only restrained grammar and sentence-level refinements outside protected passages. Exact dates, governmental distinctions, cultural affiliations, international relationships and all genuine uncertainties retained.",
+      "acceptance": {
+        "validatedHead": "421ece810cb75fcd7831491f80d4a8ffbd69d05a",
+        "ci": 363,
+        "runId": 48803141149,
+        "visualArtifactId": 16531996186,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Four default viewport views per article inspected; top, middle and bottom representative crops of expanded desktop light page inspected. No blocking visual defect observed. Shared intro placement, tall mobile infobox and introductory repetition remain ER11 polish."
+      }
     },
     {
       "id": "misan-republic",
@@ -264,8 +285,29 @@
         "immutablePilotBaselineMatch": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full article and Phase V record reviewed; retain entire original article verbatim to preserve immutable ER02 comparative baseline. Repetition deferred to later presentation review rather than weakening safeguards."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full article and Phase V record reviewed; retain entire original article verbatim to preserve immutable ER02 comparative baseline. Repetition deferred to later presentation review rather than weakening safeguards.",
+      "acceptance": {
+        "validatedHead": "421ece810cb75fcd7831491f80d4a8ffbd69d05a",
+        "ci": 363,
+        "runId": 48803141149,
+        "visualArtifactId": 16531996186,
+        "canonPass": true,
+        "score": 93,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Four default viewport views per article inspected; top, middle and bottom representative crops of expanded desktop light page inspected. No blocking visual defect observed. Shared intro placement, tall mobile infobox and introductory repetition remain ER11 polish."
+      }
     },
     {
       "id": "algonian-tri-city-kingdom",
@@ -396,9 +438,41 @@
         "immutablePilotBaselineMatch": null,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full article and Phase V record reviewed; only restrained grammar and sentence-level refinements outside protected passages. Exact dates, governmental distinctions, cultural affiliations, international relationships and all genuine uncertainties retained."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full article and Phase V record reviewed; only restrained grammar and sentence-level refinements outside protected passages. Exact dates, governmental distinctions, cultural affiliations, international relationships and all genuine uncertainties retained.",
+      "acceptance": {
+        "validatedHead": "421ece810cb75fcd7831491f80d4a8ffbd69d05a",
+        "ci": 363,
+        "runId": 48803141149,
+        "visualArtifactId": 16531996186,
+        "canonPass": true,
+        "score": 96,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Four default viewport views per article inspected; top, middle and bottom representative crops of expanded desktop light page inspected. No blocking visual defect observed. Shared intro placement, tall mobile infobox and introductory repetition remain ER11 polish."
+      }
     }
   ],
-  "limitations": "Misan Republic immutable ER03 pilot retained verbatim. All original Phase V protections, validation scripts and original provenance unchanged. No new lore. Exact-head CI and rendered acceptance pending."
+  "limitations": "Three articles accepted; Misan source retained verbatim, 34 Phase V protected passages unchanged; remaining presentation polish deferred to ER11.",
+  "acceptance": {
+    "head": "421ece810cb75fcd7831491f80d4a8ffbd69d05a",
+    "ci": 363,
+    "runId": 48803141149,
+    "visualArtifactId": 16531996186,
+    "screenshots": 24,
+    "directlyInspected": 15,
+    "articles": 3,
+    "automatedBrowserChecks": "passed",
+    "note": "12 default views and representative crops from 3 expanded desktop light screenshots; expanded pages not exhaustively inspected."
+  }
 }
