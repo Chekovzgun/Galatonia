@@ -63,4 +63,21 @@ Subordinate judges hold continuing professional appointments and may advance thr
 
 The fixed term limits prolonged occupation of the highest judicial offices by longer-lived peoples without imposing identical career lengths on all judges. Non-renewability removes the prospect of reappointment as a source of political pressure. The tenure restriction applies to Supreme Court office rather than the entirety of a judicial career.
 
-The Commission's composition and selection procedures, Supreme Court confirmation threshold, grounds and procedures for removal and discipline, racial representation among judges, specialised chambers, detailed review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.
+## Judicial representation
+
+The Supreme Court comprises fifteen judges, with three seats allocated to each of the five recognised racial communities. Unlike the fixed unequal constitutional allocation of the Matriarch Council, the Supreme Court maintains equal representation among these communities.
+
+| Racial community | Judicial seats | Share |
+| --- | ---: | ---: |
+| Humans | 3 | 20% |
+| Ordinary Elves | 3 | 20% |
+| High Elves | 3 | 20% |
+| Dwarves | 3 | 20% |
+| Gnomes | 3 | 20% |
+| **Total** | **15** | **100%** |
+
+All Supreme Court judges exercise equal judicial authority irrespective of ancestry. They are not delegates or political representatives of their racial communities. The racial allocations distinguish the composition of the court from the professional suitability required for judicial appointment.
+
+Subordinate judicial appointments remain merit-based without mandatory numerical quotas, alongside an institutional commitment towards balanced representation. The Judicial Appointments Commission must include all five recognised communities, although its precise membership and selection procedures remain unspecified.
+
+The Commission's detailed composition and selection procedures, Supreme Court confirmation threshold, court leadership and voting procedures, grounds and procedures for removal and discipline, specialised chambers, detailed review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.

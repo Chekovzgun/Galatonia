@@ -1,0 +1,48 @@
+{
+  "baseline": "d491beb0a010c811f3f9b938da0bebe1f5d25c18",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.16.4",
+      "decision": "Option C: Supreme Court comprises fifteen judges with three seats (20%) for each of the five recognised racial communities: Humans, Ordinary Elves, High Elves, Dwarves and Gnomes. All judges have equal judicial authority and are not racial or political delegates. Subordinate judicial appointments are merit-based without mandatory numerical quotas, with an institutional commitment towards balanced representation. Judicial Appointments Commission must include all five communities; exact membership remains open."
+    }
+  ],
+  "supremeCourtSeats": [
+    {
+      "community": "Humans",
+      "seats": 3,
+      "share": 20
+    },
+    {
+      "community": "Ordinary Elves",
+      "seats": 3,
+      "share": 20
+    },
+    {
+      "community": "High Elves",
+      "seats": 3,
+      "share": 20
+    },
+    {
+      "community": "Dwarves",
+      "seats": 3,
+      "share": 20
+    },
+    {
+      "community": "Gnomes",
+      "seats": 3,
+      "share": 20
+    }
+  ],
+  "withheld": [
+    "Commission membership numbers, professional categories and selection procedures, qualifications, Supreme Court confirmation threshold, court leadership and voting procedures, detailed removal and discipline, retirement requirements, staggering, vacancies and incomplete terms, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
+  ],
+  "newArticles": [],
+  "revisedArticles": [
+    "archonian-judiciary",
+    "matriarch-council",
+    "archon-sphere",
+    "archonian-civilian-government"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

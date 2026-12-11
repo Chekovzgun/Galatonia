@@ -2509,3 +2509,17 @@ assert.match(as02161,/Former Supreme Court judges may return to subordinate judi
 for(const id of as02163Record.revisedArticles)assert.match(await sourceArticle(id),/twelve-year non-renewable term/);
 assert.equal(as02163Record.masterTimelineChanges,0);
 assert.equal(as02163Record.atlasChanges,0);
+
+// AS02.16.4 — equal constitutional representation and professional merit.
+const as02164Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-judicial-representation.json',import.meta.url),'utf8'));
+assert.equal(as02164Record.supremeCourtSeats.length,5);
+assert.equal(new Set(as02164Record.supremeCourtSeats.map(x=>x.community)).size,5);
+assert.equal(as02164Record.supremeCourtSeats.reduce((n,x)=>n+x.seats,0),15);
+for(const row of as02164Record.supremeCourtSeats){assert.equal(row.seats,3);assert.equal(row.share,20);assert.ok(as02161.includes('| '+row.community+' | 3 | 20% |'));}
+assert.match(as02161,/equal judicial authority irrespective of ancestry/);
+assert.match(as02161,/not delegates or political representatives of their racial communities/);
+assert.match(as02161,/merit-based without mandatory numerical quotas/);
+assert.match(as02161,/Judicial Appointments Commission must include all five recognised communities/);
+for(const id of as02164Record.revisedArticles)assert.match(await sourceArticle(id),/fifteen judges|fifteen seats/);
+assert.equal(as02164Record.masterTimelineChanges,0);
+assert.equal(as02164Record.atlasChanges,0);
