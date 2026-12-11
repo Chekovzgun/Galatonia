@@ -2800,3 +2800,22 @@ assert.match(as02175,/judiciary for determination and possible revocation/);
 for(const id of as02176Record.revisedArticles)assert.match(await sourceArticle(id),/Parole Review Board/);
 assert.equal(as02176Record.masterTimelineChanges,0);
 assert.equal(as02176Record.atlasChanges,0);
+
+// AS02.18 — consolidated constitutional rights, safeguards and remedies.
+const as0218=await sourceArticle('constitutional-rights-of-the-archon-sphere');
+const as0218Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-constitutional-rights.json',import.meta.url),'utf8'));
+assert.equal(as0218Record.rights.length,12);
+assert.equal(as0218Record.emergency.length,6);
+for(const row of [...as0218Record.rights,...as0218Record.emergency])assert.ok(as0218.includes('| '+row.join(' | ')+' |'));
+for(const p of as0218Record.prohibitions)assert.ok(as0218.toLowerCase().includes(p.toLowerCase()));
+for(const remedy of as0218Record.remedies)assert.ok(as0218.toLowerCase().includes(remedy.toLowerCase()));
+for(const key of ['individualLegalEquality','communalRepresentationPreserved','lawfulBasisRequired','legitimatePublicPurposeRequired','judicialReviewRequired','publicPropertyAcquisitionCompensation','emergencyJudicialOversight','existingSupremeCourtThresholdsPreserved'])assert.equal(as0218Record[key],true);
+for(const key of ['criticismAloneSedition','religiousDifferencesAloneGroundForPersecution','permanentConstitutionalChangeByEmergencyPowers','capitalPunishmentPolicyResolved'])assert.equal(as0218Record[key],false);
+assert.match(as0218,/individual legal equality from collective constitutional representation/);
+assert.match(as0218,/Government criticism alone does not constitute sedition/);
+assert.match(as0218,/Religious differences alone do not justify persecution/);
+assert.match(as0218,/Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges remain prohibited even during emergencies/);
+assert.match(as0218,/Supreme Court retains its established constitutional review powers and voting thresholds/);
+for(const id of as0218Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/constitutional-rights-of-the-archon-sphere/'));
+assert.equal(as0218Record.masterTimelineChanges,0);
+assert.equal(as0218Record.atlasChanges,0);

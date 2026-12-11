@@ -20,6 +20,7 @@ related:
   - independent-judicial-disciplinary-tribunal
   - archonian-public-prosecution-service
   - archonian-correctional-service
+  - constitutional-rights-of-the-archon-sphere
 ---
 The **Archonian judiciary** is the independent unified national court system of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It culminates in a Supreme Court with authority over ordinary appeals and constitutional interpretation. Courts exercise adjudicative authority distinct from the legislative functions of the [Matriarch Council](/Galatonia/articles/matriarch-council/) and the executive responsibilities of the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/).
 
@@ -40,7 +41,7 @@ The hierarchy forms a single national judiciary rather than separate sovereign t
 
 ## Constitutional authority
 
-The Supreme Court interprets the constitution, reviews government action against constitutional requirements and enforces constitutional protections. The Council retains legislative authority and its established constitutional voting thresholds; judicial review concerns the conformity of government action with the constitution rather than the transfer of legislative power to judges.
+The Supreme Court interprets the constitution, reviews government action against constitutional requirements and enforces constitutional protections. The Council retains legislative authority and its established constitutional voting thresholds; judicial review concerns the conformity of government action with the constitution rather than the transfer of legislative power to judges. Under the [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/), citizens and other persons possessing applicable legal rights may challenge unlawful government action. Courts may provide remedies within their lawful jurisdiction, including release from unlawful detention, compensation where legally justified and cessation of unlawful administrative action. Judicial oversight is retained during emergencies; the Supreme Court's existing constitutional voting thresholds remain unchanged.
 
 ## Supreme Court leadership and procedure
 
@@ -59,7 +60,7 @@ The court operates through flexible appellate panels and constitutional plenary 
 | Plenary judgment | At least eight affirmative votes |
 | Invalidation of unconstitutional legislation | At least ten affirmative votes |
 
-Judges may issue majority, concurring and dissenting opinions. Panel membership rotates rather than forming permanent racial or professional factions. The plenary quorum permits proceedings without every authorised judge present, provided its numerical and community requirements are met. Detailed recusal procedures and judicial remedies remain unspecified.
+Judges may issue majority, concurring and dissenting opinions. Panel membership rotates rather than forming permanent racial or professional factions. The plenary quorum permits proceedings without every authorised judge present, provided its numerical and community requirements are met. Detailed recusal procedures and implementation of judicial remedies remain unspecified.
 
 ## Relationship with legal administration
 
@@ -162,4 +163,4 @@ The Commission elects its Chief Commissioner and Deputy Chief Commissioner inter
 
 The Commission maintains professional qualifications and ethical standards, investigates allegations of judicial misconduct and refers serious cases to an independent disciplinary process. It appoints and promotes subordinate judges and nominates Supreme Court candidates. Commissioners cannot participate in decisions concerning their own judicial appointments. The Archon, serving councillors and departmental officials exercising executive authority cannot concurrently serve on the Commission. It cannot direct or reverse judicial rulings or determine individual case outcomes.
 
-The Commission's specific eligible nominating institutions, eligibility review administration, remaining internal procedures and detailed disciplinary powers, remaining court leadership and procedural details, tribunal roster appointments, detailed sanctions and appeal procedures, detailed recusal and review procedures and remedies, detailed prosecutorial safeguards and remaining criminal procedures, broader civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.
+The Commission's specific eligible nominating institutions, eligibility review administration, remaining internal procedures and detailed disciplinary powers, remaining court leadership and procedural details, tribunal roster appointments, detailed sanctions and appeal procedures, detailed recusal and review procedures and remedies, detailed prosecutorial safeguards and remaining criminal procedures, detailed implementation of civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.

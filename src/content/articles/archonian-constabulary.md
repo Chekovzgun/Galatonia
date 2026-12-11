@@ -19,6 +19,7 @@ related:
   - archonian-judiciary
   - archonian-public-prosecution-service
   - archonian-correctional-service
+  - constitutional-rights-of-the-archon-sphere
 ---
 The **Archonian Constabulary** is the policing institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its civilian administrative portfolio falls within Home Affairs in the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/).
 
@@ -37,6 +38,8 @@ The Constabulary is a unified national police institution with decentralised reg
 Civilian national security intelligence is the responsibility of the separate [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state-intelligence/). The Directorate has no ordinary arrest powers and refers matters requiring criminal investigation or prosecution to the Constabulary and appropriate legal authorities.
 
 The Constabulary investigates suspected criminal offences and submits evidence to the [Archonian Public Prosecution Service](/Galatonia/articles/archonian-public-prosecution-service/), which independently assesses whether charges are justified and conducts public prosecutions. The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) is institutionally distinct from policing and prosecution. Its unified national court system culminates in the Supreme Court. Qualified judges determine criminal guilt and impose sentences without citizen juries. Accused persons are presumed innocent, may remain silent without silence itself establishing guilt, and are protected against coerced confessions. The [Archonian Correctional Service](/Galatonia/articles/archonian-correctional-service/) administers remand and judicial sentences separately from police investigation; remand detainees are ordinarily accommodated separately from convicted prisoners.
+
+The Constabulary's exercise of its powers is constrained by the [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/), including protection against arbitrary arrest, detention, searches and surveillance. Government criticism alone is not sedition, and religious differences alone do not justify persecution. Independent judicial oversight and the prohibition of torture are retained in emergencies.
 
 ## Institutional development
 

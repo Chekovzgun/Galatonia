@@ -4738,7 +4738,8 @@
         "archonian-judiciary",
         "judicial-appointments-commission",
         "independent-judicial-disciplinary-tribunal",
-        "archonian-public-prosecution-service"
+        "archonian-public-prosecution-service",
+        "constitutional-rights-of-the-archon-sphere"
       ],
       "workPackage": "AS02.14.2 — mixed representation and mandatory ratios",
       "sources": [
@@ -4805,6 +4806,10 @@
         {
           "source": "Author approval, AS02.17.2",
           "decision": "Option C: Director of Public Prosecutions is a protected senior constitutional civilian appointment, not judiciary. Department of Justice professional assessment and recommendation, Archon nomination, Council confirmation 80/120; eight-year non-renewable term, all recognised communities eligible, qualifications and experience, no concurrent political office. Removal for established misconduct or permanent incapacity, not political disagreement; no unilateral dismissal by Archon or Secretary. Prosecutors assess incriminating and exculpatory evidence, no proceedings solely on political instructions, lawful judicial review. Director submits institutional performance and administrative reports to Department and Council, neither may dictate individual case outcomes."
+        },
+        {
+          "source": "Author approval, consolidated AS02.18 constitutional rights package",
+          "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
         }
       ],
       "withheld": [
@@ -4851,7 +4856,8 @@
         "archonian-judiciary",
         "judicial-appointments-commission",
         "archonian-public-prosecution-service",
-        "archonian-correctional-service"
+        "archonian-correctional-service",
+        "constitutional-rights-of-the-archon-sphere"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -4898,6 +4904,10 @@
         {
           "source": "Author approval, consolidated AS02.17 completion package; recoverable AS02.17.6 Option C proposal",
           "decision": "Judicially authorised conditional release: professional Parole Review Board within ACS assesses and recommends; court retains final authority. Eligibility considerations: minimum custody, conduct, rehabilitation, public safety, reintegration prospects, victim representations; eligibility does not guarantee release. Conditional liberty under ACS supervision, lawful proportionate individual conditions, judicial determination of violations and possible revocation, no race-alone eligibility determination or administrative sentence extension. Preserve prior approved criminal justice framework."
+        },
+        {
+          "source": "Author approval, consolidated AS02.18 constitutional rights package",
+          "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
         }
       ],
       "withheld": [
@@ -4937,7 +4947,8 @@
         "archonian-territorial-government",
         "archonian-judiciary",
         "archonian-public-prosecution-service",
-        "archonian-correctional-service"
+        "archonian-correctional-service",
+        "constitutional-rights-of-the-archon-sphere"
       ],
       "workPackage": "AS02.14.6 — Constabulary identity and representation",
       "sources": [
@@ -4972,6 +4983,10 @@
         {
           "source": "Author approval, AS02.17.5",
           "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
+        },
+        {
+          "source": "Author approval, consolidated AS02.18 constitutional rights package",
+          "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
         }
       ],
       "withheld": [
@@ -4989,7 +5004,8 @@
         "archon-general-headquarters",
         "first-loretician-archon-war",
         "arkosian-inquisition",
-        "archonian-public-prosecution-service"
+        "archonian-public-prosecution-service",
+        "constitutional-rights-of-the-archon-sphere"
       ],
       "workPackage": "AS02.14.8–9 — separate civilian intelligence and wartime origins",
       "sources": [
@@ -5008,6 +5024,10 @@
         {
           "source": "Author approval, AS02.17.1",
           "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
+        },
+        {
+          "source": "Author approval, consolidated AS02.18 constitutional rights package",
+          "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
         }
       ],
       "withheld": [
@@ -5063,7 +5083,8 @@
         "judicial-appointments-commission",
         "independent-judicial-disciplinary-tribunal",
         "archonian-public-prosecution-service",
-        "archonian-correctional-service"
+        "archonian-correctional-service",
+        "constitutional-rights-of-the-archon-sphere"
       ],
       "workPackage": "AS02.16.1 — independent unified judiciary",
       "sources": [
@@ -5130,10 +5151,14 @@
         {
           "source": "Author approval, consolidated AS02.17 completion package; recoverable AS02.17.6 Option C proposal",
           "decision": "Judicially authorised conditional release: professional Parole Review Board within ACS assesses and recommends; court retains final authority. Eligibility considerations: minimum custody, conduct, rehabilitation, public safety, reintegration prospects, victim representations; eligibility does not guarantee release. Conditional liberty under ACS supervision, lawful proportionate individual conditions, judicial determination of violations and possible revocation, no race-alone eligibility determination or administrative sentence extension. Preserve prior approved criminal justice framework."
+        },
+        {
+          "source": "Author approval, consolidated AS02.18 constitutional rights package",
+          "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
         }
       ],
       "withheld": [
-        "Tribunal roster appointments, appeal procedures, detailed sanctions and procedures, commissioner misconduct, remaining recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, detailed prosecutorial safeguards and remaining criminal procedures, including trial jurisdiction, bench composition, detailed sentencing ranges, treatment of lifespan disparities, minimum parole eligibility periods, life imprisonment review and capital punishment, broader civil rights, military justice and historical implementation remain open."
+        "Tribunal roster appointments, appeal procedures, detailed sanctions and procedures, commissioner misconduct, remaining recusal and detailed judicial remedy procedures, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, detailed prosecutorial safeguards and remaining criminal procedures, including trial jurisdiction, bench composition, detailed sentencing ranges, treatment of lifespan disparities, minimum parole eligibility periods, life imprisonment review and capital punishment, detailed civil rights implementation, military justice and historical implementation remain open."
       ]
     },
     "judicial-appointments-commission": {
@@ -5263,6 +5288,31 @@
       ],
       "withheld": [
         "Precise parole eligibility periods, life imprisonment review, Board membership and revocation procedures, prison labour regulations, capital punishment, detailed oversight, Commissioner appointment and tenure, detailed staffing and security procedures, facility locations, foundation date and historical stages remain open."
+      ]
+    },
+    "constitutional-rights-of-the-archon-sphere": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "matriarch-council",
+        "archonian-judiciary",
+        "archonian-civilian-government",
+        "archonian-constabulary",
+        "directorate-of-state-intelligence",
+        "great-settlement",
+        "archonian-electoral-system",
+        "judicial-appointments-commission"
+      ],
+      "workPackage": "AS02.18 — constitutional rights and civil liberties",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.18 constitutional rights package",
+          "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+        }
+      ],
+      "withheld": [
+        "Precise adoption dates, emergency declaration and renewal vote thresholds and duration, detailed statutory limits and procedures, individual remedy implementation, citizenship eligibility and legal identity, military justice, capital punishment and prison labour policy remain unresolved. Arbitrary execution prohibition does not determine the separate unresolved question of judicial capital punishment."
       ]
     }
   },
@@ -6843,6 +6893,28 @@
       "withheld": [
         "Exact wording of approved capital punishment Option C and consolidated prison labour provisions could not be recovered; no substantive change to these policies is authorised by this record.",
         "Precise minimum custodial periods, life imprisonment review, Board membership and detailed revocation procedures, detailed court jurisdiction, sentencing ranges, correctional administration, prosecutorial removal and remaining procedural implementation are deferred."
+      ]
+    },
+    "AS02.18": {
+      "newArticles": [
+        "constitutional-rights-of-the-archon-sphere"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "matriarch-council",
+        "archonian-judiciary",
+        "archonian-civilian-government",
+        "archonian-constabulary",
+        "directorate-of-state-intelligence"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.18 constitutional rights package",
+          "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+        }
+      ],
+      "withheld": [
+        "Precise adoption dates, emergency declaration and renewal vote thresholds and duration, detailed statutory limits and procedures, individual remedy implementation, citizenship eligibility and legal identity, military justice, capital punishment and prison labour policy remain unresolved. Arbitrary execution prohibition does not determine the separate unresolved question of judicial capital punishment."
       ]
     }
   }
