@@ -1,0 +1,59 @@
+{
+  "baseline": "58993a063291ee1110ca627845f6563d28aa0105",
+  "productionVerification": {
+    "pullRequest": 22,
+    "releaseCommit": "58993a063291ee1110ca627845f6563d28aa0105",
+    "workflowRun": 48721673384,
+    "conclusion": "success",
+    "deployedCodices": 336
+  },
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS04.1 regional geography framework",
+      "decision": "Five descriptive geographical and socioeconomic regions: northern frontier, central heartland, western waterways, eastern highlands and southern territories, with approved characteristics. Fornstein treated separately as National Capital Territory. Settlement development covers the capital, former Castle cities, industrial settlements and rural communities; no fixed administrative territories, new borders, exact city positions or population figures inferred."
+    }
+  ],
+  "regions": [
+    [
+      "Northern frontier",
+      "Deep forests, forestry, historical Loretician conflicts and frontier settlements."
+    ],
+    [
+      "Central heartland",
+      "Rolling hills, agricultural plains, established cities and administrative centres."
+    ],
+    [
+      "Western waterways",
+      "River commerce, inland transport and trade with Misan."
+    ],
+    [
+      "Eastern highlands",
+      "Mountainous settlements, industrial activity and Gnomish commercial influence."
+    ],
+    [
+      "Southern territories",
+      "Agricultural communities, overland commerce and connections with Algonia and Mesomaic territories."
+    ]
+  ],
+  "descriptiveRegionsNotAdministrativeTerritories": true,
+  "fornsteinSeparateNationalCapitalTerritory": true,
+  "settlementCategories": [
+    "Capital",
+    "Former Castle cities",
+    "Industrial settlements",
+    "Rural communities"
+  ],
+  "newArticles": [],
+  "revisedArticles": [
+    "archon-territories",
+    "archon-sphere",
+    "archonian-territorial-government",
+    "fornstein"
+  ],
+  "withheld": [
+    "Exact administrative subdivision names, numbers and boundaries, individual city and Castle-seat histories, precise settlement locations, distances, populations and atlas scale remain unspecified.",
+    "Capital punishment and prison labour policies remain unresolved from Part II."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

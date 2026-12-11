@@ -2872,3 +2872,343 @@ for(const key of ['capitalPunishmentPolicyResolved','prisonLabourPolicyResolved'
 for(const item of as0221Record.institutions){const article=await sourceArticle(item.id);assert.ok(article.includes('  "Department": "'+item.department+'"'));for(const check of item.checks)assert.ok(article.includes(check),item.id+': '+check);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'),item.id+' missing '+id);assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'),id+' missing '+item.id);}}
 assert.equal(as0221Record.masterTimelineChanges,0);
 assert.equal(as0221Record.atlasChanges,0);
+
+// AS04.1 — approved descriptive regions, not new administrative borders.
+const as0401=await sourceArticle('archon-territories');
+const as0401Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-regional-geography.json',import.meta.url),'utf8'));
+assert.equal(as0401Record.regions.length,5);
+for(const row of as0401Record.regions)assert.ok(as0401.includes('| '+row.join(' | ')+' |'));
+assert.equal(as0401Record.descriptiveRegionsNotAdministrativeTerritories,true);
+assert.equal(as0401Record.fornsteinSeparateNationalCapitalTerritory,true);
+assert.equal(as0401Record.settlementCategories.length,4);
+assert.match(as0401,/descriptive regional identities rather than legally defined administrative territories/);
+assert.match(as0401,/do not constitute a fixed number of administrative territories/);
+assert.match(as0401,/no boundaries or settlement coordinates are assigned/);
+assert.match(as0401,/Former Castle cities retain an historical relationship/);
+assert.match(await sourceArticle('archonian-territorial-government'),/do not determine the number or boundaries of territorial subdivisions/);
+assert.equal(as0401Record.masterTimelineChanges,0);
+assert.equal(as0401Record.atlasChanges,0);
+
+// AS04.2 — regional character and approved settlements.
+const as0402Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-settlement-catalogue.json',import.meta.url),'utf8'));
+assert.equal(as0402Record.regions.length,5);
+assert.equal(as0402Record.settlements.length,11);
+assert.equal(as0402Record.newArticles.length,10);
+assert.equal(as0402Record.descriptiveNotGovernmental,true);
+for(const row of as0402Record.regions)assert.ok(as0401.includes('| '+row.join(' | ')+' |'));
+for(const item of as0402Record.settlements){assert.ok(as0401.includes('| ['+item.name+'](/Galatonia/articles/'+item.id+'/) | '+item.region+' | '+item.identity+' |'));const a=await sourceArticle(item.id);assert.ok(a.includes('title: "'+item.name+'"'));if(item.id!=='fornstein'){assert.ok(a.includes('  "Region": "'+item.region+'"'));assert.ok(a.includes('  "Principal identity": "'+item.identity+'"'));}if(item.association){assert.ok(a.includes('/Galatonia/articles/'+item.association+'/'));assert.ok((await sourceArticle(item.association)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.match(as0401,/not an additional layer of government/);
+assert.equal(as0402Record.masterTimelineChanges,0);
+assert.equal(as0402Record.atlasChanges,0);
+
+// AS04.3 — consolidated urban identities.
+const as0403Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-urban-development.json',import.meta.url),'utf8'));
+const as0403Capital=await sourceArticle('fornstein');
+assert.equal(as0403Record.districts.length,7);
+assert.equal(as0403Record.architecturalLayers.length,3);
+for(const row of [...as0403Record.districts,...as0403Record.architecturalLayers])assert.ok(as0403Capital.includes('| '+row.join(' | ')+' |'));
+assert.equal(as0403Record.majorCities.length,5);
+assert.equal(as0403Record.specialisedSettlements.length,5);
+for(const item of [...as0403Record.majorCities,...as0403Record.specialisedSettlements])assert.ok((await sourceArticle(item.id)).includes(item.check));
+assert.equal(as0403Record.districtsAutonomousGovernment,false);
+assert.equal(as0403Record.legallyEnforcedRacialResidentialSegregation,false);
+assert.equal(as0403Record.urbanSocioeconomicVariation,true);
+assert.match(as0403Capital,/descriptive neighbourhoods, not additional autonomous governmental subdivisions/);
+assert.match(as0401,/legally enforced racial residential segregation is inconsistent with the Sphere's constitutional foundation/);
+assert.match(as0401,/socioeconomic problems persist/);
+assert.equal(as0403Record.masterTimelineChanges,0);
+assert.equal(as0403Record.atlasChanges,0);
+
+// AS04.4 — consolidated civilian transportation networks.
+const as0404Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-transportation-networks.json',import.meta.url),'utf8'));
+const as0404=await sourceArticle('archonian-transportation-networks');
+assert.equal(as0404Record.newArticles.length,4);
+assert.equal(as0404Record.modes.length,4);
+assert.equal(as0404Record.corridors.length,5);
+assert.equal(as0404Record.ownership.length,6);
+assert.equal(as0404Record.urban.length,4);
+for(const row of [...as0404Record.modes,...as0404Record.corridors,...as0404Record.ownership,...as0404Record.urban])assert.ok(as0404.includes('| '+row.join(' | ')+' |'));
+assert.equal(as0404Record.passengerCapacityApproximateUpperEnd,20);
+assert.equal(as0404Record.functionalNotSurveyed,true);
+assert.equal(as0404Record.militaryCivilianDistinct,true);
+assert.equal(as0404Record.capitalExclusiveHub,false);
+for(const item of as0404Record.institutions){const a=await sourceArticle(item.id);for(const check of item.checks)assert.ok(a.includes(check),item.id+': '+check);for(const id of item.related){assert.ok(a.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0404Record.masterTimelineChanges,0);
+assert.equal(as0404Record.atlasChanges,0);
+
+// AS05.1 — peoples and national identity.
+const as0501Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-culture.json',import.meta.url),'utf8'));
+assert.equal(as0501Record.model,'Option C — cultural convergence');
+assert.equal(as0501Record.newArticles.length,4);
+assert.equal(as0501Record.revisedArticles.length,5);
+for(const n of as0501Record.communities)assert.ok((await sourceArticle('archonian-peoples')).includes('| '+n+' |'));
+for(const n of as0501Record.principles)assert.ok((await sourceArticle('archonian-national-identity')).includes('| '+n+' |'));
+for(const n of as0501Record.regions)assert.ok((await sourceArticle('archonian-regional-cultures')).includes('| '+n+' |'));
+assert.ok((await sourceArticle('archonian-national-identity')).includes('does not establish different grades of citizenship'));
+assert.ok((await sourceArticle('archonian-regional-cultures')).includes('not exclusive racial enclaves'));
+for(const item of as0501Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0501Record.masterTimelineChanges,0);
+assert.equal(as0501Record.atlasChanges,0);
+
+// AS05.2 — languages and naming conventions.
+const as0502Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-language.json',import.meta.url),'utf8'));
+assert.equal(as0502Record.model,'Option C — Archonian common language');
+assert.equal(as0502Record.newArticles.length,3);
+assert.equal(as0502Record.revisedArticles.length,7);
+const as0502Language=await sourceArticle('archonian-language');
+const as0502Traditions=await sourceArticle('archonian-linguistic-traditions');
+const as0502Naming=await sourceArticle('archonian-naming-conventions');
+for(const n of as0502Record.categories)assert.ok(as0502Language.includes('| '+n+' |'));
+for(const n of as0502Record.regions)assert.ok(as0502Traditions.includes('| '+n+' |'));
+for(const n of as0502Record.naming)assert.ok(as0502Naming.includes('| '+n+' |'));
+assert.ok(as0502Language.includes('Citizens remain free to maintain ancestral languages'));
+assert.ok(as0502Naming.includes('not required to adopt Archonian-sounding names'));
+assert.ok(as0502Record.editorialLanguageConvention.includes('does not establish English as an in-world language'));
+for(const item of as0502Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0502Record.masterTimelineChanges,0);
+assert.equal(as0502Record.atlasChanges,0);
+
+// AS05.3 — religion, faith and civilian worship.
+const as0503Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-religion.json',import.meta.url),'utf8'));
+assert.equal(as0503Record.model,'Option C — religiously plural constitutional state');
+assert.equal(as0503Record.officialStateReligion,false);
+assert.equal(as0503Record.archonAutomaticReligiousLeader,false);
+assert.equal(as0503Record.newArticles.length,3);
+assert.equal(as0503Record.revisedArticles.length,8);
+const as0503Religion=await sourceArticle('archonian-religion');
+const as0503Worship=await sourceArticle('archonian-civilian-worship');
+const as0503Institutions=await sourceArticle('archonian-religious-institutions');
+for(const n of as0503Record.traditions)assert.ok(as0503Religion.includes('| '+n+' |'));
+for(const n of as0503Record.civilianCooperation)assert.ok(as0503Institutions.includes('| '+n+' |'));
+assert.ok(as0503Religion.includes('no official state religion'));
+assert.ok(as0503Religion.includes('does not automatically confer religious leadership'));
+assert.ok(as0503Religion.includes('does not establish Mermaids as a sixth constitutionally represented community'));
+assert.ok(as0503Worship.includes('Worship and magical ability are distinct'));
+assert.ok(as0503Institutions.includes('Independently seconded Faith Healers'));
+for(const item of as0503Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0503Record.masterTimelineChanges,0);
+assert.equal(as0503Record.atlasChanges,0);
+
+// AS05.4 — family, households and community life.
+const as0504Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-family.json',import.meta.url),'utf8'));
+assert.equal(as0504Record.model,'Option C — common legal framework, diverse household traditions');
+assert.equal(as0504Record.newArticles.length,4);
+assert.equal(as0504Record.revisedArticles.length,8);
+const as0504Family=await sourceArticle('archonian-family-and-household-life');
+const as0504Marriage=await sourceArticle('archonian-marriage-and-adoption');
+const as0504Generations=await sourceArticle('archonian-intergenerational-relations');
+const as0504Community=await sourceArticle('archonian-community-institutions');
+for(const n of as0504Record.households)assert.ok(as0504Family.includes('| '+n+' |'));
+for(const n of as0504Record.marriage)assert.ok(as0504Marriage.includes('| '+n+' |'));
+for(const n of as0504Record.intergenerational)assert.ok(as0504Generations.includes('| '+n+' |'));
+for(const n of as0504Record.community)assert.ok(as0504Community.includes('| '+n+' |'));
+assert.ok(as0504Marriage.includes('consenting, legally eligible adults regardless of race'));
+assert.ok(as0504Marriage.includes('Not assumed to be biologically possible'));
+assert.ok(as0504Marriage.includes('Marriage does not automatically confer or remove citizenship'));
+assert.ok(as0504Family.includes('without restoring the former institutions or privileges'));
+assert.ok(as0504Community.includes('rather than additional branches of government'));
+for(const item of as0504Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0504Record.masterTimelineChanges,0);
+assert.equal(as0504Record.atlasChanges,0);
+
+// AS05.5 — everyday life and material culture.
+const as0505Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-material-culture.json',import.meta.url),'utf8'));
+assert.equal(as0505Record.model,'Option C — industrial civilisation with selective magical integration');
+assert.equal(as0505Record.newArticles.length,5);
+assert.equal(as0505Record.revisedArticles.length,9);
+for(const [field,id] of [['housing','archonian-housing-and-domestic-life'],['technology','archonian-domestic-technology'],['clothing','archonian-civilian-clothing-and-fashion'],['cuisine','archonian-cuisine-and-dining-culture'],['routines','archonian-everyday-life']]){const article=await sourceArticle(id);for(const n of as0505Record[field])assert.ok(article.includes('| '+n+' |'));}
+const as0505Life=await sourceArticle('archonian-everyday-life');
+const as0505Tech=await sourceArticle('archonian-domestic-technology');
+assert.ok(as0505Life.includes('Mana supply is limited'));
+assert.ok(as0505Life.includes('civilian aviation remains expensive'));
+assert.ok(as0505Tech.includes('written information and diagrams'));
+assert.ok(as0505Tech.includes('rather than modern personal computers'));
+assert.ok(as0505Tech.includes('do not imply unlimited household energy'));
+for(const item of as0505Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0505Record.masterTimelineChanges,0);
+assert.equal(as0505Record.atlasChanges,0);
+
+// AS05.6 — national holidays and commemorations.
+const as0506Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-observances.json',import.meta.url),'utf8'));
+assert.equal(as0506Record.model,'Option C — integrated civic and cultural calendar');
+assert.equal(as0506Record.newArticles.length,4);
+assert.equal(as0506Record.revisedArticles.length,10);
+assert.deepEqual(as0506Record.holidays.map(x=>[x.date,x.name]),[["1 Aurelis","First Dawn"],["18 Thalen","Day of the Great Settlement"],["12 Elaris","Day of Remembrance"],["1 Sylven","Day of the Working Hand"],["21 Lumeris","Founding Day"],["8 Avaris","Day of Advancement"],["15 Velaris","Day of Fellowship"],["31 Nivaris","Last Hearth"]]);
+const as0506Holidays=await sourceArticle('archonian-national-holidays');
+const as0506Civic=await sourceArticle('archonian-civic-celebrations');
+const as0506Remembrance=await sourceArticle('archonian-remembrance-traditions');
+const as0506Local=await sourceArticle('archonian-regional-and-institutional-observances');
+for(const h of as0506Record.holidays)assert.ok(as0506Holidays.includes('| '+h.date+' | '+h.name+' | '+h.significance+' |'));
+for(const n of as0506Record.regionalAndInstitutional)assert.ok(as0506Local.includes('| '+n+' |'));
+assert.ok(as0506Holidays.includes('No exact historical event date is inferred'));
+assert.ok(as0506Civic.includes('Fornstein hosts the principal national ceremonies'));
+assert.ok(as0506Remembrance.includes('Civilian victims, military personnel'));
+assert.ok(as0506Remembrance.includes('Rosenfeld possesses particular commemorative significance'));
+assert.ok(as0506Remembrance.includes('rather than becoming a celebration of military victory'));
+assert.ok(as0506Local.includes('do not automatically acquire nationwide public holiday status'));
+for(const item of as0506Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0506Record.masterTimelineChanges,0);
+assert.equal(as0506Record.atlasChanges,0);
+
+// AS05.7 — arts, literature, media and sports.
+const as0507Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-cultural-life.json',import.meta.url),'utf8'));
+assert.equal(as0507Record.model,'Option C — layered cultural civilisation');
+assert.equal(as0507Record.newArticles.length,6);
+assert.equal(as0507Record.revisedArticles.length,10);
+for(const [field,id] of [['arts','archonian-arts-and-artistic-traditions'],['culturalInstitutions','archonian-arts-and-artistic-traditions'],['music','archonian-music-and-performing-arts'],['literature','archonian-literature-and-publishing'],['media','archonian-mass-media-and-journalism'],['sports','archonian-sports-and-recreation'],['competition','archonian-sports-and-recreation']]){const article=await sourceArticle(id);for(const n of as0507Record[field])assert.ok(article.includes('| '+n+' |'));}
+assert.ok((await sourceArticle('archonian-mass-media-and-journalism')).includes('does not possess an exclusive monopoly over civilian journalism'));
+assert.ok((await sourceArticle('archonian-music-and-performing-arts')).includes('Aux communication does not transmit sound'));
+assert.ok((await sourceArticle('archonian-sports-and-recreation')).includes('rather than universal racial segregation'));
+for(const item of as0507Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0507Record.masterTimelineChanges,0);
+assert.equal(as0507Record.atlasChanges,0);
+
+// AS05.8 — social classes and contemporary tensions; AS05 consolidation.
+const as0508Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-social-structure.json',import.meta.url),'utf8'));
+assert.equal(as0508Record.model,'Option C — uneven but socially mobile industrial republic');
+assert.equal(as0508Record.newArticles.length,5);
+assert.equal(as0508Record.revisedArticles.length,11);
+for(const [field,id] of [['classes','archonian-social-structure'],['mobility','archonian-social-mobility'],['tensions','archonian-contemporary-social-tensions'],['regions','archonian-contemporary-social-tensions'],['lifespan','archonian-wealth-and-class-relations'],['associations','archonian-civilian-associations']]){const article=await sourceArticle(id);for(const n of as0508Record[field])assert.ok(article.includes('| '+n+' |'));}
+assert.ok((await sourceArticle('archonian-social-structure')).includes('not legal castes'));
+assert.ok((await sourceArticle('archonian-wealth-and-class-relations')).includes('Private wealth does not confer guaranteed political representation'));
+assert.ok((await sourceArticle('archonian-wealth-and-class-relations')).includes('Existing constitutional term limits and professional eligibility requirements remain unchanged'));
+assert.ok((await sourceArticle('archonian-civilian-associations')).includes('without possessing independent governmental authority or guaranteed Council seats'));
+for(const item of as0508Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+const as0508Ledger=JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8'));
+assert.deepEqual(as0508Record.consolidation.packages.map(p=>p.id),Array.from({length:8},(_,i)=>'AS05.'+(i+1)));
+assert.equal(as0508Record.consolidation.newArticleCount,34);
+assert.equal(new Set(as0508Record.consolidation.packages.flatMap(p=>p.newArticles)).size,34);
+for(const p of as0508Record.consolidation.packages){assert.deepEqual(p.newArticles,as0508Ledger.workPackages[p.id].newArticles);assert.deepEqual(p.revisedArticles,as0508Ledger.workPackages[p.id].revisedArticles);for(const id of p.newArticles)assert.match(await sourceArticle(id),/^status: canon$/m);}
+assert.equal(as0508Record.masterTimelineChanges,0);
+assert.equal(as0508Record.atlasChanges,0);
+
+// AS06.1 — strategic mixed market economy.
+const as0601Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-economy.json',import.meta.url),'utf8'));
+assert.equal(as0601Record.model,'Option C — strategic mixed market economy');
+assert.equal(as0601Record.newArticles.length,5);
+assert.equal(as0601Record.revisedArticles.length,8);
+for(const [field,id] of [['enterprise','archonian-economy'],['participation','archonian-economic-governance']]){const article=await sourceArticle(id);for(const n of as0601Record[field])assert.ok(article.includes('| '+n+' |'));}
+assert.ok((await sourceArticle('archonian-economy')).includes('common commercial law rather than separate racial economic systems'));
+assert.ok((await sourceArticle('archonian-economic-governance')).includes('Government procurement does not automatically transfer ownership or management'));
+assert.ok((await sourceArticle('archonian-economic-governance')).includes('General Headquarters retains military procurement oversight'));
+const as0601Supply=await sourceArticle('archon-industrial-supply');
+for(const [name,year] of as0601Record.existingManufacturers)assert.ok(as0601Supply.includes('['+name+']')&&as0601Supply.includes(' | '+year+' |'));
+for(const item of as0601Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0601Record.masterTimelineChanges,0);
+assert.equal(as0601Record.atlasChanges,0);
+
+// AS06.2 — currency, banking and public finance.
+const as0602Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-finance.json',import.meta.url),'utf8'));
+assert.equal(as0602Record.model,'Option C — managed national currency with diversified reserves');
+assert.equal(as0602Record.newArticles.length,6);
+assert.equal(as0602Record.revisedArticles.length,10);
+assert.deepEqual(as0602Record.currency,{"name":"Archonian Crown","abbreviation":"AC","fraction":"Mark","marksPerCrown":100,"markCoins":[1,5,10,25,50],"crownCoins":[1,2],"crownNotes":[5,10,20,50,100,500]});
+const as0602Crown=await sourceArticle('archonian-crown');
+assert.ok(as0602Crown.includes('100 Marks = 1 Crown'));
+for(const row of ['| Coinage | Marks | 1, 5, 10, 25 and 50 |','| Coinage | Crowns | 1 and 2 |','| Banknotes | Crowns | 5, 10, 20, 50, 100 and 500 |'])assert.ok(as0602Crown.includes(row));
+for(const [field,id] of [['reserveResponsibilities','archonian-reserve-bank'],['financialInstitutions','archonian-banking-and-financial-institutions'],['payments','archonian-banking-and-financial-institutions'],['revenue','archonian-taxation-and-revenue']]){const article=await sourceArticle(id);for(const n of as0602Record[field])assert.ok(article.includes('| '+n+' |'));}
+assert.ok((await sourceArticle('archonian-monetary-system')).includes('not subject to compulsory fixed-metal convertibility'));
+assert.ok((await sourceArticle('archonian-monetary-system')).includes('rather than the direct monetary standard'));
+assert.ok((await sourceArticle('archonian-banking-and-financial-institutions')).includes('Civilian Aux networks lack native encryption'));
+assert.ok((await sourceArticle('archonian-reserve-bank')).includes('not a twelfth civilian government department'));
+assert.ok((await sourceArticle('archonian-public-debt-and-expenditure')).includes('does not possess independent authority to appropriate government funds'));
+for(const item of as0602Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0602Record.masterTimelineChanges,0);
+assert.equal(as0602Record.atlasChanges,0);
+
+// AS06.3 — civilian industry and manufacturing.
+const as0603Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-industry.json',import.meta.url),'utf8'));
+assert.equal(as0603Record.model,'Option C — civilian industrial development');
+assert.equal(as0603Record.newArticles.length,3);
+assert.equal(as0603Record.revisedArticles.length,13);
+assert.deepEqual(as0603Record.manufacturers.map(x=>[x.id,x.founded,x.sector]),[["orlenschau-optical-company",1516,"Optical instruments and lenses"],["brannock-textile-cooperative",1547,"Clothing, canvas and personal equipment"],["drevik-commercial-motors",1604,"Utility vehicles and freight transport"],["halden-and-rusk-electrical",1638,"Radio and electrical equipment"],["alderwick-energy-instruments",1652,"Mana containers and industrial regulators"],["miravell-inscription-laboratories",1674,"Inked components and Aux equipment"]]);
+const as0603Catalogue=await sourceArticle('archonian-manufacturing-enterprises');
+for(const m of as0603Record.manufacturers){const article=await sourceArticle(m.id);assert.match(article,/^status: canon$/m);assert.ok(article.includes('"'+m.founded+' A.Di."'));assert.ok(article.includes('"'+m.sector+'"'));assert.ok(as0603Catalogue.includes('| ['+m.name+'](/Galatonia/articles/'+m.id+'/) | '+m.founded+' | '+m.sector+' | '+m.products+' |'));}
+const as0603Production=await sourceArticle('archonian-industrial-production-and-research');
+assert.ok(as0603Production.includes('Military Aux networks remain isolated'));
+assert.ok(as0603Production.includes('Mana container manufacture does not create mana'));
+assert.ok(as0603Production.includes('General Headquarters retains its established military procurement oversight'));
+for(const item of as0603Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0603Record.masterTimelineChanges,0);
+assert.equal(as0603Record.atlasChanges,0);
+
+// AS06.4 — agriculture, forestry and natural resources.
+const as0604Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-agriculture.json',import.meta.url),'utf8'));
+assert.equal(as0604Record.model,'Option C — diversified mechanised agriculture and managed resources');
+assert.equal(as0604Record.newArticles.length,6);
+assert.equal(as0604Record.revisedArticles.length,10);
+for(const [field,id] of [['sectors','archonian-agriculture'],['regions','archonian-agriculture'],['equipment','archonian-agricultural-mechanisation'],['magic','archonian-agricultural-mechanisation'],['resources','archonian-mining-and-mineral-resources'],['charging','archonian-natural-resource-management']]){const article=await sourceArticle(id);for(const n of as0604Record[field])assert.ok(article.includes('| '+n+' |'));}
+assert.ok((await sourceArticle('archonian-agricultural-mechanisation')).includes('does not establish commercial-scale crop production through druidic magic'));
+assert.ok((await sourceArticle('archonian-forestry')).includes('World Tree Branches are distinct from ordinary commercial timber resources'));
+assert.ok((await sourceArticle('archonian-mining-and-mineral-resources')).includes('not proof that all occur domestically in sufficient quantities'));
+const as0604Resources=await sourceArticle('archonian-natural-resource-management');
+for(const text of ['Mana containers store mana rather than generating it','Ley lines accumulate mana over centuries','Re-seeding depleted deposits remains financially impractical','surveyed extraction rights, monitoring of available resources and conservation requirements'])assert.ok(as0604Resources.includes(text));
+for(const item of as0604Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0604Record.masterTimelineChanges,0);
+assert.equal(as0604Record.atlasChanges,0);
+
+// AS06.5 — energy, mana and public utilities.
+const as0605Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-energy.json',import.meta.url),'utf8'));
+assert.equal(as0605Record.newArticles.length,6);
+assert.equal(as0605Record.revisedArticles.length,10);
+for(const item of as0605Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.ok((await sourceArticle('archonian-electrical-generation-and-distribution')).includes('A completely integrated national electrical grid is not established'));
+assert.ok((await sourceArticle('archonian-mana-charging-and-distribution')).includes('no established nationwide mana distribution grid'));
+assert.ok((await sourceArticle('archonian-commercial-mana-industry')).includes('Containers store mana rather than generating it'));
+assert.ok((await sourceArticle('archonian-public-utilities')).includes('No additional principal government department is established'));
+assert.equal(as0605Record.masterTimelineChanges,0);
+assert.equal(as0605Record.atlasChanges,0);
+
+// AS06.6 — labour, employment and welfare.
+const as0606Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-labour.json',import.meta.url),'utf8'));
+assert.equal(as0606Record.model,'Option C — regulated employment and contributory social welfare');
+assert.equal(as0606Record.newArticles.length,8);
+assert.equal(as0606Record.revisedArticles.length,12);
+for(const [field,id,n] of [['occupations','archonian-labour-and-employment',8],['arrangements','archonian-labour-and-employment',7],['protections','archonian-employment-standards',9],['routes','archonian-professional-qualifications',6],['hazards','archonian-occupational-safety',7],['benefits','archonian-social-welfare',8],['pensions','archonian-retirement-and-pensions',3],['tensions','archonian-labour-and-employment',7],['responsibilities','archonian-social-welfare',7]]){assert.equal(as0606Record[field].length,n);const article=await sourceArticle(id);for(const row of as0606Record[field])assert.ok(article.includes('| '+row.join(' | ')+' |'));}
+for(const item of as0606Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.ok((await sourceArticle('archonian-retirement-and-pensions')).includes('Equitable provision rather than identical chronological requirements'));
+assert.ok((await sourceArticle('archonian-industrial-relations')).includes('Neither employers nor labour organisations receive guaranteed Matriarch Council representation'));
+assert.ok((await sourceArticle('archonian-social-welfare')).includes('No additional principal department is established'));
+assert.ok((await sourceArticle('archonian-social-insurance')).includes('institutionally distinct from public social assistance'));
+assert.equal(as0606Record.masterTimelineChanges,0);
+assert.equal(as0606Record.atlasChanges,0);
+
+// AS06.7 — domestic and international commerce.
+const as0607Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-commerce.json',import.meta.url),'utf8'));
+assert.equal(as0607Record.model,'Option C — regulated open commerce');
+assert.equal(as0607Record.newArticles.length,7);
+assert.equal(as0607Record.revisedArticles.length,12);
+for(const [field,id,n] of [['establishments','archonian-domestic-commerce',8],['centres','archonian-commercial-logistics',7],['partners','archonian-international-trade',6],['customs','archonian-customs-administration',7],['finance','archonian-international-commercial-finance',6],['restrictions','archonian-strategic-trade-regulation',6],['responsibilities','archonian-strategic-trade-regulation',7]]){assert.equal(as0607Record[field].length,n);const article=await sourceArticle(id);for(const row of as0607Record[field])assert.ok(article.includes('| '+row.join(' | ')+' |'));}
+const as0607Trade=await sourceArticle('archonian-international-trade');
+for(const field of ['imports','exports']){assert.equal(as0607Record[field].length,7);for(const term of as0607Record[field])assert.ok(as0607Trade.includes(term.toLowerCase()));}
+assert.ok(as0607Trade.includes('No sovereign Archonian ocean ports, guaranteed access to Mesomaic waters'));
+assert.ok(as0607Trade.includes('No new treaties, exclusive trading privileges or formal economic alliances are established'));
+assert.ok((await sourceArticle('archonian-international-commercial-finance')).includes('ordinary civilian Aux networks lack native encryption'));
+assert.ok((await sourceArticle('archonian-strategic-trade-regulation')).includes('No additional principal government department is established'));
+for(const item of as0607Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0607Record.masterTimelineChanges,0);
+assert.equal(as0607Record.atlasChanges,0);
+
+// AS06.8 — communications and civilian infrastructure; AS06 consolidation.
+const as0608Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-infrastructure.json',import.meta.url),'utf8'));
+assert.equal(as0608Record.model,'Option C — nationally coordinated mixed-ownership infrastructure');
+assert.equal(as0608Record.newArticles.length,8);
+assert.equal(as0608Record.revisedArticles.length,12);
+for(const [field,id,n] of [['modes','archonian-civilian-communications',6],['auxApps','archonian-civilian-aux-infrastructure',8],['auxLimits','archonian-civilian-aux-infrastructure',7],['postal','archonian-postal-and-courier-services',6],['radio','archonian-civilian-radio-services',6],['engineering','archonian-civil-engineering',8],['municipal','archonian-municipal-services',8],['settlements','archonian-urban-planning-and-development',4],['regions','archonian-urban-planning-and-development',6],['responsibilities','archonian-urban-planning-and-development',9]]){assert.equal(as0608Record[field].length,n);const article=await sourceArticle(id);for(const row of as0608Record[field])assert.ok(article.includes('| '+row.join(' | ')+' |'));}
+assert.equal(as0608Record.resilience.length,6);for(const principle of as0608Record.resilience)assert.ok((await sourceArticle('archonian-civil-engineering')).includes('- '+principle+'.'));
+for(const item of as0608Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.ok((await sourceArticle('archonian-postal-and-courier-services')).includes('national postal service operates under Home Affairs'));
+assert.ok((await sourceArticle('archonian-civilian-aux-infrastructure')).includes('Military Aux networks remain isolated'));
+assert.ok((await sourceArticle('archonian-municipal-services')).includes('municipalities do not establish separate police forces'));
+assert.ok((await sourceArticle('archonian-urban-planning-and-development')).includes('No twelfth principal civilian department is established'));
+const as0608Ledger=JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8'));
+assert.equal(as0608Record.consolidation.packages.length,8);
+for(const p of as0608Record.consolidation.packages){assert.deepEqual(p.newArticles,as0608Ledger.workPackages[p.id].newArticles);assert.deepEqual(p.revisedArticles,as0608Ledger.workPackages[p.id].revisedArticles);for(const id of p.newArticles)assert.match(await sourceArticle(id),/^status: canon$/m);}
+assert.equal(as0608Record.consolidation.newCodices,49);
+assert.equal(as0608Record.consolidation.revisionOccurrences,87);
+assert.equal(as0608Record.consolidation.packages.reduce((s,p)=>s+p.newArticles.length,0),49);
+assert.equal(as0608Record.consolidation.packages.reduce((s,p)=>s+p.revisedArticles.length,0),87);
+assert.equal(as0608Record.consolidation.uniqueRevisedArticles,new Set(as0608Record.consolidation.packages.flatMap(p=>p.revisedArticles)).size);
+for(const id of as0608Record.consolidation.promotedManufacturers)assert.match(await sourceArticle(id),/^status: canon$/m);
+assert.equal(as0608Record.masterTimelineChanges,0);
+assert.equal(as0608Record.atlasChanges,0);

@@ -97,6 +97,67 @@ related:
   - archonian-education-system
   - archonian-healthcare-and-welfare
   - archonian-research-institutions
+  - rosenfeld
+  - richvern
+  - northgarde
+  - valdren
+  - westmere
+  - stillbank
+  - eisenbruck
+  - velstara
+  - marenthal
+  - calden
+  - archonian-transportation-networks
+  - archonian-peoples
+  - archonian-national-identity
+  - archonian-cultural-traditions
+  - archonian-regional-cultures
+  - archonian-language
+  - archonian-linguistic-traditions
+  - archonian-naming-conventions
+  - archonian-religion
+  - archonian-civilian-worship
+  - archonian-religious-institutions
+  - archonian-family-and-household-life
+  - archonian-marriage-and-adoption
+  - archonian-intergenerational-relations
+  - archonian-community-institutions
+  - archonian-everyday-life
+  - archonian-housing-and-domestic-life
+  - archonian-domestic-technology
+  - archonian-national-holidays
+  - archonian-civic-celebrations
+  - archonian-remembrance-traditions
+  - archonian-regional-and-institutional-observances
+  - archonian-arts-and-artistic-traditions
+  - archonian-literature-and-publishing
+  - archonian-mass-media-and-journalism
+  - archonian-sports-and-recreation
+  - archonian-social-structure
+  - archonian-social-mobility
+  - archonian-wealth-and-class-relations
+  - archonian-contemporary-social-tensions
+  - archonian-civilian-associations
+  - archonian-economy
+  - archonian-commercial-enterprises
+  - archonian-public-enterprises
+  - archonian-economic-governance
+  - archonian-crown
+  - archonian-reserve-bank
+  - archonian-monetary-system
+  - archonian-public-debt-and-expenditure
+  - archonian-civilian-industry
+  - archonian-agriculture
+  - archonian-forestry
+  - archonian-mining-and-mineral-resources
+  - archonian-food-production-and-distribution
+  - archonian-energy-economy
+  - archonian-labour-and-employment
+  - archonian-social-welfare
+  - archonian-domestic-commerce
+  - archonian-international-trade
+  - archonian-civilian-communications
+  - archonian-urban-planning-and-development
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -109,6 +170,12 @@ The Archon Sphere occupies the central region of the known continental area. It 
 Fornstein is the capital of the Archon Sphere.
 
 The capital is home to the Fornstein University of Science and [Fornstein Defence House](/Galatonia/articles/fornstein-defence-house/), a permanent premises of General Headquarters constructed in 1538 A.Di. The university and defence premises illustrate the capital's academic and administrative functions. Beyond the capital, the [Archon Territories](/Galatonia/articles/archon-territories/) encompass the forests, hills, plains and inland waterways that distinguish the central region.
+
+The five broad geographical identities of the Sphere are the northern frontier, central heartland, western waterways, eastern highlands and southern territories. They describe physical and socioeconomic characteristics rather than fixed administrative territories. Fornstein is treated separately as the National Capital Territory; exact regional boundaries and settlement locations remain unspecified.
+
+Notable settlements include [Rosenfeld](/Galatonia/articles/rosenfeld/), [Richvern](/Galatonia/articles/richvern/), [Northgarde](/Galatonia/articles/northgarde/), [Valdren](/Galatonia/articles/valdren/), [Westmere](/Galatonia/articles/westmere/), [Stillbank](/Galatonia/articles/stillbank/), [Eisenbruck](/Galatonia/articles/eisenbruck/), [Velstara](/Galatonia/articles/velstara/), [Marenthal](/Galatonia/articles/marenthal/), [Calden](/Galatonia/articles/calden/). Their regional roles are catalogued in the [Archon Territories](/Galatonia/articles/archon-territories/); the catalogue is not a complete list of cities or administrative territories.
+
+Fornstein's urban districts and architectural layers reflect imperial inheritance, post-Settlement civic development and industrialisation. Five major regional cities complement the capital: [Northgarde](/Galatonia/articles/northgarde/), [Rosenfeld](/Galatonia/articles/rosenfeld/), [Stillbank](/Galatonia/articles/stillbank/), [Eisenbruck](/Galatonia/articles/eisenbruck/), [Marenthal](/Galatonia/articles/marenthal/). Other significant settlements have specialised academic, industrial and commercial roles. Urban communities vary in wealth, infrastructure and cultural composition within the common constitutional order.
 
 ## History
 
@@ -174,6 +241,24 @@ The [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutio
 
 ## Population and society
 
+Regulated employment and contributory welfare support civilian society. Public assistance and independent welfare institutions complement employment-related insurance; retirement arrangements accommodate different lifespans. See [Archonian Labour and Employment](/Galatonia/articles/archonian-labour-and-employment/); [Archonian Social Welfare](/Galatonia/articles/archonian-social-welfare/).
+
+The Sphere is an uneven but socially mobile industrial republic. Socioeconomic groupings arise from wealth, occupation, education, family reputation and regional circumstances rather than legal castes. Social mobility coexists with inherited advantages and contemporary social tensions. See [Archonian Social Structure](/Galatonia/articles/archonian-social-structure/), [Archonian Social Mobility](/Galatonia/articles/archonian-social-mobility/), [Archonian Wealth and Class Relations](/Galatonia/articles/archonian-wealth-and-class-relations/), [Archonian Contemporary Social Tensions](/Galatonia/articles/archonian-contemporary-social-tensions/), [Archonian Civilian Associations](/Galatonia/articles/archonian-civilian-associations/).
+
+Ancestral and classical arts coexist with industrial popular culture, literature, independent journalism and organised sports. Cultural institutions include museums, libraries, performance venues and sporting associations. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Mass Media and Journalism](/Galatonia/articles/archonian-mass-media-and-journalism/), [Archonian Sports and Recreation](/Galatonia/articles/archonian-sports-and-recreation/).
+
+The integrated civic and cultural calendar includes eight national public holidays, with Founding Day as the principal national celebration and the Day of Remembrance as a solemn commemoration. Local, institutional and religious observances coexist with national holidays. See [Archonian National Holidays](/Galatonia/articles/archonian-national-holidays/), [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/), [Archonian Remembrance Traditions](/Galatonia/articles/archonian-remembrance-traditions/), [Archonian Regional and Institutional Observances](/Galatonia/articles/archonian-regional-and-institutional-observances/).
+
+Everyday civilian life reflects industrial development with selective magical integration. Housing, domestic technologies and material amenities vary by region, income and infrastructure. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Housing and Domestic Life](/Galatonia/articles/archonian-housing-and-domestic-life/), [Archonian Domestic Technology](/Galatonia/articles/archonian-domestic-technology/).
+
+A common civilian legal framework accommodates diverse household traditions, marriage between consenting legally eligible adults regardless of race, and lawful adoption. Different lifespans shape social relationships, while voluntary community institutions support civilian life. See [Archonian Family and Household Life](/Galatonia/articles/archonian-family-and-household-life/), [Archonian Marriage and Adoption](/Galatonia/articles/archonian-marriage-and-adoption/), [Archonian Intergenerational Relations](/Galatonia/articles/archonian-intergenerational-relations/), [Archonian Community Institutions](/Galatonia/articles/archonian-community-institutions/).
+
+The Sphere has no official state religion. Ancestral traditions and personal convictions coexist within its religiously plural constitutional order. Independent religious institutions may cooperate with public services; the office of Archon does not automatically confer religious leadership. See [Religion in the Archon Sphere](/Galatonia/articles/archonian-religion/), [Archonian Civilian Worship](/Galatonia/articles/archonian-civilian-worship/), [Archonian Religious Institutions](/Galatonia/articles/archonian-religious-institutions/).
+
+Standard Archonian is the common working language, descended from imperial Arkosian and shaped by cultural convergence. Ancestral languages, regional speech and diverse naming conventions coexist with it. See [Archonian Language](/Galatonia/articles/archonian-language/), [Archonian Linguistic Traditions](/Galatonia/articles/archonian-linguistic-traditions/), [Archonian Naming Conventions](/Galatonia/articles/archonian-naming-conventions/).
+
+Five recognised communities share a national identity developed through cultural convergence, rather than compulsory assimilation. Ancestral customs coexist with national and regional cultures, while prejudice and inherited disparities persist. See [Archonian Peoples](/Galatonia/articles/archonian-peoples/), [Archonian National Identity](/Galatonia/articles/archonian-national-identity/), [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/), [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).
+
 ### Elves
 
 The Elven population comprises both century-lived [Elves](/Galatonia/articles/elves/) and [High Elves](/Galatonia/articles/high-elves/). High Elves retain a significant institutional role through the office of the Archon, while Elven representatives participate in the council.
@@ -193,6 +278,18 @@ The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects histori
 [Gnomish](/Galatonia/articles/gnomes/) communities are represented within the Matriarch Council. Their participation distinguishes Archon political identity from the professional and economic institutions of the Gnomish Cradle.
 
 ## Industry and technology
+
+Civilian communications and infrastructure operate under national coordination and mixed ownership; local access varies by region and settlement. See [Archonian Civilian Communications](/Galatonia/articles/archonian-civilian-communications/); [Archonian Urban Planning and Development](/Galatonia/articles/archonian-urban-planning-and-development/).
+
+The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Energy Economy](/Galatonia/articles/archonian-energy-economy/).
+
+Diversified mechanised agriculture, commercial forestry, mineral resources and food distribution support civilian industry and consumption. Selective magical integration remains constrained by mana supply and technical feasibility. See [Archonian Agriculture](/Galatonia/articles/archonian-agriculture/), [Archonian Forestry](/Galatonia/articles/archonian-forestry/), [Archonian Mining and Mineral Resources](/Galatonia/articles/archonian-mining-and-mineral-resources/), [Archonian Food Production and Distribution](/Galatonia/articles/archonian-food-production-and-distribution/).
+
+Civilian industry serves ordinary consumers, agriculture, commerce, transport and public institutions as well as government procurement. Conventional manufacture and selective magical integration coexist. See [Archonian Civilian Industry](/Galatonia/articles/archonian-civilian-industry/).
+
+The Archonian Crown (AC), divided into 100 Marks, is the managed national currency. Monetary administration is undertaken by the Archonian Reserve Bank; authorised public expenditure and fiscal administration retain their established constitutional framework. See [Archonian Crown](/Galatonia/articles/archonian-crown/), [Archonian Reserve Bank](/Galatonia/articles/archonian-reserve-bank/), [Archonian Monetary System](/Galatonia/articles/archonian-monetary-system/), [Archonian Public Debt and Expenditure](/Galatonia/articles/archonian-public-debt-and-expenditure/).
+
+The Sphere maintains a strategic mixed market economy. Independent enterprises, cooperatives, selected public enterprises and mixed-ownership undertakings coexist with national economic coordination. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/), [Archonian Public Enterprises](/Galatonia/articles/archonian-public-enterprises/), [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).
 
 The Fornstein University of Science contributed to the Sphere's engineering tradition through research such as that of the Elven Matriarch [Dr. Levina Lorkurt](/Galatonia/articles/levina-lorkurt/). Her [Fa-97 Pattern Landship](/Galatonia/articles/fa-97-pattern-landship/) entered production in 1623 A.Di. as the first domestically produced Archon tank, illustrating the relationship between academic research and industrial development.
 
@@ -220,7 +317,11 @@ Civilian institutions extend beyond the constitutional and military establishmen
 
 The [Archonian Education System](/Galatonia/articles/archonian-education-system/) accommodates differing racial maturation rates. The mixed establishment of [Archonian Healthcare and Welfare](/Galatonia/articles/archonian-healthcare-and-welfare/) combines conventional medicine and magical healing, while [Archonian Research Institutions](/Galatonia/articles/archonian-research-institutions/) connect universities, enterprises and public research programmes.
 
+The [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) combine railways as the national passenger and freight backbone, inland waterways for bulk commerce, road transportation for regional distribution and premium [Archonian Civilian Aviation](/Galatonia/articles/archonian-civilian-aviation/). Public and private operators participate in the [Archonian Railway System](/Galatonia/articles/archonian-railway-system/) and [Archonian Inland Commerce](/Galatonia/articles/archonian-inland-commerce/); Fornstein is a major hub rather than the sole route for regional commerce.
+
 ## International relations
+
+Regulated open commerce supports independent domestic and foreign trade, subject to strategic safeguards and lawful foreign access. The Sphere remains landlocked. See [Archonian Domestic Commerce](/Galatonia/articles/archonian-domestic-commerce/); [Archonian International Trade](/Galatonia/articles/archonian-international-trade/).
 
 ### Algonian Tri-City Kingdom
 

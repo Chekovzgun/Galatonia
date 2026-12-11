@@ -1,0 +1,202 @@
+{
+  "baseline": "322ef9d6b0f643df2d2b017681c4cab1e1d73ca2",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+      "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+    }
+  ],
+  "modes": [
+    [
+      "Railways",
+      "Long-distance passenger travel, industrial freight and connections between major cities."
+    ],
+    [
+      "Inland waterways",
+      "Agricultural produce, timber, raw materials and heavy industrial goods."
+    ],
+    [
+      "Road transportation",
+      "Motorcars, commercial trucks, buses and connections to rural settlements."
+    ],
+    [
+      "Aviation",
+      "Expensive passenger services, urgent cargo and specialised civilian applications."
+    ]
+  ],
+  "corridors": [
+    [
+      "Northern corridor",
+      "Timber, forestry products and frontier settlements"
+    ],
+    [
+      "Heartland network",
+      "Passenger services, agricultural distribution and administrative connections"
+    ],
+    [
+      "Western corridor",
+      "Inland ports, Misan commerce and river freight"
+    ],
+    [
+      "Eastern corridor",
+      "Heavy engineering, industrial materials and Gnomish commerce"
+    ],
+    [
+      "Southern corridor",
+      "Agricultural produce and trade with Algonia and Mesomaic territories"
+    ]
+  ],
+  "ownership": [
+    [
+      "National infrastructure",
+      "Coordinated by Public Works"
+    ],
+    [
+      "Railway operations",
+      "Public and private operators"
+    ],
+    [
+      "Road freight",
+      "Commercial enterprises and independent operators"
+    ],
+    [
+      "Inland shipping",
+      "Merchant companies, cooperatives and public operators"
+    ],
+    [
+      "Urban public transport",
+      "Municipal and contracted operators"
+    ],
+    [
+      "Civilian aviation",
+      "Commercial operators under national regulation"
+    ]
+  ],
+  "urban": [
+    [
+      "Tramways",
+      "Major urban centres"
+    ],
+    [
+      "Motor buses",
+      "Urban and regional services"
+    ],
+    [
+      "Suburban rail",
+      "Larger metropolitan areas"
+    ],
+    [
+      "Taxis and motorcars",
+      "Private and commercial travel"
+    ]
+  ],
+  "passengerCapacityApproximateUpperEnd": 20,
+  "functionalNotSurveyed": true,
+  "militaryCivilianDistinct": true,
+  "capitalExclusiveHub": false,
+  "newArticles": [
+    "archonian-transportation-networks",
+    "archonian-railway-system",
+    "archonian-inland-commerce",
+    "archonian-civilian-aviation"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archon-territories",
+    "archonian-public-infrastructure",
+    "archonian-commerce-and-labour",
+    "powered-aviation",
+    "archon-maritime-forces",
+    "fornstein",
+    "rosenfeld",
+    "richvern",
+    "northgarde",
+    "valdren",
+    "westmere",
+    "stillbank",
+    "eisenbruck",
+    "velstara",
+    "marenthal",
+    "calden"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-transportation-networks",
+      "related": [
+        "archon-sphere",
+        "archon-territories",
+        "archonian-public-infrastructure",
+        "archonian-commerce-and-labour",
+        "archonian-railway-system",
+        "archonian-inland-commerce",
+        "archonian-civilian-aviation",
+        "fornstein",
+        "rosenfeld",
+        "richvern",
+        "northgarde",
+        "valdren",
+        "westmere",
+        "stillbank",
+        "eisenbruck",
+        "velstara",
+        "marenthal",
+        "calden"
+      ],
+      "checks": [
+        "Railways form the national backbone",
+        "functional connections, not surveyed route alignments",
+        "regional commerce does not necessarily pass through the capital",
+        "Military transportation remains institutionally distinct",
+        "Smaller settlements need not possess the same amenities as Fornstein"
+      ]
+    },
+    {
+      "id": "archonian-railway-system",
+      "related": [
+        "archonian-transportation-networks",
+        "archonian-public-infrastructure",
+        "fornstein",
+        "eisenbruck"
+      ],
+      "checks": [
+        "Public and private railway operators",
+        "long-distance passenger travel, industrial freight and connections between major cities",
+        "Regional networks support commercial movement"
+      ]
+    },
+    {
+      "id": "archonian-inland-commerce",
+      "related": [
+        "archonian-transportation-networks",
+        "archon-territories",
+        "archon-maritime-forces",
+        "stillbank",
+        "westmere"
+      ],
+      "checks": [
+        "Merchant companies, cooperatives and public operators",
+        "Agricultural produce, timber, raw materials and heavy industrial goods",
+        "inland ports do not constitute sovereign ocean ports"
+      ]
+    },
+    {
+      "id": "archonian-civilian-aviation",
+      "related": [
+        "archonian-transportation-networks",
+        "powered-aviation",
+        "westmere"
+      ],
+      "checks": [
+        "Commercial operators operate under national regulation",
+        "up to approximately twenty passengers",
+        "not thereby established as a civilian airport"
+      ]
+    }
+  ],
+  "withheld": [
+    "Individual operators, railway gauges and propulsion arrangements, vehicle models, route alignments, distances, schedules, fares, facility locations, construction dates and detailed regulations remain unspecified.",
+    "Capital punishment and prison labour remain unresolved from Part II."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

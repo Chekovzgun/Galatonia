@@ -25,12 +25,15 @@ related:
   - church-of-the-one-eyed-serpent
   - magic-and-mana
   - faith-magic
+  - archonian-religion
 ---
 The **religions and pantheons of the Known World** reflect the diverse ancestral traditions carried through the Amalgamation and the subsequent development of its peoples. Their objects of reverence range from the living Branches of the World Tree to individual deities and pantheons. Their practices encompass ceremonial rites, prayer and forms of personal devotion expressed through everyday activities.
 
 In 1762 A.Di., these traditions remain associated with cultural identity, political history and magical practice. The historical importance of a religion to a people does not imply universal adherence, nor does worship necessarily confer a documented magical ability. Some traditions cross political and ethnocultural boundaries, most notably the Church of the One-Eyed Serpent among Humans and Mermaids.
 
 ## Principal religious traditions
+
+The Archon Sphere's religiously plural constitutional order accommodates ancestral and cross-cultural traditions without an official state religion. See [Religion in the Archon Sphere](/Galatonia/articles/archonian-religion/).
 
 | Tradition | Historical association | Principal focus |
 | --- | --- | --- |

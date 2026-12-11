@@ -16,6 +16,7 @@ related:
   - archon-military-ranks-and-uniforms
   - archon-military-personnel-and-recruitment
   - archon-officer-career-development
+  - richvern
 ---
 **Richvern Military Academy** is a military educational institution of the Archon Sphere and a principal pathway into the commissioned officer establishment of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). It combines academic education with professional preparation for military appointments. Candidates undertaking the academy pathway are bonded to the military for five years of service.
 
@@ -58,3 +59,5 @@ Institutional history and the obligations of commissioned service connect the ac
 The academy contributes to the common institutional identity of the officer corps. It provides an educational setting in which professional standards take precedence over the racial and aristocratic distinctions of the former Imperial Formations. Its graduates remain subject to the same military grade system, appointment requirements and institutional accountability as other commissioned officers.
 
 See [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) for the distinction between officer grades and appointments.
+
+The institution is associated with the civilian settlement of [Richvern](/Galatonia/articles/richvern/) in the central heartland. This association does not establish precise facility coordinates or municipal boundaries.

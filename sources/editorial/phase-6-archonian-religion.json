@@ -1,0 +1,80 @@
+{
+  "baseline": "7379ade4827c25edbdd12565ddd9e83707ec4d49",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+      "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+    }
+  ],
+  "model": "Option C — religiously plural constitutional state",
+  "officialStateReligion": false,
+  "archonAutomaticReligiousLeader": false,
+  "traditions": [
+    "World Tree Worship",
+    "Paradisian Pantheon",
+    "Gorgonian Faith",
+    "Seleminism",
+    "Church of the One-Eyed Serpent",
+    "Other beliefs"
+  ],
+  "civilianCooperation": [
+    "Healthcare",
+    "Education",
+    "Welfare"
+  ],
+  "newArticles": [
+    "archonian-religion",
+    "archonian-civilian-worship",
+    "archonian-religious-institutions"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-national-identity",
+    "constitutional-rights-of-the-archon-sphere",
+    "religion-and-pantheons",
+    "archonian-cultural-traditions",
+    "faith-magic",
+    "archonian-healthcare-and-welfare",
+    "archonian-education-system"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-religion",
+      "related": [
+        "archon-sphere",
+        "archonian-national-identity",
+        "constitutional-rights-of-the-archon-sphere",
+        "religion-and-pantheons",
+        "archonian-civilian-worship",
+        "archonian-religious-institutions"
+      ]
+    },
+    {
+      "id": "archonian-civilian-worship",
+      "related": [
+        "archon-sphere",
+        "archonian-cultural-traditions",
+        "archonian-religion",
+        "archonian-religious-institutions",
+        "faith-magic"
+      ]
+    },
+    {
+      "id": "archonian-religious-institutions",
+      "related": [
+        "archon-sphere",
+        "archonian-religion",
+        "archonian-civilian-worship",
+        "archonian-healthcare-and-welfare",
+        "archonian-education-system",
+        "faith-magic"
+      ]
+    }
+  ],
+  "withheld": [
+    "Religious demographics, named worship sites or religious institutions, clergy structures, particular ceremonies, festivals, funding, historical implementation dates, Dwarven and Gnomish religious traditions and specific healing deities remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

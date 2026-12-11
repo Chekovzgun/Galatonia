@@ -1,0 +1,107 @@
+{
+  "baseline": "e1b1a55a9e306b3bb20c5dcb74f316c1d5f1774f",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+      "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+    }
+  ],
+  "model": "Option C — common legal framework, diverse household traditions",
+  "households": [
+    "Nuclear household",
+    "Extended household",
+    "Communal household",
+    "Ancestral household",
+    "Independent household",
+    "Adoptive household"
+  ],
+  "marriage": [
+    "Interracial marriage",
+    "Interracial reproduction",
+    "Interracial adoption"
+  ],
+  "intergenerational": [
+    "Intergenerational friendships",
+    "Living family memory",
+    "Different life stages",
+    "Continuity and inheritance",
+    "Bereavement"
+  ],
+  "community": [
+    "Neighbourhood associations",
+    "Mutual assistance societies",
+    "Cultural associations",
+    "Professional societies",
+    "Religious communities",
+    "Community halls"
+  ],
+  "newArticles": [
+    "archonian-family-and-household-life",
+    "archonian-marriage-and-adoption",
+    "archonian-intergenerational-relations",
+    "archonian-community-institutions"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-peoples",
+    "archonian-cultural-traditions",
+    "archonian-citizenship-and-legal-identity",
+    "archonian-healthcare-and-welfare",
+    "archonian-education-system",
+    "postwar-fate-of-the-great-clans",
+    "fornstein"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-family-and-household-life",
+      "related": [
+        "archon-sphere",
+        "archonian-peoples",
+        "archonian-cultural-traditions",
+        "postwar-fate-of-the-great-clans",
+        "fornstein",
+        "archonian-marriage-and-adoption",
+        "archonian-intergenerational-relations",
+        "archonian-community-institutions"
+      ]
+    },
+    {
+      "id": "archonian-marriage-and-adoption",
+      "related": [
+        "archon-sphere",
+        "archonian-citizenship-and-legal-identity",
+        "archonian-healthcare-and-welfare",
+        "archonian-family-and-household-life",
+        "archonian-intergenerational-relations"
+      ]
+    },
+    {
+      "id": "archonian-intergenerational-relations",
+      "related": [
+        "archon-sphere",
+        "archonian-peoples",
+        "archonian-education-system",
+        "archonian-family-and-household-life",
+        "archonian-marriage-and-adoption",
+        "archonian-community-institutions"
+      ]
+    },
+    {
+      "id": "archonian-community-institutions",
+      "related": [
+        "archon-sphere",
+        "archonian-cultural-traditions",
+        "archonian-healthcare-and-welfare",
+        "fornstein",
+        "archonian-family-and-household-life",
+        "archonian-intergenerational-relations"
+      ]
+    }
+  ],
+  "withheld": [
+    "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

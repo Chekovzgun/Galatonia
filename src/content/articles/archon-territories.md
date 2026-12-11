@@ -34,6 +34,25 @@ related:
   - arkosian-castle-clans
   - fornstein
   - archonian-territorial-government
+  - rosenfeld
+  - richvern
+  - northgarde
+  - valdren
+  - westmere
+  - stillbank
+  - eisenbruck
+  - velstara
+  - marenthal
+  - calden
+  - archonian-transportation-networks
+  - archonian-inland-commerce
+  - archonian-regional-cultures
+  - archonian-agriculture
+  - archonian-forestry
+  - archonian-mining-and-mineral-resources
+  - archonian-natural-resource-management
+  - archonian-international-trade
+  - archonian-commercial-logistics
 ---
 The **Archon Territories** encompass the central continental region administered by the Archon Sphere.
 
@@ -64,6 +83,58 @@ Open plains constitute another significant feature of the Archon Territories.
 ### Mountainous frontier
 
 The eastern geographical surroundings of the Archon Sphere are associated with the mountainous Cradle and the bottleneck upon which the Wall was constructed.
+
+## Regional identities
+
+Five broad geographical and socioeconomic regions characterise the Sphere. These are descriptive regional identities rather than legally defined administrative territories; their names do not establish boundaries or exclusive economic activities.
+
+| Region | Principal characteristics |
+| --- | --- |
+| Northern frontier | Deep forests, forestry, historical Loretician conflicts and frontier settlements. |
+| Central heartland | Rolling hills, agricultural plains, established cities and administrative centres. |
+| Western waterways | River commerce, inland transport and trade with Misan. |
+| Eastern highlands | Mountainous settlements, industrial activity and Gnomish commercial influence. |
+| Southern territories | Agricultural communities, overland commerce and connections with Algonia and Mesomaic territories. |
+
+[Fornstein](/Galatonia/articles/fornstein/) is treated separately as the National Capital Territory. Its precise geographical location within the Sphere remains unspecified. The five regions do not constitute a fixed number of administrative territories, and no boundaries or settlement coordinates are assigned.
+
+### Regional character
+
+| Region | Cultural and economic character |
+| --- | --- |
+| Northern frontier | Forestry communities, historic fortifications and settlements shaped by the two Loretician–Archon wars; military service and remembrance. |
+| Central heartland | Older Castle cities, agricultural estates, established market towns and commerce; visible imperial architectural inheritance. |
+| Western waterways | River ports, merchant communities, inland shipping, trade with Misan, waterfront architecture and warehousing. |
+| Eastern highlands | Mountain settlements, precision manufacturing, railway engineering and Gnomish trade; Dwarven and Gnomish craftsmanship influences local industry. |
+| Southern territories | Agricultural communities, overland trading centres and commerce with Algonia and Mesomaic-controlled coastal territories. |
+
+## Settlement patterns
+
+The capital, former Castle cities, industrial settlements and rural communities illustrate distinct aspects of the Sphere's urban and rural development. Former Castle cities retain an historical relationship to the Arkosian system of Clan seats, without inheriting hereditary governmental authority. Industrial settlements include manufacturing centres and railway junctions; rural communities include agricultural villages, forestry settlements and regional markets. These categories may overlap. Individual settlement histories, names, locations and the survival or transformation of particular Castle seats require separate historical treatment.
+
+### Notable settlements
+
+| Settlement | Region | Principal identity |
+| --- | --- | --- |
+| [Fornstein](/Galatonia/articles/fornstein/) | National Capital Territory | Government, scholarship and national commerce |
+| [Rosenfeld](/Galatonia/articles/rosenfeld/) | Central heartland | Historic revolutionary city and centre of remembrance |
+| [Richvern](/Galatonia/articles/richvern/) | Central heartland | Academic and professional education |
+| [Northgarde](/Galatonia/articles/northgarde/) | Northern frontier | Historic fortified city and forestry centre |
+| [Valdren](/Galatonia/articles/valdren/) | Northern frontier | Timber processing and woodland commerce |
+| [Westmere](/Galatonia/articles/westmere/) | Western waterways | River commerce and regional aviation |
+| [Stillbank](/Galatonia/articles/stillbank/) | Western waterways | Inland port and shipbuilding |
+| [Eisenbruck](/Galatonia/articles/eisenbruck/) | Eastern highlands | Railway engineering and heavy industry |
+| [Velstara](/Galatonia/articles/velstara/) | Eastern highlands | Precision engineering and Gnomish trade |
+| [Marenthal](/Galatonia/articles/marenthal/) | Southern territories | Agricultural markets and food processing |
+| [Calden](/Galatonia/articles/calden/) | Southern territories | Overland trade with Algonia |
+
+The catalogue is selective, not exhaustive. The settlement classification distinguishes the national capital, major regional cities, towns and specialised settlements, and villages and rural communities. It is not an additional layer of government. Individual settlement ranks beyond the capital, the five major regional cities and the significant specialised settlements, together with exact locations, boundaries, founding dates and populations, remain unspecified.
+
+### Urban development
+
+Five major regional cities represent their respective regions: [Northgarde](/Galatonia/articles/northgarde/), [Rosenfeld](/Galatonia/articles/rosenfeld/), [Stillbank](/Galatonia/articles/stillbank/), [Eisenbruck](/Galatonia/articles/eisenbruck/), [Marenthal](/Galatonia/articles/marenthal/). Other significant specialised settlements include [Richvern](/Galatonia/articles/richvern/), [Valdren](/Galatonia/articles/valdren/), [Westmere](/Galatonia/articles/westmere/), [Velstara](/Galatonia/articles/velstara/), [Calden](/Galatonia/articles/calden/). The distinction describes urban functions rather than establishing a fixed population ranking or new tier of government.
+
+Archonian cities contain mixed residential, commercial and industrial neighbourhoods. Racial communities may maintain distinct cultural traditions and communal institutions, but legally enforced racial residential segregation is inconsistent with the Sphere's constitutional foundation. Wealth, infrastructure, architecture and population composition differ between cities and neighbourhoods; socioeconomic problems persist.
 
 ## Historical geography
 
@@ -141,6 +212,8 @@ Dwarven inhabitants of the Archon Sphere are politically distinct from the indep
 
 ## Population geography
 
+Regional cultures reflect geography, history, economic activity and cultural exchange, not exclusive racial enclaves. See [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).
+
 ### Elven communities
 
 The Archon Territories contain both century-lived Elven and High Elven populations.
@@ -169,9 +242,15 @@ Their participation in the Sphere's political institutions distinguishes them fr
 
 ## Economic and industrial geography
 
+Established commercial centres and landlocked geography support inland and overland commerce. No sovereign ocean ports or guaranteed foreign maritime access are established. See [Archonian International Trade](/Galatonia/articles/archonian-international-trade/); [Archonian Commercial Logistics](/Galatonia/articles/archonian-commercial-logistics/).
+
+Regional agricultural and resource tendencies encompass northern forestry, central farming, western fisheries and river-valley cultivation, eastern mining and upland agriculture, and southern diversified agriculture. These do not establish exact deposits or boundaries. See [Archonian Agriculture](/Galatonia/articles/archonian-agriculture/), [Archonian Forestry](/Galatonia/articles/archonian-forestry/), [Archonian Mining and Mineral Resources](/Galatonia/articles/archonian-mining-and-mineral-resources/), [Archonian Natural Resource Management](/Galatonia/articles/archonian-natural-resource-management/).
+
 The Archon Sphere possesses established industrial capabilities encompassing conventional engineering, magical applications, transportation, communications and military manufacturing.
 
 Its contemporary technologies include automobiles, propeller-driven aircraft, conventional radio and Aux systems employed for written communication and administration.
+
+The five regional identities also describe the functional corridors of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/). Inland waterways support [Archonian Inland Commerce](/Galatonia/articles/archonian-inland-commerce/), while rail and road networks connect regional settlements. The corridors do not assign exact geographical routes, distances or new boundaries.
 
 ## The Wall
 

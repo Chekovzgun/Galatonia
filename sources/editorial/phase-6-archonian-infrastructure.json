@@ -1,0 +1,632 @@
+{
+  "baseline": "bcab96eb783f27a26f31ee1617584843dd1a9128",
+  "authorDecisions": [
+    {
+      "source": "Author approval of consolidated AS06.8 communications and civilian infrastructure, Option C",
+      "decision": "Nationally coordinated mixed-ownership infrastructure; six communications modes, eight civilian Aux applications and seven technological limits, national postal service under Home Affairs with six service categories, wired telephone networks, six civilian radio uses, eight civil engineering categories, eight municipal responsibilities, four settlement types, six regional priorities, six resilience principles and nine institutional responsibilities. No military Aux connection, new magical capabilities, monopoly, universal access, independent municipal police or additional principal department."
+    }
+  ],
+  "model": "Option C — nationally coordinated mixed-ownership infrastructure",
+  "modes": [
+    [
+      "Postal services",
+      "Physical correspondence, parcels and official documents."
+    ],
+    [
+      "Wired telephone networks",
+      "Conventional voice communication through local and interurban exchanges."
+    ],
+    [
+      "Conventional radio",
+      "Broadcasting, commercial communications, aviation and emergency coordination."
+    ],
+    [
+      "Aux Letter Senders",
+      "Written correspondence through linked inscribed paper."
+    ],
+    [
+      "Aux Computer networks",
+      "Institutional information processing, written communication, commercial records and administrative correspondence."
+    ],
+    [
+      "Printed communications",
+      "Newspapers, periodicals, catalogues, notices and official publications."
+    ]
+  ],
+  "auxApps": [
+    [
+      "Civil administration",
+      "Written departmental correspondence and administrative records."
+    ],
+    [
+      "Banking",
+      "Transaction instructions and commercial documentation."
+    ],
+    [
+      "Manufacturing",
+      "Production records, inventory information and orders."
+    ],
+    [
+      "Commerce",
+      "Merchant correspondence and freight documentation."
+    ],
+    [
+      "Education",
+      "Academic correspondence and institutional information exchange."
+    ],
+    [
+      "Healthcare",
+      "Administrative correspondence and supply coordination."
+    ],
+    [
+      "Journalism",
+      "Written reports and diagrams."
+    ],
+    [
+      "Private correspondence",
+      "Personal written communication where affordable."
+    ]
+  ],
+  "auxLimits": [
+    [
+      "Transmission",
+      "Written information and diagrams."
+    ],
+    [
+      "Voice",
+      "Not supported through ordinary Aux inscriptions."
+    ],
+    [
+      "Addressing",
+      "Universal keys and established routing inscriptions."
+    ],
+    [
+      "Long-distance communication",
+      "Dependent on available relay infrastructure."
+    ],
+    [
+      "Security",
+      "Ordinary networks are generally unencrypted."
+    ],
+    [
+      "Energy",
+      "Dependent on available mana and established charging methods."
+    ],
+    [
+      "Military access",
+      "Separate, localised inscriptions isolate military networks."
+    ]
+  ],
+  "postal": [
+    [
+      "Ordinary correspondence",
+      "Letters and routine written documents."
+    ],
+    [
+      "Registered correspondence",
+      "Recorded delivery of important documents."
+    ],
+    [
+      "Parcel services",
+      "Physical delivery of packages and small goods."
+    ],
+    [
+      "Government correspondence",
+      "Official documents and administrative material."
+    ],
+    [
+      "Commercial delivery",
+      "Catalogues, samples and commercial documents."
+    ],
+    [
+      "International correspondence",
+      "Physical deliveries under applicable foreign arrangements."
+    ]
+  ],
+  "radio": [
+    [
+      "Public broadcasting",
+      "News, music, entertainment and public announcements."
+    ],
+    [
+      "Commercial communications",
+      "Operational coordination between equipped establishments."
+    ],
+    [
+      "Civilian aviation",
+      "Communication between aircraft and ground establishments."
+    ],
+    [
+      "Inland navigation",
+      "Communication between suitably equipped vessels and ports."
+    ],
+    [
+      "Emergency services",
+      "Operational coordination where equipment is available."
+    ],
+    [
+      "Scientific services",
+      "Weather observations and specialist communications."
+    ]
+  ],
+  "engineering": [
+    [
+      "Roads and bridges",
+      "Urban streets, regional roads and major crossings."
+    ],
+    [
+      "Railway infrastructure",
+      "Tracks, stations, bridges and associated construction."
+    ],
+    [
+      "Waterway infrastructure",
+      "Inland ports, embankments and navigation works."
+    ],
+    [
+      "Electrical infrastructure",
+      "Generating establishments and distribution facilities."
+    ],
+    [
+      "Communications infrastructure",
+      "Telephone lines, exchanges, radio facilities and Aux installations."
+    ],
+    [
+      "Water and sanitation",
+      "Water treatment, drainage and sewerage systems."
+    ],
+    [
+      "Public buildings",
+      "Administrative premises, schools, hospitals and other public facilities."
+    ],
+    [
+      "Civil protection works",
+      "Flood protection, fire prevention infrastructure and emergency access."
+    ]
+  ],
+  "municipal": [
+    [
+      "Street maintenance",
+      "Roads, pavements and public spaces."
+    ],
+    [
+      "Public lighting",
+      "Street illumination and municipal electrical facilities."
+    ],
+    [
+      "Sanitation",
+      "Refuse collection, drainage and local cleanliness."
+    ],
+    [
+      "Water services",
+      "Local supply and distribution."
+    ],
+    [
+      "Public transportation",
+      "Municipal or contracted tram and bus services."
+    ],
+    [
+      "Building administration",
+      "Construction standards and building inspection."
+    ],
+    [
+      "Public amenities",
+      "Parks, markets, libraries and community facilities."
+    ],
+    [
+      "Fire services",
+      "Fire prevention and civilian emergency response."
+    ]
+  ],
+  "settlements": [
+    [
+      "Metropolitan centres",
+      "Public transportation, administrative and commercial districts, developed utility networks."
+    ],
+    [
+      "Industrial settlements",
+      "Manufacturing districts, freight facilities, worker housing and industrial utilities."
+    ],
+    [
+      "Regional market towns",
+      "Local commerce, agricultural distribution, public offices and regional transportation."
+    ],
+    [
+      "Rural settlements",
+      "Local roads, limited utilities, communal infrastructure and uneven communications access."
+    ]
+  ],
+  "regions": [
+    [
+      "Northern frontier",
+      "Forestry roads, railway connections and communications access."
+    ],
+    [
+      "Central heartland",
+      "Agricultural distribution, established urban networks and public utilities."
+    ],
+    [
+      "Western waterways",
+      "Inland ports, river infrastructure and commercial communications."
+    ],
+    [
+      "Eastern highlands",
+      "Industrial railways, engineering facilities and difficult-terrain connections."
+    ],
+    [
+      "Southern territories",
+      "Agricultural infrastructure and overland commercial connections."
+    ],
+    [
+      "National Capital Territory",
+      "Administrative communications, metropolitan transport and public institutions."
+    ]
+  ],
+  "resilience": [
+    "Preventive inspection and maintenance",
+    "Alternative communications methods where available",
+    "Regional repair and maintenance establishments",
+    "Emergency coordination between civilian institutions",
+    "Continuity arrangements for essential public services",
+    "Lawful emergency expenditure and restoration programmes"
+  ],
+  "responsibilities": [
+    [
+      "Public Works",
+      "National infrastructure coordination and construction standards."
+    ],
+    [
+      "Home Affairs",
+      "Domestic administration, postal services and civilian coordination."
+    ],
+    [
+      "Commerce and Industry",
+      "Commercial communications operators and industrial standards."
+    ],
+    [
+      "Science and Advancement",
+      "Communications research and technical development."
+    ],
+    [
+      "Health and Welfare",
+      "Sanitation and health-related infrastructure requirements."
+    ],
+    [
+      "Treasury",
+      "Infrastructure financing and authorised expenditure."
+    ],
+    [
+      "Territorial administrations",
+      "Regional development and local implementation."
+    ],
+    [
+      "Municipal administrations",
+      "Local infrastructure and public services."
+    ],
+    [
+      "Matriarch Council",
+      "National policy, legislation and appropriations."
+    ]
+  ],
+  "newArticles": [
+    "archonian-civilian-communications",
+    "archonian-postal-and-courier-services",
+    "archonian-telephone-networks",
+    "archonian-civilian-radio-services",
+    "archonian-civilian-aux-infrastructure",
+    "archonian-civil-engineering",
+    "archonian-municipal-services",
+    "archonian-urban-planning-and-development"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-civilian-government",
+    "archonian-territorial-government",
+    "archonian-public-infrastructure",
+    "archonian-public-utilities",
+    "archonian-transportation-networks",
+    "archonian-domestic-technology",
+    "archonian-mass-media-and-journalism",
+    "aux-communications-networks",
+    "radio-communications",
+    "halden-and-rusk-electrical",
+    "miravell-inscription-laboratories"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-civilian-communications",
+      "related": [
+        "archon-sphere",
+        "archonian-domestic-technology",
+        "archonian-mass-media-and-journalism",
+        "archonian-postal-and-courier-services",
+        "archonian-telephone-networks",
+        "archonian-civilian-radio-services",
+        "archonian-civilian-aux-infrastructure",
+        "archonian-civil-engineering"
+      ]
+    },
+    {
+      "id": "archonian-postal-and-courier-services",
+      "related": [
+        "archonian-civilian-communications",
+        "archonian-civilian-government",
+        "archonian-transportation-networks"
+      ]
+    },
+    {
+      "id": "archonian-telephone-networks",
+      "related": [
+        "archonian-civilian-communications",
+        "archonian-domestic-technology",
+        "archonian-civil-engineering"
+      ]
+    },
+    {
+      "id": "archonian-civilian-radio-services",
+      "related": [
+        "archonian-civilian-communications",
+        "radio-communications",
+        "archonian-mass-media-and-journalism",
+        "halden-and-rusk-electrical"
+      ]
+    },
+    {
+      "id": "archonian-civilian-aux-infrastructure",
+      "related": [
+        "archonian-civilian-communications",
+        "aux-communications-networks",
+        "miravell-inscription-laboratories",
+        "archonian-civilian-government"
+      ]
+    },
+    {
+      "id": "archonian-civil-engineering",
+      "related": [
+        "archonian-civilian-communications",
+        "archonian-telephone-networks",
+        "archonian-public-infrastructure",
+        "archonian-public-utilities",
+        "archonian-transportation-networks",
+        "archonian-municipal-services",
+        "archonian-urban-planning-and-development"
+      ]
+    },
+    {
+      "id": "archonian-municipal-services",
+      "related": [
+        "archonian-territorial-government",
+        "archonian-public-utilities",
+        "archonian-civil-engineering",
+        "archonian-urban-planning-and-development"
+      ]
+    },
+    {
+      "id": "archonian-urban-planning-and-development",
+      "related": [
+        "archon-sphere",
+        "archonian-territorial-government",
+        "archonian-public-infrastructure",
+        "archonian-civil-engineering",
+        "archonian-municipal-services"
+      ]
+    }
+  ],
+  "withheld": [
+    "Postal rates, telephone numbers, broadcasting frequencies, station names, construction dates, coverage statistics, named operators, specific local powers and exact infrastructure alignments remain unspecified.",
+    "Unrecovered additional details of the interrupted AS06.3 proposal remain open.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "consolidation": {
+    "packages": [
+      {
+        "id": "AS06.1",
+        "newArticles": [
+          "archonian-economy",
+          "archonian-commercial-enterprises",
+          "archonian-cooperative-enterprises",
+          "archonian-public-enterprises",
+          "archonian-economic-governance"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-commerce-and-labour",
+          "archonian-civilian-government",
+          "archonian-public-finance",
+          "archonian-public-infrastructure",
+          "archonian-social-structure",
+          "archonian-wealth-and-class-relations",
+          "archon-industrial-supply"
+        ]
+      },
+      {
+        "id": "AS06.2",
+        "newArticles": [
+          "archonian-crown",
+          "archonian-reserve-bank",
+          "archonian-banking-and-financial-institutions",
+          "archonian-monetary-system",
+          "archonian-taxation-and-revenue",
+          "archonian-public-debt-and-expenditure"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-economy",
+          "archonian-public-finance",
+          "archonian-economic-governance",
+          "archonian-civilian-government",
+          "archonian-commercial-enterprises",
+          "archonian-cooperative-enterprises",
+          "archonian-public-enterprises",
+          "archonian-wealth-and-class-relations",
+          "archonian-commerce-and-labour"
+        ]
+      },
+      {
+        "id": "AS06.3",
+        "newArticles": [
+          "archonian-civilian-industry",
+          "archonian-manufacturing-enterprises",
+          "archonian-industrial-production-and-research"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-economy",
+          "archonian-commerce-and-labour",
+          "archon-industrial-supply",
+          "eisenbruck",
+          "archonian-research-institutions",
+          "industrial-development-and-technical-exchange",
+          "orlenschau-optical-company",
+          "brannock-textile-cooperative",
+          "drevik-commercial-motors",
+          "halden-and-rusk-electrical",
+          "alderwick-energy-instruments",
+          "miravell-inscription-laboratories"
+        ]
+      },
+      {
+        "id": "AS06.4",
+        "newArticles": [
+          "archonian-agriculture",
+          "archonian-agricultural-mechanisation",
+          "archonian-forestry",
+          "archonian-mining-and-mineral-resources",
+          "archonian-natural-resource-management",
+          "archonian-food-production-and-distribution"
+        ],
+        "revisedArticles": [
+          "archonian-agriculture-and-resources",
+          "archon-sphere",
+          "archon-territories",
+          "archonian-economy",
+          "archonian-civilian-industry",
+          "archonian-cooperative-enterprises",
+          "archonian-public-infrastructure",
+          "archonian-research-institutions",
+          "archonian-cuisine-and-dining-culture",
+          "calden"
+        ]
+      },
+      {
+        "id": "AS06.5",
+        "newArticles": [
+          "archonian-energy-economy",
+          "archonian-electrical-generation-and-distribution",
+          "archonian-conventional-fuel-industry",
+          "archonian-commercial-mana-industry",
+          "archonian-mana-charging-and-distribution",
+          "archonian-public-utilities"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-economy",
+          "archonian-natural-resource-management",
+          "archonian-agriculture-and-resources",
+          "archonian-public-infrastructure",
+          "archonian-domestic-technology",
+          "archonian-civilian-industry",
+          "archonian-economic-governance",
+          "archonian-research-institutions",
+          "alderwick-energy-instruments"
+        ]
+      },
+      {
+        "id": "AS06.6",
+        "newArticles": [
+          "archonian-labour-and-employment",
+          "archonian-employment-standards",
+          "archonian-industrial-relations",
+          "archonian-professional-qualifications",
+          "archonian-occupational-safety",
+          "archonian-social-insurance",
+          "archonian-retirement-and-pensions",
+          "archonian-social-welfare"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-economy",
+          "archonian-commerce-and-labour",
+          "archonian-healthcare-and-welfare",
+          "archonian-civilian-government",
+          "constitutional-rights-of-the-archon-sphere",
+          "archonian-education-system",
+          "archonian-wealth-and-class-relations",
+          "archonian-social-mobility",
+          "archonian-civilian-associations",
+          "archonian-civilian-industry",
+          "archonian-public-finance"
+        ]
+      },
+      {
+        "id": "AS06.7",
+        "newArticles": [
+          "archonian-domestic-commerce",
+          "archonian-international-trade",
+          "archonian-merchant-enterprises",
+          "archonian-commercial-logistics",
+          "archonian-customs-administration",
+          "archonian-international-commercial-finance",
+          "archonian-strategic-trade-regulation"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-economy",
+          "archonian-commerce-and-labour",
+          "archonian-commercial-enterprises",
+          "archonian-inland-commerce",
+          "archonian-transportation-networks",
+          "archonian-banking-and-financial-institutions",
+          "archonian-taxation-and-revenue",
+          "archonian-diplomatic-service",
+          "archonian-economic-governance",
+          "archon-territories",
+          "archonian-food-production-and-distribution"
+        ]
+      },
+      {
+        "id": "AS06.8",
+        "newArticles": [
+          "archonian-civilian-communications",
+          "archonian-postal-and-courier-services",
+          "archonian-telephone-networks",
+          "archonian-civilian-radio-services",
+          "archonian-civilian-aux-infrastructure",
+          "archonian-civil-engineering",
+          "archonian-municipal-services",
+          "archonian-urban-planning-and-development"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-civilian-government",
+          "archonian-territorial-government",
+          "archonian-public-infrastructure",
+          "archonian-public-utilities",
+          "archonian-transportation-networks",
+          "archonian-domestic-technology",
+          "archonian-mass-media-and-journalism",
+          "aux-communications-networks",
+          "radio-communications",
+          "halden-and-rusk-electrical",
+          "miravell-inscription-laboratories"
+        ]
+      }
+    ],
+    "newCodices": 49,
+    "revisionOccurrences": 87,
+    "uniqueRevisedArticles": 45,
+    "promotedManufacturers": [
+      "orlenschau-optical-company",
+      "brannock-textile-cooperative",
+      "drevik-commercial-motors",
+      "halden-and-rusk-electrical",
+      "alderwick-energy-instruments",
+      "miravell-inscription-laboratories"
+    ],
+    "developmentTotal": 433,
+    "publishedTotal": 336,
+    "masterTimelineChanges": 0,
+    "atlasChanges": 0
+  },
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

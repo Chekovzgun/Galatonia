@@ -1,0 +1,93 @@
+{
+  "baseline": "fff50b63c4a182ea6b0cd4ba72001e6d1eea51a4",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+      "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
+    }
+  ],
+  "model": "Option C — cultural convergence",
+  "communities": [
+    "High Elves",
+    "Ordinary Elves",
+    "Humans",
+    "Dwarves",
+    "Gnomes"
+  ],
+  "principles": [
+    "Common citizenship",
+    "Shared historical memory",
+    "Professional dignity",
+    "Cultural plurality",
+    "Institutional belonging"
+  ],
+  "regions": [
+    "Northern frontier",
+    "Central heartland",
+    "Western waterways",
+    "Eastern highlands",
+    "Southern territories",
+    "Fornstein"
+  ],
+  "newArticles": [
+    "archonian-peoples",
+    "archonian-national-identity",
+    "archonian-cultural-traditions",
+    "archonian-regional-cultures"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archon-territories",
+    "archonian-citizenship-and-legal-identity",
+    "fornstein",
+    "great-settlement"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-peoples",
+      "related": [
+        "archon-sphere",
+        "archonian-citizenship-and-legal-identity",
+        "archonian-national-identity",
+        "archonian-cultural-traditions"
+      ]
+    },
+    {
+      "id": "archonian-national-identity",
+      "related": [
+        "archon-sphere",
+        "great-settlement",
+        "archonian-citizenship-and-legal-identity",
+        "archonian-peoples",
+        "archonian-cultural-traditions",
+        "archonian-regional-cultures"
+      ]
+    },
+    {
+      "id": "archonian-cultural-traditions",
+      "related": [
+        "archon-sphere",
+        "fornstein",
+        "archonian-peoples",
+        "archonian-national-identity",
+        "archonian-regional-cultures"
+      ]
+    },
+    {
+      "id": "archonian-regional-cultures",
+      "related": [
+        "archon-sphere",
+        "archon-territories",
+        "fornstein",
+        "archonian-national-identity",
+        "archonian-cultural-traditions"
+      ]
+    }
+  ],
+  "withheld": [
+    "Population figures, racial demographics, languages and naming, religious composition, family and mixed-ancestry practices, specific festivals and customs, social classes and contemporary political tensions remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

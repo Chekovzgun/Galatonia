@@ -1,0 +1,135 @@
+{
+  "baseline": "711c32bf23bb970a93d642010a58293347d46946",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+      "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+    }
+  ],
+  "model": "Option C — integrated civic and cultural calendar",
+  "holidays": [
+    {
+      "date": "1 Aurelis",
+      "name": "First Dawn",
+      "significance": "Marks the beginning of the Concordant Calendar year; family gatherings, public celebrations and reflection upon the coming year."
+    },
+    {
+      "date": "18 Thalen",
+      "name": "Day of the Great Settlement",
+      "significance": "Commemorates the constitutional transition of 851 A.Di. and abolition of formal imperial racial caste privileges."
+    },
+    {
+      "date": "12 Elaris",
+      "name": "Day of Remembrance",
+      "significance": "Solemn national commemoration of those lost in war, political upheaval and civilian catastrophes, including the Siege of Rosenfeld."
+    },
+    {
+      "date": "1 Sylven",
+      "name": "Day of the Working Hand",
+      "significance": "Recognises skilled labour, agriculture, craftsmanship, industry and the contributions of ordinary working citizens."
+    },
+    {
+      "date": "21 Lumeris",
+      "name": "Founding Day",
+      "significance": "Celebrates establishment of the Archon Sphere in 852 A.Di.; the principal national celebration of Archonian statehood."
+    },
+    {
+      "date": "8 Avaris",
+      "name": "Day of Advancement",
+      "significance": "Celebrates scholarship, scientific discovery, engineering, magical research and civilian innovation."
+    },
+    {
+      "date": "15 Velaris",
+      "name": "Day of Fellowship",
+      "significance": "Celebrates the shared civilisation of the five recognised communities through cultural exhibitions, communal dining and local festivities."
+    },
+    {
+      "date": "31 Nivaris",
+      "name": "Last Hearth",
+      "significance": "Marks the conclusion of the calendar year; family reunions, communal meals and remembrance of those absent or deceased."
+    }
+  ],
+  "principalNationalCelebration": "Founding Day",
+  "solemnRemembrance": "Day of Remembrance",
+  "regionalAndInstitutional": [
+    "Armed Forces Day",
+    "Browncoat remembrance",
+    "Formation anniversary days",
+    "University anniversaries",
+    "Municipal foundation days",
+    "Harvest festivals",
+    "Industrial exhibitions"
+  ],
+  "newArticles": [
+    "archonian-national-holidays",
+    "archonian-civic-celebrations",
+    "archonian-remembrance-traditions",
+    "archonian-regional-and-institutional-observances"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "concordant-calendar",
+    "archonian-national-identity",
+    "great-settlement",
+    "archonian-cultural-traditions",
+    "archonian-community-institutions",
+    "fornstein",
+    "rosenfeld",
+    "archon-military-identity-and-traditions",
+    "archonian-religion"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-national-holidays",
+      "related": [
+        "archon-sphere",
+        "concordant-calendar",
+        "archonian-national-identity",
+        "great-settlement",
+        "archonian-civic-celebrations",
+        "archonian-remembrance-traditions",
+        "archonian-regional-and-institutional-observances"
+      ]
+    },
+    {
+      "id": "archonian-civic-celebrations",
+      "related": [
+        "archon-sphere",
+        "archonian-national-identity",
+        "archonian-cultural-traditions",
+        "archonian-community-institutions",
+        "fornstein",
+        "archonian-national-holidays",
+        "archonian-remembrance-traditions"
+      ]
+    },
+    {
+      "id": "archonian-remembrance-traditions",
+      "related": [
+        "archon-sphere",
+        "rosenfeld",
+        "archon-military-identity-and-traditions",
+        "archonian-national-holidays",
+        "archonian-civic-celebrations",
+        "archonian-regional-and-institutional-observances"
+      ]
+    },
+    {
+      "id": "archonian-regional-and-institutional-observances",
+      "related": [
+        "archon-sphere",
+        "archonian-community-institutions",
+        "archonian-religion",
+        "archon-military-identity-and-traditions",
+        "archonian-national-holidays",
+        "archonian-remembrance-traditions"
+      ]
+    }
+  ],
+  "withheld": [
+    "Exact historical dates, first adoption dates of holidays, substitution rules, holiday pay and closure requirements, named memorials, detailed ceremonial schedules, individual institutional anniversaries and specific religious festivals remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

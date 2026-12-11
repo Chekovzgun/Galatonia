@@ -1,0 +1,87 @@
+{
+  "baseline": "98a99f0dbca9d15b9d5ab87bbb7caf81a5ce49bf",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
+      "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+    }
+  ],
+  "model": "Option C — Archonian common language",
+  "categories": [
+    "Standard Archonian",
+    "Regional Archonian",
+    "Ancestral languages",
+    "Professional terminology",
+    "Foreign languages"
+  ],
+  "regions": [
+    "Northern frontier",
+    "Central heartland",
+    "Western waterways",
+    "Eastern highlands",
+    "Southern territories",
+    "Fornstein"
+  ],
+  "naming": [
+    "Given name",
+    "Family name",
+    "Clan name",
+    "Single name",
+    "Professional title"
+  ],
+  "editorialLanguageConvention": "English represents Archonian for the reader; this does not establish English as an in-world language.",
+  "newArticles": [
+    "archonian-language",
+    "archonian-linguistic-traditions",
+    "archonian-naming-conventions"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-peoples",
+    "archonian-national-identity",
+    "archonian-cultural-traditions",
+    "archonian-regional-cultures",
+    "archonian-education-system",
+    "archonian-citizenship-and-legal-identity"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-language",
+      "related": [
+        "archon-sphere",
+        "archonian-national-identity",
+        "archonian-education-system",
+        "archonian-linguistic-traditions",
+        "archonian-naming-conventions"
+      ]
+    },
+    {
+      "id": "archonian-linguistic-traditions",
+      "related": [
+        "archon-sphere",
+        "archonian-peoples",
+        "archonian-cultural-traditions",
+        "archonian-regional-cultures",
+        "archonian-language",
+        "archonian-naming-conventions"
+      ]
+    },
+    {
+      "id": "archonian-naming-conventions",
+      "related": [
+        "archon-sphere",
+        "archonian-peoples",
+        "archonian-cultural-traditions",
+        "archonian-citizenship-and-legal-identity",
+        "archonian-language",
+        "archonian-linguistic-traditions"
+      ]
+    }
+  ],
+  "withheld": [
+    "Exact grammar, alphabet, ancestral language names, linguistic origins and demographics, dates of linguistic reforms, precise etymologies and detailed name registration rules remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

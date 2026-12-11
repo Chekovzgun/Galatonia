@@ -15,6 +15,10 @@ related:
   - archonian-electoral-system
   - archonian-territorial-government
   - archonian-judiciary
+  - archonian-peoples
+  - archonian-national-identity
+  - archonian-naming-conventions
+  - archonian-marriage-and-adoption
 ---
 **Archonian citizenship** establishes a common legal relationship between the individual and the [Archon Sphere](/Galatonia/articles/archon-sphere/), distinct from racial ancestry, Clan affiliation and ethnocultural identity. The integrated citizenship model combines parentage, qualifying birth within the Sphere, naturalisation and exceptional grants. It operates alongside the [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/) and its guaranteed communal representation.
 
@@ -43,9 +47,15 @@ Naturalisation does not require abandonment of racial identity, cultural traditi
 
 ## Nationality and communal identity
 
+Citizens are not required to adopt Archonian-sounding names. Naming traditions do not by themselves establish racial classification or nationality. See [Archonian Naming Conventions](/Galatonia/articles/archonian-naming-conventions/).
+
+Common national identity coexists with ancestral, regional, familial and professional affiliations. Cultural convergence does not require compulsory assimilation. See [Archonian Peoples](/Galatonia/articles/archonian-peoples/), [Archonian National Identity](/Galatonia/articles/archonian-national-identity/).
+
 Nationality, race and ethnocultural identity are distinct. An Archonian Human may retain a Paradisian ethnocultural identity; Dwarven or Elven ancestry does not automatically confer citizenship of a Dwarven city-state or subjecthood in the Loretician Empire. Racial classification remains relevant to guaranteed communal representation under the [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/), but does not establish different grades of citizenship.
 
 ## Civil registration
+
+Marriage between consenting, legally eligible adults is recognised regardless of race; lawful adoption may cross racial boundaries subject to appropriate welfare considerations. Marriage and adoption do not establish reproductive compatibility or settle mixed-ancestry electoral classification. See [Archonian Marriage and Adoption](/Galatonia/articles/archonian-marriage-and-adoption/).
 
 The Department of Home Affairs within the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/) administers a unified national civil registration system. Residence records support administration within the framework of [Archonian territorial government](/Galatonia/articles/archonian-territorial-government/).
 

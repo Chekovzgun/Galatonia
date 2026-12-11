@@ -1,0 +1,393 @@
+{
+  "baseline": "bb48405a87449a90f0d8c5a3b62550b163e50c50",
+  "authorDecisions": [
+    {
+      "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+      "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+    }
+  ],
+  "model": "Option C — regulated employment and contributory social welfare",
+  "occupations": [
+    [
+      "Agricultural workers",
+      "Farming, forestry, fisheries and resource production."
+    ],
+    [
+      "Industrial workers",
+      "Manufacturing, assembly, mining and processing."
+    ],
+    [
+      "Skilled tradespeople",
+      "Mechanics, electricians, machinists, smiths and construction workers."
+    ],
+    [
+      "Magical specialists",
+      "Qualified mages, inscription technicians and mana-handling specialists."
+    ],
+    [
+      "Commercial workers",
+      "Retail, banking, administration and commercial services."
+    ],
+    [
+      "Professionals",
+      "Physicians, engineers, lawyers, educators and researchers."
+    ],
+    [
+      "Public employees",
+      "Civil servants, municipal workers and public service personnel."
+    ],
+    [
+      "Independent producers",
+      "Proprietors, artisans, contractors and self-employed professionals."
+    ]
+  ],
+  "arrangements": [
+    [
+      "Permanent employment",
+      "Continuing employment under an established contract."
+    ],
+    [
+      "Fixed-term employment",
+      "Employment for a specified duration."
+    ],
+    [
+      "Seasonal employment",
+      "Temporary work associated with agriculture and other seasonal industries."
+    ],
+    [
+      "Apprenticeship",
+      "Supervised professional or vocational training."
+    ],
+    [
+      "Independent contracting",
+      "Provision of services without ordinary permanent employment."
+    ],
+    [
+      "Cooperative membership",
+      "Participation in collectively owned commercial undertakings."
+    ],
+    [
+      "Public employment",
+      "Employment within government institutions and public enterprises."
+    ]
+  ],
+  "protections": [
+    [
+      "Occupational freedom",
+      "Lawful employment without hereditary racial caste restrictions."
+    ],
+    [
+      "Contractual protection",
+      "Enforceable agreements and lawful dispute remedies."
+    ],
+    [
+      "Working-time regulation",
+      "Limits on working hours and requirements for rest."
+    ],
+    [
+      "Wage protection",
+      "Protection against unlawful withholding of agreed remuneration."
+    ],
+    [
+      "Occupational safety",
+      "Workplace safeguards, training and inspections."
+    ],
+    [
+      "Employment equality",
+      "Protection against unlawful discriminatory employment practices."
+    ],
+    [
+      "Injury compensation",
+      "Assistance and compensation for qualifying occupational injuries."
+    ],
+    [
+      "Collective representation",
+      "Lawful organisation and negotiation through labour associations."
+    ],
+    [
+      "Protection of minors",
+      "Restrictions on hazardous employment based on applicable legal and developmental requirements."
+    ]
+  ],
+  "routes": [
+    [
+      "Apprenticeships",
+      "Supervised practical training in skilled trades."
+    ],
+    [
+      "Vocational institutions",
+      "Technical and occupational education."
+    ],
+    [
+      "University education",
+      "Academic and professional qualifications."
+    ],
+    [
+      "Professional examinations",
+      "Assessment of occupational competence."
+    ],
+    [
+      "Supervised practice",
+      "Practical preparation for regulated professions."
+    ],
+    [
+      "Continuing education",
+      "Updating skills and acquiring new qualifications."
+    ]
+  ],
+  "hazards": [
+    [
+      "Mechanical machinery",
+      "Equipment inspection and appropriate operator training."
+    ],
+    [
+      "Electrical installations",
+      "Qualified maintenance and electrical safeguards."
+    ],
+    [
+      "Mining and forestry",
+      "Workplace inspection and environmental safety."
+    ],
+    [
+      "Mana containers",
+      "Inspection of storage equipment and flow-regulation systems."
+    ],
+    [
+      "Inscribed machinery",
+      "Qualified installation and magical maintenance."
+    ],
+    [
+      "Magical exhaustion",
+      "Recognition of practitioner limitations and appropriate rest."
+    ],
+    [
+      "Hazardous materials",
+      "Controlled handling and suitable protective equipment."
+    ]
+  ],
+  "benefits": [
+    [
+      "Occupational injury assistance",
+      "Treatment, rehabilitation and compensation."
+    ],
+    [
+      "Sickness assistance",
+      "Temporary support during qualifying illness."
+    ],
+    [
+      "Disability assistance",
+      "Support for reduced capacity for employment or independent living."
+    ],
+    [
+      "Unemployment assistance",
+      "Temporary support during qualifying involuntary unemployment."
+    ],
+    [
+      "Retirement provision",
+      "Income support following qualifying retirement."
+    ],
+    [
+      "Survivor assistance",
+      "Support for qualifying dependants following a contributor's death."
+    ],
+    [
+      "Child and family welfare",
+      "Assistance for vulnerable children and households."
+    ],
+    [
+      "Poverty relief",
+      "Assistance for individuals unable to meet essential needs."
+    ]
+  ],
+  "pensions": [
+    [
+      "Contributory retirement insurance",
+      "Qualifying retirement benefits under statutory arrangements."
+    ],
+    [
+      "Occupational pension schemes",
+      "Employer or profession-associated retirement provision."
+    ],
+    [
+      "Private retirement savings",
+      "Independent savings, investments and insurance."
+    ]
+  ],
+  "tensions": [
+    [
+      "Professional seniority",
+      "Long-serving individuals may limit advancement opportunities for younger generations."
+    ],
+    [
+      "Industrial mechanisation",
+      "Machinery may displace established occupations while creating technical employment."
+    ],
+    [
+      "Magical qualifications",
+      "Specialist magical education may provide significant economic advantages."
+    ],
+    [
+      "Rural employment",
+      "Access to training and stable employment may vary geographically."
+    ],
+    [
+      "Wealth accumulation",
+      "Differing lifespans may influence savings, investment and ownership."
+    ],
+    [
+      "Welfare financing",
+      "Disagreement over equitable contributions and benefit eligibility."
+    ],
+    [
+      "Industrial relations",
+      "Disagreement over wages, safety and working conditions."
+    ]
+  ],
+  "responsibilities": [
+    [
+      "Labour and Employment",
+      "Employment standards, working conditions and industrial relations."
+    ],
+    [
+      "Health and Welfare",
+      "Healthcare, social assistance, disability and welfare administration."
+    ],
+    [
+      "Education and Scholarship",
+      "Vocational education and recognised educational qualifications."
+    ],
+    [
+      "Commerce and Industry",
+      "Commercial regulation and industrial standards."
+    ],
+    [
+      "Treasury",
+      "Fiscal administration and authorised public welfare expenditure."
+    ],
+    [
+      "Independent judiciary",
+      "Lawful remedies and adjudication of applicable disputes."
+    ],
+    [
+      "Matriarch Council",
+      "Legislation, national policy and appropriations."
+    ]
+  ],
+  "newArticles": [
+    "archonian-labour-and-employment",
+    "archonian-employment-standards",
+    "archonian-industrial-relations",
+    "archonian-professional-qualifications",
+    "archonian-occupational-safety",
+    "archonian-social-insurance",
+    "archonian-retirement-and-pensions",
+    "archonian-social-welfare"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-economy",
+    "archonian-commerce-and-labour",
+    "archonian-healthcare-and-welfare",
+    "archonian-civilian-government",
+    "constitutional-rights-of-the-archon-sphere",
+    "archonian-education-system",
+    "archonian-wealth-and-class-relations",
+    "archonian-social-mobility",
+    "archonian-civilian-associations",
+    "archonian-civilian-industry",
+    "archonian-public-finance"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-labour-and-employment",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-commerce-and-labour",
+        "archonian-civilian-government",
+        "archonian-civilian-industry",
+        "archonian-employment-standards",
+        "archonian-industrial-relations",
+        "archonian-professional-qualifications",
+        "archonian-social-insurance"
+      ]
+    },
+    {
+      "id": "archonian-employment-standards",
+      "related": [
+        "archonian-labour-and-employment",
+        "archonian-commerce-and-labour",
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-industrial-relations",
+        "archonian-occupational-safety"
+      ]
+    },
+    {
+      "id": "archonian-industrial-relations",
+      "related": [
+        "archonian-labour-and-employment",
+        "archonian-employment-standards",
+        "archonian-civilian-associations",
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-commerce-and-labour"
+      ]
+    },
+    {
+      "id": "archonian-professional-qualifications",
+      "related": [
+        "archonian-labour-and-employment",
+        "archonian-education-system",
+        "archonian-social-mobility",
+        "archonian-occupational-safety"
+      ]
+    },
+    {
+      "id": "archonian-occupational-safety",
+      "related": [
+        "archonian-employment-standards",
+        "archonian-professional-qualifications",
+        "archonian-civilian-industry",
+        "archonian-healthcare-and-welfare",
+        "archonian-social-insurance"
+      ]
+    },
+    {
+      "id": "archonian-social-insurance",
+      "related": [
+        "archonian-labour-and-employment",
+        "archonian-occupational-safety",
+        "archonian-retirement-and-pensions",
+        "archonian-social-welfare",
+        "archonian-healthcare-and-welfare",
+        "archonian-public-finance"
+      ]
+    },
+    {
+      "id": "archonian-retirement-and-pensions",
+      "related": [
+        "archonian-social-insurance",
+        "archonian-social-welfare",
+        "archonian-wealth-and-class-relations",
+        "archonian-public-finance"
+      ]
+    },
+    {
+      "id": "archonian-social-welfare",
+      "related": [
+        "archonian-social-insurance",
+        "archonian-retirement-and-pensions",
+        "archonian-healthcare-and-welfare",
+        "archonian-civilian-government",
+        "archonian-civilian-associations",
+        "archonian-public-finance",
+        "archon-sphere"
+      ]
+    }
+  ],
+  "withheld": [
+    "Exact statutory hours, minimum wages, leave, maturity and retirement ages, pension formulas, contribution rates, eligibility thresholds, benefit durations, named unions and dispute institutions, actuarial calculations and historical incidents remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

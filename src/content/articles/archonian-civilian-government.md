@@ -32,6 +32,14 @@ related:
   - archonian-education-system
   - archonian-healthcare-and-welfare
   - archonian-research-institutions
+  - archonian-economic-governance
+  - archonian-reserve-bank
+  - archonian-taxation-and-revenue
+  - archonian-public-debt-and-expenditure
+  - archonian-labour-and-employment
+  - archonian-social-welfare
+  - archonian-postal-and-courier-services
+  - archonian-civilian-aux-infrastructure
 ---
 The **civilian government of the Archon Sphere** implements national policy through a permanent professional administrative establishment. The [Matriarch Council](/Galatonia/articles/matriarch-council/) determines legislation, national policy and expenditure; the Archon coordinates execution and represents the state. Neither departmental officials nor the Secretariat exercise independent sovereign authority.
 
@@ -40,6 +48,12 @@ The **civilian government of the Archon Sphere** implements national policy thro
 The Executive Secretariat operates under the Office of the Archon. It coordinates departments, assists policy preparation, monitors implementation, maintains executive records, manages government communications and reports to the Council. The Chief Secretary is the Archon's principal civilian administrative adviser and coordinates the professional administration without superseding departmental statutory responsibilities.
 
 ## Principal departments
+
+Home Affairs administers the national postal service within its domestic administration portfolio; civilian Aux adoption retains established security limitations. No new principal department is established. See [Archonian Postal and Courier Services](/Galatonia/articles/archonian-postal-and-courier-services/); [Archonian Civilian Aux Infrastructure](/Galatonia/articles/archonian-civilian-aux-infrastructure/).
+
+Labour and Employment and Health and Welfare retain their respective responsibilities for employment protections and welfare administration, alongside the established fiscal, education and judicial framework. No additional principal department is established. See [Archonian Labour and Employment](/Galatonia/articles/archonian-labour-and-employment/); [Archonian Social Welfare](/Galatonia/articles/archonian-social-welfare/).
+
+The Archonian Reserve Bank operates with professional autonomy within its statutory mandate and is not a twelfth civilian government department. The Treasury retains its fiscal responsibilities. See [Archonian Reserve Bank](/Galatonia/articles/archonian-reserve-bank/), [Archonian Taxation and Revenue](/Galatonia/articles/archonian-taxation-and-revenue/), [Archonian Public Debt and Expenditure](/Galatonia/articles/archonian-public-debt-and-expenditure/).
 
 The contemporary government has eleven principal civilian departments. Their institutional predecessors and the dates at which their present designations and portfolios emerged remain open; their modern functions are not projected unchanged back to 852 A.Di.
 
@@ -64,6 +78,8 @@ The [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state
 The remaining portfolios administer [Archonian Public Finance](/Galatonia/articles/archonian-public-finance/), the [Archonian Diplomatic Service](/Galatonia/articles/archonian-diplomatic-service/), [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/), [Archonian Agriculture and Resources](/Galatonia/articles/archonian-agriculture-and-resources/), [Archonian Public Infrastructure](/Galatonia/articles/archonian-public-infrastructure/), the [Archonian Education System](/Galatonia/articles/archonian-education-system/), [Archonian Healthcare and Welfare](/Galatonia/articles/archonian-healthcare-and-welfare/) and [Archonian Research Institutions](/Galatonia/articles/archonian-research-institutions/). Their distinct responsibilities operate within the existing eleven-department structure; no additional principal departments are established.
 
 ## Leadership and accountability
+
+Economic coordination operates within the established eleven principal civilian departments. Regulation, investment, strategic coordination, selected public ownership and procurement do not establish comprehensive control of civilian production. See [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).
 
 Departmental Secretaries lead individual departments; Deputy Secretaries oversee administrative continuity; Directors manage functional divisions; Commissioners administer specialised statutory responsibilities; Civil Officers perform professional implementation and public administration. These are appointments rather than a universal rank ladder. Secretaries are professional civil servants, not serving members of the Matriarch Council. The Archon recommends senior departmental appointments for Council approval. Their suitability rests on relevant experience, competence and institutional knowledge, not ancestry or hereditary entitlement.
 

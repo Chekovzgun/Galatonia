@@ -14,10 +14,21 @@ related:
   - archonian-agriculture-and-resources
   - aux-communications-networks
   - formulaic-computation
+  - archonian-industrial-production-and-research
+  - archonian-agricultural-mechanisation
+  - archonian-natural-resource-management
+  - archonian-commercial-mana-industry
+  - archonian-mana-charging-and-distribution
 ---
 The Department of Science and Advancement within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) coordinates national research programmes in the [Archon Sphere](/Galatonia/articles/archon-sphere/) without monopolising scientific development. Research may be conducted by universities, private enterprises, professional institutes, government establishments and independent scholars.
 
 ## Fields of research
+
+The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Commercial Mana Industry](/Galatonia/articles/archonian-commercial-mana-industry/); [Archonian Mana Charging and Distribution](/Galatonia/articles/archonian-mana-charging-and-distribution/).
+
+Agricultural research may include formulaic studies of environmental mana and cultivation conditions. Conditional magical applications remain constrained by existing capabilities and resource supply. See [Archonian Agricultural Mechanisation](/Galatonia/articles/archonian-agricultural-mechanisation/), [Archonian Natural Resource Management](/Galatonia/articles/archonian-natural-resource-management/).
+
+Commercial production draws upon technical education, research and specialist expertise. Research relationships do not establish exclusive contracts or individual product manufacture. See [Archonian Industrial Production and Research](/Galatonia/articles/archonian-industrial-production-and-research/).
 
 | Field | Scope |
 | --- | --- |

@@ -1,0 +1,337 @@
+{
+  "baseline": "b644849411452aaef9998d1158f11388640ef23f",
+  "authorDecisions": [
+    {
+      "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+      "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+    }
+  ],
+  "model": "Option C — regulated open commerce",
+  "establishments": [
+    [
+      "Independent retailers",
+      "Local shops and everyday consumer goods."
+    ],
+    [
+      "Market traders",
+      "Agricultural produce, household goods and regional commerce."
+    ],
+    [
+      "Wholesalers",
+      "Large-scale purchasing and commercial distribution."
+    ],
+    [
+      "Department stores",
+      "Urban retail establishments offering multiple product categories."
+    ],
+    [
+      "Commercial cooperatives",
+      "Collective purchasing, marketing and distribution."
+    ],
+    [
+      "Merchant companies",
+      "Regional and international commercial transactions."
+    ],
+    [
+      "Commercial agents",
+      "Representation of manufacturers and foreign suppliers."
+    ],
+    [
+      "Freight and warehousing companies",
+      "Transportation, storage and distribution services."
+    ]
+  ],
+  "centres": [
+    [
+      "Fornstein",
+      "National commerce, finance and administrative services."
+    ],
+    [
+      "Stillbank",
+      "Inland shipping, freight terminals and warehousing."
+    ],
+    [
+      "Westmere",
+      "River commerce and regional aviation."
+    ],
+    [
+      "Eisenbruck",
+      "Industrial manufacturing and railway engineering."
+    ],
+    [
+      "Velstara",
+      "Precision engineering and Gnomish commerce."
+    ],
+    [
+      "Valdren",
+      "Timber processing and woodland commerce."
+    ],
+    [
+      "Calden",
+      "Overland commerce with Algonia."
+    ]
+  ],
+  "partners": [
+    [
+      "Gnomish Cradle",
+      "Aux equipment, inscriptions, precision machinery and technical services."
+    ],
+    [
+      "Dwarven city-states",
+      "Metallurgy, industrial tools, mechanical components and transport technology."
+    ],
+    [
+      "Misan Republic",
+      "Inland freight, agricultural commerce, merchant services and river transportation."
+    ],
+    [
+      "Algonian Tri-City Kingdom",
+      "Overland commerce, manufactured goods, specialist equipment and commercial services."
+    ],
+    [
+      "Mesomaic Matriarchy",
+      "Regulated coastal commerce, maritime goods and potential access to foreign port services."
+    ],
+    [
+      "Loretician Empire",
+      "Selective and politically sensitive trade, potentially including agricultural goods, forest products and specialist commodities."
+    ]
+  ],
+  "imports": [
+    "Specialised machinery",
+    "Precision components",
+    "Metallurgical products",
+    "Industrial fuels",
+    "Specialist inscriptions",
+    "Foreign agricultural goods",
+    "Maritime products"
+  ],
+  "exports": [
+    "Manufactured goods",
+    "Commercial vehicles",
+    "Electrical equipment",
+    "Textiles and clothing",
+    "Timber products",
+    "Agricultural produce",
+    "Engineering services"
+  ],
+  "customs": [
+    [
+      "Customs assessment",
+      "Classification and valuation of imported goods."
+    ],
+    [
+      "Revenue collection",
+      "Collection of applicable customs and excise duties."
+    ],
+    [
+      "Commercial documentation",
+      "Verification of declarations and shipping records."
+    ],
+    [
+      "Restricted commodities",
+      "Administration of legally restricted imports and exports."
+    ],
+    [
+      "Transit arrangements",
+      "Regulation of goods passing through the Sphere."
+    ],
+    [
+      "Commercial inspection",
+      "Verification of applicable safety and commodity standards."
+    ],
+    [
+      "Anti-smuggling enforcement",
+      "Cooperation with lawful policing and investigative authorities."
+    ]
+  ],
+  "finance": [
+    [
+      "Foreign currency exchange",
+      "Settlement of transactions involving foreign monetary systems."
+    ],
+    [
+      "Letters of credit",
+      "Financing and assurance of commercial payments."
+    ],
+    [
+      "Bank drafts",
+      "Formal settlement of larger transactions."
+    ],
+    [
+      "Commercial insurance",
+      "Protection against specified freight and commercial losses."
+    ],
+    [
+      "Trade credit",
+      "Deferred payment under commercial agreements."
+    ],
+    [
+      "Documentary settlement",
+      "Verification of commercial documents before payment."
+    ]
+  ],
+  "restrictions": [
+    [
+      "Military equipment",
+      "Existing procurement and applicable export restrictions."
+    ],
+    [
+      "Military Aux equipment",
+      "Protection of isolated military communication systems."
+    ],
+    [
+      "Sensitive magical technology",
+      "Protection of restricted technical knowledge."
+    ],
+    [
+      "Mana resources",
+      "Lawful extraction, conservation and commercial supply."
+    ],
+    [
+      "Essential industrial materials",
+      "National economic resilience and supply continuity."
+    ],
+    [
+      "Hazardous commodities",
+      "Commercial safety and lawful transportation."
+    ]
+  ],
+  "responsibilities": [
+    [
+      "Commerce and Industry",
+      "Domestic commerce, trade regulation and industrial standards."
+    ],
+    [
+      "Treasury",
+      "Customs revenue, taxation and financial administration."
+    ],
+    [
+      "Foreign Affairs",
+      "International commercial negotiations and diplomatic representation."
+    ],
+    [
+      "Public Works",
+      "Infrastructure supporting civilian transportation and distribution."
+    ],
+    [
+      "Agriculture and Resources",
+      "Agricultural and natural resource commerce within its established remit."
+    ],
+    [
+      "Archonian Constabulary",
+      "Lawful commercial crime and smuggling investigations."
+    ],
+    [
+      "Matriarch Council",
+      "Commercial legislation, national policy and appropriations."
+    ]
+  ],
+  "newArticles": [
+    "archonian-domestic-commerce",
+    "archonian-international-trade",
+    "archonian-merchant-enterprises",
+    "archonian-commercial-logistics",
+    "archonian-customs-administration",
+    "archonian-international-commercial-finance",
+    "archonian-strategic-trade-regulation"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-economy",
+    "archonian-commerce-and-labour",
+    "archonian-commercial-enterprises",
+    "archonian-inland-commerce",
+    "archonian-transportation-networks",
+    "archonian-banking-and-financial-institutions",
+    "archonian-taxation-and-revenue",
+    "archonian-diplomatic-service",
+    "archonian-economic-governance",
+    "archon-territories",
+    "archonian-food-production-and-distribution"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-domestic-commerce",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-commerce-and-labour",
+        "archonian-food-production-and-distribution",
+        "archonian-merchant-enterprises",
+        "archonian-commercial-logistics",
+        "archonian-strategic-trade-regulation"
+      ]
+    },
+    {
+      "id": "archonian-international-trade",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archon-territories",
+        "archonian-inland-commerce",
+        "archonian-diplomatic-service",
+        "archonian-merchant-enterprises",
+        "archonian-commercial-logistics",
+        "archonian-customs-administration",
+        "archonian-international-commercial-finance",
+        "archonian-strategic-trade-regulation"
+      ]
+    },
+    {
+      "id": "archonian-merchant-enterprises",
+      "related": [
+        "archonian-domestic-commerce",
+        "archonian-international-trade",
+        "archonian-commercial-logistics",
+        "archonian-commercial-enterprises",
+        "archonian-commerce-and-labour"
+      ]
+    },
+    {
+      "id": "archonian-commercial-logistics",
+      "related": [
+        "archonian-domestic-commerce",
+        "archonian-international-trade",
+        "archonian-merchant-enterprises",
+        "archonian-inland-commerce",
+        "archonian-transportation-networks",
+        "archonian-food-production-and-distribution",
+        "archon-territories"
+      ]
+    },
+    {
+      "id": "archonian-customs-administration",
+      "related": [
+        "archonian-international-trade",
+        "archonian-taxation-and-revenue",
+        "archonian-economic-governance",
+        "archonian-strategic-trade-regulation"
+      ]
+    },
+    {
+      "id": "archonian-international-commercial-finance",
+      "related": [
+        "archonian-international-trade",
+        "archonian-banking-and-financial-institutions",
+        "archonian-economy"
+      ]
+    },
+    {
+      "id": "archonian-strategic-trade-regulation",
+      "related": [
+        "archonian-domestic-commerce",
+        "archonian-international-trade",
+        "archonian-customs-administration",
+        "archonian-economic-governance",
+        "archonian-diplomatic-service"
+      ]
+    }
+  ],
+  "withheld": [
+    "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

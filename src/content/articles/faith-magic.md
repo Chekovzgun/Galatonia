@@ -21,12 +21,16 @@ related:
   - archon-infantry-battalion
   - archon-battalion-headquarters-company
   - archon-military-support-institutions
+  - archonian-civilian-worship
+  - archonian-religious-institutions
 ---
 **Faith Magic** is one of the four magical disciplines of the Known World. Through prayer or ritual, worshippers act as conduits for the power of surviving deities. The potency of this magic depends upon the power of the deity concerned following the Amalgamation.
 
 Examples of the discipline include the Faith Magic of Gorgos, the God of Innovation, and that of Selemina. Their effects differ according to the religious tradition concerned.
 
 ## Divine conduits
+
+Archonian civilian religious life distinguishes worship from magical ability; the religiously plural state permits independent religious establishments to cooperate with civilian services without assuming identical divine effects. See [Archonian Civilian Worship](/Galatonia/articles/archonian-civilian-worship/), [Archonian Religious Institutions](/Galatonia/articles/archonian-religious-institutions/).
 
 The defining principle of Faith Magic is the channelling of divine power. Prayer or ritual enables the practitioner to serve as a conduit for a deity rather than establishing the same mechanism as spoken incantations, mathematical manipulation of surrounding mana or mana-imbued writing.
 

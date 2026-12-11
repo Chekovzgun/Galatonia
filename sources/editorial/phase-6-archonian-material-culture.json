@@ -1,0 +1,130 @@
+{
+  "baseline": "0333ddf3600eef2a63e1f78d76e3277ba62c812d",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+      "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+    }
+  ],
+  "model": "Option C — industrial civilisation with selective magical integration",
+  "housing": [
+    "Urban apartments",
+    "Industrial housing",
+    "Rural homesteads",
+    "Communal residences",
+    "Ancestral residences"
+  ],
+  "technology": [
+    "Electric lighting",
+    "Water supply",
+    "Heating",
+    "Refrigeration",
+    "Radio receivers",
+    "Aux Letter Senders",
+    "Household telephones",
+    "Domestic magical appliances"
+  ],
+  "clothing": [
+    "Urban civilian clothing",
+    "Industrial workwear",
+    "Rural clothing",
+    "Formal clothing"
+  ],
+  "cuisine": [
+    "Northern frontier",
+    "Central heartland",
+    "Western waterways",
+    "Eastern highlands",
+    "Southern territories",
+    "Fornstein"
+  ],
+  "routines": [
+    "Eisenbruck",
+    "Fornstein",
+    "Calden"
+  ],
+  "newArticles": [
+    "archonian-everyday-life",
+    "archonian-housing-and-domestic-life",
+    "archonian-civilian-clothing-and-fashion",
+    "archonian-cuisine-and-dining-culture",
+    "archonian-domestic-technology"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-cultural-traditions",
+    "archonian-regional-cultures",
+    "archonian-family-and-household-life",
+    "archonian-commerce-and-labour",
+    "archonian-public-infrastructure",
+    "fornstein",
+    "eisenbruck",
+    "calden"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-everyday-life",
+      "related": [
+        "archon-sphere",
+        "archonian-cultural-traditions",
+        "archonian-commerce-and-labour",
+        "fornstein",
+        "eisenbruck",
+        "calden",
+        "archonian-housing-and-domestic-life",
+        "archonian-civilian-clothing-and-fashion",
+        "archonian-cuisine-and-dining-culture",
+        "archonian-domestic-technology"
+      ]
+    },
+    {
+      "id": "archonian-housing-and-domestic-life",
+      "related": [
+        "archon-sphere",
+        "archonian-family-and-household-life",
+        "archonian-public-infrastructure",
+        "fornstein",
+        "eisenbruck",
+        "calden",
+        "archonian-everyday-life",
+        "archonian-domestic-technology"
+      ]
+    },
+    {
+      "id": "archonian-civilian-clothing-and-fashion",
+      "related": [
+        "archonian-cultural-traditions",
+        "archonian-commerce-and-labour",
+        "archonian-everyday-life"
+      ]
+    },
+    {
+      "id": "archonian-cuisine-and-dining-culture",
+      "related": [
+        "archonian-cultural-traditions",
+        "archonian-regional-cultures",
+        "archonian-commerce-and-labour",
+        "fornstein",
+        "calden",
+        "archonian-everyday-life"
+      ]
+    },
+    {
+      "id": "archonian-domestic-technology",
+      "related": [
+        "archon-sphere",
+        "archonian-family-and-household-life",
+        "archonian-public-infrastructure",
+        "archonian-commerce-and-labour",
+        "archonian-everyday-life",
+        "archonian-housing-and-domestic-life"
+      ]
+    }
+  ],
+  "withheld": [
+    "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

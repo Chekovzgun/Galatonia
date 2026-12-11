@@ -1,0 +1,159 @@
+{
+  "baseline": "2340bb43a0fdd9886a8d8ee8f11dcd9d1b440c80",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+      "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+    }
+  ],
+  "model": "Option C — layered cultural civilisation",
+  "arts": [
+    "Imperial classical tradition",
+    "Post-Settlement civic tradition",
+    "Industrial modernism",
+    "Ancestral and regional arts"
+  ],
+  "music": [
+    "Classical music",
+    "Ancestral music",
+    "Military music",
+    "Popular music",
+    "Theatre music"
+  ],
+  "literature": [
+    "Historical literature",
+    "Classical literature",
+    "Popular fiction",
+    "Speculative fiction",
+    "Academic literature",
+    "Children's literature",
+    "Political literature"
+  ],
+  "media": [
+    "Newspapers",
+    "Radio broadcasting",
+    "Cinema",
+    "Periodicals"
+  ],
+  "sports": [
+    "Team sports",
+    "Athletics",
+    "Combat sports",
+    "Water sports",
+    "Mechanical sports",
+    "Precision sports",
+    "Intellectual sports",
+    "Aerial sports"
+  ],
+  "competition": [
+    "Open competitions",
+    "Classified competitions",
+    "Community competitions",
+    "Mixed-team competitions"
+  ],
+  "culturalInstitutions": [
+    "Museums",
+    "Libraries",
+    "Art galleries",
+    "Theatres and concert halls",
+    "Publishing houses",
+    "Broadcasting establishments",
+    "Sporting associations",
+    "Cultural societies"
+  ],
+  "newArticles": [
+    "archonian-arts-and-artistic-traditions",
+    "archonian-music-and-performing-arts",
+    "archonian-literature-and-publishing",
+    "archonian-mass-media-and-journalism",
+    "archonian-cinema-and-popular-entertainment",
+    "archonian-sports-and-recreation"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-cultural-traditions",
+    "archonian-regional-cultures",
+    "archonian-community-institutions",
+    "archonian-education-system",
+    "archonian-commerce-and-labour",
+    "archonian-domestic-technology",
+    "archonian-civic-celebrations",
+    "constitutional-rights-of-the-archon-sphere",
+    "fornstein"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-arts-and-artistic-traditions",
+      "related": [
+        "archon-sphere",
+        "archonian-cultural-traditions",
+        "archonian-regional-cultures",
+        "archonian-community-institutions",
+        "fornstein",
+        "archonian-music-and-performing-arts"
+      ]
+    },
+    {
+      "id": "archonian-music-and-performing-arts",
+      "related": [
+        "archonian-cultural-traditions",
+        "archonian-domestic-technology",
+        "archonian-civic-celebrations",
+        "fornstein",
+        "archonian-arts-and-artistic-traditions",
+        "archonian-mass-media-and-journalism",
+        "archonian-cinema-and-popular-entertainment"
+      ]
+    },
+    {
+      "id": "archonian-literature-and-publishing",
+      "related": [
+        "archon-sphere",
+        "archonian-cultural-traditions",
+        "archonian-education-system",
+        "archonian-commerce-and-labour",
+        "archonian-mass-media-and-journalism"
+      ]
+    },
+    {
+      "id": "archonian-mass-media-and-journalism",
+      "related": [
+        "archon-sphere",
+        "archonian-commerce-and-labour",
+        "archonian-domestic-technology",
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-literature-and-publishing",
+        "archonian-music-and-performing-arts",
+        "archonian-cinema-and-popular-entertainment"
+      ]
+    },
+    {
+      "id": "archonian-cinema-and-popular-entertainment",
+      "related": [
+        "archonian-cultural-traditions",
+        "archonian-domestic-technology",
+        "archonian-commerce-and-labour",
+        "fornstein",
+        "archonian-music-and-performing-arts",
+        "archonian-mass-media-and-journalism"
+      ]
+    },
+    {
+      "id": "archonian-sports-and-recreation",
+      "related": [
+        "archon-sphere",
+        "archonian-regional-cultures",
+        "archonian-community-institutions",
+        "archonian-education-system",
+        "archonian-civic-celebrations",
+        "fornstein"
+      ]
+    }
+  ],
+  "withheld": [
+    "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

@@ -1,0 +1,169 @@
+{
+  "baseline": "cd8ea6000afb1a474fd184ebcb175f23c40990aa",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+      "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+    }
+  ],
+  "model": "Option C — managed national currency with diversified reserves",
+  "currency": {
+    "name": "Archonian Crown",
+    "abbreviation": "AC",
+    "fraction": "Mark",
+    "marksPerCrown": 100,
+    "markCoins": [
+      1,
+      5,
+      10,
+      25,
+      50
+    ],
+    "crownCoins": [
+      1,
+      2
+    ],
+    "crownNotes": [
+      5,
+      10,
+      20,
+      50,
+      100,
+      500
+    ]
+  },
+  "reserveResponsibilities": [
+    "Currency issuance",
+    "Monetary administration",
+    "National reserves",
+    "Banking supervision",
+    "Interbank settlement",
+    "Government banking",
+    "Emergency liquidity"
+  ],
+  "financialInstitutions": [
+    "Commercial banks",
+    "Savings banks",
+    "Cooperative credit societies",
+    "Industrial banks",
+    "Agricultural credit institutions",
+    "Investment houses",
+    "Insurance establishments"
+  ],
+  "payments": [
+    "Physical currency",
+    "Cheques",
+    "Bank drafts",
+    "Bank transfers",
+    "Letters of credit",
+    "Aux-assisted banking"
+  ],
+  "revenue": [
+    "Personal income taxation",
+    "Commercial taxation",
+    "Property taxation",
+    "Customs duties",
+    "Excise duties",
+    "Resource fees",
+    "Public enterprise revenue",
+    "Administrative fees"
+  ],
+  "newArticles": [
+    "archonian-crown",
+    "archonian-reserve-bank",
+    "archonian-banking-and-financial-institutions",
+    "archonian-monetary-system",
+    "archonian-taxation-and-revenue",
+    "archonian-public-debt-and-expenditure"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-economy",
+    "archonian-public-finance",
+    "archonian-economic-governance",
+    "archonian-civilian-government",
+    "archonian-commercial-enterprises",
+    "archonian-cooperative-enterprises",
+    "archonian-public-enterprises",
+    "archonian-wealth-and-class-relations",
+    "archonian-commerce-and-labour"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-crown",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-monetary-system",
+        "archonian-reserve-bank",
+        "archonian-banking-and-financial-institutions"
+      ]
+    },
+    {
+      "id": "archonian-reserve-bank",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-public-finance",
+        "archonian-economic-governance",
+        "archonian-crown",
+        "archonian-monetary-system",
+        "archonian-banking-and-financial-institutions",
+        "archonian-public-debt-and-expenditure"
+      ]
+    },
+    {
+      "id": "archonian-banking-and-financial-institutions",
+      "related": [
+        "archonian-economy",
+        "archonian-commercial-enterprises",
+        "archonian-cooperative-enterprises",
+        "archonian-public-enterprises",
+        "archonian-commerce-and-labour",
+        "archonian-crown",
+        "archonian-reserve-bank",
+        "archonian-monetary-system"
+      ]
+    },
+    {
+      "id": "archonian-monetary-system",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-economic-governance",
+        "archonian-crown",
+        "archonian-reserve-bank",
+        "archonian-banking-and-financial-institutions"
+      ]
+    },
+    {
+      "id": "archonian-taxation-and-revenue",
+      "related": [
+        "archonian-public-finance",
+        "archonian-economic-governance",
+        "archonian-civilian-government",
+        "archonian-commercial-enterprises",
+        "archonian-wealth-and-class-relations",
+        "archonian-public-debt-and-expenditure"
+      ]
+    },
+    {
+      "id": "archonian-public-debt-and-expenditure",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-public-finance",
+        "archonian-public-enterprises",
+        "archonian-civilian-government",
+        "archonian-reserve-bank",
+        "archonian-taxation-and-revenue"
+      ]
+    }
+  ],
+  "withheld": [
+    "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

@@ -20,6 +20,11 @@ related:
   - miravell-inscription-laboratories
   - alderwick-energy-instruments
   - brannock-textile-cooperative
+  - archonian-economy
+  - archonian-commercial-enterprises
+  - archonian-civilian-industry
+  - archonian-manufacturing-enterprises
+  - archonian-industrial-production-and-research
 ---
 The **industrial supply network of the Archon Sphere** connects the Armed Forces with commercial manufacturers of transport, optical instruments, conventional electrical equipment, inscribed components, mana storage equipment and personal supplies. Many of these enterprises serve civilian customers as their principal business and undertake military orders alongside commercial production.
 
@@ -45,6 +50,10 @@ Principal equipment manufacturers and commercial component suppliers occupy dist
 Conventional maintenance and magical sustainment remain separate professional responsibilities. Radio and Aux equipment likewise belong to distinct technical traditions. Military Aux networks remain isolated through their inscriptions; civilian suppliers do not administer their military connections. Mana containers remain dependent on established charging methods and finite supplies.
 
 ## Civilian and military demand
+
+The six established commercial suppliers also form part of the wider civilian manufacturing catalogue. Their original founding dates and product specialisations remain unchanged. See [Archonian Civilian Industry](/Galatonia/articles/archonian-civilian-industry/), [Archonian Manufacturing Enterprises](/Galatonia/articles/archonian-manufacturing-enterprises/), [Archonian Industrial Production and Research](/Galatonia/articles/archonian-industrial-production-and-research/).
+
+Commercial suppliers participate in the wider strategic mixed market economy. Government contracts do not automatically transfer enterprise ownership or management to the state; existing manufacturers and their founding dates and specialisations remain unchanged. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/).
 
 Commercial production helps explain the continuity of industrial firms between periods of military expansion. The end of a contract does not necessarily end a manufacturer's civilian business. The supply network also encompasses international purchases and industrial expertise, without requiring every component to be produced domestically.
 

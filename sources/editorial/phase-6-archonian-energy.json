@@ -1,0 +1,100 @@
+{
+  "baseline": "01a11d37896291900173ae70c20eca8f9a7b3eff",
+  "authorDecisions": [
+    {
+      "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+      "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+    }
+  ],
+  "model": "Option C — dual conventional and magical energy economy",
+  "newArticles": [
+    "archonian-energy-economy",
+    "archonian-electrical-generation-and-distribution",
+    "archonian-conventional-fuel-industry",
+    "archonian-commercial-mana-industry",
+    "archonian-mana-charging-and-distribution",
+    "archonian-public-utilities"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-economy",
+    "archonian-natural-resource-management",
+    "archonian-agriculture-and-resources",
+    "archonian-public-infrastructure",
+    "archonian-domestic-technology",
+    "archonian-civilian-industry",
+    "archonian-economic-governance",
+    "archonian-research-institutions",
+    "alderwick-energy-instruments"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-energy-economy",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-civilian-industry",
+        "archonian-economic-governance",
+        "archonian-electrical-generation-and-distribution",
+        "archonian-conventional-fuel-industry",
+        "archonian-commercial-mana-industry",
+        "archonian-public-utilities"
+      ]
+    },
+    {
+      "id": "archonian-electrical-generation-and-distribution",
+      "related": [
+        "archonian-energy-economy",
+        "archonian-public-utilities",
+        "archonian-public-infrastructure",
+        "archonian-domestic-technology",
+        "archonian-conventional-fuel-industry"
+      ]
+    },
+    {
+      "id": "archonian-conventional-fuel-industry",
+      "related": [
+        "archonian-energy-economy",
+        "archonian-electrical-generation-and-distribution",
+        "archonian-natural-resource-management",
+        "archonian-civilian-industry"
+      ]
+    },
+    {
+      "id": "archonian-commercial-mana-industry",
+      "related": [
+        "archonian-energy-economy",
+        "archonian-mana-charging-and-distribution",
+        "archonian-natural-resource-management",
+        "archonian-agriculture-and-resources",
+        "alderwick-energy-instruments",
+        "archonian-research-institutions"
+      ]
+    },
+    {
+      "id": "archonian-mana-charging-and-distribution",
+      "related": [
+        "archonian-commercial-mana-industry",
+        "archonian-natural-resource-management",
+        "archonian-research-institutions",
+        "alderwick-energy-instruments"
+      ]
+    },
+    {
+      "id": "archonian-public-utilities",
+      "related": [
+        "archonian-energy-economy",
+        "archonian-electrical-generation-and-distribution",
+        "archonian-public-infrastructure",
+        "archonian-domestic-technology",
+        "archonian-economic-governance"
+      ]
+    }
+  ],
+  "withheld": [
+    "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}
