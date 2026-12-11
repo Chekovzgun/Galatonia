@@ -62,13 +62,43 @@
     },
     {
       "id": "ER03",
-      "status": "implemented-awaiting-exact-head-ci-and-visual-inspection",
+      "status": "validated",
       "option": "C",
-      "pilotCount": 10
+      "head": "7ee2e5450f3e193d3bf647a88c5d8e1b2758b684",
+      "ci": 350,
+      "runId": 48767893096,
+      "visualArtifactId": 16513583791,
+      "pilotCount": 10,
+      "screenshots": 200,
+      "representativeVisualReview": "100 screenshots; no blocking regression; ER11 cosmetic follow-up"
     },
     {
       "id": "ER04",
-      "status": "pending"
+      "status": "in-progress",
+      "option": "C",
+      "cohorts": [
+        {
+          "id": "ER04.1",
+          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
+          "articles": 8,
+          "record": "sources/editorial/phase-7-er04-1-review.json"
+        },
+        {
+          "id": "ER04.2",
+          "status": "pending",
+          "articles": 4
+        },
+        {
+          "id": "ER04.3",
+          "status": "pending",
+          "articles": 4
+        },
+        {
+          "id": "ER04.4",
+          "status": "pending",
+          "articles": 6
+        }
+      ]
     },
     {
       "id": "ER05",
@@ -118,6 +148,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER03 exact-head CI and visual review required before ER04; explicit production release approval required",
-  "visualReview": "CI baseline/candidate screenshots planned; human inspection outstanding"
+  "approvalGate": "ER04.1 exact-head CI and individual rendered review required before ER04.2; production release separately approved",
+  "visualReview": "ER03 pilot accepted; article-specific visual review and ER11 narrow label/contents polish outstanding",
+  "articlesSourceReviewed": 8,
+  "articlesEdited": 8
 }

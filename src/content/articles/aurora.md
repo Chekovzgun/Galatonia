@@ -34,7 +34,7 @@ related:
 
 ## The alliance
 
-Regional defensive cooperation preceded Aurora's alliance. The [formation of the Great Coalition](/Galatonia/history/#event-053) in 100–50 B.A. and the [Misantha Crisis](/Galatonia/history/#event-054) of 45 B.A. preceded the formation of Aurora's alliance.
+Regional defensive cooperation developed before Aurora's alliance. The [formation of the Great Coalition](/Galatonia/history/#event-053) in 100–50 B.A. and the [Misantha Crisis](/Galatonia/history/#event-054) of 45 B.A. preceded the formation of Aurora's alliance.
 
 In [30 B.A.](/Galatonia/history/#event-055), Aurora united Elves, Humans, Gnomes and Dwarves against the Demons. Human legions included Lumos, Paradisians and Sofogos. River Mermaids near the Misantha and other participating tributaries contributed river control, logistics and aquatic forces. Oceanic Mermaids fought independently.
 
@@ -48,7 +48,7 @@ Elven racial politics, Gnomish economic interests and limited Dwarven familiarit
 
 ## Disappearance
 
-Aurora disappeared following the war and peace settlement. Aurora's disappearance is dated to 1 Aurelis, 1 A.Di. Its circumstances and her subsequent fate remain unknown. Many Human communities returned to the previous political status quo. Aurora's disappearance established 1 A.Di. as the beginning of recorded history.
+Aurora's disappearance followed the war and peace settlement and is dated to 1 Aurelis, 1 A.Di. Its circumstances and her subsequent fate remain unknown. Many Human communities returned to their previous political arrangements. Aurora's disappearance established 1 A.Di. as the beginning of recorded history.
 
 ## Legacy
 

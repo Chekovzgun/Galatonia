@@ -33,7 +33,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history of the Known World. Her disappearance established the chronological reference for the new era, beginning in 1 A.Di. The date of her disappearance is 1 Aurelis, 1 A.Di.
+The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history in the Known World and establishes the chronological reference for the new era. The date of her disappearance is 1 Aurelis, 1 A.Di.
 
 ## Historical background
 
@@ -55,7 +55,7 @@ A.Di. means Anno Discessionis; B.A. means Before Aurora's Disappearance. There i
 
 ## Meaning of recorded history
 
-Individual peoples retained historical traditions before this chronological epoch. Gnomes preserved written accounts of former realities, while Elves relied in part on oral traditions and living memory. The distinction between pre-recorded and recorded history therefore concerns the common historical reference, rather than the first appearance of writing or historical knowledge.
+Individual peoples retained historical traditions before this chronological epoch. Gnomes preserved written accounts of former realities, while Elves relied in part on oral traditions and living memory. The distinction between pre-recorded and recorded history therefore concerns the common historical reference rather than the first appearance of writing or historical knowledge.
 
 ## Political transition
 

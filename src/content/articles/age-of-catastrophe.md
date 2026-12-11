@@ -58,7 +58,7 @@ The [Disturbance of the Deep](/Galatonia/history/#event-049) in 550–400 B.A. t
 
 The [First Demonic Incursion](/Galatonia/history/#event-050) of 350–150 B.A. devastated extensive regions. Elven armies, Human communities, Gnomish constructs and Dwarven militias resisted on land, while River Mermaid communities defended waterways. During the [Wars of Survival](/Galatonia/history/#event-051) in 150–100 B.A., regional coalitions coordinated their resistance. Human soldiers increasingly served alongside Elven forces, and their wartime contributions created expectations of political recognition. Oceanic confederations achieved independent victories during the Battles of the Black Trenches in 145 B.A.
 
-The [formation of the Great Coalition](/Galatonia/history/#event-053) in 100–50 B.A. expanded cooperation across the continent. Dwarven representatives advocated collective defence, Human communities supplied soldiers and specialists despite their unequal standing, and Gnomish associations organised participation according to their expertise. The [Misantha Crisis](/Galatonia/history/#event-054) of 45 B.A. demonstrated the importance of cooperation between terrestrial defenders and River Mermaid Matriarchies. These developments preceded Aurora's formal alliance; they did not yet constitute a single unified military institution.
+The [formation of the Great Coalition](/Galatonia/history/#event-053) in 100–50 B.A. expanded cooperation across the continent. Dwarven representatives advocated collective defence, Human communities supplied soldiers and specialists despite their unequal standing, and Gnomish associations organised participation according to their expertise. The [Misantha Crisis](/Galatonia/history/#event-054) of 45 B.A. demonstrated the importance of cooperation between terrestrial defenders and River Mermaid Matriarchies. These developments preceded Aurora's formal alliance, although resistance had yet to become a single unified military institution.
 
 ## The alliance
 
@@ -74,13 +74,13 @@ The [Gnomish Military Forum](/Galatonia/history/#event-056) of 30–20 B.A. brou
 
 [The Great Wall](/Galatonia/articles/the-wall/) was constructed between 25 and 5 B.A. Dwarven metallurgists, Gnomish engineers, Elven magical specialists and Human engineers contributed to its completion. Dwarves also created the first weapon stockpile. Cooperation between Gnomish and Lumos engineers was sometimes strained.
 
-The structure occupies a narrow mountainous bottleneck, rather than extending across the entire continental frontier. Its construction relied on Dwarven structural materials and specialised components, Gnomish machinery and magical constructs, and the contributions of Elven and Human specialists. Disagreements between Lumos and Gnomish engineers concerned both technical approaches and proposed labour arrangements. The completion of the Wall demonstrated sustained cooperation despite those disagreements.
+The structure occupies a narrow mountainous bottleneck rather than extending across the entire continental frontier. Its construction relied on Dwarven structural materials and specialised components, Gnomish machinery and magical constructs, and the contributions of Elven and Human specialists. Disagreements between Lumos and Gnomish engineers concerned both technical approaches and proposed labour arrangements. The completion of the Wall demonstrated sustained cooperation despite those disagreements.
 
 ## Independent Oceanic resistance
 
 The Oceanic Mermaid powers continued their own maritime campaigns rather than submitting to Aurora's command. Their [Final Oceanic Campaigns](/Galatonia/history/#event-059) of 12–5 B.A. strengthened major Matriarchal formations. The hierarchies developed during the conflict provided precedents for the later consolidation of the [Mesomaic Matriarchy](/Galatonia/articles/mesomaic-matriarchy/). The experience of threats to maritime habitats also contributed to the coastal buffer policy subsequently pursued by Oceanic powers.
 
-Their independent victories formed part of the wider struggle against the Demons, but must be distinguished from the continental alliance and the participating River Mermaid communities whose cooperation contributed to the recognition of the Thalassian Concord.
+Their independent victories formed part of the wider struggle against the Demons. In contrast, participating River Mermaid communities fought alongside the continental alliance, and their cooperation contributed to the recognition of the Thalassian Concord.
 
 ## Victory and settlement
 
@@ -88,9 +88,7 @@ The alliance drove away the Demons. Unprecedented peace accords followed. Humans
 
 The [defeat of the principal Demonic forces](/Galatonia/history/#event-060) in 2 B.A. brought recognition of Aurora's leadership and the contributions of the participating peoples. Human veterans expected greater political standing, and Dwarven representatives supported their demands for self-determination. The [Great Peace](/Galatonia/history/#event-061) ended the immediate military struggle, but Gnomish indentured labour arrangements survived and demands for Human equality remained incompletely addressed. Recognition of the Thalassian Concord did not establish a central government over its autonomous Matriarchies.
 
-Aurora's subsequent disappearance marked the beginning of recorded history.
-
-Aurora disappeared on 1 Aurelis, 1 A.Di. Her fate remains unknown. The participating peoples returned to their territories and began reconstruction, and many Human communities returned to earlier political arrangements. The [beginning of recorded history](/Galatonia/articles/beginning-of-recorded-history/) commemorates this disappearance, not the invention of writing. The later [Second Demonic Incursion](/Galatonia/history/#event-106) of 751–760 A.Di. demonstrates that the victory did not permanently eliminate the Demonic threat; its relationship to the Wall remains unresolved.
+Aurora disappeared on 1 Aurelis, 1 A.Di., marking the beginning of recorded history. Her fate remains unknown. The participating peoples returned to their territories and began reconstruction, and many Human communities returned to earlier political arrangements. The [beginning of recorded history](/Galatonia/articles/beginning-of-recorded-history/) commemorates this disappearance, not the invention of writing. The later [Second Demonic Incursion](/Galatonia/history/#event-106) of 751–760 A.Di. demonstrates that the victory did not permanently eliminate the Demonic threat; its relationship to the Wall remains unresolved.
 
 ## Chronology
 

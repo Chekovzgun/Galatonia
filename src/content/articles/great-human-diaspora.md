@@ -47,7 +47,7 @@ Human communities retained different understandings of the Amalgamation, shaped 
 
 ## Relations with Elven clans
 
-Human experiences during the Age of Clans varied according to the Elven societies they encountered. Some clans ignored Human settlements or maintained peaceful relations; others coexisted with them. Hostile clans fought Human communities or exterminated them on sight.
+Human experiences during the Age of Clans varied according to the Elven societies they encountered. Some clans ignored Human settlements, maintained peaceful relations or coexisted with them. Hostile clans fought Human communities or exterminated them on sight.
 
 The Daelilai maintained trading relationships with Humans and Gnomes. The subsequent development of Elven political entities produced further differences in the circumstances of Human populations.
 
@@ -57,7 +57,7 @@ Three distinct Human ethnocultural groups developed after the Amalgamation.
 
 ### Lumos
 
-The [Lumos](/Galatonia/articles/lumos/) developed in the northern ranges. Technology, faith and magic became important elements of their cultural identity, including devotion to Gorgos, the deity of Innovation. Their populations were assimilated into Loretician civilisation.
+The [Lumos](/Galatonia/articles/lumos/) developed in the northern ranges. Technology, faith and magic became important elements of their cultural identity, including devotion to Gorgos, the deity of Innovation. Lumos populations were assimilated into Loretician civilisation.
 
 ### Paradisians
 
@@ -89,4 +89,4 @@ Dwarven city-states offered refuge and asylum to Humans, and some communities ad
 
 By 1762 A.Di., Human populations remain dispersed across several civilisations. The Algonian Tri-City Kingdom is the sole exclusively Human kingdom. Its close relationships with the Archon Sphere and Dwarven city-states support its sovereignty, while its opposition to Gnomish culture informs its support for resistance movements in Gnomish territories.
 
-The diaspora remains a defining historical experience rather than a single migration with a known end date. Human communities retain diverse cultural identities and political circumstances.
+The diaspora remains a defining historical experience, not a single migration with a known end date. Human communities retain diverse cultural identities and political circumstances.

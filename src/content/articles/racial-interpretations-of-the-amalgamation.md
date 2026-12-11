@@ -17,7 +17,7 @@ related:
   - dwarves
   - mermaids
 ---
-The five principal peoples of the Known World possess different understandings of the Amalgamation. Destruction of records, displacement and the passage of generations fragmented their collective memories. Their accounts encompass oral traditions, written records, religious interpretations and historical scepticism.
+The five principal peoples of the Known World interpret the Amalgamation in different ways. Destruction of records, displacement and the passage of generations fragmented their collective memories. Their accounts encompass oral traditions, written records, religious interpretations and historical scepticism.
 
 ## Elven interpretations
 
@@ -37,11 +37,11 @@ Paradisian religious traditions include the animal pantheon of Urdat, Roson and 
 
 ### Sofogos
 
-Followers of Selemina attribute creation of the world and the Amalgamation to their deity.  The One-Eyed Serpent also has followers among the Sofogos but emerged later.
+Followers of Selemina attribute creation of the world and the Amalgamation to their deity. The One-Eyed Serpent also has followers among the Sofogos but emerged later.
 
 ## Gnomish interpretations
 
-Gnomes preserved written accounts of former realities. Their short lifespans and generational succession contributed to scepticism concerning these records. Some accept them; others scrutinise their authenticity, attempt to disprove them, or ignore them. Certain groups fervently interpret the new world as a promised land or renewal permitting continued Gnomish advancement. No universal Gnomish belief exists.
+Gnomes preserved written accounts of former realities. Their short lifespans and the succession of generations contributed to scepticism about these records. Some Gnomes accept them; others scrutinise their authenticity, attempt to disprove them or ignore them. Certain groups fervently interpret the new world as a promised land or renewal permitting continued Gnomish advancement. No universal Gnomish belief exists.
 
 ## Dwarven interpretations
 

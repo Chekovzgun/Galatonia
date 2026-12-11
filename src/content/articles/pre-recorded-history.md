@@ -53,7 +53,7 @@ related:
 
 ## Historical dating
 
-Events before Aurora's disappearance are retrospectively dated using B.A. notation. The date of the Amalgamation is approximate. There is no intervening year zero between 1 B.A. and 1 A.Di. Individual peoples retained histories before the establishment of this common chronological reference.
+Events before Aurora's disappearance are retrospectively dated using B.A. notation. The date of the Amalgamation is approximate. There is no year zero between 1 B.A. and 1 A.Di. Individual peoples retained histories before the establishment of this common chronological reference.
 
 ## Aftermath of the Amalgamation
 
@@ -71,7 +71,7 @@ The Great Human Diaspora dispersed populations throughout territories dominated 
 
 ### Gnomes
 
-Gnomes established themselves in the mountainous Cradle. Surviving magi-technological knowledge supported their recovery and the development of early wood and stone golems. The foundations of their engineering and professional traditions developed across generations.
+Gnomes established themselves in the mountainous Cradle. Surviving magi-technological knowledge supported their recovery and the development of early wood and stone golems. Over successive generations, they laid the foundations of their engineering and professional traditions.
 
 ### Dwarves
 
@@ -87,7 +87,7 @@ From 650 B.A., Demons devastated the Known World. The Elven hero Aurora eventual
 
 ## Great Peace and transition to recorded history
 
-Peace treaties followed the defeat of the Demons. Aurora's subsequent disappearance marks 1 A.Di., the beginning of recorded history.
+Peace treaties followed the defeat of the Demons. Aurora's subsequent disappearance marks the beginning of recorded history in 1 A.Di.
 
 ## Historical eras
 

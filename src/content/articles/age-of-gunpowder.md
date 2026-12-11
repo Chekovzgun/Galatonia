@@ -34,7 +34,7 @@ related:
   - firearms-of-the-known-world
   - artillery-of-the-known-world
 ---
-The **Age of Gunpowder (1127–1282 A.Di.)** began in 1127 A.Di. with the Gnomish invention of gunpowder. Its subsequent diffusion contributed to the transformation of warfare and the development of distinct military-industrial traditions. The era ended in 1282 A.Di. with the conclusion of the First Loretician–Archon War. The Age of Industrialisation followed in 1283 A.Di.
+The **Age of Gunpowder (1127–1282 A.Di.)** began with the Gnomish invention of gunpowder. Its subsequent spread contributed to the transformation of warfare and the development of distinct military-industrial traditions. The era ended in 1282 A.Di. with the conclusion of the First Loretician–Archon War. The Age of Industrialisation followed in 1283 A.Di.
 
 ## Origins and development
 
@@ -44,7 +44,7 @@ Firearms and artillery became important components of surface warfare. Magic rem
 
 ## Later technological legacy by civilisation
 
-The following descriptions concern technology by the Modern Age, not equipment already established during 1127–1282 A.Di.
+The technological traditions described below belong to the Modern Age; they do not describe equipment already established during 1127–1282 A.Di.
 
 ### Gnomes
 
@@ -72,7 +72,7 @@ Algonian military technology reflects its emphasis on specialised operations, do
 
 ## Subsequent magic and industrial development
 
-Gunpowder did not displace magic. Magical disciplines support various technological functions, including material preservation and thermal management. By the Modern Age, railways, automobiles, aircraft, radio and magical computing coexist with traditional magical disciplines.
+Gunpowder did not displace magic. Magical disciplines support technological functions such as material preservation and thermal management. By the Modern Age, railways, automobiles, aircraft, radio and magical computing coexist with traditional magical disciplines.
 
 ## Chronology
 

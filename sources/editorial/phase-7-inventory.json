@@ -314,8 +314,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
       "id": "age-of-gunpowder",
@@ -326,8 +326,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
       "id": "aglecian-mountain-range",
@@ -2510,8 +2510,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
       "id": "automobiles",
@@ -2594,8 +2594,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
       "id": "black-talvoss-guard",
@@ -3470,8 +3470,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
       "id": "great-settlement",
@@ -4526,8 +4526,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
       "id": "public-execution-of-yulia-merenault",
@@ -4586,8 +4586,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
       "id": "radio-communications",
@@ -4922,8 +4922,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-1-review.json"
     },
     {
       "id": "the-cradle",
