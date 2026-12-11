@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 47,
-  "articlesRemaining": 387,
+  "articlesFullyReviewed": 49,
+  "articlesRemaining": 385,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -272,17 +272,26 @@
           "id": "ER06.1",
           "title": "World geography and atlas",
           "articles": 2,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er06-1-review.json",
           "sourceReviewedArticles": 2,
           "sourceChanges": 1,
-          "retainedPassages": 8
+          "retainedPassages": 8,
+          "head": "42bbcfe1bf19c41f990bdef0445da692cba15008",
+          "ci": 367,
+          "runId": 48811785473,
+          "visualArtifactId": 16537915659,
+          "acceptedArticles": 2
         },
         {
           "id": "ER06.2",
           "title": "Physical geography and territorial frontiers",
           "articles": 6,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er06-2-review.json",
+          "sourceReviewedArticles": 6,
+          "sourceChanges": 6,
+          "retainedPassages": 19
         },
         {
           "id": "ER06.3",
@@ -308,7 +317,8 @@
           "articles": 5,
           "status": "pending"
         }
-      ]
+      ],
+      "acceptedArticles": 2
     },
     {
       "id": "ER07",
@@ -350,8 +360,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER06 Option C approved; verify ER06.1 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03, ER04 and ER05 accepted; ER06.1 source review complete, rendered acceptance pending; ER11 flagship density and shared presentation polish outstanding",
-  "articlesSourceReviewed": 49,
-  "articlesEdited": 43
+  "approvalGate": "Verify ER06.2 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER05 and ER06.1 accepted; ER06.2 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 55,
+  "articlesEdited": 49
 }

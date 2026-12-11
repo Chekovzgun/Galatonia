@@ -153,8 +153,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; eight controlled expression-only refinements outside twelve protected passages. The continental scope, relative territorial positions, landlocked Archon Sphere, separate Cradle homeland and Parliament, politically distinct aquatic territories, coastal buffers, independent Dwarven settlements, narrow Wall and unknown lands beyond remain unchanged."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; eight controlled expression-only refinements outside twelve protected passages. The continental scope, relative territorial positions, landlocked Archon Sphere, separate Cradle homeland and Parliament, politically distinct aquatic territories, coastal buffers, independent Dwarven settlements, narrow Wall and unknown lands beyond remain unchanged.",
+      "acceptance": {
+        "validatedHead": "42bbcfe1bf19c41f990bdef0445da692cba15008",
+        "ci": 367,
+        "runId": 48811785473,
+        "visualArtifactId": 16537915659,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "All four default screenshots directly inspected at 1440 and 390 in both themes; three crops from the expanded desktop light view inspected. No blocking defect observed. Mobile infobox height and repeated introductory wording remain ER11 candidates. 20 headings and one table in rendered manifest."
+      }
     },
     {
       "id": "atlas-of-the-known-world",
@@ -227,8 +248,29 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete atlas source reviewed; retain verbatim as the cartographical reference. No atlas assets, scale, coordinates or implementation changes."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete atlas source reviewed; retain verbatim as the cartographical reference. No atlas assets, scale, coordinates or implementation changes.",
+      "acceptance": {
+        "validatedHead": "42bbcfe1bf19c41f990bdef0445da692cba15008",
+        "ci": 367,
+        "runId": 48811785473,
+        "visualArtifactId": 16537915659,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "All four default screenshots directly inspected at 1440 and 390 in both themes; three crops from the expanded desktop light view inspected. No blocking defect observed. Mobile infobox height and repeated introductory wording remain ER11 candidates. 13 headings and one table in rendered manifest; original map artwork recovery deferred."
+      }
     }
   ],
   "atlasPreservation": {
@@ -240,5 +282,16 @@
       "markers": []
     }
   },
-  "limitations": "Source reviewed; exact-head CI and rendered acceptance required for both articles. Original approved map artwork not verified or installed. No production release authorised."
+  "limitations": "Both articles accepted. Expanded screenshots sampled, not exhaustively inspected. Original map artwork unverified and not installed. ER11 shared presentation polish outstanding.",
+  "acceptance": {
+    "head": "42bbcfe1bf19c41f990bdef0445da692cba15008",
+    "ci": 367,
+    "runId": 48811785473,
+    "visualArtifactId": 16537915659,
+    "screenshots": 16,
+    "directlyInspected": 10,
+    "articles": 2,
+    "automatedBrowserChecks": "passed",
+    "note": "Eight default screenshots and three crops from each of two expanded desktop light screenshots inspected; remaining expanded views preserved."
+  }
 }

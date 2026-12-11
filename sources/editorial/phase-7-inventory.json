@@ -338,8 +338,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-2-review.json"
     },
     {
       "id": "alderwick-energy-instruments",
@@ -2498,7 +2498,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er06-1-review.json"
     },
     {
@@ -2834,8 +2834,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-2-review.json"
     },
     {
       "id": "dorren-feldrik",
@@ -3362,7 +3362,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er06-1-review.json"
     },
     {
@@ -4238,8 +4238,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-2-review.json"
     },
     {
       "id": "mesomaic-matriarchy",
@@ -4370,8 +4370,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-2-review.json"
     },
     {
       "id": "months-of-the-year",
@@ -4934,8 +4934,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-2-review.json"
     },
     {
       "id": "the-wall",
@@ -4946,8 +4946,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-2-review.json"
     },
     {
       "id": "third-arkos-civil-war",

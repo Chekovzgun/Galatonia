@@ -47,11 +47,7 @@ Their geographical position connects the maritime environments inhabited by Ocea
 
 ### Maritime territories
 
-The coastal possessions constitute only one component of the wider territorial domain of the Mesomaic Matriarchy.
-
-The Matriarchy's political authority principally encompasses maritime environments.
-
-Its mainland territories constitute only part of Mesomaic civilisation.
+The coastal possessions form only part of the wider domain of the Mesomaic Matriarchy, whose political authority principally encompasses maritime environments.
 
 ## Historical origins
 
@@ -143,11 +139,11 @@ The One-Eyed Serpent emerged as a deity during the period of conflict between th
 
 Conversions occurred among both Human and Mermaid populations, sometimes without apparent prior exposure to the faith.
 
-The worship of the One-Eyed Serpent constitutes a religious connection between populations otherwise divided by political hierarchy and historical conflict.
+The worship of the One-Eyed Serpent connects populations otherwise divided by political hierarchy and historical conflict.
 
 ## Economy and technology
 
-The Mesomaic Matriarchy possesses distinctive technological traditions founded upon the specialised employment and husbandry of marine organisms.
+The Mesomaic Matriarchy has distinctive technological traditions based on the specialised use and husbandry of marine organisms.
 
 Interactions with terrestrial civilisations subsequently encouraged the incorporation of mechanical and industrial technologies alongside established biological systems.
 

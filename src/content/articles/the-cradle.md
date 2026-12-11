@@ -42,7 +42,7 @@ Although closely associated with the [Cradle Parliament](/Galatonia/articles/cra
 
 The Cradle is situated within the mountainous eastern portion of the documented continental region.
 
-Its mountainous environment constitutes one of the defining geographical characteristics of Gnomish civilisation.
+Its mountainous environment is one of the defining features of Gnomish civilisation.
 
 ### Regional position
 
@@ -66,7 +66,7 @@ Successive generations and cultural intermingling contributed to the development
 
 Early Gnomish engineering traditions included the construction of golems from materials such as wood and stone.
 
-These technologies constituted foundations for the subsequent development of increasingly sophisticated engineering and industrial capabilities.
+These technologies laid the foundations for more sophisticated engineering and industrial capabilities.
 
 ## Settlements and population
 
@@ -108,7 +108,7 @@ Subsequent Gnomish technological development produced the Aux Computer.
 
 Through magical inscriptions, addressing systems and relay infrastructure, the technology enabled the processing, storage and transmission of written information.
 
-These technologies constitute important components of contemporary Gnomish civilisation.
+These technologies are important to contemporary Gnomish civilisation.
 
 ## Economic and industrial geography
 
@@ -118,7 +118,7 @@ Its economic culture places considerable emphasis upon individual competence, in
 
 ### Golem engineering
 
-Golem engineering constitutes one of the principal technological traditions associated with the region.
+Golem engineering is one of the region's principal technological traditions.
 
 Its applications encompass industrial, communications and military purposes.
 

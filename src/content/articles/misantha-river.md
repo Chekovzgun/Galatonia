@@ -53,7 +53,7 @@ Its waters historically supported fishing communities.
 
 During pre-recorded history, Elven clans established settlements along the Misantha River. These [settlements grew](/Galatonia/history/#event-020) in 3500–2900 B.A.
 
-Fishing and the exploitation of riverine resources constituted important aspects of their livelihoods.
+Fishing and the use of river resources were important to their livelihoods.
 
 Unlike the raiding societies that developed into the Lorelei Conclaves, these communities developed social and economic traditions closely associated with their aquatic surroundings.
 
@@ -109,15 +109,13 @@ The Second Demonic Incursion occurred in 751–760 A.Di. Paradisian soldiers dis
 
 ### Fishing
 
-Fishing constituted an important economic activity among the ancestral Elven communities inhabiting the banks of the Misantha.
+Fishing was an important economic activity among the ancestral Elven communities on the banks of the Misantha.
 
 These activities formed part of the historical development of Misan's commercially oriented civilisation.
 
 ### Commerce and transportation
 
-The wider river network influences the Republic's commercial activities, transportation and settlement patterns.
-
-The Misantha forms part of this geographical environment.
+The Misantha forms part of the wider river network that influences the Republic's commerce, transport and settlement patterns.
 
 ## Political geography
 

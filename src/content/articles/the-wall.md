@@ -54,7 +54,7 @@ The Wall does not extend across the entirety of the continent or the complete bo
 
 The continental landmass continues beyond the Wall into territories associated with the Demons.
 
-These regions remain geographically undocumented within the contemporary regional atlas.
+The contemporary regional atlas does not document the geography of these regions.
 
 ## Historical origins
 
@@ -70,7 +70,7 @@ The construction of the Wall formed part of this wider collective resistance.
 
 ### Aurora's Alliance
 
-The alliance brought together civilisations possessing distinct technological capabilities, military traditions and specialised forms of knowledge.
+The alliance brought together civilisations with distinct technological capabilities, military traditions and specialised knowledge.
 
 The construction of the Wall depended particularly upon the engineering capabilities of the Gnomes and the metallurgical expertise of the Dwarves.
 
@@ -106,7 +106,7 @@ The Wall was constructed in response to the demonic threat.
 
 Its position within a narrow geographical bottleneck reflects the defensive significance of the surrounding terrain.
 
-The structure constitutes a physical landmark separating the inhabited region from territories associated with the Demons.
+The structure marks the separation between the inhabited region and territories associated with the Demons.
 
 ## Victory and the Great Peace
 

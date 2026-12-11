@@ -28,9 +28,7 @@ The forests occupy an important position in Loretician political history, repres
 
 ## Physical geography
 
-The Direwolf Forests constitute a named forested region associated with the historical development of Loretician territories.
-
-The Direwolf Forests are associated with northern Loretician history, distinct from the forests of the central Archon Territories.
+The Direwolf Forests are associated with northern Loretician territorial history and are distinct from the forests of the central Archon Territories.
 
 ## Historical background
 
@@ -57,9 +55,9 @@ These campaigns formed part of the historical transition of the Lorelei Conclave
 
 In [567 A.Di.](/Galatonia/history/#event-092), following the expansionist campaigns into the Direwolf Forests and Aglecian Mountain Range, the Lorelei Conclaves developed into the [Loretician Empire](/Galatonia/articles/loretician-empire/).
 
-The establishment of the Empire represented the political transformation of an existing civilisation rather than the emergence of an entirely new Elven people.
+The establishment of the Empire transformed an existing civilisation rather than creating a new Elven people.
 
-The historical significance of the Direwolf Forests consequently derives from their association with this period of territorial expansion and imperial formation.
+The Direwolf Forests are historically significant for their association with this period of territorial expansion and imperial formation.
 
 ## Political geography
 
