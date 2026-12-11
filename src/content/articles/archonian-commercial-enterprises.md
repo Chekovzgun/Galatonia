@@ -13,6 +13,8 @@ related:
   - archon-industrial-supply
   - archonian-economy
   - archonian-economic-governance
+  - archonian-banking-and-financial-institutions
+  - archonian-taxation-and-revenue
 ---
 **Archonian commercial enterprises** include independent proprietorships, partnerships, incorporated companies and family enterprises. Independent businesses may operate shops, workshops, farms or professional services; partnerships combine several owners, while incorporated companies may distinguish ownership from professional management. Family enterprises may maintain commercial interests across generations without acquiring hereditary governmental authority.
 
@@ -21,6 +23,8 @@ Commercial enterprises operate within common commercial law. Government contract
 Existing civilian producers include the Orlenschau Optical Company, Brannock Textile Cooperative, Drevik Commercial Motors, Halden & Rusk Electrical, Alderwick Energy Instruments and Miravell Inscription Laboratories. Their existing founding dates and specialisations are preserved in the industrial supply catalogue.
 
 Detailed incorporation requirements, competition rules, corporate taxation, ownership percentages and company accounts remain unspecified.
+
+Commercial enterprises may use business banking, lending, investment services and customary financial settlements under common regulation. Commercial taxation applies to profits and taxable activities; exact rates remain unspecified. See [Archonian Banking and Financial Institutions](/Galatonia/articles/archonian-banking-and-financial-institutions/), [Archonian Taxation and Revenue](/Galatonia/articles/archonian-taxation-and-revenue/).
 
 ## Related context
 

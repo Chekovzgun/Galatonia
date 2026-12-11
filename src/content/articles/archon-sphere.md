@@ -142,6 +142,10 @@ related:
   - archonian-commercial-enterprises
   - archonian-public-enterprises
   - archonian-economic-governance
+  - archonian-crown
+  - archonian-reserve-bank
+  - archonian-monetary-system
+  - archonian-public-debt-and-expenditure
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -260,6 +264,8 @@ The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects histori
 [Gnomish](/Galatonia/articles/gnomes/) communities are represented within the Matriarch Council. Their participation distinguishes Archon political identity from the professional and economic institutions of the Gnomish Cradle.
 
 ## Industry and technology
+
+The Archonian Crown (AC), divided into 100 Marks, is the managed national currency. Monetary administration is undertaken by the Archonian Reserve Bank; authorised public expenditure and fiscal administration retain their established constitutional framework. See [Archonian Crown](/Galatonia/articles/archonian-crown/), [Archonian Reserve Bank](/Galatonia/articles/archonian-reserve-bank/), [Archonian Monetary System](/Galatonia/articles/archonian-monetary-system/), [Archonian Public Debt and Expenditure](/Galatonia/articles/archonian-public-debt-and-expenditure/).
 
 The Sphere maintains a strategic mixed market economy. Independent enterprises, cooperatives, selected public enterprises and mixed-ownership undertakings coexist with national economic coordination. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/), [Archonian Public Enterprises](/Galatonia/articles/archonian-public-enterprises/), [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).
 

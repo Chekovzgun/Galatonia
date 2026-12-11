@@ -33,6 +33,9 @@ related:
   - archonian-healthcare-and-welfare
   - archonian-research-institutions
   - archonian-economic-governance
+  - archonian-reserve-bank
+  - archonian-taxation-and-revenue
+  - archonian-public-debt-and-expenditure
 ---
 The **civilian government of the Archon Sphere** implements national policy through a permanent professional administrative establishment. The [Matriarch Council](/Galatonia/articles/matriarch-council/) determines legislation, national policy and expenditure; the Archon coordinates execution and represents the state. Neither departmental officials nor the Secretariat exercise independent sovereign authority.
 
@@ -41,6 +44,8 @@ The **civilian government of the Archon Sphere** implements national policy thro
 The Executive Secretariat operates under the Office of the Archon. It coordinates departments, assists policy preparation, monitors implementation, maintains executive records, manages government communications and reports to the Council. The Chief Secretary is the Archon's principal civilian administrative adviser and coordinates the professional administration without superseding departmental statutory responsibilities.
 
 ## Principal departments
+
+The Archonian Reserve Bank operates with professional autonomy within its statutory mandate and is not a twelfth civilian government department. The Treasury retains its fiscal responsibilities. See [Archonian Reserve Bank](/Galatonia/articles/archonian-reserve-bank/), [Archonian Taxation and Revenue](/Galatonia/articles/archonian-taxation-and-revenue/), [Archonian Public Debt and Expenditure](/Galatonia/articles/archonian-public-debt-and-expenditure/).
 
 The contemporary government has eleven principal civilian departments. Their institutional predecessors and the dates at which their present designations and portfolios emerged remain open; their modern functions are not projected unchanged back to 852 A.Di.
 

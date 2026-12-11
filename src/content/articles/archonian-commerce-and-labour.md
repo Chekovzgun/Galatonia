@@ -30,10 +30,13 @@ related:
   - archonian-commercial-enterprises
   - archonian-cooperative-enterprises
   - archonian-economic-governance
+  - archonian-banking-and-financial-institutions
 ---
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed market economy in which private enterprise, cooperative production and selected public enterprises coexist. The Departments of Commerce and Industry and Labour and Employment within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) administer their respective economic and employment responsibilities.
 
 ## Economic institutions
+
+Mixed commercial banking, cooperative credit, industrial and agricultural financing, investment and insurance establishments support civilian commerce. Physical currency, cheques, drafts, transfers, letters of credit and Aux-assisted written instructions are available payment arrangements. See [Archonian Banking and Financial Institutions](/Galatonia/articles/archonian-banking-and-financial-institutions/).
 
 Common commercial law accommodates seven descriptive enterprise types, including independent proprietorships, partnerships, incorporated companies, family enterprises, cooperatives, public enterprises and mixed-ownership undertakings. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/), [Archonian Cooperative Enterprises](/Galatonia/articles/archonian-cooperative-enterprises/), [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).
 

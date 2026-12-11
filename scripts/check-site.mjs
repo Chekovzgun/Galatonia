@@ -3096,3 +3096,22 @@ for(const [name,year] of as0601Record.existingManufacturers)assert.ok(as0601Supp
 for(const item of as0601Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0601Record.masterTimelineChanges,0);
 assert.equal(as0601Record.atlasChanges,0);
+
+// AS06.2 — currency, banking and public finance.
+const as0602Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-finance.json',import.meta.url),'utf8'));
+assert.equal(as0602Record.model,'Option C — managed national currency with diversified reserves');
+assert.equal(as0602Record.newArticles.length,6);
+assert.equal(as0602Record.revisedArticles.length,10);
+assert.deepEqual(as0602Record.currency,{"name":"Archonian Crown","abbreviation":"AC","fraction":"Mark","marksPerCrown":100,"markCoins":[1,5,10,25,50],"crownCoins":[1,2],"crownNotes":[5,10,20,50,100,500]});
+const as0602Crown=await sourceArticle('archonian-crown');
+assert.ok(as0602Crown.includes('100 Marks = 1 Crown'));
+for(const row of ['| Coinage | Marks | 1, 5, 10, 25 and 50 |','| Coinage | Crowns | 1 and 2 |','| Banknotes | Crowns | 5, 10, 20, 50, 100 and 500 |'])assert.ok(as0602Crown.includes(row));
+for(const [field,id] of [['reserveResponsibilities','archonian-reserve-bank'],['financialInstitutions','archonian-banking-and-financial-institutions'],['payments','archonian-banking-and-financial-institutions'],['revenue','archonian-taxation-and-revenue']]){const article=await sourceArticle(id);for(const n of as0602Record[field])assert.ok(article.includes('| '+n+' |'));}
+assert.ok((await sourceArticle('archonian-monetary-system')).includes('not subject to compulsory fixed-metal convertibility'));
+assert.ok((await sourceArticle('archonian-monetary-system')).includes('rather than the direct monetary standard'));
+assert.ok((await sourceArticle('archonian-banking-and-financial-institutions')).includes('Civilian Aux networks lack native encryption'));
+assert.ok((await sourceArticle('archonian-reserve-bank')).includes('not a twelfth civilian government department'));
+assert.ok((await sourceArticle('archonian-public-debt-and-expenditure')).includes('does not possess independent authority to appropriate government funds'));
+for(const item of as0602Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0602Record.masterTimelineChanges,0);
+assert.equal(as0602Record.atlasChanges,0);

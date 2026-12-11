@@ -5005,7 +5005,10 @@
         "archonian-education-system",
         "archonian-healthcare-and-welfare",
         "archonian-research-institutions",
-        "archonian-economic-governance"
+        "archonian-economic-governance",
+        "archonian-reserve-bank",
+        "archonian-taxation-and-revenue",
+        "archonian-public-debt-and-expenditure"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -5068,6 +5071,10 @@
         {
           "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
           "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
         }
       ],
       "withheld": [
@@ -5613,7 +5620,10 @@
         "archon-general-headquarters",
         "archonian-commerce-and-labour",
         "archonian-public-enterprises",
-        "archonian-economic-governance"
+        "archonian-economic-governance",
+        "archonian-reserve-bank",
+        "archonian-taxation-and-revenue",
+        "archonian-public-debt-and-expenditure"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5624,6 +5634,10 @@
         {
           "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
           "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
         }
       ],
       "withheld": [
@@ -5677,7 +5691,8 @@
         "archonian-economy",
         "archonian-commercial-enterprises",
         "archonian-cooperative-enterprises",
-        "archonian-economic-governance"
+        "archonian-economic-governance",
+        "archonian-banking-and-financial-institutions"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5704,6 +5719,10 @@
         {
           "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
           "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
         }
       ],
       "withheld": [
@@ -7167,7 +7186,8 @@
         "archonian-social-mobility",
         "archonian-contemporary-social-tensions",
         "archonian-economy",
-        "archonian-commercial-enterprises"
+        "archonian-commercial-enterprises",
+        "archonian-taxation-and-revenue"
       ],
       "workPackage": "AS05.8 — social classes and contemporary tensions",
       "sources": [
@@ -7178,6 +7198,10 @@
         {
           "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
           "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
         }
       ],
       "withheld": [
@@ -7246,13 +7270,21 @@
         "archonian-commercial-enterprises",
         "archonian-cooperative-enterprises",
         "archonian-public-enterprises",
-        "archonian-economic-governance"
+        "archonian-economic-governance",
+        "archonian-crown",
+        "archonian-banking-and-financial-institutions",
+        "archonian-monetary-system",
+        "archonian-public-debt-and-expenditure"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
         {
           "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
           "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
         }
       ],
       "withheld": [
@@ -7269,13 +7301,19 @@
         "archonian-wealth-and-class-relations",
         "archon-industrial-supply",
         "archonian-economy",
-        "archonian-economic-governance"
+        "archonian-economic-governance",
+        "archonian-banking-and-financial-institutions",
+        "archonian-taxation-and-revenue"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
         {
           "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
           "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
         }
       ],
       "withheld": [
@@ -7290,13 +7328,18 @@
         "archonian-commerce-and-labour",
         "archonian-social-structure",
         "archonian-economy",
-        "archonian-economic-governance"
+        "archonian-economic-governance",
+        "archonian-banking-and-financial-institutions"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
         {
           "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
           "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
         }
       ],
       "withheld": [
@@ -7312,13 +7355,19 @@
         "archonian-public-infrastructure",
         "archonian-public-finance",
         "archonian-economy",
-        "archonian-economic-governance"
+        "archonian-economic-governance",
+        "archonian-banking-and-financial-institutions",
+        "archonian-public-debt-and-expenditure"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
         {
           "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
           "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
         }
       ],
       "withheld": [
@@ -7338,17 +7387,166 @@
         "archonian-economy",
         "archonian-commercial-enterprises",
         "archonian-cooperative-enterprises",
-        "archonian-public-enterprises"
+        "archonian-public-enterprises",
+        "archonian-reserve-bank",
+        "archonian-monetary-system",
+        "archonian-taxation-and-revenue"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
         {
           "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
           "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
         }
       ],
       "withheld": [
         "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-crown": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-monetary-system",
+        "archonian-reserve-bank",
+        "archonian-banking-and-financial-institutions"
+      ],
+      "workPackage": "AS06.2 — currency, banking and public finance",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        }
+      ],
+      "withheld": [
+        "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-reserve-bank": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-public-finance",
+        "archonian-economic-governance",
+        "archonian-crown",
+        "archonian-monetary-system",
+        "archonian-banking-and-financial-institutions",
+        "archonian-public-debt-and-expenditure"
+      ],
+      "workPackage": "AS06.2 — currency, banking and public finance",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        }
+      ],
+      "withheld": [
+        "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-banking-and-financial-institutions": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-economy",
+        "archonian-commercial-enterprises",
+        "archonian-cooperative-enterprises",
+        "archonian-public-enterprises",
+        "archonian-commerce-and-labour",
+        "archonian-crown",
+        "archonian-reserve-bank",
+        "archonian-monetary-system"
+      ],
+      "workPackage": "AS06.2 — currency, banking and public finance",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        }
+      ],
+      "withheld": [
+        "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-monetary-system": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-economic-governance",
+        "archonian-crown",
+        "archonian-reserve-bank",
+        "archonian-banking-and-financial-institutions"
+      ],
+      "workPackage": "AS06.2 — currency, banking and public finance",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        }
+      ],
+      "withheld": [
+        "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-taxation-and-revenue": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-public-finance",
+        "archonian-economic-governance",
+        "archonian-civilian-government",
+        "archonian-commercial-enterprises",
+        "archonian-wealth-and-class-relations",
+        "archonian-public-debt-and-expenditure"
+      ],
+      "workPackage": "AS06.2 — currency, banking and public finance",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        }
+      ],
+      "withheld": [
+        "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-public-debt-and-expenditure": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-public-finance",
+        "archonian-public-enterprises",
+        "archonian-civilian-government",
+        "archonian-reserve-bank",
+        "archonian-taxation-and-revenue"
+      ],
+      "workPackage": "AS06.2 — currency, banking and public finance",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        }
+      ],
+      "withheld": [
+        "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -9409,6 +9607,38 @@
       ],
       "withheld": [
         "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS06.2": {
+      "newArticles": [
+        "archonian-crown",
+        "archonian-reserve-bank",
+        "archonian-banking-and-financial-institutions",
+        "archonian-monetary-system",
+        "archonian-taxation-and-revenue",
+        "archonian-public-debt-and-expenditure"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-public-finance",
+        "archonian-economic-governance",
+        "archonian-civilian-government",
+        "archonian-commercial-enterprises",
+        "archonian-cooperative-enterprises",
+        "archonian-public-enterprises",
+        "archonian-wealth-and-class-relations",
+        "archonian-commerce-and-labour"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+          "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        }
+      ],
+      "withheld": [
+        "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }

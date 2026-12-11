@@ -11,6 +11,7 @@ related:
   - archonian-social-structure
   - archonian-economy
   - archonian-economic-governance
+  - archonian-banking-and-financial-institutions
 ---
 **Archonian cooperative enterprises** are collectively owned production or commercial establishments within the strategic mixed market economy. They coexist with independent businesses, commercial partnerships, incorporated companies and public enterprises.
 
@@ -19,6 +20,8 @@ Cooperative organisation may support agricultural production, industrial worksho
 Cooperative ownership is not an exclusive racial economic system. Enterprises operate under the common commercial framework. Collective ownership does not itself confer governmental authority or guaranteed political representation.
 
 Specific membership rules, voting arrangements, distribution of earnings, registration requirements and ownership percentages remain unspecified.
+
+Cooperative credit societies may provide financial services for members and cooperative enterprises within the mixed financial sector. See [Archonian Banking and Financial Institutions](/Galatonia/articles/archonian-banking-and-financial-institutions/).
 
 ## Related context
 

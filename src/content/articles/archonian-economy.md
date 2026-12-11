@@ -16,10 +16,16 @@ related:
   - archonian-cooperative-enterprises
   - archonian-public-enterprises
   - archonian-economic-governance
+  - archonian-crown
+  - archonian-banking-and-financial-institutions
+  - archonian-monetary-system
+  - archonian-public-debt-and-expenditure
 ---
 The **economy of the Archon Sphere** is a strategic mixed market economy in which independent commercial enterprises, cooperatives and selected public enterprises coexist. Government coordinates national infrastructure, strategic resources, industrial standards and economic development without controlling all civilian production.
 
 ## Enterprise structure
+
+The economy uses the Archonian Crown, a managed currency supported by diversified reserves without compulsory fixed-metal convertibility. Mixed banking and lawful public borrowing support civilian activity. See [Archonian Crown](/Galatonia/articles/archonian-crown/), [Archonian Banking and Financial Institutions](/Galatonia/articles/archonian-banking-and-financial-institutions/), [Archonian Monetary System](/Galatonia/articles/archonian-monetary-system/), [Archonian Public Debt and Expenditure](/Galatonia/articles/archonian-public-debt-and-expenditure/).
 
 | Enterprise type | Principal characteristics |
 | --- | --- |

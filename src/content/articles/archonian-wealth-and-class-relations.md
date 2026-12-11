@@ -17,12 +17,15 @@ related:
   - archonian-contemporary-social-tensions
   - archonian-economy
   - archonian-commercial-enterprises
+  - archonian-taxation-and-revenue
 ---
 **Archonian wealth and class relations** distinguish inherited property and social prestige from constitutional authority. Surviving Clan families may possess property and established social networks, while other wealthy families may accumulate fortunes through commerce, industry or professional achievement.
 
 Ancestral prestige does not confer constitutional authority. Private wealth does not confer guaranteed political representation. Descendants of dissolved Clans do not automatically regain their former institutions. These distinctions preserve the constitutional outcome of the Great Settlement.
 
 ## Lifespan and economic circumstances
+
+Taxation categories include personal income, commercial and eligible property taxation. Inheritance taxation and its implications for differing lifespans remain unspecified. See [Archonian Taxation and Revenue](/Galatonia/articles/archonian-taxation-and-revenue/).
 
 Family enterprises may preserve commercial interests across generations, while incorporated companies may distinguish ownership from management. Commercial wealth does not confer hereditary authority. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/).
 

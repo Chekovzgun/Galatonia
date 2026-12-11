@@ -16,10 +16,15 @@ related:
   - archonian-commercial-enterprises
   - archonian-cooperative-enterprises
   - archonian-public-enterprises
+  - archonian-reserve-bank
+  - archonian-monetary-system
+  - archonian-taxation-and-revenue
 ---
 **Archonian economic governance** combines independent civilian production with national coordination under the established constitutional and departmental framework.
 
 ## Forms of government participation
+
+Monetary administration and financial supervision operate alongside fiscal administration within the established constitutional framework. National revenue categories do not establish specific taxation rates. See [Archonian Reserve Bank](/Galatonia/articles/archonian-reserve-bank/), [Archonian Monetary System](/Galatonia/articles/archonian-monetary-system/), [Archonian Taxation and Revenue](/Galatonia/articles/archonian-taxation-and-revenue/).
 
 | Responsibility | Application |
 | --- | --- |
