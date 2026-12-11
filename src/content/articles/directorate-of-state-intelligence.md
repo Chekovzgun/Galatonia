@@ -19,6 +19,7 @@ related:
   - archon-general-headquarters
   - first-loretician-archon-war
   - arkosian-inquisition
+  - archonian-public-prosecution-service
 ---
 The **Directorate of State Intelligence (DSI)** is the civilian national security intelligence institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It was established in response to the [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/) (1274–1282 A.Di.), rather than during the immediate post-imperial reconstruction. The exact establishment date remains unspecified.
 
@@ -30,7 +31,7 @@ The first war with the Loretician Empire demonstrated the need for a permanent c
 
 The Directorate operates separately from Home Affairs, reports to the Archon and is accountable to the [Matriarch Council](/Galatonia/articles/matriarch-council/). Its senior appointment is the Director-General of State Intelligence. It is distinct from the [civilian departmental administration](/Galatonia/articles/archonian-civilian-government/) and possesses no independent sovereign authority.
 
-The DSI has no ordinary arrest powers. Matters requiring criminal investigation or prosecution are referred to the [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) and appropriate legal authorities. [General Headquarters](/Galatonia/articles/archon-general-headquarters/) retains its separate military responsibilities, including military intelligence.
+The DSI has no ordinary arrest powers. Matters requiring criminal investigation or prosecution are referred to the [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) and appropriate legal authorities. The [Archonian Public Prosecution Service](/Galatonia/articles/archonian-public-prosecution-service/) is responsible for professional public prosecution, distinct from civilian intelligence and police investigation. [General Headquarters](/Galatonia/articles/archon-general-headquarters/) retains its separate military responsibilities, including military intelligence.
 
 ## Responsibilities
 

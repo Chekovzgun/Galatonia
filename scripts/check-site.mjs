@@ -2660,3 +2660,24 @@ assert.match(as021610,/at least 80 affirmative votes from the 120 authorised vot
 for(const id of as021610Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/independent-judicial-disciplinary-tribunal/'));
 assert.equal(as021610Record.masterTimelineChanges,0);
 assert.equal(as021610Record.atlasChanges,0);
+
+// AS02.17.1 — administratively situated and professionally independent public prosecution.
+const as02171=await sourceArticle('archonian-public-prosecution-service');
+const as02171Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-public-prosecution.json',import.meta.url),'utf8'));
+assert.equal(as02171Record.administrativeDepartment,'Department of Justice');
+assert.equal(as02171Record.professionalHead,'Director of Public Prosecutions');
+assert.equal(as02171Record.professionalIndependence,true);
+assert.equal(as02171Record.mandatoryRacialQuotas,false);
+assert.equal(as02171Record.politicalCaseDirection,false);
+assert.equal(as02171Record.offices.length,3);
+for(const row of as02171Record.offices)assert.ok(as02171.includes('| '+row.office+' | '+row.role+' |'));
+assert.match(as02171,/Administratively situated within the Department of Justice, it exercises professional independence in individual criminal proceedings/);
+assert.match(as02171,/professional qualifications and merit/);
+assert.match(as02171,/balanced racial representation without mandatory numerical quotas/);
+assert.match(as02171,/cannot order the prosecution or discontinuation of an individual criminal case for political purposes/);
+assert.match(as02171,/determines whether criminal charges are justified/);
+assert.match(as02171,/Determines guilt and imposes lawful sentences/);
+assert.match(as02171,/Administer sentences and rehabilitation/);
+for(const id of as02171Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-public-prosecution-service/'));
+assert.equal(as02171Record.masterTimelineChanges,0);
+assert.equal(as02171Record.atlasChanges,0);

@@ -4844,7 +4844,8 @@
         "directorate-of-state-intelligence",
         "archonian-territorial-government",
         "archonian-judiciary",
-        "judicial-appointments-commission"
+        "judicial-appointments-commission",
+        "archonian-public-prosecution-service"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -4867,6 +4868,10 @@
         {
           "source": "Author approval, AS02.16.5",
           "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
+        },
+        {
+          "source": "Author approval, AS02.17.1",
+          "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
         }
       ],
       "withheld": [
@@ -4904,7 +4909,8 @@
         "matriarch-council",
         "directorate-of-state-intelligence",
         "archonian-territorial-government",
-        "archonian-judiciary"
+        "archonian-judiciary",
+        "archonian-public-prosecution-service"
       ],
       "workPackage": "AS02.14.6 — Constabulary identity and representation",
       "sources": [
@@ -4927,6 +4933,10 @@
         {
           "source": "Author approval, AS02.16.1",
           "decision": "Option B: independent unified national judiciary, culminating in a Supreme Court with ordinary appellate and constitutional interpretation authority, supported by Territorial Courts of Appeal, District Courts and Municipal Courts; judicial review of government action and enforcement of constitutional protections. Adjudication remains distinct from executive legal administration, prosecution and corrections."
+        },
+        {
+          "source": "Author approval, AS02.17.1",
+          "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
         }
       ],
       "withheld": [
@@ -4943,7 +4953,8 @@
         "matriarch-council",
         "archon-general-headquarters",
         "first-loretician-archon-war",
-        "arkosian-inquisition"
+        "arkosian-inquisition",
+        "archonian-public-prosecution-service"
       ],
       "workPackage": "AS02.14.8–9 — separate civilian intelligence and wartime origins",
       "sources": [
@@ -4958,6 +4969,10 @@
         {
           "source": "Previously proposed and accepted DSI framework",
           "decision": "Direct reporting to Archon; Council oversight; Director-General; distinct from Constabulary and GHQ; no ordinary arrest powers; national and foreign intelligence, counterintelligence and information protection; no prescribed racial ratio."
+        },
+        {
+          "source": "Author approval, AS02.17.1",
+          "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
         }
       ],
       "withheld": [
@@ -5011,7 +5026,8 @@
         "archonian-constabulary",
         "great-settlement",
         "judicial-appointments-commission",
-        "independent-judicial-disciplinary-tribunal"
+        "independent-judicial-disciplinary-tribunal",
+        "archonian-public-prosecution-service"
       ],
       "workPackage": "AS02.16.1 — independent unified judiciary",
       "sources": [
@@ -5054,10 +5070,14 @@
         {
           "source": "Author approval, AS02.16.10",
           "decision": "Option C: permanent administrative Tribunal Registry maintaining independent roster of qualified former judges and legal professionals; convened five-member panels with one adjudicator from each recognised racial community, random selection from eligible roster members subject to conflicts. Ordinary determinations require 3/5 votes; removal or recommendation requires 4/5. Political officeholders, serving Judicial Commissioners and investigators involved in case ineligible. Accused judges have right to legal representation, examination of evidence and opportunity to respond. Registry cannot determine disciplinary outcomes. Prior Commission referral, binding subordinate discipline and Supreme Court removal safeguards retained."
+        },
+        {
+          "source": "Author approval, AS02.17.1",
+          "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
         }
       ],
       "withheld": [
-        "Tribunal roster appointments, appeal procedures, detailed sanctions and procedures, commissioner misconduct, remaining recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, prosecutorial independence, civil rights, military justice and historical implementation remain open."
+        "Tribunal roster appointments, appeal procedures, detailed sanctions and procedures, commissioner misconduct, remaining recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, detailed prosecutorial safeguards and criminal procedures, civil rights, military justice and historical implementation remain open."
       ]
     },
     "judicial-appointments-commission": {
@@ -5119,6 +5139,27 @@
       ],
       "withheld": [
         "Roster appointment and detailed qualification procedures, eligibility duration, detailed conflicts and recusal procedures, sanctions, appeals and commissioner-specific misconduct procedures, foundation date and historical stages remain open."
+      ]
+    },
+    "archonian-public-prosecution-service": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-civilian-government",
+        "archonian-judiciary",
+        "archonian-constabulary",
+        "archon-sphere",
+        "directorate-of-state-intelligence"
+      ],
+      "workPackage": "AS02.17.1 — administratively situated, professionally independent public prosecution",
+      "sources": [
+        {
+          "source": "Author approval, AS02.17.1",
+          "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
+        }
+      ],
+      "withheld": [
+        "Director appointment, tenure and removal, detailed prosecutorial safeguards and qualifications, precise case allocation and administrative procedures, criminal trial and appeal procedures, sentencing, correctional policies, locations, foundation date and historical stages remain open."
       ]
     }
   },
@@ -6581,6 +6622,27 @@
       ],
       "withheld": [
         "Roster appointment and detailed qualification procedures, eligibility duration, detailed conflicts and recusal procedures, sanctions, appeals and commissioner-specific misconduct procedures, foundation date and historical stages remain open."
+      ]
+    },
+    "AS02.17.1": {
+      "newArticles": [
+        "archonian-public-prosecution-service"
+      ],
+      "revisedArticles": [
+        "archonian-civilian-government",
+        "archonian-judiciary",
+        "archonian-constabulary",
+        "archon-sphere",
+        "directorate-of-state-intelligence"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.17.1",
+          "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
+        }
+      ],
+      "withheld": [
+        "Director appointment, tenure and removal, detailed prosecutorial safeguards and qualifications, precise case allocation and administrative procedures, criminal trial and appeal procedures, sentencing, correctional policies, locations, foundation date and historical stages remain open."
       ]
     }
   }

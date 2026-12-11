@@ -17,6 +17,7 @@ related:
   - directorate-of-state-intelligence
   - archonian-territorial-government
   - archonian-judiciary
+  - archonian-public-prosecution-service
 ---
 The **Archonian Constabulary** is the policing institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its civilian administrative portfolio falls within Home Affairs in the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/).
 
@@ -34,7 +35,7 @@ The Constabulary is a unified national police institution with decentralised reg
 
 Civilian national security intelligence is the responsibility of the separate [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state-intelligence/). The Directorate has no ordinary arrest powers and refers matters requiring criminal investigation or prosecution to the Constabulary and appropriate legal authorities.
 
-The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) is institutionally distinct from policing and prosecution. Its unified national court system culminates in the Supreme Court.
+The Constabulary investigates suspected criminal offences and submits evidence to the [Archonian Public Prosecution Service](/Galatonia/articles/archonian-public-prosecution-service/), which independently assesses whether charges are justified and conducts public prosecutions. The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) is institutionally distinct from policing and prosecution. Its unified national court system culminates in the Supreme Court.
 
 ## Institutional development
 

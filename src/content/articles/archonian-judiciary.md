@@ -18,6 +18,7 @@ related:
   - great-settlement
   - judicial-appointments-commission
   - independent-judicial-disciplinary-tribunal
+  - archonian-public-prosecution-service
 ---
 The **Archonian judiciary** is the independent unified national court system of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It culminates in a Supreme Court with authority over ordinary appeals and constitutional interpretation. Courts exercise adjudicative authority distinct from the legislative functions of the [Matriarch Council](/Galatonia/articles/matriarch-council/) and the executive responsibilities of the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/).
 
@@ -61,7 +62,7 @@ Judges may issue majority, concurring and dissenting opinions. Panel membership 
 
 ## Relationship with legal administration
 
-The Department of Justice administers legal services, public prosecution and correctional institutions, but does not exercise adjudicative authority. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) performs civilian policing separately from the courts. These distinctions preserve the independence of judicial decisions from the bodies responsible for administration, investigation and prosecution.
+The Department of Justice administers legal services, public prosecution and correctional institutions, but does not exercise adjudicative authority. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) performs civilian policing separately from the courts. The [Archonian Public Prosecution Service](/Galatonia/articles/archonian-public-prosecution-service/) assesses evidence submitted by the Constabulary, determines whether criminal charges are justified, conducts public prosecutions and represents the state's position in criminal appeals. Courts determine guilt and impose lawful sentences independently of prosecution; correctional institutions administer sentences and rehabilitation. These distinctions preserve the independence of judicial decisions from the bodies responsible for administration, investigation and prosecution.
 
 ## Judicial appointments and independence
 
@@ -120,4 +121,4 @@ The Commission elects its Chief Commissioner and Deputy Chief Commissioner inter
 
 The Commission maintains professional qualifications and ethical standards, investigates allegations of judicial misconduct and refers serious cases to an independent disciplinary process. It appoints and promotes subordinate judges and nominates Supreme Court candidates. Commissioners cannot participate in decisions concerning their own judicial appointments. The Archon, serving councillors and departmental officials exercising executive authority cannot concurrently serve on the Commission. It cannot direct or reverse judicial rulings or determine individual case outcomes.
 
-The Commission's specific eligible nominating institutions, eligibility review administration, remaining internal procedures and detailed disciplinary powers, remaining court leadership and procedural details, tribunal roster appointments, detailed sanctions and appeal procedures, detailed recusal and review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.
+The Commission's specific eligible nominating institutions, eligibility review administration, remaining internal procedures and detailed disciplinary powers, remaining court leadership and procedural details, tribunal roster appointments, detailed sanctions and appeal procedures, detailed recusal and review procedures and remedies, detailed prosecutorial safeguards and criminal procedures, civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.

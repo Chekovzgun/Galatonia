@@ -1,0 +1,43 @@
+{
+  "baseline": "bf42b9e8085df0934753f23e6ae0e0ef31a5e657",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.17.1",
+      "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
+    }
+  ],
+  "administrativeDepartment": "Department of Justice",
+  "professionalHead": "Director of Public Prosecutions",
+  "offices": [
+    {
+      "office": "National Prosecution Office",
+      "role": "National and complex cases"
+    },
+    {
+      "office": "Territorial Prosecution Offices",
+      "role": "Regional coordination and proceedings"
+    },
+    {
+      "office": "District Prosecution Offices",
+      "role": "Local criminal proceedings"
+    }
+  ],
+  "professionalIndependence": true,
+  "mandatoryRacialQuotas": false,
+  "politicalCaseDirection": false,
+  "withheld": [
+    "Director appointment, tenure and removal, detailed prosecutorial safeguards and qualifications, precise case allocation and administrative procedures, criminal trial and appeal procedures, sentencing, correctional policies, locations, foundation date and historical stages remain open."
+  ],
+  "newArticles": [
+    "archonian-public-prosecution-service"
+  ],
+  "revisedArticles": [
+    "archonian-civilian-government",
+    "archonian-judiciary",
+    "archonian-constabulary",
+    "archon-sphere",
+    "directorate-of-state-intelligence"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}
