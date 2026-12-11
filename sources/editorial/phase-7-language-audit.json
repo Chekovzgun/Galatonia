@@ -6,6 +6,45 @@
   "command": "node scripts/audit-editorial.mjs",
   "artifact": "editorial-audit-<workflow run id>",
   "reportFile": "phase-7-language-audit.json",
-  "results": "See exact-head CI step log and artifact; this tracked manifest deliberately contains no unverified counts.",
-  "notes": "Report prints advisory findings with article IDs, blob hashes, line numbers, categories, priorities, excerpts and counts. It does not alter the source corpus."
+  "results": "Verified aggregate totals from CI #349 job log; full line-level artifact retained.",
+  "notes": "Report prints advisory findings with article IDs, blob hashes, line numbers, categories, priorities, excerpts and counts. It does not alter the source corpus.",
+  "verifiedBaseline": {
+    "approvedHead": "5d983fdf436dc3d36106c81ef4d32cb7e15241ec",
+    "mergeTestHead": "cb98d44f32e644824955202d617f5908666bf6f0",
+    "ci": 349,
+    "runId": 48766122407,
+    "artifactId": 16513387704,
+    "metrics": {
+      "articleCount": 434,
+      "baselineMatches": 434,
+      "articlesWithFindings": 405,
+      "totalFindings": 1128,
+      "categoryCounts": {
+        "qualification": 450,
+        "duplicate-lead": 177,
+        "abstract-language": 34,
+        "development-language": 217,
+        "table-density": 56,
+        "attribution": 7,
+        "long-sentence": 18,
+        "repetition": 78,
+        "dense-paragraph": 7,
+        "related-context": 83,
+        "terminology-variant": 1
+      },
+      "categoryArticles": {
+        "qualification": 263,
+        "duplicate-lead": 177,
+        "abstract-language": 32,
+        "development-language": 150,
+        "table-density": 56,
+        "attribution": 6,
+        "long-sentence": 18,
+        "repetition": 52,
+        "dense-paragraph": 5,
+        "related-context": 83,
+        "terminology-variant": 1
+      }
+    }
+  }
 }

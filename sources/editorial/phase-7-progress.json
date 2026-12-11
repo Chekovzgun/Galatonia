@@ -21,12 +21,50 @@
     },
     {
       "id": "ER02",
-      "status": "implemented-awaiting-exact-head-ci-and-corpus-audit",
-      "option": "C"
+      "status": "validated",
+      "option": "C",
+      "head": "5d983fdf436dc3d36106c81ef4d32cb7e15241ec",
+      "ci": 349,
+      "runId": 48766122407,
+      "auditArtifactId": 16513387704,
+      "diagnosticTotals": {
+        "articleCount": 434,
+        "baselineMatches": 434,
+        "articlesWithFindings": 405,
+        "totalFindings": 1128,
+        "categoryCounts": {
+          "qualification": 450,
+          "duplicate-lead": 177,
+          "abstract-language": 34,
+          "development-language": 217,
+          "table-density": 56,
+          "attribution": 7,
+          "long-sentence": 18,
+          "repetition": 78,
+          "dense-paragraph": 7,
+          "related-context": 83,
+          "terminology-variant": 1
+        },
+        "categoryArticles": {
+          "qualification": 263,
+          "duplicate-lead": 177,
+          "abstract-language": 32,
+          "development-language": 150,
+          "table-density": 56,
+          "attribution": 6,
+          "long-sentence": 18,
+          "repetition": 52,
+          "dense-paragraph": 5,
+          "related-context": 83,
+          "terminology-variant": 1
+        }
+      }
     },
     {
       "id": "ER03",
-      "status": "pending"
+      "status": "implemented-awaiting-exact-head-ci-and-visual-inspection",
+      "option": "C",
+      "pilotCount": 10
     },
     {
       "id": "ER04",
@@ -80,6 +118,6 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER03 proposal requires author approval after ER02 exact-head CI and corpus audit; explicit production release approval required",
-  "visualReview": "outstanding"
+  "approvalGate": "ER03 exact-head CI and visual review required before ER04; explicit production release approval required",
+  "visualReview": "CI baseline/candidate screenshots planned; human inspection outstanding"
 }

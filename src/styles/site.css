@@ -381,3 +381,44 @@ footer > div { flex-wrap: wrap; }
 .prose .historical-quotation blockquote p { margin:0; }
 .prose .historical-quotation figcaption { margin-top:.75rem; padding-top:.55rem; border-top:1px solid var(--line); font:normal .875rem/1.5 var(--sans); color:var(--muted); overflow-wrap:anywhere; }
 @media(max-width:899px) { .prose .historical-quotation { padding:.8rem; } .prose .historical-quotation blockquote { font-size:1.05rem; } }
+
+
+/* Phase VII ER03: controlled reading architecture. Original palette, binding,
+   source paragraphs, heading IDs, table cells and related-link graph retained. */
+.article-lead { min-width: 0; overflow-wrap: anywhere; }
+.article-lead > p { margin: 0; }
+.article-lead > .article-opening { font: inherit; }
+.article-lead > .article-standfirst + .article-opening {
+  margin-top: .8rem; padding-top: .75rem; border-top: 1px solid var(--line);
+}
+.article-layout[data-lead-mode="relocated"] .article-body > .prose > p:first-child,
+.article-layout[data-lead-mode="exact-repeat"] .article-body > .prose > p:first-child {
+  display: none; /* identical opening text is rendered above contents; no JS required */
+}
+.article-body .prose { line-height: 1.68; }
+.article-body .prose p { margin-block: .8em; }
+.article-body .prose > :first-child { margin-top: 0; }
+.article-contents li:not(.nested) > a { padding-block: .36rem; }
+.article-contents .nested > a { font-weight: 400; }
+.article-side dt { font-weight: 600; }
+.article-side dd, .article-body .prose table td { overflow-wrap: anywhere; }
+.article-side figcaption { line-height: 1.5; }
+.article-body .prose table { font-variant-numeric: tabular-nums; }
+.article-body .prose table th { border-bottom: 2px solid var(--rule); }
+.article-body .prose table caption { text-align: start; font-weight: 600; padding-block: .4rem; }
+.related-groups { display: grid; gap: .85rem; min-width: 0; }
+.related-group { min-width: 0; border-top: 1px solid var(--line); padding-top: .55rem; }
+.related-group h3 { margin: 0 0 .35rem; font: 600 1rem/1.4 var(--serif); }
+.related-group .related-links { margin-block: .15rem .35rem; columns: 1; }
+.related-group a { overflow-wrap: anywhere; }
+@media (min-width: 650px) {
+  .related-groups { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem 1.25rem; }
+}
+@media (max-width: 899px) {
+  .article-body .prose { line-height: 1.65; }
+  .article-contents li:not(.nested) > a { padding-block: .35rem; }
+}
+@media print {
+  .related-more { break-inside: auto; }
+  .related-group { break-inside: avoid; }
+}
