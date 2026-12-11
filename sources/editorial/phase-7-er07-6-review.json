@@ -125,8 +125,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions.",
+      "reviewedBlob": "afcd2496d079f3354d067efa16d35004b2ae566b",
+      "acceptance": {
+        "validatedHead": "83a249ca321ef4dc2a71ab6f468a7c7a12b432ce",
+        "ci": 379,
+        "runId": 48845582086,
+        "visualArtifactId": 16555786649,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 9 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, especially Powered Aviation and Dwarven Railways, and long desktop contents panels deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "remote-machinery-and-control",
@@ -218,8 +240,30 @@
         "immutableER03Pilot": false,
         "expansionLedgerRelationshipsPreserved": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions.",
+      "reviewedBlob": "75dabfeb381eabecf200b09cf2f6acefb0f40ea8",
+      "acceptance": {
+        "validatedHead": "83a249ca321ef4dc2a71ab6f468a7c7a12b432ce",
+        "ci": 379,
+        "runId": 48845582086,
+        "visualArtifactId": 16555786649,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 8 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, especially Powered Aviation and Dwarven Railways, and long desktop contents panels deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "weight-reduction-technology",
@@ -288,8 +332,30 @@
         "immutableER03Pilot": false,
         "expansionLedgerRelationshipsPreserved": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions.",
+      "reviewedBlob": "ee062cc62f02390d0ea9efc065eb41530383b0ea",
+      "acceptance": {
+        "validatedHead": "83a249ca321ef4dc2a71ab6f468a7c7a12b432ce",
+        "ci": 379,
+        "runId": 48845582086,
+        "visualArtifactId": 16555786649,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 7 headings and 0 prose tables. No blocking layout defect. Tall mobile infoboxes, especially Powered Aviation and Dwarven Railways, and long desktop contents panels deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "dwarven-railways",
@@ -400,8 +466,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions.",
+      "reviewedBlob": "2d54497b3c80f003d31931b17010f98242f5096e",
+      "acceptance": {
+        "validatedHead": "83a249ca321ef4dc2a71ab6f468a7c7a12b432ce",
+        "ci": 379,
+        "runId": 48845582086,
+        "visualArtifactId": 16555786649,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 9 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, especially Powered Aviation and Dwarven Railways, and long desktop contents panels deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "automobiles",
@@ -507,8 +595,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions.",
+      "reviewedBlob": "c1f239c4a61c13ca1067a7ff1317633dfd685ca8",
+      "acceptance": {
+        "validatedHead": "83a249ca321ef4dc2a71ab6f468a7c7a12b432ce",
+        "ci": 379,
+        "runId": 48845582086,
+        "visualArtifactId": 16555786649,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 8 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, especially Powered Aviation and Dwarven Railways, and long desktop contents panels deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "powered-aviation",
@@ -605,8 +715,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions.",
+      "reviewedBlob": "9b5907823a2e90a80905cbf077b18dad19fedbd8",
+      "acceptance": {
+        "validatedHead": "83a249ca321ef4dc2a71ab6f468a7c7a12b432ce",
+        "ci": 379,
+        "runId": 48845582086,
+        "visualArtifactId": 16555786649,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 9 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, especially Powered Aviation and Dwarven Railways, and long desktop contents panels deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "volume-engine",
@@ -677,8 +809,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions.",
+      "reviewedBlob": "717f0a42809154a84d9a0d71b7bd13a78460c169",
+      "acceptance": {
+        "validatedHead": "83a249ca321ef4dc2a71ab6f468a7c7a12b432ce",
+        "ci": 379,
+        "runId": 48845582086,
+        "visualArtifactId": 16555786649,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 3 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, especially Powered Aviation and Dwarven Railways, and long desktop contents panels deferred to ER11. Expanded views archived, not individually inspected."
+      }
     }
   ],
   "foundationPreservation": {
@@ -707,5 +861,16 @@
       "assessment": "Gnomish magical flight scales poorly; Archon hybrid propeller propulsion addresses larger operations. Civilian travel expensive, approximately twenty passengers described luxury scale rather than statutory ceiling; crop dusting potential rather than confirmed production; airships conventional lifting gases. Detailed Volume Engine internal proposal remains withheld; no additional design specifications."
     }
   ],
-  "limitations": "Source review complete; exact-head CI and rendered acceptance required. Original incomplete transcripts and unapproved Volume Engine component proposal retained in provenance. No new capabilities, mechanisms, routes, prices, performance figures, dates or canon amendments. Metadata, links, headings, tables, numerical information, chronology, atlas, pilots, validation scripts and original ledgers unchanged."
+  "limitations": "Seven articles accepted; expanded views not individually inspected. Existing provenance limits, unapproved Volume Engine component proposal and ER11 presentation follow-up remain.",
+  "acceptance": {
+    "head": "83a249ca321ef4dc2a71ab6f468a7c7a12b432ce",
+    "ci": 379,
+    "runId": 48845582086,
+    "visualArtifactId": 16555786649,
+    "screenshots": 56,
+    "directlyInspected": 28,
+    "articles": 7,
+    "automatedBrowserChecks": "passed",
+    "note": "All 28 default screenshots inspected in eight contact sheets; 28 expanded views archived but not individually inspected. Manifest: 53 headings, six prose tables. Archive contains 256 PNGs including 200 immutable comparative screenshots."
+  }
 }
