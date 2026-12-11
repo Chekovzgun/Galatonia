@@ -386,8 +386,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
       "id": "algonian-tri-city-kingdom",
@@ -2894,8 +2894,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
       "id": "dwarven-defensive-equipment",
@@ -3422,8 +3422,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
       "id": "golems",
@@ -4010,8 +4010,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
       "id": "lorraine-voltrune",
@@ -4262,8 +4262,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
       "id": "military-institutions",
@@ -4346,8 +4346,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
       "id": "misan-republic",
@@ -4910,8 +4910,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
       "id": "the-amalgamation",

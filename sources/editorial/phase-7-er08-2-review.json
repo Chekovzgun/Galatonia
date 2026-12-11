@@ -1,0 +1,729 @@
+{
+  "package": "ER08.2",
+  "option": "C",
+  "parent": "a34796042d702d3602f49ed9725a4f504fe6fa0a",
+  "approvedScope": [
+    "algonian-military-institutions",
+    "dwarven-communal-militias",
+    "gnomish-military-institutions",
+    "loretician-military-institutions",
+    "mesomaic-military-institutions",
+    "misan-military-institutions",
+    "thalassian-military-institutions"
+  ],
+  "articleCount": 7,
+  "articlesEdited": 7,
+  "passageCount": 14,
+  "historicalMappingCount": 79,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "algonian-military-institutions",
+      "path": "src/content/articles/algonian-military-institutions.md",
+      "baselineBlob": "10a37949cdce9edfa420266611b31ef8c9cce852",
+      "passages": [
+        {
+          "before": "Commercial and diplomatic relationships with the [Dwarven City-States](/Galatonia/articles/dwarven-city-states/) became increasingly established between 890 and 960 A.Di.",
+          "after": "Commercial and diplomatic relationships with the [Dwarven City-States](/Galatonia/articles/dwarven-city-states/) deepened between 890 and 960 A.Di.",
+          "rationale": "Use a direct verb consistent with event-120.",
+          "originalLine": 39,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The existence of foreign commissions does not establish the exclusive dependence of Algonian forces upon foreign manufacture.",
+          "after": "Foreign commissions alone do not establish that Algonian forces depend exclusively on foreign manufacture.",
+          "rationale": "Retain the procurement qualification in clearer prose.",
+          "originalLine": 49,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        },
+        {
+          "date": "790–842 A.Di.",
+          "title": "The Growth of Resistance in Arkos",
+          "id": "event-110"
+        },
+        {
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "id": "event-114"
+        },
+        {
+          "date": "853–900 A.Di.",
+          "title": "The First Archonal Reforms",
+          "id": "event-117"
+        },
+        {
+          "date": "890–960 A.Di.",
+          "title": "The Deepening of Algonian–Dwarven Relations",
+          "id": "event-120"
+        },
+        {
+          "date": "960–1040 A.Di.",
+          "title": "The Development of Algonian Specialised Forces",
+          "id": "event-124"
+        },
+        {
+          "date": "1734 A.Di.",
+          "title": "The Strengthening of Algonian–Dwarven Friendship",
+          "id": "event-188"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Canonical event 124 and attributed user summaries support specialised forces, limited territory/population, centralised procurement and domestic research, foreign commissions and modifications. No common military command or mutual-defence treaty inferred; no new classified programmes or named institutions. Original assistant descriptions not independently confirmed; original provenance preserved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved."
+    },
+    {
+      "id": "dwarven-communal-militias",
+      "path": "src/content/articles/dwarven-communal-militias.md",
+      "baselineBlob": "824a5772ef1b53f46aab57ccb29b7ddc64b67d5a",
+      "passages": [
+        {
+          "before": "constitute an important component of the defensive institutions maintained by",
+          "after": "form an important part of the defensive institutions maintained by",
+          "rationale": "Simplify the lead without changing institutional significance.",
+          "originalLine": 24,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The subsequent development of Dwarven industrial capacity and foreign commercial relationships created opportunities for military-industrial cooperation.",
+          "after": "The subsequent growth of Dwarven industrial capacity and foreign commercial relationships created opportunities for military-industrial cooperation.",
+          "rationale": "Reduce nominalisation while preserving the historical sequence and claim.",
+          "originalLine": 44,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "2900–2700 B.A.",
+          "title": "The First Dwarven Surface City-States",
+          "id": "event-025"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "1143–1176 A.Di.",
+          "title": "The Dwarven Gunpowder Mining Revolution",
+          "id": "event-133"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1644 A.Di.",
+          "title": "The Council of Commercial Neutrality",
+          "id": "event-178"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Existing Dwarven articles and attributed user summary support communal militia defence and autonomy. Council of Commercial Neutrality does not impose absolute neutrality or common military command. No universal recruiting rules, mutual-defence obligation, personnel counts or ranks invented. Complete original discussion not independently recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved."
+    },
+    {
+      "id": "gnomish-military-institutions",
+      "path": "src/content/articles/gnomish-military-institutions.md",
+      "baselineBlob": "e9b211cef923ffc8fe3565344d8e40f1733c1f5e",
+      "passages": [
+        {
+          "before": "This arrangement involved a particular Bloc rather than constituting the entry of the entire Cradle into the war as a principal belligerent.",
+          "after": "The alliance involved a particular Bloc; it did not make the entire Cradle a principal belligerent.",
+          "rationale": "Clarify the distinction between a Bloc and the wider political community.",
+          "originalLine": 34,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The forum provided a precedent for the later specialist Blocs of the Cradle Parliament.",
+          "after": "The forum served as a precedent for the later specialist Blocs of the Cradle Parliament.",
+          "rationale": "Use a direct verb without changing institutional succession.",
+          "originalLine": 26,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Existing repository synthesis and canonical events 056, 151, 154; no newly recovered full original transcript. War Bloc coordinates recommendations, not sovereign military authority. No central standing army, unified chain of command, ranks, personnel establishment or equipment allocation inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved."
+    },
+    {
+      "id": "loretician-military-institutions",
+      "path": "src/content/articles/loretician-military-institutions.md",
+      "baselineBlob": "c9c5cf938c08d488613f91df7b571d15bc4a39bb",
+      "passages": [
+        {
+          "before": "The **Loretician military institutions** are the armed institutions of the",
+          "after": "**Loretician military institutions** comprise the armed organisations of the",
+          "rationale": "Reduce repeated wording in the lead.",
+          "originalLine": 26,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its military development reflects the continued importance of magic alongside the growth of conventional industrial technology.",
+          "after": "Its military development reflects the continued importance of magic as conventional industrial technology developed.",
+          "rationale": "Simplify phrasing while retaining both traditions.",
+          "originalLine": 28,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original national article and attributed user summary support Mage Corps in lieu of infantry mortars, not absence of artillery. No Archon organisational arrangements transferred to Loreticia by analogy. No new hierarchy, personnel, grades, equipment allocations or dates. Original provisional artillery corps relationship remains in baseline, reserved for equipment article. War dates/outcomes checked directly against canonical events 140, 151, 154, 167 and 174; imperial foundation checked against 092. Complete original transcript not recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved."
+    },
+    {
+      "id": "mesomaic-military-institutions",
+      "path": "src/content/articles/mesomaic-military-institutions.md",
+      "baselineBlob": "0b6563fa0368ac83222e05cdfa26b438ee273d5f",
+      "passages": [
+        {
+          "before": "The Coastal Labour Legions were established in 74 A.Di. by Oceanic Mermaid rulers, preceding the formal foundation of the Matriarchy.",
+          "after": "Oceanic Mermaid rulers established the Coastal Labour Legions in 74 A.Di., before the formal foundation of the Matriarchy.",
+          "rationale": "Use active voice while preserving the date and pre-Matriarchy provenance.",
+          "originalLine": 43,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "These political ranks and succession procedures do not independently establish a corresponding modern military rank hierarchy.",
+          "after": "These political ranks and succession procedures do not, by themselves, establish a corresponding modern military rank hierarchy.",
+          "rationale": "Clarify the existing qualification without assigning military grades.",
+          "originalLine": 39,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "550–400 B.A.",
+          "title": "The Disturbance of the Deep",
+          "id": "event-049"
+        },
+        {
+          "date": "12–5 B.A.",
+          "title": "The Final Oceanic Campaigns",
+          "id": "event-059"
+        },
+        {
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations",
+          "id": "event-063"
+        },
+        {
+          "date": "74 A.Di.",
+          "title": "The Establishment of the Coastal Labour Legions",
+          "id": "event-066"
+        },
+        {
+          "date": "148 A.Di.",
+          "title": "The Human Arena Commands",
+          "id": "event-069"
+        },
+        {
+          "date": "318 A.Di.",
+          "title": "The Foundation of the Mesomaic Matriarchy",
+          "id": "event-077"
+        },
+        {
+          "date": "342 A.Di.",
+          "title": "The Vote of Pursuance",
+          "id": "event-078"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "947 A.Di.",
+          "title": "The Debate of the Worthy Challenger",
+          "id": "event-122"
+        },
+        {
+          "date": "1254 A.Di.",
+          "title": "The Mesomaic Coastal Defence Programme",
+          "id": "event-138"
+        },
+        {
+          "date": "1482 A.Di.",
+          "title": "The Mesomaic Military Review",
+          "id": "event-156"
+        },
+        {
+          "date": "1501–1530 A.Di.",
+          "title": "The Development of Hybrid Coastal Defences",
+          "id": "event-157"
+        },
+        {
+          "date": "1608 A.Di.",
+          "title": "The Mesomaic Coastal Settlement Reforms",
+          "id": "event-166"
+        },
+        {
+          "date": "1631 A.Di.",
+          "title": "The Question of Human Command",
+          "id": "event-176"
+        },
+        {
+          "date": "1656 A.Di.",
+          "title": "The Modernisation of the Mesomaic Fleet",
+          "id": "event-179"
+        },
+        {
+          "date": "1712 A.Di.",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "id": "event-185"
+        },
+        {
+          "date": "1760 A.Di.",
+          "title": "The Deepwater Security Assessment",
+          "id": "event-198"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Historical and institutional synthesis from canonical chronology and existing Mermaid articles, no additional direct user passage recovered. Pre-318 Oceanic institutions distinguished from later Matriarchy; preserve 74 A.Di. Legions, 148 Arena Commands, delegated Human authority not political sovereignty, 1712 Established Waters and defensive emphasis. Political ranks not modern military grades. No inferred fleet/service establishments, unchanged modern Legions roster or current wars."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved."
+    },
+    {
+      "id": "misan-military-institutions",
+      "path": "src/content/articles/misan-military-institutions.md",
+      "baselineBlob": "60b665533b67834ecaa99dfa1e436f957a79327b",
+      "passages": [
+        {
+          "before": "The Republic relies substantially upon mercenary forces for its military responsibilities, distinguishing its institutional arrangements from those of neighbouring powers with extensive standing armed forces.",
+          "after": "Mercenary forces undertake a substantial share of the Republic's military responsibilities, distinguishing its military institutions from those of neighbouring powers with extensive standing armed forces.",
+          "rationale": "Use a direct subject while retaining the comparative institutional claim.",
+          "originalLine": 23,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "These events demonstrate that relations vary among individual Matriarchies.",
+          "after": "Relations therefore vary among individual Matriarchies.",
+          "rationale": "Reduce indirect phrasing without changing the scope of local relationships.",
+          "originalLine": 51,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "3500–2900 B.A.",
+          "title": "The Growth of the Misantha Settlements",
+          "id": "event-020"
+        },
+        {
+          "date": "1100–950 B.A.",
+          "title": "The Misantha Passage Conflicts",
+          "id": "event-043"
+        },
+        {
+          "date": "45 B.A.",
+          "title": "The Misantha Crisis",
+          "id": "event-054"
+        },
+        {
+          "date": "751–760 A.Di.",
+          "title": "The Second Demonic Incursion",
+          "id": "event-106"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "762–810 A.Di.",
+          "title": "The Consolidation of the Misan Republic",
+          "id": "event-108"
+        },
+        {
+          "date": "783–816 A.Di.",
+          "title": "The Republican River Skirmishes",
+          "id": "event-109"
+        },
+        {
+          "date": "829 A.Di.",
+          "title": "The Confluence Trade Agreements",
+          "id": "event-112"
+        },
+        {
+          "date": "981–1014 A.Di.",
+          "title": "The River Wars of Three Currents",
+          "id": "event-125"
+        },
+        {
+          "date": "1757 A.Di.",
+          "title": "The Misantha Border Incidents",
+          "id": "event-196"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Canonical events 020, 054, 107, 108 and 196 inspected directly; early threats from River Mermaid packs and dangerous aquatic creatures explicitly recorded in event-020. Historical Paradisian mercenary influence preserved without inferring current political authority, total personnel, named companies, contract arrangements or government/contracted division. Thalassian autonomy and varied relationships retained. No new institutional or equipment specifications; original full conversation not independently recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved."
+    },
+    {
+      "id": "thalassian-military-institutions",
+      "path": "src/content/articles/thalassian-military-institutions.md",
+      "baselineBlob": "3eea8e66b9d7df235be8ba0936136c03c18e5012",
+      "passages": [
+        {
+          "before": "These arrangements demonstrate that cooperation between communities preceded the formal diplomatic recognition of the Concord.",
+          "after": "Cooperation between communities thus preceded the formal diplomatic recognition of the Concord.",
+          "rationale": "Replace abstract phrasing while retaining the sequence.",
+          "originalLine": 30,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "This recognition is not a verified founding date for either a standing army or the earliest River Mermaid territorial leagues.",
+          "after": "This recognition does not establish a founding date for either a standing army or the earliest River Mermaid territorial leagues.",
+          "rationale": "Retain the historical qualification in direct prose.",
+          "originalLine": 42,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "4800–4200 B.A.",
+          "title": "The Expansion of Regional Communities",
+          "id": "event-013"
+        },
+        {
+          "date": "1750–1550 B.A.",
+          "title": "The First Estuary Disputes",
+          "id": "event-036"
+        },
+        {
+          "date": "1100–950 B.A.",
+          "title": "The Misantha Passage Conflicts",
+          "id": "event-043"
+        },
+        {
+          "date": "45 B.A.",
+          "title": "The Misantha Crisis",
+          "id": "event-054"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "405–450 A.Di.",
+          "title": "The Riverine Alliance Period",
+          "id": "event-084"
+        },
+        {
+          "date": "503–529 A.Di.",
+          "title": "The Wars of the Broken Confluence",
+          "id": "event-090"
+        },
+        {
+          "date": "783–816 A.Di.",
+          "title": "The Republican River Skirmishes",
+          "id": "event-109"
+        },
+        {
+          "date": "829 A.Di.",
+          "title": "The Confluence Trade Agreements",
+          "id": "event-112"
+        },
+        {
+          "date": "981–1014 A.Di.",
+          "title": "The River Wars of Three Currents",
+          "id": "event-125"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1362 A.Di.",
+          "title": "The War of the Five Tributaries",
+          "id": "event-145"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1691–1703 A.Di.",
+          "title": "The Northern Tributary Conflicts",
+          "id": "event-183"
+        },
+        {
+          "date": "1738 A.Di.",
+          "title": "The Confluence Neutrality Disputes",
+          "id": "event-189"
+        },
+        {
+          "date": "1757 A.Di.",
+          "title": "The Misantha Border Incidents",
+          "id": "event-196"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Canonical synthesis and existing Thalassian/River Mermaid sources, not complete original transcript. 1 B.A. diplomatic recognition not founding of standing army or earliest leagues; Assembly negotiation not sovereign command. No universal defence obligation, military hierarchy, equipment distribution, Mesomaic institutional transfer or present conflict inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "a34796042d702d3602f49ed9725a4f504fe6fa0a",
+    "ci": 383,
+    "runId": 48850766184,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Algonian and Dwarven institutional autonomy",
+      "assessment": "Preserve tri-city sovereignty, commercial relationships and independent Dwarven city-states; no common command or obligations inferred."
+    },
+    {
+      "topic": "Gnomish and Loretician institutions",
+      "assessment": "Preserve War Bloc advisory role and War Munition Bloc's separate involvement; retain Mage Corps and imperial/noble authority distinctions without deriving new hierarchy or technical detail."
+    },
+    {
+      "topic": "Mesomaic, Misan and Thalassian authority",
+      "assessment": "Preserve delegated Human military authority versus political sovereignty; historical mercenary influence versus unconfirmed present command arrangements; autonomous Matriarchies and limits of collective authority."
+    }
+  ],
+  "limitations": "Source review complete, exact-head CI and rendered acceptance pending. Original complete military transcripts not independently recovered; withheld proposals remain withheld. All text outside fourteen recorded nontechnical passages preserved verbatim; no new operational or technical content. National Phase V sources, original provenance, chronology, atlas, immutable pilots and validation scripts untouched."
+}

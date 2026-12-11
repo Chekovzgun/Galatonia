@@ -517,13 +517,23 @@
           "ci": 382,
           "runId": 48848588607,
           "visualArtifactId": 16555719969,
-          "acceptedArticles": 5
+          "acceptedArticles": 5,
+          "acceptanceRecordValidation": {
+            "head": "a34796042d702d3602f49ed9725a4f504fe6fa0a",
+            "ci": 383,
+            "runId": 48850766184,
+            "conclusion": "success"
+          }
         },
         {
           "id": "ER08.2",
           "title": "Non-Archonian military institutions",
           "articles": 7,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-2-review.json",
+          "sourceReviewedArticles": 7,
+          "sourceChanges": 7,
+          "retainedPassages": 14
         },
         {
           "id": "ER08.3",
@@ -645,8 +655,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER08.1 accepted; verify acceptance-record CI and obtain checkpoint authorisation for ER08.2 before source edits; explicit production release approval required",
-  "visualReview": "ER03–ER07 and ER08.1 accepted; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 119,
-  "articlesEdited": 111
+  "approvalGate": "Verify ER08.2 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER07 and ER08.1 accepted; ER08.2 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 126,
+  "articlesEdited": 118
 }

@@ -23,9 +23,9 @@ related:
   - loretician-artillery-and-military-magic
   - loretician-military-detection-systems
 ---
-The **Loretician military institutions** are the armed institutions of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Their distinctive character arises from the integration of magical specialists and magically enhanced equipment into conventional military formations. The Mage Corps occupies a prominent position within this tradition.
+**Loretician military institutions** comprise the armed organisations of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Their distinctive character arises from the integration of magical specialists and magically enhanced equipment into conventional military formations. The Mage Corps occupies a prominent position within this tradition.
 
-The Empire is a predominantly Elven civilisation in which mages are highly respected. Its military development reflects the continued importance of magic alongside the growth of conventional industrial technology.
+The Empire is a predominantly Elven civilisation in which mages are highly respected. Its military development reflects the continued importance of magic as conventional industrial technology developed.
 
 ## Institutional origins
 

@@ -36,11 +36,11 @@ The Quintessa, Hexadoras, Quadridoras and Matriarchs constitute the established 
 
 The [Vote of Pursuance](/Galatonia/history/#event-078), institutionalised in 342 A.Di., regulates challenges for higher political office. It preserves martial succession while limiting destabilising contests.
 
-These political ranks and succession procedures do not independently establish a corresponding modern military rank hierarchy. Standard military command appointments, personnel establishments and administrative subdivisions remain unconfirmed.
+These political ranks and succession procedures do not, by themselves, establish a corresponding modern military rank hierarchy. Standard military command appointments, personnel establishments and administrative subdivisions remain unconfirmed.
 
 ## Coastal Labour Legions and Human command
 
-The Coastal Labour Legions were established in 74 A.Di. by Oceanic Mermaid rulers, preceding the formal foundation of the Matriarchy. Their [establishment](/Galatonia/history/#event-066) formalised coastal labour and military institutions. Conquered Humans were organised into formal labour and military formations that administered terrestrial possessions and provided manpower for coastal operations. This reduced the requirement for Mermaids to remain permanently ashore.
+Oceanic Mermaid rulers established the Coastal Labour Legions in 74 A.Di., before the formal foundation of the Matriarchy. Their [establishment](/Galatonia/history/#event-066) formalised coastal labour and military institutions. Conquered Humans were organised into formal labour and military formations that administered terrestrial possessions and provided manpower for coastal operations. This reduced the requirement for Mermaids to remain permanently ashore.
 
 The [Human Arena Commands](/Galatonia/history/#event-069) of 148 A.Di. marked the advancement of accomplished Human captives into positions of significant military responsibility. Their authority remained subordinate to Mermaid political authorities.
 
