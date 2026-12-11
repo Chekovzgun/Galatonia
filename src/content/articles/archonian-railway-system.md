@@ -1,7 +1,7 @@
 ---
 title: "Archonian Railway System"
 summary: "The public and private railway operations forming the national passenger and freight backbone of the Archon Sphere."
-section: technology
+section: magic-technology
 status: canon
 infobox:
   "Civilisation": "Archon Sphere"

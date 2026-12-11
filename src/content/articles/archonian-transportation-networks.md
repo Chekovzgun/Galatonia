@@ -1,7 +1,7 @@
 ---
 title: "Archonian Transportation Networks"
 summary: "The multimodal civilian transportation system and functional regional corridors of the Archon Sphere."
-section: technology
+section: magic-technology
 status: canon
 infobox:
   "Civilisation": "Archon Sphere"

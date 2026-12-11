@@ -1,7 +1,7 @@
 ---
 title: "Archonian Inland Commerce"
 summary: "Civilian inland shipping, river freight and commercial exchange through the Sphere's waterways."
-section: technology
+section: magic-technology
 status: canon
 infobox:
   "Civilisation": "Archon Sphere"

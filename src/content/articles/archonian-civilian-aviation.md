@@ -1,7 +1,7 @@
 ---
 title: "Archonian Civilian Aviation"
 summary: "Premium commercial passenger aviation, urgent freight and specialised civilian flight in the Archon Sphere."
-section: technology
+section: magic-technology
 status: canon
 infobox:
   "Civilisation": "Archon Sphere"
