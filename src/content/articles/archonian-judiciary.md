@@ -39,6 +39,25 @@ The hierarchy forms a single national judiciary rather than separate sovereign t
 
 The Supreme Court interprets the constitution, reviews government action against constitutional requirements and enforces constitutional protections. The Council retains legislative authority and its established constitutional voting thresholds; judicial review concerns the conformity of government action with the constitution rather than the transfer of legislative power to judges.
 
+## Supreme Court leadership and procedure
+
+The Supreme Court elects a Chief Justice and Deputy Chief Justice from among its fifteen judges. Each leadership appointment requires at least ten affirmative votes of the fifteen judges. Both serve four-year leadership terms within their existing twelve-year judicial appointments and must belong to different recognised racial communities. Neither possesses greater judicial voting weight or a casting vote.
+
+The Chief Justice presides over the court and coordinates judicial administration. The Deputy Chief Justice assists and assumes presiding responsibilities when necessary. Neither the Chief Justice nor the Matriarch Council may dictate the content of another judge's ruling.
+
+The court operates through flexible appellate panels and constitutional plenary proceedings rather than permanent appellate and constitutional chambers. Ordinary appeals are heard by rotating five-judge panels, with one judge from each recognised racial community. Constitutional interpretation is heard in plenary by the unified court.
+
+| Matter | Procedure |
+| --- | --- |
+| Ordinary appellate panels | Five judges, one from each recognised racial community |
+| Appellate judgment | At least three affirmative votes |
+| Constitutional interpretation | Plenary proceedings |
+| Plenary quorum | Ten eligible judges, including all five recognised racial communities |
+| Plenary judgment | At least eight affirmative votes |
+| Invalidation of unconstitutional legislation | At least ten affirmative votes |
+
+Judges may issue majority, concurring and dissenting opinions. Panel membership rotates rather than forming permanent racial or professional factions. The plenary quorum permits proceedings without every authorised judge present, provided its numerical and community requirements are met. Detailed recusal procedures and judicial remedies remain unspecified.
+
 ## Relationship with legal administration
 
 The Department of Justice administers legal services, public prosecution and correctional institutions, but does not exercise adjudicative authority. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) performs civilian policing separately from the courts. These distinctions preserve the independence of judicial decisions from the bodies responsible for administration, investigation and prosecution.
@@ -85,4 +104,4 @@ The Commission elects its Chief Commissioner and Deputy Chief Commissioner inter
 
 The Commission maintains professional qualifications and ethical standards, investigates allegations of judicial misconduct and refers serious cases to an independent disciplinary process. It appoints and promotes subordinate judges and nominates Supreme Court candidates. Commissioners cannot participate in decisions concerning their own judicial appointments. The Archon, serving councillors and departmental officials exercising executive authority cannot concurrently serve on the Commission. It cannot direct or reverse judicial rulings or determine individual case outcomes.
 
-The Commission's specific eligible nominating institutions, eligibility review administration, remaining internal procedures and detailed disciplinary powers, Supreme Court confirmation threshold, court leadership and voting procedures, grounds and procedures for removal and discipline, specialised chambers, detailed review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.
+The Commission's specific eligible nominating institutions, eligibility review administration, remaining internal procedures and detailed disciplinary powers, Supreme Court confirmation threshold, remaining court leadership and procedural details, grounds and procedures for removal and discipline, detailed recusal and review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.

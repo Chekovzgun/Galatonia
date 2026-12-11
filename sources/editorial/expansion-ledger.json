@@ -4787,6 +4787,10 @@
         {
           "source": "Author approval, AS02.16.7",
           "decision": "Option C: Commission internally elects Chief and Deputy Chief Commissioners from existing fifteen members, three-year leadership terms within six-year non-renewable membership, different racial communities, one vote each and no casting vote. Ordinary administrative decisions require 8 of 15; subordinate judicial appointments/promotions, Supreme Court nominations, serious misconduct referrals and leadership elections require 10 of 15. Quorum ten eligible commissioners including at least one from each of five recognised communities; recusals and vacancies do not reduce thresholds. Permanent non-voting Secretariat handles records, examinations, applications and correspondence; Chief coordinates without unilateral appointment authority."
+        },
+        {
+          "source": "Author approval, AS02.16.8",
+          "decision": "Option C: unified Supreme Court uses rotating five-judge appellate panels, one judge from each recognised racial community, with at least three affirmative votes for judgment; constitutional interpretation in plenary with quorum ten eligible judges including all five communities, at least eight affirmative votes for plenary judgment and ten to invalidate unconstitutional legislation. Chief Justice and Deputy Chief Justice elected internally by at least ten of fifteen judges, four-year leadership terms within existing twelve-year judicial appointments, different communities, equal voting weight and no casting vote. Chief presides and coordinates administration; Deputy assists and presides when necessary. Majority, concurring and dissenting opinions permitted; no direction of other judges' rulings by Chief or Council."
         }
       ],
       "withheld": [
@@ -5028,10 +5032,14 @@
         {
           "source": "Author approval, AS02.16.7",
           "decision": "Option C: Commission internally elects Chief and Deputy Chief Commissioners from existing fifteen members, three-year leadership terms within six-year non-renewable membership, different racial communities, one vote each and no casting vote. Ordinary administrative decisions require 8 of 15; subordinate judicial appointments/promotions, Supreme Court nominations, serious misconduct referrals and leadership elections require 10 of 15. Quorum ten eligible commissioners including at least one from each of five recognised communities; recusals and vacancies do not reduce thresholds. Permanent non-voting Secretariat handles records, examinations, applications and correspondence; Chief coordinates without unilateral appointment authority."
+        },
+        {
+          "source": "Author approval, AS02.16.8",
+          "decision": "Option C: unified Supreme Court uses rotating five-judge appellate panels, one judge from each recognised racial community, with at least three affirmative votes for judgment; constitutional interpretation in plenary with quorum ten eligible judges including all five communities, at least eight affirmative votes for plenary judgment and ten to invalidate unconstitutional legislation. Chief Justice and Deputy Chief Justice elected internally by at least ten of fifteen judges, four-year leadership terms within existing twelve-year judicial appointments, different communities, equal voting weight and no casting vote. Chief presides and coordinates administration; Deputy assists and presides when necessary. Majority, concurring and dissenting opinions permitted; no direction of other judges' rulings by Chief or Council."
         }
       ],
       "withheld": [
-        "Specific eligible commissioner nominating institutions, eligibility review administration and remaining internal procedures, detailed qualifications, Supreme Court confirmation threshold, court leadership and voting procedures, detailed removal and discipline, retirement requirements, staggering, vacancies and incomplete terms, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
+        "Supreme Court confirmation threshold, detailed recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, detailed discipline and removal, specific eligible commissioner nominating organisations, eligibility review administration, prosecutorial independence, civil rights, military justice, foundation dates and historical implementation remain open."
       ]
     },
     "judicial-appointments-commission": {
@@ -5056,10 +5064,14 @@
         {
           "source": "Author approval, AS02.16.7",
           "decision": "Option C: Commission internally elects Chief and Deputy Chief Commissioners from existing fifteen members, three-year leadership terms within six-year non-renewable membership, different racial communities, one vote each and no casting vote. Ordinary administrative decisions require 8 of 15; subordinate judicial appointments/promotions, Supreme Court nominations, serious misconduct referrals and leadership elections require 10 of 15. Quorum ten eligible commissioners including at least one from each of five recognised communities; recusals and vacancies do not reduce thresholds. Permanent non-voting Secretariat handles records, examinations, applications and correspondence; Chief coordinates without unilateral appointment authority."
+        },
+        {
+          "source": "Author approval, AS02.16.8",
+          "decision": "Option C: unified Supreme Court uses rotating five-judge appellate panels, one judge from each recognised racial community, with at least three affirmative votes for judgment; constitutional interpretation in plenary with quorum ten eligible judges including all five communities, at least eight affirmative votes for plenary judgment and ten to invalidate unconstitutional legislation. Chief Justice and Deputy Chief Justice elected internally by at least ten of fifteen judges, four-year leadership terms within existing twelve-year judicial appointments, different communities, equal voting weight and no casting vote. Chief presides and coordinates administration; Deputy assists and presides when necessary. Majority, concurring and dissenting opinions permitted; no direction of other judges' rulings by Chief or Council."
         }
       ],
       "withheld": [
-        "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, leadership succession and re-election arrangements, vacancies, staggering, lawful removal and detailed disciplinary powers, Supreme Court confirmation threshold and leadership, court procedures, civil rights, military justice, foundation date and historical stages remain open."
+        "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, leadership succession and re-election arrangements, vacancies, staggering, lawful removal and detailed disciplinary powers, Supreme Court confirmation threshold and remaining court procedures, civil rights, military justice, foundation date and historical stages remain open."
       ]
     }
   },
@@ -6466,6 +6478,24 @@
       ],
       "withheld": [
         "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, leadership succession and re-election arrangements, vacancies, staggering, lawful removal and detailed disciplinary powers, Supreme Court confirmation threshold and leadership, court procedures, civil rights, military justice, foundation date and historical stages remain open."
+      ]
+    },
+    "AS02.16.8": {
+      "newArticles": [],
+      "revisedArticles": [
+        "archonian-judiciary",
+        "matriarch-council",
+        "archon-sphere",
+        "judicial-appointments-commission"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.16.8",
+          "decision": "Option C: unified Supreme Court uses rotating five-judge appellate panels, one judge from each recognised racial community, with at least three affirmative votes for judgment; constitutional interpretation in plenary with quorum ten eligible judges including all five communities, at least eight affirmative votes for plenary judgment and ten to invalidate unconstitutional legislation. Chief Justice and Deputy Chief Justice elected internally by at least ten of fifteen judges, four-year leadership terms within existing twelve-year judicial appointments, different communities, equal voting weight and no casting vote. Chief presides and coordinates administration; Deputy assists and presides when necessary. Majority, concurring and dissenting opinions permitted; no direction of other judges' rulings by Chief or Council."
+        }
+      ],
+      "withheld": [
+        "Supreme Court confirmation threshold, detailed recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, detailed discipline and removal, specific eligible commissioner nominating organisations, eligibility review administration, prosecutorial independence, civil rights, military justice, foundation dates and historical implementation remain open."
       ]
     }
   }
