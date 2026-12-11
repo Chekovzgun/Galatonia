@@ -1,0 +1,92 @@
+{
+  "baseline": "b0f95432d6768895f166d1eb5d5e3e3c4eca2ea1",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS02.20 Option C",
+      "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
+    }
+  ],
+  "approvedOption": "C",
+  "jurisdiction": [
+    [
+      "Minor disciplinary violations",
+      "Military commanders"
+    ],
+    [
+      "Serious service offences",
+      "Military courts"
+    ],
+    [
+      "Ordinary civilian criminal offences",
+      "Civilian judiciary"
+    ],
+    [
+      "Constitutional disputes",
+      "Civilian judiciary"
+    ],
+    [
+      "Appeals from military courts",
+      "Designated civilian appellate courts"
+    ]
+  ],
+  "sanctions": [
+    [
+      "Formal reprimand",
+      "Command"
+    ],
+    [
+      "Additional lawful duties",
+      "Command"
+    ],
+    [
+      "Restriction of privileges",
+      "Command"
+    ],
+    [
+      "Temporary restriction of leave",
+      "Command"
+    ],
+    [
+      "Reduction in rank",
+      "Designated military authority under formal procedures"
+    ],
+    [
+      "Punitive discharge",
+      "Military court"
+    ],
+    [
+      "Criminal imprisonment",
+      "Competent court"
+    ]
+  ],
+  "professionalMilitaryJudges": true,
+  "citizenJuries": false,
+  "civilianAppellateOversight": true,
+  "constitutionalOversight": true,
+  "commandCriminalImprisonment": false,
+  "commandVerdictDirection": false,
+  "ghqJudicialInterference": false,
+  "duplicateCriminalPunishment": false,
+  "manifestlyUnlawfulOrdersMustBeRefused": true,
+  "rankConfersImmunity": false,
+  "wartimeConstitutionalProtections": true,
+  "capitalPunishmentPolicyResolved": false,
+  "newArticles": [
+    "archonian-military-justice"
+  ],
+  "revisedArticles": [
+    "archon-armed-forces",
+    "archon-general-headquarters",
+    "archonian-judiciary",
+    "archonian-public-prosecution-service",
+    "constitutional-rights-of-the-archon-sphere",
+    "archon-military-personnel-and-recruitment",
+    "archon-sphere"
+  ],
+  "withheld": [
+    "Military judge appointments, composition, precise disciplinary limits, jurisdiction allocation, appellate routes and wartime procedure remain statutory matters; historical adoption dates unspecified.",
+    "Previously unresolved judicial capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

@@ -448,7 +448,8 @@
         "archon-land-forces-training-establishments",
         "archon-military-honours-and-decorations",
         "archon-campaign-and-service-medals",
-        "lorraine-voltrune"
+        "lorraine-voltrune",
+        "archonian-military-justice"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -463,6 +464,10 @@
         {
           "source": "Existing A02–A06 articles and master chronology",
           "decision": "Professional merit, abolition of purchased commissions, racial equality and GHQ personnel oversight preserved."
+        },
+        {
+          "source": "Author approval, consolidated AS02.20 Option C",
+          "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
         }
       ],
       "withheld": [
@@ -5110,7 +5115,8 @@
         "archonian-public-prosecution-service",
         "archonian-correctional-service",
         "constitutional-rights-of-the-archon-sphere",
-        "archonian-citizenship-and-legal-identity"
+        "archonian-citizenship-and-legal-identity",
+        "archonian-military-justice"
       ],
       "workPackage": "AS02.16.1 — independent unified judiciary",
       "sources": [
@@ -5185,6 +5191,10 @@
         {
           "source": "Author approval, consolidated AS02.19 Option C",
           "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+        },
+        {
+          "source": "Author approval, consolidated AS02.20 Option C",
+          "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
         }
       ],
       "withheld": [
@@ -5267,7 +5277,8 @@
         "archon-sphere",
         "directorate-of-state-intelligence",
         "matriarch-council",
-        "archonian-correctional-service"
+        "archonian-correctional-service",
+        "archonian-military-justice"
       ],
       "workPackage": "AS02.17.1 — administratively situated, professionally independent public prosecution",
       "sources": [
@@ -5294,6 +5305,10 @@
         {
           "source": "Author approval, consolidated AS02.17 completion package; recoverable AS02.17.6 Option C proposal",
           "decision": "Judicially authorised conditional release: professional Parole Review Board within ACS assesses and recommends; court retains final authority. Eligibility considerations: minimum custody, conduct, rehabilitation, public safety, reintegration prospects, victim representations; eligibility does not guarantee release. Conditional liberty under ACS supervision, lawful proportionate individual conditions, judicial determination of violations and possible revocation, no race-alone eligibility determination or administrative sentence extension. Preserve prior approved criminal justice framework."
+        },
+        {
+          "source": "Author approval, consolidated AS02.20 Option C",
+          "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
         }
       ],
       "withheld": [
@@ -5338,7 +5353,8 @@
         "great-settlement",
         "archonian-electoral-system",
         "judicial-appointments-commission",
-        "archonian-citizenship-and-legal-identity"
+        "archonian-citizenship-and-legal-identity",
+        "archonian-military-justice"
       ],
       "workPackage": "AS02.18 — constitutional rights and civil liberties",
       "sources": [
@@ -5349,6 +5365,10 @@
         {
           "source": "Author approval, consolidated AS02.19 Option C",
           "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+        },
+        {
+          "source": "Author approval, consolidated AS02.20 Option C",
+          "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
         }
       ],
       "withheld": [
@@ -5376,6 +5396,30 @@
       "withheld": [
         "Dual nationality, mixed-ancestry classification, species-specific legal adulthood, statutory residence periods and detailed eligibility, historical adoption dates and procedural implementation remain unspecified.",
         "Previously unresolved capital punishment and prison labour policy remain unchanged."
+      ]
+    },
+    "archonian-military-justice": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archonian-judiciary",
+        "archonian-public-prosecution-service",
+        "constitutional-rights-of-the-archon-sphere",
+        "archon-military-personnel-and-recruitment",
+        "archon-sphere"
+      ],
+      "workPackage": "AS02.20 — integrated military justice",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.20 Option C",
+          "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
+        }
+      ],
+      "withheld": [
+        "Military judge appointments, composition, precise disciplinary limits, jurisdiction allocation, appellate routes and wartime procedure remain statutory matters; historical adoption dates unspecified.",
+        "Previously unresolved judicial capital punishment and prison labour remain unresolved."
       ]
     }
   },
@@ -7004,6 +7048,30 @@
       "withheld": [
         "Dual nationality, mixed-ancestry classification, species-specific legal adulthood, statutory residence periods and detailed eligibility, historical adoption dates and procedural implementation remain unspecified.",
         "Previously unresolved capital punishment and prison labour policy remain unchanged."
+      ]
+    },
+    "AS02.20": {
+      "newArticles": [
+        "archonian-military-justice"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archonian-judiciary",
+        "archonian-public-prosecution-service",
+        "constitutional-rights-of-the-archon-sphere",
+        "archon-military-personnel-and-recruitment",
+        "archon-sphere"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.20 Option C",
+          "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
+        }
+      ],
+      "withheld": [
+        "Military judge appointments, composition, precise disciplinary limits, jurisdiction allocation, appellate routes and wartime procedure remain statutory matters; historical adoption dates unspecified.",
+        "Previously unresolved judicial capital punishment and prison labour remain unresolved."
       ]
     }
   }

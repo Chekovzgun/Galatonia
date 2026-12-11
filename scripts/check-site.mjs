@@ -2841,3 +2841,23 @@ assert.match(as0219,/Decisions concerning nationality and legal status remain su
 for(const id of as0219Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-citizenship-and-legal-identity/'));
 assert.equal(as0219Record.masterTimelineChanges,0);
 assert.equal(as0219Record.atlasChanges,0);
+
+// AS02.20 — integrated military justice.
+const as0220=await sourceArticle('archonian-military-justice');
+const as0220Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-military-justice.json',import.meta.url),'utf8'));
+assert.equal(as0220Record.approvedOption,'C');
+assert.equal(as0220Record.jurisdiction.length,5);
+assert.equal(as0220Record.sanctions.length,7);
+for(const row of [...as0220Record.jurisdiction,...as0220Record.sanctions])assert.ok(as0220.includes('| '+row.join(' | ')+' |'));
+for(const key of ['professionalMilitaryJudges','civilianAppellateOversight','constitutionalOversight','manifestlyUnlawfulOrdersMustBeRefused','wartimeConstitutionalProtections'])assert.equal(as0220Record[key],true);
+for(const key of ['citizenJuries','commandCriminalImprisonment','commandVerdictDirection','ghqJudicialInterference','duplicateCriminalPunishment','rankConfersImmunity','capitalPunishmentPolicyResolved'])assert.equal(as0220Record[key],false);
+assert.match(as0220,/Military service does not confer immunity from civilian criminal law/);
+assert.match(as0220,/cannot direct verdicts, reverse lawful judgments or interfere with judicial proceedings/);
+assert.match(as0220,/Commanders cannot independently impose criminal imprisonment or dictate the verdict of a military court/);
+assert.match(as0220,/professionally qualified military judges rather than citizen juries/);
+assert.match(as0220,/refuse manifestly unlawful orders/);
+assert.match(as0220,/Military rank does not confer immunity from criminal responsibility/);
+assert.match(as0220,/Torture, arbitrary execution and slavery remain prohibited during war/);
+for(const id of as0220Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-military-justice/'));
+assert.equal(as0220Record.masterTimelineChanges,0);
+assert.equal(as0220Record.atlasChanges,0);

@@ -22,6 +22,7 @@ related:
   - archonian-correctional-service
   - constitutional-rights-of-the-archon-sphere
   - archonian-citizenship-and-legal-identity
+  - archonian-military-justice
 ---
 The **Archonian judiciary** is the independent unified national court system of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It culminates in a Supreme Court with authority over ordinary appeals and constitutional interpretation. Courts exercise adjudicative authority distinct from the legislative functions of the [Matriarch Council](/Galatonia/articles/matriarch-council/) and the executive responsibilities of the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/).
 
@@ -106,6 +107,8 @@ The Archon Sphere maintains a uniform statutory sentencing framework applicable 
 | Life imprisonment | Indefinite incarceration for particularly serious offences |
 
 Judges must provide reasons for their sentences, which remain subject to lawful appellate review. Neither prosecutors nor correctional authorities may independently increase a judicial sentence. The Parole Review Board of the Archonian Correctional Service assesses eligibility and recommends conditional release; the competent court retains final authority over release and judicial determination of alleged violations, including possible revocation. Parole does not cancel a judicial sentence. Precise statutory sentencing ranges, treatment of lifespan disparities, minimum parole eligibility periods, life imprisonment review and the question of capital punishment remain unspecified.
+
+The integrated framework of [Archonian military justice](/Galatonia/articles/archonian-military-justice/) provides professional military adjudication of serious service offences, with designated civilian appellate courts reviewing military judgments and the civilian judiciary retaining ordinary criminal jurisdiction and constitutional oversight. The existing Supreme Court constitutional powers and voting thresholds remain unchanged.
 
 ## Judicial appointments and independence
 

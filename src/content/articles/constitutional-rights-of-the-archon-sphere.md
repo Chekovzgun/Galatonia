@@ -20,6 +20,7 @@ related:
   - archonian-electoral-system
   - judicial-appointments-commission
   - archonian-citizenship-and-legal-identity
+  - archonian-military-justice
 ---
 The **constitutional rights of the Archon Sphere** distinguish individual legal equality from collective constitutional representation. The [Archon Sphere](/Galatonia/articles/archon-sphere/) is a multiracial constitutional republic with guaranteed communal representation, shaped by the abolition of hereditary racial caste privilege following the [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. Its contemporary constitutional order protects individual rights without abolishing the constitutionally guaranteed representation of its constituent peoples.
 
@@ -64,6 +65,8 @@ Torture, arbitrary execution, slavery and restoration of hereditary racial caste
 ## Judicial remedies
 
 Citizens and other persons possessing applicable legal rights may challenge unlawful government action before the independent [Archonian judiciary](/Galatonia/articles/archonian-judiciary/). Courts may order remedies within their lawful jurisdiction, including release from unlawful detention, compensation where legally justified and cessation of unlawful administrative action. The Supreme Court retains its established constitutional review powers and voting thresholds.
+
+Under [Archonian military justice](/Galatonia/articles/archonian-military-justice/), military personnel retain fundamental constitutional protections, including the presumption of innocence, legal representation, protection against coerced confessions and lawful appeals. Wartime deployment does not remove the prohibitions against torture, arbitrary execution or slavery.
 
 ## Constitutional character
 

@@ -88,6 +88,7 @@ related:
   - archonian-correctional-service
   - constitutional-rights-of-the-archon-sphere
   - archonian-citizenship-and-legal-identity
+  - archonian-military-justice
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -262,6 +263,8 @@ The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) are an
 ### Aerial forces
 
 The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) administer military aviation as a distinct service, drawing upon the Sphere's hybrid propeller-driven aviation industry. Its historical development was accelerated by the Air War of 1616 A.Di. The service encompasses flying formations and the associated technical, airfield and training establishments under GHQ coordination.
+
+The Armed Forces operate under an integrated system of [Archonian military justice](/Galatonia/articles/archonian-military-justice/), with professional military courts adjudicating serious service offences, limited command discipline and independent civilian appellate and constitutional oversight. Military service does not confer immunity from civilian criminal law.
 
 ## Military premises
 
