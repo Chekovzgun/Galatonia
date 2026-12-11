@@ -89,8 +89,6 @@ Artificial [mana containers](/Galatonia/articles/mana-containers/) enable more a
 
 The presence of mana does not remove the need for an energy supply. Charging a container from ambient mana is slow; direct mage charging draws upon finite personal reserves, and extraction diminishes the concentration of natural [ley lines](/Galatonia/articles/ley-lines/). These limitations explain why magical equipment and conventional machinery coexist instead of one simply replacing the other. An inscription retains a prepared magical effect, whereas a container supplies the mana necessary to activate or sustain it.
 
-Conventional and magical machinery coexist.
-
 ### Mana regulation and weight reduction
 
 *Further information: [Mana Containers](/Galatonia/articles/mana-containers/), [Weight-Reduction Technology](/Galatonia/articles/weight-reduction-technology/)*

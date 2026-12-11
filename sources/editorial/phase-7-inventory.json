@@ -2930,8 +2930,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-4-review.json"
     },
     {
       "id": "dwarven-railways",
@@ -3122,7 +3122,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-3-review.json"
     },
     {
@@ -3230,7 +3230,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-3-review.json"
     },
     {
@@ -3266,8 +3266,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-4-review.json"
     },
     {
       "id": "fx-08-feather",
@@ -3398,8 +3398,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-4-review.json"
     },
     {
       "id": "gnomish-military-golems",
@@ -3650,7 +3650,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-3-review.json"
     },
     {
@@ -3674,8 +3674,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-4-review.json"
     },
     {
       "id": "inked-magic",
@@ -3686,7 +3686,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-3-review.json"
     },
     {
@@ -3902,8 +3902,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-4-review.json"
     },
     {
       "id": "levina-lorkurt",
@@ -4202,8 +4202,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-4-review.json"
     },
     {
       "id": "mermaid-historical-chronology",
@@ -4454,8 +4454,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-4-review.json"
     },
     {
       "id": "paradisian-pantheon",
@@ -4742,8 +4742,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-4-review.json"
     },
     {
       "id": "second-arkos-civil-war",

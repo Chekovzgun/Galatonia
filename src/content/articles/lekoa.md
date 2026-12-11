@@ -93,7 +93,7 @@ The three ancestral traditions consequently coexist within contemporary Dwarven 
 
 However, an individual's ancestral discipline generally remains the most compatible with their natural capabilities.
 
-The distinction between Lekoa ancestry and the practice of Composite Smithing is therefore important when describing contemporary Dwarven industry.
+Lekoa ancestry and the practice of Composite Smithing are therefore distinct when describing contemporary Dwarven industry.
 
 ## Relationship with other smithing traditions
 
@@ -115,4 +115,4 @@ Its continued reliance upon intuitive craftsmanship distinguishes Dwarven manufa
 
 Industrial advancement has expanded the scale and efficiency of Dwarven production without eliminating the requirement for individual smiths.
 
-The Lekoa tradition represents the continued importance of specialised ancestral craftsmanship within a technologically advancing civilisation.
+The Lekoa tradition illustrates the continued importance of specialised ancestral craftsmanship within a technologically advancing civilisation.

@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 84,
-  "articlesRemaining": 350,
+  "articlesFullyReviewed": 88,
+  "articlesRemaining": 346,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -412,17 +412,26 @@
           "id": "ER07.3",
           "title": "Established magical disciplines",
           "articles": 4,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er07-3-review.json",
           "sourceReviewedArticles": 4,
           "sourceChanges": 4,
-          "retainedPassages": 8
+          "retainedPassages": 8,
+          "head": "96ca3cf0ee058c3b1aaa97e22422f63ab6e8f57f",
+          "ci": 376,
+          "runId": 48834568642,
+          "visualArtifactId": 16550372328,
+          "acceptedArticles": 4
         },
         {
           "id": "ER07.4",
           "title": "Industrial traditions and technical exchange",
           "articles": 8,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er07-4-review.json",
+          "sourceReviewedArticles": 8,
+          "sourceChanges": 8,
+          "retainedPassages": 13
         },
         {
           "id": "ER07.5",
@@ -444,7 +453,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 13
+      "acceptedArticles": 17
     },
     {
       "id": "ER08",
@@ -482,8 +491,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER07.3 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER06 and ER07.1–ER07.2 accepted; ER07.3 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 88,
-  "articlesEdited": 81
+  "approvalGate": "Verify ER07.4 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER06 and ER07.1–ER07.3 accepted; ER07.4 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 96,
+  "articlesEdited": 89
 }

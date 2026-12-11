@@ -89,7 +89,7 @@ Dwarven-made mechanical systems are used alongside Inked Magic to regulate mana 
 
 Dwarves may learn a discipline other than their ancestral smithing art. The native discipline is generally the most compatible with a practitioner's natural capabilities and is more readily learned.
 
-Consequently, ancestry and professional specialisation are related but distinct. A smith's qualification in a discipline cannot be inferred solely from ancestral identity.
+Ancestry and professional specialisation are therefore related but distinct. A smith's qualification in a discipline cannot be inferred solely from ancestral identity.
 
 The existence of three complementary disciplines does not establish that every extraordinary product employs all three. The manufacturing process depends upon the intended properties and the specialised abilities required.
 
@@ -115,7 +115,7 @@ Between 592 and 648 A.Di., Dwarven workshops developed common measurements and m
 
 In 704 A.Di., the [first Dwarven mechanised production complexes](/Galatonia/history/#event-102) integrated multiple manufacturing processes within larger industrial facilities. Mechanical improvements increased conventional manufacturing efficiency while qualified craftsmen remained indispensable to extraordinary smithing.
 
-These developments establish the coexistence of industrial scale and specialised craftsmanship rather than the replacement of one by the other.
+These developments demonstrate that industrial scale and specialised craftsmanship coexist rather than replace one another.
 
 ## Industrial organisation and technical exchange
 

@@ -63,7 +63,7 @@ Mermaid settlements are adapted to their aquatic environments. Mermaids establis
 
 Coral cultivation and biological construction support the development of permanent underwater settlements. The first great reef cities demonstrate the historical importance of these practices, while later records identify elaborate coral architecture and sculpture.
 
-Biological construction is not necessarily confined to the creation of entirely new structures. Mermaid communities also inhabit and adapt existing underwater environments.
+Biological construction is not confined to creating entirely new structures. Mermaid communities also inhabit and adapt existing underwater environments.
 
 The [Great Coral Restoration](/Galatonia/history/#event-129) of 1042 A.Di. involved extensive habitat cultivation in several Mesomaic settlements. The event demonstrates both the continued technological importance of biological husbandry and the cultural significance of coral cultivation.
 
@@ -106,7 +106,7 @@ Contact with surface dwellers enabled Mermaid communities to incorporate mechani
 | 1656 A.Di. | Mesomaic fleet modernisation expands industrial and hybrid biological-mechanical systems while retaining living mounts and equipment. |
 | 1751–1755 A.Di. | Mermaid specialists increasingly combine mechanical systems with biological cultivation. |
 
-The resulting technological landscape contains both traditional biological systems and hybrid biological-mechanical infrastructure.
+Traditional biological systems thus coexist with hybrid biological-mechanical infrastructure.
 
 ## Martial applications and historical context
 

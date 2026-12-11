@@ -1,0 +1,879 @@
+{
+  "package": "ER07.4",
+  "option": "C",
+  "parent": "96ca3cf0ee058c3b1aaa97e22422f63ab6e8f57f",
+  "approvedScope": [
+    "science-and-technology",
+    "industrial-development-and-technical-exchange",
+    "dwarven-manufacturing-and-metallurgy",
+    "ozimanthus",
+    "forusins",
+    "lekoa",
+    "gnomish-magi-technology",
+    "mermaid-biological-technology"
+  ],
+  "articleCount": 8,
+  "articlesEdited": 8,
+  "passageCount": 13,
+  "historicalMappingCount": 91,
+  "protectedPhaseVPassages": 11,
+  "additionalProtectedPassageChecks": 59,
+  "records": [
+    {
+      "id": "science-and-technology",
+      "path": "src/content/articles/science-and-technology.md",
+      "baselineBlob": "6809dd48127dfa87602245682092fd9094b14136",
+      "passages": [
+        {
+          "before": "Conventional and magical machinery coexist.\n\n",
+          "after": "",
+          "rationale": "Remove standalone repetition of the preceding protected paragraph; coexistence remains explicit.",
+          "originalLine": 92,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "These arts constitute ordinary Dwarven manufacturing practice",
+        "cannot replace specialised smithing",
+        "Gnomish enterprises and specialist associations contribute to technological development without constituting a unified sovereign industrial authority.",
+        "Civilian flight remains expensive, with luxury passenger aircraft accommodating approximately twenty passengers.",
+        "Mana flow from artificial containers is regulated through Inked Magic and Dwarven-made mechanical systems.",
+        "Mana-powered radio is economically infeasible",
+        "its effectiveness varies between civilisations."
+      ],
+      "protectedPhaseVPassages": 11,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        },
+        {
+          "date": "817 A.Di.",
+          "title": "The First Powered Underground Railways",
+          "id": "event-111"
+        },
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1368 A.Di.",
+          "title": "The First Practical Dwarven Automobile",
+          "id": "event-146"
+        },
+        {
+          "date": "1551–1575 A.Di.",
+          "title": "The Emergence of Powered Aviation",
+          "id": "event-161"
+        },
+        {
+          "date": "1641–1665 A.Di.",
+          "title": "The Expansion of Civilian Mechanisation",
+          "id": "event-177"
+        },
+        {
+          "date": "1701–1720 A.Di.",
+          "title": "The Expansion of Modern Industry",
+          "id": "event-184"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original external Earth comparison (late 1920s to mid-1930s) retained as internal setting benchmark in original frontmatter and baseline, not in-world geography. Batch 08 contains attributed summaries and provisional project summaries, not full transcript/codex. Volume Engine internal proposal remains provisional; no inferred specifications, exact invention dates, network protocols, production quantities or industrial sites. Separate Aux Computer invention date and railway transition dates unknown. No equivalence between conventional supporting stages and Dwarven specialised manufacturing."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 7,
+        "phaseVPassagesPreserved": 11,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+    },
+    {
+      "id": "industrial-development-and-technical-exchange",
+      "path": "src/content/articles/industrial-development-and-technical-exchange.md",
+      "baselineBlob": "b080a4700c325508d56aaf6d1829435d27703974",
+      "passages": [
+        {
+          "before": "The survival of technical knowledge did not necessarily entail the survival of the materials, infrastructure or institutions needed to apply it.",
+          "after": "Surviving technical knowledge did not guarantee access to the materials, infrastructure or institutions needed to apply it.",
+          "rationale": "Express reconstruction constraints directly.",
+          "originalLine": 44,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "These institutional arrangements distinguish industrial coordination from centralised political control.",
+          "after": "These arrangements distinguish industrial coordination from centralised political control.",
+          "rationale": "Reduce redundant wording.",
+          "originalLine": 128,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "The Lumos, Paradisians and Sofogos are Human ethnocultural groups, not sovereign industrial states.",
+        "rather than operating as a central government controlling all Gnomish industrial activity.",
+        "The three ancestral arts constitute normal Dwarven manufacture.",
+        "machinery may improve supporting operations, but cannot replace the smith's specialised ability.",
+        "These contributions are not exclusive national monopolies.",
+        "Dwarven manufacturing communities remain organised into independent city-states.",
+        "It did not establish absolute neutrality or prohibit individual city-states from maintaining independent commercial relationships.",
+        "without diminishing the autonomy of participating cities.",
+        "Mermaid societies retained their biological engineering while adopting selected mechanical technologies according to their resources and environments."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "480–560 A.Di.",
+          "title": "The Emergence of Specialist Blocs",
+          "id": "event-088"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        },
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1400–1470 A.Di.",
+          "title": "The Expansion of Industrial Competition",
+          "id": "event-148"
+        },
+        {
+          "date": "1477–1500 A.Di.",
+          "title": "The Postwar Industrial Expansion",
+          "id": "event-155"
+        },
+        {
+          "date": "1519–1557 A.Di.",
+          "title": "The Expansion of International Machinery Trade",
+          "id": "event-159"
+        },
+        {
+          "date": "1547 A.Di.",
+          "title": "The Confluence Industrial Disputes",
+          "id": "event-160"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1641–1665 A.Di.",
+          "title": "The Expansion of Civilian Mechanisation",
+          "id": "event-177"
+        },
+        {
+          "date": "1644 A.Di.",
+          "title": "The Council of Commercial Neutrality",
+          "id": "event-178"
+        },
+        {
+          "date": "1701–1720 A.Di.",
+          "title": "The Expansion of Modern Industry",
+          "id": "event-184"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1754 A.Di.",
+          "title": "The Council of Industrial Cooperation",
+          "id": "event-194"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original Earth comparison late 1920s to mid-1930s retained internally in exact original frontmatter and baseline, not public prose. Synthesis of canonical chronology and existing Batch 08 materials, not additional original transcript recovery. No new events, industrial institutions, trade agreements, specifications, economic statistics, production volumes, licensing regimes, uniform ownership, universal trade authority or ranking. Preserve three ancestral arts as ordinary Dwarven manufacture, machinery supporting stages only; separate ethnocultural groups from sovereign political industries."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 9,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+    },
+    {
+      "id": "dwarven-manufacturing-and-metallurgy",
+      "path": "src/content/articles/dwarven-manufacturing-and-metallurgy.md",
+      "baselineBlob": "5880467c973c487b11170af5903d94183c2bf758",
+      "passages": [
+        {
+          "before": "Consequently, ancestry and professional specialisation are related but distinct.",
+          "after": "Ancestry and professional specialisation are therefore related but distinct.",
+          "rationale": "Direct transition; retain distinction.",
+          "originalLine": 92,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "These developments establish the coexistence of industrial scale and specialised craftsmanship rather than the replacement of one by the other.",
+          "after": "These developments demonstrate that industrial scale and specialised craftsmanship coexist rather than replace one another.",
+          "rationale": "Clarify continuity of craftsmanship.",
+          "originalLine": 118,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "The three arts are integral to Dwarven manufacturing rather than an optional alternative to a separate arts-free manufacturing tradition.",
+        "Only a Dwarf can exercise the specialised ability of a smithing tradition, and only specific stages require the smith's direct involvement.",
+        "Conventional mechanical production comprises supporting stages within Dwarven manufacturing, not a separate manufacturing tradition independent of the three arts.",
+        "Contradictory or excessive inscriptions may interfere with one another or cause backlash.",
+        "Materials possess finite mana capacity.",
+        "The smith cannot necessarily communicate this intuition as reproducible ratios or procedures.",
+        "Dwarves may learn a discipline other than their ancestral smithing art.",
+        "The existence of three complementary disciplines does not establish that every extraordinary product employs all three.",
+        "remain politically independent.",
+        "without diminishing the autonomy of participating cities."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "231–289 A.Di.",
+          "title": "The Revival of Dwarven Excavation and Manufacturing",
+          "id": "event-072"
+        },
+        {
+          "date": "426–481 A.Di.",
+          "title": "The Mechanical Workshop Movement",
+          "id": "event-085"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        },
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1701–1720 A.Di.",
+          "title": "The Expansion of Modern Industry",
+          "id": "event-184"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1754 A.Di.",
+          "title": "The Council of Industrial Cooperation",
+          "id": "event-194"
+        }
+      ],
+      "withheld": [
+        "Original Dwarves transcript/codex incompletely recovered. Exact user clarification from 23 Nov 2026 08:56:17 UTC preserved in original editorial record: the three smithing arts constitute normal Dwarven manufacture, no separate ordinary manufacturing without them. Event-102 conventional production interpreted only at supporting-operation level; original batch reconciliation preserved. No inference all three arts used for every product or every component extraordinary. No new alloys, runes, material capacities, manufacturing procedures, production quantities, costs, times, labour allocation or universal standards."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 10,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+    },
+    {
+      "id": "ozimanthus",
+      "path": "src/content/articles/ozimanthus.md",
+      "baselineBlob": "8dbb4de5edf53981fd02058b6f5750fa545d0c7b",
+      "passages": [
+        {
+          "before": "The number of inscriptions alone does not determine an object's effectiveness.",
+          "after": "An object's effectiveness does not depend on the number of inscriptions alone.",
+          "rationale": "Direct expression of existing limitation.",
+          "originalLine": 40,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Runic Smithing imparts attributes through inscription, unlike Mana Imbuement, which occurs during forging.",
+        "Rune effectiveness depends upon construction, precision, material properties and compatibility with other inscriptions.",
+        "Excessive or contradictory runes may interfere with one another or produce backlash.",
+        "Functional runic inscriptions require direct qualified Dwarven involvement and judgement.",
+        "other Dwarves can train in Runic Smithing."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        }
+      ],
+      "withheld": [
+        "No new rune types, quantitative properties or manufacturing processes asserted."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 5,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+    },
+    {
+      "id": "forusins",
+      "path": "src/content/articles/forusins.md",
+      "baselineBlob": "bbe048cbc1455b6a76fe6ed40c7aa7ff0db161fb",
+      "passages": [
+        {
+          "before": "The smith must account for these variations during the imbuement process.",
+          "after": "The smith must account for these variations during imbuement.",
+          "rationale": "Remove unnecessary nominalisation.",
+          "originalLine": 39,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Mana is introduced into a material or object at precise intervals during forging.",
+        "Every material or object has a finite mana capacity.",
+        "Mana capacity and response may differ between individual manufacturing iterations",
+        "For Mana Imbuement, that stage is forging.",
+        "Machinery assists rather than replaces the smith during Mana Imbuement.",
+        "Dwarves can train in any of the three ancestral disciplines"
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "231–289 A.Di.",
+          "title": "The Revival of Dwarven Excavation and Manufacturing",
+          "id": "event-072"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        }
+      ],
+      "withheld": [
+        "No new numerical mana capacities, imbuement schedules or material specifications asserted."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 6,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+    },
+    {
+      "id": "lekoa",
+      "path": "src/content/articles/lekoa.md",
+      "baselineBlob": "0da104554daddd7350c8c4e8160405e96e02cad0",
+      "passages": [
+        {
+          "before": "The distinction between Lekoa ancestry and the practice of Composite Smithing is therefore important when describing contemporary Dwarven industry.",
+          "after": "Lekoa ancestry and the practice of Composite Smithing are therefore distinct when describing contemporary Dwarven industry.",
+          "rationale": "Clarify ancestry versus professional practice.",
+          "originalLine": 96,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The Lekoa tradition represents the continued importance of specialised ancestral craftsmanship within a technologically advancing civilisation.",
+          "after": "The Lekoa tradition illustrates the continued importance of specialised ancestral craftsmanship within a technologically advancing civilisation.",
+          "rationale": "Clarify concluding observation.",
+          "originalLine": 118,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Unlike conventional alloying, Composite Smithing is not necessarily restricted to the combination of metals.",
+        "Composite Smithing therefore cannot be reduced entirely to written formulas",
+        "The precise effects of subsequently heating, remelting or reworking composite materials are not universally established",
+        "Machinery cannot, however, independently reproduce the intuitive capabilities of a Lekoa smith.",
+        "The manufacture of extraordinary composite materials requires the direct involvement of a qualified Dwarven practitioner during the relevant stages of production.",
+        "Dwarves can undertake training in manufacturing disciplines other than their native tradition."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "231–289 A.Di.",
+          "title": "The Revival of Dwarven Excavation and Manufacturing",
+          "id": "event-072"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        }
+      ],
+      "withheld": [
+        "Material-specific effects of remelting, reheating and reworking remain variable and not universally established; no new recipes or quantitative specifications."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 6,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+    },
+    {
+      "id": "gnomish-magi-technology",
+      "path": "src/content/articles/gnomish-magi-technology.md",
+      "baselineBlob": "88d83e519cd9380c99a1c6f52ffe53786988fd73",
+      "passages": [
+        {
+          "before": "The preservation of technical knowledge did not therefore imply the immediate restoration of every ancestral technology.",
+          "after": "Preserving technical knowledge did not immediately restore every ancestral technology.",
+          "rationale": "Retain distinction between records and material infrastructure.",
+          "originalLine": 47,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Magical inscriptions and network infrastructure are components of the Aux Computer's operation.",
+          "after": "The Aux Computer operates through magical inscriptions and network infrastructure.",
+          "rationale": "Use direct prose without implying an exclusive mechanism.",
+          "originalLine": 99,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Magi-technology is an engineering tradition rather than a fifth magical discipline.",
+        "The existence of magical engineering does not imply that every Gnomish invention relies exclusively upon magic.",
+        "Mana flow from containers is regulated through Inked Magic and Dwarven-made mechanical systems.",
+        "Relay stations extend the finite range of mana signals.",
+        "Gnomish political organisation is not equivalent to a conventional unified territorial nation-state.",
+        "rather than constituting a single authority controlling all Gnomish industry.",
+        "Development was decentralised rather than controlled by a single authority.",
+        "Their cooperation does not establish identical manufacturing principles or interchangeable methods."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "480–560 A.Di.",
+          "title": "The Emergence of Specialist Blocs",
+          "id": "event-088"
+        },
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1320–1380 A.Di.",
+          "title": "The Integration of Golems and Gunpowder",
+          "id": "event-144"
+        },
+        {
+          "date": "1477–1500 A.Di.",
+          "title": "The Postwar Industrial Expansion",
+          "id": "event-155"
+        },
+        {
+          "date": "1701–1720 A.Di.",
+          "title": "The Expansion of Modern Industry",
+          "id": "event-184"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Incomplete original technical transcripts/codexes; inventory retains source attributions. Lost/recovered technology catalogue, universal Golem interfaces, exact Aux Computer invention date, provisional hardware, memory, addressing and network protocols unspecified pending dedicated review. No assumption of physical ink cable, Gnomish invention of mana storage, all machines powered by mana, centralised industry or equal access."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 8,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+    },
+    {
+      "id": "mermaid-biological-technology",
+      "path": "src/content/articles/mermaid-biological-technology.md",
+      "baselineBlob": "603c89539db806fdf08952240437d1ab4374969b",
+      "passages": [
+        {
+          "before": "Biological construction is not necessarily confined to the creation of entirely new structures.",
+          "after": "Biological construction is not confined to creating entirely new structures.",
+          "rationale": "Remove nominalisation; adjacent sentence explicitly records adaptation of existing environments.",
+          "originalLine": 66,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The resulting technological landscape contains both traditional biological systems and hybrid biological-mechanical infrastructure.",
+          "after": "Traditional biological systems thus coexist with hybrid biological-mechanical infrastructure.",
+          "rationale": "Use consistent terminology for coexistence.",
+          "originalLine": 109,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "both Oceanic and River Mermaids.",
+        "Mermaids cultivate long, flat stingrays bred to carry their users.",
+        "same species, but are adapted to saltwater and freshwater environments respectively.",
+        "These arrangements were not binding upon all Matriarchies.",
+        "Technological adoption varies according to wealth, geography and political priorities.",
+        "cultivating coral reefs may constitute an act of devotion when undertaken with sincere intention.",
+        "The incorporation of selected surface technologies expands the available engineering approaches without eliminating the importance of cultivated organisms.",
+        "The technological development of Oceanic and River Mermaid communities remains uneven"
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6400–5900 B.A.",
+          "title": "The Restoration of Aquatic Husbandry",
+          "id": "event-006"
+        },
+        {
+          "date": "5800 B.A.",
+          "title": "The First Great Reef Cities",
+          "id": "event-009"
+        },
+        {
+          "date": "5500–4900 B.A.",
+          "title": "The Age of Wandering Matriarchs",
+          "id": "event-010"
+        },
+        {
+          "date": "3400–3250 B.A.",
+          "title": "The Development of Living Arsenals",
+          "id": "event-021"
+        },
+        {
+          "date": "1900 B.A.",
+          "title": "The Riverine Trading Passages",
+          "id": "event-034"
+        },
+        {
+          "date": "1350–1150 B.A.",
+          "title": "The Era of Maritime Accommodation",
+          "id": "event-040"
+        },
+        {
+          "date": "829 A.Di.",
+          "title": "The Confluence Trade Agreements",
+          "id": "event-112"
+        },
+        {
+          "date": "1042 A.Di.",
+          "title": "The Great Coral Restoration",
+          "id": "event-129"
+        },
+        {
+          "date": "1158–1230 A.Di.",
+          "title": "The Aquatic Response to Gunpowder",
+          "id": "event-134"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1438–1460 A.Di.",
+          "title": "The Growth of Hybrid Transport",
+          "id": "event-149"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1656 A.Di.",
+          "title": "The Modernisation of the Mesomaic Fleet",
+          "id": "event-179"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original Mermaid discussion attributed summaries rather than complete authenticated transcript. No new organisms or species names, breeding procedures, artificial genetic engineering or magical modification mechanisms, carrying capacities, feeding, training, endurance, commercial ownership, universal freshwater/marine organism distribution, uniform Mesomaic practices, underwater engines, power sources, corrosion prevention, mechanical interfaces or industrial locations inferred. Stingray analogy describes transport function only. Preserve canonical dates and differentiated Oceanic/River practices; voluntary Confluence agreements and uneven adoption retained."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 8,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "otherFoundationsUnchanged": true,
+    "immutableAuxComputerUnchanged": true,
+    "allPhaseVRecordsUntouched": true
+  },
+  "consistencyReview": [
+    {
+      "topic": "Dwarven manufacturing",
+      "assessment": "Three ancestral arts constitute ordinary manufacture, not a separate optional process. Qualified Dwarves indispensable at specialised stages; mechanisation supports other operations. Ancestry and training distinct; no inference every product uses all three arts."
+    },
+    {
+      "topic": "Gnomish engineering and political organisation",
+      "assessment": "Magi-technology is an engineering tradition, not a fifth discipline. Independent enterprises and consultation distinct from sovereign territorial control; no unlimited mana or universal machinery capabilities."
+    },
+    {
+      "topic": "Mermaid biological engineering",
+      "assessment": "Aquatic husbandry remains a living technological tradition, alongside selectively adopted mechanical systems. Oceanic and freshwater environments, voluntary agreements and uneven adoption preserved."
+    },
+    {
+      "topic": "Industrial exchange and historical distinctions",
+      "assessment": "Ethnocultural groups distinct from sovereign polities, city-state autonomy and cooperation retained; no invented inventions, events, monopolies, capabilities or quantified manufacturing procedures."
+    }
+  ],
+  "limitations": "Source review complete; exact-head CI and rendered acceptance required. Original incomplete transcripts remain provenance limitations. Existing summaries, metadata, links, headings, tables, dates, chronology, atlas, pilots, validation scripts and original ledger unchanged."
+}

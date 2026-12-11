@@ -44,7 +44,7 @@ Before the Amalgamation, Gnomish civilisations possessed advanced constructs, ma
 
 During the [reconstruction of civilisation](/Galatonia/history/#event-005) in 6500–6000 B.A., Gnomish engineers preserved technical records while encountering difficulties reproducing technologies that required unavailable materials or infrastructure.
 
-The preservation of technical knowledge did not therefore imply the immediate restoration of every ancestral technology.
+Preserving technical knowledge did not immediately restore every ancestral technology.
 
 ## Visual transmission
 
@@ -96,7 +96,7 @@ The technology enabled sustained exchanges between distant communities and contr
 
 The Aux Computer emerged from the development of Gnomish communication and information-management practices. The development encompassed the increasing subdivision of information, search, sorting, storage, independent retention, verification and ultimately computation.
 
-Magical inscriptions and network infrastructure are components of the Aux Computer's operation.
+The Aux Computer operates through magical inscriptions and network infrastructure.
 
 The [Aux Computer](/Galatonia/articles/aux-computer/) and [Aux communications networks](/Galatonia/articles/aux-communications-networks/) extend the earlier communications tradition.
 

@@ -36,7 +36,7 @@ Unlike Runic Smithing, which imparts attributes through inscription, Mana Imbuem
 
 Every material or object has a finite mana capacity. Capacity and retention vary according to metal composition and mixtures, formation, volume and forging conditions. Mana capacity and response may differ between individual manufacturing iterations, including objects made from apparently similar materials.
 
-The smith must account for these variations during the imbuement process.
+The smith must account for these variations during imbuement.
 
 ## Limitations of mechanised manufacturing
 
