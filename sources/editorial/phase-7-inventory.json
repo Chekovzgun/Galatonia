@@ -3122,8 +3122,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-3-review.json"
     },
     {
       "id": "fc-12-reed",
@@ -3230,8 +3230,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-3-review.json"
     },
     {
       "id": "fornstein-defence-house",
@@ -3650,8 +3650,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-3-review.json"
     },
     {
       "id": "independent-judicial-disciplinary-tribunal",
@@ -3686,8 +3686,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-3-review.json"
     },
     {
       "id": "isabelle-terio",
@@ -3926,7 +3926,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-2-review.json"
     },
     {
@@ -4058,7 +4058,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-2-review.json"
     },
     {
@@ -4106,7 +4106,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-2-review.json"
     },
     {
@@ -4130,7 +4130,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-2-review.json"
     },
     {
@@ -5210,7 +5210,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-2-review.json"
     },
     {

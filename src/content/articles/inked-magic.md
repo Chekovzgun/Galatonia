@@ -45,11 +45,9 @@ The discipline distinguishes the inscription of a magical effect from its subseq
 
 Inked Magic involves the imbuement of written words with mana. The ink retains the spell's memory or magical attributes, allowing the effect to be activated later.
 
-The defining medium is mana-imbued writing.
-
 ## Inscription and activation
 
-The written representation of a spell and its imbuement with mana establish the basis of Inked Magic. The resulting inscription retains magical information or attributes for subsequent activation.
+Inked Magic is based on writing a spell and imbuing it with mana. The resulting inscription retains magical information or attributes for subsequent activation.
 
 The ink retains the precise mana manipulation associated with the spell. Feeding mana into the same prepared inked word immediately recreates its effect; for example, an inked fireball spell recreates the fireball. Mana expenditure is roughly equivalent to that of Incantation Magic.
 

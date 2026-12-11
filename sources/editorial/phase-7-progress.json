@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 79,
-  "articlesRemaining": 355,
+  "articlesFullyReviewed": 84,
+  "articlesRemaining": 350,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -397,17 +397,26 @@
           "id": "ER07.2",
           "title": "Mana, the World Tree and resource constraints",
           "articles": 5,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er07-2-review.json",
           "sourceReviewedArticles": 5,
           "sourceChanges": 5,
-          "retainedPassages": 9
+          "retainedPassages": 9,
+          "head": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+          "ci": 375,
+          "runId": 48833222030,
+          "visualArtifactId": 16548557460,
+          "acceptedArticles": 5
         },
         {
           "id": "ER07.3",
           "title": "Established magical disciplines",
           "articles": 4,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er07-3-review.json",
+          "sourceReviewedArticles": 4,
+          "sourceChanges": 4,
+          "retainedPassages": 8
         },
         {
           "id": "ER07.4",
@@ -435,7 +444,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 8
+      "acceptedArticles": 13
     },
     {
       "id": "ER08",
@@ -473,8 +482,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER07.2 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER06 and ER07.1 accepted; ER07.2 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 84,
-  "articlesEdited": 77
+  "approvalGate": "Verify ER07.3 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER06 and ER07.1–ER07.2 accepted; ER07.3 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 88,
+  "articlesEdited": 81
 }

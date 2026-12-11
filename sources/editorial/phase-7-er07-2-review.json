@@ -81,8 +81,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred.",
+      "reviewedBlob": "b5602621bb3e2170606250e47e7314dca3ca4824",
+      "acceptance": {
+        "validatedHead": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+        "ci": 375,
+        "runId": 48833222030,
+        "visualArtifactId": 16548557460,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 9 headings and 2 prose tables. No blocking visual defect observed. Large contents panels and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "mana",
@@ -141,8 +163,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred.",
+      "reviewedBlob": "cc86c6c43c7eb1bde5fc8b415965ff15738da63b",
+      "acceptance": {
+        "validatedHead": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+        "ci": 375,
+        "runId": 48833222030,
+        "visualArtifactId": 16548557460,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 8 headings and 2 prose tables. No blocking visual defect observed. Large contents panels and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "ley-lines",
@@ -200,8 +244,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred.",
+      "reviewedBlob": "7c89fcaef36ca664331e9957654a1f2f19023187",
+      "acceptance": {
+        "validatedHead": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+        "ci": 375,
+        "runId": 48833222030,
+        "visualArtifactId": 16548557460,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 6 headings and 1 prose tables. No blocking visual defect observed. Large contents panels and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "mana-containers",
@@ -263,8 +329,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred.",
+      "reviewedBlob": "638d088233ca7e330268c3bd398a66c04f48c617",
+      "acceptance": {
+        "validatedHead": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+        "ci": 375,
+        "runId": 48833222030,
+        "visualArtifactId": 16548557460,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 8 headings and 1 prose tables. No blocking visual defect observed. Large contents panels and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "world-tree",
@@ -337,8 +425,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred.",
+      "reviewedBlob": "0e508dc79659e29653bac6965e77a03a62e5fff1",
+      "acceptance": {
+        "validatedHead": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+        "ci": 375,
+        "runId": 48833222030,
+        "visualArtifactId": 16548557460,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 4 headings and 1 prose tables. No blocking visual defect observed. Large contents panels and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     }
   ],
   "foundationPreservation": {
@@ -387,5 +497,16 @@
       "assessment": "Four established disciplines; formulaic manipulation still uses personal mana; inscription activation requires supply; divine power varies. Continuous effects require continuous mana; distinct Dwarven arts. No new capability or engineering specification."
     }
   ],
-  "limitations": "Source review complete; exact-head CI and rendered acceptance mandatory. Original incomplete transcripts remain provenance limitations. No quantified mana unit, extraction rate, recovery rate, reserve size, new invention, branch count or exact connection mechanism. Metadata, links, headings, tables, numeric tokens, atlas, chronology, provenance, pilots and validation scripts unchanged."
+  "limitations": "Five articles accepted. Expanded views not individually inspected. Original incomplete transcripts remain subject to existing provenance limits. ER11 shared presentation polish outstanding.",
+  "acceptance": {
+    "head": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+    "ci": 375,
+    "runId": 48833222030,
+    "visualArtifactId": 16548557460,
+    "screenshots": 40,
+    "directlyInspected": 20,
+    "articles": 5,
+    "automatedBrowserChecks": "passed",
+    "note": "All 20 default viewport screenshots inspected in six contact sheets. 20 expanded views archived but not individually inspected. Manifest: 35 headings, seven prose tables. Archive contains 240 PNGs, including 200 immutable comparative screenshots."
+  }
 }

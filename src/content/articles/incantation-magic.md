@@ -24,7 +24,7 @@ related:
 ---
 **Incantation Magic** is one of the four magical disciplines of the Known World. It produces magical effects through spoken words and the expenditure of the practitioner's internal mana.
 
-The discipline requires both knowledge of the appropriate incantation and sufficient mana to produce its effect. The discipline is associated with ancestral Century Elven traditions, including fireballs, healing and earth manipulation.
+The discipline requires both knowledge of the appropriate incantation and sufficient mana to produce its effect. Its ancestral Century Elven traditions include fireballs, healing and earth manipulation.
 
 ## Fundamental principles
 
@@ -33,7 +33,7 @@ Incantation Magic has two requirements:
 - Knowledge of the words of the intended incantation.
 - Sufficient internal mana to cast the spell.
 
-Knowing the words alone is insufficient. The practitioner's ability to supply mana is an essential part of the magical process.
+Knowing the words alone is insufficient. The practitioner must also supply sufficient mana.
 
 ## Example incantation
 
