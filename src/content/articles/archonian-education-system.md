@@ -17,10 +17,13 @@ related:
   - archonian-intergenerational-relations
   - archonian-literature-and-publishing
   - archonian-sports-and-recreation
+  - archonian-social-mobility
 ---
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed educational establishment under the standards administered by the Department of Education and Scholarship within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/). Public, private and community educational institutions may coexist under recognised educational standards.
 
 ## Educational levels
+
+Academic and vocational qualifications and scientific achievement provide routes to socioeconomic advancement. Access to education and professional opportunities may vary with material circumstances. See [Archonian Social Mobility](/Galatonia/articles/archonian-social-mobility/).
 
 Differences in maturation and lifespan influence intergenerational relationships and mentorship. Educational progression accommodates these differences without establishing a uniform age of legal adulthood. See [Archonian Intergenerational Relations](/Galatonia/articles/archonian-intergenerational-relations/).
 

@@ -3062,3 +3062,22 @@ assert.ok((await sourceArticle('archonian-sports-and-recreation')).includes('rat
 for(const item of as0507Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0507Record.masterTimelineChanges,0);
 assert.equal(as0507Record.atlasChanges,0);
+
+// AS05.8 — social classes and contemporary tensions; AS05 consolidation.
+const as0508Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-social-structure.json',import.meta.url),'utf8'));
+assert.equal(as0508Record.model,'Option C — uneven but socially mobile industrial republic');
+assert.equal(as0508Record.newArticles.length,5);
+assert.equal(as0508Record.revisedArticles.length,11);
+for(const [field,id] of [['classes','archonian-social-structure'],['mobility','archonian-social-mobility'],['tensions','archonian-contemporary-social-tensions'],['regions','archonian-contemporary-social-tensions'],['lifespan','archonian-wealth-and-class-relations'],['associations','archonian-civilian-associations']]){const article=await sourceArticle(id);for(const n of as0508Record[field])assert.ok(article.includes('| '+n+' |'));}
+assert.ok((await sourceArticle('archonian-social-structure')).includes('not legal castes'));
+assert.ok((await sourceArticle('archonian-wealth-and-class-relations')).includes('Private wealth does not confer guaranteed political representation'));
+assert.ok((await sourceArticle('archonian-wealth-and-class-relations')).includes('Existing constitutional term limits and professional eligibility requirements remain unchanged'));
+assert.ok((await sourceArticle('archonian-civilian-associations')).includes('without possessing independent governmental authority or guaranteed Council seats'));
+for(const item of as0508Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+const as0508Ledger=JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8'));
+assert.deepEqual(as0508Record.consolidation.packages.map(p=>p.id),Array.from({length:8},(_,i)=>'AS05.'+(i+1)));
+assert.equal(as0508Record.consolidation.newArticleCount,34);
+assert.equal(new Set(as0508Record.consolidation.packages.flatMap(p=>p.newArticles)).size,34);
+for(const p of as0508Record.consolidation.packages){assert.deepEqual(p.newArticles,as0508Ledger.workPackages[p.id].newArticles);assert.deepEqual(p.revisedArticles,as0508Ledger.workPackages[p.id].revisedArticles);for(const id of p.newArticles)assert.match(await sourceArticle(id),/^status: canon$/m);}
+assert.equal(as0508Record.masterTimelineChanges,0);
+assert.equal(as0508Record.atlasChanges,0);

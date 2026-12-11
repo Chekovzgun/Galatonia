@@ -15,10 +15,14 @@ related:
   - archonian-naming-conventions
   - archonian-family-and-household-life
   - archonian-intergenerational-relations
+  - archonian-social-structure
+  - archonian-wealth-and-class-relations
 ---
 The **Archonian peoples** comprise High Elves, ordinary Elves, Humans, Dwarves and Gnomes within the Sphere. Their common citizenship coexists with distinct racial and ethnocultural identities.
 
 ## Communities
+
+Race does not automatically determine socioeconomic class. Historical experience and differences in longevity may influence economic circumstances without prescribing individual outcomes. See [Archonian Social Structure](/Galatonia/articles/archonian-social-structure/), [Archonian Wealth and Class Relations](/Galatonia/articles/archonian-wealth-and-class-relations/).
 
 Different ancestral household practices and lifespans shape family relationships without prescribing an individual's household or occupation. Intergenerational friendships and mentorship may span several generations of shorter-lived peoples. See [Archonian Family and Household Life](/Galatonia/articles/archonian-family-and-household-life/), [Archonian Intergenerational Relations](/Galatonia/articles/archonian-intergenerational-relations/).
 

@@ -23,6 +23,9 @@ related:
   - archonian-literature-and-publishing
   - archonian-mass-media-and-journalism
   - archonian-cinema-and-popular-entertainment
+  - archonian-social-mobility
+  - archonian-wealth-and-class-relations
+  - archonian-civilian-associations
 ---
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed market economy in which private enterprise, cooperative production and selected public enterprises coexist. The Departments of Commerce and Industry and Labour and Employment within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) administer their respective economic and employment responsibilities.
 
@@ -44,6 +47,8 @@ Civilian commerce includes markets, cafés, retailers, canteens, repair workshop
 These institutions operate alongside [Archonian Public Finance](/Galatonia/articles/archonian-public-finance/), [Archonian Agriculture and Resources](/Galatonia/articles/archonian-agriculture-and-resources/) and [Archonian Public Infrastructure](/Galatonia/articles/archonian-public-infrastructure/). Public investment does not require comprehensive state ownership.
 
 ## Employment and industry
+
+Industrial and commercial enterprise, vocational qualifications and skilled employment provide routes to advancement, while unequal access to capital and occupational opportunities contributes to social disparities. Labour and commercial associations represent competing economic interests. See [Archonian Social Mobility](/Galatonia/articles/archonian-social-mobility/), [Archonian Wealth and Class Relations](/Galatonia/articles/archonian-wealth-and-class-relations/), [Archonian Civilian Associations](/Galatonia/articles/archonian-civilian-associations/).
 
 Employment protections address working conditions, occupational safety, contractual disputes and discriminatory employment practices. Collective representation and negotiation form part of industrial relations. The [Archonian Education System](/Galatonia/articles/archonian-education-system/) and [Archonian Research Institutions](/Galatonia/articles/archonian-research-institutions/) support professional skills and scientific advancement within the wider civilian economy.
 

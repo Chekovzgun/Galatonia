@@ -17,10 +17,14 @@ related:
   - archonian-religion
   - archonian-national-holidays
   - archonian-civic-celebrations
+  - archonian-social-structure
+  - archonian-contemporary-social-tensions
 ---
 **Archonian national identity** developed through cultural convergence rather than compulsory assimilation or the preservation of entirely separate societies. The Great Settlement of 851 A.Di. and the foundation of the Sphere in 852 A.Di. form a central national narrative.
 
 ## Prevailing civic ideals
+
+Common citizenship and institutional merit do not guarantee equal material outcomes. Debates over cultural preservation, social reform and communal representation coexist with shared national identity. See [Archonian Social Structure](/Galatonia/articles/archonian-social-structure/), [Archonian Contemporary Social Tensions](/Galatonia/articles/archonian-contemporary-social-tensions/).
 
 National civic holidays celebrate shared citizenship, constitutional memory, civilian achievement and cultural fellowship rather than the victory of one race over another. See [Archonian National Holidays](/Galatonia/articles/archonian-national-holidays/), [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/).
 

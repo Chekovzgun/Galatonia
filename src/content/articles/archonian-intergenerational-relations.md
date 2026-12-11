@@ -13,10 +13,13 @@ related:
   - archonian-family-and-household-life
   - archonian-marriage-and-adoption
   - archonian-community-institutions
+  - archonian-wealth-and-class-relations
 ---
 **Archonian intergenerational relations** are shaped by differences in racial maturation and longevity. High Elves may approach a millennium in lifespan, ordinary Elves approximately a century, and Gnomes approximately forty to sixty years. These approximate characteristics do not establish Human or Dwarven lifespan figures.
 
 ## Social relationships
+
+Different lifespans may influence wealth accumulation, professional seniority, inheritance intervals and institutional renewal. Longevity alone does not determine wealth or success. See [Archonian Wealth and Class Relations](/Galatonia/articles/archonian-wealth-and-class-relations/).
 
 | Characteristic | Significance |
 | --- | --- |

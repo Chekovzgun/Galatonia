@@ -1,0 +1,318 @@
+{
+  "baseline": "dd038126d9616aa7b8c6e1287f274d1411f35bb2",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+      "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+    }
+  ],
+  "model": "Option C — uneven but socially mobile industrial republic",
+  "classes": [
+    "Established wealthy families",
+    "Industrial and commercial elite",
+    "Professional and administrative class",
+    "Small proprietors",
+    "Skilled working class",
+    "General working class",
+    "Economically vulnerable population"
+  ],
+  "mobility": [
+    "Education",
+    "Vocational training",
+    "Entrepreneurship",
+    "Civil service",
+    "Military service",
+    "Community networks",
+    "Scientific achievement"
+  ],
+  "tensions": [
+    "Wealth inequality",
+    "Ancestral privilege",
+    "Racial prejudice",
+    "Regional disparity",
+    "Industrial relations",
+    "Generational differences",
+    "Cultural preservation",
+    "Political representation"
+  ],
+  "regions": [
+    "Northern frontier",
+    "Central heartland",
+    "Western waterways",
+    "Eastern highlands",
+    "Southern territories",
+    "Fornstein"
+  ],
+  "lifespan": [
+    "Long-term wealth accumulation",
+    "Professional seniority",
+    "Family inheritance",
+    "Career progression",
+    "Institutional renewal"
+  ],
+  "associations": [
+    "Labour associations",
+    "Commercial associations",
+    "Professional societies",
+    "Agricultural cooperatives",
+    "Civic reform organisations",
+    "Cultural associations",
+    "Charitable organisations"
+  ],
+  "newArticles": [
+    "archonian-social-structure",
+    "archonian-social-mobility",
+    "archonian-wealth-and-class-relations",
+    "archonian-contemporary-social-tensions",
+    "archonian-civilian-associations"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-peoples",
+    "archonian-national-identity",
+    "archonian-regional-cultures",
+    "archonian-commerce-and-labour",
+    "archonian-education-system",
+    "archonian-healthcare-and-welfare",
+    "archonian-intergenerational-relations",
+    "archonian-community-institutions",
+    "constitutional-rights-of-the-archon-sphere",
+    "postwar-fate-of-the-great-clans"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-social-structure",
+      "related": [
+        "archon-sphere",
+        "archonian-peoples",
+        "archonian-national-identity",
+        "postwar-fate-of-the-great-clans",
+        "archonian-wealth-and-class-relations",
+        "archonian-social-mobility",
+        "archonian-contemporary-social-tensions"
+      ]
+    },
+    {
+      "id": "archonian-social-mobility",
+      "related": [
+        "archon-sphere",
+        "archonian-education-system",
+        "archonian-commerce-and-labour",
+        "archonian-community-institutions",
+        "archonian-social-structure",
+        "archonian-wealth-and-class-relations",
+        "archonian-civilian-associations"
+      ]
+    },
+    {
+      "id": "archonian-wealth-and-class-relations",
+      "related": [
+        "archon-sphere",
+        "archonian-peoples",
+        "archonian-intergenerational-relations",
+        "postwar-fate-of-the-great-clans",
+        "archonian-commerce-and-labour",
+        "archonian-social-structure",
+        "archonian-social-mobility",
+        "archonian-contemporary-social-tensions"
+      ]
+    },
+    {
+      "id": "archonian-contemporary-social-tensions",
+      "related": [
+        "archon-sphere",
+        "archonian-national-identity",
+        "archonian-regional-cultures",
+        "archonian-healthcare-and-welfare",
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-social-structure",
+        "archonian-wealth-and-class-relations",
+        "archonian-civilian-associations"
+      ]
+    },
+    {
+      "id": "archonian-civilian-associations",
+      "related": [
+        "archon-sphere",
+        "archonian-community-institutions",
+        "archonian-commerce-and-labour",
+        "archonian-healthcare-and-welfare",
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-social-mobility",
+        "archonian-contemporary-social-tensions"
+      ]
+    }
+  ],
+  "consolidation": {
+    "packages": [
+      {
+        "id": "AS05.1",
+        "newArticles": [
+          "archonian-peoples",
+          "archonian-national-identity",
+          "archonian-cultural-traditions",
+          "archonian-regional-cultures"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archon-territories",
+          "archonian-citizenship-and-legal-identity",
+          "fornstein",
+          "great-settlement"
+        ]
+      },
+      {
+        "id": "AS05.2",
+        "newArticles": [
+          "archonian-language",
+          "archonian-linguistic-traditions",
+          "archonian-naming-conventions"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-peoples",
+          "archonian-national-identity",
+          "archonian-cultural-traditions",
+          "archonian-regional-cultures",
+          "archonian-education-system",
+          "archonian-citizenship-and-legal-identity"
+        ]
+      },
+      {
+        "id": "AS05.3",
+        "newArticles": [
+          "archonian-religion",
+          "archonian-civilian-worship",
+          "archonian-religious-institutions"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-national-identity",
+          "constitutional-rights-of-the-archon-sphere",
+          "religion-and-pantheons",
+          "archonian-cultural-traditions",
+          "faith-magic",
+          "archonian-healthcare-and-welfare",
+          "archonian-education-system"
+        ]
+      },
+      {
+        "id": "AS05.4",
+        "newArticles": [
+          "archonian-family-and-household-life",
+          "archonian-marriage-and-adoption",
+          "archonian-intergenerational-relations",
+          "archonian-community-institutions"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-peoples",
+          "archonian-cultural-traditions",
+          "archonian-citizenship-and-legal-identity",
+          "archonian-healthcare-and-welfare",
+          "archonian-education-system",
+          "postwar-fate-of-the-great-clans",
+          "fornstein"
+        ]
+      },
+      {
+        "id": "AS05.5",
+        "newArticles": [
+          "archonian-everyday-life",
+          "archonian-housing-and-domestic-life",
+          "archonian-civilian-clothing-and-fashion",
+          "archonian-cuisine-and-dining-culture",
+          "archonian-domestic-technology"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-cultural-traditions",
+          "archonian-regional-cultures",
+          "archonian-family-and-household-life",
+          "archonian-commerce-and-labour",
+          "archonian-public-infrastructure",
+          "fornstein",
+          "eisenbruck",
+          "calden"
+        ]
+      },
+      {
+        "id": "AS05.6",
+        "newArticles": [
+          "archonian-national-holidays",
+          "archonian-civic-celebrations",
+          "archonian-remembrance-traditions",
+          "archonian-regional-and-institutional-observances"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "concordant-calendar",
+          "archonian-national-identity",
+          "great-settlement",
+          "archonian-cultural-traditions",
+          "archonian-community-institutions",
+          "fornstein",
+          "rosenfeld",
+          "archon-military-identity-and-traditions",
+          "archonian-religion"
+        ]
+      },
+      {
+        "id": "AS05.7",
+        "newArticles": [
+          "archonian-arts-and-artistic-traditions",
+          "archonian-music-and-performing-arts",
+          "archonian-literature-and-publishing",
+          "archonian-mass-media-and-journalism",
+          "archonian-cinema-and-popular-entertainment",
+          "archonian-sports-and-recreation"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-cultural-traditions",
+          "archonian-regional-cultures",
+          "archonian-community-institutions",
+          "archonian-education-system",
+          "archonian-commerce-and-labour",
+          "archonian-domestic-technology",
+          "archonian-civic-celebrations",
+          "constitutional-rights-of-the-archon-sphere",
+          "fornstein"
+        ]
+      },
+      {
+        "id": "AS05.8",
+        "newArticles": [
+          "archonian-social-structure",
+          "archonian-social-mobility",
+          "archonian-wealth-and-class-relations",
+          "archonian-contemporary-social-tensions",
+          "archonian-civilian-associations"
+        ],
+        "revisedArticles": [
+          "archon-sphere",
+          "archonian-peoples",
+          "archonian-national-identity",
+          "archonian-regional-cultures",
+          "archonian-commerce-and-labour",
+          "archonian-education-system",
+          "archonian-healthcare-and-welfare",
+          "archonian-intergenerational-relations",
+          "archonian-community-institutions",
+          "constitutional-rights-of-the-archon-sphere",
+          "postwar-fate-of-the-great-clans"
+        ]
+      }
+    ],
+    "newArticleCount": 34,
+    "revisedArticleOccurrences": 68,
+    "next": "AS06 — economy, industry and infrastructure",
+    "status": "All eight author-approved packages assembled; final exact-head validation required."
+  },
+  "withheld": [
+    "Exact wealth distributions, poverty rates, wages, taxation, inheritance and retirement policy, detailed economic regulations, named political factions and disputes, organisation names and demographic statistics remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

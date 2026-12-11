@@ -4811,7 +4811,9 @@
         "black-talvoss-guard",
         "garuda-abstention",
         "archon-sphere",
-        "archonian-family-and-household-life"
+        "archonian-family-and-household-life",
+        "archonian-social-structure",
+        "archonian-wealth-and-class-relations"
       ],
       "workPackage": "AS02.14.1 — postwar Great Clan outcomes",
       "sources": [
@@ -4826,6 +4828,10 @@
         {
           "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
           "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
         }
       ],
       "withheld": [
@@ -5488,7 +5494,9 @@
         "archonian-citizenship-and-legal-identity",
         "archonian-military-justice",
         "archonian-religion",
-        "archonian-mass-media-and-journalism"
+        "archonian-mass-media-and-journalism",
+        "archonian-contemporary-social-tensions",
+        "archonian-civilian-associations"
       ],
       "workPackage": "AS02.18 — constitutional rights and civil liberties",
       "sources": [
@@ -5511,6 +5519,10 @@
         {
           "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
           "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
         }
       ],
       "withheld": [
@@ -5641,7 +5653,10 @@
         "archonian-domestic-technology",
         "archonian-literature-and-publishing",
         "archonian-mass-media-and-journalism",
-        "archonian-cinema-and-popular-entertainment"
+        "archonian-cinema-and-popular-entertainment",
+        "archonian-social-mobility",
+        "archonian-wealth-and-class-relations",
+        "archonian-civilian-associations"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5660,6 +5675,10 @@
         {
           "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
           "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
         }
       ],
       "withheld": [
@@ -5736,7 +5755,8 @@
         "archonian-religious-institutions",
         "archonian-intergenerational-relations",
         "archonian-literature-and-publishing",
-        "archonian-sports-and-recreation"
+        "archonian-sports-and-recreation",
+        "archonian-social-mobility"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5759,6 +5779,10 @@
         {
           "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
           "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
         }
       ],
       "withheld": [
@@ -5776,7 +5800,9 @@
         "archonian-commerce-and-labour",
         "archonian-religious-institutions",
         "archonian-marriage-and-adoption",
-        "archonian-community-institutions"
+        "archonian-community-institutions",
+        "archonian-contemporary-social-tensions",
+        "archonian-civilian-associations"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5791,6 +5817,10 @@
         {
           "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
           "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
         }
       ],
       "withheld": [
@@ -6237,7 +6267,9 @@
         "archonian-linguistic-traditions",
         "archonian-naming-conventions",
         "archonian-family-and-household-life",
-        "archonian-intergenerational-relations"
+        "archonian-intergenerational-relations",
+        "archonian-social-structure",
+        "archonian-wealth-and-class-relations"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6252,6 +6284,10 @@
         {
           "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
           "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
         }
       ],
       "withheld": [
@@ -6272,7 +6308,9 @@
         "archonian-language",
         "archonian-religion",
         "archonian-national-holidays",
-        "archonian-civic-celebrations"
+        "archonian-civic-celebrations",
+        "archonian-social-structure",
+        "archonian-contemporary-social-tensions"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6291,6 +6329,10 @@
         {
           "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
           "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
         }
       ],
       "withheld": [
@@ -6369,7 +6411,8 @@
         "archonian-linguistic-traditions",
         "archonian-cuisine-and-dining-culture",
         "archonian-arts-and-artistic-traditions",
-        "archonian-sports-and-recreation"
+        "archonian-sports-and-recreation",
+        "archonian-contemporary-social-tensions"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6388,6 +6431,10 @@
         {
           "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
           "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
         }
       ],
       "withheld": [
@@ -6598,13 +6645,18 @@
         "archonian-education-system",
         "archonian-family-and-household-life",
         "archonian-marriage-and-adoption",
-        "archonian-community-institutions"
+        "archonian-community-institutions",
+        "archonian-wealth-and-class-relations"
       ],
       "workPackage": "AS05.4 — family, households and community life",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
           "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
         }
       ],
       "withheld": [
@@ -6625,7 +6677,9 @@
         "archonian-civic-celebrations",
         "archonian-regional-and-institutional-observances",
         "archonian-arts-and-artistic-traditions",
-        "archonian-sports-and-recreation"
+        "archonian-sports-and-recreation",
+        "archonian-social-mobility",
+        "archonian-civilian-associations"
       ],
       "workPackage": "AS05.4 — family, households and community life",
       "sources": [
@@ -6640,6 +6694,10 @@
         {
           "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
           "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
         }
       ],
       "withheld": [
@@ -7008,6 +7066,128 @@
       ],
       "withheld": [
         "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-social-structure": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-peoples",
+        "archonian-national-identity",
+        "postwar-fate-of-the-great-clans",
+        "archonian-wealth-and-class-relations",
+        "archonian-social-mobility",
+        "archonian-contemporary-social-tensions"
+      ],
+      "workPackage": "AS05.8 — social classes and contemporary tensions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        }
+      ],
+      "withheld": [
+        "Exact wealth distributions, poverty rates, wages, taxation, inheritance and retirement policy, detailed economic regulations, named political factions and disputes, organisation names and demographic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-social-mobility": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-education-system",
+        "archonian-commerce-and-labour",
+        "archonian-community-institutions",
+        "archonian-social-structure",
+        "archonian-wealth-and-class-relations",
+        "archonian-civilian-associations"
+      ],
+      "workPackage": "AS05.8 — social classes and contemporary tensions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        }
+      ],
+      "withheld": [
+        "Exact wealth distributions, poverty rates, wages, taxation, inheritance and retirement policy, detailed economic regulations, named political factions and disputes, organisation names and demographic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-wealth-and-class-relations": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-peoples",
+        "archonian-intergenerational-relations",
+        "postwar-fate-of-the-great-clans",
+        "archonian-commerce-and-labour",
+        "archonian-social-structure",
+        "archonian-social-mobility",
+        "archonian-contemporary-social-tensions"
+      ],
+      "workPackage": "AS05.8 — social classes and contemporary tensions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        }
+      ],
+      "withheld": [
+        "Exact wealth distributions, poverty rates, wages, taxation, inheritance and retirement policy, detailed economic regulations, named political factions and disputes, organisation names and demographic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-contemporary-social-tensions": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-national-identity",
+        "archonian-regional-cultures",
+        "archonian-healthcare-and-welfare",
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-social-structure",
+        "archonian-wealth-and-class-relations",
+        "archonian-civilian-associations"
+      ],
+      "workPackage": "AS05.8 — social classes and contemporary tensions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        }
+      ],
+      "withheld": [
+        "Exact wealth distributions, poverty rates, wages, taxation, inheritance and retirement policy, detailed economic regulations, named political factions and disputes, organisation names and demographic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-civilian-associations": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-community-institutions",
+        "archonian-commerce-and-labour",
+        "archonian-healthcare-and-welfare",
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-social-mobility",
+        "archonian-contemporary-social-tensions"
+      ],
+      "workPackage": "AS05.8 — social classes and contemporary tensions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        }
+      ],
+      "withheld": [
+        "Exact wealth distributions, poverty rates, wages, taxation, inheritance and retirement policy, detailed economic regulations, named political factions and disputes, organisation names and demographic statistics remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -9007,6 +9187,38 @@
       ],
       "withheld": [
         "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS05.8": {
+      "newArticles": [
+        "archonian-social-structure",
+        "archonian-social-mobility",
+        "archonian-wealth-and-class-relations",
+        "archonian-contemporary-social-tensions",
+        "archonian-civilian-associations"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-peoples",
+        "archonian-national-identity",
+        "archonian-regional-cultures",
+        "archonian-commerce-and-labour",
+        "archonian-education-system",
+        "archonian-healthcare-and-welfare",
+        "archonian-intergenerational-relations",
+        "archonian-community-institutions",
+        "constitutional-rights-of-the-archon-sphere",
+        "postwar-fate-of-the-great-clans"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+          "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        }
+      ],
+      "withheld": [
+        "Exact wealth distributions, poverty rates, wages, taxation, inheritance and retirement policy, detailed economic regulations, named political factions and disputes, organisation names and demographic statistics remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
