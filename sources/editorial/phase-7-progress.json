@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 57,
-  "articlesRemaining": 377,
+  "articlesFullyReviewed": 61,
+  "articlesRemaining": 373,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -317,17 +317,26 @@
           "id": "ER06.4",
           "title": "Established non-Archonian settlements",
           "articles": 4,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er06-4-review.json",
           "sourceReviewedArticles": 4,
           "sourceChanges": 4,
-          "retainedPassages": 8
+          "retainedPassages": 8,
+          "head": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+          "ci": 370,
+          "runId": 48821717211,
+          "visualArtifactId": 16542472052,
+          "acceptedArticles": 4
         },
         {
           "id": "ER06.5",
           "title": "Major Archonian regional cities",
           "articles": 5,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er06-5-review.json",
+          "sourceReviewedArticles": 5,
+          "sourceChanges": 5,
+          "retainedPassages": 10
         },
         {
           "id": "ER06.6",
@@ -336,7 +345,7 @@
           "status": "pending"
         }
       ],
-      "acceptedArticles": 10
+      "acceptedArticles": 14
     },
     {
       "id": "ER07",
@@ -378,8 +387,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER06.4 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER05 and ER06.1–ER06.3 accepted; ER06.4 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 61,
-  "articlesEdited": 54
+  "approvalGate": "Verify ER06.5 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER05 and ER06.1–ER06.4 accepted; ER06.5 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 66,
+  "articlesEdited": 59
 }

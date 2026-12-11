@@ -1,0 +1,431 @@
+{
+  "package": "ER06.5",
+  "option": "C",
+  "parent": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+  "approvedScope": [
+    "northgarde",
+    "rosenfeld",
+    "stillbank",
+    "eisenbruck",
+    "marenthal"
+  ],
+  "articleCount": 5,
+  "articlesEdited": 5,
+  "passageCount": 10,
+  "historicalMappingCount": 0,
+  "expansionProvenanceDecisions": 18,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 29,
+  "records": [
+    {
+      "id": "northgarde",
+      "path": "src/content/articles/northgarde.md",
+      "baselineBlob": "857af2425cb35a62188c26a15ff753221338d2f1",
+      "passages": [
+        {
+          "before": "Its contemporary identity is associated with historic fortified city and forestry centre.",
+          "after": "It is a historic fortified city and forestry centre.",
+          "rationale": "Correct grammatical construction while retaining approved identity.",
+          "originalLine": 15,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/).",
+          "after": "See [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context.",
+          "rationale": "Use a concise encyclopaedic cross-reference; preserve the link.",
+          "originalLine": 21,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Northgarde is a major regional city representing the northern frontier. Historic fortifications and forestry industries contribute to its urban character. Its military heritage and remembrance of the Loretician wars connect civilian life to the frontier's historical experience; the histories of individual fortifications and commemorative sites remain unspecified.",
+        "  \"Region\": \"Northern frontier\"",
+        "  \"Principal identity\": \"Historic fortified city and forestry centre\"",
+        "Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.",
+        "The northern corridor of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) connects forestry commerce and frontier settlements at the level of regional transport functions."
+      ],
+      "expansionProvenance": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
+          "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "approvedSettlementIdentity": {
+        "id": "northgarde",
+        "name": "Northgarde",
+        "region": "Northern frontier",
+        "identity": "Historic fortified city and forestry centre",
+        "association": null
+      },
+      "approvedUrbanIdentity": {
+        "id": "northgarde",
+        "identity": "Historic fortifications, forestry industries, military heritage and remembrance of the Loretician wars.",
+        "check": "Northgarde is a major regional city representing the northern frontier. Historic fortifications and forestry industries contribute to its urban character. Its military heritage and remembrance of the Loretician wars connect civilian life to the frontier's historical experience; the histories of individual fortifications and commemorative sites remain unspecified."
+      },
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 5,
+        "approvedUrbanParagraphExact": true,
+        "expansionLedgerRelationshipsPreserved": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim."
+    },
+    {
+      "id": "rosenfeld",
+      "path": "src/content/articles/rosenfeld.md",
+      "baselineBlob": "9f4c420e18713b91020efd919617b7e3dfb48070",
+      "passages": [
+        {
+          "before": "During the Third Arkos Civil War (843–851 A.Di.), the imperial [Siege of Rosenfeld](/Galatonia/articles/siege-of-rosenfeld/) of the town sheltering Browncoats culminated in a humanitarian catastrophe that catalysed opposition political coordination.",
+          "after": "During the Third Arkos Civil War (843–851 A.Di.), the imperial [Siege of Rosenfeld](/Galatonia/articles/siege-of-rosenfeld/) targeted the town for sheltering Browncoats and culminated in a humanitarian catastrophe that catalysed opposition political coordination.",
+          "rationale": "Clarify the historical sentence without changing its date, link, cause or consequence.",
+          "originalLine": 17,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/).",
+          "after": "See [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context.",
+          "rationale": "Use a concise encyclopaedic cross-reference; preserve the link.",
+          "originalLine": 27,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Rosenfeld is a major regional city representing the central heartland. Reconstructed urban communities and public memorials express its civic identity rooted in the Third Arkos Civil War. Remembrance forms part of contemporary civic life; the names, dates and locations of individual memorials remain unspecified.",
+        "  \"Region\": \"Central heartland\"",
+        "  \"Principal identity\": \"Historic revolutionary city and centre of remembrance\"",
+        "Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.",
+        "Rosenfeld possesses particular commemorative significance on the Day of Remembrance, observed annually on 12 Elaris. The occasion honours civilian and military losses and is not a celebration of military victory. Its modern date does not establish the historical date of the siege.",
+        "The precise sequence of postwar reconstruction, the identities of individual commemorative institutions and demographic development remain unspecified."
+      ],
+      "expansionProvenance": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
+          "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "approvedSettlementIdentity": {
+        "id": "rosenfeld",
+        "name": "Rosenfeld",
+        "region": "Central heartland",
+        "identity": "Historic revolutionary city and centre of remembrance",
+        "association": "siege-of-rosenfeld"
+      },
+      "approvedUrbanIdentity": {
+        "id": "rosenfeld",
+        "identity": "Reconstructed urban communities, public memorials and a strong civic identity rooted in the Third Arkos Civil War.",
+        "check": "Rosenfeld is a major regional city representing the central heartland. Reconstructed urban communities and public memorials express its civic identity rooted in the Third Arkos Civil War. Remembrance forms part of contemporary civic life; the names, dates and locations of individual memorials remain unspecified."
+      },
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 6,
+        "approvedUrbanParagraphExact": true,
+        "expansionLedgerRelationshipsPreserved": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim."
+    },
+    {
+      "id": "stillbank",
+      "path": "src/content/articles/stillbank.md",
+      "baselineBlob": "f40f48d06857bc0ba0cc15e8ec2b929a506ce0f6",
+      "passages": [
+        {
+          "before": "Its contemporary identity is associated with inland port and shipbuilding.",
+          "after": "It is an inland port and shipbuilding centre.",
+          "rationale": "Express approved civilian identity directly.",
+          "originalLine": 17,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/).",
+          "after": "See [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context.",
+          "rationale": "Use a concise encyclopaedic cross-reference; preserve the link.",
+          "originalLine": 27,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Stillbank is a major regional city representing the western waterways. Shipyards, inland freight terminals, merchant establishments and maritime engineering distinguish its civilian economy. The military river station is distinct from civilian port administration; individual shipyards and freight facilities remain unnamed.",
+        "  \"Region\": \"Western waterways\"",
+        "  \"Principal identity\": \"Inland port and shipbuilding\"",
+        "Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.",
+        "The settlement is associated with [Stillbank River Station](/Galatonia/articles/stillbank-river-station/), established in 1672 A.Di. The institution's history does not establish the date of foundation of the civilian settlement, its exact location or municipal boundaries.",
+        "The port is inland; it does not constitute a sovereign coastline or maritime territorial claim.",
+        "Inland shipping remains distinct from sovereign ocean access."
+      ],
+      "expansionProvenance": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
+          "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "approvedSettlementIdentity": {
+        "id": "stillbank",
+        "name": "Stillbank",
+        "region": "Western waterways",
+        "identity": "Inland port and shipbuilding",
+        "association": "stillbank-river-station"
+      },
+      "approvedUrbanIdentity": {
+        "id": "stillbank",
+        "identity": "Shipyards, inland freight terminals, merchant establishments and maritime engineering.",
+        "check": "Stillbank is a major regional city representing the western waterways. Shipyards, inland freight terminals, merchant establishments and maritime engineering distinguish its civilian economy. The military river station is distinct from civilian port administration; individual shipyards and freight facilities remain unnamed."
+      },
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 7,
+        "approvedUrbanParagraphExact": true,
+        "expansionLedgerRelationshipsPreserved": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim."
+    },
+    {
+      "id": "eisenbruck",
+      "path": "src/content/articles/eisenbruck.md",
+      "baselineBlob": "adb44708daec713486514fea082ceb1513a552b2",
+      "passages": [
+        {
+          "before": "Its contemporary identity is associated with railway engineering and heavy industry.",
+          "after": "It is a centre of railway engineering and heavy industry.",
+          "rationale": "Express approved industrial identity directly.",
+          "originalLine": 19,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/).",
+          "after": "See [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context.",
+          "rationale": "Use a concise encyclopaedic cross-reference; preserve the link.",
+          "originalLine": 29,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Eisenbruck is a major regional city representing the eastern highlands. Railway workshops, foundries and heavy engineering support its industrial character. Multiracial industrial communities form part of its urban society. Individual manufacturers, workshops and industrial development dates remain unspecified.",
+        "  \"Region\": \"Eastern highlands\"",
+        "  \"Principal identity\": \"Railway engineering and heavy industry\"",
+        "Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.",
+        "no individual manufacturer is assigned a factory location.",
+        "Industrial housing, workplace canteens and local commercial activity illustrate civilian life around manufacturing and railway establishments."
+      ],
+      "expansionProvenance": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
+          "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        },
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "approvedSettlementIdentity": {
+        "id": "eisenbruck",
+        "name": "Eisenbruck",
+        "region": "Eastern highlands",
+        "identity": "Railway engineering and heavy industry",
+        "association": null
+      },
+      "approvedUrbanIdentity": {
+        "id": "eisenbruck",
+        "identity": "Railway workshops, foundries, heavy engineering and multiracial industrial communities.",
+        "check": "Eisenbruck is a major regional city representing the eastern highlands. Railway workshops, foundries and heavy engineering support its industrial character. Multiracial industrial communities form part of its urban society. Individual manufacturers, workshops and industrial development dates remain unspecified."
+      },
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 6,
+        "approvedUrbanParagraphExact": true,
+        "expansionLedgerRelationshipsPreserved": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim."
+    },
+    {
+      "id": "marenthal",
+      "path": "src/content/articles/marenthal.md",
+      "baselineBlob": "d7a178f1f62694c6bd3cf0e4771e20d13432441e",
+      "passages": [
+        {
+          "before": "Its contemporary identity is associated with agricultural markets and food processing.",
+          "after": "It is known for agricultural markets and food processing.",
+          "rationale": "Express approved economic identity directly.",
+          "originalLine": 15,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/).",
+          "after": "See [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context.",
+          "rationale": "Use a concise encyclopaedic cross-reference; preserve the link.",
+          "originalLine": 21,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Marenthal is a major regional city representing the southern territories. Produce exchanges, food processing and agricultural commerce connect its urban economy with surrounding rural communities. Individual markets, processing enterprises and agricultural production figures remain unspecified.",
+        "  \"Region\": \"Southern territories\"",
+        "  \"Principal identity\": \"Agricultural markets and food processing\"",
+        "Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.",
+        "The southern corridor of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) supports agricultural produce and regional commerce."
+      ],
+      "expansionProvenance": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
+          "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "approvedSettlementIdentity": {
+        "id": "marenthal",
+        "name": "Marenthal",
+        "region": "Southern territories",
+        "identity": "Agricultural markets and food processing",
+        "association": null
+      },
+      "approvedUrbanIdentity": {
+        "id": "marenthal",
+        "identity": "Produce exchanges, food processing, agricultural commerce and surrounding rural communities.",
+        "check": "Marenthal is a major regional city representing the southern territories. Produce exchanges, food processing and agricultural commerce connect its urban economy with surrounding rural communities. Individual markets, processing enterprises and agricultural production figures remain unspecified."
+      },
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 5,
+        "approvedUrbanParagraphExact": true,
+        "expansionLedgerRelationshipsPreserved": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved city identity and urban-character paragraph retained. No new city history, population, location, rank, named facility, administrative boundary or economic claim."
+    }
+  ],
+  "atlasPreservation": {
+    "articleBlob": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "dataBlob": "f0c5b1e56bde5eab7bce5cf8673f0f1faba0f48f",
+    "implementationBlob": "e86543c69955a77816bf81da2b3f50c015a9fd3c",
+    "state": {
+      "map": null,
+      "markers": []
+    },
+    "worldGeographyProtectedPassagesPreserved": 12
+  },
+  "consistencyReview": [
+    {
+      "topic": "Rosenfeld siege and commemorative identity",
+      "sources": [
+        "siege-of-rosenfeld",
+        "archonian-remembrance-traditions"
+      ],
+      "assessment": "Third Arkos Civil War 843–851 A.Di.; 12 Elaris is modern solemn remembrance, not a siege date or military victory."
+    },
+    {
+      "topic": "Stillbank civilian and military distinction",
+      "sources": [
+        "stillbank-river-station",
+        "archonian-inland-commerce"
+      ],
+      "assessment": "1672 A.Di. is station establishment, not civilian founding date. Inland port grants no coastline, sovereign ocean access or military jurisdiction over civilian port."
+    },
+    {
+      "topic": "Regional identity and protected AS04.3 urban paragraphs",
+      "sources": [
+        "phase-6-settlement-catalogue.json",
+        "phase-6-urban-development.json",
+        "archon-territories",
+        "archonian-transportation-networks"
+      ],
+      "assessment": "Five exact approved city identities and urban paragraphs preserved; corridors remain functional, not surveyed routes."
+    }
+  ],
+  "limitations": "Source review complete; exact-head CI and rendered acceptance required. The five articles are expansion-ledger entries, not original refinement-ledger historical mapping entries. Existing Phase V files, immutable pilots, atlas, chronology, provenance and validation scripts unchanged. Original map artwork unverified. Frontmatter retained verbatim; repetitive summary wording reserved for ER11."
+}

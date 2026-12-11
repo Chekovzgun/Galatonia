@@ -362,7 +362,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er06-4-review.json"
     },
     {
@@ -2978,8 +2978,8 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-5-review.json"
     },
     {
       "id": "elara-renn",
@@ -4142,8 +4142,8 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-5-review.json"
     },
     {
       "id": "massacre-of-tavern-bosch",
@@ -4418,8 +4418,8 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-5-review.json"
     },
     {
       "id": "oceanic-mermaids",
@@ -4634,7 +4634,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er06-4-review.json"
     },
     {
@@ -4682,8 +4682,8 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-5-review.json"
     },
     {
       "id": "rothschild-arms-company",
@@ -4718,7 +4718,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er06-4-review.json"
     },
     {
@@ -4802,7 +4802,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er06-4-review.json"
     },
     {
@@ -4838,8 +4838,8 @@
       "originPackage": "AS04.2 — regional identities and named settlements",
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-5-review.json"
     },
     {
       "id": "swindon-mechanical-works",

@@ -16,7 +16,7 @@ related:
   - archonian-housing-and-domestic-life
   - archonian-civilian-industry
 ---
-**Eisenbruck** is an Archonian settlement in the eastern highlands of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its contemporary identity is associated with railway engineering and heavy industry.
+**Eisenbruck** is an Archonian settlement in the eastern highlands of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It is a centre of railway engineering and heavy industry.
 
 ## Contemporary character
 
@@ -26,6 +26,6 @@ Industrial housing, workplace canteens and local commercial activity illustrate 
 
 Eisenbruck is a major regional city representing the eastern highlands. Railway workshops, foundries and heavy engineering support its industrial character. Multiracial industrial communities form part of its urban society. Individual manufacturers, workshops and industrial development dates remain unspecified.
 
-Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/). Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.
+See [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context. Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.
 
 Eisenbruck's railway engineering and industrial freight support the eastern corridor of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) and the [Archonian Railway System](/Galatonia/articles/archonian-railway-system/).

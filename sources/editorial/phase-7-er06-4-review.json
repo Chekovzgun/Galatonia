@@ -90,8 +90,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Historical figure, not a settlement. Reviewed with the three cities because his documented campaigns and foundation of the kingdom connect their histories. Article section, biography limits, and review scheduling preserved."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Historical figure, not a settlement. Reviewed with the three cities because his documented campaigns and foundation of the kingdom connect their histories. Article section, biography limits, and review scheduling preserved.",
+      "acceptance": {
+        "validatedHead": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+        "ci": 370,
+        "runId": 48821717211,
+        "visualArtifactId": 16542472052,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 in both themes through contact sheets. Manifest: 5 headings, no prose tables. No blocking layout defect observed. Introductory repetition and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "rukia",
@@ -166,8 +187,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; preserve common sovereign kingdom, fortified hilltop status, geography, chronology and individual foundation uncertainty. No new city functions or religious claims."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; preserve common sovereign kingdom, fortified hilltop status, geography, chronology and individual foundation uncertainty. No new city functions or religious claims.",
+      "acceptance": {
+        "validatedHead": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+        "ci": 370,
+        "runId": 48821717211,
+        "visualArtifactId": 16542472052,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 in both themes through contact sheets. Manifest: 4 headings, no prose tables. No blocking layout defect observed. Introductory repetition and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "sodono",
@@ -236,8 +278,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; preserve common sovereign kingdom, fortified hilltop status, geography, chronology and individual foundation uncertainty. No new city functions or religious claims."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; preserve common sovereign kingdom, fortified hilltop status, geography, chronology and individual foundation uncertainty. No new city functions or religious claims.",
+      "acceptance": {
+        "validatedHead": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+        "ci": 370,
+        "runId": 48821717211,
+        "visualArtifactId": 16542472052,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 in both themes through contact sheets. Manifest: 3 headings, no prose tables. No blocking layout defect observed. Introductory repetition and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "revitide",
@@ -306,8 +369,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; preserve common sovereign kingdom, fortified hilltop status, geography, chronology and individual foundation uncertainty. No new city functions or religious claims."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; preserve common sovereign kingdom, fortified hilltop status, geography, chronology and individual foundation uncertainty. No new city functions or religious claims.",
+      "acceptance": {
+        "validatedHead": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+        "ci": 370,
+        "runId": 48821717211,
+        "visualArtifactId": 16542472052,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 in both themes through contact sheets. Manifest: 3 headings, no prose tables. No blocking layout defect observed. Introductory repetition and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
     }
   ],
   "atlasPreservation": {
@@ -320,5 +404,16 @@
     },
     "worldGeographyProtectedPassagesPreserved": 12
   },
-  "limitations": "Source review complete; exact-head CI and rendered acceptance mandatory. Algion is a historical figure included in this cohort for contextual consistency; no classification change to published source. No new lore, city functions, religious affiliations, boundaries, dates or coordinates. Existing geography, atlas, Phase V files, provenance ledgers, chronology and presentation pilots untouched."
+  "limitations": "Four articles accepted. Algion remains a historical figure, reviewed here for contextual consistency. Expanded views not individually inspected. Original master map artwork unverified; ER11 shared presentation polish remains outstanding.",
+  "acceptance": {
+    "head": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+    "ci": 370,
+    "runId": 48821717211,
+    "visualArtifactId": 16542472052,
+    "screenshots": 32,
+    "directlyInspected": 16,
+    "articles": 4,
+    "automatedBrowserChecks": "passed",
+    "note": "All 16 default viewports inspected in four paired contact sheets. 16 expanded views archived, not individually inspected; manifest 15 headings, no prose tables."
+  }
 }
