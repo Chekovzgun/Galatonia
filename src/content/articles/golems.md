@@ -36,7 +36,7 @@ Advanced constructs formed part of ancestral Gnomish technology. Following the A
 
 Early Golem construction required substantial materials. Gnomes retained written technical knowledge, but the practical understanding of some terminology and materials was lost or difficult to recover. Technologies dependent upon unavailable materials and infrastructure were difficult to reproduce.
 
-The performance of early Golems depended upon the materials used to construct them.
+The performance of early Golems depended on their construction materials.
 
 | Early construction material | Characteristics |
 | --- | --- |
@@ -75,7 +75,7 @@ The control interface is distinct from the Aux systems. Operators use haptic glo
 
 ### Automatic assistance
 
-Operators control their Golems directly. Certain automatic systems assist with basic functions, including balancing and step movement. These are limited automatic assistance systems rather than independent decision-making.
+Operators control their Golems directly. Certain automatic systems assist with basic functions, including balancing and step movement. These systems provide limited automatic assistance rather than independent decision-making.
 
 The normal military arrangement assigns one operator to each Golem. An operator may attempt to control more than one, but the ability to issue complex instructions is limited in that arrangement.
 

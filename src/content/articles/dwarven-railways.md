@@ -34,7 +34,7 @@ Dwarven railway technology encompasses conventional steam and combustion propuls
 
 ## Origins and early industrial transport
 
-The extensive subterranean environments inhabited by the [Dwarves](/Galatonia/articles/dwarves/) created a practical need for the transportation of materials and people between mines, workshops and settlements.
+The extensive subterranean environments inhabited by the [Dwarves](/Galatonia/articles/dwarves/) created a need to transport materials and people between mines, workshops and settlements.
 
 During the [Mechanical Workshop Movement](/Galatonia/history/#event-085) of 426–481 A.Di., Dwarven engineers developed improved pumps, lifting machinery and rail-guided transport systems. These developments formed the foundations of later powered railway engineering.
 
@@ -72,7 +72,7 @@ The difficulties associated with underground pollution motivated the considerati
 
 Runic Conduction Railways employ inscriptions within the railway infrastructure. Wheel movement activates the rail inscriptions, while power is supplied externally through mana containers. The inscriptions convert or channel the supplied mana into electricity for the train motors.
 
-The motion of the wheels is therefore an activation condition, not an independent means of producing the energy required by the system.
+Wheel motion is therefore an activation condition, not an independent source of energy for the system.
 
 This application is associated with [Ozimanthus](/Galatonia/articles/ozimanthus/) Runic Smithing and the wider availability of artificial [mana containers](/Galatonia/articles/mana-containers/).
 

@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 96,
-  "articlesRemaining": 338,
+  "articlesFullyReviewed": 104,
+  "articlesRemaining": 330,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -442,17 +442,26 @@
           "id": "ER07.5",
           "title": "Aux computation, communications and sensing",
           "articles": 8,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er07-5-review.json",
           "sourceReviewedArticles": 8,
           "sourceChanges": 7,
-          "retainedPassages": 14
+          "retainedPassages": 14,
+          "head": "abb853843edba00cd600acf1ef54362978ae2481",
+          "ci": 378,
+          "runId": 48837537434,
+          "visualArtifactId": 16551253799,
+          "acceptedArticles": 8
         },
         {
           "id": "ER07.6",
           "title": "Machinery, transport and aviation",
           "articles": 7,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er07-6-review.json",
+          "sourceReviewedArticles": 7,
+          "sourceChanges": 7,
+          "retainedPassages": 14
         },
         {
           "id": "ER07.7",
@@ -462,7 +471,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 25
+      "acceptedArticles": 33
     },
     {
       "id": "ER08",
@@ -500,8 +509,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER07.5 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER06 and ER07.1–ER07.4 accepted; ER07.5 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 104,
-  "articlesEdited": 96
+  "approvalGate": "Verify ER07.6 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER06 and ER07.1–ER07.5 accepted; ER07.6 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 111,
+  "articlesEdited": 103
 }

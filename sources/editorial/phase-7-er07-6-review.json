@@ -1,0 +1,711 @@
+{
+  "package": "ER07.6",
+  "option": "C",
+  "parent": "abb853843edba00cd600acf1ef54362978ae2481",
+  "approvedScope": [
+    "golems",
+    "remote-machinery-and-control",
+    "weight-reduction-technology",
+    "dwarven-railways",
+    "automobiles",
+    "powered-aviation",
+    "volume-engine"
+  ],
+  "articleCount": 7,
+  "articlesEdited": 7,
+  "passageCount": 14,
+  "historicalMappingCount": 47,
+  "expansionProvenanceDecisions": 7,
+  "directExpansionHistoricalLinks": 2,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 75,
+  "records": [
+    {
+      "id": "golems",
+      "path": "src/content/articles/golems.md",
+      "baselineBlob": "71dc3e3b0bd2b4aab93f32c958abef7c046f5f17",
+      "passages": [
+        {
+          "before": "The performance of early Golems depended upon the materials used to construct them.",
+          "after": "The performance of early Golems depended on their construction materials.",
+          "rationale": "Simplify introduction to unchanged materials table.",
+          "originalLine": 39,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "These are limited automatic assistance systems rather than independent decision-making.",
+          "after": "These systems provide limited automatic assistance rather than independent decision-making.",
+          "rationale": "Clarify the distinction without changing assistance capabilities.",
+          "originalLine": 78,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Early Golem construction required substantial materials.",
+        "| Wood | Subject to decay. |",
+        "| Rock | Strong, but difficult to construct with movable joints. |",
+        "The development of unequal labour arrangements cannot be understood solely through engineering requirements.",
+        "Many dependent Humans later lost the ability to refuse or terminate their obligations.",
+        "Golem limitations form part of the economic context of indentured servitude.",
+        "The control interface is distinct from the Aux systems.",
+        "Voice communication uses conventional radio.",
+        "The normal military arrangement assigns one operator to each Golem. An operator may attempt to control more than one, but the ability to issue complex instructions is limited in that arrangement.",
+        "The mana receiver is distinct from the internal mana containers that supply the construct.",
+        "limited civilian applications in hazardous industrial operations, subterranean exploration and remote observation."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "350–150 B.A.",
+          "title": "The First Demonic Incursion",
+          "id": "event-050"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "1320–1380 A.Di.",
+          "title": "The Integration of Golems and Gunpowder",
+          "id": "event-144"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Attributed excerpts/summaries, not complete original transcript/codex. Exact material composition, joint designs, payload, range, interface protocols, signal encoding, frequency, gesture vocabulary, receiver construction, capacity, endurance, consumption and actuator details unspecified. Modern military control not assumed for early or civilian constructs; no autonomous intelligence or independent judgement inferred. Receiver not power source. Human labour economics not justification for indenture."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 11,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+    },
+    {
+      "id": "remote-machinery-and-control",
+      "path": "src/content/articles/remote-machinery-and-control.md",
+      "baselineBlob": "34a266ff8fc7b36e4568a478d458cb08feda529f",
+      "passages": [
+        {
+          "before": "The command link and the visual link serve different functions. The former carries operator instructions, while the latter returns visual information.",
+          "after": "The command link carries operator instructions, while the visual link returns visual information.",
+          "rationale": "Combine adjacent statements; preserve separate functions.",
+          "originalLine": 50,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "These developments form the historical background of contemporary remote machinery.",
+          "after": "These developments provide historical context for contemporary remote machinery.",
+          "rationale": "Improve historical transition; adjacent dating qualification unchanged.",
+          "originalLine": 34,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "hazardous operations, subterranean exploration and observation.",
+        "remote operation is distinct from independent intelligence.",
+        "They do not establish the invention date of its present control interfaces.",
+        "haptic gloves to issue instructions through gestures.",
+        "Mana receivers on the constructs receive the control signals.",
+        "Magical visual receptors transmit images from the remote apparatus to optical headsets worn by operators.",
+        "The receiving apparatus is also distinct from the internal mana supply.",
+        "balance and step movement.",
+        "These mechanisms supplement direct operator control rather than replacing it with independent judgement.",
+        "one operator to each Golem.",
+        "Mana signals have a finite range.",
+        "receiver serves the communications function.",
+        "The presence of relay infrastructure does not remove the machinery's own power requirement.",
+        "rather than a general-purpose consumer communications system."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "expansionProvenance": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:35",
+          "decision": "User specified automated artillery in tank-like self-propelled Golem platforms with internally stored ammunition; recorded at general equipment classification level."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:59",
+          "decision": "User selected magical visual receptors and accepted optical headsets, haptic gloves, mana receivers, internal mana containers and automatic mechanisms."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:36",
+          "decision": "Accepted finite communication range and mana relay stations; limited civilian uses include remote industrial machinery, hazardous operations, subterranean exploration and observation."
+        },
+        {
+          "repository": "Chekovzgun/Galatonia",
+          "commit": "bf9400dcac4c4e60d74f1fd2a589cf79ec183f55",
+          "decision": "Preserve existing Golems and Gnomish Military Golems descriptions of operator stations, one operator per construct, limited multiple-construct control and balance and step assistance. No newly recovered verbatim decision confirms those details; treated as previously retained lore, not newly verified user wording."
+        }
+      ],
+      "directHistoricalLinks": [
+        {
+          "id": "event-029",
+          "title": "The First Cradle Diplomatic Forum",
+          "date": "2300–2000 B.A."
+        },
+        {
+          "id": "event-144",
+          "title": "The Integration of Golems and Gunpowder",
+          "date": "1320–1380 A.Di."
+        }
+      ],
+      "withheld": [
+        "Original Remote Machinery codex text not recovered. Exact dates, signal parameters, control mechanism internals, civilian fleet sizes, equipment designs, new limits on multiple-construct operation, and general autonomous intelligence are not established. No detailed weapon mechanisms added."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 14,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "expansionLedgerRelationshipsPreserved": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+    },
+    {
+      "id": "weight-reduction-technology",
+      "path": "src/content/articles/weight-reduction-technology.md",
+      "baselineBlob": "fa0a006218f8962da26bc10571d8dffd82f0febe",
+      "passages": [
+        {
+          "before": "The supply and regulation of mana are distinct functions from the magical effect performed by the inscriptions.",
+          "after": "Mana supply and regulation are distinct from the magical effect of the inscriptions.",
+          "rationale": "Clarify separation of supply, regulation and effect.",
+          "originalLine": 30,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The widespread adoption of weight reduction does not establish uniform efficiency or identical equipment across civilisations.",
+          "after": "Widespread adoption of weight reduction does not imply uniform efficiency or identical equipment across civilisations.",
+          "rationale": "Streamline qualification without changing scope.",
+          "originalLine": 50,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "widely used throughout the Known World",
+        "Its effectiveness varies between civilisations, and its operation requires a continuous supply of mana.",
+        "Weight-reduction inscriptions require constant mana input.",
+        "It is not a substitute for every conventional engineering function.",
+        "Mana flow from containers is regulated through Inked Magic and Dwarven-made mechanical systems.",
+        "The inscriptions address the weight of the aircraft; propulsion provides movement.",
+        "This approach has limitations in its scalability, and conventional and hybrid propulsion coexist with magical flight.",
+        "Container charging by mages, natural mana conversion and ley-line extraction differ in speed and availability.",
+        "Dwarven Runic Smithing is a distinct ancestral manufacturing discipline"
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "expansionProvenance": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-22",
+          "utc": "15:56:16",
+          "decision": "Inked Magic and Dwarven-made mechanical systems control mana flow from containers."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:41:47; 06:43:23; 06:44:08",
+          "decision": "Weight-reduction inscriptions have military and civilian applications, are widely used worldwide, vary in efficacy by civilisation and require constant mana input."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "decision": "Gnomish aviation combines weightlessness inscriptions and mana propulsion; scalability is limited. Retains existing approved aviation article wording."
+        }
+      ],
+      "directHistoricalLinks": [],
+      "withheld": [
+        "The proposed effective-weight versus mass/inertia distinction lacks explicit recovered approval. Exact reduction ratios, mana consumption, regulator construction, inscription geometry, industrial sector-specific adoption, and unverified Volume Engine internals remain unspecified. Formulaic computation is reserved for T09."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 9,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "expansionLedgerRelationshipsPreserved": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+    },
+    {
+      "id": "dwarven-railways",
+      "path": "src/content/articles/dwarven-railways.md",
+      "baselineBlob": "78cd630fcd1ad3751a8baac7b8d429c45d1c121c",
+      "passages": [
+        {
+          "before": "The extensive subterranean environments inhabited by the [Dwarves](/Galatonia/articles/dwarves/) created a practical need for the transportation of materials and people between mines, workshops and settlements.",
+          "after": "The extensive subterranean environments inhabited by the [Dwarves](/Galatonia/articles/dwarves/) created a need to transport materials and people between mines, workshops and settlements.",
+          "rationale": "Simplify nominalised prose; preserve historical reason and link.",
+          "originalLine": 37,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The motion of the wheels is therefore an activation condition, not an independent means of producing the energy required by the system.",
+          "after": "Wheel motion is therefore an activation condition, not an independent source of energy for the system.",
+          "rationale": "Clarify established external energy dependency; no new mechanism.",
+          "originalLine": 75,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "817 A.Di.",
+        "This milestone marks the development of practical powered railways, not the beginning of all rail-guided transportation.",
+        "864 and 913 A.Di.",
+        "without establishing a centralised government.",
+        "Ordinary trains continue to employ combustion engines, while mana-powered locomotives represent a more expensive alternative.",
+        "Wheel movement activates the rail inscriptions, while power is supplied externally through mana containers.",
+        "The inscriptions convert or channel the supplied mana into electricity for the train motors.",
+        "the specialised stages of the ancestral arts continued to require qualified Dwarven participation.",
+        "Whereas railways were developed primarily for underground transportation, automobiles addressed the requirements of surface travel.",
+        "Such agreements preserve the political autonomy of participating"
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "426–481 A.Di.",
+          "title": "The Mechanical Workshop Movement",
+          "id": "event-085"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "817 A.Di.",
+          "title": "The First Powered Underground Railways",
+          "id": "event-111"
+        },
+        {
+          "date": "864–913 A.Di.",
+          "title": "The Expansion of Dwarven Passenger Railways",
+          "id": "event-118"
+        },
+        {
+          "date": "1012–1067 A.Di.",
+          "title": "The First Dwarven Road Vehicle Experiments",
+          "id": "event-127"
+        },
+        {
+          "date": "1321–1390 A.Di.",
+          "title": "The Expansion of Engine Power and Railways",
+          "id": "event-143"
+        },
+        {
+          "date": "1368 A.Di.",
+          "title": "The First Practical Dwarven Automobile",
+          "id": "event-146"
+        },
+        {
+          "date": "1519–1557 A.Di.",
+          "title": "The Expansion of International Machinery Trade",
+          "id": "event-159"
+        },
+        {
+          "date": "1742 A.Di.",
+          "title": "The Modernisation of the Underground Cities",
+          "id": "event-191"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1754 A.Di.",
+          "title": "The Council of Industrial Cooperation",
+          "id": "event-194"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Attributed summaries rather than complete authenticated transcript. Exact transition dates, fuels, heat inscriptions, boiler pressure, efficiency, rune construction, placement/capacity of mana containers, electrical transfer and motor designs, gauges, routes and stations unspecified. No universal adoption of any propulsion arrangement, no assumption all underground roads absent or uniform network ownership. Wheel activation is not energy generation; external mana supply retained. Conventional combustion trains remain."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 10,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+    },
+    {
+      "id": "automobiles",
+      "path": "src/content/articles/automobiles.md",
+      "baselineBlob": "7ec8604e8dca7c24d22a7013ca62bedfc16ffd4a",
+      "passages": [
+        {
+          "before": "Other peoples adapted automobile manufacturing to their available technologies.",
+          "after": "Other peoples adapted automobile manufacturing to the technologies available to them.",
+          "rationale": "Clarify local technological context.",
+          "originalLine": 67,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "International acquisition of automobiles expanded with machinery trade.",
+          "after": "International acquisition of automobiles grew with machinery trade.",
+          "rationale": "Use direct historical expression.",
+          "originalLine": 79,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "1368 A.Di.",
+        "1012–1067 A.Di.",
+        "The Dwarves had relatively few, closely situated surface cities and developed automobiles for convenient short-distance travel between them.",
+        "miniaturised locomotive engines",
+        "The three ancestral smithing arts constitute ordinary Dwarven manufacture.",
+        "machinery can perform supporting stages. Qualified Dwarven smiths remain necessary at specialised stages.",
+        "Dwarven migrants participated in the development of automotive manufacturing within their host societies.",
+        "The Lumos, Paradisians and Sofogos are Human ethnocultural groups rather than sovereign industrial states.",
+        "do not constitute an exclusive monopoly on automobile production.",
+        "Its industrial association does not establish exclusive supply."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1012–1067 A.Di.",
+          "title": "The First Dwarven Road Vehicle Experiments",
+          "id": "event-127"
+        },
+        {
+          "date": "1368 A.Di.",
+          "title": "The First Practical Dwarven Automobile",
+          "id": "event-146"
+        },
+        {
+          "date": "1391–1435 A.Di.",
+          "title": "The Automobile Revolution",
+          "id": "event-147"
+        },
+        {
+          "date": "1477–1500 A.Di.",
+          "title": "The Postwar Industrial Expansion",
+          "id": "event-155"
+        },
+        {
+          "date": "1519–1557 A.Di.",
+          "title": "The Expansion of International Machinery Trade",
+          "id": "event-159"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1641–1665 A.Di.",
+          "title": "The Expansion of Civilian Mechanisation",
+          "id": "event-177"
+        },
+        {
+          "date": "1701–1720 A.Di.",
+          "title": "The Expansion of Modern Industry",
+          "id": "event-184"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original attributed summaries and exact user statement on ordinary Dwarven manufacture preserved. No assumption every vehicle uses all three arts or each component extraordinary, no arts-free Dwarven industry. Exact propulsion choices by nation, fuel, transmission, mana conversion mechanism, components substituted, performance, production, manufacturers, road regulations and ownership unspecified. Human ethnocultural groups are not sovereign industries. No assumption all underground roads absent."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 10,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+    },
+    {
+      "id": "powered-aviation",
+      "path": "src/content/articles/powered-aviation.md",
+      "baselineBlob": "5f47aa2abcaf8ec0d90436acbea6bd1ebbf6dbd2",
+      "passages": [
+        {
+          "before": "Civilian flight is expensive and remains a luxury means of travel.\n\nCivilian airlines employ small passenger aircraft accommodating up to approximately twenty passengers.",
+          "after": "Civilian flight remains an expensive, luxury means of travel. Civilian airlines employ small passenger aircraft accommodating up to approximately twenty passengers.",
+          "rationale": "Combine closely related statements, retain approximate described capacity and expense.",
+          "originalLine": 77,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Other civilian applications may employ either propulsion tradition or a combination of their principles.",
+          "after": "Other civilian applications may use either propulsion tradition or combine their principles.",
+          "rationale": "Simplify phrasing; preserve conditional application.",
+          "originalLine": 91,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "1551–1575 A.Di.",
+        "weightlessness inscriptions and mana propulsion.",
+        "The Gnomish approach scales poorly.",
+        "The Volume Engine employs propeller propulsion.",
+        "up to approximately twenty passengers.",
+        "Commercial development does not imply that civilian air travel became inexpensive or universally accessible.",
+        "Agricultural crop dusting is a potential application of the Gnomish approach",
+        "A fuel-free magical arrangement is not an energy-free arrangement: it remains dependent upon its mana supply.",
+        "Airships coexist with powered aircraft",
+        "airships use conventional lifting gases.",
+        "The choice of propulsion system depends upon the requirements of the relevant industry."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1551–1575 A.Di.",
+          "title": "The Emergence of Powered Aviation",
+          "id": "event-161"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1666–1685 A.Di.",
+          "title": "The Expansion of Aviation",
+          "id": "event-180"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original complete transcript not recovered; attributed user statements retained. External Earth era/airline comparison retained internally. No precise weightlessness or propulsion mechanics, supported mass, consumption, output, performance, invention dates, carriers, routes, airfields, prices, or universal radio installation inferred. Approximately twenty passengers is described luxury scale, not statutory limit. Crop dusting is potential use, not confirmed production. Volume Engine internal assistant proposal withheld; hybrid propeller configuration retained."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 11,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+    },
+    {
+      "id": "volume-engine",
+      "path": "src/content/articles/volume-engine.md",
+      "baselineBlob": "bc1467fba187c09a4acc5702d394c956d09620b7",
+      "passages": [
+        {
+          "before": "The [Archon Sphere](/Galatonia/articles/archon-sphere/) developed the Volume Engine in response to the requirement for greater thrust and larger operations.",
+          "after": "The [Archon Sphere](/Galatonia/articles/archon-sphere/) developed the Volume Engine to meet the need for greater thrust and larger operations.",
+          "rationale": "Direct expression of approved development objective.",
+          "originalLine": 30,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its propeller configuration distinguishes its development from the stored-mana propulsion arrangement of earlier Gnomish flight, although both belong to a wider aviation tradition that employs magical engineering.",
+          "after": "Its propeller configuration distinguishes it from the stored-mana propulsion arrangement of earlier Gnomish flight, although both belong to a wider aviation tradition that employs magical engineering.",
+          "rationale": "Clarify comparison without inferring component design.",
+          "originalLine": 49,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "hybrid aviation propulsion system",
+        "while retaining propeller-driven propulsion.",
+        "the original approach scaled poorly.",
+        "The engine combines magical and conventional propulsion principles while retaining propeller propulsion.",
+        "The precise date of the Volume Engine's development remains unknown.",
+        "| Propulsive configuration | Propeller-driven aircraft. |",
+        "The service's institutional organisation is distinct from the engine's technical design.",
+        "Different civilian industries may employ Gnomish propulsion, Archon hybrid propulsion or combinations suited to their requirements.",
+        "Passenger flight remains expensive",
+        "Airships using conventional lifting gases coexist"
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1551–1575 A.Di.",
+          "title": "The Emergence of Powered Aviation",
+          "id": "event-161"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1666–1685 A.Di.",
+          "title": "The Expansion of Aviation",
+          "id": "event-180"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "User-attributed statements 24 Nov 2026 09:12:13, 09:13:13, 09:14:26 UTC establish Archon origin, hybrid nature, propellers, greater thrust/larger operations. Assistant proposal 09:14:28 UTC: conventional internal-combustion engine mechanically driving propeller; Inked Magic augmenting airflow/thrust through atmospheric mana manipulation; dedicated mana container supplying inscriptions; separate airframe weight reduction. Explicit approval of each component not independently verified; retain proposal and original frontmatter in ledger and baseline, withhold from public article until approval. No new cycles, fuel, air volume, motor details, performance, universal installation, weight-reduction requirement, foreign availability or invention date."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 10,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve historical, mechanical, resource and institutional distinctions."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "immutableAuxComputerUnchanged": true,
+    "allPhaseVRecordsUntouched": true
+  },
+  "consistencyReview": [
+    {
+      "topic": "Golem and remote control dependency",
+      "assessment": "Modern military arrangement one operator per construct, limited multi-control, balance and step assistance distinct from independent intelligence. Signal receiver distinct from internal mana supply; civilian scope limited. No assumption modern interfaces existed historically. Human indenture context retained without engineering justification."
+    },
+    {
+      "topic": "Continuous mana and propulsion",
+      "assessment": "Weight reduction requires continuous mana; effect distinct from storage, regulation and propulsion; efficacy varies. Rail wheel activation not energy generation; external mana power and conventional combustion coexist; no invented quantitative performance."
+    },
+    {
+      "topic": "Transportation history and political distinctions",
+      "assessment": "817 A.Di. practical powered railways; 864–913 passenger expansion; 1368 first practical automobile; earlier experiments distinct. Dwarven qualified specialised stages and independent city-state coordination retained. Human ethnocultural groups not sovereign industries."
+    },
+    {
+      "topic": "Aviation scale and approved Volume Engine scope",
+      "assessment": "Gnomish magical flight scales poorly; Archon hybrid propeller propulsion addresses larger operations. Civilian travel expensive, approximately twenty passengers described luxury scale rather than statutory ceiling; crop dusting potential rather than confirmed production; airships conventional lifting gases. Detailed Volume Engine internal proposal remains withheld; no additional design specifications."
+    }
+  ],
+  "limitations": "Source review complete; exact-head CI and rendered acceptance required. Original incomplete transcripts and unapproved Volume Engine component proposal retained in provenance. No new capabilities, mechanisms, routes, prices, performance figures, dates or canon amendments. Metadata, links, headings, tables, numerical information, chronology, atlas, pilots, validation scripts and original ledgers unchanged."
+}

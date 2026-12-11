@@ -74,9 +74,7 @@ See [Dwarven Manufacturing and Metallurgy](/Galatonia/articles/dwarven-manufactu
 
 ## Civilian aviation
 
-Civilian flight is expensive and remains a luxury means of travel.
-
-Civilian airlines employ small passenger aircraft accommodating up to approximately twenty passengers.
+Civilian flight remains an expensive, luxury means of travel. Civilian airlines employ small passenger aircraft accommodating up to approximately twenty passengers.
 
 Between 1666 and 1685 A.Di., the [expansion of aviation](/Galatonia/history/#event-180) increased the usefulness of aircraft for commercial transportation. Improvements in engines, manufacture and aerodynamic knowledge contributed to reliability and performance, while the growth of aviation created new industries.
 
@@ -88,7 +86,7 @@ The choice of propulsion system depends upon the requirements of the relevant in
 
 Agricultural crop dusting is a potential application of the Gnomish approach because such an aircraft could operate from [mana containers](/Galatonia/articles/mana-containers/) without requiring conventional fuel.
 
-Other civilian applications may employ either propulsion tradition or a combination of their principles.
+Other civilian applications may use either propulsion tradition or combine their principles.
 
 A fuel-free magical arrangement is not an energy-free arrangement: it remains dependent upon its mana supply.
 

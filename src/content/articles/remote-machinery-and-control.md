@@ -31,7 +31,7 @@ Gnomish engineers inherited knowledge of constructs and machinery from their anc
 
 Gnomish machinery and constructs later contributed to the Great Coalition Campaigns and the construction of the Great Wall. During the [integration of Golems with gunpowder-era technologies](/Galatonia/history/#event-144) between 1320 and 1380 A.Di., the range of industrial, logistical and military applications expanded.
 
-These developments form the historical background of contemporary remote machinery. They do not establish the invention date of its present control interfaces.
+These developments provide historical context for contemporary remote machinery. They do not establish the invention date of its present control interfaces.
 
 ## Control architecture
 
@@ -47,7 +47,7 @@ Modern military Golem operators work at remote stations and use haptic gloves to
 | Internal mana container | Provides operating mana to modern military Golems. |
 | Automatic mechanisms | Assist with specified routine equipment functions. |
 
-The command link and the visual link serve different functions. The former carries operator instructions, while the latter returns visual information. The receiving apparatus is also distinct from the internal mana supply.
+The command link carries operator instructions, while the visual link returns visual information. The receiving apparatus is also distinct from the internal mana supply.
 
 ## Automatic assistance
 

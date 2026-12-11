@@ -116,8 +116,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context.",
+      "reviewedBlob": "467eea643341991d4d392590ebb4a50778d2309a",
+      "acceptance": {
+        "validatedHead": "abb853843edba00cd600acf1ef54362978ae2481",
+        "ci": 378,
+        "runId": 48837537434,
+        "visualArtifactId": 16551253799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 7 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, desktop contents panels and Communications Technology label wrapping deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "aux-computer",
@@ -193,8 +215,29 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source, historical provenance and complementary systems reviewed. Exact immutable pilot retained verbatim; no source change."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source, historical provenance and complementary systems reviewed. Exact immutable pilot retained verbatim; no source change.",
+      "acceptance": {
+        "validatedHead": "abb853843edba00cd600acf1ef54362978ae2481",
+        "ci": 378,
+        "runId": 48837537434,
+        "visualArtifactId": 16551253799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 9 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, desktop contents panels and Communications Technology label wrapping deferred to ER11. Expanded views archived, not individually inspected. Exact immutable source retained."
+      }
     },
     {
       "id": "aux-communications-networks",
@@ -285,8 +328,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context.",
+      "reviewedBlob": "0e59fea627be191ddb85fd21f6cdcb0196b7a5d6",
+      "acceptance": {
+        "validatedHead": "abb853843edba00cd600acf1ef54362978ae2481",
+        "ci": 378,
+        "runId": 48837537434,
+        "visualArtifactId": 16551253799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 7 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, desktop contents panels and Communications Technology label wrapping deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "communications-technology",
@@ -379,8 +444,30 @@
         "immutableER03Pilot": false,
         "expansionLedgerRelationshipsPreserved": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context.",
+      "reviewedBlob": "fa0b40ef02e5a52b91dc0e5e4576ed36ee767303",
+      "acceptance": {
+        "validatedHead": "abb853843edba00cd600acf1ef54362978ae2481",
+        "ci": 378,
+        "runId": 48837537434,
+        "visualArtifactId": 16551253799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 10 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, desktop contents panels and Communications Technology label wrapping deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "radio-communications",
@@ -448,8 +535,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context.",
+      "reviewedBlob": "0dd4822896cb7916830c5a5bcb473f601229bf49",
+      "acceptance": {
+        "validatedHead": "abb853843edba00cd600acf1ef54362978ae2481",
+        "ci": 378,
+        "runId": 48837537434,
+        "visualArtifactId": 16551253799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 8 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, desktop contents panels and Communications Technology label wrapping deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "magical-visual-transmission",
@@ -527,8 +636,30 @@
         "immutableER03Pilot": false,
         "expansionLedgerRelationshipsPreserved": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context.",
+      "reviewedBlob": "3724770eaefe4f5d514031d0e490589f03cbab07",
+      "acceptance": {
+        "validatedHead": "abb853843edba00cd600acf1ef54362978ae2481",
+        "ci": 378,
+        "runId": 48837537434,
+        "visualArtifactId": 16551253799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 7 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, desktop contents panels and Communications Technology label wrapping deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "formulaic-computation",
@@ -605,8 +736,30 @@
         "immutableER03Pilot": false,
         "expansionLedgerRelationshipsPreserved": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context.",
+      "reviewedBlob": "1663218c667b08a323e7659346f0281cd0ffd381",
+      "acceptance": {
+        "validatedHead": "abb853843edba00cd600acf1ef54362978ae2481",
+        "ci": 378,
+        "runId": 48837537434,
+        "visualArtifactId": 16551253799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 5 headings and 2 prose tables. No blocking layout defect. Tall mobile infoboxes, desktop contents panels and Communications Technology label wrapping deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "mana-density-mapping",
@@ -675,8 +828,30 @@
         "immutableER03Pilot": false,
         "expansionLedgerRelationshipsPreserved": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context.",
+      "reviewedBlob": "910d24a8ca859c437df0161b7ef373874f860068",
+      "acceptance": {
+        "validatedHead": "abb853843edba00cd600acf1ef54362978ae2481",
+        "ci": 378,
+        "runId": 48837537434,
+        "visualArtifactId": 16551253799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 4 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes, desktop contents panels and Communications Technology label wrapping deferred to ER11. Expanded views archived, not individually inspected."
+      }
     }
   ],
   "foundationPreservation": {
@@ -705,5 +880,16 @@
       "assessment": "Practitioner-directed computation originated in Archon academia and remains an application of Formulaic Magic; requires accurate inputs, expertise, mana and interpretation; no independent intelligence. Loretician mapping separates sensing from Aux interpretation; four practitioners specified for military adaptation only."
     }
   ],
-  "limitations": "Source review complete; exact-head CI and rendered acceptance required. Original incomplete technical passages and ledger qualifications retained. No new protocols, security mechanisms, speeds, range figures, apparatus specifications, applications or dates. Metadata, links, headings, tables, numerical information, chronology, atlas, pilots, validation scripts and original ledgers unchanged."
+  "limitations": "Eight articles accepted; expanded views not individually inspected. Existing provenance limits and ER11 presentation follow-up remain.",
+  "acceptance": {
+    "head": "abb853843edba00cd600acf1ef54362978ae2481",
+    "ci": 378,
+    "runId": 48837537434,
+    "visualArtifactId": 16551253799,
+    "screenshots": 64,
+    "directlyInspected": 32,
+    "articles": 8,
+    "automatedBrowserChecks": "passed",
+    "note": "All 32 default screenshots inspected in eight contact sheets; 32 expanded views archived but not individually inspected. Manifest: 57 headings, nine prose tables. Archive contains 264 PNGs including 200 immutable comparative screenshots. Aux Computer source retained verbatim."
+  }
 }

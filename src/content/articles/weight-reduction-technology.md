@@ -27,7 +27,7 @@ Weight reduction forms part of a wider technological tradition in which magical 
 
 Weight-reduction inscriptions require constant mana input. Their operation consequently depends on the availability of mana, and differences in the effectiveness of inscriptions contribute to differences between engineering traditions.
 
-Artificial [mana containers](/Galatonia/articles/mana-containers/) store mana for technological use. Mana flow from containers is regulated through Inked Magic and Dwarven-made mechanical systems. The supply and regulation of mana are distinct functions from the magical effect performed by the inscriptions.
+Artificial [mana containers](/Galatonia/articles/mana-containers/) store mana for technological use. Mana flow from containers is regulated through Inked Magic and Dwarven-made mechanical systems. Mana supply and regulation are distinct from the magical effect of the inscriptions.
 
 ## Applications
 
@@ -47,7 +47,7 @@ Weight-reduction inscriptions also appear in military engineering, including Arc
 
 The continuous mana requirement distinguishes weight-reduction inscriptions from equipment that requires no ongoing magical power. Mana supplies depend upon the charging of containers or the availability of mana through other established means. Container charging by mages, natural mana conversion and ley-line extraction differ in speed and availability.
 
-The widespread adoption of weight reduction does not establish uniform efficiency or identical equipment across civilisations. Its use reflects local manufacturing expertise, access to mana and the engineering requirements of individual applications.
+Widespread adoption of weight reduction does not imply uniform efficiency or identical equipment across civilisations. Its use reflects local manufacturing expertise, access to mana and the engineering requirements of individual applications.
 
 ## Related engineering disciplines
 
