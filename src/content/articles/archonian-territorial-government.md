@@ -20,6 +20,8 @@ related:
   - archonian-judiciary
   - archonian-citizenship-and-legal-identity
   - archonian-public-infrastructure
+  - archonian-municipal-services
+  - archonian-urban-planning-and-development
 ---
 **Archonian territorial government** combines elected territorial assemblies with nationally appointed professional administrators. The assemblies represent regional interests, while appointed administrators oversee implementation, legal compliance and administrative coordination within the national framework of the [Archon Sphere](/Galatonia/articles/archon-sphere/).
 
@@ -50,6 +52,8 @@ Territorial Assemblies reflect regional population demographics while guaranteei
 National standards for [Archonian Public Infrastructure](/Galatonia/articles/archonian-public-infrastructure/) coexist with local administration, with Public Works coordinating infrastructure alongside territorial administrations and private contractors.
 
 ## National institutions and local administration
+
+Territorial and municipal administrations implement regional development and local services without independent sovereign authority or separate police forces superseding the national Constabulary. See [Archonian Municipal Services](/Galatonia/articles/archonian-municipal-services/); [Archonian Urban Planning and Development](/Galatonia/articles/archonian-urban-planning-and-development/).
 
 National authority remains with the constitutional institutions of the Sphere. Regional assemblies do not possess independent sovereignty. The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) forms a unified national court system, including territorial, district and municipal courts; adjudication is independent of territorial political and administrative institutions. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) operates nationally through decentralised regional commands rather than independent municipal police forces. The precise arrangements for liaison with elected assemblies and appointed administrators remain open.
 

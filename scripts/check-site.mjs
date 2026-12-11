@@ -3188,3 +3188,27 @@ assert.ok((await sourceArticle('archonian-strategic-trade-regulation')).includes
 for(const item of as0607Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0607Record.masterTimelineChanges,0);
 assert.equal(as0607Record.atlasChanges,0);
+
+// AS06.8 — communications and civilian infrastructure; AS06 consolidation.
+const as0608Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-infrastructure.json',import.meta.url),'utf8'));
+assert.equal(as0608Record.model,'Option C — nationally coordinated mixed-ownership infrastructure');
+assert.equal(as0608Record.newArticles.length,8);
+assert.equal(as0608Record.revisedArticles.length,12);
+for(const [field,id,n] of [['modes','archonian-civilian-communications',6],['auxApps','archonian-civilian-aux-infrastructure',8],['auxLimits','archonian-civilian-aux-infrastructure',7],['postal','archonian-postal-and-courier-services',6],['radio','archonian-civilian-radio-services',6],['engineering','archonian-civil-engineering',8],['municipal','archonian-municipal-services',8],['settlements','archonian-urban-planning-and-development',4],['regions','archonian-urban-planning-and-development',6],['responsibilities','archonian-urban-planning-and-development',9]]){assert.equal(as0608Record[field].length,n);const article=await sourceArticle(id);for(const row of as0608Record[field])assert.ok(article.includes('| '+row.join(' | ')+' |'));}
+assert.equal(as0608Record.resilience.length,6);for(const principle of as0608Record.resilience)assert.ok((await sourceArticle('archonian-civil-engineering')).includes('- '+principle+'.'));
+for(const item of as0608Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.ok((await sourceArticle('archonian-postal-and-courier-services')).includes('national postal service operates under Home Affairs'));
+assert.ok((await sourceArticle('archonian-civilian-aux-infrastructure')).includes('Military Aux networks remain isolated'));
+assert.ok((await sourceArticle('archonian-municipal-services')).includes('municipalities do not establish separate police forces'));
+assert.ok((await sourceArticle('archonian-urban-planning-and-development')).includes('No twelfth principal civilian department is established'));
+const as0608Ledger=JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8'));
+assert.equal(as0608Record.consolidation.packages.length,8);
+for(const p of as0608Record.consolidation.packages){assert.deepEqual(p.newArticles,as0608Ledger.workPackages[p.id].newArticles);assert.deepEqual(p.revisedArticles,as0608Ledger.workPackages[p.id].revisedArticles);for(const id of p.newArticles)assert.match(await sourceArticle(id),/^status: canon$/m);}
+assert.equal(as0608Record.consolidation.newCodices,49);
+assert.equal(as0608Record.consolidation.revisionOccurrences,87);
+assert.equal(as0608Record.consolidation.packages.reduce((s,p)=>s+p.newArticles.length,0),49);
+assert.equal(as0608Record.consolidation.packages.reduce((s,p)=>s+p.revisedArticles.length,0),87);
+assert.equal(as0608Record.consolidation.uniqueRevisedArticles,new Set(as0608Record.consolidation.packages.flatMap(p=>p.revisedArticles)).size);
+for(const id of as0608Record.consolidation.promotedManufacturers)assert.match(await sourceArticle(id),/^status: canon$/m);
+assert.equal(as0608Record.masterTimelineChanges,0);
+assert.equal(as0608Record.atlasChanges,0);

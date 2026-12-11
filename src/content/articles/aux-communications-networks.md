@@ -30,6 +30,7 @@ related:
   - archon-military-communications
   - miravell-inscription-laboratories
   - archonian-research-institutions
+  - archonian-civilian-aux-infrastructure
 ---
 **Aux communications networks** are the infrastructure associated with the Gnomish development of magical written communication and information processing. They extend the linked-paper principles of the [Aux Letter Sender](/Galatonia/articles/aux-letter-sender/) into the communications environment of the [Aux Computer](/Galatonia/articles/aux-computer/).
 
@@ -70,6 +71,8 @@ Data centres supply destination information that individual Aux Computers may no
 The storage of destination information on an Aux Computer uses the same written inscription medium as its other retained information. See [Aux Computer](/Galatonia/articles/aux-computer/) for the construction and memory architecture of these devices.
 
 ## Civilian and military networks
+
+Archonian civilian Aux infrastructure applies established Gnomish technology to commercial and institutional written communications; ordinary network security and separate military inscriptions remain unchanged. See [Archonian Civilian Aux Infrastructure](/Galatonia/articles/archonian-civilian-aux-infrastructure/).
 
 The ordinary Aux network is widely used as civilian infrastructure. Its communications are generally unencrypted, and security provisions are usually limited.
 

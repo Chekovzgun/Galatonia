@@ -38,6 +38,8 @@ related:
   - archonian-public-debt-and-expenditure
   - archonian-labour-and-employment
   - archonian-social-welfare
+  - archonian-postal-and-courier-services
+  - archonian-civilian-aux-infrastructure
 ---
 The **civilian government of the Archon Sphere** implements national policy through a permanent professional administrative establishment. The [Matriarch Council](/Galatonia/articles/matriarch-council/) determines legislation, national policy and expenditure; the Archon coordinates execution and represents the state. Neither departmental officials nor the Secretariat exercise independent sovereign authority.
 
@@ -46,6 +48,8 @@ The **civilian government of the Archon Sphere** implements national policy thro
 The Executive Secretariat operates under the Office of the Archon. It coordinates departments, assists policy preparation, monitors implementation, maintains executive records, manages government communications and reports to the Council. The Chief Secretary is the Archon's principal civilian administrative adviser and coordinates the professional administration without superseding departmental statutory responsibilities.
 
 ## Principal departments
+
+Home Affairs administers the national postal service within its domestic administration portfolio; civilian Aux adoption retains established security limitations. No new principal department is established. See [Archonian Postal and Courier Services](/Galatonia/articles/archonian-postal-and-courier-services/); [Archonian Civilian Aux Infrastructure](/Galatonia/articles/archonian-civilian-aux-infrastructure/).
 
 Labour and Employment and Health and Welfare retain their respective responsibilities for employment protections and welfare administration, alongside the established fiscal, education and judicial framework. No additional principal department is established. See [Archonian Labour and Employment](/Galatonia/articles/archonian-labour-and-employment/); [Archonian Social Welfare](/Galatonia/articles/archonian-social-welfare/).
 

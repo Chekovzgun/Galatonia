@@ -156,6 +156,8 @@ related:
   - archonian-social-welfare
   - archonian-domestic-commerce
   - archonian-international-trade
+  - archonian-civilian-communications
+  - archonian-urban-planning-and-development
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -276,6 +278,8 @@ The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects histori
 [Gnomish](/Galatonia/articles/gnomes/) communities are represented within the Matriarch Council. Their participation distinguishes Archon political identity from the professional and economic institutions of the Gnomish Cradle.
 
 ## Industry and technology
+
+Civilian communications and infrastructure operate under national coordination and mixed ownership; local access varies by region and settlement. See [Archonian Civilian Communications](/Galatonia/articles/archonian-civilian-communications/); [Archonian Urban Planning and Development](/Galatonia/articles/archonian-urban-planning-and-development/).
 
 The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Energy Economy](/Galatonia/articles/archonian-energy-economy/).
 

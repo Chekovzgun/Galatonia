@@ -14,10 +14,14 @@ related:
   - archonian-literature-and-publishing
   - archonian-music-and-performing-arts
   - archonian-cinema-and-popular-entertainment
+  - archonian-civilian-communications
+  - archonian-civilian-radio-services
 ---
 Archonian mass media operate through privately owned publications, independent journalists, commercial broadcasters and public information services. Government may issue official statements and operate public information channels, but does not possess an exclusive monopoly over civilian journalism. Existing constitutional freedom of expression and lawful restrictions remain in force.
 
 ## Media formats
+
+Public and private conventional broadcasting and printed communications coexist with written Aux reporting under existing constitutional protections. See [Archonian Civilian Communications](/Galatonia/articles/archonian-civilian-communications/); [Archonian Civilian Radio Services](/Galatonia/articles/archonian-civilian-radio-services/).
 
 | Format | Characteristics |
 | --- | --- |

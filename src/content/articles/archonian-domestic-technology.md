@@ -18,10 +18,14 @@ related:
   - archonian-cinema-and-popular-entertainment
   - archonian-electrical-generation-and-distribution
   - archonian-public-utilities
+  - archonian-civilian-communications
+  - archonian-telephone-networks
 ---
 **Archonian domestic technology** combines conventional machinery and selectively integrated magical applications. Availability depends upon cost, infrastructure, maintenance, specialist knowledge and mana supply.
 
 ## Household technologies
+
+Postal services, conventional voice communications, printed publications and written Aux services coexist. Wired telephone connections and household Aux access vary with affordability and infrastructure. See [Archonian Civilian Communications](/Galatonia/articles/archonian-civilian-communications/); [Archonian Telephone Networks](/Galatonia/articles/archonian-telephone-networks/).
 
 The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Electrical Generation and Distribution](/Galatonia/articles/archonian-electrical-generation-and-distribution/); [Archonian Public Utilities](/Galatonia/articles/archonian-public-utilities/).
 

@@ -23,10 +23,14 @@ related:
   - archonian-food-production-and-distribution
   - archonian-electrical-generation-and-distribution
   - archonian-public-utilities
+  - archonian-civil-engineering
+  - archonian-urban-planning-and-development
 ---
 The Department of Public Works within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) coordinates national infrastructure in the [Archon Sphere](/Galatonia/articles/archon-sphere/) alongside territorial administrations and private contractors.
 
 ## Responsibilities
+
+National civil engineering coordinates construction, maintenance and resilience across eight infrastructure categories, including communications, without transferring other departments' operational authority. See [Archonian Civil Engineering](/Galatonia/articles/archonian-civil-engineering/); [Archonian Urban Planning and Development](/Galatonia/articles/archonian-urban-planning-and-development/).
 
 The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Electrical Generation and Distribution](/Galatonia/articles/archonian-electrical-generation-and-distribution/); [Archonian Public Utilities](/Galatonia/articles/archonian-public-utilities/).
 

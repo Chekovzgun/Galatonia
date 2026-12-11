@@ -12,6 +12,8 @@ related:
   - archonian-public-infrastructure
   - archonian-domestic-technology
   - archonian-economic-governance
+  - archonian-civil-engineering
+  - archonian-municipal-services
 ---
 Public Works coordinates infrastructure while municipal administrations, commercial operators and selected public enterprises provide services.
 
@@ -47,6 +49,8 @@ Developed cities may possess extensive systems; smaller settlements may rely on 
 | Matriarch Council | Legislation, policy and appropriations. |
 
 No additional principal government department is established. General Headquarters retains military sustainment and procurement responsibilities.
+
+Municipal undertakings and contracted operators support local utility provision and infrastructure maintenance within established standards. See [Archonian Civil Engineering](/Galatonia/articles/archonian-civil-engineering/); [Archonian Municipal Services](/Galatonia/articles/archonian-municipal-services/).
 
 ## Related context
 

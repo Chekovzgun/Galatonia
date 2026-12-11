@@ -25,6 +25,7 @@ related:
   - archon-armed-forces
   - archon-military-communications
   - halden-and-rusk-electrical
+  - archonian-civilian-radio-services
 ---
 **Radio communications** in the Known World employ ordinary radio waves rather than relying upon magical written transmission. Conventional radio constitutes an important component of modern communications technology, particularly within military establishments.
 
@@ -61,6 +62,8 @@ Radio and Aux systems serve distinct roles within [Archon military communication
 The modernisation of the [Loretician Empire](/Galatonia/articles/loretician-empire/) and Archon Sphere provides historical context for the increasing importance of communications within military planning. Radio subsequently became an important part of the broader continental mechanised arms race.
 
 ## Civilian applications
+
+Archonian civilian radio services include broadcasting, commercial coordination, aviation, inland navigation, emergency services and specialist scientific communications. Conventional radio remains distinct from Aux. See [Archonian Civilian Radio Services](/Galatonia/articles/archonian-civilian-radio-services/).
 
 Although military use is the principal application of conventional radio, civilian use became increasingly prevalent during civilian mechanisation between 1641 and 1665 A.Di.
 
