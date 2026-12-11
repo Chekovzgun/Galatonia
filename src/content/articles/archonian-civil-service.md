@@ -15,6 +15,7 @@ related:
   - archon-sphere
   - matriarch-council
   - archonian-constabulary
+  - archonian-diplomatic-service
 ---
 The **Archonian Civil Service** is the permanent professional civilian administration of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It implements lawful national policy through the [civilian government](/Galatonia/articles/archonian-civilian-government/), preserving administrative continuity across changes in elected leadership.
 
@@ -27,6 +28,8 @@ The [Arkosian imperial civil service](/Galatonia/articles/arkosian-imperial-civi
 Recruitment employs competitive examinations, educational qualifications and relevant professional experience. Civilian appointments carry no racial restrictions or hereditary entitlement. Professional suitability, rather than ancestry, determines eligibility and advancement. The strict racial ratios of the [Matriarch Council](/Galatonia/articles/matriarch-council/) do not automatically extend to the Civil Service.
 
 Civil servants remain in service across electoral cycles and administer lawful policy regardless of changes in political leadership. Professional accountability encompasses misconduct, corruption and failure to discharge official responsibilities. Recruitment and promotion practices may be monitored for institutional discrimination without establishing fixed racial quotas. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) pursues racial balance as a service-specific objective, constrained by the actual composition of its applicants; this does not establish a universal Civil Service quota.
+
+The [Archonian Diplomatic Service](/Galatonia/articles/archonian-diplomatic-service/) recruits through professional qualifications, linguistic competence and knowledge of foreign civilisations.
 
 ## Senior appointments
 

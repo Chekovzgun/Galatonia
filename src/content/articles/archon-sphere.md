@@ -89,6 +89,14 @@ related:
   - constitutional-rights-of-the-archon-sphere
   - archonian-citizenship-and-legal-identity
   - archonian-military-justice
+  - archonian-public-finance
+  - archonian-diplomatic-service
+  - archonian-commerce-and-labour
+  - archonian-agriculture-and-resources
+  - archonian-public-infrastructure
+  - archonian-education-system
+  - archonian-healthcare-and-welfare
+  - archonian-research-institutions
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -207,6 +215,10 @@ The [Archon military manufacturers](/Galatonia/articles/archon-military-manufact
 Archon military technology combines conventional mechanical systems with selective applications of [Inked Magic](/Galatonia/articles/inked-magic/), including material preservation, heat management and recoil mitigation.
 
 The [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/) network links the wider commercial economy with military procurement.
+
+Civilian institutions extend beyond the constitutional and military establishments. The Treasury administers [Archonian Public Finance](/Galatonia/articles/archonian-public-finance/), Foreign Affairs maintains the [Archonian Diplomatic Service](/Galatonia/articles/archonian-diplomatic-service/), and the mixed market economy is supported by [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/) and [Archonian Agriculture and Resources](/Galatonia/articles/archonian-agriculture-and-resources/). National and territorial administration coordinate [Archonian Public Infrastructure](/Galatonia/articles/archonian-public-infrastructure/).
+
+The [Archonian Education System](/Galatonia/articles/archonian-education-system/) accommodates differing racial maturation rates. The mixed establishment of [Archonian Healthcare and Welfare](/Galatonia/articles/archonian-healthcare-and-welfare/) combines conventional medicine and magical healing, while [Archonian Research Institutions](/Galatonia/articles/archonian-research-institutions/) connect universities, enterprises and public research programmes.
 
 ## International relations
 

@@ -228,7 +228,8 @@
         "magic-and-mana",
         "archon-military-equipment",
         "loretician-military-detection-systems",
-        "mana-density-mapping"
+        "mana-density-mapping",
+        "archonian-research-institutions"
       ],
       "workPackage": "T09",
       "sources": [
@@ -249,6 +250,10 @@
           "date": "2026-11-24",
           "utc": "06:41:47",
           "decision": "Formulaic Magic used in Archon artillery sighting and targeting; inscription magic used for weight reduction. Recorded at broad engineering level, not equated with Formulaic Computation."
+        },
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
         }
       ],
       "withheld": [
@@ -4749,7 +4754,8 @@
         "judicial-appointments-commission",
         "independent-judicial-disciplinary-tribunal",
         "archonian-public-prosecution-service",
-        "constitutional-rights-of-the-archon-sphere"
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-public-finance"
       ],
       "workPackage": "AS02.14.2 — mixed representation and mandatory ratios",
       "sources": [
@@ -4820,6 +4826,10 @@
         {
           "source": "Author approval, consolidated AS02.18 constitutional rights package",
           "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+        },
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
         }
       ],
       "withheld": [
@@ -4878,7 +4888,15 @@
         "archonian-public-prosecution-service",
         "archonian-correctional-service",
         "constitutional-rights-of-the-archon-sphere",
-        "archonian-citizenship-and-legal-identity"
+        "archonian-citizenship-and-legal-identity",
+        "archonian-public-finance",
+        "archonian-diplomatic-service",
+        "archonian-commerce-and-labour",
+        "archonian-agriculture-and-resources",
+        "archonian-public-infrastructure",
+        "archonian-education-system",
+        "archonian-healthcare-and-welfare",
+        "archonian-research-institutions"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -4933,6 +4951,10 @@
         {
           "source": "Author approval, consolidated AS02.19 Option C",
           "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+        },
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
         }
       ],
       "withheld": [
@@ -4947,13 +4969,18 @@
         "arkosian-imperial-civil-service",
         "archon-sphere",
         "matriarch-council",
-        "archonian-constabulary"
+        "archonian-constabulary",
+        "archonian-diplomatic-service"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
         {
           "source": "Author approval, AS02.14.4",
           "decision": "Proceed with proposed civilian government: Council policy, Archon executive coordination, Executive Secretariat under Chief Secretary, eleven departments, professional Departmental Secretaries distinct from serving councillors, senior appointments on Archon recommendation and Council approval, permanent merit-oriented Civil Service; no separate Defence Department; GHQ retains constitutional position."
+        },
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
         }
       ],
       "withheld": [
@@ -5071,7 +5098,8 @@
         "archonian-constabulary",
         "archonian-electoral-system",
         "archonian-judiciary",
-        "archonian-citizenship-and-legal-identity"
+        "archonian-citizenship-and-legal-identity",
+        "archonian-public-infrastructure"
       ],
       "workPackage": "AS02.15.1 — mixed territorial government",
       "sources": [
@@ -5094,6 +5122,10 @@
         {
           "source": "Author approval, consolidated AS02.19 Option C",
           "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+        },
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
         }
       ],
       "withheld": [
@@ -5420,6 +5452,184 @@
       "withheld": [
         "Military judge appointments, composition, precise disciplinary limits, jurisdiction allocation, appellate routes and wartime procedure remain statutory matters; historical adoption dates unspecified.",
         "Previously unresolved judicial capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-public-finance": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "matriarch-council",
+        "archon-general-headquarters",
+        "archonian-commerce-and-labour"
+      ],
+      "workPackage": "AS02.21 — consolidated civilian institutions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        }
+      ],
+      "withheld": [
+        "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+        "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+      ]
+    },
+    "archonian-diplomatic-service": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-civil-service"
+      ],
+      "workPackage": "AS02.21 — consolidated civilian institutions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        }
+      ],
+      "withheld": [
+        "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+        "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+      ]
+    },
+    "archonian-commerce-and-labour": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-public-finance",
+        "archonian-agriculture-and-resources",
+        "archonian-public-infrastructure",
+        "archonian-education-system",
+        "archonian-research-institutions",
+        "archonian-healthcare-and-welfare"
+      ],
+      "workPackage": "AS02.21 — consolidated civilian institutions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        }
+      ],
+      "withheld": [
+        "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+        "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+      ]
+    },
+    "archonian-agriculture-and-resources": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-commerce-and-labour",
+        "archonian-public-infrastructure",
+        "archonian-research-institutions"
+      ],
+      "workPackage": "AS02.21 — consolidated civilian institutions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        }
+      ],
+      "withheld": [
+        "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+        "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+      ]
+    },
+    "archonian-public-infrastructure": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-territorial-government",
+        "archonian-commerce-and-labour",
+        "archonian-agriculture-and-resources"
+      ],
+      "workPackage": "AS02.21 — consolidated civilian institutions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        }
+      ],
+      "withheld": [
+        "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+        "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+      ]
+    },
+    "archonian-education-system": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-commerce-and-labour",
+        "archonian-research-institutions",
+        "archonian-healthcare-and-welfare"
+      ],
+      "workPackage": "AS02.21 — consolidated civilian institutions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        }
+      ],
+      "withheld": [
+        "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+        "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+      ]
+    },
+    "archonian-healthcare-and-welfare": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-education-system",
+        "archonian-commerce-and-labour"
+      ],
+      "workPackage": "AS02.21 — consolidated civilian institutions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        }
+      ],
+      "withheld": [
+        "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+        "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+      ]
+    },
+    "archonian-research-institutions": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-education-system",
+        "archonian-commerce-and-labour",
+        "archonian-agriculture-and-resources",
+        "aux-communications-networks",
+        "formulaic-computation"
+      ],
+      "workPackage": "AS02.21 — consolidated civilian institutions",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        }
+      ],
+      "withheld": [
+        "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+        "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
       ]
     }
   },
@@ -7072,6 +7282,38 @@
       "withheld": [
         "Military judge appointments, composition, precise disciplinary limits, jurisdiction allocation, appellate routes and wartime procedure remain statutory matters; historical adoption dates unspecified.",
         "Previously unresolved judicial capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS02.21": {
+      "newArticles": [
+        "archonian-public-finance",
+        "archonian-diplomatic-service",
+        "archonian-commerce-and-labour",
+        "archonian-agriculture-and-resources",
+        "archonian-public-infrastructure",
+        "archonian-education-system",
+        "archonian-healthcare-and-welfare",
+        "archonian-research-institutions"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "matriarch-council",
+        "archon-general-headquarters",
+        "archonian-civil-service",
+        "archonian-territorial-government",
+        "aux-communications-networks",
+        "formulaic-computation"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        }
+      ],
+      "withheld": [
+        "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+        "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
       ]
     }
   }

@@ -41,6 +41,7 @@ related:
   - archonian-civilian-government
   - directorate-of-state-intelligence
   - archonian-military-justice
+  - archonian-public-finance
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -76,6 +77,8 @@ The [civilian government](/Galatonia/articles/archonian-civilian-government/) is
 | Inter-service coordination | Coordination between land, maritime and aerial service branches. |
 | Financial administration | Preparation of resource requirements and oversight of authorised expenditure. |
 | Administrative inspection | Review of compliance with institutional standards and approved personnel establishments. |
+
+Public auditing under [Archonian Public Finance](/Galatonia/articles/archonian-public-finance/) includes military expenditure without transferring military command or procurement responsibilities from General Headquarters.
 
 ## Functional administration
 

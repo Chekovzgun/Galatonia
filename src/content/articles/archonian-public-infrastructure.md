@@ -1,0 +1,30 @@
+---
+title: "Archonian Public Infrastructure"
+summary: "The national and territorial coordination of transport infrastructure, public construction and municipal services."
+section: organisations
+status: canon
+infobox:
+  "Polity": "Archon Sphere"
+  "Department": "Public Works"
+related:
+  - archon-sphere
+  - archonian-civilian-government
+  - archonian-territorial-government
+  - archonian-commerce-and-labour
+  - archonian-agriculture-and-resources
+---
+The Department of Public Works within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) coordinates national infrastructure in the [Archon Sphere](/Galatonia/articles/archon-sphere/) alongside territorial administrations and private contractors.
+
+## Responsibilities
+
+| Infrastructure | Scope |
+| --- | --- |
+| Roads and bridges | Land connections and public construction |
+| Rail infrastructure | Rail networks and associated works |
+| Waterways | Waterway infrastructure |
+| Public buildings | Construction of public premises |
+| Municipal services | Essential local infrastructure and services |
+
+National standards coexist with local administration through [Archonian Territorial Government](/Galatonia/articles/archonian-territorial-government/). Public infrastructure need not be universally state-owned. Private contractors and public enterprises participate within the wider system of [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/). Waterway infrastructure intersects with [Archonian Agriculture and Resources](/Galatonia/articles/archonian-agriculture-and-resources/) without replacing its resource-management responsibilities.
+
+Exact ownership arrangements, transport networks, local powers, service standards and historical construction programmes remain unspecified.

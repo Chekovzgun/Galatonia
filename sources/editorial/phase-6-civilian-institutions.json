@@ -1,0 +1,186 @@
+{
+  "baseline": "3c20cbf2900a48180695ad0c202bede9d2e59b1f",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS02.21 civilian institutions package",
+      "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+    }
+  ],
+  "newArticles": [
+    "archonian-public-finance",
+    "archonian-diplomatic-service",
+    "archonian-commerce-and-labour",
+    "archonian-agriculture-and-resources",
+    "archonian-public-infrastructure",
+    "archonian-education-system",
+    "archonian-healthcare-and-welfare",
+    "archonian-research-institutions"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-civilian-government",
+    "matriarch-council",
+    "archon-general-headquarters",
+    "archonian-civil-service",
+    "archonian-territorial-government",
+    "aux-communications-networks",
+    "formulaic-computation"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-public-finance",
+      "department": "Treasury",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "matriarch-council",
+        "archon-general-headquarters",
+        "archonian-commerce-and-labour"
+      ],
+      "checks": [
+        "taxation, revenue collection, public accounts, authorised expenditure and financial regulation",
+        "cannot independently appropriate public funds",
+        "professional auditing, including military expenditure",
+        "does not transfer command or procurement responsibilities"
+      ]
+    },
+    {
+      "id": "archonian-diplomatic-service",
+      "department": "Foreign Affairs",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-civil-service"
+      ],
+      "checks": [
+        "maintains diplomatic missions, conducts negotiations, administers consular assistance",
+        "linguistic competence and knowledge of foreign civilisations",
+        "treaty-making remain subject to lawful constitutional authority"
+      ]
+    },
+    {
+      "id": "archonian-commerce-and-labour",
+      "department": "Commerce and Industry; Labour and Employment",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-public-finance",
+        "archonian-agriculture-and-resources",
+        "archonian-public-infrastructure",
+        "archonian-education-system",
+        "archonian-research-institutions",
+        "archonian-healthcare-and-welfare"
+      ],
+      "checks": [
+        "mixed market economy",
+        "| Private enterprises | Manufacturing, commerce and services |",
+        "| Cooperatives | Collective production and commercial activity |",
+        "| Public enterprises | Selected infrastructure and essential services |",
+        "| Trade associations | Professional and industrial representation |",
+        "| Labour organisations | Collective representation and negotiation |",
+        "| Government | Regulation, standards and public investment |",
+        "working conditions, occupational safety, contractual disputes and discriminatory employment practices"
+      ]
+    },
+    {
+      "id": "archonian-agriculture-and-resources",
+      "department": "Agriculture and Resources",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-commerce-and-labour",
+        "archonian-public-infrastructure",
+        "archonian-research-institutions"
+      ],
+      "checks": [
+        "civilian farms, agricultural enterprises and cooperatives",
+        "agricultural standards, forestry, mineral resources, water management and conservation",
+        "limitations of ley lines and mana replenishment"
+      ]
+    },
+    {
+      "id": "archonian-public-infrastructure",
+      "department": "Public Works",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-territorial-government",
+        "archonian-commerce-and-labour",
+        "archonian-agriculture-and-resources"
+      ],
+      "checks": [
+        "territorial administrations and private contractors",
+        "National standards coexist with local administration",
+        "Public infrastructure need not be universally state-owned",
+        "| Rail infrastructure | Rail networks and associated works |"
+      ]
+    },
+    {
+      "id": "archonian-education-system",
+      "department": "Education and Scholarship",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-commerce-and-labour",
+        "archonian-research-institutions",
+        "archonian-healthcare-and-welfare"
+      ],
+      "checks": [
+        "Public, private and community educational institutions",
+        "different racial maturation rates and lifespans",
+        "| Foundational education | Literacy, numeracy and general knowledge |",
+        "| Secondary education | Broader academic and practical instruction |",
+        "| Vocational education | Technical and occupational qualifications |",
+        "| Higher education | Professional and academic specialisation |",
+        "| Research institutions | Advanced scholarship and research |"
+      ]
+    },
+    {
+      "id": "archonian-healthcare-and-welfare",
+      "department": "Health and Welfare",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-education-system",
+        "archonian-commerce-and-labour"
+      ],
+      "checks": [
+        "public hospitals, private practitioners, charitable institutions and religious healing services",
+        "Conventional medicine and magical healing are complementary disciplines",
+        "physiological differences",
+        "disability, occupational injury, vulnerable children, poverty and individuals unable to support themselves"
+      ]
+    },
+    {
+      "id": "archonian-research-institutions",
+      "department": "Science and Advancement",
+      "related": [
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-education-system",
+        "archonian-commerce-and-labour",
+        "archonian-agriculture-and-resources",
+        "aux-communications-networks",
+        "formulaic-computation"
+      ],
+      "checks": [
+        "without monopolising scientific development",
+        "universities, private enterprises, professional institutes, government establishments and independent scholars",
+        "Research collaboration with Gnomish and Dwarven institutions remains possible",
+        "| Aux technologies | Development of inscription-based computing and communications |"
+      ]
+    }
+  ],
+  "principalDepartments": 11,
+  "councilBudgetAuthority": true,
+  "militaryCommandAndProcurementPreserved": true,
+  "mixedMarketEconomy": true,
+  "capitalPunishmentPolicyResolved": false,
+  "prisonLabourPolicyResolved": false,
+  "withheld": [
+    "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+    "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

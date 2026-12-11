@@ -19,6 +19,7 @@ related:
   - archonian-electoral-system
   - archonian-judiciary
   - archonian-citizenship-and-legal-identity
+  - archonian-public-infrastructure
 ---
 **Archonian territorial government** combines elected territorial assemblies with nationally appointed professional administrators. The assemblies represent regional interests, while appointed administrators oversee implementation, legal compliance and administrative coordination within the national framework of the [Archon Sphere](/Galatonia/articles/archon-sphere/).
 
@@ -45,6 +46,8 @@ The number, names and boundaries of these subdivisions, the precise distribution
 ## Regional representation
 
 Territorial Assemblies reflect regional population demographics while guaranteeing minimum representation to qualifying minority communities. Their allocations do not automatically reproduce the national Matriarch Council's fixed 30:25:15:15:15 ratio. The precise qualifying thresholds, seat allocation formula, review procedures and municipal electoral arrangements remain open. This regional framework is distinct from the [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/) for national Council elections.
+
+National standards for [Archonian Public Infrastructure](/Galatonia/articles/archonian-public-infrastructure/) coexist with local administration, with Public Works coordinating infrastructure alongside territorial administrations and private contractors.
 
 ## National institutions and local administration
 

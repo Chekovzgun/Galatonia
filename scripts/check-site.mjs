@@ -2861,3 +2861,14 @@ assert.match(as0220,/Torture, arbitrary execution and slavery remain prohibited 
 for(const id of as0220Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-military-justice/'));
 assert.equal(as0220Record.masterTimelineChanges,0);
 assert.equal(as0220Record.atlasChanges,0);
+
+// AS02.21 — consolidated civilian institutions.
+const as0221Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-civilian-institutions.json',import.meta.url),'utf8'));
+assert.equal(as0221Record.newArticles.length,8);
+assert.equal(as0221Record.institutions.length,8);
+assert.equal(as0221Record.principalDepartments,11);
+for(const key of ['councilBudgetAuthority','militaryCommandAndProcurementPreserved','mixedMarketEconomy'])assert.equal(as0221Record[key],true);
+for(const key of ['capitalPunishmentPolicyResolved','prisonLabourPolicyResolved'])assert.equal(as0221Record[key],false);
+for(const item of as0221Record.institutions){const article=await sourceArticle(item.id);assert.ok(article.includes('  "Department": "'+item.department+'"'));for(const check of item.checks)assert.ok(article.includes(check),item.id+': '+check);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'),item.id+' missing '+id);assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'),id+' missing '+item.id);}}
+assert.equal(as0221Record.masterTimelineChanges,0);
+assert.equal(as0221Record.atlasChanges,0);

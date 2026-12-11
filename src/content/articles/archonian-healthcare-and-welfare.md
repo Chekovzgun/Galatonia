@@ -1,0 +1,25 @@
+---
+title: "Archonian Healthcare and Welfare"
+summary: "The mixed healthcare establishment, conventional and magical healing, and social welfare of the Archon Sphere."
+section: organisations
+status: canon
+infobox:
+  "Polity": "Archon Sphere"
+  "Department": "Health and Welfare"
+related:
+  - archon-sphere
+  - archonian-civilian-government
+  - archonian-education-system
+  - archonian-commerce-and-labour
+---
+The Department of Health and Welfare within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) oversees healthcare, public sanitation, social assistance and civilian healing services in the [Archon Sphere](/Galatonia/articles/archon-sphere/). The mixed healthcare establishment combines public hospitals, private practitioners, charitable institutions and religious healing services.
+
+## Healthcare
+
+Conventional medicine and magical healing are complementary disciplines. Healthcare institutions must accommodate the physiological differences of the Sphere's constituent peoples. Professional preparation intersects with the [Archonian Education System](/Galatonia/articles/archonian-education-system/); employment-related injuries intersect with the protections of [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/).
+
+## Social welfare
+
+Social welfare includes provision for disability, occupational injury, vulnerable children, poverty and individuals unable to support themselves. The existence of public welfare does not imply that every institution is state-owned or that every service is provided without charge.
+
+Exact benefit rates, funding arrangements, eligibility criteria, healthcare qualifications and historical implementation remain unspecified.
