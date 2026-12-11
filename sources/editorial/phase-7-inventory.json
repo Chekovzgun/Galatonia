@@ -2954,7 +2954,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-1-review.json"
     },
     {
@@ -3014,7 +3014,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-1-review.json"
     },
     {
@@ -3374,7 +3374,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-1-review.json"
     },
     {
@@ -3542,8 +3542,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-2-review.json"
     },
     {
       "id": "historical-eras",
@@ -3590,7 +3590,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-1-review.json"
     },
     {
@@ -4034,8 +4034,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-2-review.json"
     },
     {
       "id": "maereth-voss",
@@ -4226,7 +4226,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-1-review.json"
     },
     {
@@ -4430,8 +4430,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-2-review.json"
     },
     {
       "id": "orlenschau-optical-company",
@@ -4478,8 +4478,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-2-review.json"
     },
     {
       "id": "postwar-fate-of-the-great-clans",
@@ -4574,7 +4574,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-1-review.json"
     },
     {
@@ -4670,8 +4670,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-2-review.json"
     },
     {
       "id": "rosenfeld",
@@ -4814,8 +4814,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-2-review.json"
     },
     {
       "id": "stillbank-river-station",

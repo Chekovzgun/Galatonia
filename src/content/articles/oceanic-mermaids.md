@@ -51,7 +51,7 @@ The Great Oceanic Dominions and wars associated with the Hundred Matriarchs repr
 
 ## Technology
 
-Oceanic Mermaid technological traditions centre on [biological husbandry](/Galatonia/articles/mermaid-biological-technology/) and the specialised employment of marine organisms. Living transportation systems, aquatic organisms employed as weapons and living arsenals illustrate this tradition. Later interaction with surface societies encouraged the integration of mechanical and industrial technologies.
+Oceanic Mermaid technological traditions centre on [biological husbandry](/Galatonia/articles/mermaid-biological-technology/) and the specialised use of marine organisms. Living transportation systems, aquatic organisms employed as weapons and living arsenals illustrate this tradition. Later interaction with surface societies encouraged the integration of mechanical and industrial technologies.
 
 ## Religion
 

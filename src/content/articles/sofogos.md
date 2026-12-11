@@ -37,7 +37,7 @@ The **Sofogos** are one of the three principal Human ethnocultural groups of the
 
 ## Origins and cultural development
 
-Following the Amalgamation, surviving Human communities became dispersed throughout the Known World. The Sofogos developed principally among coastal populations, retaining traditions associated with technology and faith. Their circumstances differed from those of the northern Lumos and widely dispersed Paradisians.
+Following the Amalgamation, surviving Human communities were dispersed throughout the Known World. The Sofogos developed principally among coastal populations, retaining traditions associated with technology and faith. Their circumstances differed from those of the northern Lumos and widely dispersed Paradisians.
 
 Coastal settlement brought Sofogos communities into contact and conflict with Mermaid populations. Their political history also includes disputes along the borders of the Arkos Empire.
 
@@ -51,7 +51,7 @@ Faith Magic associated with Selemina strengthens courage and will among those wi
 
 ### The Church of the One-Eyed Serpent
 
-The [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) reflects religious interaction between Human and Mermaid populations. The deity appeared after the established Mermaid pantheon, around the period of conflict between the Mesomaic Matriarchy and the League of Principalities.
+The [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) reflects religious interaction between Human and Mermaid populations. The deity appeared after the established Mermaid pantheon, around the time of conflict between the Mesomaic Matriarchy and the League of Principalities.
 
 Conversions occurred among both populations, including individuals without apparent prior exposure to the faith. The circumstances of the deity's emergence remain unexplained.
 

@@ -107,8 +107,29 @@
         "existingPrincipalPeoplesAssertionsPassed": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending.",
+      "acceptance": {
+        "validatedHead": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+        "ci": 360,
+        "runId": 48777516173,
+        "visualArtifactId": 16518943240,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 93,
+        "canonPass": true,
+        "judgement": "Exact-head CI and canonical source checks passed. Direct inspection of four default screenshots per article at 1440/390 widths and both themes; expanded desktop Races and Peoples and Dwarves sampled. No blocking defect. Contents-before-opening on nonpilots, summary overlap, and narrow comparative table column wrapping retained for ER11; Mermaid original prose restored."
+      }
     },
     {
       "id": "elves",
@@ -234,8 +255,29 @@
         "existingPrincipalPeoplesAssertionsPassed": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending.",
+      "acceptance": {
+        "validatedHead": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+        "ci": 360,
+        "runId": 48777516173,
+        "visualArtifactId": 16518943240,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 95,
+        "canonPass": true,
+        "judgement": "Exact-head CI and canonical source checks passed. Direct inspection of four default screenshots per article at 1440/390 widths and both themes; expanded desktop Races and Peoples and Dwarves sampled. No blocking defect. Contents-before-opening on nonpilots, summary overlap, and narrow comparative table column wrapping retained for ER11; Mermaid original prose restored."
+      }
     },
     {
       "id": "humans",
@@ -391,8 +433,29 @@
         "existingPrincipalPeoplesAssertionsPassed": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending.",
+      "acceptance": {
+        "validatedHead": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+        "ci": 360,
+        "runId": 48777516173,
+        "visualArtifactId": 16518943240,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 95,
+        "canonPass": true,
+        "judgement": "Exact-head CI and canonical source checks passed. Direct inspection of four default screenshots per article at 1440/390 widths and both themes; expanded desktop Races and Peoples and Dwarves sampled. No blocking defect. Contents-before-opening on nonpilots, summary overlap, and narrow comparative table column wrapping retained for ER11; Mermaid original prose restored."
+      }
     },
     {
       "id": "gnomes",
@@ -562,8 +625,29 @@
         "existingPrincipalPeoplesAssertionsPassed": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending.",
+      "acceptance": {
+        "validatedHead": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+        "ci": 360,
+        "runId": 48777516173,
+        "visualArtifactId": 16518943240,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Exact-head CI and canonical source checks passed. Direct inspection of four default screenshots per article at 1440/390 widths and both themes; expanded desktop Races and Peoples and Dwarves sampled. No blocking defect. Contents-before-opening on nonpilots, summary overlap, and narrow comparative table column wrapping retained for ER11; Mermaid original prose restored."
+      }
     },
     {
       "id": "dwarves",
@@ -735,8 +819,29 @@
         "existingPrincipalPeoplesAssertionsPassed": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending.",
+      "acceptance": {
+        "validatedHead": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+        "ci": 360,
+        "runId": 48777516173,
+        "visualArtifactId": 16518943240,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 95,
+        "canonPass": true,
+        "judgement": "Exact-head CI and canonical source checks passed. Direct inspection of four default screenshots per article at 1440/390 widths and both themes; expanded desktop Races and Peoples and Dwarves sampled. No blocking defect. Contents-before-opening on nonpilots, summary overlap, and narrow comparative table column wrapping retained for ER11; Mermaid original prose restored."
+      }
     },
     {
       "id": "mermaids",
@@ -864,12 +969,33 @@
         "existingPrincipalPeoplesAssertionsPassed": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "editorialAssessment": "Full source and provenance reviewed. All three initially proposed grammar refinements reverted to retain exact ER03 immutable comparison baseline. No canon change; Mermaid article retained verbatim. Exact-head CI and rendered acceptance pending.",
-      "retainedVerbatim": true
+      "retainedVerbatim": true,
+      "acceptance": {
+        "validatedHead": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+        "ci": 360,
+        "runId": 48777516173,
+        "visualArtifactId": 16518943240,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 94,
+        "canonPass": true,
+        "judgement": "Exact-head CI and canonical source checks passed. Direct inspection of four default screenshots per article at 1440/390 widths and both themes; expanded desktop Races and Peoples and Dwarves sampled. No blocking defect. Contents-before-opening on nonpilots, summary overlap, and narrow comparative table column wrapping retained for ER11; Mermaid original prose restored."
+      }
     }
   ],
-  "limitations": "Six articles source-reviewed; five edited and Mermaids retained verbatim following CI #359. Exact-head CI and rendered acceptance remain pending. Pilot articles have an additional immutable prose comparison constraint; future cohorts must preflight this protection. No original metadata, provenance, canon, or validation changes.",
+  "limitations": "Six accepted; five edited, Mermaids retained verbatim to preserve immutable ER03 comparison. 19 retained refinements. Existing table wrapping, introduction overlap and contents placement deferred to ER11.",
   "correctiveMaintenance": [
     {
       "failedCI": 359,
@@ -900,5 +1026,16 @@
       ],
       "resolution": "Restore all three Mermaid prose refinements exactly; verified source identical to ER02 baseline and original inventory blob. Retain unchanged comparative semantic safeguards. No test edits."
     }
-  ]
+  ],
+  "acceptance": {
+    "head": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+    "ci": 360,
+    "runId": 48777516173,
+    "visualArtifactId": 16518943240,
+    "screenshots": 48,
+    "directlyInspected": 26,
+    "articles": 6,
+    "automatedBrowserChecks": "passed",
+    "note": "24 default screenshots plus representative top/middle/bottom crops from two expanded desktop light screenshots; remaining images retained in archive."
+  }
 }

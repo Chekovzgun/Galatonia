@@ -36,7 +36,7 @@ Their identity formed after the Amalgamation rather than originating from a sing
 
 Lumos culture is characterised by enthusiasm for technology, intellectual development and practical problem-solving. Lumos individuals are renowned for their aptitude for improving existing technologies.
 
-Machinery and magic are both regarded as expressions of innovation, rather than mutually exclusive approaches to technological advancement.
+Both machinery and magic are regarded as expressions of innovation rather than mutually exclusive approaches to technological advancement.
 
 ## Religion
 
@@ -58,7 +58,7 @@ Their political assimilation did not eliminate their distinctive ethnocultural a
 
 Lumos engineers and inventors are particularly associated with improving existing technologies. Their work contributes to the technological development of Loretician civilisation.
 
-During the Age of Catastrophe, Lumos engineers associated with the Lorelei Conclaves interacted with Gnomish engineers in the allied effort against the Demons during the [construction of the Great Wall](/Galatonia/history/#event-058). Cooperation was sometimes strained.
+During the Age of Catastrophe, Lumos engineers associated with the Lorelei Conclaves interacted with Gnomish engineers during the [construction of the Great Wall](/Galatonia/history/#event-058), as part of the allied effort against the Demons. Cooperation was sometimes strained.
 
 These contributions form part of Loretician industrial history.
 

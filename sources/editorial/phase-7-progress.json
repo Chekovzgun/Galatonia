@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 22,
-  "articlesRemaining": 412,
+  "articlesFullyReviewed": 28,
+  "articlesRemaining": 406,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -179,19 +179,25 @@
           "id": "ER05.1",
           "title": "Principal peoples and comparative overview",
           "articles": 6,
-          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er05-1-review.json",
           "correction": {
             "ci": 359,
             "reason": "Immutable ER02 pilot prose restored; 19 retained refinements across five articles; existing safeguards unchanged",
             "retainedPassages": 19
-          }
+          },
+          "head": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+          "ci": 360,
+          "runId": 48777516173,
+          "visualArtifactId": 16518943240,
+          "acceptedArticles": 6
         },
         {
           "id": "ER05.2",
           "title": "Ethnocultural identities and biological variants",
           "articles": 6,
-          "status": "pending"
+          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
+          "record": "sources/editorial/phase-7-er05-2-review.json"
         },
         {
           "id": "ER05.3",
@@ -263,8 +269,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER05.1 exact-head CI and individual rendered review required before ER05.2; explicit production release approval required",
-  "visualReview": "ER03 and ER04 accepted; ER05.1 rendered evidence pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 28,
-  "articlesEdited": 25
+  "approvalGate": "ER05.2 exact-head CI and rendered acceptance before ER05.3; explicit production release approval required",
+  "visualReview": "ER03, ER04 and ER05.1 accepted; ER05.2 rendered evidence pending; ER11 introduction, contents and comparative table polish outstanding",
+  "articlesSourceReviewed": 34,
+  "articlesEdited": 31
 }
