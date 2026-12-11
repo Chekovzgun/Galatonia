@@ -69,9 +69,9 @@ Mana transmission has a finite range. Relay stations extend the distance over wh
 
 ## Infrastructure and applications
 
-Communications infrastructure varies according to transmission medium. Linked-paper systems require corresponding written surfaces; Aux networks require connected devices and routing infrastructure; conventional radio requires radio equipment; and remote Golem operation uses dedicated control and visual interfaces.
+Communications infrastructure varies with the transmission medium. Linked-paper systems require corresponding written surfaces; Aux networks require connected devices and routing infrastructure; conventional radio requires radio equipment; and remote Golem operation uses dedicated control and visual interfaces.
 
-Magical relay stations address the range limitations of mana transmission. In Aux networks, information volume also affects the need for relays. The existence of visual transmission does not make Aux inscriptions capable of carrying sound.
+Magical relay stations address the range limitations of mana transmission. In Aux networks, information volume also affects the need for relays. Visual transmission does not make Aux inscriptions capable of carrying sound.
 
 Gnomish institutions employ written communications and computing for consultation and information exchange. Military institutions employ voice radio alongside written administrative systems, while Gnomish Golem operators use remote visual and control equipment.
 

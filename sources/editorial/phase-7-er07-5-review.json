@@ -1,0 +1,709 @@
+{
+  "package": "ER07.5",
+  "option": "C",
+  "parent": "f42439679030643c9c79f7fcbb79520fe72de33f",
+  "approvedScope": [
+    "aux-letter-sender",
+    "aux-computer",
+    "aux-communications-networks",
+    "communications-technology",
+    "radio-communications",
+    "magical-visual-transmission",
+    "formulaic-computation",
+    "mana-density-mapping"
+  ],
+  "articleCount": 8,
+  "articlesEdited": 7,
+  "passageCount": 14,
+  "historicalMappingCount": 30,
+  "expansionProvenanceDecisions": 14,
+  "directExpansionHistoricalLinks": 4,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 69,
+  "records": [
+    {
+      "id": "aux-letter-sender",
+      "path": "src/content/articles/aux-letter-sender.md",
+      "baselineBlob": "232d7c873e381ed94215e1c9dad7e230a3e2e5e6",
+      "passages": [
+        {
+          "before": "These systems supported increasingly frequent consultations, but required the physical conveyance of written messages.",
+          "after": "These systems supported increasingly frequent consultations but still required the physical conveyance of written messages.",
+          "rationale": "Clarify historical distinction between physical message transport and magical reproduction.",
+          "originalLine": 36,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The Aux Letter Sender is historically significant both as a communications invention and as a predecessor of more advanced information-processing systems.",
+          "after": "The Aux Letter Sender is significant both as a communications invention and as the predecessor of more advanced information-processing systems.",
+          "rationale": "Streamline concluding description; preserve established development sequence.",
+          "originalLine": 84,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "two pieces of paper connected by a magical device",
+        "Words written on one piece are transmitted to the other.",
+        "Inked connections serve a function analogous to communications wires, and a Mimicry Magic effect reproduces writing at the receiving end. Replies operate by the same principle.",
+        "in 260–340 A.Di.",
+        "without establishing a centralised Gnomish government.",
+        "Gnomish forums developed the subdivision, search, sorting, storage, independent retention and verification of information, eventually leading to computation."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "180–260 A.Di.",
+          "title": "The Rise of Gnomish Ideological Unions",
+          "id": "event-071"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "340–400 A.Di.",
+          "title": "The Emergence of Gnomish Parties",
+          "id": "event-079"
+        },
+        {
+          "date": "400–480 A.Di.",
+          "title": "The Institutionalisation of the Cradle Parliament",
+          "id": "event-083"
+        },
+        {
+          "date": "480–560 A.Di.",
+          "title": "The Emergence of Specialist Blocs",
+          "id": "event-088"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Direct attributed original two-sheet magical telegram excerpt recovered; mimicry and reply details retained from Batch 08 attributed summary, not independently recovered full passage. Exact linking device, inscriptions, mana cost, range, speed, encryption, addressing, multi-sheet links, power supply, physical cable requirement and manufacture unspecified. Sound-transmission details remain unverified in this source, reserved for dedicated network review. Mimicry not fifth formal discipline; no separate Aux Computer date inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 6,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+    },
+    {
+      "id": "aux-computer",
+      "path": "src/content/articles/aux-computer.md",
+      "baselineBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35",
+      "reviewedBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35",
+      "passages": [],
+      "additionalProtectedDistinctions": [
+        "An Aux Computer consists of a metal table with a fixed sheet of paper and surrounding Inked Magic inscriptions.",
+        "They must remain connected to the metal continuously to sustain mana flow.",
+        "The stored information is written rather than represented by binary digits.",
+        "Reducing the size of the writing allows more information to be stored within a given area.",
+        "Sophisticated systems may require inscribed metal slabs and furniture comparable in size to a truck.",
+        "Neither system exercises independent judgement.",
+        "The computer does not independently perform the spell.",
+        "The device obtains the corresponding address from its stored memory or a local data centre, then uses routing inscriptions to establish a connection.",
+        "  \"Invention date\": \"Unknown\""
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "340–400 A.Di.",
+          "title": "The Emergence of Gnomish Parties",
+          "id": "event-079"
+        },
+        {
+          "date": "400–480 A.Di.",
+          "title": "The Institutionalisation of the Cradle Parliament",
+          "id": "event-083"
+        },
+        {
+          "date": "480–560 A.Di.",
+          "title": "The Emergence of Specialist Blocs",
+          "id": "event-088"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Targeted recovery this session corroborated the progression from forum subdivision, search engine, searching, sorting, information storage, independent storage, verification and computing (22 November 2026, 16:02:47 UTC), and computer analogy (15:59:06 UTC); original detailed hardware passages not independently recovered. Preserve summary-level metal table with fixed sheet, long inked sentences, micro-inscriptions retaining condensed written information, network addressing, relay stations and repositories internally rather than treating them as authenticated public specifications. Exact original frontmatter retained. No dimensions, encoding, grammar, storage capacity, processing rate, ownership, production, adoption or separate invention date established. No conventional electronic circuitry inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 9,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source, historical provenance and complementary systems reviewed. Exact immutable pilot retained verbatim; no source change."
+    },
+    {
+      "id": "aux-communications-networks",
+      "path": "src/content/articles/aux-communications-networks.md",
+      "baselineBlob": "beb5108288a1ef849404d7eda5d1d846338425c6",
+      "passages": [
+        {
+          "before": "Successive developments in Gnomish forums introduced subdivision, search, sorting, information retention, independent storage, verification and computation. The Aux Computer emerged through these developments.",
+          "after": "Gnomish forums progressively introduced subdivision, search, sorting, information retention, independent storage, verification and computation. The Aux Computer emerged from these developments.",
+          "rationale": "Use direct historical prose; retain every step in established progression.",
+          "originalLine": 43,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The ordinary Aux network is widely used as civilian infrastructure. Its communications are generally unencrypted, and security provisions are usually limited.",
+          "after": "The ordinary Aux network is widely used as civilian infrastructure; its communications are generally unencrypted, and security provisions are usually limited.",
+          "rationale": "Connect closely related statements without broadening security claims.",
+          "originalLine": 77,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Aux systems use universal keys to identify destinations.",
+        "Routing inscriptions transmit mana waves through the air towards the destination server.",
+        "The destination server performs a handshake with the initiating system.",
+        "distance or information volume exceeds the capabilities of direct transmission.",
+        "generally unencrypted, and security provisions are usually limited.",
+        "Military Aux networks are separated from the wider network.",
+        "Localised inscriptions restrict their connectivity",
+        "Vibrations travelling through the ink overload the inscriptions, preventing voice transmission by this method. External vibrations alone do not cause this effect.",
+        "written and administrative communications, distinct from conventional voice radio",
+        "Its industrial association does not establish exclusive supply."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "340–400 A.Di.",
+          "title": "The Emergence of Gnomish Parties",
+          "id": "event-079"
+        },
+        {
+          "date": "400–480 A.Di.",
+          "title": "The Institutionalisation of the Cradle Parliament",
+          "id": "event-083"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original full technical passages not independently recovered after targeted search. Preserve all existing summary-level descriptions internally: universal keys (IP-like destination identification, not Internet Protocol), routing, relay stations, handshake, data centres, condensed micro-inscriptions, ordinary networks unencrypted by default, separately inscribed isolated military networks, unreliable sound transmission from vibration interfering with ink. Withholding does not reject or alter these possible canon details. No actual protocol, encryption, immunity to interception, packet format, topology, capacity, speed, network location, coverage, cable construction or date inferred. Original frontmatter, including addressing and security descriptions, retained exactly in ledger. Radio/administrative Aux distinction corroborated by existing Archon article and 22 Nov 2026 15:59:06 UTC user-attributed statement."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 10,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+    },
+    {
+      "id": "communications-technology",
+      "path": "src/content/articles/communications-technology.md",
+      "baselineBlob": "9f8a02f76a0dba27e09df404cd60489d4a70e21b",
+      "passages": [
+        {
+          "before": "Communications infrastructure varies according to transmission medium.",
+          "after": "Communications infrastructure varies with the transmission medium.",
+          "rationale": "Simplify wording.",
+          "originalLine": 72,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The existence of visual transmission does not make Aux inscriptions capable of carrying sound.",
+          "after": "Visual transmission does not make Aux inscriptions capable of carrying sound.",
+          "rationale": "Directly express the established distinction.",
+          "originalLine": 74,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "They coexist in 1762 A.Di. rather than forming a single universal communications system.",
+        "handshake with the destination server.",
+        "Military Aux networks are separated from the civilian network through localised inscriptions.",
+        "Sound transmitted as vibrations through the ink overloads its inscriptions, making the medium unsuitable for voice transmission. Ordinary external vibration does not in itself cause this problem.",
+        "mana would be consumed both to power transmission and to convey the signal.",
+        "Gnomish remote-control equipment includes optical headsets",
+        "limited civilian applications in remote machinery",
+        "Mana transmission has a finite range.",
+        "Voice communication remains a separate function served by radio."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "expansionProvenance": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-22",
+          "utc": "15:57:58",
+          "decision": "Conventional radio is economically preferred because mana-powered radio consumes mana to power transmission and send the signal."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "02:46:36; 02:48:30",
+          "decision": "Aux addressing, local data centre or stored memory, routing inscriptions, airborne mana waves, handshake and relays for distance or information volume."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:15; 06:49:36; 06:50:29; 06:51:25",
+          "decision": "Optical headsets for Golem operators; finite-range mana transmission and relays; radio for voice; only vibrations travelling through ink overload Aux inscriptions."
+        }
+      ],
+      "directHistoricalLinks": [
+        {
+          "id": "event-029",
+          "title": "The First Cradle Diplomatic Forum",
+          "date": "2300–2000 B.A."
+        },
+        {
+          "id": "event-165",
+          "title": "The Loretician–Archon Arms Race",
+          "date": "1601–1611 A.Di."
+        },
+        {
+          "id": "event-177",
+          "title": "The Expansion of Civilian Mechanisation",
+          "date": "1641–1665 A.Di."
+        },
+        {
+          "id": "event-186",
+          "title": "The Mechanised Arms Race",
+          "date": "1721–1740 A.Di."
+        }
+      ],
+      "withheld": [
+        "General-purpose visual calls or broadcasting; headset engineering, bandwidth, exact ranges, relay spacing and invention dates. Detailed Aux terminal and security source decisions are now recorded under T02.",
+        "Limited civilian visual applications are recorded under T03; no general-purpose visual calling or broadcasting is inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 9,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "expansionLedgerRelationshipsPreserved": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+    },
+    {
+      "id": "radio-communications",
+      "path": "src/content/articles/radio-communications.md",
+      "baselineBlob": "1f2fd8d211805d4b83c820f488a4b06f855e9ad5",
+      "passages": [
+        {
+          "before": "Conventional radio constitutes an important component of modern communications technology, particularly within military establishments.",
+          "after": "Conventional radio is an important part of modern communications technology, particularly within military establishments.",
+          "rationale": "Reduce nominalisation.",
+          "originalLine": 30,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Military communications constitute the principal application of conventional radio.",
+          "after": "Military communications are the principal application of conventional radio.",
+          "rationale": "Use direct language without excluding civilian applications.",
+          "originalLine": 52,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "mana-powered radio is economically infeasible",
+        "Mana-powered radio is economically infeasible because mana would have to power the transmission equipment and convey the signal.",
+        "ordinary external vibration does not produce this effect.",
+        "The surviving historical record does not identify its inventor, place of invention or first operational system.",
+        "1641 and 1665 A.Di.",
+        "Archonian civilian radio services include broadcasting, commercial coordination, aviation, inland navigation, emergency services and specialist scientific communications.",
+        "Its industrial association does not establish exclusive supply."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1641–1665 A.Di.",
+          "title": "The Expansion of Civilian Mechanisation",
+          "id": "event-177"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Targeted recovery corroborated ordinary radio waves, economic infeasibility of mana-powered radio and primarily military application (22 Nov 2026 15:59:06 UTC). No implication magical radio physically impossible or that magic cannot be used in a component. Exact inventor, invention date, location, specifications, frequencies, modulation, ranges, military allocations, doctrines, civilian broadcasting institutions or national adoption rates unspecified. Vibration/ink sound limitation retained as summary-level description in Aux network ledger, not promoted to independently verified physics. Earth technology comparison retained internally as benchmark, not public prose."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 7,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+    },
+    {
+      "id": "magical-visual-transmission",
+      "path": "src/content/articles/magical-visual-transmission.md",
+      "baselineBlob": "06b64e42ac19189b65fa15b9079a407c3a3a99e8",
+      "passages": [
+        {
+          "before": "The visual feed and the operator's control instructions perform different functions. The former supplies images to the operator, while the latter directs the movements and activities of the remote apparatus.",
+          "after": "The visual feed supplies images to the operator, while the operator's control instructions direct the movements and activities of the remote apparatus.",
+          "rationale": "Clarify separate functions without adding interfaces or capabilities.",
+          "originalLine": 31,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The use of relays extends the reach of the visual link without changing the function of the receptor or the operator's headset.",
+          "after": "Relays extend the reach of the visual link without changing the function of the receptor or the operator's headset.",
+          "rationale": "Direct expression of established relay function.",
+          "originalLine": 52,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Magical visual receptors capture images",
+        "Visual transmission uses mana signals and is distinct from both the written communications of the Aux network and conventional voice radio.",
+        "Mana signals have a finite transmission range.",
+        "The operator remains responsible for directing the Golem; the visual and control interfaces do not constitute autonomous intelligence.",
+        "The mana receiver used for remote instructions is distinct from this power supply.",
+        "The normal military arrangement assigns one operator to each Golem.",
+        "Civilian use remains limited.",
+        "remote machinery, industrial operations and scientific work",
+        "Voice is transmitted separately",
+        "ordinary external vibration does not itself cause this effect."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "expansionProvenance": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:48:59; 06:49:15",
+          "decision": "Accepted magical visual receptors transmitting images to operators and optical headsets."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:49:36",
+          "decision": "Accepted finite mana-signal range and relay stations."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:50:29; 06:51:25",
+          "decision": "Voice uses radio; only sound or vibration travelling through ink overloads Aux inscriptions."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:51:44",
+          "decision": "Accepted limited civilian visual transmission, including remote machinery, industrial and scientific uses; not exclusively military Golems."
+        }
+      ],
+      "directHistoricalLinks": [],
+      "withheld": [
+        "Invention date, exact range, visual fidelity, delay, bandwidth, relay spacing, receptor construction, headset design, commercial availability, general-purpose visual calls and broadcasting."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 10,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "expansionLedgerRelationshipsPreserved": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+    },
+    {
+      "id": "formulaic-computation",
+      "path": "src/content/articles/formulaic-computation.md",
+      "baselineBlob": "fc0ab439203c91e4bccba8db2ef6f718abeb3c9a",
+      "passages": [
+        {
+          "before": "Formulaic Computation developed in Archon academia as an advanced use of Formulaic Magic. The practice subsequently spread beyond the Archon Sphere.",
+          "after": "Formulaic Computation developed in Archon academia as an advanced use of Formulaic Magic and subsequently spread beyond the Archon Sphere.",
+          "rationale": "Combine adjacent statements; retain origin and dissemination.",
+          "originalLine": 42,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The practice therefore assists mathematical work without removing the need for subject knowledge, accurate information or interpretation.",
+          "after": "The practice assists mathematical work without removing the need for subject knowledge, accurate information or interpretation.",
+          "rationale": "Remove unnecessary connective; preserve human oversight requirements.",
+          "originalLine": 70,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "mana serves as a computational medium",
+        "originated in the academic institutions of the Archon Sphere",
+        "not a separate fifth discipline.",
+        "A practitioner must understand the problem under consideration, supply the relevant information and interpret the resulting calculation.",
+        "The computational process does not independently acquire knowledge or exercise judgement.",
+        "permanent magical inscriptions",
+        "Neither approach constitutes independent intelligence or replaces the judgement of its users.",
+        "They do not establish that every such system operates as a Formulaic Computation device.",
+        "Incorrect information supplied to the computational process can produce incorrect results.",
+        "Increasing complexity places greater demands on practitioner expertise and mana expenditure.",
+        "does not independently know facts, reason about questions or exercise judgement."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "expansionProvenance": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:44:42; 06:46:45; 06:46:46",
+          "decision": "User accepted advanced Formulaic Computation proposal; accompanying accepted synthesis establishes mana as computational medium, practitioner problem understanding, supplied information and interpretation, erroneous inputs, increasing expertise and mana expenditure, lack of independent knowledge, reasoning and judgement, and distinction from permanent inscription-based Aux computing."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:47:27",
+          "decision": "User accepted Archon academic origin and subsequent dissemination."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:41:47",
+          "decision": "Formulaic Magic used in Archon artillery sighting and targeting; inscription magic used for weight reduction. Recorded at broad engineering level, not equated with Formulaic Computation."
+        },
+        {
+          "source": "Author approval, consolidated AS02.21 civilian institutions package",
+          "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        }
+      ],
+      "directHistoricalLinks": [],
+      "withheld": [
+        "Precise founding date, academic institution names, algorithms, performance or mana consumption figures, unconfirmed applications, autonomous reasoning, and any claim that Aux equipment independently practises Formulaic Magic. Detection details reserved for T11. Recovered Ka36/Ka48 names and establishment decisions are outside this package; no change to individual equipment or formation articles in T09."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 11,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "expansionLedgerRelationshipsPreserved": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+    },
+    {
+      "id": "mana-density-mapping",
+      "path": "src/content/articles/mana-density-mapping.md",
+      "baselineBlob": "f93f9e7df59bb5b648bd827f2e3a7913c1be4399",
+      "passages": [
+        {
+          "before": "The magical field is the means by which information is collected.",
+          "after": "The magical field collects the information.",
+          "rationale": "Directly distinguish sensing from data interpretation.",
+          "originalLine": 33,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The technique forms the technological foundation of Loretician military detection systems.",
+          "after": "The technique forms the foundation of Loretician military detection systems.",
+          "rationale": "Reduce redundant wording; preserve historical adaptation.",
+          "originalLine": 21,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "density varies between these environments.",
+        "Inorganic materials also possess mana signatures.",
+        "Formulaic practitioners cast a magical field described as a net",
+        "Information processing is a separate function performed by the [Aux Computer](/Galatonia/articles/aux-computer/), which interprets and filters the data into readable information.",
+        "The military arrangement uses four Formulaic Magic practitioners and a specialised Aux Computer.",
+        "the impractical physical size of an inscription-based system capable of replacing their spell.",
+        "Mana density mapping uses Formulaic Magic to collect information, while the Aux Computer interprets it."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "expansionProvenance": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:06:48",
+          "decision": "Loreticians pioneered magical radar; Formulaic Magic casts a net detecting ambient mana signatures; inked-inscription military Aux Computer filters data into readable text; mapping origin and military adaptation."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:07:50",
+          "decision": "Air and ground have different mana densities; net consolidates density to map locations; mana in metal moves through atmospheric mana, allowing detection of inorganic objects."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:09:58",
+          "decision": "Inscription-based replacement of mages would require an impractically large apparatus; four mages perform the spell and Aux Computer interprets data."
+        }
+      ],
+      "directHistoricalLinks": [],
+      "withheld": [
+        "Original full codices not recovered; formal system designation, invention and deployment dates, precise administrative relationship with Mage Corps, surveyed range, resolution, signal behaviour and equipment specifications remain unspecified. The four-mage arrangement is confirmed for the military system, not all civilian surveying operations."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 7,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "expansionLedgerRelationshipsPreserved": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and provenance reviewed; expression-only refinements preserve distinct media, mana constraints, computational limitations and institutional context."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "immutableAuxComputerUnchanged": true,
+    "allPhaseVRecordsUntouched": true
+  },
+  "consistencyReview": [
+    {
+      "topic": "Aux written communication and computation",
+      "assessment": "Preserve linked-paper mimicry, forum development, physical written memory, metal-supported inscriptions and unknown invention dates. Aux Computer exact baseline retained. No binary architecture or new protocols."
+    },
+    {
+      "topic": "Distinct transmission media",
+      "assessment": "Aux writing and diagrams; conventional radio voice; live optical information for operators, limited civilian applications. Ink-transmitted vibration overload distinct from ordinary external vibration. Mana-powered radio economically infeasible, not asserted physically impossible. Relays extend finite range without new quantitative claims."
+    },
+    {
+      "topic": "Network security and institutions",
+      "assessment": "Universal keys, routing, handshake and ordinary unencrypted networks retained; separate military inscriptions remain distinct. No centralised Gnomish government or exclusive commercial supplier inferred."
+    },
+    {
+      "topic": "Formulaic computation and surveying",
+      "assessment": "Practitioner-directed computation originated in Archon academia and remains an application of Formulaic Magic; requires accurate inputs, expertise, mana and interpretation; no independent intelligence. Loretician mapping separates sensing from Aux interpretation; four practitioners specified for military adaptation only."
+    }
+  ],
+  "limitations": "Source review complete; exact-head CI and rendered acceptance required. Original incomplete technical passages and ledger qualifications retained. No new protocols, security mechanisms, speeds, range figures, apparatus specifications, applications or dates. Metadata, links, headings, tables, numerical information, chronology, atlas, pilots, validation scripts and original ledgers unchanged."
+}

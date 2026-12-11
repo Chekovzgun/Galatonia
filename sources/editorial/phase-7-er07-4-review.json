@@ -128,8 +128,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions.",
+      "reviewedBlob": "aa073fdb3957e901814740a8d5dbf4275dfc8603",
+      "acceptance": {
+        "validatedHead": "f42439679030643c9c79f7fcbb79520fe72de33f",
+        "ci": 377,
+        "runId": 48836210374,
+        "visualArtifactId": 16549824156,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 14 headings and 1 prose tables. No blocking layout defect. Long desktop contents panels and tall mobile infoboxes defer to ER11; science overview desktop infobox label wrapping noted. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "industrial-development-and-technical-exchange",
@@ -299,8 +321,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions.",
+      "reviewedBlob": "4c6aafb267e1fb67fa567432ef1c22fa4c1bd7ef",
+      "acceptance": {
+        "validatedHead": "f42439679030643c9c79f7fcbb79520fe72de33f",
+        "ci": 377,
+        "runId": 48836210374,
+        "visualArtifactId": 16549824156,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 11 headings and 1 prose tables. No blocking layout defect. Long desktop contents panels and tall mobile infoboxes defer to ER11; science overview desktop infobox label wrapping noted. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "dwarven-manufacturing-and-metallurgy",
@@ -401,8 +445,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions.",
+      "reviewedBlob": "f0c1d3ccd0ccc93987f5ced39cb3769a3760d147",
+      "acceptance": {
+        "validatedHead": "f42439679030643c9c79f7fcbb79520fe72de33f",
+        "ci": 377,
+        "runId": 48836210374,
+        "visualArtifactId": 16549824156,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 12 headings and 2 prose tables. No blocking layout defect. Long desktop contents panels and tall mobile infoboxes defer to ER11; science overview desktop infobox label wrapping noted. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "ozimanthus",
@@ -461,8 +527,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions.",
+      "reviewedBlob": "0a10fcc99ca12d963a9f6d60c02b77ff13c57946",
+      "acceptance": {
+        "validatedHead": "f42439679030643c9c79f7fcbb79520fe72de33f",
+        "ci": 377,
+        "runId": 48836210374,
+        "visualArtifactId": 16549824156,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 8 headings and 1 prose tables. No blocking layout defect. Long desktop contents panels and tall mobile infoboxes defer to ER11; science overview desktop infobox label wrapping noted. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "forusins",
@@ -522,8 +610,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions.",
+      "reviewedBlob": "2802d1fe4fc1309b85ea559efa3c7891110fcecf",
+      "acceptance": {
+        "validatedHead": "f42439679030643c9c79f7fcbb79520fe72de33f",
+        "ci": 377,
+        "runId": 48836210374,
+        "visualArtifactId": 16549824156,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 7 headings and 1 prose tables. No blocking layout defect. Long desktop contents panels and tall mobile infoboxes defer to ER11; science overview desktop infobox label wrapping noted. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "lekoa",
@@ -590,8 +700,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions.",
+      "reviewedBlob": "43a8dabf857f147f4a58a1130108a8818af051d7",
+      "acceptance": {
+        "validatedHead": "f42439679030643c9c79f7fcbb79520fe72de33f",
+        "ci": 377,
+        "runId": 48836210374,
+        "visualArtifactId": 16549824156,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 8 headings and 1 prose tables. No blocking layout defect. Long desktop contents panels and tall mobile infoboxes defer to ER11; science overview desktop infobox label wrapping noted. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "gnomish-magi-technology",
@@ -715,8 +847,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions.",
+      "reviewedBlob": "b90584965bc7299d431abf2a342ad3622e5c5117",
+      "acceptance": {
+        "validatedHead": "f42439679030643c9c79f7fcbb79520fe72de33f",
+        "ci": 377,
+        "runId": 48836210374,
+        "visualArtifactId": 16549824156,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 10 headings and 1 prose tables. No blocking layout defect. Long desktop contents panels and tall mobile infoboxes defer to ER11; science overview desktop infobox label wrapping noted. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "mermaid-biological-technology",
@@ -845,8 +999,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and original provenance reviewed; expression-only refinements preserve technological limitations, historical and political distinctions.",
+      "reviewedBlob": "a908f94b467dc079ea53f9de026179fe1bc00ef9",
+      "acceptance": {
+        "validatedHead": "f42439679030643c9c79f7fcbb79520fe72de33f",
+        "ci": 377,
+        "runId": 48836210374,
+        "visualArtifactId": 16549824156,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 10 headings and 2 prose tables. No blocking layout defect. Long desktop contents panels and tall mobile infoboxes defer to ER11; science overview desktop infobox label wrapping noted. Expanded views archived, not individually inspected."
+      }
     }
   ],
   "foundationPreservation": {
@@ -875,5 +1051,16 @@
       "assessment": "Ethnocultural groups distinct from sovereign polities, city-state autonomy and cooperation retained; no invented inventions, events, monopolies, capabilities or quantified manufacturing procedures."
     }
   ],
-  "limitations": "Source review complete; exact-head CI and rendered acceptance required. Original incomplete transcripts remain provenance limitations. Existing summaries, metadata, links, headings, tables, dates, chronology, atlas, pilots, validation scripts and original ledger unchanged."
+  "limitations": "Eight articles accepted; expanded views not individually inspected. Existing provenance limits and ER11 presentation follow-up remain.",
+  "acceptance": {
+    "head": "f42439679030643c9c79f7fcbb79520fe72de33f",
+    "ci": 377,
+    "runId": 48836210374,
+    "visualArtifactId": 16549824156,
+    "screenshots": 64,
+    "directlyInspected": 32,
+    "articles": 8,
+    "automatedBrowserChecks": "passed",
+    "note": "All 32 default screenshots inspected in eight contact sheets; 32 expanded views archived but not individually inspected. Manifest: 80 headings, ten prose tables. Archive contains 264 PNGs including 200 immutable comparative screenshots."
+  }
 }

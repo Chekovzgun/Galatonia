@@ -39,7 +39,7 @@ The computational process does not independently acquire knowledge or exercise j
 
 ## Origins and dissemination
 
-Formulaic Computation developed in Archon academia as an advanced use of Formulaic Magic. The practice subsequently spread beyond the Archon Sphere. The academic origin of this application is distinct from the earlier post-Amalgamation origin of Formulaic Magic itself.
+Formulaic Computation developed in Archon academia as an advanced use of Formulaic Magic and subsequently spread beyond the Archon Sphere. The academic origin of this application is distinct from the earlier post-Amalgamation origin of Formulaic Magic itself.
 
 ## Comparison with Aux computing
 
@@ -67,7 +67,7 @@ Formulaic Computation is associated with advanced mathematical and academic work
 
 Incorrect information supplied to the computational process can produce incorrect results. Increasing complexity places greater demands on practitioner expertise and mana expenditure. Formulaic Computation does not independently know facts, reason about questions or exercise judgement.
 
-The practice therefore assists mathematical work without removing the need for subject knowledge, accurate information or interpretation.
+The practice assists mathematical work without removing the need for subject knowledge, accurate information or interpretation.
 
 For the wider technological setting, see [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/) and [Magic and Mana of the Known World](/Galatonia/articles/magic-and-mana/).
 

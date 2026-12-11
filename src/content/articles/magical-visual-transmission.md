@@ -28,7 +28,7 @@ Visual transmission uses mana signals and is distinct from both the written comm
 
 Magical visual receptors capture images at the remote apparatus. The images are transmitted through mana signals to the receiving equipment. In Golem operation, the operator views the transmitted images through an optical headset.
 
-The visual feed and the operator's control instructions perform different functions. The former supplies images to the operator, while the latter directs the movements and activities of the remote apparatus.
+The visual feed supplies images to the operator, while the operator's control instructions direct the movements and activities of the remote apparatus.
 
 | Component | Function |
 | --- | --- |
@@ -49,7 +49,7 @@ Modern military Golems draw their operating mana from internal mana containers. 
 
 Mana signals have a finite transmission range. Relay stations allow signals to travel beyond the range of an individual transmission link. These stations form part of the communications infrastructure supporting remote operations.
 
-The use of relays extends the reach of the visual link without changing the function of the receptor or the operator's headset.
+Relays extend the reach of the visual link without changing the function of the receptor or the operator's headset.
 
 ## Applications
 

@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 88,
-  "articlesRemaining": 346,
+  "articlesFullyReviewed": 96,
+  "articlesRemaining": 338,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -427,17 +427,26 @@
           "id": "ER07.4",
           "title": "Industrial traditions and technical exchange",
           "articles": 8,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er07-4-review.json",
           "sourceReviewedArticles": 8,
           "sourceChanges": 8,
-          "retainedPassages": 13
+          "retainedPassages": 13,
+          "head": "f42439679030643c9c79f7fcbb79520fe72de33f",
+          "ci": 377,
+          "runId": 48836210374,
+          "visualArtifactId": 16549824156,
+          "acceptedArticles": 8
         },
         {
           "id": "ER07.5",
           "title": "Aux computation, communications and sensing",
           "articles": 8,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er07-5-review.json",
+          "sourceReviewedArticles": 8,
+          "sourceChanges": 7,
+          "retainedPassages": 14
         },
         {
           "id": "ER07.6",
@@ -453,7 +462,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 17
+      "acceptedArticles": 25
     },
     {
       "id": "ER08",
@@ -491,8 +500,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER07.4 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER06 and ER07.1–ER07.3 accepted; ER07.4 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 96,
-  "articlesEdited": 89
+  "approvalGate": "Verify ER07.5 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER06 and ER07.1–ER07.4 accepted; ER07.5 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 104,
+  "articlesEdited": 96
 }

@@ -40,7 +40,7 @@ The [first Cradle Diplomatic Forum](/Galatonia/history/#event-029) employed mess
 
 The [invention of the Aux Letter Sender](/Galatonia/history/#event-074) between 260 and 340 A.Di. removed the necessity of physically transporting written messages between its linked sheets. Its adoption contributed to the emergence of permanent Gnomish parties and the institutionalisation of the [Cradle Parliament](/Galatonia/articles/cradle-parliament/).
 
-Successive developments in Gnomish forums introduced subdivision, search, sorting, information retention, independent storage, verification and computation. The Aux Computer emerged through these developments.
+Gnomish forums progressively introduced subdivision, search, sorting, information retention, independent storage, verification and computation. The Aux Computer emerged from these developments.
 
 ## Principle of written transmission
 
@@ -74,7 +74,7 @@ The storage of destination information on an Aux Computer uses the same written 
 
 Archonian civilian Aux infrastructure applies established Gnomish technology to commercial and institutional written communications; ordinary network security and separate military inscriptions remain unchanged. See [Archonian Civilian Aux Infrastructure](/Galatonia/articles/archonian-civilian-aux-infrastructure/).
 
-The ordinary Aux network is widely used as civilian infrastructure. Its communications are generally unencrypted, and security provisions are usually limited.
+The ordinary Aux network is widely used as civilian infrastructure; its communications are generally unencrypted, and security provisions are usually limited.
 
 Military Aux networks are separated from the wider network. Localised inscriptions restrict their connectivity, rather than relying on the security of the ordinary interconnected network. The military use of Aux systems for written and administrative communications is described in [Archon Military Communications](/Galatonia/articles/archon-military-communications/).
 
