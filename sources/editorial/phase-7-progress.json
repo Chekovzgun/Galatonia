@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 12,
-  "articlesRemaining": 422,
+  "articlesFullyReviewed": 16,
+  "articlesRemaining": 418,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -109,14 +109,35 @@
         },
         {
           "id": "ER04.3",
-          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
+          "status": "validated",
           "articles": 4,
-          "record": "sources/editorial/phase-7-er04-3-review.json"
+          "record": "sources/editorial/phase-7-er04-3-review.json",
+          "head": "698ba1a1f893732a5b5d4d4130b5b42a79fa4b40",
+          "ci": 355,
+          "runId": 48772623809,
+          "visualArtifactId": 16517569739,
+          "acceptedArticles": 4
         },
         {
           "id": "ER04.4",
-          "status": "pending",
-          "articles": 6
+          "status": "in-progress",
+          "articles": 6,
+          "sourceReviewedArticles": 1,
+          "acceptedArticles": 0,
+          "subcohorts": [
+            {
+              "id": "ER04.4-master",
+              "status": "retained-awaiting-exact-head-ci-and-rendered-review",
+              "articles": 1,
+              "record": "sources/editorial/phase-7-er04-4-master-review.json",
+              "sourceChanges": 0
+            },
+            {
+              "id": "ER04.4-racial",
+              "status": "pending",
+              "articles": 5
+            }
+          ]
         }
       ]
     },
@@ -168,8 +189,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER04.3 exact-head CI and rendered acceptance required before ER04.4; explicit production release approval required",
-  "visualReview": "ER03, ER04.1 and ER04.2 accepted; ER04.3 evidence pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 16,
+  "approvalGate": "ER04.4 master exact-head CI and rendered acceptance required before racial chronologies; explicit production release approval required",
+  "visualReview": "ER03, ER04.1, ER04.2 and ER04.3 accepted; master chronology evidence pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 17,
   "articlesEdited": 15
 }

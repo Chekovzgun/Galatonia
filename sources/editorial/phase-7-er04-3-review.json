@@ -138,8 +138,29 @@
         "approvedCalendarConfigurationVerified": true,
         "originalProposalAndApprovalLedgerRetained": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and approval provenance reviewed; existing calendar checks in check-site.mjs inspected, including exact notation and interval assertions. All approved mechanics and unknowns preserved; no invented historical precision. Mandatory full CI and rendered acceptance outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and approval provenance reviewed; existing calendar checks in check-site.mjs inspected, including exact notation and interval assertions. All approved mechanics and unknowns preserved; no invented historical precision. Mandatory full CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "validatedHead": "698ba1a1f893732a5b5d4d4130b5b42a79fa4b40",
+        "ci": 355,
+        "runId": 48772623809,
+        "visualArtifactId": 16517569739,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 95,
+        "canonPass": true,
+        "judgement": "Complete source preservation checks and exact-head CI passed. Direct desktop and mobile default reading views in both themes inspected; expanded desktop month table checked. No blocking visual defect. Minor shared introductory repetition and placement limitations retained for ER11."
+      }
     },
     {
       "id": "dating-conventions",
@@ -187,8 +208,29 @@
         "approvedCalendarConfigurationVerified": true,
         "originalProposalAndApprovalLedgerRetained": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and approval provenance reviewed; existing calendar checks in check-site.mjs inspected, including exact notation and interval assertions. All approved mechanics and unknowns preserved; no invented historical precision. Mandatory full CI and rendered acceptance outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and approval provenance reviewed; existing calendar checks in check-site.mjs inspected, including exact notation and interval assertions. All approved mechanics and unknowns preserved; no invented historical precision. Mandatory full CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "validatedHead": "698ba1a1f893732a5b5d4d4130b5b42a79fa4b40",
+        "ci": 355,
+        "runId": 48772623809,
+        "visualArtifactId": 16517569739,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 15,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 97,
+        "canonPass": true,
+        "judgement": "Complete source preservation checks and exact-head CI passed. Direct desktop and mobile default reading views in both themes inspected; expanded desktop month table checked. No blocking visual defect. Minor shared introductory repetition and placement limitations retained for ER11."
+      }
     },
     {
       "id": "months-of-the-year",
@@ -236,8 +278,29 @@
         "approvedCalendarConfigurationVerified": true,
         "originalProposalAndApprovalLedgerRetained": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and approval provenance reviewed; existing calendar checks in check-site.mjs inspected, including exact notation and interval assertions. All approved mechanics and unknowns preserved; no invented historical precision. Mandatory full CI and rendered acceptance outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and approval provenance reviewed; existing calendar checks in check-site.mjs inspected, including exact notation and interval assertions. All approved mechanics and unknowns preserved; no invented historical precision. Mandatory full CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "validatedHead": "698ba1a1f893732a5b5d4d4130b5b42a79fa4b40",
+        "ci": 355,
+        "runId": 48772623809,
+        "visualArtifactId": 16517569739,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 5,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 97,
+        "canonPass": true,
+        "judgement": "Complete source preservation checks and exact-head CI passed. Direct desktop and mobile default reading views in both themes inspected; expanded desktop month table checked. No blocking visual defect. Minor shared introductory repetition and placement limitations retained for ER11."
+      }
     },
     {
       "id": "days-of-the-week",
@@ -280,9 +343,41 @@
         "approvedCalendarConfigurationVerified": true,
         "originalProposalAndApprovalLedgerRetained": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and approval provenance reviewed; existing calendar checks in check-site.mjs inspected, including exact notation and interval assertions. All approved mechanics and unknowns preserved; no invented historical precision. Mandatory full CI and rendered acceptance outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and approval provenance reviewed; existing calendar checks in check-site.mjs inspected, including exact notation and interval assertions. All approved mechanics and unknowns preserved; no invented historical precision. Mandatory full CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "validatedHead": "698ba1a1f893732a5b5d4d4130b5b42a79fa4b40",
+        "ci": 355,
+        "runId": 48772623809,
+        "visualArtifactId": 16517569739,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Complete source preservation checks and exact-head CI passed. Direct desktop and mobile default reading views in both themes inspected; expanded desktop month table checked. No blocking visual defect. Minor shared introductory repetition and placement limitations retained for ER11."
+      }
     }
   ],
-  "limitations": "Calendar configuration, calendar calculator, original proposal and approval records, all historical records and existing validation tests unchanged. B.A. leap-year rules and epoch weekday remain unknown; no etymologies or observances inferred. Rendered and exact-head CI acceptance pending."
+  "limitations": "Four articles accepted; 22 protected passages preserved; calendar configuration, calculator, original proposal and approval records, historical records and existing validation tests unchanged. B.A. leap-year rules and epoch weekday remain unknown; no etymologies or observances inferred. Shared presentation refinements remain within ER11.",
+  "acceptance": {
+    "head": "698ba1a1f893732a5b5d4d4130b5b42a79fa4b40",
+    "ci": 355,
+    "runId": 48772623809,
+    "visualArtifactId": 16517569739,
+    "screenshots": 32,
+    "directlyInspected": 17,
+    "articles": 4,
+    "automatedBrowserChecks": "passed",
+    "note": "16 default viewport screenshots across four articles at 1440 and 390 pixels in both themes, plus expanded desktop light Months of the Year table; other screenshots retained in archive."
+  }
 }
