@@ -17,6 +17,7 @@ related:
   - archonian-constabulary
   - great-settlement
   - judicial-appointments-commission
+  - independent-judicial-disciplinary-tribunal
 ---
 The **Archonian judiciary** is the independent unified national court system of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It culminates in a Supreme Court with authority over ordinary appeals and constitutional interpretation. Courts exercise adjudicative authority distinct from the legislative functions of the [Matriarch Council](/Galatonia/articles/matriarch-council/) and the executive responsibilities of the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/).
 
@@ -70,7 +71,7 @@ Neither the Archon nor the Matriarch Council may direct judges in individual cas
 
 ## Judicial discipline and removal
 
-The Independent Judicial Disciplinary Tribunal is convened to adjudicate serious allegations of judicial misconduct. The Judicial Appointments Commission investigates allegations and refers serious cases to the tribunal with at least ten affirmative votes of its fifteen authorised members. The tribunal hears evidence and determines the allegations independently of the investigating Commission and the Council.
+The [Independent Judicial Disciplinary Tribunal](/Galatonia/articles/independent-judicial-disciplinary-tribunal/) is convened to adjudicate serious allegations of judicial misconduct. The Judicial Appointments Commission investigates allegations and refers serious cases to the tribunal with at least ten affirmative votes of its fifteen authorised members. The tribunal hears evidence and determines the allegations independently of the investigating Commission and the Council.
 
 The tribunal's disciplinary decisions concerning subordinate judges are binding. For removal of a Supreme Court judge, the tribunal must first determine the grounds and recommend removal; the Matriarch Council may then remove the judge by at least 80 affirmative votes from its 120 authorised voting seats. The Council cannot independently remove a Supreme Court judge without that prior determination and recommendation.
 
@@ -81,7 +82,7 @@ The tribunal's disciplinary decisions concerning subordinate judges are binding.
 | Persistent and wilful violation of judicial obligations |
 | Permanent incapacity to discharge judicial duties |
 
-An unpopular judgment, political disagreement or a ruling against the government does not constitute grounds for removal. Permanent incapacity is a ground for removal rather than a finding of misconduct. The tribunal's composition, selection mechanism, appeal procedures and treatment of commissioners accused of misconduct remain unspecified.
+An unpopular judgment, political disagreement or a ruling against the government does not constitute grounds for removal. Permanent incapacity is a ground for removal rather than a finding of misconduct. A permanent non-adjudicative Registry maintains an independent roster of qualified former judges and legal professionals. Each tribunal comprises five adjudicators, one from each recognised racial community, randomly selected from eligible roster members subject to conflicts of interest. Ordinary disciplinary determinations require at least three affirmative votes; removal or a recommendation for removal requires at least four. Political officeholders, serving Judicial Commissioners and investigators involved in the case are ineligible. Accused judges have the right to legal representation, examination of evidence and an opportunity to respond to allegations. Roster appointments, appeal procedures and commissioner-specific misconduct procedures remain unspecified.
 
 ## Judicial tenure
 
@@ -119,4 +120,4 @@ The Commission elects its Chief Commissioner and Deputy Chief Commissioner inter
 
 The Commission maintains professional qualifications and ethical standards, investigates allegations of judicial misconduct and refers serious cases to an independent disciplinary process. It appoints and promotes subordinate judges and nominates Supreme Court candidates. Commissioners cannot participate in decisions concerning their own judicial appointments. The Archon, serving councillors and departmental officials exercising executive authority cannot concurrently serve on the Commission. It cannot direct or reverse judicial rulings or determine individual case outcomes.
 
-The Commission's specific eligible nominating institutions, eligibility review administration, remaining internal procedures and detailed disciplinary powers, remaining court leadership and procedural details, tribunal composition, selection and appeal procedures, detailed recusal and review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.
+The Commission's specific eligible nominating institutions, eligibility review administration, remaining internal procedures and detailed disciplinary powers, remaining court leadership and procedural details, tribunal roster appointments, detailed sanctions and appeal procedures, detailed recusal and review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.

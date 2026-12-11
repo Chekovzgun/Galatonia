@@ -1,0 +1,39 @@
+{
+  "baseline": "cad0cce50c22ca5d9a1d7bb0c07f7ee76ddaa6db",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.16.10",
+      "decision": "Option C: permanent administrative Tribunal Registry maintaining independent roster of qualified former judges and legal professionals; convened five-member panels with one adjudicator from each recognised racial community, random selection from eligible roster members subject to conflicts. Ordinary determinations require 3/5 votes; removal or recommendation requires 4/5. Political officeholders, serving Judicial Commissioners and investigators involved in case ineligible. Accused judges have right to legal representation, examination of evidence and opportunity to respond. Registry cannot determine disciplinary outcomes. Prior Commission referral, binding subordinate discipline and Supreme Court removal safeguards retained."
+    }
+  ],
+  "panelSize": 5,
+  "adjudicatorsPerCommunity": 1,
+  "randomSelection": true,
+  "ordinaryDeterminationVotes": 3,
+  "removalVotes": 4,
+  "registryAdjudicative": false,
+  "ineligible": [
+    "Political officeholders",
+    "Serving Judicial Commissioners",
+    "Investigators involved in the case"
+  ],
+  "hearingRights": [
+    "legal representation",
+    "examination of evidence",
+    "opportunity to respond to allegations"
+  ],
+  "withheld": [
+    "Roster appointment and detailed qualification procedures, eligibility duration, detailed conflicts and recusal procedures, sanctions, appeals and commissioner-specific misconduct procedures, foundation date and historical stages remain open."
+  ],
+  "newArticles": [
+    "independent-judicial-disciplinary-tribunal"
+  ],
+  "revisedArticles": [
+    "archonian-judiciary",
+    "matriarch-council",
+    "archon-sphere",
+    "judicial-appointments-commission"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

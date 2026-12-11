@@ -14,6 +14,7 @@ related:
   - matriarch-council
   - archon-sphere
   - archonian-civilian-government
+  - independent-judicial-disciplinary-tribunal
 ---
 The **Judicial Appointments Commission** is an independent institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/) responsible for recruitment, appointments and professional standards within the [Archonian judiciary](/Galatonia/articles/archonian-judiciary/). It directly appoints and promotes subordinate judges and nominates Supreme Court candidates for confirmation by the [Matriarch Council](/Galatonia/articles/matriarch-council/). It does not exercise adjudicative authority.
 
@@ -80,7 +81,7 @@ The Commission assesses judicial candidates, administers professional qualificat
 
 It monitors racial representation without compromising professional competence. Supreme Court nominations must comply with the court's mandatory racial allocations, whereas subordinate judicial appointments remain merit-based without mandatory numerical quotas.
 
-The Commission investigates allegations of judicial misconduct and refers serious cases to an independent disciplinary process. Referral to the Independent Judicial Disciplinary Tribunal requires at least ten affirmative votes of the fifteen authorised commissioners. The tribunal hears evidence and determines allegations independently; its disciplinary decisions concerning subordinate judges are binding, while removal of Supreme Court judges requires a tribunal determination and removal recommendation followed by at least 80 affirmative Council votes. The tribunal's composition, selection mechanism, appeal procedures and treatment of commissioners accused of misconduct remain unspecified.
+The Commission investigates allegations of judicial misconduct and refers serious cases to an independent disciplinary process. Referral to the [Independent Judicial Disciplinary Tribunal](/Galatonia/articles/independent-judicial-disciplinary-tribunal/) requires at least ten affirmative votes of the fifteen authorised commissioners. The tribunal hears evidence and determines allegations independently; its disciplinary decisions concerning subordinate judges are binding, while removal of Supreme Court judges requires a tribunal determination and removal recommendation followed by at least 80 affirmative Council votes. Tribunals comprise five adjudicators, one from each recognised racial community, drawn randomly from eligible members of an independent professional roster. Serving commissioners and investigators involved in the case are ineligible. Roster appointments, appeal procedures and treatment of commissioners accused of misconduct remain unspecified.
 
 ## Independence and safeguards
 

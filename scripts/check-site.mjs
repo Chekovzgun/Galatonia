@@ -2638,3 +2638,25 @@ assert.match(as02161,/An unpopular judgment, political disagreement or a ruling 
 for(const id of as02169Record.revisedArticles){const article=await sourceArticle(id);assert.match(article,/Independent Judicial Disciplinary Tribunal/);assert.match(article,/80 affirmative/);}
 assert.equal(as02169Record.masterTimelineChanges,0);
 assert.equal(as02169Record.atlasChanges,0);
+
+// AS02.16.10 — permanent registry and convened disciplinary panels.
+const as021610=await sourceArticle('independent-judicial-disciplinary-tribunal');
+const as021610Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-disciplinary-tribunal.json',import.meta.url),'utf8'));
+assert.equal(as021610Record.panelSize,5);
+assert.equal(as021610Record.adjudicatorsPerCommunity,1);
+assert.equal(as021610Record.randomSelection,true);
+assert.equal(as021610Record.ordinaryDeterminationVotes,3);
+assert.equal(as021610Record.removalVotes,4);
+assert.equal(as021610Record.registryAdjudicative,false);
+assert.match(as021610,/independent roster of qualified former judges and legal professionals/);
+assert.match(as021610,/five adjudicators, one from each recognised racial community/);
+assert.match(as021610,/selected randomly from eligible roster members, subject to conflicts of interest/);
+assert.match(as021610,/Political officeholders, serving Judicial Commissioners and investigators involved in the case are ineligible/);
+assert.match(as021610,/legal representation, examination of evidence and an opportunity to respond to allegations/);
+assert.match(as021610,/Registry performs administrative functions only and cannot determine disciplinary outcomes/);
+assert.ok(as021610.includes('| Ordinary disciplinary determination | 3 of 5 |'));
+assert.ok(as021610.includes('| Removal or recommendation for removal | 4 of 5 |'));
+assert.match(as021610,/at least 80 affirmative votes from the 120 authorised voting seats/);
+for(const id of as021610Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/independent-judicial-disciplinary-tribunal/'));
+assert.equal(as021610Record.masterTimelineChanges,0);
+assert.equal(as021610Record.atlasChanges,0);

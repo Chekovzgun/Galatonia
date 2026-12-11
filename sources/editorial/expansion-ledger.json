@@ -4736,7 +4736,8 @@
         "archonian-constabulary",
         "directorate-of-state-intelligence",
         "archonian-judiciary",
-        "judicial-appointments-commission"
+        "judicial-appointments-commission",
+        "independent-judicial-disciplinary-tribunal"
       ],
       "workPackage": "AS02.14.2 — mixed representation and mandatory ratios",
       "sources": [
@@ -4795,6 +4796,10 @@
         {
           "source": "Author approval, AS02.16.9",
           "decision": "Option C: Independent Judicial Disciplinary Tribunal convened for serious judicial misconduct allegations; Commission investigates and refers by at least 10/15 votes; tribunal hears evidence and determines allegations independently. Binding disciplinary decisions for subordinate judges; Supreme Court removal requires prior tribunal determination and removal recommendation and at least 80/120 Council votes. Council cannot remove independently. Grounds: corruption, bribery or deliberate abuse of office; serious criminal misconduct; persistent and wilful violation of judicial obligations; permanent incapacity. Unpopular judgments, political disagreement or rulings against government are not grounds. Supreme Court nomination 10/15 Commission votes and confirmation 80/120 Council votes."
+        },
+        {
+          "source": "Author approval, AS02.16.10",
+          "decision": "Option C: permanent administrative Tribunal Registry maintaining independent roster of qualified former judges and legal professionals; convened five-member panels with one adjudicator from each recognised racial community, random selection from eligible roster members subject to conflicts. Ordinary determinations require 3/5 votes; removal or recommendation requires 4/5. Political officeholders, serving Judicial Commissioners and investigators involved in case ineligible. Accused judges have right to legal representation, examination of evidence and opportunity to respond. Registry cannot determine disciplinary outcomes. Prior Commission referral, binding subordinate discipline and Supreme Court removal safeguards retained."
         }
       ],
       "withheld": [
@@ -5005,7 +5010,8 @@
         "archonian-territorial-government",
         "archonian-constabulary",
         "great-settlement",
-        "judicial-appointments-commission"
+        "judicial-appointments-commission",
+        "independent-judicial-disciplinary-tribunal"
       ],
       "workPackage": "AS02.16.1 — independent unified judiciary",
       "sources": [
@@ -5044,10 +5050,14 @@
         {
           "source": "Author approval, AS02.16.9",
           "decision": "Option C: Independent Judicial Disciplinary Tribunal convened for serious judicial misconduct allegations; Commission investigates and refers by at least 10/15 votes; tribunal hears evidence and determines allegations independently. Binding disciplinary decisions for subordinate judges; Supreme Court removal requires prior tribunal determination and removal recommendation and at least 80/120 Council votes. Council cannot remove independently. Grounds: corruption, bribery or deliberate abuse of office; serious criminal misconduct; persistent and wilful violation of judicial obligations; permanent incapacity. Unpopular judgments, political disagreement or rulings against government are not grounds. Supreme Court nomination 10/15 Commission votes and confirmation 80/120 Council votes."
+        },
+        {
+          "source": "Author approval, AS02.16.10",
+          "decision": "Option C: permanent administrative Tribunal Registry maintaining independent roster of qualified former judges and legal professionals; convened five-member panels with one adjudicator from each recognised racial community, random selection from eligible roster members subject to conflicts. Ordinary determinations require 3/5 votes; removal or recommendation requires 4/5. Political officeholders, serving Judicial Commissioners and investigators involved in case ineligible. Accused judges have right to legal representation, examination of evidence and opportunity to respond. Registry cannot determine disciplinary outcomes. Prior Commission referral, binding subordinate discipline and Supreme Court removal safeguards retained."
         }
       ],
       "withheld": [
-        "Tribunal composition, selection mechanism, appeal procedures, detailed sanctions and procedures, treatment of commissioners accused of misconduct, remaining recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, prosecutorial independence, civil rights, military justice and historical implementation remain open."
+        "Tribunal roster appointments, appeal procedures, detailed sanctions and procedures, commissioner misconduct, remaining recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, prosecutorial independence, civil rights, military justice and historical implementation remain open."
       ]
     },
     "judicial-appointments-commission": {
@@ -5057,7 +5067,8 @@
         "archonian-judiciary",
         "matriarch-council",
         "archon-sphere",
-        "archonian-civilian-government"
+        "archonian-civilian-government",
+        "independent-judicial-disciplinary-tribunal"
       ],
       "workPackage": "AS02.16.5 — mixed professional Judicial Appointments Commission",
       "sources": [
@@ -5080,10 +5091,34 @@
         {
           "source": "Author approval, AS02.16.9",
           "decision": "Option C: Independent Judicial Disciplinary Tribunal convened for serious judicial misconduct allegations; Commission investigates and refers by at least 10/15 votes; tribunal hears evidence and determines allegations independently. Binding disciplinary decisions for subordinate judges; Supreme Court removal requires prior tribunal determination and removal recommendation and at least 80/120 Council votes. Council cannot remove independently. Grounds: corruption, bribery or deliberate abuse of office; serious criminal misconduct; persistent and wilful violation of judicial obligations; permanent incapacity. Unpopular judgments, political disagreement or rulings against government are not grounds. Supreme Court nomination 10/15 Commission votes and confirmation 80/120 Council votes."
+        },
+        {
+          "source": "Author approval, AS02.16.10",
+          "decision": "Option C: permanent administrative Tribunal Registry maintaining independent roster of qualified former judges and legal professionals; convened five-member panels with one adjudicator from each recognised racial community, random selection from eligible roster members subject to conflicts. Ordinary determinations require 3/5 votes; removal or recommendation requires 4/5. Political officeholders, serving Judicial Commissioners and investigators involved in case ineligible. Accused judges have right to legal representation, examination of evidence and opportunity to respond. Registry cannot determine disciplinary outcomes. Prior Commission referral, binding subordinate discipline and Supreme Court removal safeguards retained."
         }
       ],
       "withheld": [
-        "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, leadership succession and re-election arrangements, vacancies, staggering, commissioner removal and detailed tribunal powers, composition, selection and appeals, remaining court procedures, civil rights, military justice, foundation date and historical stages remain open."
+        "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, leadership succession and re-election arrangements, vacancies, staggering, commissioner removal and misconduct, detailed tribunal powers, roster appointments and appeals, remaining court procedures, civil rights, military justice, foundation date and historical stages remain open."
+      ]
+    },
+    "independent-judicial-disciplinary-tribunal": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-judiciary",
+        "matriarch-council",
+        "archon-sphere",
+        "judicial-appointments-commission"
+      ],
+      "workPackage": "AS02.16.10 — permanent registry and convened disciplinary tribunals",
+      "sources": [
+        {
+          "source": "Author approval, AS02.16.10",
+          "decision": "Option C: permanent administrative Tribunal Registry maintaining independent roster of qualified former judges and legal professionals; convened five-member panels with one adjudicator from each recognised racial community, random selection from eligible roster members subject to conflicts. Ordinary determinations require 3/5 votes; removal or recommendation requires 4/5. Political officeholders, serving Judicial Commissioners and investigators involved in case ineligible. Accused judges have right to legal representation, examination of evidence and opportunity to respond. Registry cannot determine disciplinary outcomes. Prior Commission referral, binding subordinate discipline and Supreme Court removal safeguards retained."
+        }
+      ],
+      "withheld": [
+        "Roster appointment and detailed qualification procedures, eligibility duration, detailed conflicts and recusal procedures, sanctions, appeals and commissioner-specific misconduct procedures, foundation date and historical stages remain open."
       ]
     }
   },
@@ -6526,6 +6561,26 @@
       ],
       "withheld": [
         "Tribunal composition, selection mechanism, appeal procedures, detailed sanctions and procedures, treatment of commissioners accused of misconduct, remaining recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, prosecutorial independence, civil rights, military justice and historical implementation remain open."
+      ]
+    },
+    "AS02.16.10": {
+      "newArticles": [
+        "independent-judicial-disciplinary-tribunal"
+      ],
+      "revisedArticles": [
+        "archonian-judiciary",
+        "matriarch-council",
+        "archon-sphere",
+        "judicial-appointments-commission"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.16.10",
+          "decision": "Option C: permanent administrative Tribunal Registry maintaining independent roster of qualified former judges and legal professionals; convened five-member panels with one adjudicator from each recognised racial community, random selection from eligible roster members subject to conflicts. Ordinary determinations require 3/5 votes; removal or recommendation requires 4/5. Political officeholders, serving Judicial Commissioners and investigators involved in case ineligible. Accused judges have right to legal representation, examination of evidence and opportunity to respond. Registry cannot determine disciplinary outcomes. Prior Commission referral, binding subordinate discipline and Supreme Court removal safeguards retained."
+        }
+      ],
+      "withheld": [
+        "Roster appointment and detailed qualification procedures, eligibility duration, detailed conflicts and recusal procedures, sanctions, appeals and commissioner-specific misconduct procedures, foundation date and historical stages remain open."
       ]
     }
   }
