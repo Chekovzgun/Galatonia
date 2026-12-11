@@ -14,11 +14,15 @@
   "packages": [
     {
       "id": "ER01",
-      "status": "implemented-awaiting-exact-head-ci"
+      "status": "validated",
+      "head": "2cd5b33a66d432376b452c61ecdf44ad79d1a9f6",
+      "ci": 348,
+      "runId": 48763318244
     },
     {
       "id": "ER02",
-      "status": "pending"
+      "status": "implemented-awaiting-exact-head-ci-and-corpus-audit",
+      "option": "C"
     },
     {
       "id": "ER03",
@@ -76,6 +80,6 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER02 proposal and author approval after ER01 exact-head CI success; explicit production release approval required",
+  "approvalGate": "ER03 proposal requires author approval after ER02 exact-head CI and corpus audit; explicit production release approval required",
   "visualReview": "outstanding"
 }

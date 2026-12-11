@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "policy": "Canonical official names and quotations override house spelling; variants are candidates for contextual review, never automatic replacements. Verify conflicting forms against source articles and decision ledgers; escalate to author.",
+  "entries": [
+    {
+      "term": "Archon Sphere",
+      "usage": "state",
+      "sourceArticle": "archon-sphere"
+    },
+    {
+      "term": "Archon",
+      "usage": "constitutional office or proper-name element",
+      "sourceArticle": "archon-sphere"
+    },
+    {
+      "term": "Archonian",
+      "usage": "contemporary national/civilian adjective; preserve official Archon institutional names",
+      "sourceArticle": "archon-sphere"
+    },
+    {
+      "term": "Arkos Empire",
+      "usage": "historical state",
+      "sourceArticle": "arkos-empire"
+    },
+    {
+      "term": "Arkosian",
+      "usage": "historical imperial adjective",
+      "sourceArticle": "arkos-empire"
+    },
+    {
+      "term": "Loretician Empire",
+      "usage": "Elven polity",
+      "sourceArticle": "loretician-empire"
+    },
+    {
+      "term": "Lorelei Conclaves",
+      "usage": "historical predecessor",
+      "sourceArticle": "lorelei-conclaves"
+    },
+    {
+      "term": "Lumos",
+      "usage": "Human ethnocultural group; not state",
+      "sourceArticle": "lumos"
+    },
+    {
+      "term": "Paradisians",
+      "usage": "Human ethnocultural group; not state",
+      "sourceArticle": "paradisians"
+    },
+    {
+      "term": "Sofogos",
+      "usage": "Human ethnocultural group; not state",
+      "sourceArticle": "sofogos"
+    },
+    {
+      "term": "Cradle Parliament",
+      "usage": "Gnomish political institution",
+      "sourceArticle": "cradle-parliament"
+    },
+    {
+      "term": "Cradle",
+      "usage": "geography/civilisational context; not automatically a state",
+      "sourceArticle": "the-cradle"
+    },
+    {
+      "term": "Mesomaic Matriarchy",
+      "usage": "Oceanic Mermaid polity",
+      "sourceArticle": "mesomaic-matriarchy"
+    },
+    {
+      "term": "Thalassian Concord",
+      "usage": "River Mermaid confederation",
+      "sourceArticle": "thalassian-concord"
+    },
+    {
+      "term": "Matriarch Council",
+      "usage": "official institution; council generically",
+      "sourceArticle": "matriarch-council"
+    },
+    {
+      "term": "Imperial House of Arkos",
+      "usage": "official historical institution",
+      "sourceArticle": "imperial-house-of-arkos"
+    },
+    {
+      "term": "Great Clans",
+      "usage": "canonical collective designation",
+      "sourceArticle": "twelve-founding-clans"
+    },
+    {
+      "term": "Archon Armed Forces",
+      "usage": "official name; AAF after introduction",
+      "sourceArticle": "archon-armed-forces"
+    },
+    {
+      "term": "General Headquarters",
+      "usage": "official name; GHQ after introduction",
+      "sourceArticle": "archon-general-headquarters"
+    },
+    {
+      "term": "Archonian Constabulary",
+      "usage": "article designation; refer conflicts to author",
+      "sourceArticle": "archonian-constabulary"
+    },
+    {
+      "term": "Directorate of State Intelligence",
+      "usage": "official designation",
+      "sourceArticle": "directorate-of-state-intelligence"
+    },
+    {
+      "term": "Director of Public Prosecutions",
+      "usage": "official appointment",
+      "sourceArticle": "archonian-public-prosecution-service"
+    },
+    {
+      "term": "Fornstein",
+      "usage": "capital; National Capital Territory",
+      "sourceArticle": "fornstein"
+    },
+    {
+      "term": "World Tree",
+      "usage": "proper name; preserve Branch terminology as sourced",
+      "sourceArticle": "world-tree"
+    },
+    {
+      "term": "Incantation Magic",
+      "usage": "discipline; generic wording context-dependent",
+      "sourceArticle": "incantation-magic"
+    },
+    {
+      "term": "Formulaic Magic",
+      "usage": "discipline",
+      "sourceArticle": "formulaic-magic"
+    },
+    {
+      "term": "Inked Magic",
+      "usage": "discipline",
+      "sourceArticle": "inked-magic"
+    },
+    {
+      "term": "Faith Magic",
+      "usage": "discipline",
+      "sourceArticle": "faith-magic"
+    },
+    {
+      "term": "Aux Computer",
+      "usage": "device",
+      "sourceArticle": "aux-computer"
+    },
+    {
+      "term": "Aux Letter Sender",
+      "usage": "device",
+      "sourceArticle": "aux-letter-sender"
+    },
+    {
+      "term": "Volume Engine",
+      "usage": "engine technology",
+      "sourceArticle": "volume-engine"
+    },
+    {
+      "term": "Mana",
+      "usage": "capitalisation context-dependent; preserve names",
+      "sourceArticle": "mana"
+    },
+    {
+      "term": "B.A.",
+      "usage": "Before Aurora's Disappearance",
+      "sourceArticle": "dating-conventions"
+    },
+    {
+      "term": "A.Di.",
+      "usage": "Anno Discessionis",
+      "sourceArticle": "dating-conventions"
+    }
+  ],
+  "variantPatterns": [
+    "\\bArchonian Armed Forces\\b",
+    "\\bArkosian Sphere\\b",
+    "\\bArchon Empire\\b",
+    "\\bLorelei Empire\\b",
+    "\\bLoretician Conclaves\\b",
+    "\\bAuxiliary Computer\\b",
+    "\\bAuxiliary Letter Sender\\b",
+    "\\bMesomaic Kingdom\\b",
+    "\\bThalassian Empire\\b",
+    "\\bLumos (?:nation|state|kingdom|empire)\\b",
+    "\\b(?:Paradisian|Sofogos) (?:nation|state|kingdom|empire)\\b"
+  ]
+}

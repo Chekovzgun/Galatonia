@@ -26,6 +26,17 @@ jobs:
       - run: npm run build
       - run: npm run test:site
       - run: node scripts/check-baseline.mjs
+      - name: Run Phase VII read-only editorial corpus diagnostic
+        run: |
+          mkdir -p "$RUNNER_TEMP/editorial-audit"
+          node scripts/audit-editorial.mjs > "$RUNNER_TEMP/editorial-audit/phase-7-language-audit.json"
+      - name: Preserve Phase VII editorial audit evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-audit-${{ github.run_id }}
+          path: ${{ runner.temp }}/editorial-audit/phase-7-language-audit.json
+          if-no-files-found: error
+          retention-days: 90
       - name: Install browser QA dependency
         run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
       - run: npx playwright install --with-deps chromium
