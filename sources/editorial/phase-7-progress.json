@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 46,
-  "articlesRemaining": 388,
+  "articlesFullyReviewed": 47,
+  "articlesRemaining": 387,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -169,7 +169,7 @@
     },
     {
       "id": "ER05",
-      "status": "in-progress",
+      "status": "validated",
       "proposal": "sources/editorial/phase-7-er05-proposal.json",
       "articles": 25,
       "recommendedOption": "C",
@@ -244,15 +244,28 @@
           "id": "ER05.6",
           "title": "Archon Sphere flagship",
           "articles": 1,
-          "status": "retained-awaiting-exact-head-ci-and-rendered-review",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er05-6-review.json",
-          "sourceChanges": 0
+          "sourceChanges": 0,
+          "head": "895ea5f9174323b78d89723d433cac29389b9637",
+          "ci": 365,
+          "runId": 48808472678,
+          "visualArtifactId": 16535910562,
+          "acceptedArticles": 1
         }
-      ]
+      ],
+      "head": "895ea5f9174323b78d89723d433cac29389b9637",
+      "ci": 365,
+      "runId": 48808472678,
+      "acceptedArticles": 25,
+      "consolidationRecord": "sources/editorial/phase-7-er05-consolidation.json"
     },
     {
       "id": "ER06",
-      "status": "pending"
+      "status": "proposed-awaiting-author-approval",
+      "proposal": "sources/editorial/phase-7-er06-proposal.json",
+      "articles": 24,
+      "recommendedOption": "C"
     },
     {
       "id": "ER07",
@@ -294,8 +307,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER05.6 exact-head CI and rendered acceptance required before ER05 consolidation and ER06 author approval; explicit production release approval required",
-  "visualReview": "ER03, ER04, ER05.1–ER05.5 accepted; ER05.6 rendered evidence pending; ER11 flagship density and shared presentation polish outstanding",
+  "approvalGate": "Verify ER05 consolidation CI; obtain ER06 author approval before implementation; explicit production release approval required",
+  "visualReview": "ER03, ER04 and ER05 accepted; ER11 flagship density and shared presentation polish outstanding",
   "articlesSourceReviewed": 47,
   "articlesEdited": 42
 }

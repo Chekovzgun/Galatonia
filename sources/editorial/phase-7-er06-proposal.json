@@ -1,0 +1,115 @@
+{
+  "package": "ER06",
+  "status": "proposed-awaiting-author-approval",
+  "recommendedOption": "C",
+  "primaryArticles": 24,
+  "cohorts": [
+    {
+      "id": "ER06.1",
+      "title": "World geography and atlas",
+      "articles": [
+        "geography-of-the-known-world",
+        "atlas-of-the-known-world"
+      ]
+    },
+    {
+      "id": "ER06.2",
+      "title": "Physical geography and territorial frontiers",
+      "articles": [
+        "aglecian-mountain-range",
+        "direwolf-forests",
+        "the-cradle",
+        "the-wall",
+        "misantha-river",
+        "mesomaic-coastal-territories"
+      ]
+    },
+    {
+      "id": "ER06.3",
+      "title": "Archon regional geography and capital",
+      "articles": [
+        "archon-territories",
+        "fornstein"
+      ]
+    },
+    {
+      "id": "ER06.4",
+      "title": "Established non-Archonian settlements",
+      "articles": [
+        "algion",
+        "rukia",
+        "sodono",
+        "revitide"
+      ]
+    },
+    {
+      "id": "ER06.5",
+      "title": "Major Archonian regional cities",
+      "articles": [
+        "northgarde",
+        "rosenfeld",
+        "stillbank",
+        "eisenbruck",
+        "marenthal"
+      ]
+    },
+    {
+      "id": "ER06.6",
+      "title": "Other named Archonian settlements",
+      "articles": [
+        "richvern",
+        "valdren",
+        "westmere",
+        "velstara",
+        "calden"
+      ]
+    }
+  ],
+  "diagnostic": {
+    "runId": 48808472678,
+    "artifactId": 16534868958,
+    "findings": 82,
+    "articlesWithFindings": 23,
+    "categories": {
+      "qualification": 29,
+      "development-language": 29,
+      "duplicate-lead": 15,
+      "repetition": 4,
+      "abstract-language": 3,
+      "table-density": 2
+    },
+    "interpretation": "Advisory screening, not automatic rewrite or error classification."
+  },
+  "protectedGeography": {
+    "phaseVRecord": "sources/editorial/phase-5-foundation-geography.json",
+    "passages": 12,
+    "immutableER03Pilots": [
+      "fornstein"
+    ],
+    "atlasDataBlob": "f0c5b1e56bde5eab7bce5cf8673f0f1faba0f48f",
+    "atlasState": {
+      "map": null,
+      "markers": []
+    },
+    "atlasImplementationBlob": "e86543c69955a77816bf81da2b3f50c015a9fd3c",
+    "atlasArticleBlob": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "limitations": "Approved regional map conventions preserved, but the active atlas is unconfigured. No original master-map artwork verified in this review; do not fabricate, substitute, redraw, add coordinates or change the atlas. Recovery/import of the exact approved master artwork would require a separate authorised task."
+  },
+  "mandatoryDistinctions": [
+    "Regional continental atlas, not whole world; unknown territory extends beyond the Wall.",
+    "Landlocked central Archon Sphere; Misan west, Cradle east, small Algonia southeast, Loretician Empire north, Mesomaic buffer and coastal holdings south.",
+    "Thalassian waterways overlap Misan geographically without political subordination.",
+    "Dwarven gold cross settlement markers represent independent city-states, not a single territorial state.",
+    "The Wall occupies a narrow mountainous bottleneck, not the whole frontier; preserve 25–5 B.A. construction date.",
+    "Preserve original political legend, distinction between grey waterways and demonic territory, terrain, established relative locations and geographical scope.",
+    "Five broad Archonian geographical identities are not fixed administrative boundaries; Fornstein National Capital Territory distinct.",
+    "No invented coordinates, distances, population counts, boundaries, dimensions, settlement roles or founding dates.",
+    "Preserve original refinement and expansion provenance, Phase V exact passages, historical dates, all current metadata and links; verify applicable existing tests before edits."
+  ],
+  "options": {
+    "A": "Conservative copy-editing only.",
+    "B": "Extensive structural rewriting, with unacceptable risk of changing protected map and settlement distinctions.",
+    "C": "Controlled comprehensive refinement: review source and provenance, check protected text and immutable pilots, retain canonical geography, make only justified editorial changes, consolidate per cohort, require exact-head CI and rendered acceptance."
+  },
+  "limitations": "Proposal only; no ER06 reader-facing edits or atlas changes performed. Consolidation CI and explicit author approval required. AS07–AS10 remain paused."
+}

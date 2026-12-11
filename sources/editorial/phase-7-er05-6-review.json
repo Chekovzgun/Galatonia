@@ -386,9 +386,41 @@
         "tableRowsIdentical": true,
         "allArticleBytesUnchanged": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full flagship source reviewed; 18 thematic passage-level decisions record representative cross-codex checks across historical, constitutional, legal, administrative, demographic, economic, geographical and military claims. No conflicting claim identified in these checks. Whole immutable article retained, including repetitions and dense governmental paragraphs. Exact-head CI and new cohort rendered acceptance required."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full flagship source reviewed; 18 thematic passage-level decisions record representative cross-codex checks across historical, constitutional, legal, administrative, demographic, economic, geographical and military claims. No conflicting claim identified in these checks. Whole immutable article retained, including repetitions and dense governmental paragraphs. Exact-head CI and new cohort rendered acceptance required.",
+      "acceptance": {
+        "validatedHead": "895ea5f9174323b78d89723d433cac29389b9637",
+        "ci": 365,
+        "runId": 48808472678,
+        "visualArtifactId": 16535910562,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Exact-head CI passed; four default viewport screenshots directly inspected at 1440 and 390 in both themes, plus five vertical samples from each of two expanded views (desktop light and mobile dark). No blocking defect observed. Dense Government paragraphs, summary overlap, mobile infobox height and related-article navigation merit ER11 presentation polish; protected source retained byte-for-byte."
+      }
     }
   ],
-  "limitations": "Comparison covers the listed claims and supporting codices, not an exhaustive independent audit of every related subsidiary codex. Dense Government paragraphs, standfirst/lead overlap and numerous related links should be addressed via ER11 presentation changes preserving content. Source retained verbatim. No new lore or changes to safeguards."
+  "limitations": "Flagship accepted verbatim. Targeted 18 thematic comparisons, not exhaustive audit of every related subsidiary codex. Dense Government prose, introductory overlap and navigation improvements deferred to ER11. No canonical changes.",
+  "acceptance": {
+    "head": "895ea5f9174323b78d89723d433cac29389b9637",
+    "ci": 365,
+    "runId": 48808472678,
+    "visualArtifactId": 16535910562,
+    "screenshots": 8,
+    "directlyInspected": 6,
+    "articles": 1,
+    "automatedBrowserChecks": "passed",
+    "note": "Four default views and five representative crops each of two expanded screenshots; expanded views not exhaustively inspected."
+  }
 }
