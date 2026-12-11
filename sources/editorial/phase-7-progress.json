@@ -1,0 +1,81 @@
+{
+  "phase": "VII",
+  "baselineCommit": "6ac5c0d022507bc73c7d186a8e01d890fedd28f5",
+  "productionCI": 347,
+  "productionPR": 23,
+  "developmentBranch": "codex/phase-vii-editorial-review",
+  "articleDenominator": 434,
+  "substantiveCodices": 433,
+  "articlesInventoried": 434,
+  "articlesFullyReviewed": 0,
+  "articlesRemaining": 434,
+  "newCodices": 0,
+  "canonAmendments": 0,
+  "packages": [
+    {
+      "id": "ER01",
+      "status": "implemented-awaiting-exact-head-ci"
+    },
+    {
+      "id": "ER02",
+      "status": "pending"
+    },
+    {
+      "id": "ER03",
+      "status": "pending"
+    },
+    {
+      "id": "ER04",
+      "status": "pending"
+    },
+    {
+      "id": "ER05",
+      "status": "pending"
+    },
+    {
+      "id": "ER06",
+      "status": "pending"
+    },
+    {
+      "id": "ER07",
+      "status": "pending"
+    },
+    {
+      "id": "ER08",
+      "status": "pending"
+    },
+    {
+      "id": "ER09",
+      "status": "pending"
+    },
+    {
+      "id": "ER10",
+      "status": "pending"
+    },
+    {
+      "id": "ER11",
+      "status": "pending"
+    },
+    {
+      "id": "ER12",
+      "status": "pending"
+    }
+  ],
+  "primaryPackageCounts": {
+    "ER04": 22,
+    "ER05": 25,
+    "ER06": 24,
+    "ER07": 43,
+    "ER08": 160,
+    "ER09": 64,
+    "ER10": 96
+  },
+  "paused": [
+    "AS07",
+    "AS08",
+    "AS09",
+    "AS10"
+  ],
+  "approvalGate": "ER02 proposal and author approval after ER01 exact-head CI success; explicit production release approval required",
+  "visualReview": "outstanding"
+}
