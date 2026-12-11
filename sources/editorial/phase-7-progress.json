@@ -262,10 +262,53 @@
     },
     {
       "id": "ER06",
-      "status": "proposed-awaiting-author-approval",
+      "status": "in-progress",
       "proposal": "sources/editorial/phase-7-er06-proposal.json",
       "articles": 24,
-      "recommendedOption": "C"
+      "recommendedOption": "C",
+      "option": "C",
+      "cohorts": [
+        {
+          "id": "ER06.1",
+          "title": "World geography and atlas",
+          "articles": 2,
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er06-1-review.json",
+          "sourceReviewedArticles": 2,
+          "sourceChanges": 1,
+          "retainedPassages": 8
+        },
+        {
+          "id": "ER06.2",
+          "title": "Physical geography and territorial frontiers",
+          "articles": 6,
+          "status": "pending"
+        },
+        {
+          "id": "ER06.3",
+          "title": "Archon regional geography and capital",
+          "articles": 2,
+          "status": "pending"
+        },
+        {
+          "id": "ER06.4",
+          "title": "Established non-Archonian settlements",
+          "articles": 4,
+          "status": "pending"
+        },
+        {
+          "id": "ER06.5",
+          "title": "Major Archonian regional cities",
+          "articles": 5,
+          "status": "pending"
+        },
+        {
+          "id": "ER06.6",
+          "title": "Other named Archonian settlements",
+          "articles": 5,
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "ER07",
@@ -307,8 +350,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER05 consolidation CI; obtain ER06 author approval before implementation; explicit production release approval required",
-  "visualReview": "ER03, ER04 and ER05 accepted; ER11 flagship density and shared presentation polish outstanding",
-  "articlesSourceReviewed": 47,
-  "articlesEdited": 42
+  "approvalGate": "ER06 Option C approved; verify ER06.1 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03, ER04 and ER05 accepted; ER06.1 source review complete, rendered acceptance pending; ER11 flagship density and shared presentation polish outstanding",
+  "articlesSourceReviewed": 49,
+  "articlesEdited": 43
 }

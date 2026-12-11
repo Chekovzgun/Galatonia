@@ -2498,8 +2498,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-1-review.json"
     },
     {
       "id": "aurora",
@@ -3362,8 +3362,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER06",
       "proposedArchetype": "geography-and-settlement",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er06-1-review.json"
     },
     {
       "id": "gnomes",
