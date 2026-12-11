@@ -14,10 +14,13 @@ related:
   - archonian-social-structure
   - archonian-wealth-and-class-relations
   - archonian-civilian-associations
+  - archonian-professional-qualifications
 ---
 **Archonian social mobility** reflects opportunities for individuals and families to improve their circumstances within the common legal and professional order.
 
 ## Pathways to advancement
+
+Multiple qualification routes, including apprenticeships and continuing education, support professional mobility without hereditary occupational restrictions. See [Archonian Professional Qualifications](/Galatonia/articles/archonian-professional-qualifications/).
 
 | Pathway | Opportunity |
 | --- | --- |

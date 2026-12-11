@@ -25,10 +25,14 @@ related:
   - archonian-mass-media-and-journalism
   - archonian-contemporary-social-tensions
   - archonian-civilian-associations
+  - archonian-employment-standards
+  - archonian-industrial-relations
 ---
 The **constitutional rights of the Archon Sphere** distinguish individual legal equality from collective constitutional representation. The [Archon Sphere](/Galatonia/articles/archon-sphere/) is a multiracial constitutional republic with guaranteed communal representation, shaped by the abolition of hereditary racial caste privilege following the [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. Its contemporary constitutional order protects individual rights without abolishing the constitutionally guaranteed representation of its constituent peoples.
 
 ## Constitutional protections
+
+Occupational freedom, collective representation and lawful employment remedies operate within the existing constitutional framework, without conferring guaranteed Council seats upon economic associations. See [Archonian Employment Standards](/Galatonia/articles/archonian-employment-standards/); [Archonian Industrial Relations](/Galatonia/articles/archonian-industrial-relations/).
 
 | Right | Constitutional protection |
 | --- | --- |

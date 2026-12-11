@@ -152,6 +152,8 @@ related:
   - archonian-mining-and-mineral-resources
   - archonian-food-production-and-distribution
   - archonian-energy-economy
+  - archonian-labour-and-employment
+  - archonian-social-welfare
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -234,6 +236,8 @@ The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) operates as 
 The [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/) distinguish individual legal equality from collective constitutional representation. The Sphere is a multiracial constitutional republic with guaranteed communal representation. It protects personal liberty, civil liberties, lawful property and occupational freedom, electoral participation under established constitutional arrangements and access to independent courts. Constitutional restrictions must have a lawful basis, serve a legitimate public purpose and remain subject to judicial review. Emergency authority is temporary, requires Council authorisation and does not displace judicial oversight.
 
 ## Population and society
+
+Regulated employment and contributory welfare support civilian society. Public assistance and independent welfare institutions complement employment-related insurance; retirement arrangements accommodate different lifespans. See [Archonian Labour and Employment](/Galatonia/articles/archonian-labour-and-employment/); [Archonian Social Welfare](/Galatonia/articles/archonian-social-welfare/).
 
 The Sphere is an uneven but socially mobile industrial republic. Socioeconomic groupings arise from wealth, occupation, education, family reputation and regional circumstances rather than legal castes. Social mobility coexists with inherited advantages and contemporary social tensions. See [Archonian Social Structure](/Galatonia/articles/archonian-social-structure/), [Archonian Social Mobility](/Galatonia/articles/archonian-social-mobility/), [Archonian Wealth and Class Relations](/Galatonia/articles/archonian-wealth-and-class-relations/), [Archonian Contemporary Social Tensions](/Galatonia/articles/archonian-contemporary-social-tensions/), [Archonian Civilian Associations](/Galatonia/articles/archonian-civilian-associations/).
 

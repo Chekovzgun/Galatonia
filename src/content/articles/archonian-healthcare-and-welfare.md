@@ -16,6 +16,9 @@ related:
   - archonian-community-institutions
   - archonian-contemporary-social-tensions
   - archonian-civilian-associations
+  - archonian-occupational-safety
+  - archonian-social-insurance
+  - archonian-social-welfare
 ---
 The Department of Health and Welfare within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) oversees healthcare, public sanitation, social assistance and civilian healing services in the [Archon Sphere](/Galatonia/articles/archon-sphere/). The mixed healthcare establishment combines public hospitals, private practitioners, charitable institutions and religious healing services.
 
@@ -26,6 +29,8 @@ Independent religious institutions may cooperate with civilian healthcare and we
 Conventional medicine and magical healing are complementary disciplines. Healthcare institutions must accommodate the physiological differences of the Sphere's constituent peoples. Professional preparation intersects with the [Archonian Education System](/Galatonia/articles/archonian-education-system/); employment-related injuries intersect with the protections of [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/).
 
 ## Social welfare
+
+Contributory social insurance, public social assistance and independent institutions form complementary layers of welfare. Occupational safety and healthcare remain distinct but complementary responsibilities. See [Archonian Occupational Safety](/Galatonia/articles/archonian-occupational-safety/); [Archonian Social Insurance](/Galatonia/articles/archonian-social-insurance/); [Archonian Social Welfare](/Galatonia/articles/archonian-social-welfare/).
 
 Economic vulnerability may arise from poverty, unemployment, disability or insecure employment. Charitable organisations and civilian associations complement public welfare within the established mixed system. See [Archonian Contemporary Social Tensions](/Galatonia/articles/archonian-contemporary-social-tensions/), [Archonian Civilian Associations](/Galatonia/articles/archonian-civilian-associations/).
 

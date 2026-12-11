@@ -3158,3 +3158,17 @@ assert.ok((await sourceArticle('archonian-commercial-mana-industry')).includes('
 assert.ok((await sourceArticle('archonian-public-utilities')).includes('No additional principal government department is established'));
 assert.equal(as0605Record.masterTimelineChanges,0);
 assert.equal(as0605Record.atlasChanges,0);
+
+// AS06.6 — labour, employment and welfare.
+const as0606Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-labour.json',import.meta.url),'utf8'));
+assert.equal(as0606Record.model,'Option C — regulated employment and contributory social welfare');
+assert.equal(as0606Record.newArticles.length,8);
+assert.equal(as0606Record.revisedArticles.length,12);
+for(const [field,id,n] of [['occupations','archonian-labour-and-employment',8],['arrangements','archonian-labour-and-employment',7],['protections','archonian-employment-standards',9],['routes','archonian-professional-qualifications',6],['hazards','archonian-occupational-safety',7],['benefits','archonian-social-welfare',8],['pensions','archonian-retirement-and-pensions',3],['tensions','archonian-labour-and-employment',7],['responsibilities','archonian-social-welfare',7]]){assert.equal(as0606Record[field].length,n);const article=await sourceArticle(id);for(const row of as0606Record[field])assert.ok(article.includes('| '+row.join(' | ')+' |'));}
+for(const item of as0606Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.ok((await sourceArticle('archonian-retirement-and-pensions')).includes('Equitable provision rather than identical chronological requirements'));
+assert.ok((await sourceArticle('archonian-industrial-relations')).includes('Neither employers nor labour organisations receive guaranteed Matriarch Council representation'));
+assert.ok((await sourceArticle('archonian-social-welfare')).includes('No additional principal department is established'));
+assert.ok((await sourceArticle('archonian-social-insurance')).includes('institutionally distinct from public social assistance'));
+assert.equal(as0606Record.masterTimelineChanges,0);
+assert.equal(as0606Record.atlasChanges,0);

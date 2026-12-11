@@ -18,12 +18,15 @@ related:
   - archonian-economy
   - archonian-commercial-enterprises
   - archonian-taxation-and-revenue
+  - archonian-retirement-and-pensions
 ---
 **Archonian wealth and class relations** distinguish inherited property and social prestige from constitutional authority. Surviving Clan families may possess property and established social networks, while other wealthy families may accumulate fortunes through commerce, industry or professional achievement.
 
 Ancestral prestige does not confer constitutional authority. Private wealth does not confer guaranteed political representation. Descendants of dissolved Clans do not automatically regain their former institutions. These distinctions preserve the constitutional outcome of the Great Settlement.
 
 ## Lifespan and economic circumstances
+
+Retirement arrangements accommodate differing lifespans through equitable provision rather than identical chronological requirements. Precise contribution formulas and actuarial arrangements remain unspecified. See [Archonian Retirement and Pensions](/Galatonia/articles/archonian-retirement-and-pensions/).
 
 Taxation categories include personal income, commercial and eligible property taxation. Inheritance taxation and its implications for differing lifespans remain unspecified. See [Archonian Taxation and Revenue](/Galatonia/articles/archonian-taxation-and-revenue/).
 
@@ -37,7 +40,7 @@ Family enterprises may preserve commercial interests across generations, while i
 | Career progression | Shorter-lived peoples may approach professional advancement differently. |
 | Institutional renewal | Debate over balancing accumulated experience with opportunities for newer generations. |
 
-Longevity does not automatically guarantee wealth, and a shorter lifespan does not necessarily prevent economic success. Existing constitutional term limits and professional eligibility requirements remain unchanged. Inheritance taxation, retirement policies, exact wealth distributions and economic regulations remain unspecified.
+Longevity does not automatically guarantee wealth, and a shorter lifespan does not necessarily prevent economic success. Existing constitutional term limits and professional eligibility requirements remain unchanged. Inheritance taxation, exact retirement formulas, wealth distributions and detailed economic regulations remain unspecified.
 
 ## Related context
 

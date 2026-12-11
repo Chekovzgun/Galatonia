@@ -36,6 +36,8 @@ related:
   - archonian-reserve-bank
   - archonian-taxation-and-revenue
   - archonian-public-debt-and-expenditure
+  - archonian-labour-and-employment
+  - archonian-social-welfare
 ---
 The **civilian government of the Archon Sphere** implements national policy through a permanent professional administrative establishment. The [Matriarch Council](/Galatonia/articles/matriarch-council/) determines legislation, national policy and expenditure; the Archon coordinates execution and represents the state. Neither departmental officials nor the Secretariat exercise independent sovereign authority.
 
@@ -44,6 +46,8 @@ The **civilian government of the Archon Sphere** implements national policy thro
 The Executive Secretariat operates under the Office of the Archon. It coordinates departments, assists policy preparation, monitors implementation, maintains executive records, manages government communications and reports to the Council. The Chief Secretary is the Archon's principal civilian administrative adviser and coordinates the professional administration without superseding departmental statutory responsibilities.
 
 ## Principal departments
+
+Labour and Employment and Health and Welfare retain their respective responsibilities for employment protections and welfare administration, alongside the established fiscal, education and judicial framework. No additional principal department is established. See [Archonian Labour and Employment](/Galatonia/articles/archonian-labour-and-employment/); [Archonian Social Welfare](/Galatonia/articles/archonian-social-welfare/).
 
 The Archonian Reserve Bank operates with professional autonomy within its statutory mandate and is not a twelfth civilian government department. The Treasury retains its fiscal responsibilities. See [Archonian Reserve Bank](/Galatonia/articles/archonian-reserve-bank/), [Archonian Taxation and Revenue](/Galatonia/articles/archonian-taxation-and-revenue/), [Archonian Public Debt and Expenditure](/Galatonia/articles/archonian-public-debt-and-expenditure/).
 

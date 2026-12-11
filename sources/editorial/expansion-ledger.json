@@ -5051,7 +5051,9 @@
         "archonian-economic-governance",
         "archonian-reserve-bank",
         "archonian-taxation-and-revenue",
-        "archonian-public-debt-and-expenditure"
+        "archonian-public-debt-and-expenditure",
+        "archonian-labour-and-employment",
+        "archonian-social-welfare"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -5118,6 +5120,10 @@
         {
           "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
           "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
         }
       ],
       "withheld": [
@@ -5557,7 +5563,9 @@
         "archonian-religion",
         "archonian-mass-media-and-journalism",
         "archonian-contemporary-social-tensions",
-        "archonian-civilian-associations"
+        "archonian-civilian-associations",
+        "archonian-employment-standards",
+        "archonian-industrial-relations"
       ],
       "workPackage": "AS02.18 — constitutional rights and civil liberties",
       "sources": [
@@ -5584,6 +5592,10 @@
         {
           "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
           "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        },
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
         }
       ],
       "withheld": [
@@ -5666,7 +5678,10 @@
         "archonian-economic-governance",
         "archonian-reserve-bank",
         "archonian-taxation-and-revenue",
-        "archonian-public-debt-and-expenditure"
+        "archonian-public-debt-and-expenditure",
+        "archonian-social-insurance",
+        "archonian-retirement-and-pensions",
+        "archonian-social-welfare"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5681,6 +5696,10 @@
         {
           "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
           "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
         }
       ],
       "withheld": [
@@ -5737,7 +5756,10 @@
         "archonian-economic-governance",
         "archonian-banking-and-financial-institutions",
         "archonian-civilian-industry",
-        "archonian-industrial-production-and-research"
+        "archonian-industrial-production-and-research",
+        "archonian-labour-and-employment",
+        "archonian-employment-standards",
+        "archonian-industrial-relations"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5772,6 +5794,10 @@
         {
           "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
           "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
         }
       ],
       "withheld": [
@@ -5881,7 +5907,8 @@
         "archonian-intergenerational-relations",
         "archonian-literature-and-publishing",
         "archonian-sports-and-recreation",
-        "archonian-social-mobility"
+        "archonian-social-mobility",
+        "archonian-professional-qualifications"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5908,6 +5935,10 @@
         {
           "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
           "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        },
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
         }
       ],
       "withheld": [
@@ -5927,7 +5958,10 @@
         "archonian-marriage-and-adoption",
         "archonian-community-institutions",
         "archonian-contemporary-social-tensions",
-        "archonian-civilian-associations"
+        "archonian-civilian-associations",
+        "archonian-occupational-safety",
+        "archonian-social-insurance",
+        "archonian-social-welfare"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5946,6 +5980,10 @@
         {
           "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
           "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        },
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
         }
       ],
       "withheld": [
@@ -7273,13 +7311,18 @@
         "archonian-community-institutions",
         "archonian-social-structure",
         "archonian-wealth-and-class-relations",
-        "archonian-civilian-associations"
+        "archonian-civilian-associations",
+        "archonian-professional-qualifications"
       ],
       "workPackage": "AS05.8 — social classes and contemporary tensions",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
           "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        },
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
         }
       ],
       "withheld": [
@@ -7301,7 +7344,8 @@
         "archonian-contemporary-social-tensions",
         "archonian-economy",
         "archonian-commercial-enterprises",
-        "archonian-taxation-and-revenue"
+        "archonian-taxation-and-revenue",
+        "archonian-retirement-and-pensions"
       ],
       "workPackage": "AS05.8 — social classes and contemporary tensions",
       "sources": [
@@ -7316,6 +7360,10 @@
         {
           "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
           "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
         }
       ],
       "withheld": [
@@ -7358,13 +7406,19 @@
         "archonian-healthcare-and-welfare",
         "constitutional-rights-of-the-archon-sphere",
         "archonian-social-mobility",
-        "archonian-contemporary-social-tensions"
+        "archonian-contemporary-social-tensions",
+        "archonian-industrial-relations",
+        "archonian-social-welfare"
       ],
       "workPackage": "AS05.8 — social classes and contemporary tensions",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
           "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        },
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
         }
       ],
       "withheld": [
@@ -7394,7 +7448,8 @@
         "archonian-agriculture",
         "archonian-mining-and-mineral-resources",
         "archonian-food-production-and-distribution",
-        "archonian-energy-economy"
+        "archonian-energy-economy",
+        "archonian-labour-and-employment"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
@@ -7417,6 +7472,10 @@
         {
           "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
           "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
         }
       ],
       "withheld": [
@@ -7710,7 +7769,9 @@
         "archonian-forestry",
         "archonian-mining-and-mineral-resources",
         "archonian-energy-economy",
-        "archonian-conventional-fuel-industry"
+        "archonian-conventional-fuel-industry",
+        "archonian-labour-and-employment",
+        "archonian-occupational-safety"
       ],
       "workPackage": "AS06.3 — civilian industry and manufacturing",
       "sources": [
@@ -7725,6 +7786,10 @@
         {
           "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
           "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
         }
       ],
       "withheld": [
@@ -8063,6 +8128,187 @@
       ],
       "withheld": [
         "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-labour-and-employment": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-commerce-and-labour",
+        "archonian-civilian-government",
+        "archonian-civilian-industry",
+        "archonian-employment-standards",
+        "archonian-industrial-relations",
+        "archonian-professional-qualifications",
+        "archonian-social-insurance"
+      ],
+      "workPackage": "AS06.6 — labour, employment and welfare",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        }
+      ],
+      "withheld": [
+        "Exact statutory hours, minimum wages, leave, maturity and retirement ages, pension formulas, contribution rates, eligibility thresholds, benefit durations, named unions and dispute institutions, actuarial calculations and historical incidents remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-employment-standards": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-labour-and-employment",
+        "archonian-commerce-and-labour",
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-industrial-relations",
+        "archonian-occupational-safety"
+      ],
+      "workPackage": "AS06.6 — labour, employment and welfare",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        }
+      ],
+      "withheld": [
+        "Exact statutory hours, minimum wages, leave, maturity and retirement ages, pension formulas, contribution rates, eligibility thresholds, benefit durations, named unions and dispute institutions, actuarial calculations and historical incidents remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-industrial-relations": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-labour-and-employment",
+        "archonian-employment-standards",
+        "archonian-civilian-associations",
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-commerce-and-labour"
+      ],
+      "workPackage": "AS06.6 — labour, employment and welfare",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        }
+      ],
+      "withheld": [
+        "Exact statutory hours, minimum wages, leave, maturity and retirement ages, pension formulas, contribution rates, eligibility thresholds, benefit durations, named unions and dispute institutions, actuarial calculations and historical incidents remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-professional-qualifications": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-labour-and-employment",
+        "archonian-education-system",
+        "archonian-social-mobility",
+        "archonian-occupational-safety"
+      ],
+      "workPackage": "AS06.6 — labour, employment and welfare",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        }
+      ],
+      "withheld": [
+        "Exact statutory hours, minimum wages, leave, maturity and retirement ages, pension formulas, contribution rates, eligibility thresholds, benefit durations, named unions and dispute institutions, actuarial calculations and historical incidents remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-occupational-safety": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-employment-standards",
+        "archonian-professional-qualifications",
+        "archonian-civilian-industry",
+        "archonian-healthcare-and-welfare",
+        "archonian-social-insurance"
+      ],
+      "workPackage": "AS06.6 — labour, employment and welfare",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        }
+      ],
+      "withheld": [
+        "Exact statutory hours, minimum wages, leave, maturity and retirement ages, pension formulas, contribution rates, eligibility thresholds, benefit durations, named unions and dispute institutions, actuarial calculations and historical incidents remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-social-insurance": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-labour-and-employment",
+        "archonian-occupational-safety",
+        "archonian-retirement-and-pensions",
+        "archonian-social-welfare",
+        "archonian-healthcare-and-welfare",
+        "archonian-public-finance"
+      ],
+      "workPackage": "AS06.6 — labour, employment and welfare",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        }
+      ],
+      "withheld": [
+        "Exact statutory hours, minimum wages, leave, maturity and retirement ages, pension formulas, contribution rates, eligibility thresholds, benefit durations, named unions and dispute institutions, actuarial calculations and historical incidents remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-retirement-and-pensions": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-social-insurance",
+        "archonian-social-welfare",
+        "archonian-wealth-and-class-relations",
+        "archonian-public-finance"
+      ],
+      "workPackage": "AS06.6 — labour, employment and welfare",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        }
+      ],
+      "withheld": [
+        "Exact statutory hours, minimum wages, leave, maturity and retirement ages, pension formulas, contribution rates, eligibility thresholds, benefit durations, named unions and dispute institutions, actuarial calculations and historical incidents remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-social-welfare": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-social-insurance",
+        "archonian-retirement-and-pensions",
+        "archonian-healthcare-and-welfare",
+        "archonian-civilian-government",
+        "archonian-civilian-associations",
+        "archonian-public-finance",
+        "archon-sphere"
+      ],
+      "workPackage": "AS06.6 — labour, employment and welfare",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        }
+      ],
+      "withheld": [
+        "Exact statutory hours, minimum wages, leave, maturity and retirement ages, pension formulas, contribution rates, eligibility thresholds, benefit durations, named unions and dispute institutions, actuarial calculations and historical incidents remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -10251,6 +10497,42 @@
       ],
       "withheld": [
         "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS06.6": {
+      "newArticles": [
+        "archonian-labour-and-employment",
+        "archonian-employment-standards",
+        "archonian-industrial-relations",
+        "archonian-professional-qualifications",
+        "archonian-occupational-safety",
+        "archonian-social-insurance",
+        "archonian-retirement-and-pensions",
+        "archonian-social-welfare"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-commerce-and-labour",
+        "archonian-healthcare-and-welfare",
+        "archonian-civilian-government",
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-education-system",
+        "archonian-wealth-and-class-relations",
+        "archonian-social-mobility",
+        "archonian-civilian-associations",
+        "archonian-civilian-industry",
+        "archonian-public-finance"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+          "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        }
+      ],
+      "withheld": [
+        "Exact statutory hours, minimum wages, leave, maturity and retirement ages, pension formulas, contribution rates, eligibility thresholds, benefit durations, named unions and dispute institutions, actuarial calculations and historical incidents remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }

@@ -18,10 +18,13 @@ related:
   - archonian-literature-and-publishing
   - archonian-sports-and-recreation
   - archonian-social-mobility
+  - archonian-professional-qualifications
 ---
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed educational establishment under the standards administered by the Department of Education and Scholarship within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/). Public, private and community educational institutions may coexist under recognised educational standards.
 
 ## Educational levels
+
+Apprenticeship, vocational and university education, professional examinations, supervised practice and continuing education support competence-based civilian qualifications. See [Archonian Professional Qualifications](/Galatonia/articles/archonian-professional-qualifications/).
 
 Academic and vocational qualifications and scientific achievement provide routes to socioeconomic advancement. Access to education and professional opportunities may vary with material circumstances. See [Archonian Social Mobility](/Galatonia/articles/archonian-social-mobility/).
 

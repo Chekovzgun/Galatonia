@@ -14,10 +14,14 @@ related:
   - constitutional-rights-of-the-archon-sphere
   - archonian-social-mobility
   - archonian-contemporary-social-tensions
+  - archonian-industrial-relations
+  - archonian-social-welfare
 ---
 **Archonian civilian associations** represent a range of socioeconomic and cultural interests under established constitutional protections for peaceful assembly, association and expression.
 
 ## Civilian organisations
+
+Independent labour organisations and employer associations may negotiate collective arrangements; independent charitable, religious and mutual assistance establishments complement public welfare. See [Archonian Industrial Relations](/Galatonia/articles/archonian-industrial-relations/); [Archonian Social Welfare](/Galatonia/articles/archonian-social-welfare/).
 
 | Organisation | Principal interests |
 | --- | --- |
