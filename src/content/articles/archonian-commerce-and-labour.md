@@ -20,10 +20,15 @@ related:
   - archonian-civilian-clothing-and-fashion
   - archonian-cuisine-and-dining-culture
   - archonian-domestic-technology
+  - archonian-literature-and-publishing
+  - archonian-mass-media-and-journalism
+  - archonian-cinema-and-popular-entertainment
 ---
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed market economy in which private enterprise, cooperative production and selected public enterprises coexist. The Departments of Commerce and Industry and Labour and Employment within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) administer their respective economic and employment responsibilities.
 
 ## Economic institutions
+
+Publishing, journalism, broadcasting and film production form part of the mixed civilian economy, with independent and commercial establishments. See [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Mass Media and Journalism](/Galatonia/articles/archonian-mass-media-and-journalism/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/).
 
 Civilian commerce includes markets, cafés, retailers, canteens, repair workshops, textile manufacturers and independent outfitters. Household technologies remain subject to affordability and supply. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Civilian Clothing and Fashion](/Galatonia/articles/archonian-civilian-clothing-and-fashion/), [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/), [Archonian Domestic Technology](/Galatonia/articles/archonian-domestic-technology/).
 

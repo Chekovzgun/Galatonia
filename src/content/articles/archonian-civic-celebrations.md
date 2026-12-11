@@ -14,6 +14,8 @@ related:
   - fornstein
   - archonian-national-holidays
   - archonian-remembrance-traditions
+  - archonian-music-and-performing-arts
+  - archonian-sports-and-recreation
 ---
 **Archonian civic celebrations** express common citizenship, civilian accomplishment and cultural convergence without requiring uniform ancestral or religious practices.
 
@@ -24,6 +26,8 @@ Founding Day, observed on 21 Lumeris, is the principal national celebration of t
 Founding Day celebrates the establishment of a shared civilisation rather than the victory of one race over another.
 
 ## Other civic celebrations
+
+Musical performances and organised recreation may accompany civic festivities without altering the solemn character of national remembrance. See [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Sports and Recreation](/Galatonia/articles/archonian-sports-and-recreation/).
 
 The Day of the Great Settlement honours the constitutional transition of 851 A.Di. The Day of the Working Hand recognises ordinary workers, and the Day of Advancement celebrates scientific, scholarly, engineering and magical research achievements. The Day of Fellowship celebrates shared civilisation through cultural exhibitions, communal dining and local festivities.
 

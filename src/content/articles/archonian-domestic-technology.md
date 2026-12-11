@@ -13,10 +13,15 @@ related:
   - archonian-commerce-and-labour
   - archonian-everyday-life
   - archonian-housing-and-domestic-life
+  - archonian-music-and-performing-arts
+  - archonian-mass-media-and-journalism
+  - archonian-cinema-and-popular-entertainment
 ---
 **Archonian domestic technology** combines conventional machinery and selectively integrated magical applications. Availability depends upon cost, infrastructure, maintenance, specialist knowledge and mana supply.
 
 ## Household technologies
+
+Conventional sound recording, gramophone-style playback, radio broadcasting and motion pictures support civilian entertainment. These are distinct from Aux communication, which does not transmit sound. See [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Mass Media and Journalism](/Galatonia/articles/archonian-mass-media-and-journalism/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/).
 
 | Technology | Civilian availability |
 | --- | --- |

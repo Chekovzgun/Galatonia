@@ -21,10 +21,16 @@ related:
   - archonian-civilian-clothing-and-fashion
   - archonian-cuisine-and-dining-culture
   - archonian-civic-celebrations
+  - archonian-arts-and-artistic-traditions
+  - archonian-music-and-performing-arts
+  - archonian-literature-and-publishing
+  - archonian-cinema-and-popular-entertainment
 ---
 **Archonian cultural traditions** reflect centuries of interaction among the constituent peoples. Ancestral customs coexist with shared national traditions; cultural convergence does not require their abandonment.
 
 ## Cultural exchange
+
+Classical, civic, industrial and regional artistic traditions coexist with diverse musical, literary and cinematic practices. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/).
 
 National civic celebrations include shared cultural exhibitions, communal dining, neighbourhood festivities and family observances while retaining local and ancestral variation. See [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/).
 
@@ -38,7 +44,7 @@ Ancestral languages and naming customs coexist with national linguistic practice
 
 Schools, workplaces, scholarship, commerce, civilian institutions and neighbourhoods connect people of different ancestries. Professional dignity and institutional belonging are common ideals. The metropolitan society of Fornstein illustrates the coexistence of communal institutions and shared civic life. Cultural exchange varies among regions, households and settlements.
 
-The development of a common culture has not eliminated differences in ancestral practices or social experience. Specific ancestral language names, specific religious and local festivals, specific household customs and artistic traditions remain unspecified.
+The development of a common culture has not eliminated differences in ancestral practices or social experience. Specific ancestral language names, specific religious and local festivals, specific household customs and individual artistic works remain unspecified.
 
 ## Related context
 

@@ -15,10 +15,14 @@ related:
   - archonian-intergenerational-relations
   - archonian-civic-celebrations
   - archonian-regional-and-institutional-observances
+  - archonian-arts-and-artistic-traditions
+  - archonian-sports-and-recreation
 ---
 **Archonian community institutions** comprise voluntary civilian organisations and shared facilities through which residents cooperate beyond formal government structures.
 
 ## Community establishments
+
+Cultural societies, museums, galleries, performance venues and sporting associations contribute to civilian cultural life through public, commercial, charitable and independent arrangements. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Sports and Recreation](/Galatonia/articles/archonian-sports-and-recreation/).
 
 Voluntary community institutions support local celebrations, communal meals, cultural exhibitions and regional or institutional observances. See [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/), [Archonian Regional and Institutional Observances](/Galatonia/articles/archonian-regional-and-institutional-observances/).
 

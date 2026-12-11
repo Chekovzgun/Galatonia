@@ -3691,7 +3691,11 @@
         "archonian-everyday-life",
         "archonian-housing-and-domestic-life",
         "archonian-cuisine-and-dining-culture",
-        "archonian-civic-celebrations"
+        "archonian-civic-celebrations",
+        "archonian-arts-and-artistic-traditions",
+        "archonian-music-and-performing-arts",
+        "archonian-cinema-and-popular-entertainment",
+        "archonian-sports-and-recreation"
       ],
       "workPackage": "AS02.5.1 — Fornstein and imperial influence",
       "sources": [
@@ -3734,6 +3738,10 @@
         {
           "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
           "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
         }
       ],
       "withheld": [
@@ -5479,7 +5487,8 @@
         "judicial-appointments-commission",
         "archonian-citizenship-and-legal-identity",
         "archonian-military-justice",
-        "archonian-religion"
+        "archonian-religion",
+        "archonian-mass-media-and-journalism"
       ],
       "workPackage": "AS02.18 — constitutional rights and civil liberties",
       "sources": [
@@ -5498,6 +5507,10 @@
         {
           "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
           "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
         }
       ],
       "withheld": [
@@ -5625,7 +5638,10 @@
         "archonian-everyday-life",
         "archonian-civilian-clothing-and-fashion",
         "archonian-cuisine-and-dining-culture",
-        "archonian-domestic-technology"
+        "archonian-domestic-technology",
+        "archonian-literature-and-publishing",
+        "archonian-mass-media-and-journalism",
+        "archonian-cinema-and-popular-entertainment"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5640,6 +5656,10 @@
         {
           "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
           "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        },
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
         }
       ],
       "withheld": [
@@ -5714,7 +5734,9 @@
         "archonian-healthcare-and-welfare",
         "archonian-language",
         "archonian-religious-institutions",
-        "archonian-intergenerational-relations"
+        "archonian-intergenerational-relations",
+        "archonian-literature-and-publishing",
+        "archonian-sports-and-recreation"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5733,6 +5755,10 @@
         {
           "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
           "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
         }
       ],
       "withheld": [
@@ -6289,7 +6315,11 @@
         "archonian-everyday-life",
         "archonian-civilian-clothing-and-fashion",
         "archonian-cuisine-and-dining-culture",
-        "archonian-civic-celebrations"
+        "archonian-civic-celebrations",
+        "archonian-arts-and-artistic-traditions",
+        "archonian-music-and-performing-arts",
+        "archonian-literature-and-publishing",
+        "archonian-cinema-and-popular-entertainment"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6316,6 +6346,10 @@
         {
           "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
           "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
         }
       ],
       "withheld": [
@@ -6333,7 +6367,9 @@
         "archonian-national-identity",
         "archonian-cultural-traditions",
         "archonian-linguistic-traditions",
-        "archonian-cuisine-and-dining-culture"
+        "archonian-cuisine-and-dining-culture",
+        "archonian-arts-and-artistic-traditions",
+        "archonian-sports-and-recreation"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6348,6 +6384,10 @@
         {
           "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
           "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        },
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
         }
       ],
       "withheld": [
@@ -6583,7 +6623,9 @@
         "archonian-family-and-household-life",
         "archonian-intergenerational-relations",
         "archonian-civic-celebrations",
-        "archonian-regional-and-institutional-observances"
+        "archonian-regional-and-institutional-observances",
+        "archonian-arts-and-artistic-traditions",
+        "archonian-sports-and-recreation"
       ],
       "workPackage": "AS05.4 — family, households and community life",
       "sources": [
@@ -6594,6 +6636,10 @@
         {
           "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
           "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
         }
       ],
       "withheld": [
@@ -6705,13 +6751,20 @@
         "archonian-public-infrastructure",
         "archonian-commerce-and-labour",
         "archonian-everyday-life",
-        "archonian-housing-and-domestic-life"
+        "archonian-housing-and-domestic-life",
+        "archonian-music-and-performing-arts",
+        "archonian-mass-media-and-journalism",
+        "archonian-cinema-and-popular-entertainment"
       ],
       "workPackage": "AS05.5 — everyday life and material culture",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
           "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        },
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
         }
       ],
       "withheld": [
@@ -6753,13 +6806,19 @@
         "archonian-community-institutions",
         "fornstein",
         "archonian-national-holidays",
-        "archonian-remembrance-traditions"
+        "archonian-remembrance-traditions",
+        "archonian-music-and-performing-arts",
+        "archonian-sports-and-recreation"
       ],
       "workPackage": "AS05.6 — national holidays and commemorations",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
           "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
         }
       ],
       "withheld": [
@@ -6810,6 +6869,145 @@
       ],
       "withheld": [
         "Exact historical dates, first adoption dates of holidays, substitution rules, holiday pay and closure requirements, named memorials, detailed ceremonial schedules, individual institutional anniversaries and specific religious festivals remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-arts-and-artistic-traditions": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-cultural-traditions",
+        "archonian-regional-cultures",
+        "archonian-community-institutions",
+        "fornstein",
+        "archonian-music-and-performing-arts"
+      ],
+      "workPackage": "AS05.7 — arts, literature, media and sports",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        }
+      ],
+      "withheld": [
+        "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-music-and-performing-arts": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archonian-cultural-traditions",
+        "archonian-domestic-technology",
+        "archonian-civic-celebrations",
+        "fornstein",
+        "archonian-arts-and-artistic-traditions",
+        "archonian-mass-media-and-journalism",
+        "archonian-cinema-and-popular-entertainment"
+      ],
+      "workPackage": "AS05.7 — arts, literature, media and sports",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        }
+      ],
+      "withheld": [
+        "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-literature-and-publishing": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-cultural-traditions",
+        "archonian-education-system",
+        "archonian-commerce-and-labour",
+        "archonian-mass-media-and-journalism"
+      ],
+      "workPackage": "AS05.7 — arts, literature, media and sports",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        }
+      ],
+      "withheld": [
+        "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-mass-media-and-journalism": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-commerce-and-labour",
+        "archonian-domestic-technology",
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-literature-and-publishing",
+        "archonian-music-and-performing-arts",
+        "archonian-cinema-and-popular-entertainment"
+      ],
+      "workPackage": "AS05.7 — arts, literature, media and sports",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        }
+      ],
+      "withheld": [
+        "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-cinema-and-popular-entertainment": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archonian-cultural-traditions",
+        "archonian-domestic-technology",
+        "archonian-commerce-and-labour",
+        "fornstein",
+        "archonian-music-and-performing-arts",
+        "archonian-mass-media-and-journalism"
+      ],
+      "workPackage": "AS05.7 — arts, literature, media and sports",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        }
+      ],
+      "withheld": [
+        "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-sports-and-recreation": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-regional-cultures",
+        "archonian-community-institutions",
+        "archonian-education-system",
+        "archonian-civic-celebrations",
+        "fornstein"
+      ],
+      "workPackage": "AS05.7 — arts, literature, media and sports",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        }
+      ],
+      "withheld": [
+        "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -8777,6 +8975,38 @@
       ],
       "withheld": [
         "Exact historical dates, first adoption dates of holidays, substitution rules, holiday pay and closure requirements, named memorials, detailed ceremonial schedules, individual institutional anniversaries and specific religious festivals remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS05.7": {
+      "newArticles": [
+        "archonian-arts-and-artistic-traditions",
+        "archonian-music-and-performing-arts",
+        "archonian-literature-and-publishing",
+        "archonian-mass-media-and-journalism",
+        "archonian-cinema-and-popular-entertainment",
+        "archonian-sports-and-recreation"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-cultural-traditions",
+        "archonian-regional-cultures",
+        "archonian-community-institutions",
+        "archonian-education-system",
+        "archonian-commerce-and-labour",
+        "archonian-domestic-technology",
+        "archonian-civic-celebrations",
+        "constitutional-rights-of-the-archon-sphere",
+        "fornstein"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        }
+      ],
+      "withheld": [
+        "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }

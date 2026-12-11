@@ -3049,3 +3049,16 @@ assert.ok(as0506Local.includes('do not automatically acquire nationwide public h
 for(const item of as0506Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0506Record.masterTimelineChanges,0);
 assert.equal(as0506Record.atlasChanges,0);
+
+// AS05.7 — arts, literature, media and sports.
+const as0507Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-cultural-life.json',import.meta.url),'utf8'));
+assert.equal(as0507Record.model,'Option C — layered cultural civilisation');
+assert.equal(as0507Record.newArticles.length,6);
+assert.equal(as0507Record.revisedArticles.length,10);
+for(const [field,id] of [['arts','archonian-arts-and-artistic-traditions'],['culturalInstitutions','archonian-arts-and-artistic-traditions'],['music','archonian-music-and-performing-arts'],['literature','archonian-literature-and-publishing'],['media','archonian-mass-media-and-journalism'],['sports','archonian-sports-and-recreation'],['competition','archonian-sports-and-recreation']]){const article=await sourceArticle(id);for(const n of as0507Record[field])assert.ok(article.includes('| '+n+' |'));}
+assert.ok((await sourceArticle('archonian-mass-media-and-journalism')).includes('does not possess an exclusive monopoly over civilian journalism'));
+assert.ok((await sourceArticle('archonian-music-and-performing-arts')).includes('Aux communication does not transmit sound'));
+assert.ok((await sourceArticle('archonian-sports-and-recreation')).includes('rather than universal racial segregation'));
+for(const item of as0507Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0507Record.masterTimelineChanges,0);
+assert.equal(as0507Record.atlasChanges,0);

@@ -14,10 +14,14 @@ related:
   - archonian-cultural-traditions
   - archonian-linguistic-traditions
   - archonian-cuisine-and-dining-culture
+  - archonian-arts-and-artistic-traditions
+  - archonian-sports-and-recreation
 ---
 **Archonian regional cultures** reflect geography, historical experience, economic activity and interaction between peoples. The five descriptive regions are not exclusive racial enclaves or fixed administrative subdivisions.
 
 ## Regional identities
+
+Regional arts, crafts and sporting associations contribute to local identity without prescribing exclusive racial participation. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Sports and Recreation](/Galatonia/articles/archonian-sports-and-recreation/).
 
 Regional agricultural production, commercial exchange and ancestral influences shape culinary traditions without prescribing exclusive diets. See [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/).
 
