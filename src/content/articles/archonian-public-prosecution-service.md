@@ -15,6 +15,7 @@ related:
   - archonian-constabulary
   - archon-sphere
   - directorate-of-state-intelligence
+  - matriarch-council
 ---
 The **Archonian Public Prosecution Service** (APPS) is the national public prosecution institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Administratively situated within the Department of Justice, it exercises professional independence in individual criminal proceedings under the Director of Public Prosecutions.
 
@@ -30,11 +31,31 @@ The Department of Justice is responsible for administration, resources and gener
 
 The Service recruits prosecutors according to professional qualifications and merit. It pursues balanced racial representation without mandatory numerical quotas.
 
+## Director of Public Prosecutions
+
+The Director is a protected senior constitutional appointment within the civilian government, distinct from the judiciary. The Department of Justice professionally assesses and recommends candidates according to their qualifications and experience. The Archon formally nominates a candidate for confirmation by at least 80 affirmative votes from the 120 authorised voting seats of the Matriarch Council.
+
+| Provision | Arrangement |
+| --- | --- |
+| Term | Eight years, non-renewable |
+| Racial eligibility | All recognised racial communities |
+| Selection | Professional qualifications and experience |
+| Concurrent political office | Prohibited |
+| Grounds for removal | Established misconduct or permanent incapacity |
+
+The Archon and Secretary of Justice cannot unilaterally dismiss the Director. Political disagreement does not constitute grounds for removal. The precise independent removal procedure remains unspecified.
+
 ## Responsibilities and independence
 
 The Service assesses evidence submitted by the [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/), determines whether criminal charges are justified, conducts public prosecutions and represents the state's position in criminal appeals.
 
 The Secretary of Justice may establish general administrative and legal policy but cannot order the prosecution or discontinuation of an individual criminal case for political purposes. The Service's administrative position within the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/) does not confer political authority over individual prosecutorial decisions.
+
+## Professional accountability
+
+Prosecutors must assess both incriminating and exculpatory evidence. Criminal proceedings must not be initiated solely on political instructions. Prosecutorial decisions remain subject to lawful judicial review.
+
+The Director submits institutional performance and administrative reports to the Department of Justice and Matriarch Council. Neither institution may use its oversight authority to dictate the outcome of an individual criminal case.
 
 ## Criminal justice institutions
 
@@ -47,4 +68,4 @@ The Secretary of Justice may establish general administrative and legal policy b
 
 The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) exercises adjudicative authority independently of the Service. The [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state-intelligence/) remains a separate civilian intelligence institution without ordinary arrest powers; matters requiring criminal investigation or prosecution are referred to the Constabulary and appropriate legal authorities.
 
-The appointment, tenure and removal of the Director of Public Prosecutions, detailed prosecutorial safeguards, criminal trial procedures, sentencing and correctional policies remain unspecified. The Service's foundation date and historical stages of development have not yet been established.
+The detailed independent removal procedure, prosecutorial review mechanisms, criminal evidentiary standards, trial procedures, sentencing and correctional policies remain unspecified. The Service's foundation date and historical stages of development have not yet been established.
