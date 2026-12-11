@@ -12,10 +12,13 @@ related:
   - fornstein
   - archonian-national-identity
   - archonian-cultural-traditions
+  - archonian-linguistic-traditions
 ---
 **Archonian regional cultures** reflect geography, historical experience, economic activity and interaction between peoples. The five descriptive regions are not exclusive racial enclaves or fixed administrative subdivisions.
 
 ## Regional identities
+
+Regional speech reflects local history, trade, professions and cultural contact, without establishing exclusive language boundaries. See [Archonian Linguistic Traditions](/Galatonia/articles/archonian-linguistic-traditions/).
 
 | Region | Cultural influences |
 | --- | --- |

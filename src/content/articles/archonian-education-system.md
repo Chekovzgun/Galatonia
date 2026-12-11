@@ -12,10 +12,13 @@ related:
   - archonian-commerce-and-labour
   - archonian-research-institutions
   - archonian-healthcare-and-welfare
+  - archonian-language
 ---
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed educational establishment under the standards administered by the Department of Education and Scholarship within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/). Public, private and community educational institutions may coexist under recognised educational standards.
 
 ## Educational levels
+
+Standard Archonian is taught through the educational system and used in national administration. Ancestral language traditions remain compatible with common education. See [Archonian Language](/Galatonia/articles/archonian-language/).
 
 | Level | Purpose |
 | --- | --- |

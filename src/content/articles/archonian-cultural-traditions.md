@@ -12,14 +12,18 @@ related:
   - archonian-peoples
   - archonian-national-identity
   - archonian-regional-cultures
+  - archonian-linguistic-traditions
+  - archonian-naming-conventions
 ---
 **Archonian cultural traditions** reflect centuries of interaction among the constituent peoples. Ancestral customs coexist with shared national traditions; cultural convergence does not require their abandonment.
 
 ## Cultural exchange
 
+Ancestral languages and naming customs coexist with national linguistic practices; families may preserve or adapt their traditions. See [Archonian Linguistic Traditions](/Galatonia/articles/archonian-linguistic-traditions/), [Archonian Naming Conventions](/Galatonia/articles/archonian-naming-conventions/).
+
 Schools, workplaces, scholarship, commerce, civilian institutions and neighbourhoods connect people of different ancestries. Professional dignity and institutional belonging are common ideals. The metropolitan society of Fornstein illustrates the coexistence of communal institutions and shared civic life. Cultural exchange varies among regions, households and settlements.
 
-The development of a common culture has not eliminated differences in ancestral practices or social experience. Specific languages, religious observances, festivals, household practices and artistic traditions remain unspecified.
+The development of a common culture has not eliminated differences in ancestral practices or social experience. Specific ancestral language names, religious observances, festivals, household practices and artistic traditions remain unspecified.
 
 ## Related context
 

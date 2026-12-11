@@ -11,10 +11,14 @@ related:
   - archonian-citizenship-and-legal-identity
   - archonian-national-identity
   - archonian-cultural-traditions
+  - archonian-linguistic-traditions
+  - archonian-naming-conventions
 ---
 The **Archonian peoples** comprise High Elves, ordinary Elves, Humans, Dwarves and Gnomes within the Sphere. Their common citizenship coexists with distinct racial and ethnocultural identities.
 
 ## Communities
+
+Ancestral affiliation does not necessarily determine an individual's first language or personal name. The constituent communities participate in shared linguistic life while retaining diverse traditions. See [Archonian Linguistic Traditions](/Galatonia/articles/archonian-linguistic-traditions/), [Archonian Naming Conventions](/Galatonia/articles/archonian-naming-conventions/).
 
 | People | Cultural tendencies |
 | --- | --- |

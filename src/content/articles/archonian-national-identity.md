@@ -13,10 +13,13 @@ related:
   - archonian-peoples
   - archonian-cultural-traditions
   - archonian-regional-cultures
+  - archonian-language
 ---
 **Archonian national identity** developed through cultural convergence rather than compulsory assimilation or the preservation of entirely separate societies. The Great Settlement of 851 A.Di. and the foundation of the Sphere in 852 A.Di. form a central national narrative.
 
 ## Prevailing civic ideals
+
+The common Archonian working language supports shared institutional life without requiring abandonment of ancestral languages. See [Archonian Language](/Galatonia/articles/archonian-language/).
 
 | Principle | Cultural significance |
 | --- | --- |

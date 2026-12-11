@@ -2949,3 +2949,21 @@ assert.ok((await sourceArticle('archonian-regional-cultures')).includes('not exc
 for(const item of as0501Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0501Record.masterTimelineChanges,0);
 assert.equal(as0501Record.atlasChanges,0);
+
+// AS05.2 — languages and naming conventions.
+const as0502Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-language.json',import.meta.url),'utf8'));
+assert.equal(as0502Record.model,'Option C — Archonian common language');
+assert.equal(as0502Record.newArticles.length,3);
+assert.equal(as0502Record.revisedArticles.length,7);
+const as0502Language=await sourceArticle('archonian-language');
+const as0502Traditions=await sourceArticle('archonian-linguistic-traditions');
+const as0502Naming=await sourceArticle('archonian-naming-conventions');
+for(const n of as0502Record.categories)assert.ok(as0502Language.includes('| '+n+' |'));
+for(const n of as0502Record.regions)assert.ok(as0502Traditions.includes('| '+n+' |'));
+for(const n of as0502Record.naming)assert.ok(as0502Naming.includes('| '+n+' |'));
+assert.ok(as0502Language.includes('Citizens remain free to maintain ancestral languages'));
+assert.ok(as0502Naming.includes('not required to adopt Archonian-sounding names'));
+assert.ok(as0502Record.editorialLanguageConvention.includes('does not establish English as an in-world language'));
+for(const item of as0502Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0502Record.masterTimelineChanges,0);
+assert.equal(as0502Record.atlasChanges,0);
