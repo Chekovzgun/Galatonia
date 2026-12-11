@@ -19,10 +19,14 @@ related:
   - archonian-reserve-bank
   - archonian-monetary-system
   - archonian-taxation-and-revenue
+  - archonian-energy-economy
+  - archonian-public-utilities
 ---
 **Archonian economic governance** combines independent civilian production with national coordination under the established constitutional and departmental framework.
 
 ## Forms of government participation
+
+The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Energy Economy](/Galatonia/articles/archonian-energy-economy/); [Archonian Public Utilities](/Galatonia/articles/archonian-public-utilities/).
 
 Monetary administration and financial supervision operate alongside fiscal administration within the established constitutional framework. National revenue categories do not establish specific taxation rates. See [Archonian Reserve Bank](/Galatonia/articles/archonian-reserve-bank/), [Archonian Monetary System](/Galatonia/articles/archonian-monetary-system/), [Archonian Taxation and Revenue](/Galatonia/articles/archonian-taxation-and-revenue/).
 

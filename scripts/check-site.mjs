@@ -3146,3 +3146,15 @@ for(const text of ['Mana containers store mana rather than generating it','Ley l
 for(const item of as0604Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0604Record.masterTimelineChanges,0);
 assert.equal(as0604Record.atlasChanges,0);
+
+// AS06.5 — energy, mana and public utilities.
+const as0605Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-energy.json',import.meta.url),'utf8'));
+assert.equal(as0605Record.newArticles.length,6);
+assert.equal(as0605Record.revisedArticles.length,10);
+for(const item of as0605Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.ok((await sourceArticle('archonian-electrical-generation-and-distribution')).includes('A completely integrated national electrical grid is not established'));
+assert.ok((await sourceArticle('archonian-mana-charging-and-distribution')).includes('no established nationwide mana distribution grid'));
+assert.ok((await sourceArticle('archonian-commercial-mana-industry')).includes('Containers store mana rather than generating it'));
+assert.ok((await sourceArticle('archonian-public-utilities')).includes('No additional principal government department is established'));
+assert.equal(as0605Record.masterTimelineChanges,0);
+assert.equal(as0605Record.atlasChanges,0);

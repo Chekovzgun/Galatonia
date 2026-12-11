@@ -2302,7 +2302,9 @@
         "archon-industrial-supply",
         "archon-military-manufacturers",
         "mana-containers",
-        "archonian-manufacturing-enterprises"
+        "archonian-manufacturing-enterprises",
+        "archonian-commercial-mana-industry",
+        "archonian-mana-charging-and-distribution"
       ],
       "workPackage": "AF07 — wider industrial supply",
       "sources": [
@@ -2317,6 +2319,10 @@
         {
           "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
           "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
         }
       ],
       "withheld": [
@@ -5785,7 +5791,8 @@
         "archonian-agriculture",
         "archonian-forestry",
         "archonian-mining-and-mineral-resources",
-        "archonian-natural-resource-management"
+        "archonian-natural-resource-management",
+        "archonian-commercial-mana-industry"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5796,6 +5803,10 @@
         {
           "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
           "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
         }
       ],
       "withheld": [
@@ -5820,7 +5831,9 @@
         "archonian-economic-governance",
         "archonian-agricultural-mechanisation",
         "archonian-natural-resource-management",
-        "archonian-food-production-and-distribution"
+        "archonian-food-production-and-distribution",
+        "archonian-electrical-generation-and-distribution",
+        "archonian-public-utilities"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5843,6 +5856,10 @@
         {
           "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
           "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
         }
       ],
       "withheld": [
@@ -5949,7 +5966,9 @@
         "formulaic-computation",
         "archonian-industrial-production-and-research",
         "archonian-agricultural-mechanisation",
-        "archonian-natural-resource-management"
+        "archonian-natural-resource-management",
+        "archonian-commercial-mana-industry",
+        "archonian-mana-charging-and-distribution"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5964,6 +5983,10 @@
         {
           "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
           "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
         }
       ],
       "withheld": [
@@ -6947,7 +6970,9 @@
         "archonian-housing-and-domestic-life",
         "archonian-music-and-performing-arts",
         "archonian-mass-media-and-journalism",
-        "archonian-cinema-and-popular-entertainment"
+        "archonian-cinema-and-popular-entertainment",
+        "archonian-electrical-generation-and-distribution",
+        "archonian-public-utilities"
       ],
       "workPackage": "AS05.5 — everyday life and material culture",
       "sources": [
@@ -6958,6 +6983,10 @@
         {
           "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
           "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
         }
       ],
       "withheld": [
@@ -7364,7 +7393,8 @@
         "archonian-manufacturing-enterprises",
         "archonian-agriculture",
         "archonian-mining-and-mineral-resources",
-        "archonian-food-production-and-distribution"
+        "archonian-food-production-and-distribution",
+        "archonian-energy-economy"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
@@ -7383,6 +7413,10 @@
         {
           "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
           "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
         }
       ],
       "withheld": [
@@ -7495,7 +7529,9 @@
         "archonian-public-enterprises",
         "archonian-reserve-bank",
         "archonian-monetary-system",
-        "archonian-taxation-and-revenue"
+        "archonian-taxation-and-revenue",
+        "archonian-energy-economy",
+        "archonian-public-utilities"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
@@ -7506,6 +7542,10 @@
         {
           "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
           "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
         }
       ],
       "withheld": [
@@ -7668,7 +7708,9 @@
         "archonian-industrial-production-and-research",
         "archonian-agricultural-mechanisation",
         "archonian-forestry",
-        "archonian-mining-and-mineral-resources"
+        "archonian-mining-and-mineral-resources",
+        "archonian-energy-economy",
+        "archonian-conventional-fuel-industry"
       ],
       "workPackage": "AS06.3 — civilian industry and manufacturing",
       "sources": [
@@ -7679,6 +7721,10 @@
         {
           "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
           "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
         }
       ],
       "withheld": [
@@ -7841,13 +7887,20 @@
         "archonian-agriculture",
         "archonian-agricultural-mechanisation",
         "archonian-forestry",
-        "archonian-mining-and-mineral-resources"
+        "archonian-mining-and-mineral-resources",
+        "archonian-conventional-fuel-industry",
+        "archonian-commercial-mana-industry",
+        "archonian-mana-charging-and-distribution"
       ],
       "workPackage": "AS06.4 — agriculture, forestry and natural resources",
       "sources": [
         {
           "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
           "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
         }
       ],
       "withheld": [
@@ -7876,6 +7929,140 @@
       ],
       "withheld": [
         "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-energy-economy": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-civilian-industry",
+        "archonian-economic-governance",
+        "archonian-electrical-generation-and-distribution",
+        "archonian-conventional-fuel-industry",
+        "archonian-commercial-mana-industry",
+        "archonian-public-utilities"
+      ],
+      "workPackage": "AS06.5 — energy, mana and public utilities",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+        }
+      ],
+      "withheld": [
+        "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-electrical-generation-and-distribution": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-energy-economy",
+        "archonian-public-utilities",
+        "archonian-public-infrastructure",
+        "archonian-domestic-technology",
+        "archonian-conventional-fuel-industry"
+      ],
+      "workPackage": "AS06.5 — energy, mana and public utilities",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+        }
+      ],
+      "withheld": [
+        "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-conventional-fuel-industry": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-energy-economy",
+        "archonian-electrical-generation-and-distribution",
+        "archonian-natural-resource-management",
+        "archonian-civilian-industry"
+      ],
+      "workPackage": "AS06.5 — energy, mana and public utilities",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+        }
+      ],
+      "withheld": [
+        "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-commercial-mana-industry": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-energy-economy",
+        "archonian-mana-charging-and-distribution",
+        "archonian-natural-resource-management",
+        "archonian-agriculture-and-resources",
+        "alderwick-energy-instruments",
+        "archonian-research-institutions"
+      ],
+      "workPackage": "AS06.5 — energy, mana and public utilities",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+        }
+      ],
+      "withheld": [
+        "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-mana-charging-and-distribution": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-commercial-mana-industry",
+        "archonian-natural-resource-management",
+        "archonian-research-institutions",
+        "alderwick-energy-instruments"
+      ],
+      "workPackage": "AS06.5 — energy, mana and public utilities",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+        }
+      ],
+      "withheld": [
+        "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-public-utilities": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-energy-economy",
+        "archonian-electrical-generation-and-distribution",
+        "archonian-public-infrastructure",
+        "archonian-domestic-technology",
+        "archonian-economic-governance"
+      ],
+      "workPackage": "AS06.5 — energy, mana and public utilities",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+        }
+      ],
+      "withheld": [
+        "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -10032,6 +10219,38 @@
       ],
       "withheld": [
         "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS06.5": {
+      "newArticles": [
+        "archonian-energy-economy",
+        "archonian-electrical-generation-and-distribution",
+        "archonian-conventional-fuel-industry",
+        "archonian-commercial-mana-industry",
+        "archonian-mana-charging-and-distribution",
+        "archonian-public-utilities"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-natural-resource-management",
+        "archonian-agriculture-and-resources",
+        "archonian-public-infrastructure",
+        "archonian-domestic-technology",
+        "archonian-civilian-industry",
+        "archonian-economic-governance",
+        "archonian-research-institutions",
+        "alderwick-energy-instruments"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+          "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+        }
+      ],
+      "withheld": [
+        "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }

@@ -17,10 +17,14 @@ related:
   - archonian-agricultural-mechanisation
   - archonian-forestry
   - archonian-mining-and-mineral-resources
+  - archonian-energy-economy
+  - archonian-conventional-fuel-industry
 ---
 **Archonian civilian industry** serves households, commercial enterprises, agriculture, transport operators and civilian institutions. It forms part of the strategic mixed market economy, in which independent enterprises, cooperatives and selected public undertakings coexist.
 
 ## Industrial character
+
+The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Energy Economy](/Galatonia/articles/archonian-energy-economy/); [Archonian Conventional Fuel Industry](/Galatonia/articles/archonian-conventional-fuel-industry/).
 
 Civilian industry serves agricultural mechanisation and receives timber, minerals and other resource inputs. Selective magical integration does not establish unrestricted production or specific manufacturer attributions. See [Archonian Agricultural Mechanisation](/Galatonia/articles/archonian-agricultural-mechanisation/), [Archonian Forestry](/Galatonia/articles/archonian-forestry/), [Archonian Mining and Mineral Resources](/Galatonia/articles/archonian-mining-and-mineral-resources/).
 

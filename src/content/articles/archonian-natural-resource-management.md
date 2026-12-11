@@ -15,10 +15,15 @@ related:
   - archonian-agricultural-mechanisation
   - archonian-forestry
   - archonian-mining-and-mineral-resources
+  - archonian-conventional-fuel-industry
+  - archonian-commercial-mana-industry
+  - archonian-mana-charging-and-distribution
 ---
 **Archonian natural resource management** falls within the established responsibilities of the Department of Agriculture and Resources, including agricultural standards, forestry, mineral resources, water management and conservation. Water infrastructure intersects with Public Works; scientific research remains within the existing research framework.
 
 ## Mana acquisition and conservation
+
+The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Conventional Fuel Industry](/Galatonia/articles/archonian-conventional-fuel-industry/); [Archonian Commercial Mana Industry](/Galatonia/articles/archonian-commercial-mana-industry/); [Archonian Mana Charging and Distribution](/Galatonia/articles/archonian-mana-charging-and-distribution/).
 
 | Charging method | Established characteristic |
 | --- | --- |

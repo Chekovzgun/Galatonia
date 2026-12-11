@@ -25,10 +25,13 @@ related:
   - archonian-agriculture
   - archonian-mining-and-mineral-resources
   - archonian-food-production-and-distribution
+  - archonian-energy-economy
 ---
 The **economy of the Archon Sphere** is a strategic mixed market economy in which independent commercial enterprises, cooperatives and selected public enterprises coexist. Government coordinates national infrastructure, strategic resources, industrial standards and economic development without controlling all civilian production.
 
 ## Enterprise structure
+
+The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Energy Economy](/Galatonia/articles/archonian-energy-economy/).
 
 Independent farms, agricultural cooperatives, commercial estates, forestry businesses and mining enterprises form part of the mixed economy. Domestic production does not imply complete resource self-sufficiency. See [Archonian Agriculture](/Galatonia/articles/archonian-agriculture/), [Archonian Mining and Mineral Resources](/Galatonia/articles/archonian-mining-and-mineral-resources/), [Archonian Food Production and Distribution](/Galatonia/articles/archonian-food-production-and-distribution/).
 

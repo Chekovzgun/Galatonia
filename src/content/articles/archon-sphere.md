@@ -151,6 +151,7 @@ related:
   - archonian-forestry
   - archonian-mining-and-mineral-resources
   - archonian-food-production-and-distribution
+  - archonian-energy-economy
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -269,6 +270,8 @@ The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects histori
 [Gnomish](/Galatonia/articles/gnomes/) communities are represented within the Matriarch Council. Their participation distinguishes Archon political identity from the professional and economic institutions of the Gnomish Cradle.
 
 ## Industry and technology
+
+The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Energy Economy](/Galatonia/articles/archonian-energy-economy/).
 
 Diversified mechanised agriculture, commercial forestry, mineral resources and food distribution support civilian industry and consumption. Selective magical integration remains constrained by mana supply and technical feasibility. See [Archonian Agriculture](/Galatonia/articles/archonian-agriculture/), [Archonian Forestry](/Galatonia/articles/archonian-forestry/), [Archonian Mining and Mineral Resources](/Galatonia/articles/archonian-mining-and-mineral-resources/), [Archonian Food Production and Distribution](/Galatonia/articles/archonian-food-production-and-distribution/).
 
