@@ -14,10 +14,13 @@ related:
   - archonian-agriculture-and-resources
   - aux-communications-networks
   - formulaic-computation
+  - archonian-industrial-production-and-research
 ---
 The Department of Science and Advancement within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) coordinates national research programmes in the [Archon Sphere](/Galatonia/articles/archon-sphere/) without monopolising scientific development. Research may be conducted by universities, private enterprises, professional institutes, government establishments and independent scholars.
 
 ## Fields of research
+
+Commercial production draws upon technical education, research and specialist expertise. Research relationships do not establish exclusive contracts or individual product manufacture. See [Archonian Industrial Production and Research](/Galatonia/articles/archonian-industrial-production-and-research/).
 
 | Field | Scope |
 | --- | --- |

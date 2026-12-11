@@ -1,0 +1,120 @@
+{
+  "baseline": "3f9edf7c3f13bbe154425f15ed418d63625ff66f",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+      "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+    }
+  ],
+  "model": "Option C — civilian industrial development",
+  "manufacturers": [
+    {
+      "id": "orlenschau-optical-company",
+      "name": "Orlenschau Optical Company",
+      "founded": 1516,
+      "sector": "Optical instruments and lenses",
+      "products": "Surveying, academic observation, civilian navigation, optical assemblies and inspection instruments."
+    },
+    {
+      "id": "brannock-textile-cooperative",
+      "name": "Brannock Textile Cooperative",
+      "founded": 1547,
+      "sector": "Clothing, canvas and personal equipment",
+      "products": "Working clothing, durable fabrics, cloth, canvas goods, socks and fabric personal equipment."
+    },
+    {
+      "id": "drevik-commercial-motors",
+      "name": "Drevik Commercial Motors",
+      "founded": 1604,
+      "sector": "Utility vehicles and freight transport",
+      "products": "Utility automobiles, cargo lorries and workshop vehicles."
+    },
+    {
+      "id": "halden-and-rusk-electrical",
+      "name": "Halden & Rusk Electrical",
+      "founded": 1638,
+      "sector": "Radio and electrical equipment",
+      "products": "Electrical fittings, commercial instruments, radio receivers and communications equipment."
+    },
+    {
+      "id": "alderwick-energy-instruments",
+      "name": "Alderwick Energy Instruments",
+      "founded": 1652,
+      "sector": "Mana containers and industrial regulators",
+      "products": "Artificial mana containers, industrial measurement and flow-regulation equipment."
+    },
+    {
+      "id": "miravell-inscription-laboratories",
+      "name": "Miravell Inscription Laboratories",
+      "founded": 1674,
+      "sector": "Inked components and Aux equipment",
+      "products": "Commercial inscribed components and qualified Aux equipment for industrial and institutional customers."
+    }
+  ],
+  "newArticles": [
+    "archonian-civilian-industry",
+    "archonian-manufacturing-enterprises",
+    "archonian-industrial-production-and-research"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "archonian-economy",
+    "archonian-commerce-and-labour",
+    "archon-industrial-supply",
+    "eisenbruck",
+    "archonian-research-institutions",
+    "industrial-development-and-technical-exchange",
+    "orlenschau-optical-company",
+    "brannock-textile-cooperative",
+    "drevik-commercial-motors",
+    "halden-and-rusk-electrical",
+    "alderwick-energy-instruments",
+    "miravell-inscription-laboratories"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-civilian-industry",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-commerce-and-labour",
+        "archon-industrial-supply",
+        "eisenbruck",
+        "archonian-manufacturing-enterprises",
+        "archonian-industrial-production-and-research"
+      ]
+    },
+    {
+      "id": "archonian-manufacturing-enterprises",
+      "related": [
+        "archon-industrial-supply",
+        "archonian-economy",
+        "orlenschau-optical-company",
+        "brannock-textile-cooperative",
+        "drevik-commercial-motors",
+        "halden-and-rusk-electrical",
+        "alderwick-energy-instruments",
+        "miravell-inscription-laboratories",
+        "archonian-civilian-industry",
+        "archonian-industrial-production-and-research"
+      ]
+    },
+    {
+      "id": "archonian-industrial-production-and-research",
+      "related": [
+        "archonian-civilian-industry",
+        "archonian-manufacturing-enterprises",
+        "archonian-research-institutions",
+        "industrial-development-and-technical-exchange",
+        "archonian-commerce-and-labour",
+        "archon-industrial-supply"
+      ]
+    }
+  ],
+  "withheld": [
+    "Unrecovered details of the interrupted proposal; additional company names, founding dates, named product models, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

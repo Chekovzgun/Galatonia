@@ -2155,7 +2155,10 @@
         "alderwick-energy-instruments",
         "brannock-textile-cooperative",
         "archonian-economy",
-        "archonian-commercial-enterprises"
+        "archonian-commercial-enterprises",
+        "archonian-civilian-industry",
+        "archonian-manufacturing-enterprises",
+        "archonian-industrial-production-and-research"
       ],
       "workPackage": "AF07 — wider industrial supply",
       "sources": [
@@ -2170,6 +2173,10 @@
         {
           "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
           "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        },
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
         }
       ],
       "withheld": [
@@ -2178,11 +2185,12 @@
     },
     "drevik-commercial-motors": {
       "section": "military",
-      "status": "placeholder",
+      "status": "canon",
       "related": [
         "archon-industrial-supply",
         "archon-military-manufacturers",
-        "automobiles"
+        "automobiles",
+        "archonian-manufacturing-enterprises"
       ],
       "workPackage": "AF07 — wider industrial supply",
       "sources": [
@@ -2193,6 +2201,10 @@
         {
           "source": "Delegated continuation of AF07",
           "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        },
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
         }
       ],
       "withheld": [
@@ -2201,11 +2213,12 @@
     },
     "orlenschau-optical-company": {
       "section": "military",
-      "status": "placeholder",
+      "status": "canon",
       "related": [
         "archon-industrial-supply",
         "archon-military-manufacturers",
-        "archon-military-equipment"
+        "archon-military-equipment",
+        "archonian-manufacturing-enterprises"
       ],
       "workPackage": "AF07 — wider industrial supply",
       "sources": [
@@ -2216,6 +2229,10 @@
         {
           "source": "Delegated continuation of AF07",
           "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        },
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
         }
       ],
       "withheld": [
@@ -2224,11 +2241,12 @@
     },
     "halden-and-rusk-electrical": {
       "section": "military",
-      "status": "placeholder",
+      "status": "canon",
       "related": [
         "archon-industrial-supply",
         "archon-military-manufacturers",
-        "radio-communications"
+        "radio-communications",
+        "archonian-manufacturing-enterprises"
       ],
       "workPackage": "AF07 — wider industrial supply",
       "sources": [
@@ -2239,6 +2257,10 @@
         {
           "source": "Delegated continuation of AF07",
           "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        },
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
         }
       ],
       "withheld": [
@@ -2247,11 +2269,12 @@
     },
     "miravell-inscription-laboratories": {
       "section": "military",
-      "status": "placeholder",
+      "status": "canon",
       "related": [
         "archon-industrial-supply",
         "archon-military-manufacturers",
-        "aux-communications-networks"
+        "aux-communications-networks",
+        "archonian-manufacturing-enterprises"
       ],
       "workPackage": "AF07 — wider industrial supply",
       "sources": [
@@ -2262,6 +2285,10 @@
         {
           "source": "Delegated continuation of AF07",
           "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        },
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
         }
       ],
       "withheld": [
@@ -2270,11 +2297,12 @@
     },
     "alderwick-energy-instruments": {
       "section": "military",
-      "status": "placeholder",
+      "status": "canon",
       "related": [
         "archon-industrial-supply",
         "archon-military-manufacturers",
-        "mana-containers"
+        "mana-containers",
+        "archonian-manufacturing-enterprises"
       ],
       "workPackage": "AF07 — wider industrial supply",
       "sources": [
@@ -2285,6 +2313,10 @@
         {
           "source": "Delegated continuation of AF07",
           "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        },
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
         }
       ],
       "withheld": [
@@ -2293,11 +2325,12 @@
     },
     "brannock-textile-cooperative": {
       "section": "military",
-      "status": "placeholder",
+      "status": "canon",
       "related": [
         "archon-industrial-supply",
         "archon-military-manufacturers",
-        "archon-standard-rifleman-equipment"
+        "archon-standard-rifleman-equipment",
+        "archonian-manufacturing-enterprises"
       ],
       "workPackage": "AF07 — wider industrial supply",
       "sources": [
@@ -2308,6 +2341,10 @@
         {
           "source": "Delegated continuation of AF07",
           "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+        },
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
         }
       ],
       "withheld": [
@@ -5692,7 +5729,9 @@
         "archonian-commercial-enterprises",
         "archonian-cooperative-enterprises",
         "archonian-economic-governance",
-        "archonian-banking-and-financial-institutions"
+        "archonian-banking-and-financial-institutions",
+        "archonian-civilian-industry",
+        "archonian-industrial-production-and-research"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5723,6 +5762,10 @@
         {
           "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
           "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        },
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
         }
       ],
       "withheld": [
@@ -5888,13 +5931,18 @@
         "archonian-commerce-and-labour",
         "archonian-agriculture-and-resources",
         "aux-communications-networks",
-        "formulaic-computation"
+        "formulaic-computation",
+        "archonian-industrial-production-and-research"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
         {
           "source": "Author approval, consolidated AS02.21 civilian institutions package",
           "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        },
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
         }
       ],
       "withheld": [
@@ -6091,7 +6139,8 @@
         "archonian-transportation-networks",
         "archonian-railway-system",
         "archonian-everyday-life",
-        "archonian-housing-and-domestic-life"
+        "archonian-housing-and-domestic-life",
+        "archonian-civilian-industry"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -6110,6 +6159,10 @@
         {
           "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
           "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        },
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
         }
       ],
       "withheld": [
@@ -7274,7 +7327,9 @@
         "archonian-crown",
         "archonian-banking-and-financial-institutions",
         "archonian-monetary-system",
-        "archonian-public-debt-and-expenditure"
+        "archonian-public-debt-and-expenditure",
+        "archonian-civilian-industry",
+        "archonian-manufacturing-enterprises"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
@@ -7285,6 +7340,10 @@
         {
           "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
           "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        },
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
         }
       ],
       "withheld": [
@@ -7547,6 +7606,80 @@
       ],
       "withheld": [
         "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-civilian-industry": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-commerce-and-labour",
+        "archon-industrial-supply",
+        "eisenbruck",
+        "archonian-manufacturing-enterprises",
+        "archonian-industrial-production-and-research"
+      ],
+      "workPackage": "AS06.3 — civilian industry and manufacturing",
+      "sources": [
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+        }
+      ],
+      "withheld": [
+        "Unrecovered details of the interrupted proposal; additional company names, founding dates, named product models, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-manufacturing-enterprises": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-industrial-supply",
+        "archonian-economy",
+        "orlenschau-optical-company",
+        "brannock-textile-cooperative",
+        "drevik-commercial-motors",
+        "halden-and-rusk-electrical",
+        "alderwick-energy-instruments",
+        "miravell-inscription-laboratories",
+        "archonian-civilian-industry",
+        "archonian-industrial-production-and-research"
+      ],
+      "workPackage": "AS06.3 — civilian industry and manufacturing",
+      "sources": [
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+        }
+      ],
+      "withheld": [
+        "Unrecovered details of the interrupted proposal; additional company names, founding dates, named product models, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-industrial-production-and-research": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-civilian-industry",
+        "archonian-manufacturing-enterprises",
+        "archonian-research-institutions",
+        "industrial-development-and-technical-exchange",
+        "archonian-commerce-and-labour",
+        "archon-industrial-supply"
+      ],
+      "workPackage": "AS06.3 — civilian industry and manufacturing",
+      "sources": [
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+        }
+      ],
+      "withheld": [
+        "Unrecovered details of the interrupted proposal; additional company names, founding dates, named product models, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -9639,6 +9772,38 @@
       ],
       "withheld": [
         "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS06.3": {
+      "newArticles": [
+        "archonian-civilian-industry",
+        "archonian-manufacturing-enterprises",
+        "archonian-industrial-production-and-research"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-commerce-and-labour",
+        "archon-industrial-supply",
+        "eisenbruck",
+        "archonian-research-institutions",
+        "industrial-development-and-technical-exchange",
+        "orlenschau-optical-company",
+        "brannock-textile-cooperative",
+        "drevik-commercial-motors",
+        "halden-and-rusk-electrical",
+        "alderwick-energy-instruments",
+        "miravell-inscription-laboratories"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+          "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+        }
+      ],
+      "withheld": [
+        "Unrecovered details of the interrupted proposal; additional company names, founding dates, named product models, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }

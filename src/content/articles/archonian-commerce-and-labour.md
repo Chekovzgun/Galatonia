@@ -31,6 +31,8 @@ related:
   - archonian-cooperative-enterprises
   - archonian-economic-governance
   - archonian-banking-and-financial-institutions
+  - archonian-civilian-industry
+  - archonian-industrial-production-and-research
 ---
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed market economy in which private enterprise, cooperative production and selected public enterprises coexist. The Departments of Commerce and Industry and Labour and Employment within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) administer their respective economic and employment responsibilities.
 
@@ -56,6 +58,8 @@ Civilian commerce includes markets, cafés, retailers, canteens, repair workshop
 These institutions operate alongside [Archonian Public Finance](/Galatonia/articles/archonian-public-finance/), [Archonian Agriculture and Resources](/Galatonia/articles/archonian-agriculture-and-resources/) and [Archonian Public Infrastructure](/Galatonia/articles/archonian-public-infrastructure/). Public investment does not require comprehensive state ownership.
 
 ## Employment and industry
+
+Civilian manufacturing and industrial research support professional, technical and skilled employment across the mixed economy. See [Archonian Civilian Industry](/Galatonia/articles/archonian-civilian-industry/), [Archonian Industrial Production and Research](/Galatonia/articles/archonian-industrial-production-and-research/).
 
 Industrial and commercial enterprise, vocational qualifications and skilled employment provide routes to advancement, while unequal access to capital and occupational opportunities contributes to social disparities. Labour and commercial associations represent competing economic interests. See [Archonian Social Mobility](/Galatonia/articles/archonian-social-mobility/), [Archonian Wealth and Class Relations](/Galatonia/articles/archonian-wealth-and-class-relations/), [Archonian Civilian Associations](/Galatonia/articles/archonian-civilian-associations/).
 

@@ -27,6 +27,7 @@ related:
   - military-transport-and-mechanisation
   - archon-military-manufacturers
   - archon-industrial-supply
+  - archonian-industrial-production-and-research
 ---
 **Industrial development and technical exchange** describe the historical transformation of production and engineering in the Known World through the recovery of ancestral knowledge, mechanisation, professional cooperation and the exchange of technologies between civilisations.
 
@@ -139,6 +140,8 @@ The mechanised arms race of 1721–1740 A.Di. further increased demand for moder
 Related technological developments are described in [Powered Aviation](/Galatonia/articles/powered-aviation/) and [Radio Communications](/Galatonia/articles/radio-communications/).
 
 ## Contemporary industrial landscape
+
+Civilian production, technical exchange and selective magical integration underpin the Archon Sphere's established commercial manufacturing sectors. See [Archonian Industrial Production and Research](/Galatonia/articles/archonian-industrial-production-and-research/).
 
 Between 1751 and 1755 A.Di., Gnomish enterprises continued developing industrial and communications technologies, Dwarven manufacturers improved engines and machinery, and Mermaid specialists increasingly integrated mechanical systems with biological cultivation.
 

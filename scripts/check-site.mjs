@@ -3115,3 +3115,19 @@ assert.ok((await sourceArticle('archonian-public-debt-and-expenditure')).include
 for(const item of as0602Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0602Record.masterTimelineChanges,0);
 assert.equal(as0602Record.atlasChanges,0);
+
+// AS06.3 — civilian industry and manufacturing.
+const as0603Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-industry.json',import.meta.url),'utf8'));
+assert.equal(as0603Record.model,'Option C — civilian industrial development');
+assert.equal(as0603Record.newArticles.length,3);
+assert.equal(as0603Record.revisedArticles.length,13);
+assert.deepEqual(as0603Record.manufacturers.map(x=>[x.id,x.founded,x.sector]),[["orlenschau-optical-company",1516,"Optical instruments and lenses"],["brannock-textile-cooperative",1547,"Clothing, canvas and personal equipment"],["drevik-commercial-motors",1604,"Utility vehicles and freight transport"],["halden-and-rusk-electrical",1638,"Radio and electrical equipment"],["alderwick-energy-instruments",1652,"Mana containers and industrial regulators"],["miravell-inscription-laboratories",1674,"Inked components and Aux equipment"]]);
+const as0603Catalogue=await sourceArticle('archonian-manufacturing-enterprises');
+for(const m of as0603Record.manufacturers){const article=await sourceArticle(m.id);assert.match(article,/^status: canon$/m);assert.ok(article.includes('"'+m.founded+' A.Di."'));assert.ok(article.includes('"'+m.sector+'"'));assert.ok(as0603Catalogue.includes('| ['+m.name+'](/Galatonia/articles/'+m.id+'/) | '+m.founded+' | '+m.sector+' | '+m.products+' |'));}
+const as0603Production=await sourceArticle('archonian-industrial-production-and-research');
+assert.ok(as0603Production.includes('Military Aux networks remain isolated'));
+assert.ok(as0603Production.includes('Mana container manufacture does not create mana'));
+assert.ok(as0603Production.includes('General Headquarters retains its established military procurement oversight'));
+for(const item of as0603Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0603Record.masterTimelineChanges,0);
+assert.equal(as0603Record.atlasChanges,0);
