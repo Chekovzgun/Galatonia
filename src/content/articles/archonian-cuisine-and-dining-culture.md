@@ -13,10 +13,13 @@ related:
   - fornstein
   - calden
   - archonian-everyday-life
+  - archonian-food-production-and-distribution
 ---
 **Archonian cuisine** reflects regional agriculture, local resources, commercial exchange and ancestral culinary traditions.
 
 ## Regional cuisine
+
+Regional food production, processing and commercial distribution support civilian dining without establishing uniform diets or specific nutritional requirements. See [Archonian Food Production and Distribution](/Galatonia/articles/archonian-food-production-and-distribution/).
 
 | Region | Culinary identity |
 | --- | --- |

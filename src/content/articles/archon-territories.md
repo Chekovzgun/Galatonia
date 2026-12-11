@@ -47,6 +47,10 @@ related:
   - archonian-transportation-networks
   - archonian-inland-commerce
   - archonian-regional-cultures
+  - archonian-agriculture
+  - archonian-forestry
+  - archonian-mining-and-mineral-resources
+  - archonian-natural-resource-management
 ---
 The **Archon Territories** encompass the central continental region administered by the Archon Sphere.
 
@@ -235,6 +239,8 @@ Gnomish populations also inhabit Archon territory.
 Their participation in the Sphere's political institutions distinguishes them from communities associated with the autonomous professional and political arrangements of the Cradle.
 
 ## Economic and industrial geography
+
+Regional agricultural and resource tendencies encompass northern forestry, central farming, western fisheries and river-valley cultivation, eastern mining and upland agriculture, and southern diversified agriculture. These do not establish exact deposits or boundaries. See [Archonian Agriculture](/Galatonia/articles/archonian-agriculture/), [Archonian Forestry](/Galatonia/articles/archonian-forestry/), [Archonian Mining and Mineral Resources](/Galatonia/articles/archonian-mining-and-mineral-resources/), [Archonian Natural Resource Management](/Galatonia/articles/archonian-natural-resource-management/).
 
 The Archon Sphere possesses established industrial capabilities encompassing conventional engineering, magical applications, transportation, communications and military manufacturing.
 

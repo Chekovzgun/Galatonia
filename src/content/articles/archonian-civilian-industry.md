@@ -14,10 +14,15 @@ related:
   - eisenbruck
   - archonian-manufacturing-enterprises
   - archonian-industrial-production-and-research
+  - archonian-agricultural-mechanisation
+  - archonian-forestry
+  - archonian-mining-and-mineral-resources
 ---
 **Archonian civilian industry** serves households, commercial enterprises, agriculture, transport operators and civilian institutions. It forms part of the strategic mixed market economy, in which independent enterprises, cooperatives and selected public undertakings coexist.
 
 ## Industrial character
+
+Civilian industry serves agricultural mechanisation and receives timber, minerals and other resource inputs. Selective magical integration does not establish unrestricted production or specific manufacturer attributions. See [Archonian Agricultural Mechanisation](/Galatonia/articles/archonian-agricultural-mechanisation/), [Archonian Forestry](/Galatonia/articles/archonian-forestry/), [Archonian Mining and Mineral Resources](/Galatonia/articles/archonian-mining-and-mineral-resources/).
 
 Established civilian manufacturing includes textiles and personal goods, commercial vehicles, optical instruments, conventional electrical and radio equipment, industrial mana-handling equipment and inscribed components. These sectors reflect the coexistence of mechanical engineering, craftsmanship and selective magical integration.
 

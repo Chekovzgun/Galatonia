@@ -3131,3 +3131,18 @@ assert.ok(as0603Production.includes('General Headquarters retains its establishe
 for(const item of as0603Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0603Record.masterTimelineChanges,0);
 assert.equal(as0603Record.atlasChanges,0);
+
+// AS06.4 — agriculture, forestry and natural resources.
+const as0604Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-agriculture.json',import.meta.url),'utf8'));
+assert.equal(as0604Record.model,'Option C — diversified mechanised agriculture and managed resources');
+assert.equal(as0604Record.newArticles.length,6);
+assert.equal(as0604Record.revisedArticles.length,10);
+for(const [field,id] of [['sectors','archonian-agriculture'],['regions','archonian-agriculture'],['equipment','archonian-agricultural-mechanisation'],['magic','archonian-agricultural-mechanisation'],['resources','archonian-mining-and-mineral-resources'],['charging','archonian-natural-resource-management']]){const article=await sourceArticle(id);for(const n of as0604Record[field])assert.ok(article.includes('| '+n+' |'));}
+assert.ok((await sourceArticle('archonian-agricultural-mechanisation')).includes('does not establish commercial-scale crop production through druidic magic'));
+assert.ok((await sourceArticle('archonian-forestry')).includes('World Tree Branches are distinct from ordinary commercial timber resources'));
+assert.ok((await sourceArticle('archonian-mining-and-mineral-resources')).includes('not proof that all occur domestically in sufficient quantities'));
+const as0604Resources=await sourceArticle('archonian-natural-resource-management');
+for(const text of ['Mana containers store mana rather than generating it','Ley lines accumulate mana over centuries','Re-seeding depleted deposits remains financially impractical','surveyed extraction rights, monitoring of available resources and conservation requirements'])assert.ok(as0604Resources.includes(text));
+for(const item of as0604Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0604Record.masterTimelineChanges,0);
+assert.equal(as0604Record.atlasChanges,0);

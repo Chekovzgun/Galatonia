@@ -18,10 +18,15 @@ related:
   - archonian-domestic-technology
   - archonian-public-enterprises
   - archonian-economic-governance
+  - archonian-agricultural-mechanisation
+  - archonian-natural-resource-management
+  - archonian-food-production-and-distribution
 ---
 The Department of Public Works within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) coordinates national infrastructure in the [Archon Sphere](/Galatonia/articles/archon-sphere/) alongside territorial administrations and private contractors.
 
 ## Responsibilities
+
+Water-handling infrastructure, irrigation and agricultural distribution intersect with resource management and local services while retaining established departmental responsibilities. See [Archonian Agricultural Mechanisation](/Galatonia/articles/archonian-agricultural-mechanisation/), [Archonian Natural Resource Management](/Galatonia/articles/archonian-natural-resource-management/), [Archonian Food Production and Distribution](/Galatonia/articles/archonian-food-production-and-distribution/).
 
 Selected public enterprises and mixed-ownership undertakings may provide utilities, infrastructure and essential services alongside independent contractors. National coordination does not require comprehensive state ownership. See [Archonian Public Enterprises](/Galatonia/articles/archonian-public-enterprises/), [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).
 

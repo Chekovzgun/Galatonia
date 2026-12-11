@@ -5781,13 +5781,21 @@
         "archonian-civilian-government",
         "archonian-commerce-and-labour",
         "archonian-public-infrastructure",
-        "archonian-research-institutions"
+        "archonian-research-institutions",
+        "archonian-agriculture",
+        "archonian-forestry",
+        "archonian-mining-and-mineral-resources",
+        "archonian-natural-resource-management"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
         {
           "source": "Author approval, consolidated AS02.21 civilian institutions package",
           "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        },
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
         }
       ],
       "withheld": [
@@ -5809,7 +5817,10 @@
         "archonian-housing-and-domestic-life",
         "archonian-domestic-technology",
         "archonian-public-enterprises",
-        "archonian-economic-governance"
+        "archonian-economic-governance",
+        "archonian-agricultural-mechanisation",
+        "archonian-natural-resource-management",
+        "archonian-food-production-and-distribution"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5828,6 +5839,10 @@
         {
           "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
           "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
         }
       ],
       "withheld": [
@@ -5932,7 +5947,9 @@
         "archonian-agriculture-and-resources",
         "aux-communications-networks",
         "formulaic-computation",
-        "archonian-industrial-production-and-research"
+        "archonian-industrial-production-and-research",
+        "archonian-agricultural-mechanisation",
+        "archonian-natural-resource-management"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5943,6 +5960,10 @@
         {
           "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
           "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
         }
       ],
       "withheld": [
@@ -6235,7 +6256,9 @@
         "archonian-transportation-networks",
         "archonian-everyday-life",
         "archonian-housing-and-domestic-life",
-        "archonian-cuisine-and-dining-culture"
+        "archonian-cuisine-and-dining-culture",
+        "archonian-agriculture",
+        "archonian-food-production-and-distribution"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -6254,6 +6277,10 @@
         {
           "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
           "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        },
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
         }
       ],
       "withheld": [
@@ -6889,13 +6916,18 @@
         "archonian-commerce-and-labour",
         "fornstein",
         "calden",
-        "archonian-everyday-life"
+        "archonian-everyday-life",
+        "archonian-food-production-and-distribution"
       ],
       "workPackage": "AS05.5 — everyday life and material culture",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
           "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        },
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
         }
       ],
       "withheld": [
@@ -7329,7 +7361,10 @@
         "archonian-monetary-system",
         "archonian-public-debt-and-expenditure",
         "archonian-civilian-industry",
-        "archonian-manufacturing-enterprises"
+        "archonian-manufacturing-enterprises",
+        "archonian-agriculture",
+        "archonian-mining-and-mineral-resources",
+        "archonian-food-production-and-distribution"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
@@ -7344,6 +7379,10 @@
         {
           "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
           "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
         }
       ],
       "withheld": [
@@ -7388,7 +7427,10 @@
         "archonian-social-structure",
         "archonian-economy",
         "archonian-economic-governance",
-        "archonian-banking-and-financial-institutions"
+        "archonian-banking-and-financial-institutions",
+        "archonian-agriculture",
+        "archonian-agricultural-mechanisation",
+        "archonian-food-production-and-distribution"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
@@ -7399,6 +7441,10 @@
         {
           "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
           "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
         }
       ],
       "withheld": [
@@ -7619,13 +7665,20 @@
         "archon-industrial-supply",
         "eisenbruck",
         "archonian-manufacturing-enterprises",
-        "archonian-industrial-production-and-research"
+        "archonian-industrial-production-and-research",
+        "archonian-agricultural-mechanisation",
+        "archonian-forestry",
+        "archonian-mining-and-mineral-resources"
       ],
       "workPackage": "AS06.3 — civilian industry and manufacturing",
       "sources": [
         {
           "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
           "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+        },
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
         }
       ],
       "withheld": [
@@ -7680,6 +7733,149 @@
       ],
       "withheld": [
         "Unrecovered details of the interrupted proposal; additional company names, founding dates, named product models, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-agriculture": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archon-territories",
+        "archonian-agriculture-and-resources",
+        "archonian-economy",
+        "archonian-cooperative-enterprises",
+        "calden",
+        "archonian-agricultural-mechanisation",
+        "archonian-food-production-and-distribution",
+        "archonian-natural-resource-management"
+      ],
+      "workPackage": "AS06.4 — agriculture, forestry and natural resources",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        }
+      ],
+      "withheld": [
+        "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-agricultural-mechanisation": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-agriculture",
+        "archonian-civilian-industry",
+        "archonian-cooperative-enterprises",
+        "archonian-research-institutions",
+        "archonian-public-infrastructure",
+        "archonian-natural-resource-management"
+      ],
+      "workPackage": "AS06.4 — agriculture, forestry and natural resources",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        }
+      ],
+      "withheld": [
+        "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-forestry": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archon-territories",
+        "archonian-agriculture-and-resources",
+        "archonian-civilian-industry",
+        "archonian-natural-resource-management"
+      ],
+      "workPackage": "AS06.4 — agriculture, forestry and natural resources",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        }
+      ],
+      "withheld": [
+        "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-mining-and-mineral-resources": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archon-territories",
+        "archonian-agriculture-and-resources",
+        "archonian-civilian-industry",
+        "archonian-economy",
+        "archonian-natural-resource-management"
+      ],
+      "workPackage": "AS06.4 — agriculture, forestry and natural resources",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        }
+      ],
+      "withheld": [
+        "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-natural-resource-management": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-agriculture-and-resources",
+        "archon-territories",
+        "archonian-public-infrastructure",
+        "archonian-research-institutions",
+        "archonian-agriculture",
+        "archonian-agricultural-mechanisation",
+        "archonian-forestry",
+        "archonian-mining-and-mineral-resources"
+      ],
+      "workPackage": "AS06.4 — agriculture, forestry and natural resources",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        }
+      ],
+      "withheld": [
+        "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-food-production-and-distribution": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-cuisine-and-dining-culture",
+        "archonian-cooperative-enterprises",
+        "archonian-public-infrastructure",
+        "calden",
+        "archonian-agriculture"
+      ],
+      "workPackage": "AS06.4 — agriculture, forestry and natural resources",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        }
+      ],
+      "withheld": [
+        "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -9804,6 +10000,38 @@
       ],
       "withheld": [
         "Unrecovered details of the interrupted proposal; additional company names, founding dates, named product models, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS06.4": {
+      "newArticles": [
+        "archonian-agriculture",
+        "archonian-agricultural-mechanisation",
+        "archonian-forestry",
+        "archonian-mining-and-mineral-resources",
+        "archonian-natural-resource-management",
+        "archonian-food-production-and-distribution"
+      ],
+      "revisedArticles": [
+        "archonian-agriculture-and-resources",
+        "archon-sphere",
+        "archon-territories",
+        "archonian-economy",
+        "archonian-civilian-industry",
+        "archonian-cooperative-enterprises",
+        "archonian-public-infrastructure",
+        "archonian-research-institutions",
+        "archonian-cuisine-and-dining-culture",
+        "calden"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        }
+      ],
+      "withheld": [
+        "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }

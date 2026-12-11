@@ -1,0 +1,152 @@
+{
+  "baseline": "6feae322b42ec15ad9f6b24c1159bed7b26cdb35",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+      "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+    }
+  ],
+  "model": "Option C — diversified mechanised agriculture and managed resources",
+  "sectors": [
+    "Arable farming",
+    "Livestock farming",
+    "Horticulture",
+    "Inland fisheries",
+    "Commercial agriculture",
+    "Cooperative agriculture"
+  ],
+  "regions": [
+    "Northern frontier",
+    "Central heartland",
+    "Western waterways",
+    "Eastern highlands",
+    "Southern territories",
+    "Fornstein"
+  ],
+  "equipment": [
+    "Agricultural tractors",
+    "Harvesting and processing machinery",
+    "Agricultural aviation",
+    "Water management equipment"
+  ],
+  "magic": [
+    "Plant cultivation",
+    "Agricultural research",
+    "Irrigation assistance",
+    "Agricultural aviation",
+    "Material handling",
+    "Equipment operation"
+  ],
+  "resources": [
+    "Ferrous minerals",
+    "Non-ferrous minerals",
+    "Mineral fuels",
+    "Construction stone",
+    "Clay and industrial minerals",
+    "Concentrated mana deposits"
+  ],
+  "charging": [
+    "Direct mage charging",
+    "Natural ambient mana conversion",
+    "Ley-line extraction"
+  ],
+  "newArticles": [
+    "archonian-agriculture",
+    "archonian-agricultural-mechanisation",
+    "archonian-forestry",
+    "archonian-mining-and-mineral-resources",
+    "archonian-natural-resource-management",
+    "archonian-food-production-and-distribution"
+  ],
+  "revisedArticles": [
+    "archonian-agriculture-and-resources",
+    "archon-sphere",
+    "archon-territories",
+    "archonian-economy",
+    "archonian-civilian-industry",
+    "archonian-cooperative-enterprises",
+    "archonian-public-infrastructure",
+    "archonian-research-institutions",
+    "archonian-cuisine-and-dining-culture",
+    "calden"
+  ],
+  "institutions": [
+    {
+      "id": "archonian-agriculture",
+      "related": [
+        "archon-sphere",
+        "archon-territories",
+        "archonian-agriculture-and-resources",
+        "archonian-economy",
+        "archonian-cooperative-enterprises",
+        "calden",
+        "archonian-agricultural-mechanisation",
+        "archonian-food-production-and-distribution",
+        "archonian-natural-resource-management"
+      ]
+    },
+    {
+      "id": "archonian-agricultural-mechanisation",
+      "related": [
+        "archonian-agriculture",
+        "archonian-civilian-industry",
+        "archonian-cooperative-enterprises",
+        "archonian-research-institutions",
+        "archonian-public-infrastructure",
+        "archonian-natural-resource-management"
+      ]
+    },
+    {
+      "id": "archonian-forestry",
+      "related": [
+        "archon-sphere",
+        "archon-territories",
+        "archonian-agriculture-and-resources",
+        "archonian-civilian-industry",
+        "archonian-natural-resource-management"
+      ]
+    },
+    {
+      "id": "archonian-mining-and-mineral-resources",
+      "related": [
+        "archon-sphere",
+        "archon-territories",
+        "archonian-agriculture-and-resources",
+        "archonian-civilian-industry",
+        "archonian-economy",
+        "archonian-natural-resource-management"
+      ]
+    },
+    {
+      "id": "archonian-natural-resource-management",
+      "related": [
+        "archonian-agriculture-and-resources",
+        "archon-territories",
+        "archonian-public-infrastructure",
+        "archonian-research-institutions",
+        "archonian-agriculture",
+        "archonian-agricultural-mechanisation",
+        "archonian-forestry",
+        "archonian-mining-and-mineral-resources"
+      ]
+    },
+    {
+      "id": "archonian-food-production-and-distribution",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-cuisine-and-dining-culture",
+        "archonian-cooperative-enterprises",
+        "archonian-public-infrastructure",
+        "calden",
+        "archonian-agriculture"
+      ]
+    }
+  ],
+  "withheld": [
+    "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}
