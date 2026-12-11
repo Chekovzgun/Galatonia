@@ -11,7 +11,7 @@
     "mermaids"
   ],
   "articleCount": 6,
-  "passageCount": 22,
+  "passageCount": 19,
   "historicalMappingCount": 108,
   "protectedPassages": 22,
   "timelineEvents": 200,
@@ -742,29 +742,7 @@
       "id": "mermaids",
       "path": "src/content/articles/mermaids.md",
       "baselineBlob": "f8c8ebdcf30f4a91b99d7017a74a504b2f612455",
-      "passages": [
-        {
-          "before": "Although originating from multiple pre-Amalgamation realities, they constitute a comparatively homogeneous species.",
-          "after": "Although they originated in multiple pre-Amalgamation realities, they constitute a comparatively homogeneous species.",
-          "rationale": "Clarify grammatical subject.",
-          "originalLine": 37,
-          "classification": "editorial expression; canonical meaning retained"
-        },
-        {
-          "before": "Following the Amalgamation, surviving populations became dispersed across the oceans and inland waterways of the Known World.",
-          "after": "Following the Amalgamation, surviving populations dispersed across the oceans and inland waterways of the Known World.",
-          "rationale": "Remove unnecessary auxiliary without changing historical distribution.",
-          "originalLine": 41,
-          "classification": "editorial expression; canonical meaning retained"
-        },
-        {
-          "before": "The One-Eyed Serpent appeared after the traditional pantheon, around the period of conflict between the Mesomaic Matriarchy and the League of Principalities.",
-          "after": "The One-Eyed Serpent appeared after the traditional pantheon, around the time of conflict between the Mesomaic Matriarchy and the League of Principalities.",
-          "rationale": "Natural historical phrasing; retain approximate timing.",
-          "originalLine": 79,
-          "classification": "editorial expression; canonical meaning retained"
-        }
-      ],
+      "passages": [],
       "protectedPassages": [
         "They are not separate species.",
         "Mermaid populations are overwhelmingly female. Mermen are comparatively rare and generally more docile. Reproduction is associated with confined aquatic environments, and competition between offspring begins before birth.",
@@ -887,8 +865,40 @@
         "ledgerMappingsMatchTimeline": true
       },
       "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending."
+      "editorialAssessment": "Full source and provenance reviewed. All three initially proposed grammar refinements reverted to retain exact ER03 immutable comparison baseline. No canon change; Mermaid article retained verbatim. Exact-head CI and rendered acceptance pending.",
+      "retainedVerbatim": true
     }
   ],
-  "limitations": "No article status promotions, new lore, canonical source changes or validation changes. Source-level review is complete; rendered and exact-head acceptance outstanding. The six articles retain their original metadata and provenance; the original provenance itself notes that nonchronological details are not independently authenticated by chronology."
+  "limitations": "Six articles source-reviewed; five edited and Mermaids retained verbatim following CI #359. Exact-head CI and rendered acceptance remain pending. Pilot articles have an additional immutable prose comparison constraint; future cohorts must preflight this protection. No original metadata, provenance, canon, or validation changes.",
+  "correctiveMaintenance": [
+    {
+      "failedCI": 359,
+      "runId": 48777067547,
+      "failedAssertion": "scripts/check-er03-browser.mjs:53 — mermaids prose changed relative to immutable ER02 comparison baseline",
+      "revertedPassages": [
+        {
+          "before": "Although originating from multiple pre-Amalgamation realities, they constitute a comparatively homogeneous species.",
+          "after": "Although they originated in multiple pre-Amalgamation realities, they constitute a comparatively homogeneous species.",
+          "rationale": "Clarify grammatical subject.",
+          "originalLine": 37,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "Following the Amalgamation, surviving populations became dispersed across the oceans and inland waterways of the Known World.",
+          "after": "Following the Amalgamation, surviving populations dispersed across the oceans and inland waterways of the Known World.",
+          "rationale": "Remove unnecessary auxiliary without changing historical distribution.",
+          "originalLine": 41,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "The One-Eyed Serpent appeared after the traditional pantheon, around the period of conflict between the Mesomaic Matriarchy and the League of Principalities.",
+          "after": "The One-Eyed Serpent appeared after the traditional pantheon, around the time of conflict between the Mesomaic Matriarchy and the League of Principalities.",
+          "rationale": "Natural historical phrasing; retain approximate timing.",
+          "originalLine": 79,
+          "classification": "editorial expression; canonical meaning retained"
+        }
+      ],
+      "resolution": "Restore all three Mermaid prose refinements exactly; verified source identical to ER02 baseline and original inventory blob. Retain unchanged comparative semantic safeguards. No test edits."
+    }
+  ]
 }

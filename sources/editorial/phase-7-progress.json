@@ -180,7 +180,12 @@
           "title": "Principal peoples and comparative overview",
           "articles": 6,
           "status": "edited-awaiting-exact-head-ci-and-rendered-review",
-          "record": "sources/editorial/phase-7-er05-1-review.json"
+          "record": "sources/editorial/phase-7-er05-1-review.json",
+          "correction": {
+            "ci": 359,
+            "reason": "Immutable ER02 pilot prose restored; 19 retained refinements across five articles; existing safeguards unchanged",
+            "retainedPassages": 19
+          }
         },
         {
           "id": "ER05.2",
@@ -261,5 +266,5 @@
   "approvalGate": "ER05.1 exact-head CI and individual rendered review required before ER05.2; explicit production release approval required",
   "visualReview": "ER03 and ER04 accepted; ER05.1 rendered evidence pending; ER11 shared presentation polish outstanding",
   "articlesSourceReviewed": 28,
-  "articlesEdited": 26
+  "articlesEdited": 25
 }
