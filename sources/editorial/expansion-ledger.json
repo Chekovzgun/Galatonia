@@ -4766,6 +4766,10 @@
         {
           "source": "Author approval, AS02.16.2",
           "decision": "Option C: independent Judicial Appointments Commission assesses candidates and maintains professional standards; directly appoints Municipal, District and Territorial Court of Appeal judges; nominates Supreme Court judges for Matriarch Council confirmation. Neither Archon nor Council may direct individual cases; judges cannot be dismissed solely for politically inconvenient rulings; formal judicial disciplinary proceedings for misconduct."
+        },
+        {
+          "source": "Author approval, AS02.16.3",
+          "decision": "Option C: mixed professional judicial tenure. Municipal, District and Territorial Court of Appeal judges hold continuing professional appointments, may advance and retire according to professional circumstances. Supreme Court judges serve a single twelve-year non-renewable term regardless of race or natural lifespan; former Supreme Court judges may return to subordinate judicial service, legal scholarship or retirement."
         }
       ],
       "withheld": [
@@ -4977,10 +4981,14 @@
         {
           "source": "Author approval, AS02.16.2",
           "decision": "Option C: independent Judicial Appointments Commission assesses candidates and maintains professional standards; directly appoints Municipal, District and Territorial Court of Appeal judges; nominates Supreme Court judges for Matriarch Council confirmation. Neither Archon nor Council may direct individual cases; judges cannot be dismissed solely for politically inconvenient rulings; formal judicial disciplinary proceedings for misconduct."
+        },
+        {
+          "source": "Author approval, AS02.16.3",
+          "decision": "Option C: mixed professional judicial tenure. Municipal, District and Territorial Court of Appeal judges hold continuing professional appointments, may advance and retire according to professional circumstances. Supreme Court judges serve a single twelve-year non-renewable term regardless of race or natural lifespan; former Supreme Court judges may return to subordinate judicial service, legal scholarship or retirement."
         }
       ],
       "withheld": [
-        "Commission composition and selection procedures, qualifications, Supreme Court confirmation threshold, judicial tenure, racial representation and court composition, detailed removal and disciplinary procedures, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
+        "Commission composition and selection procedures, qualifications, Supreme Court confirmation threshold, racial representation and court composition, detailed removal and disciplinary procedures, retirement requirements, staggering, vacancies and incomplete terms, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
       ]
     }
   },
@@ -6296,6 +6304,23 @@
       ],
       "withheld": [
         "Commission composition and selection procedures, qualifications, Supreme Court confirmation threshold, judicial tenure, racial representation and court composition, detailed removal and disciplinary procedures, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
+      ]
+    },
+    "AS02.16.3": {
+      "newArticles": [],
+      "revisedArticles": [
+        "archonian-judiciary",
+        "matriarch-council",
+        "archon-sphere"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.16.3",
+          "decision": "Option C: mixed professional judicial tenure. Municipal, District and Territorial Court of Appeal judges hold continuing professional appointments, may advance and retire according to professional circumstances. Supreme Court judges serve a single twelve-year non-renewable term regardless of race or natural lifespan; former Supreme Court judges may return to subordinate judicial service, legal scholarship or retirement."
+        }
+      ],
+      "withheld": [
+        "Commission composition and selection procedures, qualifications, Supreme Court confirmation threshold, racial representation and court composition, detailed removal and disciplinary procedures, retirement requirements, staggering, vacancies and incomplete terms, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
       ]
     }
   }

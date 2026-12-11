@@ -2499,3 +2499,13 @@ assert.match(as02161,/Judicial misconduct is subject to formal disciplinary proc
 for(const id of as02162Record.revisedArticles)assert.match(await sourceArticle(id),/Judicial Appointments Commission/);
 assert.equal(as02162Record.masterTimelineChanges,0);
 assert.equal(as02162Record.atlasChanges,0);
+
+// AS02.16.3 — mixed professional judicial tenure.
+const as02163Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-judicial-tenure.json',import.meta.url),'utf8'));
+for(const court of ['Municipal Courts','District Courts','Territorial Courts of Appeal']) assert.ok(as02161.includes('| '+court+' | Continuing professional appointment |'));
+assert.ok(as02161.includes('| Supreme Court | Twelve-year non-renewable term |'));
+assert.match(as02161,/single twelve-year non-renewable term regardless of race or natural lifespan/);
+assert.match(as02161,/Former Supreme Court judges may return to subordinate judicial service, pursue legal scholarship or retire/);
+for(const id of as02163Record.revisedArticles)assert.match(await sourceArticle(id),/twelve-year non-renewable term/);
+assert.equal(as02163Record.masterTimelineChanges,0);
+assert.equal(as02163Record.atlasChanges,0);

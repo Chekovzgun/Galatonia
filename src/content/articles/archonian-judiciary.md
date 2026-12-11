@@ -48,4 +48,19 @@ The independent Judicial Appointments Commission assesses candidates and maintai
 
 Neither the Archon nor the Matriarch Council may direct judges in individual cases. Judges cannot be removed solely because their rulings are politically inconvenient. Judicial misconduct is subject to formal disciplinary proceedings. The Commission's appointment responsibilities do not confer authority to direct judicial decisions.
 
-The Commission's composition and selection procedures, Supreme Court confirmation threshold, judicial tenure, grounds and procedures for removal and discipline, racial representation among judges, specialised chambers, detailed review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established.
+## Judicial tenure
+
+The judicial system distinguishes between continuing professional service and tenure in the highest constitutional judicial office.
+
+| Court | Judicial tenure |
+| --- | --- |
+| Municipal Courts | Continuing professional appointment |
+| District Courts | Continuing professional appointment |
+| Territorial Courts of Appeal | Continuing professional appointment |
+| Supreme Court | Twelve-year non-renewable term |
+
+Subordinate judges hold continuing professional appointments and may advance through the court hierarchy or retire according to their professional circumstances. Supreme Court judges serve a single twelve-year non-renewable term regardless of race or natural lifespan. Former Supreme Court judges may return to subordinate judicial service, pursue legal scholarship or retire.
+
+The fixed term limits prolonged occupation of the highest judicial offices by longer-lived peoples without imposing identical career lengths on all judges. Non-renewability removes the prospect of reappointment as a source of political pressure. The tenure restriction applies to Supreme Court office rather than the entirety of a judicial career.
+
+The Commission's composition and selection procedures, Supreme Court confirmation threshold, grounds and procedures for removal and discipline, racial representation among judges, specialised chambers, detailed review procedures and remedies, prosecutorial independence, civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.
