@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 16,
-  "articlesRemaining": 418,
+  "articlesFullyReviewed": 17,
+  "articlesRemaining": 417,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -122,20 +122,27 @@
           "id": "ER04.4",
           "status": "in-progress",
           "articles": 6,
-          "sourceReviewedArticles": 1,
-          "acceptedArticles": 0,
+          "sourceReviewedArticles": 6,
+          "acceptedArticles": 1,
           "subcohorts": [
             {
               "id": "ER04.4-master",
-              "status": "retained-awaiting-exact-head-ci-and-rendered-review",
+              "status": "validated",
               "articles": 1,
               "record": "sources/editorial/phase-7-er04-4-master-review.json",
-              "sourceChanges": 0
+              "sourceChanges": 0,
+              "head": "6194366fc1d8255fe46bfe79fc67fd6b97a5beb5",
+              "ci": 356,
+              "runId": 48773655990,
+              "visualArtifactId": 16518056214,
+              "acceptedArticles": 1
             },
             {
               "id": "ER04.4-racial",
-              "status": "pending",
-              "articles": 5
+              "status": "edited-awaiting-exact-head-ci-and-rendered-review",
+              "articles": 5,
+              "record": "sources/editorial/phase-7-er04-4-racial-review.json",
+              "sourceChanges": 5
             }
           ]
         }
@@ -189,8 +196,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER04.4 master exact-head CI and rendered acceptance required before racial chronologies; explicit production release approval required",
-  "visualReview": "ER03, ER04.1, ER04.2 and ER04.3 accepted; master chronology evidence pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 17,
-  "articlesEdited": 15
+  "approvalGate": "ER04.4 racial chronology exact-head CI and rendered acceptance required before ER04 consolidation and ER05; explicit production release approval required",
+  "visualReview": "ER03, ER04.1–ER04.3 and master chronology accepted; five racial chronologies pending rendered evidence; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 22,
+  "articlesEdited": 20
 }

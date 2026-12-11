@@ -2401,9 +2401,41 @@
         "canonicalRecordsUnchanged": true,
         "originalProvenancePreserved": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and three master source files reconciled against 200 canonical events in 15 eras. Entire master body is exact-text protected; all seven diagnostic findings retained deliberately. No reader-facing text changed. Status uses existing CI cohort-capture selector; source retained rather than edited. Rendered evidence and exact-head acceptance outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and three master source files reconciled against 200 canonical events in 15 eras. Entire master body is exact-text protected; all seven diagnostic findings retained deliberately. No reader-facing text changed. Status uses existing CI cohort-capture selector; source retained rather than edited. Rendered evidence and exact-head acceptance outstanding.",
+      "acceptance": {
+        "validatedHead": "6194366fc1d8255fe46bfe79fc67fd6b97a5beb5",
+        "ci": 356,
+        "runId": 48773655990,
+        "visualArtifactId": 16518056214,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 15,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 94,
+        "canonPass": true,
+        "judgement": "Full source preserved; exact-head CI successful. Four viewport screenshots directly inspected across desktop/mobile and both themes, plus five vertical samples each from expanded desktop light and mobile dark screenshots. No blocking defect observed. Long contents panel and repeated introductory summary retained for ER11 presentation polish; exact-text protected prose unchanged."
+      }
     }
   ],
-  "limitations": "Master chronology retained byte-for-byte. Five racial chronologies remain pending. No changes to canonical sources, history presentation, validation assertions or relationship graph. Acceptance requires exact-head CI and direct visual inspection; source review does not increment fully accepted count."
+  "limitations": "Master chronology formally accepted and unchanged. Five racial chronologies proceed separately; long contents navigation retained for ER11.",
+  "acceptance": {
+    "head": "6194366fc1d8255fe46bfe79fc67fd6b97a5beb5",
+    "ci": 356,
+    "runId": 48773655990,
+    "visualArtifactId": 16518056214,
+    "screenshots": 8,
+    "directlyInspected": 6,
+    "articles": 1,
+    "automatedBrowserChecks": "passed",
+    "note": "Four default viewport screenshots inspected directly, and five representative vertical crops from each of two expanded screenshots; not exhaustive full-height inspection."
+  }
 }

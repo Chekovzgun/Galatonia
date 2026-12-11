@@ -45,7 +45,7 @@ related:
 ---
 The **Mermaid Historical Chronology** traces Oceanic and River Mermaid societies, the Mesomaic Matriarchy, the Thalassian River Concord and Human communities under maritime rule. The Concord received diplomatic recognition in 1 B.A. Oceanic resistance during the Age of Catastrophe remained independent of Aurora's command.
 
-The entries are arranged by [historical era](/Galatonia/articles/historical-eras/), including events shared with other peoples. See the [historical timeline](/Galatonia/history/#timeline) for the broader chronology.
+The entries are arranged by [historical era](/Galatonia/articles/historical-eras/) and include events shared with other peoples. See the [historical timeline](/Galatonia/history/#timeline) for the broader chronology.
 
 ## I. The Age of Amalgamation
 

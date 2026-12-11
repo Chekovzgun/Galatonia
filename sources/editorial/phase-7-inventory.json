@@ -2918,8 +2918,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-4-racial-review.json"
     },
     {
       "id": "dwarven-manufacturing-and-metallurgy",
@@ -3002,8 +3002,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-4-racial-review.json"
     },
     {
       "id": "elves",
@@ -3386,8 +3386,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-4-racial-review.json"
     },
     {
       "id": "gnomish-magi-technology",
@@ -3578,8 +3578,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-4-racial-review.json"
     },
     {
       "id": "humans",
@@ -4166,7 +4166,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er04-4-master-review.json"
     },
     {
@@ -4214,8 +4214,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER04",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er04-4-racial-review.json"
     },
     {
       "id": "mermaids",
