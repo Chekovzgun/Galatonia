@@ -104,7 +104,7 @@ Local militias favour shotguns, cannons, artillery and conventional bombs, princ
 
 The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) employs carbines, rifles, larger-calibre firearms, shotguns and magically enhanced equipment to support its specialised military institutions.
 
-Central procurement commissions equipment from domestic manufacturers, allied states and neighbouring civilisations. Domestic research and modification coexist with these commissions. As a result, Algonian equipment is not confined to a single manufacturing tradition. See [Algonian Military Equipment](/Galatonia/articles/algonian-military-equipment/).
+Central procurement commissions equipment from domestic manufacturers, allied states and neighbouring civilisations. Domestic research and modification coexist with these commissions. Algonian equipment is therefore not confined to a single manufacturing tradition. See [Algonian Military Equipment](/Galatonia/articles/algonian-military-equipment/).
 
 ## Manufacturing and standardisation
 
@@ -118,4 +118,4 @@ The nominal convergence concerns rifles specifically rather than all classes of 
 
 The [Aquatic Response to Gunpowder](/Galatonia/history/#event-134) between 1158 and 1230 A.Di. illustrates the limitations of conventional firearms in underwater environments. Mermaid societies retained their biological technologies while later incorporating selected industrial equipment. Human garrisons in Mesomaic coastal territories are users of conventional firearms.
 
-The political and technological arrangements of River Mermaid communities vary. See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for the wider engineering tradition.
+River Mermaid communities vary in their political and technological arrangements. See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for the wider engineering tradition.

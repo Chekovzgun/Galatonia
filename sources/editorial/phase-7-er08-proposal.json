@@ -1,6 +1,6 @@
 {
   "package": "ER08",
-  "status": "awaiting-author-approval",
+  "status": "approved-in-progress",
   "recommendedOption": "C",
   "primaryArticles": 160,
   "cohorts": [
@@ -322,5 +322,12 @@
     "B": "Review-only audit without reader-facing edits; record institutional and historical consistency findings and refer any proposed changes for author approval.",
     "C": "Controlled comprehensive encyclopaedic and institutional review; passage-level nontechnical editorial refinements where justified, immutable sources retained, exact-head CI and rendered acceptance required for each cohort."
   },
-  "limitations": "Proposal only. No ER08 article changes authorised or performed. Large named-formation, industrial and catalogue cohorts may be subdivided with author approval while retaining full unique inventory. No operational or technical expansion; original incomplete provenance and withheld material remain unresolved. Consolidation CI must pass before approved implementation."
+  "limitations": "Approved ER08.1 only at this checkpoint. Subsequent cohorts require continued checkpoint authorisation. Existing technical descriptions and specifications, protected passages and immutable presentation sources preserved. No operational or technical expansion. Large cohorts may be subdivided with author approval. AS07–AS10 paused.",
+  "option": "C",
+  "approval": {
+    "scope": "ER08 Option C; ER08.1 implementation authorised; nontechnical encyclopaedic and institutional review only",
+    "validatedParent": "aded33b04f7bf6f20c3aad121a8908217b67c76d",
+    "ci": 381,
+    "runId": 48847802040
+  }
 }

@@ -33,7 +33,7 @@ related:
 
 ## Railway transport and industrial foundations
 
-Dwarven engineers developed [practical powered underground railways](/Galatonia/history/#event-111) in 817 A.Di. Their initial purpose was industrial freight, connecting mines, workshops and manufacturing districts. The development preceded the later expansion of powered railways into passenger transport and surface networks.
+Dwarven engineers developed [practical powered underground railways](/Galatonia/history/#event-111) in 817 A.Di. They initially carried industrial freight between mines, workshops and manufacturing districts. Powered railways later expanded into passenger transport and surface networks.
 
 Between 1321 and 1390 A.Di., improvements in engine technology and the expansion of surface railway networks transformed commerce, industry and military logistics. These developments involved both international technological exchange and domestic engineering.
 

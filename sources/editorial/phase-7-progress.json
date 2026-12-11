@@ -489,11 +489,17 @@
       "head": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
       "ci": 380,
       "runId": 48846624301,
-      "consolidationRecord": "sources/editorial/phase-7-er07-consolidation.json"
+      "consolidationRecord": "sources/editorial/phase-7-er07-consolidation.json",
+      "consolidationValidation": {
+        "head": "aded33b04f7bf6f20c3aad121a8908217b67c76d",
+        "ci": 381,
+        "runId": 48847802040,
+        "conclusion": "success"
+      }
     },
     {
       "id": "ER08",
-      "status": "awaiting-author-approval",
+      "status": "in-progress",
       "proposal": "sources/editorial/phase-7-er08-proposal.json",
       "articles": 160,
       "recommendedOption": "C",
@@ -502,7 +508,11 @@
           "id": "ER08.1",
           "title": "Comparative military reference articles",
           "articles": 5,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-1-review.json",
+          "sourceReviewedArticles": 5,
+          "sourceChanges": 5,
+          "retainedPassages": 10
         },
         {
           "id": "ER08.2",
@@ -594,7 +604,9 @@
           "articles": 8,
           "status": "pending"
         }
-      ]
+      ],
+      "option": "C",
+      "acceptedArticles": 0
     },
     {
       "id": "ER09",
@@ -628,8 +640,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER07 consolidation CI and obtain author approval for ER08 before reader-facing edits; explicit production release approval required",
-  "visualReview": "ER03–ER07 accepted; ER08 proposal awaiting author approval; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 114,
-  "articlesEdited": 106
+  "approvalGate": "Verify ER08.1 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER07 accepted; ER08.1 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 119,
+  "articlesEdited": 111
 }

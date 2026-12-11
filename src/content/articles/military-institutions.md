@@ -57,7 +57,7 @@ related:
   - archon-military-identity-and-traditions
   - archon-land-forces
 ---
-**Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
+**Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their organisation reflects political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
 By 1762 A.Di., standing armed forces coexist with mercenary formations, specialist associations, communal militias and aquatic defence institutions. These arrangements do not constitute a single universal military system. Even societies with comparable industrial capabilities may organise their armed personnel differently.
 
@@ -116,7 +116,7 @@ Loretician military institutions integrate magical specialists with conventional
 
 ### Misan Republic
 
-Misanese military responsibilities are substantially undertaken by mercenary forces. Riverine geography shapes the Republic's defensive institutions.
+Mercenary forces undertake a substantial share of Misanese military responsibilities. Riverine geography shapes the Republic's defensive institutions.
 
 ### Gnomish civilisation
 

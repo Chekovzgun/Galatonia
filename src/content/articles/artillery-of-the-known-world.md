@@ -66,7 +66,7 @@ Conventional artillery shells are more common than specialised magical shells. T
 | Mesomaic Matriarchy | Living artillery organisms and hybrid coastal defences incorporating conventional artillery. |
 | Thalassian Concord | Freshwater-adapted biological technology; a uniform artillery inventory is not established. |
 
-These categories describe the principal equipment traditions rather than exhaustive inventories. Mobility and institutional ownership differ considerably between them: permanent Archon formations employ artillery, while Dwarven communal militias defend their own city-states and independent Gnomish enterprises supply construct-mounted equipment.
+These categories describe principal equipment traditions, not exhaustive inventories. Mobility and institutional ownership differ considerably between them: permanent Archon formations employ artillery, while Dwarven communal militias defend their own city-states and independent Gnomish enterprises supply construct-mounted equipment.
 
 ## Archon Sphere
 
@@ -112,7 +112,7 @@ The [Aquatic Response to Gunpowder](/Galatonia/history/#event-134) between 1158 
 
 Mesomaic coastal modernisation subsequently incorporated conventional artillery and industrial equipment alongside cultivated defensive systems. The development of hybrid coastal defences between 1501 and 1530 A.Di. records the coexistence of these traditions.
 
-Equipment traditions differ across Oceanic and River Mermaid communities. See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for the wider engineering context.
+Oceanic and River Mermaid communities differ in their equipment traditions. See [Mermaid Biological Technology](/Galatonia/articles/mermaid-biological-technology/) for the wider engineering context.
 
 ## Contemporary scope
 
