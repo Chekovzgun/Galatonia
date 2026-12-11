@@ -17,7 +17,7 @@ related:
   - aurora
   - dating-conventions
 ---
-The [Concordant Calendar](/Galatonia/articles/concordant-calendar/) divides the passage of time into recurring seven-day weeks. Each day comprises twenty-four hours, giving a week 168 hours.
+The [Concordant Calendar](/Galatonia/articles/concordant-calendar/) uses recurring seven-day weeks. Each day comprises twenty-four hours, giving a week 168 hours.
 
 ## Sequence of weekdays
 
@@ -35,7 +35,7 @@ Following Restday, the weekly cycle begins again with Dawneday.
 
 ## Relationship to the year
 
-An ordinary year of 365 days comprises fifty-two complete weeks and one additional day. In an uninterrupted weekly cycle, the weekday on which a new year begins therefore advances by one day following an ordinary year, and by two days following a leap year.
+An ordinary year of 365 days comprises fifty-two complete weeks and one additional day. In an uninterrupted weekly cycle, the weekday on which a new year begins therefore advances by one day following an ordinary year and by two days following a leap year.
 
 ## Cultural and religious significance
 

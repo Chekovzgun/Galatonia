@@ -140,8 +140,29 @@
         "ledgerMappingsMatchTimeline": true,
         "protectedPhaseVPassagesPreserved": 0
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source inspected. Exact-text test references and relevant Phase V passage records reviewed; all 15 protected present-world passages retained. Full mandatory CI remains required."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source inspected. Exact-text test references and relevant Phase V passage records reviewed; all 15 protected present-world passages retained. Full mandatory CI remains required.",
+      "acceptance": {
+        "validatedHead": "e3f986f7291e3be4c8754ff2a6c506e2c61f6374",
+        "ci": 354,
+        "runId": 48771672014,
+        "visualArtifactId": 16517113070,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 94,
+        "canonPass": true,
+        "judgement": "Complete source preservation checks and exact-head CI passed. Direct inspection of desktop/mobile default reading views in both themes and expanded desktop Historical Eras table found no blocking defect. Minor introduction duplication, contents placement and presentation limitations reflected in scores; ER11 follow-up retained."
+      }
     },
     {
       "id": "galatonia-in-1762",
@@ -305,8 +326,29 @@
         "ledgerMappingsMatchTimeline": true,
         "protectedPhaseVPassagesPreserved": 15
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source inspected. Exact-text test references and relevant Phase V passage records reviewed; all 15 protected present-world passages retained. Full mandatory CI remains required."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source inspected. Exact-text test references and relevant Phase V passage records reviewed; all 15 protected present-world passages retained. Full mandatory CI remains required.",
+      "acceptance": {
+        "validatedHead": "e3f986f7291e3be4c8754ff2a6c506e2c61f6374",
+        "ci": 354,
+        "runId": 48771672014,
+        "visualArtifactId": 16517113070,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Complete source preservation checks and exact-head CI passed. Direct inspection of desktop/mobile default reading views in both themes and expanded desktop Historical Eras table found no blocking defect. Minor introduction duplication, contents placement and presentation limitations reflected in scores; ER11 follow-up retained."
+      }
     },
     {
       "id": "historical-eras",
@@ -343,8 +385,29 @@
         "protectedPhaseVPassagesPreserved": 0,
         "all15EraRowsVerified": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source inspected. Exact-text test references and relevant Phase V passage records reviewed; all 15 protected present-world passages retained. Full mandatory CI remains required."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source inspected. Exact-text test references and relevant Phase V passage records reviewed; all 15 protected present-world passages retained. Full mandatory CI remains required.",
+      "acceptance": {
+        "validatedHead": "e3f986f7291e3be4c8754ff2a6c506e2c61f6374",
+        "ci": 354,
+        "runId": 48771672014,
+        "visualArtifactId": 16517113070,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Complete source preservation checks and exact-head CI passed. Direct inspection of desktop/mobile default reading views in both themes and expanded desktop Historical Eras table found no blocking defect. Minor introduction duplication, contents placement and presentation limitations reflected in scores; ER11 follow-up retained."
+      }
     },
     {
       "id": "history-index",
@@ -377,9 +440,41 @@
         "ledgerMappingsMatchTimeline": true,
         "protectedPhaseVPassagesPreserved": 0
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source inspected. Exact-text test references and relevant Phase V passage records reviewed; all 15 protected present-world passages retained. Full mandatory CI remains required."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source inspected. Exact-text test references and relevant Phase V passage records reviewed; all 15 protected present-world passages retained. Full mandatory CI remains required.",
+      "acceptance": {
+        "validatedHead": "e3f986f7291e3be4c8754ff2a6c506e2c61f6374",
+        "ci": 354,
+        "runId": 48771672014,
+        "visualArtifactId": 16517113070,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 10,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 97,
+        "canonPass": true,
+        "judgement": "Complete source preservation checks and exact-head CI passed. Direct inspection of desktop/mobile default reading views in both themes and expanded desktop Historical Eras table found no blocking defect. Minor introduction duplication, contents placement and presentation limitations reflected in scores; ER11 follow-up retained."
+      }
     }
   ],
-  "limitations": "No substantive rewriting of protected paragraphs. Historical records guide has no original refinement-ledger article record; baseline source and links retained. Existing exact-text and all other safeguards unchanged. Rendered and CI acceptance pending."
+  "limitations": "Four articles accepted; no corrective commits; 15 protected Phase V passages unchanged; minor shared presentation limitations reserved for ER11.",
+  "acceptance": {
+    "head": "e3f986f7291e3be4c8754ff2a6c506e2c61f6374",
+    "ci": 354,
+    "runId": 48771672014,
+    "visualArtifactId": 16517113070,
+    "screenshots": 32,
+    "directlyInspected": 17,
+    "articles": 4,
+    "automatedBrowserChecks": "passed",
+    "note": "Direct visual review of 16 default-viewport screenshots across four articles, both desktop/mobile widths and both themes, plus expanded desktop light Historical Eras reference table; remaining screenshots retained in archive."
+  }
 }

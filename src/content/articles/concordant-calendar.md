@@ -26,7 +26,7 @@ related:
   - master-historical-chronology
   - archonian-national-holidays
 ---
-The **Concordant Calendar**, also known as the Common Calendar, provides a common framework for timekeeping in the Known World. The solar calendar has twelve named months, seven named weekdays and twenty-four-hour days. It has ancient Elven origins and a Daelilaian precursor. Its chronological reference is associated with Aurora's disappearance in 1 A.Di.
+The **Concordant Calendar**, also known as the Common Calendar, provides a common system of timekeeping in the Known World. The solar calendar has twelve named months, seven named weekdays and twenty-four-hour days. It has ancient Elven origins and a Daelilaian precursor. Its chronological reference is associated with Aurora's disappearance in 1 A.Di.
 
 ## Chronological basis
 
@@ -70,4 +70,4 @@ The Archon Sphere observes eight principal national public holidays using the Co
 
 The [Amalgamation](/Galatonia/articles/the-amalgamation/) occurred approximately seven thousand years before the recorded era. Recorded history begins with [Aurora's disappearance](/Galatonia/articles/beginning-of-recorded-history/) in 1 A.Di. The Age of Gunpowder spans 1127–1282 A.Di.; 1762 A.Di. falls within the Modern Age.
 
-Historical dates differ in precision. Where records identify only a year or an approximate period, they do not establish an exact month or day.
+Historical records vary in precision. A year-only date or approximate period does not establish an exact month or day.
