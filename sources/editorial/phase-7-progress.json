@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 49,
-  "articlesRemaining": 385,
+  "articlesFullyReviewed": 55,
+  "articlesRemaining": 379,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -287,17 +287,26 @@
           "id": "ER06.2",
           "title": "Physical geography and territorial frontiers",
           "articles": 6,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er06-2-review.json",
           "sourceReviewedArticles": 6,
           "sourceChanges": 6,
-          "retainedPassages": 19
+          "retainedPassages": 19,
+          "head": "1bd011845e06d7b00ebc91abaed66d97c8d24fcd",
+          "ci": 368,
+          "runId": 48813264757,
+          "visualArtifactId": 16535269799,
+          "acceptedArticles": 6
         },
         {
           "id": "ER06.3",
           "title": "Archon regional geography and capital",
           "articles": 2,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er06-3-review.json",
+          "sourceReviewedArticles": 2,
+          "sourceChanges": 1,
+          "retainedPassages": 6
         },
         {
           "id": "ER06.4",
@@ -318,7 +327,7 @@
           "status": "pending"
         }
       ],
-      "acceptedArticles": 2
+      "acceptedArticles": 8
     },
     {
       "id": "ER07",
@@ -360,8 +369,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER06.2 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER05 and ER06.1 accepted; ER06.2 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 55,
-  "articlesEdited": 49
+  "approvalGate": "Verify ER06.3 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER05 and ER06.1–ER06.2 accepted; ER06.3 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 57,
+  "articlesEdited": 50
 }

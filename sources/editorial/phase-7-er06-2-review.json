@@ -79,8 +79,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; expression-only edits preserve established relative geography, institutional distinctions, historical evidence and explicit limits."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; expression-only edits preserve established relative geography, institutional distinctions, historical evidence and explicit limits.",
+      "acceptance": {
+        "validatedHead": "1bd011845e06d7b00ebc91abaed66d97c8d24fcd",
+        "ci": 368,
+        "runId": 48813264757,
+        "visualArtifactId": 16535269799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default views inspected at 1440 and 390 widths, light and dark. Manifest contains 7 headings, no prose tables, eight screenshots. No blocking defect observed in inspected views. Introductory duplication and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "direwolf-forests",
@@ -145,8 +166,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; expression-only edits preserve established relative geography, institutional distinctions, historical evidence and explicit limits."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; expression-only edits preserve established relative geography, institutional distinctions, historical evidence and explicit limits.",
+      "acceptance": {
+        "validatedHead": "1bd011845e06d7b00ebc91abaed66d97c8d24fcd",
+        "ci": 368,
+        "runId": 48813264757,
+        "visualArtifactId": 16535269799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default views inspected at 1440 and 390 widths, light and dark. Manifest contains 8 headings, no prose tables, eight screenshots. No blocking defect observed in inspected views. Introductory duplication and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "the-cradle",
@@ -303,8 +345,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; expression-only edits preserve established relative geography, institutional distinctions, historical evidence and explicit limits."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; expression-only edits preserve established relative geography, institutional distinctions, historical evidence and explicit limits.",
+      "acceptance": {
+        "validatedHead": "1bd011845e06d7b00ebc91abaed66d97c8d24fcd",
+        "ci": 368,
+        "runId": 48813264757,
+        "visualArtifactId": 16535269799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default views inspected at 1440 and 390 widths, light and dark. Manifest contains 29 headings, no prose tables, eight screenshots. No blocking defect observed in inspected views. Introductory duplication and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "the-wall",
@@ -409,8 +472,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; expression-only edits preserve established relative geography, institutional distinctions, historical evidence and explicit limits."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; expression-only edits preserve established relative geography, institutional distinctions, historical evidence and explicit limits.",
+      "acceptance": {
+        "validatedHead": "1bd011845e06d7b00ebc91abaed66d97c8d24fcd",
+        "ci": 368,
+        "runId": 48813264757,
+        "visualArtifactId": 16535269799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default views inspected at 1440 and 390 widths, light and dark. Manifest contains 17 headings, no prose tables, eight screenshots. No blocking defect observed in inspected views. Introductory duplication and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "misantha-river",
@@ -530,8 +614,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; expression-only edits preserve established relative geography, institutional distinctions, historical evidence and explicit limits."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; expression-only edits preserve established relative geography, institutional distinctions, historical evidence and explicit limits.",
+      "acceptance": {
+        "validatedHead": "1bd011845e06d7b00ebc91abaed66d97c8d24fcd",
+        "ci": 368,
+        "runId": 48813264757,
+        "visualArtifactId": 16535269799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default views inspected at 1440 and 390 widths, light and dark. Manifest contains 20 headings, no prose tables, eight screenshots. No blocking defect observed in inspected views. Introductory duplication and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "mesomaic-coastal-territories",
@@ -703,8 +808,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; expression-only edits preserve established relative geography, institutional distinctions, historical evidence and explicit limits."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; expression-only edits preserve established relative geography, institutional distinctions, historical evidence and explicit limits.",
+      "acceptance": {
+        "validatedHead": "1bd011845e06d7b00ebc91abaed66d97c8d24fcd",
+        "ci": 368,
+        "runId": 48813264757,
+        "visualArtifactId": 16535269799,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default views inspected at 1440 and 390 widths, light and dark. Manifest contains 26 headings, no prose tables, eight screenshots. No blocking defect observed in inspected views. Introductory duplication and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
     }
   ],
   "atlasPreservation": {
@@ -717,5 +843,16 @@
     },
     "worldGeographyProtectedPassagesPreserved": 12
   },
-  "limitations": "Source review completed; exact-head CI and rendered acceptance required. No new geographical data. Phase V geography article, atlas, presentation pilots, provenance ledgers, chronology and existing validation scripts remain unchanged."
+  "limitations": "Six articles accepted; expanded views not directly inspected. Original approved map artwork unverified and not installed. ER11 shared presentation polish remains outstanding.",
+  "acceptance": {
+    "head": "1bd011845e06d7b00ebc91abaed66d97c8d24fcd",
+    "ci": 368,
+    "runId": 48813264757,
+    "visualArtifactId": 16535269799,
+    "screenshots": 48,
+    "directlyInspected": 24,
+    "articles": 6,
+    "automatedBrowserChecks": "passed",
+    "note": "All 24 default viewports inspected through six paired contact sheets; 24 expanded views archived, not individually inspected. Manifest: 107 headings across six articles; no prose tables."
+  }
 }

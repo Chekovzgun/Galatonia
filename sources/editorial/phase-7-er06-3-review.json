@@ -1,0 +1,301 @@
+{
+  "package": "ER06.3",
+  "option": "C",
+  "parent": "1bd011845e06d7b00ebc91abaed66d97c8d24fcd",
+  "approvedScope": [
+    "archon-territories",
+    "fornstein"
+  ],
+  "articleCount": 2,
+  "articlesEdited": 1,
+  "articlesRetainedVerbatim": 1,
+  "passageCount": 6,
+  "historicalMappingCount": 8,
+  "directExpansionHistoricalLinks": 2,
+  "expansionProvenanceDecisions": 11,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 17,
+  "records": [
+    {
+      "id": "archon-territories",
+      "path": "src/content/articles/archon-territories.md",
+      "baselineBlob": "2296d0dbbbf3b7ca6acd7be0bf244f5c10c6e3c2",
+      "reviewedBlob": "8366e078beafafc6762edbb3edcfd7fae2164b5b",
+      "passages": [
+        {
+          "before": "Characterised by extensive forests, rolling hills and open plains, the region constitutes an important geographical centre of the Known World, situated between several major civilisations.",
+          "after": "With extensive forests, rolling hills and open plains, the region occupies an important central position between several major civilisations of the Known World.",
+          "rationale": "Clarify central geographical position; retain terrain and regional significance.",
+          "originalLine": 59,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Deep forests constitute a prominent feature of the Archon landscape.",
+          "after": "Deep forests are a prominent feature of the Archon landscape.",
+          "rationale": "Simplify abstract expression.",
+          "originalLine": 69,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Open plains constitute another significant feature of the Archon Territories.",
+          "after": "Open plains are another prominent feature of the Archon Territories.",
+          "rationale": "Use direct geographical description.",
+          "originalLine": 81,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "These castles constituted the foundations of its political organisation, which was characterised by an established racial hierarchy.",
+          "after": "These castles formed the foundations of its political organisation, which was characterised by an established racial hierarchy.",
+          "rationale": "Preserve relationship between castles and racial hierarchy.",
+          "originalLine": 153,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "It constitutes the principal geographical homeland of Gnomish civilisation.",
+          "after": "It is the principal geographical homeland of Gnomish civilisation.",
+          "rationale": "Keep cultural homeland distinct from political institution.",
+          "originalLine": 189,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Human settlements constitute an important component of the Archon Territories.",
+          "after": "Human settlements form an important part of the Archon Territories.",
+          "rationale": "Remove unnecessary abstraction without implying demographics.",
+          "originalLine": 225,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "The Archon Territories are landlocked. The Mesomaic buffer zone and mainland coastal territories separate the Sphere from the ocean.",
+        "Five broad geographical and socioeconomic regions characterise the Sphere. These are descriptive regional identities rather than legally defined administrative territories; their names do not establish boundaries or exclusive economic activities.",
+        "[Fornstein](/Galatonia/articles/fornstein/) is treated separately as the National Capital Territory. Its precise geographical location within the Sphere remains unspecified. The five regions do not constitute a fixed number of administrative territories, and no boundaries or settlement coordinates are assigned.",
+        "Former Castle cities retain an historical relationship to the Arkosian system of Clan seats, without inheriting hereditary governmental authority.",
+        "The catalogue is selective, not exhaustive.",
+        "It is not an additional layer of government.",
+        "Individual settlement ranks beyond the capital, the five major regional cities and the significant specialised settlements, together with exact locations, boundaries, founding dates and populations, remain unspecified.",
+        "The distinction describes urban functions rather than establishing a fixed population ranking or new tier of government.",
+        "legally enforced racial residential segregation is inconsistent with the Sphere's constitutional foundation.",
+        "socioeconomic problems persist.",
+        "Regional cultures reflect geography, history, economic activity and cultural exchange, not exclusive racial enclaves.",
+        "Mesomaic Matriarchy maintains mainland coastal possessions south of the Archon Territories.",
+        "No sovereign ocean ports or guaranteed foreign maritime access are established.",
+        "The corridors do not assign exact geographical routes, distances or new boundaries.",
+        "Its geographical proximity to Archon territory does not establish exclusive Archon ownership or administrative responsibility.",
+        "The Wall does not extend along the entire eastern boundary of the Archon Sphere.",
+        "[Archonian territorial government](/Galatonia/articles/archonian-territorial-government/) combines elected territorial assemblies and nationally appointed professional administrators. The general administrative levels are territories, districts and municipalities. Territorial Assemblies reflect regional population demographics subject to guaranteed minimum representation for qualifying minority communities. Fornstein constitutes a National Capital Territory directly answerable to national government with its own elected municipal council. Other subdivision names, numbers, boundaries and detailed powers remain unspecified; no new borders have been assigned to the regional atlas."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "311–375 A.Di.",
+          "title": "The Formation of the Arkos Empire",
+          "id": "event-076"
+        },
+        {
+          "date": "376–430 A.Di.",
+          "title": "The First Arkos Civil War",
+          "id": "event-082"
+        },
+        {
+          "date": "686–720 A.Di.",
+          "title": "The Second Arkos Civil War",
+          "id": "event-100"
+        },
+        {
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "id": "event-114"
+        },
+        {
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "id": "event-115"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "853–900 A.Di.",
+          "title": "The First Archonal Reforms",
+          "id": "event-117"
+        },
+        {
+          "date": "1756–1761 A.Di.",
+          "title": "The Intensification of Strategic Competition",
+          "id": "event-195"
+        }
+      ],
+      "withheld": [
+        "Exact forest ecology, terrain extent, historical and contemporary borders, wartime territorial changes, population proportions, industrial/agricultural centre locations, infrastructure, subdivisions, capital location and relationship between Arkos castles and administrative centres unspecified. No assumed identity between Arkos and Archon borders, military and civilian divisions, or exclusive Wall jurisdiction. Preserve master map boundaries and Mesomaic holdings."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 17,
+        "approvedRegionalRows": 10,
+        "approvedSettlementRows": 11,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source reviewed; six expression-only edits. Preserve five descriptive regions, ten regional table rows, eleven settlement entries, five major cities, five specialised settlements, constitutional hierarchy, exact historical references and all limits on geography."
+    },
+    {
+      "id": "fornstein",
+      "path": "src/content/articles/fornstein.md",
+      "baselineBlob": "5855bf4b0c85bb0bb23e632e3758ba06ddb1ae2a",
+      "reviewedBlob": "5855bf4b0c85bb0bb23e632e3758ba06ddb1ae2a",
+      "immutableER02Baseline": "5d983fdf436dc3d36106c81ef4d32cb7e15241ec",
+      "retainedVerbatim": true,
+      "passages": [],
+      "expansionProvenance": [
+        {
+          "source": "Author approvals and clarification, Phase VI AS02.5",
+          "decision": "Fornstein was created by the Imperial House in the middle to later imperial era to establish its own sphere of influence and political distinction from the increasingly monolithic Great Clans. It served as directly administered imperial capital and was retained as the capital of the Archon Sphere."
+        },
+        {
+          "source": "Author approval, AS02.15.3",
+          "decision": "Fornstein constitutes a National Capital Territory, directly answerable to national government, with its own elected municipal council."
+        },
+        {
+          "source": "Author approval, AS04.1 regional geography framework",
+          "decision": "Five descriptive geographical and socioeconomic regions: northern frontier, central heartland, western waterways, eastern highlands and southern territories, with approved characteristics. Fornstein treated separately as National Capital Territory. Settlement development covers the capital, former Castle cities, industrial settlements and rural communities; no fixed administrative territories, new borders, exact city positions or population figures inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
+          "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+          "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
+        },
+        {
+          "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+          "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        },
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+          "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        }
+      ],
+      "withheld": [
+        "Exact founding date, founding Matriarch, prior imperial seat, land acquisition, location, urban plan, named imperial institutions, modern institutional and building continuities remain unspecified. No Castle or Branch, transfer from Clan Veyrath, constitutional expansion or university foundation date inferred."
+      ],
+      "directHistoricalReferences": [
+        {
+          "id": "event-115",
+          "title": "The Great Settlement",
+          "date": "851 A.Di."
+        },
+        {
+          "id": "event-116",
+          "title": "The Foundation of the Archon Sphere",
+          "date": "852 A.Di."
+        }
+      ],
+      "consistencyReview": [
+        {
+          "topic": "Imperial foundation",
+          "before": "middle to later imperial period",
+          "after": "middle to later imperial period",
+          "decision": "retain verbatim",
+          "source": "imperial-house-of-arkos",
+          "assessment": "Imperial House's distinct centre of influence, not an abolition of Clan authority or restoration of dynastic privilege."
+        },
+        {
+          "topic": "Succession",
+          "before": "The continuation of the capital did not constitute continuation of the Imperial House's dynastic authority or of the imperial racial hierarchy.",
+          "after": "The continuation of the capital did not constitute continuation of the Imperial House's dynastic authority or of the imperial racial hierarchy.",
+          "decision": "retain verbatim",
+          "source": "archon-sphere",
+          "assessment": "851 Great Settlement; 852 foundation, without continuity of hereditary rule."
+        },
+        {
+          "topic": "National Capital Territory",
+          "before": "It is directly answerable to the national government while possessing its own elected municipal council.",
+          "after": "It is directly answerable to the national government while possessing its own elected municipal council.",
+          "decision": "retain verbatim",
+          "source": "archonian-territorial-government",
+          "assessment": "Separate from ordinary territorial framework; precise boundaries and powers unspecified."
+        },
+        {
+          "topic": "Regional identity",
+          "before": "The National Capital Territory is treated separately from the five broad geographical and socioeconomic identities",
+          "after": "The National Capital Territory is treated separately from the five broad geographical and socioeconomic identities",
+          "decision": "retain verbatim",
+          "source": "archon-territories",
+          "assessment": "No assigned location or additional administrative region."
+        },
+        {
+          "topic": "Districts",
+          "before": "descriptive neighbourhoods, not additional autonomous governmental subdivisions",
+          "after": "descriptive neighbourhoods, not additional autonomous governmental subdivisions",
+          "decision": "retain verbatim",
+          "source": "phase-6-urban-development.json",
+          "assessment": "Seven district types and three architectural layers retain exact approved table rows."
+        },
+        {
+          "topic": "Cultural identity",
+          "before": "These are not separate racial legal classes or governmental subdivisions.",
+          "after": "These are not separate racial legal classes or governmental subdivisions.",
+          "decision": "retain verbatim",
+          "source": "archonian-regional-cultures",
+          "assessment": "Metropolitan identity coexists with ancestral and regional affiliation."
+        },
+        {
+          "topic": "Urban transport",
+          "before": "exact individual routes remain unspecified.",
+          "after": "exact individual routes remain unspecified.",
+          "decision": "retain verbatim",
+          "source": "archonian-transportation-networks",
+          "assessment": "National hub without new route alignments or compulsory centralisation."
+        }
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allArticleBytesUnchanged": true,
+        "immutableER03Pilot": true,
+        "approvedDistrictRows": 7,
+        "approvedArchitecturalLayers": 3,
+        "ledgerSourceDecisionsPreserved": 11
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Fornstein source matches the immutable ER02 comparison baseline blob exactly. All approved expansion decisions remain unchanged. Seven thematic passage-level consistency decisions; preserve whole source and defer any visual hierarchy improvements to ER11."
+    }
+  ],
+  "atlasPreservation": {
+    "articleBlob": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "dataBlob": "f0c5b1e56bde5eab7bce5cf8673f0f1faba0f48f",
+    "implementationBlob": "e86543c69955a77816bf81da2b3f50c015a9fd3c",
+    "state": {
+      "map": null,
+      "markers": []
+    },
+    "worldGeographyProtectedPassagesPreserved": 12
+  },
+  "limitations": "Source review complete; exact-head CI and rendered acceptance mandatory. No new geography or lore; original approved map artwork remains unverified and uninstalled. All Phase V files, atlas, chronology, provenance ledgers, existing safeguards and presentation pilots untouched."
+}
