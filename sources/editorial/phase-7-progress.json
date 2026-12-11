@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 114,
-  "articlesRemaining": 320,
+  "articlesFullyReviewed": 119,
+  "articlesRemaining": 315,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -508,11 +508,16 @@
           "id": "ER08.1",
           "title": "Comparative military reference articles",
           "articles": 5,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-1-review.json",
           "sourceReviewedArticles": 5,
           "sourceChanges": 5,
-          "retainedPassages": 10
+          "retainedPassages": 10,
+          "head": "429f02014625a375241e89bfc029d1c8210fa61c",
+          "ci": 382,
+          "runId": 48848588607,
+          "visualArtifactId": 16555719969,
+          "acceptedArticles": 5
         },
         {
           "id": "ER08.2",
@@ -606,7 +611,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 0
+      "acceptedArticles": 5
     },
     {
       "id": "ER09",
@@ -640,8 +645,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.1 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER07 accepted; ER08.1 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "approvalGate": "ER08.1 accepted; verify acceptance-record CI and obtain checkpoint authorisation for ER08.2 before source edits; explicit production release approval required",
+  "visualReview": "ER03–ER07 and ER08.1 accepted; ER11 shared presentation polish outstanding",
   "articlesSourceReviewed": 119,
   "articlesEdited": 111
 }

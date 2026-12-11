@@ -680,5 +680,16 @@
       "disposition": "Preserve the index table verbatim at this checkpoint; clarify the institutional distinction during ER08.6–ER08.7 or ER11 under the relevant approved scope without changing canon."
     }
   ],
-  "limitations": "Source review complete; exact-head CI and rendered acceptance mandatory. Original complete military transcripts not independently recovered; withheld proposals remain withheld. All text outside ten nontechnical recorded passages preserved verbatim. No new operational or technical content. All original provenance ledgers, chronology, atlas, immutable presentation pilots and validation scripts untouched."
+  "limitations": "Five fictional reference articles accepted after nontechnical expression-only source review, successful exact-head CI and inspection of all 20 default views. Expanded views archived, not individually inspected. Original complete military transcripts not independently recovered; withheld proposals remain withheld. All text outside ten nontechnical recorded passages preserved verbatim. All original provenance ledgers, chronology, atlas, immutable presentation pilots and validation scripts untouched.",
+  "acceptance": {
+    "head": "429f02014625a375241e89bfc029d1c8210fa61c",
+    "ci": 382,
+    "runId": 48848588607,
+    "visualArtifactId": 16555719969,
+    "screenshots": 40,
+    "directlyInspected": 20,
+    "articles": 5,
+    "automatedBrowserChecks": "passed",
+    "note": "20 default views directly inspected in four contact sheets (1440px and 390px, both themes); 20 expanded views archived but not individually inspected. Manifest: 58 headings and six prose tables. No blocking default-view layout defects. ER08.1-F01 deferred."
+  }
 }
