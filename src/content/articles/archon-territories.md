@@ -9,7 +9,7 @@ infobox:
   "Principal terrain": "Deep forests, rolling hills and open plains"
   "Historical predecessor": "Arkos Empire"
   "Atlas colour": "Blue"
-  "Administrative subdivisions": "Unassigned"
+  "Administrative subdivisions": "Territories, districts and municipalities; boundaries unassigned"
   "Reference year": "1762 A.Di."
 related:
   - geography-of-the-known-world
@@ -33,6 +33,7 @@ related:
   - archon-maritime-forces
   - arkosian-castle-clans
   - fornstein
+  - archonian-territorial-government
 ---
 The **Archon Territories** encompass the central continental region administered by the Archon Sphere.
 
@@ -185,6 +186,8 @@ The Wall does not extend along the entire eastern boundary of the Archon Sphere.
 ## Administrative geography
 
 The Archon Territories are governed through the political institutions of the Archon Sphere.
+
+[Archonian territorial government](/Galatonia/articles/archonian-territorial-government/) combines elected territorial assemblies and nationally appointed professional administrators. The general administrative levels are territories, districts and municipalities. Territorial Assemblies reflect regional population demographics subject to guaranteed minimum representation for qualifying minority communities. Fornstein constitutes a National Capital Territory directly answerable to national government with its own elected municipal council. Other subdivision names, numbers, boundaries and detailed powers remain unspecified; no new borders have been assigned to the regional atlas.
 
 ## Cartographical representation
 

@@ -1,0 +1,21 @@
+{
+  "baseline": "735119d5e74fba67a10f5eb6f678fbe1371afeaf",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.16.2",
+      "decision": "Option C: independent Judicial Appointments Commission assesses candidates and maintains professional standards; directly appoints Municipal, District and Territorial Court of Appeal judges; nominates Supreme Court judges for Matriarch Council confirmation. Neither Archon nor Council may direct individual cases; judges cannot be dismissed solely for politically inconvenient rulings; formal judicial disciplinary proceedings for misconduct."
+    }
+  ],
+  "withheld": [
+    "Commission composition and selection procedures, qualifications, Supreme Court confirmation threshold, judicial tenure, racial representation and court composition, detailed removal and disciplinary procedures, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
+  ],
+  "newArticles": [],
+  "revisedArticles": [
+    "archonian-judiciary",
+    "matriarch-council",
+    "archonian-civilian-government",
+    "archon-sphere"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

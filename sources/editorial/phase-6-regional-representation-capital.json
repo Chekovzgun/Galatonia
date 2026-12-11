@@ -1,0 +1,26 @@
+{
+  "baseline": "26cc64b1b67039ebe9140a7379c340b7f4c120cc",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.15.2",
+      "decision": "Option C: regional demographic representation with guaranteed minimum representation for qualifying minority communities, rather than national uniform ratios."
+    },
+    {
+      "source": "Author approval, AS02.15.3",
+      "decision": "Fornstein constitutes a National Capital Territory, directly answerable to national government, with its own elected municipal council."
+    }
+  ],
+  "withheld": [
+    "Exact qualifying thresholds and seat formula, regional census/review arrangements, specific territorial and municipal appointments, fiscal and legislative powers, capital boundaries, special-status establishment date, municipal electoral rules, police liaison and judicial framework remain open. No invented demographic statistics or atlas changes."
+  ],
+  "newArticles": [],
+  "revisedArticles": [
+    "archonian-territorial-government",
+    "fornstein",
+    "archon-territories",
+    "archon-sphere",
+    "archonian-electoral-system"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

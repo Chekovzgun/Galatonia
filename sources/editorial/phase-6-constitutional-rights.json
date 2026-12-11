@@ -1,0 +1,127 @@
+{
+  "baseline": "a884d41a9c2e662b2007cba0ab54a1e8bb0a5d71",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS02.18 constitutional rights package",
+      "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+    }
+  ],
+  "rights": [
+    [
+      "Equality before the law",
+      "Equal legal standing regardless of race, ancestry or social class."
+    ],
+    [
+      "Personal liberty",
+      "Protection against arbitrary arrest and detention."
+    ],
+    [
+      "Freedom of expression",
+      "Right to express opinions, publish criticism and discuss government policy."
+    ],
+    [
+      "Freedom of religion",
+      "Right to practise, adopt, change or decline religious beliefs."
+    ],
+    [
+      "Peaceful assembly",
+      "Right to gather peacefully and participate in lawful demonstrations."
+    ],
+    [
+      "Freedom of association",
+      "Right to establish political, professional, religious and civic organisations."
+    ],
+    [
+      "Freedom of movement",
+      "Right to travel and reside within the Sphere, subject to lawful restrictions."
+    ],
+    [
+      "Property rights",
+      "Right to acquire, possess, inherit and transfer lawful property."
+    ],
+    [
+      "Personal privacy",
+      "Protection against arbitrary searches and surveillance."
+    ],
+    [
+      "Occupational freedom",
+      "Right to pursue lawful employment without racial caste restrictions."
+    ],
+    [
+      "Judicial protection",
+      "Access to independent courts and lawful remedies."
+    ],
+    [
+      "Political participation",
+      "Electoral participation according to established constitutional arrangements."
+    ]
+  ],
+  "emergency": [
+    [
+      "Declaration",
+      "Matriarch Council authorisation"
+    ],
+    [
+      "Duration",
+      "Temporary and subject to periodic renewal"
+    ],
+    [
+      "Executive responsibility",
+      "Implementation through the Archon and established institutions"
+    ],
+    [
+      "Judicial oversight",
+      "Retained during emergencies"
+    ],
+    [
+      "Emergency restrictions",
+      "Limited to measures necessary for the emergency"
+    ],
+    [
+      "Permanent constitutional changes",
+      "Cannot be enacted through emergency powers alone"
+    ]
+  ],
+  "prohibitions": [
+    "Torture",
+    "Arbitrary execution",
+    "Slavery",
+    "Restoration of hereditary racial caste privileges"
+  ],
+  "remedies": [
+    "Release from unlawful detention",
+    "Compensation where legally justified",
+    "Cessation of unlawful administrative action"
+  ],
+  "individualLegalEquality": true,
+  "communalRepresentationPreserved": true,
+  "lawfulBasisRequired": true,
+  "legitimatePublicPurposeRequired": true,
+  "judicialReviewRequired": true,
+  "criticismAloneSedition": false,
+  "religiousDifferencesAloneGroundForPersecution": false,
+  "publicPropertyAcquisitionCompensation": true,
+  "emergencyJudicialOversight": true,
+  "permanentConstitutionalChangeByEmergencyPowers": false,
+  "existingSupremeCourtThresholdsPreserved": true,
+  "capitalPunishmentPolicyResolved": false,
+  "newArticles": [
+    "constitutional-rights-of-the-archon-sphere"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "matriarch-council",
+    "archonian-judiciary",
+    "archonian-civilian-government",
+    "archonian-constabulary",
+    "directorate-of-state-intelligence",
+    "great-settlement",
+    "archonian-electoral-system",
+    "judicial-appointments-commission"
+  ],
+  "withheld": [
+    "Precise adoption dates, emergency declaration and renewal vote thresholds and duration, detailed statutory limits and procedures, individual remedy implementation, citizenship eligibility and legal identity, military justice, capital punishment and prison labour policy remain unresolved. Arbitrary execution prohibition does not determine the separate unresolved question of judicial capital punishment."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

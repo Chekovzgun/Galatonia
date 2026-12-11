@@ -1,0 +1,40 @@
+---
+title: "Archonian Commerce and Labour"
+summary: "The mixed market economy, enterprise forms and employment protections of the Archon Sphere."
+section: organisations
+status: canon
+infobox:
+  "Polity": "Archon Sphere"
+  "Department": "Commerce and Industry; Labour and Employment"
+related:
+  - archon-sphere
+  - archonian-civilian-government
+  - archonian-public-finance
+  - archonian-agriculture-and-resources
+  - archonian-public-infrastructure
+  - archonian-education-system
+  - archonian-research-institutions
+  - archonian-healthcare-and-welfare
+---
+The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed market economy in which private enterprise, cooperative production and selected public enterprises coexist. The Departments of Commerce and Industry and Labour and Employment within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) administer their respective economic and employment responsibilities.
+
+## Economic institutions
+
+| Participant | Role |
+| --- | --- |
+| Private enterprises | Manufacturing, commerce and services |
+| Cooperatives | Collective production and commercial activity |
+| Public enterprises | Selected infrastructure and essential services |
+| Trade associations | Professional and industrial representation |
+| Labour organisations | Collective representation and negotiation |
+| Government | Regulation, standards and public investment |
+
+These institutions operate alongside [Archonian Public Finance](/Galatonia/articles/archonian-public-finance/), [Archonian Agriculture and Resources](/Galatonia/articles/archonian-agriculture-and-resources/) and [Archonian Public Infrastructure](/Galatonia/articles/archonian-public-infrastructure/). Public investment does not require comprehensive state ownership.
+
+## Employment and industry
+
+Employment protections address working conditions, occupational safety, contractual disputes and discriminatory employment practices. Collective representation and negotiation form part of industrial relations. The [Archonian Education System](/Galatonia/articles/archonian-education-system/) and [Archonian Research Institutions](/Galatonia/articles/archonian-research-institutions/) support professional skills and scientific advancement within the wider civilian economy.
+
+Exact employment standards, industrial dispute procedures, ownership rules, economic statistics and historical implementation remain unspecified.
+
+Related institutional responsibilities include [Archonian Healthcare and Welfare](/Galatonia/articles/archonian-healthcare-and-welfare/).

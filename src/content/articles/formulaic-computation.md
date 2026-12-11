@@ -18,6 +18,7 @@ related:
   - magic-and-mana
   - archon-military-equipment
   - loretician-military-detection-systems
+  - archonian-research-institutions
 ---
 **Formulaic Computation** is an advanced application of [Formulaic Magic](/Galatonia/articles/formulaic-magic/) in which mana serves as a computational medium. The practice originated in the academic institutions of the Archon Sphere before spreading to other civilisations. It permits practitioners to undertake mathematical processing through mana manipulation, rather than relying exclusively on ordinary calculation.
 
@@ -69,3 +70,5 @@ Incorrect information supplied to the computational process can produce incorrec
 The practice therefore assists mathematical work without removing the need for subject knowledge, accurate information or interpretation.
 
 For the wider technological setting, see [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/) and [Magic and Mana of the Known World](/Galatonia/articles/magic-and-mana/).
+
+Formulaic magic is among the established fields of [Archonian Research Institutions](/Galatonia/articles/archonian-research-institutions/), alongside conventional engineering, mana research, industrial materials and Aux technologies.

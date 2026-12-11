@@ -1,0 +1,61 @@
+{
+  "baseline": "00338c0876513b2a5b8f54f52e35e10b9699225c",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.16.8",
+      "decision": "Option C: unified Supreme Court uses rotating five-judge appellate panels, one judge from each recognised racial community, with at least three affirmative votes for judgment; constitutional interpretation in plenary with quorum ten eligible judges including all five communities, at least eight affirmative votes for plenary judgment and ten to invalidate unconstitutional legislation. Chief Justice and Deputy Chief Justice elected internally by at least ten of fifteen judges, four-year leadership terms within existing twelve-year judicial appointments, different communities, equal voting weight and no casting vote. Chief presides and coordinates administration; Deputy assists and presides when necessary. Majority, concurring and dissenting opinions permitted; no direction of other judges' rulings by Chief or Council."
+    }
+  ],
+  "authorisedJudges": 15,
+  "leadershipElectionVotes": 10,
+  "leadershipTermYears": 4,
+  "underlyingJudicialTermYears": 12,
+  "leadershipDifferentCommunities": true,
+  "castingVote": false,
+  "ordinaryPanelSize": 5,
+  "judgesPerCommunityPerPanel": 1,
+  "ordinaryJudgmentVotes": 3,
+  "plenaryQuorum": 10,
+  "plenaryMinimumCommunities": 5,
+  "plenaryJudgmentVotes": 8,
+  "invalidationVotes": 10,
+  "permanentChambers": false,
+  "procedure": [
+    {
+      "matter": "Ordinary appellate panels",
+      "rule": "Five judges, one from each recognised racial community"
+    },
+    {
+      "matter": "Appellate judgment",
+      "rule": "At least three affirmative votes"
+    },
+    {
+      "matter": "Constitutional interpretation",
+      "rule": "Plenary proceedings"
+    },
+    {
+      "matter": "Plenary quorum",
+      "rule": "Ten eligible judges, including all five recognised racial communities"
+    },
+    {
+      "matter": "Plenary judgment",
+      "rule": "At least eight affirmative votes"
+    },
+    {
+      "matter": "Invalidation of unconstitutional legislation",
+      "rule": "At least ten affirmative votes"
+    }
+  ],
+  "withheld": [
+    "Supreme Court confirmation threshold, detailed recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, detailed discipline and removal, specific eligible commissioner nominating organisations, eligibility review administration, prosecutorial independence, civil rights, military justice, foundation dates and historical implementation remain open."
+  ],
+  "newArticles": [],
+  "revisedArticles": [
+    "archonian-judiciary",
+    "matriarch-council",
+    "archon-sphere",
+    "judicial-appointments-commission"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

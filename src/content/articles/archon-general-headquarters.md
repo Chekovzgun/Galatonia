@@ -38,6 +38,10 @@ related:
   - archon-military-honours-and-decorations
   - fornstein-defence-house
   - lorraine-voltrune
+  - archonian-civilian-government
+  - directorate-of-state-intelligence
+  - archonian-military-justice
+  - archonian-public-finance
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -57,6 +61,8 @@ A senior coordinating officer heads GHQ, appointed by the Matriarch Council on t
 
 The leadership of GHQ provides institutional coordination without replacing the authority of officers appointed to command particular formations. The organisation distinguishes military rank from appointment, and national administration from field command.
 
+The [civilian government](/Galatonia/articles/archonian-civilian-government/) is coordinated separately by the Executive Secretariat. General Headquarters remains accountable to the Council through the Archon and is not subordinated to a conventional Department of Defence. The [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state-intelligence/) performs separate civilian national security intelligence; GHQ retains military intelligence responsibilities.
+
 ## Institutional responsibilities
 
 | Responsibility | Scope |
@@ -72,11 +78,15 @@ The leadership of GHQ provides institutional coordination without replacing the 
 | Financial administration | Preparation of resource requirements and oversight of authorised expenditure. |
 | Administrative inspection | Review of compliance with institutional standards and approved personnel establishments. |
 
+Public auditing under [Archonian Public Finance](/Galatonia/articles/archonian-public-finance/) includes military expenditure without transferring military command or procurement responsibilities from General Headquarters.
+
 ## Functional administration
 
 The headquarters' work is divided by responsibility rather than by the creation of a separate permanent field formation for each function. Personnel administration encompasses officer assessment, appointments, records and professional standards. Doctrine and education encompass the review of military practices and institutional training requirements. Readiness and mobilisation concern the maintenance and expansion of the military establishment. Procurement and financial administration concern equipment requirements, contracts and expenditure within authorised resources. Administrative inspection reviews institutional compliance and reports deficiencies. Inter-service coordination reconciles the requirements of the three branches and presents common defence assessments to the government.
 
 These functions may be grouped or subdivided as institutional requirements change. They do not imply a fixed number of directorates or a prescribed peacetime personnel strength. GHQ retains responsibility for common institutional standards while service authorities administer branch-specific matters.
+
+General Headquarters administers military judicial resources under [Archonian military justice](/Galatonia/articles/archonian-military-justice/), without authority to direct verdicts, reverse lawful judgments or interfere with judicial proceedings. Military law is established by the Matriarch Council.
 
 ## Recruitment and officer education
 

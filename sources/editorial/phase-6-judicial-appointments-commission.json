@@ -1,0 +1,70 @@
+{
+  "baseline": "fb0f96c41279be87bcd083c65b573656ce66f162",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.16.5",
+      "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
+    }
+  ],
+  "professionalSeats": [
+    {
+      "category": "Serving or former judges",
+      "seats": 5
+    },
+    {
+      "category": "Legal practitioners",
+      "seats": 5
+    },
+    {
+      "category": "Legal scholars",
+      "seats": 3
+    },
+    {
+      "category": "Independent civic representatives",
+      "seats": 2
+    }
+  ],
+  "communitySeats": [
+    {
+      "community": "Humans",
+      "seats": 3,
+      "share": 20
+    },
+    {
+      "community": "Ordinary Elves",
+      "seats": 3,
+      "share": 20
+    },
+    {
+      "community": "High Elves",
+      "seats": 3,
+      "share": 20
+    },
+    {
+      "community": "Dwarves",
+      "seats": 3,
+      "share": 20
+    },
+    {
+      "community": "Gnomes",
+      "seats": 3,
+      "share": 20
+    }
+  ],
+  "termYears": 6,
+  "renewable": false,
+  "withheld": [
+    "Commissioner nomination and appointment mechanism, detailed qualifications, chairmanship, voting, vacancy and staggering procedures, removal and detailed disciplinary powers, Supreme Court confirmation threshold and leadership, court procedures, civil rights, military justice, founding date and historical stages remain open."
+  ],
+  "newArticles": [
+    "judicial-appointments-commission"
+  ],
+  "revisedArticles": [
+    "archonian-judiciary",
+    "matriarch-council",
+    "archon-sphere",
+    "archonian-civilian-government"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

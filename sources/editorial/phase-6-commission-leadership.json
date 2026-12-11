@@ -1,0 +1,53 @@
+{
+  "baseline": "6e1cbc84f1beb04b771f9cf94754f0f154ab07a5",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.16.7",
+      "decision": "Option C: Commission internally elects Chief and Deputy Chief Commissioners from existing fifteen members, three-year leadership terms within six-year non-renewable membership, different racial communities, one vote each and no casting vote. Ordinary administrative decisions require 8 of 15; subordinate judicial appointments/promotions, Supreme Court nominations, serious misconduct referrals and leadership elections require 10 of 15. Quorum ten eligible commissioners including at least one from each of five recognised communities; recusals and vacancies do not reduce thresholds. Permanent non-voting Secretariat handles records, examinations, applications and correspondence; Chief coordinates without unilateral appointment authority."
+    }
+  ],
+  "authorisedMembers": 15,
+  "leadershipTermYears": 3,
+  "underlyingMembershipTermYears": 6,
+  "leadershipDifferentCommunities": true,
+  "votesPerMember": 1,
+  "castingVote": false,
+  "thresholds": [
+    {
+      "decision": "Ordinary administrative decisions",
+      "votes": 8
+    },
+    {
+      "decision": "Subordinate judicial appointments and promotions",
+      "votes": 10
+    },
+    {
+      "decision": "Supreme Court nominations",
+      "votes": 10
+    },
+    {
+      "decision": "Serious misconduct referrals",
+      "votes": 10
+    },
+    {
+      "decision": "Election of Commission leadership",
+      "votes": 10
+    }
+  ],
+  "quorum": 10,
+  "minimumEligiblePerCommunity": 1,
+  "thresholdsReducedByVacancyOrRecusal": false,
+  "secretariatVoting": false,
+  "withheld": [
+    "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, leadership succession and re-election arrangements, vacancies, staggering, lawful removal and detailed disciplinary powers, Supreme Court confirmation threshold and leadership, court procedures, civil rights, military justice, foundation date and historical stages remain open."
+  ],
+  "newArticles": [],
+  "revisedArticles": [
+    "judicial-appointments-commission",
+    "archonian-judiciary",
+    "matriarch-council",
+    "archon-sphere"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

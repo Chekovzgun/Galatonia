@@ -2412,3 +2412,463 @@ assert.equal(as02141.outcomes.filter(x=>x.fate.startsWith('Survived')).length,6)
 assert.equal(as02141.outcomes.filter(x=>x.fate==='Dissolved').length,6);
 for(const x of as02141.outcomes) assert.ok(as02141Article.includes('| Clan '+x.clan+' | '+x.fate+' |'));
 assert.match(as02141Article,/did not imply extermination/);
+
+// AS02.14.2 — approved mixed representation and strict ratios; no proposed figures.
+const as02142=await sourceArticle('matriarch-council');
+assert.match(as02142,/mixed territorial and community representation/);
+assert.match(as02142,/strict racial ratios/);
+// Exact allocations subsequently approved under delegated authority (AS02.14.3).
+assert.match(as02142,/120 ordinary voting councillors/);
+
+// AS02.14.3 — validate exact allocations, thresholds and source agreement.
+const as02143=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-electoral-system.json',import.meta.url),'utf8'));
+const as02143Article=await sourceArticle('archonian-electoral-system');
+assert.equal(as02143.allocation.reduce((s,r)=>s+r.total,0),120);
+assert.equal(as02143.allocation.reduce((s,r)=>s+r.territorial,0),80);
+assert.equal(as02143.allocation.reduce((s,r)=>s+r.community,0),40);
+assert.equal(as02143.allocation.reduce((s,r)=>s+r.share,0),100);
+for(const r of as02143.allocation){assert.equal(r.total,r.territorial+r.community);assert.equal(r.total*100/120,r.share);assert.equal(r.territorial*100/80,r.share);assert.equal(r.community*100/40,r.share);const row='| '+r.people+' | '+r.territorial+' | '+r.community+' | '+r.total+' | '+r.share+'% |';assert.ok(as02143Article.includes(row));assert.ok(as02142.includes(row));}
+assert.match(as02142,/at least 61 affirmative votes/);
+assert.match(as02142,/at least 80 affirmative votes/);
+assert.match(as02142,/no ordinary vote, casting vote or unilateral legislative veto/);
+assert.match(as02143Article,/No Great Clan or other family possesses hereditary representation/);
+
+// AS02.14.4 — approved civilian structure and preserved military distinction.
+const as02144=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-civilian-government.json',import.meta.url),'utf8'));
+const as02144Gov=await sourceArticle('archonian-civilian-government');
+const as02144Service=await sourceArticle('archonian-civil-service');
+assert.equal(as02144.departments.length,11);
+assert.equal(new Set(as02144.departments.map(x=>x.name)).size,11);
+for(const d of as02144.departments)assert.ok(as02144Gov.includes('| '+d.name+' | '+d.responsibilities+' |'));
+assert.match(as02144Gov,/no separate conventional Department of Defence/);
+assert.match(as02144Gov,/not serving members of the Matriarch Council/);
+assert.match(as02144Service,/no racial restrictions or hereditary entitlement/);
+
+// AS02.14.6 — distinguish police representation objectives from binding electoral allocations.
+const as02146=await sourceArticle('archonian-constabulary');
+assert.match(as02146,/Since its inception/);
+assert.match(as02146,/Humans constitute a substantial proportion/);
+assert.match(as02146,/distributing personnel of different peoples across its establishments/);
+assert.match(as02146,/No particular numerical target or achieved ratio/);
+
+// AS02.14.7–9 — unified policing and distinct wartime civilian intelligence institution.
+const as02149=await sourceArticle('directorate-of-state-intelligence');
+assert.match(as02146,/unified national police institution with decentralised regional commands/);
+assert.match(as02146,/Municipalities do not maintain independent police forces/);
+assert.match(as02149,/1274–1282 A.Di./);
+assert.match(as02149,/no ordinary arrest powers/);
+assert.match(as02149,/No direct institutional or personnel succession/);
+assert.match(as02149,/without a prescribed racial ratio/);
+
+// AS02.15.1 — preserve the approved mixed territorial model without inventing subdivisions.
+const as02151=await sourceArticle('archonian-territorial-government');
+assert.match(as02151,/elected territorial assemblies with nationally appointed professional administrators/);
+assert.match(as02151,/Regional assemblies do not possess independent sovereignty/);
+assert.match(as02151,/number, names and boundaries of these subdivisions/);
+assert.match(as02151,/\| Territories \|/);
+assert.match(as02151,/\| Districts \|/);
+assert.match(as02151,/\| Municipalities \|/);
+
+// AS02.15.2–3 — regional safeguards and distinct capital administration.
+assert.match(as02151,/guaranteeing minimum representation to qualifying minority communities/);
+assert.match(as02151,/do not automatically reproduce the national Matriarch Council/);
+assert.match(as02151,/National Capital Territory outside the ordinary territorial framework/);
+const as02153=await sourceArticle('fornstein');
+assert.match(as02153,/Fornstein constitutes the National Capital Territory/);
+assert.match(as02153,/its own elected municipal council/);
+
+// AS02.16.1 — independent unified judiciary and constitutional authority.
+const as02161=await sourceArticle('archonian-judiciary');
+const as02161Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-judiciary.json',import.meta.url),'utf8'));
+assert.match(as02161,/independent unified national court system/);
+for(const court of ['Supreme Court','Territorial Courts of Appeal','District Courts','Municipal Courts']) assert.ok(as02161.includes('| '+court+' |'));
+assert.match(as02161,/reviews government action against constitutional requirements/);
+assert.match(as02161,/does not exercise adjudicative authority/);
+assert.equal(as02161Record.masterTimelineChanges,0);
+assert.equal(as02161Record.atlasChanges,0);
+for(const id of as02161Record.revisedArticles) assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-judiciary/'));
+
+// AS02.16.2 — professional appointments, confirmation and independence.
+const as02162Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-judicial-appointments.json',import.meta.url),'utf8'));
+assert.match(as02161,/independent Judicial Appointments Commission assesses candidates/);
+assert.match(as02161,/directly appoints judges of the Municipal Courts, District Courts and Territorial Courts of Appeal/);
+assert.match(as02161,/nominated by the Commission and confirmed by the Matriarch Council/);
+assert.match(as02161,/Neither the Archon nor the Matriarch Council may direct judges in individual cases/);
+assert.match(as02161,/cannot be removed solely because their rulings are politically inconvenient/);
+assert.match(as02161,/Judicial misconduct is subject to formal disciplinary proceedings/);
+for(const id of as02162Record.revisedArticles)assert.match(await sourceArticle(id),/Judicial Appointments Commission/);
+assert.equal(as02162Record.masterTimelineChanges,0);
+assert.equal(as02162Record.atlasChanges,0);
+
+// AS02.16.3 — mixed professional judicial tenure.
+const as02163Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-judicial-tenure.json',import.meta.url),'utf8'));
+for(const court of ['Municipal Courts','District Courts','Territorial Courts of Appeal']) assert.ok(as02161.includes('| '+court+' | Continuing professional appointment |'));
+assert.ok(as02161.includes('| Supreme Court | Twelve-year non-renewable term |'));
+assert.match(as02161,/single twelve-year non-renewable term regardless of race or natural lifespan/);
+assert.match(as02161,/Former Supreme Court judges may return to subordinate judicial service, pursue legal scholarship or retire/);
+for(const id of as02163Record.revisedArticles)assert.match(await sourceArticle(id),/twelve-year non-renewable term/);
+assert.equal(as02163Record.masterTimelineChanges,0);
+assert.equal(as02163Record.atlasChanges,0);
+
+// AS02.16.4 — equal constitutional representation and professional merit.
+const as02164Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-judicial-representation.json',import.meta.url),'utf8'));
+assert.equal(as02164Record.supremeCourtSeats.length,5);
+assert.equal(new Set(as02164Record.supremeCourtSeats.map(x=>x.community)).size,5);
+assert.equal(as02164Record.supremeCourtSeats.reduce((n,x)=>n+x.seats,0),15);
+for(const row of as02164Record.supremeCourtSeats){assert.equal(row.seats,3);assert.equal(row.share,20);assert.ok(as02161.includes('| '+row.community+' | 3 | 20% |'));}
+assert.match(as02161,/equal judicial authority irrespective of ancestry/);
+assert.match(as02161,/not delegates or political representatives of their racial communities/);
+assert.match(as02161,/merit-based without mandatory numerical quotas/);
+assert.match(as02161,/Judicial Appointments Commission must include all five recognised communities/);
+for(const id of as02164Record.revisedArticles)assert.match(await sourceArticle(id),/fifteen judges|fifteen seats/);
+assert.equal(as02164Record.masterTimelineChanges,0);
+assert.equal(as02164Record.atlasChanges,0);
+
+// AS02.16.5 — mixed professional Commission with concurrent equal community representation.
+const as02165=await sourceArticle('judicial-appointments-commission');
+const as02165Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-judicial-appointments-commission.json',import.meta.url),'utf8'));
+assert.equal(as02165Record.professionalSeats.length,4);
+assert.equal(as02165Record.professionalSeats.reduce((n,x)=>n+x.seats,0),15);
+assert.deepEqual(as02165Record.professionalSeats.map(x=>x.seats),[5,5,3,2]);
+for(const row of as02165Record.professionalSeats)assert.ok(as02165.includes('| '+row.category+' | '+row.seats+' |'));
+assert.equal(as02165Record.communitySeats.length,5);
+assert.equal(as02165Record.communitySeats.reduce((n,x)=>n+x.seats,0),15);
+for(const row of as02165Record.communitySeats){assert.equal(row.seats,3);assert.equal(row.share,20);assert.ok(as02165.includes('| '+row.community+' | 3 | 20% |'));}
+assert.equal(as02165Record.termYears,6);
+assert.equal(as02165Record.renewable,false);
+assert.match(as02165,/six-year non-renewable terms/);
+assert.match(as02165,/refers serious cases to an independent disciplinary process/);
+assert.match(as02165,/cannot concurrently serve as commissioners/);
+assert.match(as02165,/cannot participate in decisions concerning their own judicial appointments/);
+assert.match(as02165,/cannot direct court rulings, reverse judicial decisions or determine the outcome of individual cases/);
+for(const id of as02165Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/judicial-appointments-commission/'));
+assert.equal(as02165Record.masterTimelineChanges,0);
+assert.equal(as02165Record.atlasChanges,0);
+
+// AS02.16.6 — distributed nominations and constitutional confirmation.
+const as02166Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-commissioner-appointments.json',import.meta.url),'utf8'));
+assert.equal(as02166Record.nominatingAuthorities.length,4);
+assert.deepEqual(as02166Record.nominatingAuthorities.map(x=>x.seats),[5,5,3,2]);
+assert.equal(as02166Record.nominatingAuthorities.reduce((n,x)=>n+x.seats,0),15);
+for(const row of as02166Record.nominatingAuthorities)assert.ok(as02165.includes('| '+row.authority+' | '+row.seats+' |'));
+assert.equal(as02166Record.confirmationVotes,80);
+assert.equal(as02166Record.authorisedCouncilSeats,120);
+assert.match(as02165,/professional and racial allocations are satisfied concurrently/);
+assert.match(as02165,/at least 80 affirmative votes from the 120 authorised voting seats/);
+assert.match(as02165,/Council cannot substitute its own candidates/);
+assert.match(as02165,/Rejected nominations are returned to the relevant nominating institutions/);
+assert.match(as02165,/individual professional capacity/);
+assert.match(as02165,/Neither the Council nor the nominating institutions may recall commissioners at discretion/);
+for(const id of as02166Record.revisedArticles){const article=await sourceArticle(id);assert.match(article,/80/);assert.match(article,/120/);}
+assert.equal(as02166Record.masterTimelineChanges,0);
+assert.equal(as02166Record.atlasChanges,0);
+
+// AS02.16.7 — internal elective leadership, fixed thresholds and inclusive quorum.
+const as02167Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-commission-leadership.json',import.meta.url),'utf8'));
+assert.equal(as02167Record.authorisedMembers,15);
+assert.equal(as02167Record.leadershipTermYears,3);
+assert.equal(as02167Record.underlyingMembershipTermYears,6);
+assert.equal(as02167Record.leadershipDifferentCommunities,true);
+assert.equal(as02167Record.votesPerMember,1);
+assert.equal(as02167Record.castingVote,false);
+assert.deepEqual(as02167Record.thresholds.map(x=>x.votes),[8,10,10,10,10]);
+for(const row of as02167Record.thresholds)assert.ok(as02165.includes('| '+row.decision+' | '+row.votes+' of 15 |'));
+assert.equal(as02167Record.quorum,10);
+assert.equal(as02167Record.minimumEligiblePerCommunity,1);
+assert.equal(as02167Record.thresholdsReducedByVacancyOrRecusal,false);
+assert.equal(as02167Record.secretariatVoting,false);
+assert.match(as02165,/elect a Chief Commissioner and Deputy Chief Commissioner from within their fifteen-member establishment/);
+assert.match(as02165,/three-year leadership terms without extending their underlying six-year non-renewable membership/);
+assert.match(as02165,/Chief and Deputy must belong to different recognised racial communities/);
+assert.match(as02165,/Chief Commissioner has no casting vote/);
+assert.match(as02165,/without unilateral judicial appointment authority/);
+assert.match(as02165,/Quorum requires ten eligible commissioners, including at least one from each of the five recognised racial communities/);
+assert.match(as02165,/Recusals and vacancies do not reduce the required affirmative voting thresholds/);
+assert.match(as02165,/permanent non-voting Secretariat/);
+for(const id of as02167Record.revisedArticles)assert.match(await sourceArticle(id),/three-year leadership terms/);
+assert.equal(as02167Record.masterTimelineChanges,0);
+assert.equal(as02167Record.atlasChanges,0);
+
+// AS02.16.8 — flexible appellate panels and constitutional plenary.
+const as02168Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-supreme-court-procedure.json',import.meta.url),'utf8'));
+assert.equal(as02168Record.authorisedJudges,15);
+assert.equal(as02168Record.leadershipElectionVotes,10);
+assert.equal(as02168Record.leadershipTermYears,4);
+assert.equal(as02168Record.underlyingJudicialTermYears,12);
+assert.equal(as02168Record.leadershipDifferentCommunities,true);
+assert.equal(as02168Record.castingVote,false);
+assert.equal(as02168Record.ordinaryPanelSize,5);
+assert.equal(as02168Record.judgesPerCommunityPerPanel,1);
+assert.equal(as02168Record.ordinaryJudgmentVotes,3);
+assert.equal(as02168Record.plenaryQuorum,10);
+assert.equal(as02168Record.plenaryMinimumCommunities,5);
+assert.equal(as02168Record.plenaryJudgmentVotes,8);
+assert.equal(as02168Record.invalidationVotes,10);
+assert.equal(as02168Record.permanentChambers,false);
+for(const row of as02168Record.procedure)assert.ok(as02161.includes('| '+row.matter+' | '+row.rule+' |'));
+assert.match(as02161,/elects a Chief Justice and Deputy Chief Justice from among its fifteen judges/);
+assert.match(as02161,/at least ten affirmative votes of the fifteen judges/);
+assert.match(as02161,/four-year leadership terms within their existing twelve-year judicial appointments/);
+assert.match(as02161,/must belong to different recognised racial communities/);
+assert.match(as02161,/Neither possesses greater judicial voting weight or a casting vote/);
+assert.match(as02161,/rotating five-judge panels/);
+assert.match(as02161,/rather than permanent appellate and constitutional chambers/);
+assert.match(as02161,/majority, concurring and dissenting opinions/);
+assert.match(as02161,/Neither the Chief Justice nor the Matriarch Council may dictate the content of another judge's ruling/);
+for(const id of as02168Record.revisedArticles)assert.match(await sourceArticle(id),/four-year leadership terms/);
+assert.equal(as02168Record.masterTimelineChanges,0);
+assert.equal(as02168Record.atlasChanges,0);
+
+// AS02.16.9 — independent disciplinary adjudication and confirmation/removal safeguards.
+const as02169Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-judicial-discipline.json',import.meta.url),'utf8'));
+assert.equal(as02169Record.commissionSeats,15);
+assert.equal(as02169Record.nominationVotes,10);
+assert.equal(as02169Record.referralVotes,10);
+assert.equal(as02169Record.councilSeats,120);
+assert.equal(as02169Record.confirmationVotes,80);
+assert.equal(as02169Record.removalVotes,80);
+assert.equal(as02169Record.tribunalPriorDeterminationAndRecommendation,true);
+assert.equal(as02169Record.subordinateDecisionsBinding,true);
+for(const ground of as02169Record.grounds)assert.ok(as02161.includes('| '+ground+' |'));
+assert.match(as02161,/Nomination requires at least ten affirmative votes of the fifteen authorised commissioners; confirmation requires at least 80 affirmative votes/);
+assert.match(as02161,/refers serious cases to the tribunal with at least ten affirmative votes/);
+assert.match(as02161,/disciplinary decisions concerning subordinate judges are binding/);
+assert.match(as02161,/Council cannot independently remove a Supreme Court judge without that prior determination and recommendation/);
+assert.match(as02161,/An unpopular judgment, political disagreement or a ruling against the government does not constitute grounds for removal/);
+for(const id of as02169Record.revisedArticles){const article=await sourceArticle(id);assert.match(article,/Independent Judicial Disciplinary Tribunal/);assert.match(article,/80 affirmative/);}
+assert.equal(as02169Record.masterTimelineChanges,0);
+assert.equal(as02169Record.atlasChanges,0);
+
+// AS02.16.10 — permanent registry and convened disciplinary panels.
+const as021610=await sourceArticle('independent-judicial-disciplinary-tribunal');
+const as021610Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-disciplinary-tribunal.json',import.meta.url),'utf8'));
+assert.equal(as021610Record.panelSize,5);
+assert.equal(as021610Record.adjudicatorsPerCommunity,1);
+assert.equal(as021610Record.randomSelection,true);
+assert.equal(as021610Record.ordinaryDeterminationVotes,3);
+assert.equal(as021610Record.removalVotes,4);
+assert.equal(as021610Record.registryAdjudicative,false);
+assert.match(as021610,/independent roster of qualified former judges and legal professionals/);
+assert.match(as021610,/five adjudicators, one from each recognised racial community/);
+assert.match(as021610,/selected randomly from eligible roster members, subject to conflicts of interest/);
+assert.match(as021610,/Political officeholders, serving Judicial Commissioners and investigators involved in the case are ineligible/);
+assert.match(as021610,/legal representation, examination of evidence and an opportunity to respond to allegations/);
+assert.match(as021610,/Registry performs administrative functions only and cannot determine disciplinary outcomes/);
+assert.ok(as021610.includes('| Ordinary disciplinary determination | 3 of 5 |'));
+assert.ok(as021610.includes('| Removal or recommendation for removal | 4 of 5 |'));
+assert.match(as021610,/at least 80 affirmative votes from the 120 authorised voting seats/);
+for(const id of as021610Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/independent-judicial-disciplinary-tribunal/'));
+assert.equal(as021610Record.masterTimelineChanges,0);
+assert.equal(as021610Record.atlasChanges,0);
+
+// AS02.17.1 — administratively situated and professionally independent public prosecution.
+const as02171=await sourceArticle('archonian-public-prosecution-service');
+const as02171Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-public-prosecution.json',import.meta.url),'utf8'));
+assert.equal(as02171Record.administrativeDepartment,'Department of Justice');
+assert.equal(as02171Record.professionalHead,'Director of Public Prosecutions');
+assert.equal(as02171Record.professionalIndependence,true);
+assert.equal(as02171Record.mandatoryRacialQuotas,false);
+assert.equal(as02171Record.politicalCaseDirection,false);
+assert.equal(as02171Record.offices.length,3);
+for(const row of as02171Record.offices)assert.ok(as02171.includes('| '+row.office+' | '+row.role+' |'));
+assert.match(as02171,/Administratively situated within the Department of Justice, it exercises professional independence in individual criminal proceedings/);
+assert.match(as02171,/professional qualifications and merit/);
+assert.match(as02171,/balanced racial representation without mandatory numerical quotas/);
+assert.match(as02171,/cannot order the prosecution or discontinuation of an individual criminal case for political purposes/);
+assert.match(as02171,/determines whether criminal charges are justified/);
+assert.match(as02171,/Determines guilt and imposes lawful sentences/);
+assert.match(as02171,/Administer sentences and rehabilitation/);
+for(const id of as02171Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-public-prosecution-service/'));
+assert.equal(as02171Record.masterTimelineChanges,0);
+assert.equal(as02171Record.atlasChanges,0);
+
+// AS02.17.2 — protected Director appointment and prosecutorial accountability.
+const as02172Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-director-public-prosecutions.json',import.meta.url),'utf8'));
+assert.equal(as02172Record.termYears,8);
+assert.equal(as02172Record.renewable,false);
+assert.equal(as02172Record.confirmationVotes,80);
+assert.equal(as02172Record.authorisedCouncilSeats,120);
+assert.equal(as02172Record.concurrentPoliticalOffice,false);
+assert.equal(as02172Record.unilateralExecutiveDismissal,false);
+assert.equal(as02172Record.politicalDisagreementGroundForRemoval,false);
+assert.equal(as02172Record.judicialReview,true);
+assert.match(as02171,/protected senior constitutional appointment within the civilian government, distinct from the judiciary/);
+assert.match(as02171,/at least 80 affirmative votes from the 120 authorised voting seats/);
+assert.ok(as02171.includes('| Term | Eight years, non-renewable |'));
+assert.ok(as02171.includes('| Racial eligibility | All recognised racial communities |'));
+assert.ok(as02171.includes('| Concurrent political office | Prohibited |'));
+assert.ok(as02171.includes('| Grounds for removal | Established misconduct or permanent incapacity |'));
+assert.match(as02171,/Archon and Secretary of Justice cannot unilaterally dismiss the Director/);
+assert.match(as02171,/Political disagreement does not constitute grounds for removal/);
+assert.match(as02171,/both incriminating and exculpatory evidence/);
+assert.match(as02171,/must not be initiated solely on political instructions/);
+assert.match(as02171,/subject to lawful judicial review/);
+assert.match(as02171,/institutional performance and administrative reports to the Department of Justice and Matriarch Council/);
+assert.match(as02171,/Neither institution may use its oversight authority to dictate the outcome of an individual criminal case/);
+assert.ok((await sourceArticle('matriarch-council')).includes('/Galatonia/articles/archonian-public-prosecution-service/'));
+assert.equal(as02172Record.masterTimelineChanges,0);
+assert.equal(as02172Record.atlasChanges,0);
+
+// AS02.17.3 — professional criminal adjudication and fundamental trial safeguards.
+const as02173Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-criminal-trial-procedures.json',import.meta.url),'utf8'));
+assert.equal(as02173Record.approvedOption,'A');
+assert.equal(as02173Record.professionalJudicialAdjudication,true);
+assert.equal(as02173Record.citizenJuries,false);
+assert.equal(as02173Record.verdictAuthority,'Qualified judges');
+assert.equal(as02173Record.sentencingAuthority,'Qualified judges');
+assert.equal(as02173Record.burdenOfProof,'Beyond reasonable doubt');
+assert.equal(as02173Record.safeguards.length,7);
+for(const safeguard of as02173Record.safeguards)assert.ok(as02161.includes('- '+safeguard+'.'));
+assert.match(as02161,/Qualified judges determine guilt and impose lawful sentences/);
+assert.match(as02161,/does not employ citizen juries/);
+assert.match(as02171,/professional judicial adjudication without citizen juries/);
+assert.match(as02171,/burden of proving guilt beyond reasonable doubt/);
+for(const id of as02173Record.revisedArticles)assert.match(await sourceArticle(id),/(?:without|does not employ) citizen juries/);
+assert.equal(as02173Record.masterTimelineChanges,0);
+assert.equal(as02173Record.atlasChanges,0);
+
+// AS02.17.4 — uniform law with individualised sentencing.
+const as02174Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-criminal-sentencing.json',import.meta.url),'utf8'));
+assert.equal(as02174Record.approvedOption,'C');
+assert.equal(as02174Record.uniformStatutoryFramework,true);
+assert.equal(as02174Record.individualisedJudicialDiscretion,true);
+assert.equal(as02174Record.raceAloneAggravatingOrMitigating,false);
+assert.equal(as02174Record.raceBasedSentencingTables,false);
+assert.equal(as02174Record.reasonedSentences,true);
+assert.equal(as02174Record.appellateReview,true);
+assert.equal(as02174Record.independentNonjudicialSentenceIncrease,false);
+assert.equal(as02174Record.objectives.length,5);
+assert.equal(as02174Record.sentences.length,7);
+for(const row of [...as02174Record.objectives,...as02174Record.sentences])assert.ok(as02161.includes('| '+row.name+' | '+row.purpose+' |'));
+assert.match(as02161,/Race alone cannot constitute an aggravating or mitigating circumstance/);
+assert.match(as02161,/Separate race-based sentencing tables are not employed/);
+assert.match(as02161,/Judges must provide reasons for their sentences/);
+assert.match(as02161,/Neither prosecutors nor correctional authorities may independently increase a judicial sentence/);
+for(const id of as02174Record.revisedArticles)assert.match(await sourceArticle(id),/uniform statutory sentencing framework applicable to all races/);
+assert.equal(as02174Record.masterTimelineChanges,0);
+assert.equal(as02174Record.atlasChanges,0);
+
+// AS02.17.5 — differentiated national correctional establishment.
+const as02175=await sourceArticle('archonian-correctional-service');
+const as02175Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-correctional-service.json',import.meta.url),'utf8'));
+assert.equal(as02175Record.approvedOption,'C');
+assert.equal(as02175Record.administrativeAuthority,'Department of Justice');
+assert.equal(as02175Record.head,'Commissioner of Corrections');
+assert.equal(as02175Record.unifiedNationalInstitution,true);
+assert.equal(as02175Record.judicialOversight,true);
+assert.equal(as02175Record.functions.length,4);
+assert.equal(as02175Record.classifications.length,5);
+for(const row of [...as02175Record.functions,...as02175Record.classifications])assert.ok(as02175.includes('| '+row.name+' | '+row.purpose+' |'));
+assert.equal(as02175Record.raceAloneOrdinarilyDeterminesSegregation,false);
+assert.equal(as02175Record.physiologicalAccommodation,true);
+assert.equal(as02175Record.remandOrdinarilySeparate,true);
+assert.equal(as02175Record.independentSentenceExtension,false);
+assert.equal(as02175Record.torturePermitted,false);
+assert.equal(as02175Record.deliberateDeprivationOfEssentialMedicalCarePermitted,false);
+assert.match(as02175,/ordinary departmental administrative authority/);
+assert.match(as02175,/oversight of the lawfulness of detention and the execution of sentences/);
+assert.match(as02175,/Prisoners are not ordinarily segregated by race alone/);
+assert.match(as02175,/appropriate nutrition, accommodation, medical treatment and physical infrastructure/);
+assert.match(as02175,/legally presumed innocent and are ordinarily accommodated separately from convicted prisoners/);
+assert.match(as02175,/Correctional officers cannot independently extend judicial sentences/);
+assert.match(as02175,/Torture and deliberate deprivation of essential medical care are prohibited/);
+assert.match(as02175,/Education, vocational training and supervised work may form part of rehabilitation/);
+assert.match(as02175,/Prisoners retain access to lawful judicial proceedings concerning their detention/);
+assert.match(as02175,/recruited on professional merit, with a commitment towards balanced racial representation/);
+for(const id of as02175Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-correctional-service/'));
+assert.equal(as02175Record.masterTimelineChanges,0);
+assert.equal(as02175Record.atlasChanges,0);
+
+// AS02.17 consolidated checkpoint — judicially authorised conditional release.
+const as02176Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-criminal-justice-consolidation.json',import.meta.url),'utf8'));
+assert.equal(as02176Record.approvedParoleOption,'C');
+assert.equal(as02176Record.courtFinalAuthority,true);
+assert.equal(as02176Record.boardIndependentReleaseAuthority,false);
+assert.equal(as02176Record.eligibilityGuaranteesRelease,false);
+assert.equal(as02176Record.conditionalLiberty,true);
+assert.equal(as02176Record.raceAloneDeterminesEligibility,false);
+assert.equal(as02176Record.independentSentenceExtension,false);
+assert.equal(as02176Record.considerations.length,6);
+for(const row of as02176Record.considerations)assert.ok(as02175.includes('| '+row.join(' | ')+' |'));
+assert.match(as02175,/Parole Review Board within the ACS assesses eligible prisoners and submits recommendations to the appropriate court/);
+assert.match(as02175,/Board cannot independently release prisoners or alter judicial sentences/);
+assert.match(as02175,/Eligibility does not guarantee release/);
+assert.match(as02175,/Parole constitutes conditional liberty rather than cancellation of a sentence/);
+assert.match(as02175,/lawful, proportionate and individually determined conditions/);
+assert.match(as02175,/Race alone cannot determine parole eligibility/);
+assert.match(as02175,/judiciary for determination and possible revocation/);
+for(const id of as02176Record.revisedArticles)assert.match(await sourceArticle(id),/Parole Review Board/);
+assert.equal(as02176Record.masterTimelineChanges,0);
+assert.equal(as02176Record.atlasChanges,0);
+
+// AS02.18 — consolidated constitutional rights, safeguards and remedies.
+const as0218=await sourceArticle('constitutional-rights-of-the-archon-sphere');
+const as0218Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-constitutional-rights.json',import.meta.url),'utf8'));
+assert.equal(as0218Record.rights.length,12);
+assert.equal(as0218Record.emergency.length,6);
+for(const row of [...as0218Record.rights,...as0218Record.emergency])assert.ok(as0218.includes('| '+row.join(' | ')+' |'));
+for(const p of as0218Record.prohibitions)assert.ok(as0218.toLowerCase().includes(p.toLowerCase()));
+for(const remedy of as0218Record.remedies)assert.ok(as0218.toLowerCase().includes(remedy.toLowerCase()));
+for(const key of ['individualLegalEquality','communalRepresentationPreserved','lawfulBasisRequired','legitimatePublicPurposeRequired','judicialReviewRequired','publicPropertyAcquisitionCompensation','emergencyJudicialOversight','existingSupremeCourtThresholdsPreserved'])assert.equal(as0218Record[key],true);
+for(const key of ['criticismAloneSedition','religiousDifferencesAloneGroundForPersecution','permanentConstitutionalChangeByEmergencyPowers','capitalPunishmentPolicyResolved'])assert.equal(as0218Record[key],false);
+assert.match(as0218,/individual legal equality from collective constitutional representation/);
+assert.match(as0218,/Government criticism alone does not constitute sedition/);
+assert.match(as0218,/Religious differences alone do not justify persecution/);
+assert.match(as0218,/Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges remain prohibited even during emergencies/);
+assert.match(as0218,/Supreme Court retains its established constitutional review powers and voting thresholds/);
+for(const id of as0218Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/constitutional-rights-of-the-archon-sphere/'));
+assert.equal(as0218Record.masterTimelineChanges,0);
+assert.equal(as0218Record.atlasChanges,0);
+
+// AS02.19 — integrated citizenship and civil registration.
+const as0219=await sourceArticle('archonian-citizenship-and-legal-identity');
+const as0219Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-citizenship.json',import.meta.url),'utf8'));
+assert.equal(as0219Record.approvedOption,'C');
+assert.equal(as0219Record.statuses.length,4);
+assert.equal(as0219Record.routes.length,5);
+assert.equal(as0219Record.records.length,6);
+for(const row of [...as0219Record.statuses,...as0219Record.routes,...as0219Record.records])assert.ok(as0219.includes('| '+row.join(' | ')+' |'));
+assert.equal(as0219Record.administrativeAuthority,'Department of Home Affairs');
+for(const key of ['commonCitizenship','communalRepresentationPreserved','fundamentalRightsIndependentOfCitizenship','judicialReview'])assert.equal(as0219Record[key],true);
+for(const key of ['automaticCitizenshipThroughMarriage','criminalConvictionAloneExtinguishesCitizenship','arbitraryRevocationPermitted'])assert.equal(as0219Record[key],false);
+assert.match(as0219,/Nationality, race and ethnocultural identity are distinct/);
+assert.match(as0219,/does not establish different grades of citizenship/);
+assert.match(as0219,/Citizenship is not a prerequisite for protection against torture, arbitrary detention or slavery/);
+assert.match(as0219,/Naturalisation does not require abandonment of racial identity, cultural traditions or religious beliefs/);
+assert.match(as0219,/Citizenship cannot be arbitrarily revoked on racial, religious or political grounds/);
+assert.match(as0219,/Marriage does not automatically confer or remove citizenship, and criminal conviction alone does not extinguish citizenship/);
+assert.match(as0219,/Decisions concerning nationality and legal status remain subject to lawful judicial review/);
+for(const id of as0219Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-citizenship-and-legal-identity/'));
+assert.equal(as0219Record.masterTimelineChanges,0);
+assert.equal(as0219Record.atlasChanges,0);
+
+// AS02.20 — integrated military justice.
+const as0220=await sourceArticle('archonian-military-justice');
+const as0220Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-military-justice.json',import.meta.url),'utf8'));
+assert.equal(as0220Record.approvedOption,'C');
+assert.equal(as0220Record.jurisdiction.length,5);
+assert.equal(as0220Record.sanctions.length,7);
+for(const row of [...as0220Record.jurisdiction,...as0220Record.sanctions])assert.ok(as0220.includes('| '+row.join(' | ')+' |'));
+for(const key of ['professionalMilitaryJudges','civilianAppellateOversight','constitutionalOversight','manifestlyUnlawfulOrdersMustBeRefused','wartimeConstitutionalProtections'])assert.equal(as0220Record[key],true);
+for(const key of ['citizenJuries','commandCriminalImprisonment','commandVerdictDirection','ghqJudicialInterference','duplicateCriminalPunishment','rankConfersImmunity','capitalPunishmentPolicyResolved'])assert.equal(as0220Record[key],false);
+assert.match(as0220,/Military service does not confer immunity from civilian criminal law/);
+assert.match(as0220,/cannot direct verdicts, reverse lawful judgments or interfere with judicial proceedings/);
+assert.match(as0220,/Commanders cannot independently impose criminal imprisonment or dictate the verdict of a military court/);
+assert.match(as0220,/professionally qualified military judges rather than citizen juries/);
+assert.match(as0220,/refuse manifestly unlawful orders/);
+assert.match(as0220,/Military rank does not confer immunity from criminal responsibility/);
+assert.match(as0220,/Torture, arbitrary execution and slavery remain prohibited during war/);
+for(const id of as0220Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-military-justice/'));
+assert.equal(as0220Record.masterTimelineChanges,0);
+assert.equal(as0220Record.atlasChanges,0);
+
+// AS02.21 — consolidated civilian institutions.
+const as0221Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-civilian-institutions.json',import.meta.url),'utf8'));
+assert.equal(as0221Record.newArticles.length,8);
+assert.equal(as0221Record.institutions.length,8);
+assert.equal(as0221Record.principalDepartments,11);
+for(const key of ['councilBudgetAuthority','militaryCommandAndProcurementPreserved','mixedMarketEconomy'])assert.equal(as0221Record[key],true);
+for(const key of ['capitalPunishmentPolicyResolved','prisonLabourPolicyResolved'])assert.equal(as0221Record[key],false);
+for(const item of as0221Record.institutions){const article=await sourceArticle(item.id);assert.ok(article.includes('  "Department": "'+item.department+'"'));for(const check of item.checks)assert.ok(article.includes(check),item.id+': '+check);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'),item.id+' missing '+id);assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'),id+' missing '+item.id);}}
+assert.equal(as0221Record.masterTimelineChanges,0);
+assert.equal(as0221Record.atlasChanges,0);

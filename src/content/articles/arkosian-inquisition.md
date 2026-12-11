@@ -13,6 +13,7 @@ related:
   - imperial-house-of-arkos
   - government-of-arkos
   - great-walkout
+  - directorate-of-state-intelligence
 ---
 The **Inquisition** was an institution of late imperial Arkos created under the [Imperial House](/Galatonia/articles/imperial-house-of-arkos/) in response to growing distrust of political dissidents following the Second Civil War.
 
@@ -23,3 +24,5 @@ The Inquisition's role was a contributing catalyst, distinct from the principal 
 Its exact foundation date, founding Queen, formal legal title, jurisdiction, procedures, personnel, individual cases and fate following the collapse of Arkos remain to be established. Its designation alone does not establish a religious remit.
 
 Following the [Great Walkout](/Galatonia/articles/great-walkout/) of 842 A.Di., the Inquisition persecuted opposition representatives, intensifying the crisis immediately preceding the final civil war. Individual cases and legal procedures remain unspecified.
+
+The later [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state-intelligence/) was established in response to the First Loretician–Archon War, centuries after the imperial collapse. Its civilian intelligence mandate is distinct from the Inquisition's persecution of political dissidents. No organisational or personnel succession is established.

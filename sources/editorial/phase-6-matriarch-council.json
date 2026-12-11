@@ -1,0 +1,27 @@
+{
+  "baseline": "c79c3fa48c8867ab1723030994442a59c37a213d",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.14.2",
+      "decision": "Option C, mixed territorial and community representation, with strict racial ratios to be abided by."
+    },
+    {
+      "source": "Published Archon Sphere article and master chronology",
+      "decision": "Council established with Sphere in 852; represents Elves, Humans, Dwarves and Gnomes; female High Elven Archon presides; Council authorises war and resources."
+    }
+  ],
+  "withheld": [
+    "Exact ratios, separate High Elven and ordinary Elven constituencies, seat count, allocation mechanism, electoral franchise, individual voting weight, institutional representatives, title gender eligibility, Archon's vote and tenure, amendment process and executive structure remain undecided. Proposed 30:25:15:15:15 allocation is not canon."
+  ],
+  "newArticles": [
+    "matriarch-council"
+  ],
+  "revisedArticles": [
+    "archon-sphere",
+    "great-settlement",
+    "government-of-arkos",
+    "imperial-assembly-of-arkos",
+    "arkosian-revolutionary-council"
+  ],
+  "masterTimelineChanges": 0
+}

@@ -1,0 +1,59 @@
+{
+  "baseline": "1a78baa93fbd7f7ffbf50d4cb83a376cd39fce67",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS02.17 completion package; recoverable AS02.17.6 Option C proposal",
+      "decision": "Judicially authorised conditional release: professional Parole Review Board within ACS assesses and recommends; court retains final authority. Eligibility considerations: minimum custody, conduct, rehabilitation, public safety, reintegration prospects, victim representations; eligibility does not guarantee release. Conditional liberty under ACS supervision, lawful proportionate individual conditions, judicial determination of violations and possible revocation, no race-alone eligibility determination or administrative sentence extension. Preserve prior approved criminal justice framework."
+    }
+  ],
+  "workflow": "Consolidated thematic approvals; exact-head CI required; no production merge without explicit release approval",
+  "approvedParoleOption": "C",
+  "courtFinalAuthority": true,
+  "boardIndependentReleaseAuthority": false,
+  "eligibilityGuaranteesRelease": false,
+  "conditionalLiberty": true,
+  "raceAloneDeterminesEligibility": false,
+  "independentSentenceExtension": false,
+  "considerations": [
+    [
+      "Minimum custodial period",
+      "Prescribed portion of the sentence served"
+    ],
+    [
+      "Institutional conduct",
+      "Behaviour during incarceration"
+    ],
+    [
+      "Rehabilitation",
+      "Demonstrated progress"
+    ],
+    [
+      "Public safety",
+      "Likelihood of further offending"
+    ],
+    [
+      "Reintegration prospects",
+      "Accommodation, employment and community support"
+    ],
+    [
+      "Victim representations",
+      "Relevant concerns of victims"
+    ]
+  ],
+  "capitalPunishmentOptionLabel": "C (author selected; exact proposal not recovered)",
+  "capitalPunishmentPolicyCanonised": false,
+  "newArticles": [],
+  "revisedArticles": [
+    "archonian-correctional-service",
+    "archonian-judiciary",
+    "archonian-public-prosecution-service",
+    "archon-sphere",
+    "archonian-civilian-government"
+  ],
+  "withheld": [
+    "Exact wording of approved capital punishment Option C and consolidated prison labour provisions could not be recovered; no substantive change to these policies is authorised by this record.",
+    "Precise minimum custodial periods, life imprisonment review, Board membership and detailed revocation procedures, detailed court jurisdiction, sentencing ranges, correctional administration, prosecutorial removal and remaining procedural implementation are deferred."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

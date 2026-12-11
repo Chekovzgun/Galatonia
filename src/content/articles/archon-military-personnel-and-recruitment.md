@@ -26,6 +26,7 @@ related:
   - archon-military-honours-and-decorations
   - archon-campaign-and-service-medals
   - lorraine-voltrune
+  - archonian-military-justice
 ---
 **Archon military personnel and recruitment** encompasses the professional service arrangements of the land, maritime and aerial branches of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The regular establishment recruits volunteers through contractual service, offering remuneration, signing bonuses, educational opportunities and welfare benefits. Enlisted personnel and commissioned officers enter distinct professional career pathways within a common multiracial military institution.
 
@@ -95,6 +96,8 @@ GHQ establishes common personnel standards, assesses officer suitability and ove
 The reconstructed military imposes no racial bars on entry to a service branch or attainment of commissioned rank. GHQ monitors racial representation within formations, departments and branches to prevent the development of exclusive enclaves. The practice is widely understood within the Sphere but not publicly communicated by GHQ. Representation is managed through discretion rather than fixed racial quotas, recognising that recruitment patterns and professional interests may produce natural demographic concentrations.
 
 Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/) and [Archon Campaign and Service Medals](/Galatonia/articles/archon-campaign-and-service-medals/).
+
+Personnel are required to obey lawful orders and refuse manifestly unlawful orders under [Archonian military justice](/Galatonia/articles/archonian-military-justice/). Rank does not confer immunity from criminal responsibility. Limited command discipline is distinct from serious service offences adjudicated by professional military courts.
 
 ## Completion of service
 

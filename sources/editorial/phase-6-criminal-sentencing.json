@@ -1,0 +1,81 @@
+{
+  "baseline": "b380d1a2d5b5b9dfe95d33c02ba339151a55004f",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.17.4",
+      "decision": "Option C: uniform statutory sentencing framework for all races, with relevant individual circumstances and practical severity considered within statutory limits. Race alone cannot aggravate or mitigate; no separate race-based sentencing tables. Objectives: accountability, public protection, deterrence, rehabilitation, restitution. Categories: judicial reprimand, financial penalty, restitution order, compulsory community service, supervised release, fixed-term imprisonment, life imprisonment. Judges provide reasons; lawful appeal; neither prosecutors nor correctional authorities independently increase judicial sentences."
+    }
+  ],
+  "approvedOption": "C",
+  "uniformStatutoryFramework": true,
+  "individualisedJudicialDiscretion": true,
+  "raceAloneAggravatingOrMitigating": false,
+  "raceBasedSentencingTables": false,
+  "reasonedSentences": true,
+  "appellateReview": true,
+  "independentNonjudicialSentenceIncrease": false,
+  "objectives": [
+    {
+      "name": "Accountability",
+      "purpose": "Punishment proportionate to the severity of the offence"
+    },
+    {
+      "name": "Public protection",
+      "purpose": "Protection of society from individuals who pose a continuing danger"
+    },
+    {
+      "name": "Deterrence",
+      "purpose": "Discouragement of criminal conduct"
+    },
+    {
+      "name": "Rehabilitation",
+      "purpose": "Reintegration into lawful civilian society where possible"
+    },
+    {
+      "name": "Restitution",
+      "purpose": "Compensation or restoration for harm suffered by victims"
+    }
+  ],
+  "sentences": [
+    {
+      "name": "Judicial reprimand",
+      "purpose": "Minor offences"
+    },
+    {
+      "name": "Financial penalty",
+      "purpose": "Punitive fines"
+    },
+    {
+      "name": "Restitution order",
+      "purpose": "Compensation for harm"
+    },
+    {
+      "name": "Compulsory community service",
+      "purpose": "Non-custodial punishment"
+    },
+    {
+      "name": "Supervised release",
+      "purpose": "Conditional liberty under supervision"
+    },
+    {
+      "name": "Fixed-term imprisonment",
+      "purpose": "Custodial punishment"
+    },
+    {
+      "name": "Life imprisonment",
+      "purpose": "Indefinite incarceration for particularly serious offences"
+    }
+  ],
+  "withheld": [
+    "Precise statutory sentencing ranges, specific treatment of lifespan disparities, parole eligibility, capital punishment, correctional organisation, detailed trial and appellate procedures, and historical implementation remain open."
+  ],
+  "newArticles": [],
+  "revisedArticles": [
+    "archonian-judiciary",
+    "archonian-public-prosecution-service",
+    "archon-sphere",
+    "archonian-civilian-government"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

@@ -60,6 +60,7 @@ related:
   - second-loretician-archon-war
   - lorraine-voltrune
   - isabelle-terio
+  - archonian-military-justice
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
@@ -312,6 +313,8 @@ For a volunteer, military life begins with common recruit education in disciplin
 The common [rank and uniform system](/Galatonia/articles/archon-military-ranks-and-uniforms/) distinguishes enlisted grades from Junior, Field and General Officers. Shoulder insignia, special distinctions and appointment pins are detailed in the rank charts.
 
 Enlisted infantry wear steel helmets, while officers' field uniform includes a folded visorless cap. Body armour is not standard issue for the ordinary infantry rifleman. Specialist occupations possess their own professional equipment requirements.
+
+Under [Archonian military justice](/Galatonia/articles/archonian-military-justice/), military commanders exercise limited disciplinary authority over minor infractions, while professional military courts adjudicate serious service offences subject to independent civilian appellate and constitutional oversight. Commanders cannot dictate verdicts or independently impose criminal imprisonment.
 
 ## Military identity and traditions
 

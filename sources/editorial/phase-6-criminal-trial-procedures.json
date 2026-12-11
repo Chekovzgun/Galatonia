@@ -1,0 +1,37 @@
+{
+  "baseline": "227479ac80facb54fd75324eff9770b6838c2f8b",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.17.3",
+      "decision": "Option A: professional judicial adjudication for criminal trials; qualified judges determine guilt and impose lawful sentences, without citizen juries. General safeguards applicable regardless of trial model retained: presumption of innocence, prosecution burden of proof beyond reasonable doubt, legal representation, examination and challenge of evidence, silence not itself establishing guilt, protection against coerced confessions, lawful appellate proceedings. Proposed mixed and jury-based systems, jury composition and jury voting thresholds not adopted."
+    }
+  ],
+  "approvedOption": "A",
+  "professionalJudicialAdjudication": true,
+  "citizenJuries": false,
+  "verdictAuthority": "Qualified judges",
+  "sentencingAuthority": "Qualified judges",
+  "burdenOfProof": "Beyond reasonable doubt",
+  "safeguards": [
+    "Presumption of innocence",
+    "Prosecution bears the burden of proving guilt beyond reasonable doubt",
+    "Right to legal representation",
+    "Right to examine and challenge evidence",
+    "Right to remain silent without silence itself establishing guilt",
+    "Protection against coerced confessions",
+    "Access to lawful appellate proceedings"
+  ],
+  "withheld": [
+    "Allocation of offences among courts, number and composition of trial judges for particular proceedings, detailed evidentiary rules, pretrial and exceptional procedures, detailed appeal routes, sentencing and correctional policies, broader civil rights, citizenship and military justice, historical implementation remain open."
+  ],
+  "newArticles": [],
+  "revisedArticles": [
+    "archonian-judiciary",
+    "archonian-public-prosecution-service",
+    "archonian-constabulary",
+    "archon-sphere",
+    "archonian-civilian-government"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

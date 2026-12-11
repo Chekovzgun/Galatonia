@@ -74,6 +74,29 @@ related:
   - tekan
   - great-settlement
   - postwar-fate-of-the-great-clans
+  - matriarch-council
+  - archonian-electoral-system
+  - archonian-civilian-government
+  - archonian-civil-service
+  - archonian-constabulary
+  - directorate-of-state-intelligence
+  - archonian-territorial-government
+  - archonian-judiciary
+  - judicial-appointments-commission
+  - independent-judicial-disciplinary-tribunal
+  - archonian-public-prosecution-service
+  - archonian-correctional-service
+  - constitutional-rights-of-the-archon-sphere
+  - archonian-citizenship-and-legal-identity
+  - archonian-military-justice
+  - archonian-public-finance
+  - archonian-diplomatic-service
+  - archonian-commerce-and-labour
+  - archonian-agriculture-and-resources
+  - archonian-public-infrastructure
+  - archonian-education-system
+  - archonian-healthcare-and-welfare
+  - archonian-research-institutions
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -125,11 +148,29 @@ The reconstruction of the military illustrates how the new political order affec
 
 The Matriarch Council is the principal governing institution of the Sphere. It comprises representatives of Elves, Humans, Dwarves and Gnomes. Its multiracial composition marks a departure from the High Elven political supremacy of the preceding imperial system.
 
+The [Matriarch Council](/Galatonia/articles/matriarch-council/) combines territorial and community representation, subject to strict mandatory racial ratios. The 120 voting councillors comprise 80 territorial and 40 community representatives. The constitutional allocations are 36 Humans, 30 ordinary Elves and 18 each High Elves, Dwarves and Gnomes. Each eligible citizen casts a territorial and a community vote; the [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/) maintains the prescribed composition. Councillors have equal voting weight and serve renewable four-year terms.
+
 ### Office of the Archon
 
 The Archon is the presiding member of the Matriarch Council. The office is held exclusively by a female High Elf, preserving an element of High Elven political continuity within the multiracial institutions of the successor state.
 
 The distinction between the presiding office and the Council is central to the settlement: the Archon retains a specifically High Elven role, while the Council represents the four constituent peoples. In national defence, the Council authorises war and approves resources; the Archon represents its authority rather than holding a military commission by virtue of her office.
+
+The Archon is elected by at least two-thirds of the 120 ordinary councillors, for a renewable twelve-year term limited to two consecutive terms. She presides outside the ordinary seat allocation, represents the state and coordinates implementation of Council decisions without an ordinary or casting vote. The exact history of these procedures, including Tekan's accession, remains to be documented.
+
+The [civilian government](/Galatonia/articles/archonian-civilian-government/) is coordinated through the Executive Secretariat under the Archon, headed by a Chief Secretary. Eleven principal departments administer public policy through the permanent [Archonian Civil Service](/Galatonia/articles/archonian-civil-service/). Departmental Secretaries are professional officials rather than serving councillors; senior appointments require Council approval on the Archon's recommendation. General Headquarters retains separate responsibility for military administration.
+
+The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) performs civilian policing. Since its inception it has pursued balanced racial representation, although voluntary recruitment has produced a substantial Human constituency. The Constabulary seeks to distribute personnel of different peoples across its establishments as widely as practicable. It operates as a unified national service with decentralised regional commands rather than independent municipal police forces.
+
+The [Directorate of State Intelligence (DSI)](/Galatonia/articles/directorate-of-state-intelligence/) was established in response to the First Loretician–Archon War (1274–1282 A.Di.). It reports to the Archon, remains accountable to the Council and performs civilian national security intelligence independently of the Constabulary and General Headquarters.
+
+[Archonian territorial government](/Galatonia/articles/archonian-territorial-government/) combines elected territorial assemblies with nationally appointed professional administrators. Territories, districts and municipalities form the general administrative framework beneath national government; regional representation does not confer independent sovereignty. Territorial Assemblies reflect local demographics subject to guaranteed minimum representation for qualifying minorities, rather than replicating the national allocation. Fornstein is a National Capital Territory directly answerable to national government with its own elected municipal council.
+
+The [Archonian Public Prosecution Service](/Galatonia/articles/archonian-public-prosecution-service/) operates within the Department of Justice with professional independence in individual criminal proceedings. It is headed by a Director of Public Prosecutions and operates through national, territorial and district prosecution offices. The Director is nominated by the Archon after departmental professional assessment and recommendation, confirmed by at least 80 of the Council's 120 authorised votes, and serves an eight-year non-renewable term protected from unilateral executive dismissal. The Constabulary investigates suspected offences, prosecutors assess evidence and conduct prosecutions, professional judges determine guilt and impose sentences without citizen juries, and the [Archonian Correctional Service](/Galatonia/articles/archonian-correctional-service/) administers sentences and rehabilitation. The Correctional Service is a unified national institution under the Department of Justice, headed by a Commissioner of Corrections, with remand, custodial, community corrections and rehabilitation functions subject to judicial oversight. Criminal trials uphold the presumption of innocence and require the prosecution to prove guilt beyond reasonable doubt. Courts apply a uniform statutory sentencing framework applicable to all races while considering relevant individual circumstances within statutory limits. Race alone cannot constitute an aggravating or mitigating circumstance. Sentences pursue accountability, public protection, deterrence, rehabilitation and restitution. Conditional release is recommended by the Correctional Service's Parole Review Board and authorised by the competent court; parole remains supervised conditional liberty rather than cancellation of the sentence.
+
+The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) operates as an independent unified national system, culminating in the Supreme Court with ordinary appellate and constitutional authority. Adjudication remains separate from executive legal administration and the Council's legislative responsibilities. The independent Judicial Appointments Commission appoints subordinate judges and nominates Supreme Court judges for confirmation by the Council; neither the Archon nor the Council may direct individual judicial decisions. Supreme Court judges serve a single twelve-year non-renewable term regardless of race, while subordinate judges hold continuing professional appointments. The Supreme Court comprises fifteen judges, three from each of the five recognised racial communities, with equal judicial authority. The Supreme Court elects its own Chief Justice and Deputy Chief Justice for four-year leadership terms, hears ordinary appeals in rotating five-judge panels and conducts constitutional interpretation in plenary. Invalidation of unconstitutional legislation requires at least ten affirmative judicial votes. Supreme Court appointments require Council confirmation by at least 80 of 120 authorised votes. The [Independent Judicial Disciplinary Tribunal](/Galatonia/articles/independent-judicial-disciplinary-tribunal/) adjudicates serious misconduct allegations through case-specific five-member panels drawn randomly from an eligible professional roster; removal of a Supreme Court judge requires its prior determination and recommendation and at least 80 affirmative Council votes. Subordinate appointments remain merit-based without mandatory numerical quotas; the Judicial Appointments Commission must include all five communities. The fifteen-member [Judicial Appointments Commission](/Galatonia/articles/judicial-appointments-commission/) combines judicial, legal, academic and civic membership with equal racial representation and six-year non-renewable terms. Eligible institutions nominate commissioners for confirmation by at least 80 of the Council's 120 authorised voting seats; neither the Council nor nominating institutions may recall commissioners at discretion. The Commission elects its own Chief and Deputy Chief Commissioners for three-year leadership terms; major professional decisions require ten of its fifteen authorised votes.
+
+The [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/) distinguish individual legal equality from collective constitutional representation. The Sphere is a multiracial constitutional republic with guaranteed communal representation. It protects personal liberty, civil liberties, lawful property and occupational freedom, electoral participation under established constitutional arrangements and access to independent courts. Constitutional restrictions must have a lawful basis, serve a legitimate public purpose and remain subject to judicial review. Emergency authority is temporary, requires Council authorisation and does not displace judicial oversight.
 
 ## Population and society
 
@@ -174,6 +215,10 @@ The [Archon military manufacturers](/Galatonia/articles/archon-military-manufact
 Archon military technology combines conventional mechanical systems with selective applications of [Inked Magic](/Galatonia/articles/inked-magic/), including material preservation, heat management and recoil mitigation.
 
 The [Archon Industrial Supply](/Galatonia/articles/archon-industrial-supply/) network links the wider commercial economy with military procurement.
+
+Civilian institutions extend beyond the constitutional and military establishments. The Treasury administers [Archonian Public Finance](/Galatonia/articles/archonian-public-finance/), Foreign Affairs maintains the [Archonian Diplomatic Service](/Galatonia/articles/archonian-diplomatic-service/), and the mixed market economy is supported by [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/) and [Archonian Agriculture and Resources](/Galatonia/articles/archonian-agriculture-and-resources/). National and territorial administration coordinate [Archonian Public Infrastructure](/Galatonia/articles/archonian-public-infrastructure/).
+
+The [Archonian Education System](/Galatonia/articles/archonian-education-system/) accommodates differing racial maturation rates. The mixed establishment of [Archonian Healthcare and Welfare](/Galatonia/articles/archonian-healthcare-and-welfare/) combines conventional medicine and magical healing, while [Archonian Research Institutions](/Galatonia/articles/archonian-research-institutions/) connect universities, enterprises and public research programmes.
 
 ## International relations
 
@@ -231,6 +276,8 @@ The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) are an
 
 The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) administer military aviation as a distinct service, drawing upon the Sphere's hybrid propeller-driven aviation industry. Its historical development was accelerated by the Air War of 1616 A.Di. The service encompasses flying formations and the associated technical, airfield and training establishments under GHQ coordination.
 
+The Armed Forces operate under an integrated system of [Archonian military justice](/Galatonia/articles/archonian-military-justice/), with professional military courts adjudicating serious service offences, limited command discipline and independent civilian appellate and constitutional oversight. Military service does not confer immunity from civilian criminal law.
+
 ## Military premises
 
 Selected military premises, including those in the capital, are described in [Archon Military Installations](/Galatonia/articles/archon-military-installations/).
@@ -242,3 +289,5 @@ By 1762 A.Di., the Archon Sphere has existed for 910 years. The political settle
 The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue records the historical and contemporary aircraft associated with the Sphere's military aviation tradition.
 
 The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue describes the historical and contemporary inland military vessels of the Maritime Forces.
+
+The integrated system of [Archonian citizenship and legal identity](/Galatonia/articles/archonian-citizenship-and-legal-identity/) recognises citizenship through parentage, qualifying birth within the Sphere, naturalisation or exceptional grant. Nationality, race and ethnocultural identity are distinct; racial classification relevant to communal representation does not create different grades of citizenship.

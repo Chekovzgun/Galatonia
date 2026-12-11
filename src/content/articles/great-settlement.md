@@ -19,6 +19,11 @@ related:
   - government-of-arkos
   - veyrath-system
   - postwar-fate-of-the-great-clans
+  - matriarch-council
+  - archonian-electoral-system
+  - archonian-civilian-government
+  - archonian-judiciary
+  - constitutional-rights-of-the-archon-sphere
 ---
 The **Great Settlement** of 851 A.Di. concluded the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) and provided the basis for the establishment of the Archon Sphere in 852 A.Di. It is distinct from the Arkosian Articles of Settlement of 430 A.Di., which had preserved the imperial racial hierarchy.
 
@@ -35,3 +40,11 @@ As recorded in the [master chronology](/Galatonia/history/#event-115), the Settl
 The [Arkos Empire](/Galatonia/articles/arkos-empire/) gave way to the [Archon Sphere](/Galatonia/articles/archon-sphere/), founded in 852 A.Di. with a multiracial Matriarch Council and Tekan as its first Archon. The reconstructed armed forces incorporated suitable former imperial and Browncoat personnel while abolishing racial restrictions and purchased commissions. The precise legal instruments and implementation sequence remain open.
 
 The Settlement established a constitutional break with the former order without requiring the rejection of all imperial administrative, material or professional inheritance. Hereditary governmental authority was abolished, but the [postwar fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/) varied according to their wartime conduct and contribution to reconstruction. Six retained their family institutions and six were dissolved. Exact property settlements, individual sanctions, the fate of lesser Houses, wartime accountability arrangements and the detailed constitutional distribution of powers remain unspecified.
+
+The constitutional reconstruction established mixed territorial and community representation within the [Matriarch Council](/Galatonia/articles/matriarch-council/), with strict mandatory racial ratios. The established [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/) fixes the Council's 120 seats at 30% Human, 25% ordinary Elf and 15% each High Elf, Dwarf and Gnome. The precise timing of individual procedural reforms and the implementation of the first elections remain unspecified.
+
+The contemporary [civilian government](/Galatonia/articles/archonian-civilian-government/) retains useful administrative traditions while distinguishing professional appointments from hereditary authority and elected office. The individual historical stages of departmental development remain open.
+
+The contemporary independent [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) provides an institutional means of enforcing constitutional protections. Its precise founding instruments and historical stages of development remain unspecified.
+
+The contemporary [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/) distinguish individual legal equality from guaranteed communal representation; the established constitutional arrangements remain in force.
