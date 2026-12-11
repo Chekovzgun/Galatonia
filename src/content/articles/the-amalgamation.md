@@ -33,7 +33,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The **Amalgamation** was the primordial cosmological event in which fragments of countless previously independent realities converged into a single existence. It occurred [c. 7000 B.A.](/Galatonia/history/#event-002), approximately seven millennia before recorded history, following the unexplained Closing of the [Book of All Things](/Galatonia/articles/book-of-all-things/).
+The **Amalgamation** was the primordial cosmological event through which fragments of countless previously independent realities converged into a single existence. It occurred [c. 7000 B.A.](/Galatonia/history/#event-002), approximately seven millennia before recorded history, following the unexplained Closing of the [Book of All Things](/Galatonia/articles/book-of-all-things/).
 
 The convergence destroyed or transformed established civilisations, environments and systems of knowledge. The five principal peoples of the Known World descend from populations that survived it, but their ancestral realities, experiences of displacement and subsequent recoveries differed substantially. The event provides the common starting point of the historical chronology, while the surviving cultural traditions offer differing interpretations of the world's origins.
 
@@ -57,11 +57,13 @@ Survival was uneven and often a matter of chance. Elven and Gnomish populations 
 
 Long-Lived Elves dependent upon the World Tree and Century Elves originating from a similar reality survived. Their physical and cultural similarities initially obscured their separate origins. Druidic knowledge suffered disproportionate losses compared with practical incantation traditions.
 
-The [World Tree](/Galatonia/articles/world-tree/) survived in a diminished state and fractured into Branches. The communities maintaining these Branches preserved the extended longevity of the Long-Lived Elves, later known as [High Elves](/Galatonia/articles/high-elves/). The loss of many Elven elders, whose memories served as repositories of oral knowledge, fragmented recollections of the ancestral realities. Thus, much accumulated Elven knowledge was lost despite the survival of the population.
+The [World Tree](/Galatonia/articles/world-tree/) survived in a diminished state and fractured into Branches. The communities maintaining these Branches preserved the extended longevity of the Long-Lived Elves, later known as [High Elves](/Galatonia/articles/high-elves/). The loss of many Elven elders, whose memories served as repositories of oral knowledge, fragmented recollections of the ancestral realities. The survival of the population did not imply the survival of all its accumulated knowledge.
 
 ### Humans
 
-Humans originated from numerous realities and experienced widespread displacement. Surviving communities retained diverse technological, magical, religious and cultural traditions. The [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/) produced widely scattered communities whose experiences ranged from refuge and integration to political subordination. During the emergence of post-Amalgamation identities in 6200–5800 B.A., the Lumos, Paradisians and Sofogos developed as distinct ethnocultural populations with their own traditions, rather than as three sovereign nations.
+Humans originated from numerous realities and experienced widespread displacement. Surviving communities retained diverse technological, magical, religious and cultural traditions. The diaspora eventually produced distinct ethnocultural populations including the Lumos, Paradisians and Sofogos.
+
+The [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/) produced widely scattered communities whose experiences ranged from refuge and integration to political subordination. During the emergence of post-Amalgamation identities in 6200–5800 B.A., the Lumos, Paradisians and Sofogos developed distinct ethnocultural traditions. These identities did not constitute three sovereign nations.
 
 ### Gnomes
 

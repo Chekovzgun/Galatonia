@@ -13,7 +13,7 @@
     "age-of-gunpowder"
   ],
   "articleCount": 8,
-  "passageCount": 24,
+  "passageCount": 17,
   "historicalMappingCount": 80,
   "timelineEvents": 200,
   "timelineEras": 15,
@@ -23,27 +23,6 @@
       "path": "src/content/articles/the-amalgamation.md",
       "baselineBlob": "d5023b8839079b2a84005b296ff585ec9bdb26a5",
       "passages": [
-        {
-          "before": "was the primordial cosmological event through which fragments of countless previously independent realities converged into a single existence.",
-          "after": "was the primordial cosmological event in which fragments of countless previously independent realities converged into a single existence.",
-          "rationale": "Simplify syntax; retain primordial event, fragments, prior independence and convergence.",
-          "classification": "editorial expression; substantive limitations retained",
-          "originalLine": 36
-        },
-        {
-          "before": "The diaspora eventually produced distinct ethnocultural populations including the Lumos, Paradisians and Sofogos.\n\nThe [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/) produced widely scattered communities whose experiences ranged from refuge and integration to political subordination. During the emergence of post-Amalgamation identities in 6200–5800 B.A., the Lumos, Paradisians and Sofogos developed distinct ethnocultural traditions. These identities did not constitute three sovereign nations.",
-          "after": "The [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/) produced widely scattered communities whose experiences ranged from refuge and integration to political subordination. During the emergence of post-Amalgamation identities in 6200–5800 B.A., the Lumos, Paradisians and Sofogos developed as distinct ethnocultural populations with their own traditions, rather than as three sovereign nations.",
-          "rationale": "Consolidate overlapping Human identity statements; retain all three names, date, experiences, political distinction and link.",
-          "classification": "editorial expression; substantive limitations retained",
-          "originalLine": 64
-        },
-        {
-          "before": "The survival of the population did not imply the survival of all its accumulated knowledge.",
-          "after": "Thus, much accumulated Elven knowledge was lost despite the survival of the population.",
-          "rationale": "State the already described knowledge loss directly.",
-          "classification": "editorial expression; substantive limitations retained",
-          "originalLine": 60
-        },
         {
           "before": "Gnomish accounts of former realities became increasingly subject to scepticism over successive generations.\n\n\nElven accounts",
           "after": "Gnomish accounts of former realities became increasingly subject to scepticism over successive generations.\n\nElven accounts",
@@ -412,36 +391,7 @@
       "id": "age-of-catastrophe",
       "path": "src/content/articles/age-of-catastrophe.md",
       "baselineBlob": "360611f7bcc26b830c056ed8cd5ec8da719a5f8b",
-      "passages": [
-        {
-          "before": "These developments preceded Aurora's formal alliance; they did not yet constitute a single unified military institution.",
-          "after": "These developments preceded Aurora's formal alliance, although resistance had yet to become a single unified military institution.",
-          "rationale": "Preserve sequence and institutional distinction.",
-          "classification": "editorial expression; substantive limitations retained",
-          "originalLine": 61
-        },
-        {
-          "before": "The structure occupies a narrow mountainous bottleneck, rather than extending across the entire continental frontier.",
-          "after": "The structure occupies a narrow mountainous bottleneck rather than extending across the entire continental frontier.",
-          "rationale": "Remove unnecessary comma; preserve geographical limit.",
-          "classification": "editorial expression; substantive limitations retained",
-          "originalLine": 77
-        },
-        {
-          "before": "Their independent victories formed part of the wider struggle against the Demons, but must be distinguished from the continental alliance and the participating River Mermaid communities whose cooperation contributed to the recognition of the Thalassian Concord.",
-          "after": "Their independent victories formed part of the wider struggle against the Demons. In contrast, participating River Mermaid communities fought alongside the continental alliance, and their cooperation contributed to the recognition of the Thalassian Concord.",
-          "rationale": "Replace editorial instruction with direct historical distinction.",
-          "classification": "editorial expression; substantive limitations retained",
-          "originalLine": 83
-        },
-        {
-          "before": "Aurora's subsequent disappearance marked the beginning of recorded history.\n\nAurora disappeared on 1 Aurelis, 1 A.Di. Her fate remains unknown.",
-          "after": "Aurora disappeared on 1 Aurelis, 1 A.Di., marking the beginning of recorded history. Her fate remains unknown.",
-          "rationale": "Remove duplicated transition; preserve exact date and genuine uncertainty.",
-          "classification": "editorial expression; substantive limitations retained",
-          "originalLine": 91
-        }
-      ],
+      "passages": [],
       "originalHistoricalReferences": [
         {
           "date": "650 B.A.",
@@ -770,7 +720,7 @@
       "reviewStatus": "edited-awaiting-rendered-review-and-ci"
     }
   ],
-  "limitations": "Eight complete sources reviewed; 24 retained passage refinements. Rendered evidence and individual acceptance scores remain pending. Added cohort screenshot capture to existing ER03 browser harness without removing any checks.",
+  "limitations": "Eight complete sources reviewed; 17 retained refinements; Age of Catastrophe retained verbatim after protected passage rollback. Source review does not imply a rewrite is required. Rendered evidence and individual acceptance remain pending.",
   "correctiveMaintenance": [
     {
       "failedCI": 351,
@@ -784,6 +734,70 @@
         "originalLine": 56
       },
       "resolution": "Restore original sentence exactly. No test changes. No canon change."
+    },
+    {
+      "failedCI": 352,
+      "runId": 48770466167,
+      "failedAssertion": "scripts/check-site.mjs:2125 — original Phase V approved passage exact-match; also proactively checked adjacent Catastrophe exact-match assertions at 2142",
+      "revertedPassages": [
+        {
+          "article": "the-amalgamation",
+          "before": "was the primordial cosmological event through which fragments of countless previously independent realities converged into a single existence.",
+          "after": "was the primordial cosmological event in which fragments of countless previously independent realities converged into a single existence.",
+          "rationale": "Simplify syntax; retain primordial event, fragments, prior independence and convergence.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 36
+        },
+        {
+          "article": "the-amalgamation",
+          "before": "The diaspora eventually produced distinct ethnocultural populations including the Lumos, Paradisians and Sofogos.\n\nThe [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/) produced widely scattered communities whose experiences ranged from refuge and integration to political subordination. During the emergence of post-Amalgamation identities in 6200–5800 B.A., the Lumos, Paradisians and Sofogos developed distinct ethnocultural traditions. These identities did not constitute three sovereign nations.",
+          "after": "The [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/) produced widely scattered communities whose experiences ranged from refuge and integration to political subordination. During the emergence of post-Amalgamation identities in 6200–5800 B.A., the Lumos, Paradisians and Sofogos developed as distinct ethnocultural populations with their own traditions, rather than as three sovereign nations.",
+          "rationale": "Consolidate overlapping Human identity statements; retain all three names, date, experiences, political distinction and link.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 64
+        },
+        {
+          "article": "the-amalgamation",
+          "before": "The survival of the population did not imply the survival of all its accumulated knowledge.",
+          "after": "Thus, much accumulated Elven knowledge was lost despite the survival of the population.",
+          "rationale": "State the already described knowledge loss directly.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 60
+        },
+        {
+          "article": "age-of-catastrophe",
+          "before": "These developments preceded Aurora's formal alliance; they did not yet constitute a single unified military institution.",
+          "after": "These developments preceded Aurora's formal alliance, although resistance had yet to become a single unified military institution.",
+          "rationale": "Preserve sequence and institutional distinction.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 61
+        },
+        {
+          "article": "age-of-catastrophe",
+          "before": "The structure occupies a narrow mountainous bottleneck, rather than extending across the entire continental frontier.",
+          "after": "The structure occupies a narrow mountainous bottleneck rather than extending across the entire continental frontier.",
+          "rationale": "Remove unnecessary comma; preserve geographical limit.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 77
+        },
+        {
+          "article": "age-of-catastrophe",
+          "before": "Their independent victories formed part of the wider struggle against the Demons, but must be distinguished from the continental alliance and the participating River Mermaid communities whose cooperation contributed to the recognition of the Thalassian Concord.",
+          "after": "Their independent victories formed part of the wider struggle against the Demons. In contrast, participating River Mermaid communities fought alongside the continental alliance, and their cooperation contributed to the recognition of the Thalassian Concord.",
+          "rationale": "Replace editorial instruction with direct historical distinction.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 83
+        },
+        {
+          "article": "age-of-catastrophe",
+          "before": "Aurora's subsequent disappearance marked the beginning of recorded history.\n\nAurora disappeared on 1 Aurelis, 1 A.Di. Her fate remains unknown.",
+          "after": "Aurora disappeared on 1 Aurelis, 1 A.Di., marking the beginning of recorded history. Her fate remains unknown.",
+          "rationale": "Remove duplicated transition; preserve exact date and genuine uncertainty.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 91
+        }
+      ],
+      "resolution": "Restored all seven overlapping refinements in their entirety; verified every LE09.1 and LE09.2 protected passage exists verbatim; no test or original approval ledger changes."
     }
   ]
 }

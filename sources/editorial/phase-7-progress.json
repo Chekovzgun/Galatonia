@@ -83,9 +83,12 @@
           "articles": 8,
           "record": "sources/editorial/phase-7-er04-1-review.json",
           "correction": {
-            "ci": 351,
-            "reason": "Protected wording restored; additional cohort visual evidence added",
-            "retainedPassages": 24
+            "ci": [
+              351,
+              352
+            ],
+            "reason": "Restored protected chronology sentence and seven Phase V passage edits; all previous assertions retained; cohort screenshot capture added",
+            "retainedPassages": 17
           }
         },
         {
@@ -156,5 +159,5 @@
   "approvalGate": "ER04.1 exact-head CI and individual rendered review required before ER04.2; production release separately approved",
   "visualReview": "ER03 pilot accepted; article-specific visual review and ER11 narrow label/contents polish outstanding",
   "articlesSourceReviewed": 8,
-  "articlesEdited": 8
+  "articlesEdited": 7
 }
