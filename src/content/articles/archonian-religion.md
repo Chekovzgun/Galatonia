@@ -13,6 +13,7 @@ related:
   - religion-and-pantheons
   - archonian-civilian-worship
   - archonian-religious-institutions
+  - archonian-regional-and-institutional-observances
 ---
 The **Archon Sphere** is a religiously plural constitutional republic with no official state religion. The existence of surviving divine entities and the practice of Faith Magic are established features of the Known World, but neither determines an individual's religious allegiance. The office of the Archon does not automatically confer religious leadership.
 
@@ -30,6 +31,8 @@ The **Archon Sphere** is a religiously plural constitutional republic with no of
 These associations do not determine the beliefs of every member of a people or profession. The [Paradisian Pantheon](/Galatonia/articles/paradisian-pantheon/) includes Urdat, Roson and Samithia; Roson is not established to be identical to the One-Eyed Serpent. The wider religious landscape also includes the [Tidal Pantheon](/Galatonia/articles/tidal-pantheon/); cultural exchange does not establish Mermaids as a sixth constitutionally represented community. Dwarven and Gnomish religious traditions remain open to further development.
 
 ## Constitutional position
+
+Independent religious festivals coexist with the national civic calendar. Public religious celebrations do not require universal participation or automatically carry nationwide public holiday status. See [Archonian Regional and Institutional Observances](/Galatonia/articles/archonian-regional-and-institutional-observances/).
 
 Individuals may practise, adopt, change or decline religious beliefs. Religious institutions remain independent of political authority while cooperating with civilian institutions. The Sphere's common citizenship is not dependent upon religious affiliation. No national majority religion, adherent counts or detailed regional religious distributions are established.
 

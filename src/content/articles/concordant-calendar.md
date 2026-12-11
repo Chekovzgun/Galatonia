@@ -24,6 +24,7 @@ related:
   - dating-conventions
   - historical-eras
   - master-historical-chronology
+  - archonian-national-holidays
 ---
 The **Concordant Calendar**, also known as the Common Calendar, provides a common framework for timekeeping in the Known World. The solar calendar has twelve named months, seven named weekdays and twenty-four-hour days. It has ancient Elven origins and a Daelilaian precursor. Its chronological reference is associated with Aurora's disappearance in 1 A.Di.
 
@@ -64,6 +65,8 @@ Every fourth A.Di. year is a leap year, except years divisible by one hundred un
 The seven [days of the week](/Galatonia/articles/days-of-the-week/) follow a recurring sequence: Dawneday, Earthday, Forgeday, Tideday, Starday, Hearthday and Restday.
 
 ## Historical application
+
+The Archon Sphere observes eight principal national public holidays using the Concordant Calendar. Their annual observance dates do not establish the exact historical dates of the events commemorated. See [Archonian National Holidays](/Galatonia/articles/archonian-national-holidays/).
 
 The [Amalgamation](/Galatonia/articles/the-amalgamation/) occurred approximately seven thousand years before the recorded era. Recorded history begins with [Aurora's disappearance](/Galatonia/articles/beginning-of-recorded-history/) in 1 A.Di. The Age of Gunpowder spans 1127–1282 A.Di.; 1762 A.Di. falls within the Modern Age.
 

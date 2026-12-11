@@ -28,6 +28,8 @@ related:
   - arkosian-imperial-formations
   - browncoats
   - garuda-abstention
+  - archonian-remembrance-traditions
+  - archonian-regional-and-institutional-observances
 ---
 **Archon military identity and traditions** encompass the common professional culture of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), their historical inheritance and the institutional symbols through which personnel identify with the military. The land, maritime and aerial branches possess distinct professional responsibilities within a unified national institution.
 
@@ -70,6 +72,8 @@ Uniforms and equipment are adapted to professional duties and the requirements o
 See [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) and [Archon Standard Rifleman Equipment](/Galatonia/articles/archon-standard-rifleman-equipment/) for the documented rank charts and individual equipment categories.
 
 ## Professional customs and remembrance
+
+Military institutional observances, Browncoat remembrance and formation anniversaries coexist with national commemorations. The Day of Remembrance on 12 Elaris honours civilian and military losses rather than celebrating military victory. See [Archonian Remembrance Traditions](/Galatonia/articles/archonian-remembrance-traditions/), [Archonian Regional and Institutional Observances](/Galatonia/articles/archonian-regional-and-institutional-observances/).
 
 The historical reconstruction of the military informs the professional education of its personnel. The imperial inheritance and the Browncoat experience are treated as parts of the same institutional history, with the abolition of hereditary privilege and racial restrictions distinguishing the contemporary Armed Forces from their predecessor.
 

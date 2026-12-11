@@ -13,10 +13,14 @@ related:
   - fornstein
   - archonian-family-and-household-life
   - archonian-intergenerational-relations
+  - archonian-civic-celebrations
+  - archonian-regional-and-institutional-observances
 ---
 **Archonian community institutions** comprise voluntary civilian organisations and shared facilities through which residents cooperate beyond formal government structures.
 
 ## Community establishments
+
+Voluntary community institutions support local celebrations, communal meals, cultural exhibitions and regional or institutional observances. See [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/), [Archonian Regional and Institutional Observances](/Galatonia/articles/archonian-regional-and-institutional-observances/).
 
 | Institution | Principal purpose |
 | --- | --- |

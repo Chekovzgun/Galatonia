@@ -31,6 +31,7 @@ related:
   - archonian-everyday-life
   - archonian-housing-and-domestic-life
   - archonian-cuisine-and-dining-culture
+  - archonian-civic-celebrations
 ---
 **Fornstein** is the capital of the [Archon Sphere](/Galatonia/articles/archon-sphere/) and the former imperial capital of Arkos. Founded by the Imperial House during the middle to later imperial period, the city was intended to establish a distinct sphere of imperial influence in response to the increasing concentration of political, administrative and economic power within the networks of the Twelve Great Clans.
 
@@ -93,6 +94,8 @@ Three broad architectural layers reflect the city's imperial inheritance, consti
 | Industrial-era architecture | Steel-framed buildings, railway stations, commercial offices and modern public infrastructure. |
 
 ## Urban society
+
+Fornstein hosts the principal national Founding Day ceremonies on 21 Lumeris, while other settlements organise their own festivities. See [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/).
 
 The capital's metropolitan residential forms, cosmopolitan dining and civilian commercial life reflect industrial development and cultural exchange; amenities remain uneven. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Housing and Domestic Life](/Galatonia/articles/archonian-housing-and-domestic-life/), [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/).
 

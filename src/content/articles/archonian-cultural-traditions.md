@@ -20,10 +20,13 @@ related:
   - archonian-everyday-life
   - archonian-civilian-clothing-and-fashion
   - archonian-cuisine-and-dining-culture
+  - archonian-civic-celebrations
 ---
 **Archonian cultural traditions** reflect centuries of interaction among the constituent peoples. Ancestral customs coexist with shared national traditions; cultural convergence does not require their abandonment.
 
 ## Cultural exchange
+
+National civic celebrations include shared cultural exhibitions, communal dining, neighbourhood festivities and family observances while retaining local and ancestral variation. See [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/).
 
 Industrial clothing, regional cuisine and shared civilian commercial life coexist with ancestral material traditions. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Civilian Clothing and Fashion](/Galatonia/articles/archonian-civilian-clothing-and-fashion/), [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/).
 
@@ -35,7 +38,7 @@ Ancestral languages and naming customs coexist with national linguistic practice
 
 Schools, workplaces, scholarship, commerce, civilian institutions and neighbourhoods connect people of different ancestries. Professional dignity and institutional belonging are common ideals. The metropolitan society of Fornstein illustrates the coexistence of communal institutions and shared civic life. Cultural exchange varies among regions, households and settlements.
 
-The development of a common culture has not eliminated differences in ancestral practices or social experience. Specific ancestral language names, religious observances, festivals, specific household customs and artistic traditions remain unspecified.
+The development of a common culture has not eliminated differences in ancestral practices or social experience. Specific ancestral language names, specific religious and local festivals, specific household customs and artistic traditions remain unspecified.
 
 ## Related context
 

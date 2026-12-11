@@ -827,7 +827,9 @@
         "8th-colour-company",
         "arkosian-imperial-formations",
         "browncoats",
-        "garuda-abstention"
+        "garuda-abstention",
+        "archonian-remembrance-traditions",
+        "archonian-regional-and-institutional-observances"
       ],
       "workPackage": "E01 A10",
       "sources": [
@@ -842,6 +844,10 @@
         {
           "source": "Author's delegated creative discretion",
           "decision": "Common professional identity, general institutional remembrance and recognition of service; no named medal, ritual, holiday or uniform design invented."
+        },
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
         }
       ],
       "withheld": [
@@ -3684,7 +3690,8 @@
         "archonian-community-institutions",
         "archonian-everyday-life",
         "archonian-housing-and-domestic-life",
-        "archonian-cuisine-and-dining-culture"
+        "archonian-cuisine-and-dining-culture",
+        "archonian-civic-celebrations"
       ],
       "workPackage": "AS02.5.1 — Fornstein and imperial influence",
       "sources": [
@@ -3723,6 +3730,10 @@
         {
           "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
           "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        },
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
         }
       ],
       "withheld": [
@@ -4739,7 +4750,8 @@
         "archonian-civilian-government",
         "archonian-judiciary",
         "constitutional-rights-of-the-archon-sphere",
-        "archonian-national-identity"
+        "archonian-national-identity",
+        "archonian-national-holidays"
       ],
       "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "sources": [
@@ -4770,6 +4782,10 @@
         {
           "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
           "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
+        },
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
         }
       ],
       "withheld": [
@@ -5787,7 +5803,8 @@
         "archon-territories",
         "archon-sphere",
         "siege-of-rosenfeld",
-        "archonian-transportation-networks"
+        "archonian-transportation-networks",
+        "archonian-remembrance-traditions"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -5802,6 +5819,10 @@
         {
           "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
           "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
         }
       ],
       "withheld": [
@@ -6223,7 +6244,9 @@
         "archonian-cultural-traditions",
         "archonian-regional-cultures",
         "archonian-language",
-        "archonian-religion"
+        "archonian-religion",
+        "archonian-national-holidays",
+        "archonian-civic-celebrations"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6238,6 +6261,10 @@
         {
           "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
           "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
         }
       ],
       "withheld": [
@@ -6261,7 +6288,8 @@
         "archonian-community-institutions",
         "archonian-everyday-life",
         "archonian-civilian-clothing-and-fashion",
-        "archonian-cuisine-and-dining-culture"
+        "archonian-cuisine-and-dining-culture",
+        "archonian-civic-celebrations"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6284,6 +6312,10 @@
         {
           "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
           "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        },
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
         }
       ],
       "withheld": [
@@ -6400,13 +6432,18 @@
         "constitutional-rights-of-the-archon-sphere",
         "religion-and-pantheons",
         "archonian-civilian-worship",
-        "archonian-religious-institutions"
+        "archonian-religious-institutions",
+        "archonian-regional-and-institutional-observances"
       ],
       "workPackage": "AS05.3 — religion, faith and civilian worship",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
           "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
         }
       ],
       "withheld": [
@@ -6544,13 +6581,19 @@
         "archonian-healthcare-and-welfare",
         "fornstein",
         "archonian-family-and-household-life",
-        "archonian-intergenerational-relations"
+        "archonian-intergenerational-relations",
+        "archonian-civic-celebrations",
+        "archonian-regional-and-institutional-observances"
       ],
       "workPackage": "AS05.4 — family, households and community life",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
           "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
         }
       ],
       "withheld": [
@@ -6673,6 +6716,100 @@
       ],
       "withheld": [
         "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-national-holidays": {
+      "section": "calendar",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "concordant-calendar",
+        "archonian-national-identity",
+        "great-settlement",
+        "archonian-civic-celebrations",
+        "archonian-remembrance-traditions",
+        "archonian-regional-and-institutional-observances"
+      ],
+      "workPackage": "AS05.6 — national holidays and commemorations",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        }
+      ],
+      "withheld": [
+        "Exact historical dates, first adoption dates of holidays, substitution rules, holiday pay and closure requirements, named memorials, detailed ceremonial schedules, individual institutional anniversaries and specific religious festivals remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-civic-celebrations": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-national-identity",
+        "archonian-cultural-traditions",
+        "archonian-community-institutions",
+        "fornstein",
+        "archonian-national-holidays",
+        "archonian-remembrance-traditions"
+      ],
+      "workPackage": "AS05.6 — national holidays and commemorations",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        }
+      ],
+      "withheld": [
+        "Exact historical dates, first adoption dates of holidays, substitution rules, holiday pay and closure requirements, named memorials, detailed ceremonial schedules, individual institutional anniversaries and specific religious festivals remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-remembrance-traditions": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "rosenfeld",
+        "archon-military-identity-and-traditions",
+        "archonian-national-holidays",
+        "archonian-civic-celebrations",
+        "archonian-regional-and-institutional-observances"
+      ],
+      "workPackage": "AS05.6 — national holidays and commemorations",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        }
+      ],
+      "withheld": [
+        "Exact historical dates, first adoption dates of holidays, substitution rules, holiday pay and closure requirements, named memorials, detailed ceremonial schedules, individual institutional anniversaries and specific religious festivals remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-regional-and-institutional-observances": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-community-institutions",
+        "archonian-religion",
+        "archon-military-identity-and-traditions",
+        "archonian-national-holidays",
+        "archonian-remembrance-traditions"
+      ],
+      "workPackage": "AS05.6 — national holidays and commemorations",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        }
+      ],
+      "withheld": [
+        "Exact historical dates, first adoption dates of holidays, substitution rules, holiday pay and closure requirements, named memorials, detailed ceremonial schedules, individual institutional anniversaries and specific religious festivals remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -8610,6 +8747,36 @@
       ],
       "withheld": [
         "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS05.6": {
+      "newArticles": [
+        "archonian-national-holidays",
+        "archonian-civic-celebrations",
+        "archonian-remembrance-traditions",
+        "archonian-regional-and-institutional-observances"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "concordant-calendar",
+        "archonian-national-identity",
+        "great-settlement",
+        "archonian-cultural-traditions",
+        "archonian-community-institutions",
+        "fornstein",
+        "rosenfeld",
+        "archon-military-identity-and-traditions",
+        "archonian-religion"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+          "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        }
+      ],
+      "withheld": [
+        "Exact historical dates, first adoption dates of holidays, substitution rules, holiday pay and closure requirements, named memorials, detailed ceremonial schedules, individual institutional anniversaries and specific religious festivals remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }

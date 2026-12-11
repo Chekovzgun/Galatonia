@@ -15,10 +15,14 @@ related:
   - archonian-regional-cultures
   - archonian-language
   - archonian-religion
+  - archonian-national-holidays
+  - archonian-civic-celebrations
 ---
 **Archonian national identity** developed through cultural convergence rather than compulsory assimilation or the preservation of entirely separate societies. The Great Settlement of 851 A.Di. and the foundation of the Sphere in 852 A.Di. form a central national narrative.
 
 ## Prevailing civic ideals
+
+National civic holidays celebrate shared citizenship, constitutional memory, civilian achievement and cultural fellowship rather than the victory of one race over another. See [Archonian National Holidays](/Galatonia/articles/archonian-national-holidays/), [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/).
 
 Common citizenship and national identity do not depend upon religious allegiance. The Sphere recognises freedom to practise, adopt, change or decline religious beliefs. See [Religion in the Archon Sphere](/Galatonia/articles/archonian-religion/).
 

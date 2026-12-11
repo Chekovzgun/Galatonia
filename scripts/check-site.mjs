@@ -3027,3 +3027,25 @@ assert.ok(as0505Tech.includes('do not imply unlimited household energy'));
 for(const item of as0505Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0505Record.masterTimelineChanges,0);
 assert.equal(as0505Record.atlasChanges,0);
+
+// AS05.6 — national holidays and commemorations.
+const as0506Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-observances.json',import.meta.url),'utf8'));
+assert.equal(as0506Record.model,'Option C — integrated civic and cultural calendar');
+assert.equal(as0506Record.newArticles.length,4);
+assert.equal(as0506Record.revisedArticles.length,10);
+assert.deepEqual(as0506Record.holidays.map(x=>[x.date,x.name]),[["1 Aurelis","First Dawn"],["18 Thalen","Day of the Great Settlement"],["12 Elaris","Day of Remembrance"],["1 Sylven","Day of the Working Hand"],["21 Lumeris","Founding Day"],["8 Avaris","Day of Advancement"],["15 Velaris","Day of Fellowship"],["31 Nivaris","Last Hearth"]]);
+const as0506Holidays=await sourceArticle('archonian-national-holidays');
+const as0506Civic=await sourceArticle('archonian-civic-celebrations');
+const as0506Remembrance=await sourceArticle('archonian-remembrance-traditions');
+const as0506Local=await sourceArticle('archonian-regional-and-institutional-observances');
+for(const h of as0506Record.holidays)assert.ok(as0506Holidays.includes('| '+h.date+' | '+h.name+' | '+h.significance+' |'));
+for(const n of as0506Record.regionalAndInstitutional)assert.ok(as0506Local.includes('| '+n+' |'));
+assert.ok(as0506Holidays.includes('No exact historical event date is inferred'));
+assert.ok(as0506Civic.includes('Fornstein hosts the principal national ceremonies'));
+assert.ok(as0506Remembrance.includes('Civilian victims, military personnel'));
+assert.ok(as0506Remembrance.includes('Rosenfeld possesses particular commemorative significance'));
+assert.ok(as0506Remembrance.includes('rather than becoming a celebration of military victory'));
+assert.ok(as0506Local.includes('do not automatically acquire nationwide public holiday status'));
+for(const item of as0506Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0506Record.masterTimelineChanges,0);
+assert.equal(as0506Record.atlasChanges,0);
