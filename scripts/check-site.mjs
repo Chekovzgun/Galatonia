@@ -2708,3 +2708,21 @@ assert.match(as02171,/Neither institution may use its oversight authority to dic
 assert.ok((await sourceArticle('matriarch-council')).includes('/Galatonia/articles/archonian-public-prosecution-service/'));
 assert.equal(as02172Record.masterTimelineChanges,0);
 assert.equal(as02172Record.atlasChanges,0);
+
+// AS02.17.3 — professional criminal adjudication and fundamental trial safeguards.
+const as02173Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-criminal-trial-procedures.json',import.meta.url),'utf8'));
+assert.equal(as02173Record.approvedOption,'A');
+assert.equal(as02173Record.professionalJudicialAdjudication,true);
+assert.equal(as02173Record.citizenJuries,false);
+assert.equal(as02173Record.verdictAuthority,'Qualified judges');
+assert.equal(as02173Record.sentencingAuthority,'Qualified judges');
+assert.equal(as02173Record.burdenOfProof,'Beyond reasonable doubt');
+assert.equal(as02173Record.safeguards.length,7);
+for(const safeguard of as02173Record.safeguards)assert.ok(as02161.includes('- '+safeguard+'.'));
+assert.match(as02161,/Qualified judges determine guilt and impose lawful sentences/);
+assert.match(as02161,/does not employ citizen juries/);
+assert.match(as02171,/professional judicial adjudication without citizen juries/);
+assert.match(as02171,/burden of proving guilt beyond reasonable doubt/);
+for(const id of as02173Record.revisedArticles)assert.match(await sourceArticle(id),/(?:without|does not employ) citizen juries/);
+assert.equal(as02173Record.masterTimelineChanges,0);
+assert.equal(as02173Record.atlasChanges,0);

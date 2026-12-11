@@ -64,6 +64,22 @@ Judges may issue majority, concurring and dissenting opinions. Panel membership 
 
 The Department of Justice administers legal services, public prosecution and correctional institutions, but does not exercise adjudicative authority. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) performs civilian policing separately from the courts. The [Archonian Public Prosecution Service](/Galatonia/articles/archonian-public-prosecution-service/) assesses evidence submitted by the Constabulary, determines whether criminal charges are justified, conducts public prosecutions and represents the state's position in criminal appeals. Prosecutors must assess incriminating and exculpatory evidence; prosecutorial decisions remain subject to lawful judicial review. Courts determine guilt and impose lawful sentences independently of prosecution; correctional institutions administer sentences and rehabilitation. These distinctions preserve the independence of judicial decisions from the bodies responsible for administration, investigation and prosecution.
 
+## Criminal trial procedures
+
+Criminal proceedings employ professional judicial adjudication. Qualified judges determine guilt and impose lawful sentences; the Archonian criminal justice system does not employ citizen juries. Judicial adjudication remains distinct from the investigation of offences by the Constabulary and the presentation of the prosecution's case by the Archonian Public Prosecution Service.
+
+Criminal trials observe the following fundamental safeguards:
+
+- Presumption of innocence.
+- Prosecution bears the burden of proving guilt beyond reasonable doubt.
+- Right to legal representation.
+- Right to examine and challenge evidence.
+- Right to remain silent without silence itself establishing guilt.
+- Protection against coerced confessions.
+- Access to lawful appellate proceedings.
+
+The allocation of particular offences among courts, the number of judges required for individual criminal trials, detailed evidentiary rules, sentencing categories and exceptional proceedings remain unspecified. Existing Supreme Court appellate and constitutional procedures remain distinct from the organisation of criminal trials at first instance.
+
 ## Judicial appointments and independence
 
 The independent Judicial Appointments Commission assesses candidates and maintains professional judicial standards. It directly appoints judges of the Municipal Courts, District Courts and Territorial Courts of Appeal. Candidates for the Supreme Court are nominated by the Commission and confirmed by the Matriarch Council. Nomination requires at least ten affirmative votes of the fifteen authorised commissioners; confirmation requires at least 80 affirmative votes from the 120 authorised voting seats of the Council.
@@ -121,4 +137,4 @@ The Commission elects its Chief Commissioner and Deputy Chief Commissioner inter
 
 The Commission maintains professional qualifications and ethical standards, investigates allegations of judicial misconduct and refers serious cases to an independent disciplinary process. It appoints and promotes subordinate judges and nominates Supreme Court candidates. Commissioners cannot participate in decisions concerning their own judicial appointments. The Archon, serving councillors and departmental officials exercising executive authority cannot concurrently serve on the Commission. It cannot direct or reverse judicial rulings or determine individual case outcomes.
 
-The Commission's specific eligible nominating institutions, eligibility review administration, remaining internal procedures and detailed disciplinary powers, remaining court leadership and procedural details, tribunal roster appointments, detailed sanctions and appeal procedures, detailed recusal and review procedures and remedies, detailed prosecutorial safeguards and criminal procedures, civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.
+The Commission's specific eligible nominating institutions, eligibility review administration, remaining internal procedures and detailed disciplinary powers, remaining court leadership and procedural details, tribunal roster appointments, detailed sanctions and appeal procedures, detailed recusal and review procedures and remedies, detailed prosecutorial safeguards and remaining criminal procedures, broader civil rights and military justice remain to be established. Retirement requirements, term staggering, vacancy procedures and the treatment of incomplete Supreme Court terms also remain unspecified.
