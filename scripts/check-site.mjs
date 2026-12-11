@@ -2747,3 +2747,34 @@ assert.match(as02161,/Neither prosecutors nor correctional authorities may indep
 for(const id of as02174Record.revisedArticles)assert.match(await sourceArticle(id),/uniform statutory sentencing framework applicable to all races/);
 assert.equal(as02174Record.masterTimelineChanges,0);
 assert.equal(as02174Record.atlasChanges,0);
+
+// AS02.17.5 — differentiated national correctional establishment.
+const as02175=await sourceArticle('archonian-correctional-service');
+const as02175Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-correctional-service.json',import.meta.url),'utf8'));
+assert.equal(as02175Record.approvedOption,'C');
+assert.equal(as02175Record.administrativeAuthority,'Department of Justice');
+assert.equal(as02175Record.head,'Commissioner of Corrections');
+assert.equal(as02175Record.unifiedNationalInstitution,true);
+assert.equal(as02175Record.judicialOversight,true);
+assert.equal(as02175Record.functions.length,4);
+assert.equal(as02175Record.classifications.length,5);
+for(const row of [...as02175Record.functions,...as02175Record.classifications])assert.ok(as02175.includes('| '+row.name+' | '+row.purpose+' |'));
+assert.equal(as02175Record.raceAloneOrdinarilyDeterminesSegregation,false);
+assert.equal(as02175Record.physiologicalAccommodation,true);
+assert.equal(as02175Record.remandOrdinarilySeparate,true);
+assert.equal(as02175Record.independentSentenceExtension,false);
+assert.equal(as02175Record.torturePermitted,false);
+assert.equal(as02175Record.deliberateDeprivationOfEssentialMedicalCarePermitted,false);
+assert.match(as02175,/ordinary departmental administrative authority/);
+assert.match(as02175,/oversight of the lawfulness of detention and the execution of sentences/);
+assert.match(as02175,/Prisoners are not ordinarily segregated by race alone/);
+assert.match(as02175,/appropriate nutrition, accommodation, medical treatment and physical infrastructure/);
+assert.match(as02175,/legally presumed innocent and are ordinarily accommodated separately from convicted prisoners/);
+assert.match(as02175,/Correctional officers cannot independently extend judicial sentences/);
+assert.match(as02175,/Torture and deliberate deprivation of essential medical care are prohibited/);
+assert.match(as02175,/Education, vocational training and supervised work may form part of rehabilitation/);
+assert.match(as02175,/Prisoners retain access to lawful judicial proceedings concerning their detention/);
+assert.match(as02175,/recruited on professional merit, with a commitment towards balanced racial representation/);
+for(const id of as02175Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/archonian-correctional-service/'));
+assert.equal(as02175Record.masterTimelineChanges,0);
+assert.equal(as02175Record.atlasChanges,0);

@@ -4850,7 +4850,8 @@
         "archonian-territorial-government",
         "archonian-judiciary",
         "judicial-appointments-commission",
-        "archonian-public-prosecution-service"
+        "archonian-public-prosecution-service",
+        "archonian-correctional-service"
       ],
       "workPackage": "AS02.14.4 — civilian government and civil service",
       "sources": [
@@ -4889,6 +4890,10 @@
         {
           "source": "Author approval, AS02.17.4",
           "decision": "Option C: uniform statutory sentencing framework for all races, with relevant individual circumstances and practical severity considered within statutory limits. Race alone cannot aggravate or mitigate; no separate race-based sentencing tables. Objectives: accountability, public protection, deterrence, rehabilitation, restitution. Categories: judicial reprimand, financial penalty, restitution order, compulsory community service, supervised release, fixed-term imprisonment, life imprisonment. Judges provide reasons; lawful appeal; neither prosecutors nor correctional authorities independently increase judicial sentences."
+        },
+        {
+          "source": "Author approval, AS02.17.5",
+          "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
         }
       ],
       "withheld": [
@@ -4927,7 +4932,8 @@
         "directorate-of-state-intelligence",
         "archonian-territorial-government",
         "archonian-judiciary",
-        "archonian-public-prosecution-service"
+        "archonian-public-prosecution-service",
+        "archonian-correctional-service"
       ],
       "workPackage": "AS02.14.6 — Constabulary identity and representation",
       "sources": [
@@ -4958,6 +4964,10 @@
         {
           "source": "Author approval, AS02.17.3",
           "decision": "Option A: professional judicial adjudication for criminal trials; qualified judges determine guilt and impose lawful sentences, without citizen juries. General safeguards applicable regardless of trial model retained: presumption of innocence, prosecution burden of proof beyond reasonable doubt, legal representation, examination and challenge of evidence, silence not itself establishing guilt, protection against coerced confessions, lawful appellate proceedings. Proposed mixed and jury-based systems, jury composition and jury voting thresholds not adopted."
+        },
+        {
+          "source": "Author approval, AS02.17.5",
+          "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
         }
       ],
       "withheld": [
@@ -5048,7 +5058,8 @@
         "great-settlement",
         "judicial-appointments-commission",
         "independent-judicial-disciplinary-tribunal",
-        "archonian-public-prosecution-service"
+        "archonian-public-prosecution-service",
+        "archonian-correctional-service"
       ],
       "workPackage": "AS02.16.1 — independent unified judiciary",
       "sources": [
@@ -5107,6 +5118,10 @@
         {
           "source": "Author approval, AS02.17.4",
           "decision": "Option C: uniform statutory sentencing framework for all races, with relevant individual circumstances and practical severity considered within statutory limits. Race alone cannot aggravate or mitigate; no separate race-based sentencing tables. Objectives: accountability, public protection, deterrence, rehabilitation, restitution. Categories: judicial reprimand, financial penalty, restitution order, compulsory community service, supervised release, fixed-term imprisonment, life imprisonment. Judges provide reasons; lawful appeal; neither prosecutors nor correctional authorities independently increase judicial sentences."
+        },
+        {
+          "source": "Author approval, AS02.17.5",
+          "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
         }
       ],
       "withheld": [
@@ -5183,7 +5198,8 @@
         "archonian-constabulary",
         "archon-sphere",
         "directorate-of-state-intelligence",
-        "matriarch-council"
+        "matriarch-council",
+        "archonian-correctional-service"
       ],
       "workPackage": "AS02.17.1 — administratively situated, professionally independent public prosecution",
       "sources": [
@@ -5202,10 +5218,35 @@
         {
           "source": "Author approval, AS02.17.4",
           "decision": "Option C: uniform statutory sentencing framework for all races, with relevant individual circumstances and practical severity considered within statutory limits. Race alone cannot aggravate or mitigate; no separate race-based sentencing tables. Objectives: accountability, public protection, deterrence, rehabilitation, restitution. Categories: judicial reprimand, financial penalty, restitution order, compulsory community service, supervised release, fixed-term imprisonment, life imprisonment. Judges provide reasons; lawful appeal; neither prosecutors nor correctional authorities independently increase judicial sentences."
+        },
+        {
+          "source": "Author approval, AS02.17.5",
+          "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
         }
       ],
       "withheld": [
-        "Precise independent removal procedure, detailed prosecutorial review mechanisms, detailed criminal evidentiary rules, qualifications and case allocation details, remaining criminal trial and appeal procedures, detailed sentencing ranges, correctional policies, locations, foundation date and historical stages remain open."
+        "Precise independent removal procedure, detailed prosecutorial review mechanisms, detailed criminal evidentiary rules, qualifications and case allocation details, remaining criminal trial and appeal procedures, detailed sentencing ranges, detailed correctional policies, locations, foundation date and historical stages remain open."
+      ]
+    },
+    "archonian-correctional-service": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-judiciary",
+        "archonian-public-prosecution-service",
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-constabulary"
+      ],
+      "workPackage": "AS02.17.5 — differentiated national correctional establishment",
+      "sources": [
+        {
+          "source": "Author approval, AS02.17.5",
+          "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
+        }
+      ],
+      "withheld": [
+        "Parole arrangements, prison labour regulations, capital punishment, detailed oversight, Commissioner appointment and tenure, detailed staffing and security procedures, facility locations, foundation date and historical stages remain open."
       ]
     }
   },
@@ -6745,6 +6786,27 @@
       ],
       "withheld": [
         "Precise statutory sentencing ranges, specific treatment of lifespan disparities, parole eligibility, capital punishment, correctional organisation, detailed trial and appellate procedures, and historical implementation remain open."
+      ]
+    },
+    "AS02.17.5": {
+      "newArticles": [
+        "archonian-correctional-service"
+      ],
+      "revisedArticles": [
+        "archonian-judiciary",
+        "archonian-public-prosecution-service",
+        "archon-sphere",
+        "archonian-civilian-government",
+        "archonian-constabulary"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.17.5",
+          "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
+        }
+      ],
+      "withheld": [
+        "Parole arrangements, prison labour regulations, capital punishment, detailed oversight, Commissioner appointment and tenure, detailed staffing and security procedures, facility locations, foundation date and historical stages remain open."
       ]
     }
   }

@@ -1,0 +1,75 @@
+{
+  "baseline": "e9a29005c92ecad20abe4e155a27ba23c3f383e7",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.17.5",
+      "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
+    }
+  ],
+  "approvedOption": "C",
+  "administrativeAuthority": "Department of Justice",
+  "head": "Commissioner of Corrections",
+  "unifiedNationalInstitution": true,
+  "judicialOversight": true,
+  "functions": [
+    {
+      "name": "Custodial institutions",
+      "purpose": "Imprisonment and security"
+    },
+    {
+      "name": "Remand institutions",
+      "purpose": "Pretrial detention"
+    },
+    {
+      "name": "Community corrections",
+      "purpose": "Non-custodial sentences"
+    },
+    {
+      "name": "Rehabilitation services",
+      "purpose": "Education and reintegration"
+    }
+  ],
+  "classifications": [
+    {
+      "name": "Remand Centres",
+      "purpose": "Detention of individuals awaiting trial"
+    },
+    {
+      "name": "Minimum-security institutions",
+      "purpose": "Lower-risk convicted offenders"
+    },
+    {
+      "name": "Standard-security institutions",
+      "purpose": "General custodial sentences"
+    },
+    {
+      "name": "Maximum-security institutions",
+      "purpose": "Dangerous or high-risk offenders"
+    },
+    {
+      "name": "Rehabilitation Centres",
+      "purpose": "Structured rehabilitation and preparation for reintegration"
+    }
+  ],
+  "raceAloneOrdinarilyDeterminesSegregation": false,
+  "physiologicalAccommodation": true,
+  "remandOrdinarilySeparate": true,
+  "independentSentenceExtension": false,
+  "torturePermitted": false,
+  "deliberateDeprivationOfEssentialMedicalCarePermitted": false,
+  "withheld": [
+    "Parole arrangements, prison labour regulations, capital punishment, detailed oversight, Commissioner appointment and tenure, detailed staffing and security procedures, facility locations, foundation date and historical stages remain open."
+  ],
+  "newArticles": [
+    "archonian-correctional-service"
+  ],
+  "revisedArticles": [
+    "archonian-judiciary",
+    "archonian-public-prosecution-service",
+    "archon-sphere",
+    "archonian-civilian-government",
+    "archonian-constabulary"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}
