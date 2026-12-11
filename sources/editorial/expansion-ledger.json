@@ -4779,6 +4779,10 @@
         {
           "source": "Author approval, AS02.16.5",
           "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
+        },
+        {
+          "source": "Author approval, AS02.16.6",
+          "decision": "Option C: distributed nomination and constitutional confirmation of judicial commissioners. Judiciary nominates five, legal associations five, academic institutions three, civic organisations two. Eligibility review ensures simultaneous professional and racial allocations. Confirmation requires at least 80 affirmative votes from 120 authorised Council seats. Council cannot substitute candidates; rejected nominations return to nominating institutions. Commissioners serve in their individual professional capacity and cannot be recalled at discretion by Council or nominating institutions."
         }
       ],
       "withheld": [
@@ -5012,10 +5016,14 @@
         {
           "source": "Author approval, AS02.16.5",
           "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
+        },
+        {
+          "source": "Author approval, AS02.16.6",
+          "decision": "Option C: distributed nomination and constitutional confirmation of judicial commissioners. Judiciary nominates five, legal associations five, academic institutions three, civic organisations two. Eligibility review ensures simultaneous professional and racial allocations. Confirmation requires at least 80 affirmative votes from 120 authorised Council seats. Council cannot substitute candidates; rejected nominations return to nominating institutions. Commissioners serve in their individual professional capacity and cannot be recalled at discretion by Council or nominating institutions."
         }
       ],
       "withheld": [
-        "Commission appointment and internal procedures, detailed qualifications, Supreme Court confirmation threshold, court leadership and voting procedures, detailed removal and discipline, retirement requirements, staggering, vacancies and incomplete terms, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
+        "Specific eligible commissioner nominating institutions, eligibility review administration and internal procedures, detailed qualifications, Supreme Court confirmation threshold, court leadership and voting procedures, detailed removal and discipline, retirement requirements, staggering, vacancies and incomplete terms, Constitutional Chamber, exact jurisdiction and appeal routes, remedies and review procedures, prosecutorial independence, civil rights, military justice, locations and implementation dates remain open."
       ]
     },
     "judicial-appointments-commission": {
@@ -5032,10 +5040,14 @@
         {
           "source": "Author approval, AS02.16.5",
           "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
+        },
+        {
+          "source": "Author approval, AS02.16.6",
+          "decision": "Option C: distributed nomination and constitutional confirmation of judicial commissioners. Judiciary nominates five, legal associations five, academic institutions three, civic organisations two. Eligibility review ensures simultaneous professional and racial allocations. Confirmation requires at least 80 affirmative votes from 120 authorised Council seats. Council cannot substitute candidates; rejected nominations return to nominating institutions. Commissioners serve in their individual professional capacity and cannot be recalled at discretion by Council or nominating institutions."
         }
       ],
       "withheld": [
-        "Commissioner nomination and appointment mechanism, detailed qualifications, chairmanship, voting, vacancy and staggering procedures, removal and detailed disciplinary powers, Supreme Court confirmation threshold and leadership, court procedures, civil rights, military justice, founding date and historical stages remain open."
+        "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, chairmanship, voting, vacancies, staggering, lawful removal and detailed disciplinary powers, Supreme Court confirmation threshold and leadership, court procedures, civil rights, military justice, foundation date and historical stages remain open."
       ]
     }
   },
@@ -6406,6 +6418,24 @@
       ],
       "withheld": [
         "Commissioner nomination and appointment mechanism, detailed qualifications, chairmanship, voting, vacancy and staggering procedures, removal and detailed disciplinary powers, Supreme Court confirmation threshold and leadership, court procedures, civil rights, military justice, founding date and historical stages remain open."
+      ]
+    },
+    "AS02.16.6": {
+      "newArticles": [],
+      "revisedArticles": [
+        "judicial-appointments-commission",
+        "archonian-judiciary",
+        "matriarch-council",
+        "archon-sphere"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.16.6",
+          "decision": "Option C: distributed nomination and constitutional confirmation of judicial commissioners. Judiciary nominates five, legal associations five, academic institutions three, civic organisations two. Eligibility review ensures simultaneous professional and racial allocations. Confirmation requires at least 80 affirmative votes from 120 authorised Council seats. Council cannot substitute candidates; rejected nominations return to nominating institutions. Commissioners serve in their individual professional capacity and cannot be recalled at discretion by Council or nominating institutions."
+        }
+      ],
+      "withheld": [
+        "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, chairmanship, voting, vacancies, staggering, lawful removal and detailed disciplinary powers, Supreme Court confirmation threshold and leadership, court procedures, civil rights, military justice, foundation date and historical stages remain open."
       ]
     }
   }

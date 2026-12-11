@@ -2544,3 +2544,21 @@ assert.match(as02165,/cannot direct court rulings, reverse judicial decisions or
 for(const id of as02165Record.revisedArticles)assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/judicial-appointments-commission/'));
 assert.equal(as02165Record.masterTimelineChanges,0);
 assert.equal(as02165Record.atlasChanges,0);
+
+// AS02.16.6 — distributed nominations and constitutional confirmation.
+const as02166Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-commissioner-appointments.json',import.meta.url),'utf8'));
+assert.equal(as02166Record.nominatingAuthorities.length,4);
+assert.deepEqual(as02166Record.nominatingAuthorities.map(x=>x.seats),[5,5,3,2]);
+assert.equal(as02166Record.nominatingAuthorities.reduce((n,x)=>n+x.seats,0),15);
+for(const row of as02166Record.nominatingAuthorities)assert.ok(as02165.includes('| '+row.authority+' | '+row.seats+' |'));
+assert.equal(as02166Record.confirmationVotes,80);
+assert.equal(as02166Record.authorisedCouncilSeats,120);
+assert.match(as02165,/professional and racial allocations are satisfied concurrently/);
+assert.match(as02165,/at least 80 affirmative votes from the 120 authorised voting seats/);
+assert.match(as02165,/Council cannot substitute its own candidates/);
+assert.match(as02165,/Rejected nominations are returned to the relevant nominating institutions/);
+assert.match(as02165,/individual professional capacity/);
+assert.match(as02165,/Neither the Council nor the nominating institutions may recall commissioners at discretion/);
+for(const id of as02166Record.revisedArticles){const article=await sourceArticle(id);assert.match(article,/80/);assert.match(article,/120/);}
+assert.equal(as02166Record.masterTimelineChanges,0);
+assert.equal(as02166Record.atlasChanges,0);

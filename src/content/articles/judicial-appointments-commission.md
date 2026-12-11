@@ -42,6 +42,22 @@ Its composition must concurrently satisfy equal racial representation.
 
 These professional and racial allocations apply to the same fifteen seats rather than separate membership pools. Commissioners serve six-year non-renewable terms.
 
+## Nomination and confirmation
+
+Commissioners are nominated by eligible independent professional and civic institutions according to their professional categories.
+
+| Nominating authority | Seats |
+| --- | ---: |
+| Judiciary | 5 |
+| Legal associations | 5 |
+| Academic institutions | 3 |
+| Civic organisations | 2 |
+| **Total** | **15** |
+
+Candidates undergo eligibility review to ensure that the professional and racial allocations are satisfied concurrently. Confirmation requires at least 80 affirmative votes from the 120 authorised voting seats of the Matriarch Council. The Council cannot substitute its own candidates for those nominated by eligible institutions. Rejected nominations are returned to the relevant nominating institutions.
+
+Once appointed, commissioners serve in their individual professional capacity rather than as representatives of their nominating institutions. Neither the Council nor the nominating institutions may recall commissioners at discretion.
+
 ## Responsibilities
 
 The Commission assesses judicial candidates, administers professional qualifications and maintains judicial professional and ethical standards. It appoints and promotes judges of the Municipal Courts, District Courts and Territorial Courts of Appeal. It nominates qualified candidates for the Supreme Court, whose appointments require Council confirmation.
@@ -56,4 +72,4 @@ The Archon, serving Matriarch councillors and departmental officials exercising 
 
 Commissioners cannot participate in decisions concerning their own judicial appointments. The Commission cannot direct court rulings, reverse judicial decisions or determine the outcome of individual cases. Its responsibility for judicial appointments and professional standards does not confer appellate or constitutional authority.
 
-The appointment mechanism for commissioners, their specific qualifications, chairmanship, voting procedures, vacancies and term staggering, removal procedures and the detailed powers of the independent disciplinary process remain unspecified. The foundation date and historical stages of institutional development have not yet been established.
+The specific institutions eligible to nominate commissioners, administration of eligibility reviews, detailed qualifications, chairmanship, voting procedures, vacancies and term staggering, lawful removal procedures and the detailed powers of the independent disciplinary process remain unspecified. The foundation date and historical stages of institutional development have not yet been established.

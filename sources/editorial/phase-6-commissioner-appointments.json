@@ -1,0 +1,41 @@
+{
+  "baseline": "50f98b771713a8933622080afa3f7b9980ef77b4",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.16.6",
+      "decision": "Option C: distributed nomination and constitutional confirmation of judicial commissioners. Judiciary nominates five, legal associations five, academic institutions three, civic organisations two. Eligibility review ensures simultaneous professional and racial allocations. Confirmation requires at least 80 affirmative votes from 120 authorised Council seats. Council cannot substitute candidates; rejected nominations return to nominating institutions. Commissioners serve in their individual professional capacity and cannot be recalled at discretion by Council or nominating institutions."
+    }
+  ],
+  "nominatingAuthorities": [
+    {
+      "authority": "Judiciary",
+      "seats": 5
+    },
+    {
+      "authority": "Legal associations",
+      "seats": 5
+    },
+    {
+      "authority": "Academic institutions",
+      "seats": 3
+    },
+    {
+      "authority": "Civic organisations",
+      "seats": 2
+    }
+  ],
+  "confirmationVotes": 80,
+  "authorisedCouncilSeats": 120,
+  "withheld": [
+    "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, chairmanship, voting, vacancies, staggering, lawful removal and detailed disciplinary powers, Supreme Court confirmation threshold and leadership, court procedures, civil rights, military justice, foundation date and historical stages remain open."
+  ],
+  "newArticles": [],
+  "revisedArticles": [
+    "judicial-appointments-commission",
+    "archonian-judiciary",
+    "matriarch-council",
+    "archon-sphere"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}
