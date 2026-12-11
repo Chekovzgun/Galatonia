@@ -4665,7 +4665,8 @@
         "matriarch-council",
         "archonian-electoral-system",
         "archonian-civilian-government",
-        "archonian-judiciary"
+        "archonian-judiciary",
+        "constitutional-rights-of-the-archon-sphere"
       ],
       "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "sources": [
@@ -4688,6 +4689,10 @@
         {
           "source": "Author approval, AS02.16.1",
           "decision": "Option B: independent unified national judiciary, culminating in a Supreme Court with ordinary appellate and constitutional interpretation authority, supported by Territorial Courts of Appeal, District Courts and Municipal Courts; judicial review of government action and enforcement of constitutional protections. Adjudication remains distinct from executive legal administration, prosecution and corrections."
+        },
+        {
+          "source": "Author approval, consolidated AS02.18 constitutional rights package",
+          "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
         }
       ],
       "withheld": [
@@ -4824,7 +4829,8 @@
         "archon-sphere",
         "great-settlement",
         "imperial-assembly-of-arkos",
-        "archonian-territorial-government"
+        "archonian-territorial-government",
+        "constitutional-rights-of-the-archon-sphere"
       ],
       "workPackage": "AS02.14.3 — electoral and Council constitutional framework",
       "sources": [
@@ -4835,6 +4841,10 @@
         {
           "source": "Editorial constitutional design under delegated authority",
           "decision": "120 ordinary seats; 80 territorial and 40 community; 30:25:15:15:15 with both category allocations exact; two votes, independent electoral commission, four-year renewable Council terms, equal vote, no hereditary or separate institutional seats, gender-neutral Matriarch title. Archon separately elected by 80 ordinary votes, twelve-year term renewable once consecutively, no ordinary/casting vote or unilateral veto, coordinates implementation. Quorum 80 with half each community; ordinary 61, war and amendments 80; representation amendments also majority of each community."
+        },
+        {
+          "source": "Author approval, consolidated AS02.18 constitutional rights package",
+          "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
         }
       ],
       "withheld": [
@@ -5169,7 +5179,8 @@
         "matriarch-council",
         "archon-sphere",
         "archonian-civilian-government",
-        "independent-judicial-disciplinary-tribunal"
+        "independent-judicial-disciplinary-tribunal",
+        "constitutional-rights-of-the-archon-sphere"
       ],
       "workPackage": "AS02.16.5 — mixed professional Judicial Appointments Commission",
       "sources": [
@@ -5196,6 +5207,10 @@
         {
           "source": "Author approval, AS02.16.10",
           "decision": "Option C: permanent administrative Tribunal Registry maintaining independent roster of qualified former judges and legal professionals; convened five-member panels with one adjudicator from each recognised racial community, random selection from eligible roster members subject to conflicts. Ordinary determinations require 3/5 votes; removal or recommendation requires 4/5. Political officeholders, serving Judicial Commissioners and investigators involved in case ineligible. Accused judges have right to legal representation, examination of evidence and opportunity to respond. Registry cannot determine disciplinary outcomes. Prior Commission referral, binding subordinate discipline and Supreme Court removal safeguards retained."
+        },
+        {
+          "source": "Author approval, consolidated AS02.18 constitutional rights package",
+          "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
         }
       ],
       "withheld": [
@@ -6905,7 +6920,10 @@
         "archonian-judiciary",
         "archonian-civilian-government",
         "archonian-constabulary",
-        "directorate-of-state-intelligence"
+        "directorate-of-state-intelligence",
+        "great-settlement",
+        "archonian-electoral-system",
+        "judicial-appointments-commission"
       ],
       "sources": [
         {

@@ -15,6 +15,7 @@ related:
   - great-settlement
   - imperial-assembly-of-arkos
   - archonian-territorial-government
+  - constitutional-rights-of-the-archon-sphere
 ---
 The **Archonian electoral system** provides for the election of the [Matriarch Council](/Galatonia/articles/matriarch-council/) of the [Archon Sphere](/Galatonia/articles/archon-sphere/). The constitutional system combines territorial and community representation under strict racial ratios, reflecting the historical rejection of the unequal arrangements of the [Imperial Assembly of Arkos](/Galatonia/articles/imperial-assembly-of-arkos/) and the reforms of the [Great Settlement](/Galatonia/articles/great-settlement/).
 
@@ -42,3 +43,5 @@ Territorial and community councillors serve four-year terms and may seek re-elec
 The precise district names and borders, ballot and counting methods for community elections, eligibility age, registration and mixed-ancestry adjudication procedures, review intervals, electoral commission appointment process and historical implementation dates remain open. This system describes the established constitutional framework, not a verified year-by-year record of its operation since 852 A.Di.
 
 The national allocations must be distinguished from those of elected Territorial Assemblies under [Archonian territorial government](/Galatonia/articles/archonian-territorial-government/). Regional allocations reflect local demographics and guarantee minimum representation to qualifying minority communities. Exact regional thresholds and formulas remain unspecified.
+
+The contemporary [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/) distinguish individual legal equality from guaranteed communal representation; the established constitutional arrangements remain in force.

@@ -23,6 +23,7 @@ related:
   - archonian-electoral-system
   - archonian-civilian-government
   - archonian-judiciary
+  - constitutional-rights-of-the-archon-sphere
 ---
 The **Great Settlement** of 851 A.Di. concluded the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) and provided the basis for the establishment of the Archon Sphere in 852 A.Di. It is distinct from the Arkosian Articles of Settlement of 430 A.Di., which had preserved the imperial racial hierarchy.
 
@@ -45,3 +46,5 @@ The constitutional reconstruction established mixed territorial and community re
 The contemporary [civilian government](/Galatonia/articles/archonian-civilian-government/) retains useful administrative traditions while distinguishing professional appointments from hereditary authority and elected office. The individual historical stages of departmental development remain open.
 
 The contemporary independent [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) provides an institutional means of enforcing constitutional protections. Its precise founding instruments and historical stages of development remain unspecified.
+
+The contemporary [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/) distinguish individual legal equality from guaranteed communal representation; the established constitutional arrangements remain in force.

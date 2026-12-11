@@ -15,6 +15,7 @@ related:
   - archon-sphere
   - archonian-civilian-government
   - independent-judicial-disciplinary-tribunal
+  - constitutional-rights-of-the-archon-sphere
 ---
 The **Judicial Appointments Commission** is an independent institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/) responsible for recruitment, appointments and professional standards within the [Archonian judiciary](/Galatonia/articles/archonian-judiciary/). It directly appoints and promotes subordinate judges and nominates Supreme Court candidates for confirmation by the [Matriarch Council](/Galatonia/articles/matriarch-council/). It does not exercise adjudicative authority.
 
@@ -90,3 +91,5 @@ The Archon, serving Matriarch councillors and departmental officials exercising 
 Commissioners cannot participate in decisions concerning their own judicial appointments. The Commission cannot direct court rulings, reverse judicial decisions or determine the outcome of individual cases. Its responsibility for judicial appointments and professional standards does not confer appellate or constitutional authority.
 
 The specific institutions eligible to nominate commissioners, administration of eligibility reviews, detailed qualifications, leadership succession and re-election arrangements, vacancies and term staggering, lawful removal procedures and the detailed powers of the independent disciplinary process remain unspecified. The foundation date and historical stages of institutional development have not yet been established.
+
+The contemporary [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/) distinguish individual legal equality from guaranteed communal representation; the established constitutional arrangements remain in force.
