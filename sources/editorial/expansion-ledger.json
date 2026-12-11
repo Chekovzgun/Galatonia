@@ -3666,6 +3666,10 @@
         {
           "source": "Author approval, AS02.15.3",
           "decision": "Fornstein constitutes a National Capital Territory, directly answerable to national government, with its own elected municipal council."
+        },
+        {
+          "source": "Author approval, AS04.1 regional geography framework",
+          "decision": "Five descriptive geographical and socioeconomic regions: northern frontier, central heartland, western waterways, eastern highlands and southern territories, with approved characteristics. Fornstein treated separately as National Capital Territory. Settlement development covers the capital, former Castle cities, industrial settlements and rural communities; no fixed administrative territories, new borders, exact city positions or population figures inferred."
         }
       ],
       "withheld": [
@@ -5126,6 +5130,10 @@
         {
           "source": "Author approval, consolidated AS02.21 civilian institutions package",
           "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        },
+        {
+          "source": "Author approval, AS04.1 regional geography framework",
+          "decision": "Five descriptive geographical and socioeconomic regions: northern frontier, central heartland, western waterways, eastern highlands and southern territories, with approved characteristics. Fornstein treated separately as National Capital Territory. Settlement development covers the capital, former Castle cities, industrial settlements and rural communities; no fixed administrative territories, new borders, exact city positions or population figures inferred."
         }
       ],
       "withheld": [
@@ -7314,6 +7322,25 @@
       "withheld": [
         "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
         "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+      ]
+    },
+    "AS04.1": {
+      "newArticles": [],
+      "revisedArticles": [
+        "archon-territories",
+        "archon-sphere",
+        "archonian-territorial-government",
+        "fornstein"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS04.1 regional geography framework",
+          "decision": "Five descriptive geographical and socioeconomic regions: northern frontier, central heartland, western waterways, eastern highlands and southern territories, with approved characteristics. Fornstein treated separately as National Capital Territory. Settlement development covers the capital, former Castle cities, industrial settlements and rural communities; no fixed administrative territories, new borders, exact city positions or population figures inferred."
+        }
+      ],
+      "withheld": [
+        "Exact administrative subdivision names, numbers and boundaries, individual city and Castle-seat histories, precise settlement locations, distances, populations and atlas scale remain unspecified.",
+        "Capital punishment and prison labour policies remain unresolved from Part II."
       ]
     }
   }

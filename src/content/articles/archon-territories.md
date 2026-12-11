@@ -65,6 +65,24 @@ Open plains constitute another significant feature of the Archon Territories.
 
 The eastern geographical surroundings of the Archon Sphere are associated with the mountainous Cradle and the bottleneck upon which the Wall was constructed.
 
+## Regional identities
+
+Five broad geographical and socioeconomic regions characterise the Sphere. These are descriptive regional identities rather than legally defined administrative territories; their names do not establish boundaries or exclusive economic activities.
+
+| Region | Principal characteristics |
+| --- | --- |
+| Northern frontier | Deep forests, forestry, historical Loretician conflicts and frontier settlements. |
+| Central heartland | Rolling hills, agricultural plains, established cities and administrative centres. |
+| Western waterways | River commerce, inland transport and trade with Misan. |
+| Eastern highlands | Mountainous settlements, industrial activity and Gnomish commercial influence. |
+| Southern territories | Agricultural communities, overland commerce and connections with Algonia and Mesomaic territories. |
+
+[Fornstein](/Galatonia/articles/fornstein/) is treated separately as the National Capital Territory. Its precise geographical location within the Sphere remains unspecified. The five regions do not constitute a fixed number of administrative territories, and no boundaries or settlement coordinates are assigned.
+
+## Settlement patterns
+
+The capital, former Castle cities, industrial settlements and rural communities illustrate distinct aspects of the Sphere's urban and rural development. Former Castle cities retain an historical relationship to the Arkosian system of Clan seats, without inheriting hereditary governmental authority. Industrial settlements include manufacturing centres and railway junctions; rural communities include agricultural villages, forestry settlements and regional markets. These categories may overlap. Individual settlement histories, names, locations and the survival or transformation of particular Castle seats require separate historical treatment.
+
 ## Historical geography
 
 ### Daelilai successor societies

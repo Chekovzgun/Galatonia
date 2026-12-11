@@ -110,6 +110,8 @@ Fornstein is the capital of the Archon Sphere.
 
 The capital is home to the Fornstein University of Science and [Fornstein Defence House](/Galatonia/articles/fornstein-defence-house/), a permanent premises of General Headquarters constructed in 1538 A.Di. The university and defence premises illustrate the capital's academic and administrative functions. Beyond the capital, the [Archon Territories](/Galatonia/articles/archon-territories/) encompass the forests, hills, plains and inland waterways that distinguish the central region.
 
+The five broad geographical identities of the Sphere are the northern frontier, central heartland, western waterways, eastern highlands and southern territories. They describe physical and socioeconomic characteristics rather than fixed administrative territories. Fornstein is treated separately as the National Capital Territory; exact regional boundaries and settlement locations remain unspecified.
+
 ## History
 
 ### Arkos Empire

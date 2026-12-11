@@ -2872,3 +2872,19 @@ for(const key of ['capitalPunishmentPolicyResolved','prisonLabourPolicyResolved'
 for(const item of as0221Record.institutions){const article=await sourceArticle(item.id);assert.ok(article.includes('  "Department": "'+item.department+'"'));for(const check of item.checks)assert.ok(article.includes(check),item.id+': '+check);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'),item.id+' missing '+id);assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'),id+' missing '+item.id);}}
 assert.equal(as0221Record.masterTimelineChanges,0);
 assert.equal(as0221Record.atlasChanges,0);
+
+// AS04.1 — approved descriptive regions, not new administrative borders.
+const as0401=await sourceArticle('archon-territories');
+const as0401Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-regional-geography.json',import.meta.url),'utf8'));
+assert.equal(as0401Record.regions.length,5);
+for(const row of as0401Record.regions)assert.ok(as0401.includes('| '+row.join(' | ')+' |'));
+assert.equal(as0401Record.descriptiveRegionsNotAdministrativeTerritories,true);
+assert.equal(as0401Record.fornsteinSeparateNationalCapitalTerritory,true);
+assert.equal(as0401Record.settlementCategories.length,4);
+assert.match(as0401,/descriptive regional identities rather than legally defined administrative territories/);
+assert.match(as0401,/do not constitute a fixed number of administrative territories/);
+assert.match(as0401,/no boundaries or settlement coordinates are assigned/);
+assert.match(as0401,/Former Castle cities retain an historical relationship/);
+assert.match(await sourceArticle('archonian-territorial-government'),/do not determine the number or boundaries of territorial subdivisions/);
+assert.equal(as0401Record.masterTimelineChanges,0);
+assert.equal(as0401Record.atlasChanges,0);
