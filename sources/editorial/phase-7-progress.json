@@ -533,13 +533,14 @@
           "record": "sources/editorial/phase-7-er08-2-review.json",
           "sourceReviewedArticles": 7,
           "sourceChanges": 6,
-          "retainedPassages": 11,
+          "retainedPassages": 10,
           "correction": {
             "ci": [
-              384
+              384,
+              385
             ],
-            "reason": "Existing check-site assertions preserve exact Mesomaic founding and political-rank wording and Thalassian founding-date qualification. Restore three original passages rather than alter tests.",
-            "retainedPassages": 11
+            "reason": "Existing check-site assertions preserve exact Mesomaic founding and political-rank wording and Thalassian founding-date qualification. Restore three original passages rather than alter tests. Also restore Gnomish autonomy clause required by line 1671.",
+            "retainedPassages": 10
           }
         },
         {

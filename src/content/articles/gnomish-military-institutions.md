@@ -31,7 +31,7 @@ The War Bloc represents military affairs and related disciplines. Other Blocs ma
 
 During the [Bushfire War](/Galatonia/history/#event-151) (1471–1476 A.Di.), communities, enterprises and military associations mobilised according to their interests and assessments of the threat. The War Bloc coordinated defensive recommendations while other Blocs addressed production and logistics. The [conclusion of the war](/Galatonia/history/#event-154) strengthened parliamentary coordination without creating a centralised government.
 
-During the Second Loretician–Archon War of 1612–1620 A.Di., the War Munition Bloc entered into a provisional alliance with the Archon Sphere and supplied rudimentary anti-personnel Golems. The alliance involved a particular Bloc; it did not make the entire Cradle a principal belligerent.
+During the Second Loretician–Archon War of 1612–1620 A.Di., the War Munition Bloc entered into a provisional alliance with the Archon Sphere and supplied rudimentary anti-personnel Golems. This arrangement involved a particular Bloc rather than constituting the entry of the entire Cradle into the war as a principal belligerent.
 
 ## Military technology
 

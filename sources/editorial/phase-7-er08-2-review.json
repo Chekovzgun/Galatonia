@@ -13,7 +13,7 @@
   ],
   "articleCount": 7,
   "articlesEdited": 6,
-  "passageCount": 11,
+  "passageCount": 10,
   "historicalMappingCount": 79,
   "protectedPhaseVPassages": 0,
   "additionalProtectedPassageChecks": 0,
@@ -184,13 +184,6 @@
       "baselineBlob": "e9b211cef923ffc8fe3565344d8e40f1733c1f5e",
       "passages": [
         {
-          "before": "This arrangement involved a particular Bloc rather than constituting the entry of the entire Cradle into the war as a principal belligerent.",
-          "after": "The alliance involved a particular Bloc; it did not make the entire Cradle a principal belligerent.",
-          "rationale": "Clarify the distinction between a Bloc and the wider political community.",
-          "originalLine": 34,
-          "classification": "editorial expression only"
-        },
-        {
           "before": "The forum provided a precedent for the later specialist Blocs of the Cradle Parliament.",
           "after": "The forum served as a precedent for the later specialist Blocs of the Cradle Parliament.",
           "rationale": "Use a direct verb without changing institutional succession.",
@@ -241,7 +234,7 @@
         "immutableER03Pilot": false
       },
       "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved."
+      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved. Exact institutional distinction restored verbatim."
     },
     {
       "id": "loretician-military-institutions",
@@ -703,11 +696,12 @@
       "assessment": "Preserve delegated Human military authority versus political sovereignty; historical mercenary influence versus unconfirmed present command arrangements; autonomous Matriarchies and limits of collective authority."
     }
   ],
-  "limitations": "Source review complete, exact-head CI and rendered acceptance pending. Original complete military transcripts not independently recovered; withheld proposals remain withheld. All text outside eleven recorded nontechnical passages preserved verbatim; no new operational or technical content. National Phase V sources, original provenance, chronology, atlas, immutable pilots and validation scripts untouched. Mesomaic article retained verbatim; all seven remain pending rendered acceptance.",
+  "limitations": "Source review complete, exact-head CI and rendered acceptance pending. Original complete military transcripts not independently recovered; withheld proposals remain withheld. All text outside ten recorded nontechnical passages preserved verbatim; no new operational or technical content. National Phase V sources, original provenance, chronology, atlas, immutable pilots and validation scripts untouched. Mesomaic article retained verbatim; all seven remain pending rendered acceptance.",
   "correction": {
     "failedHead": "fc1f73c00360605240e08e569c3286aebd6f4369",
     "ci": [
-      384
+      384,
+      385
     ],
     "runId": 48851510936,
     "reason": "Existing check-site assertions preserve exact Mesomaic founding and political-rank wording and Thalassian founding-date qualification. Restore three original passages rather than alter tests.",
@@ -738,9 +732,24 @@
         "originalLine": 42,
         "classification": "editorial expression only",
         "disposition": "Original restored verbatim to satisfy existing source safeguard."
+      },
+      {
+        "id": "gnomish-military-institutions",
+        "before": "This arrangement involved a particular Bloc rather than constituting the entry of the entire Cradle into the war as a principal belligerent.",
+        "after": "The alliance involved a particular Bloc; it did not make the entire Cradle a principal belligerent.",
+        "rationale": "Clarify the distinction between a Bloc and the wider political community.",
+        "originalLine": 34,
+        "classification": "editorial expression only",
+        "disposition": "Original restored verbatim to satisfy existing source safeguard."
       }
     ],
-    "retainedPassages": 11,
-    "validationScriptsChanged": false
+    "retainedPassages": 10,
+    "validationScriptsChanged": false,
+    "additionalFailure": {
+      "head": "e5d63edac8dfa79769e72452459debf2fc09b4f0",
+      "ci": 385,
+      "runId": 48890020037,
+      "reason": "Existing check-site.mjs line 1671 exact Gnomish autonomy phrase; restored source, no changes to validation."
+    }
   }
 }
