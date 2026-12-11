@@ -2935,3 +2935,17 @@ assert.equal(as0404Record.capitalExclusiveHub,false);
 for(const item of as0404Record.institutions){const a=await sourceArticle(item.id);for(const check of item.checks)assert.ok(a.includes(check),item.id+': '+check);for(const id of item.related){assert.ok(a.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0404Record.masterTimelineChanges,0);
 assert.equal(as0404Record.atlasChanges,0);
+
+// AS05.1 — peoples and national identity.
+const as0501Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-culture.json',import.meta.url),'utf8'));
+assert.equal(as0501Record.model,'Option C — cultural convergence');
+assert.equal(as0501Record.newArticles.length,4);
+assert.equal(as0501Record.revisedArticles.length,5);
+for(const n of as0501Record.communities)assert.ok((await sourceArticle('archonian-peoples')).includes('| '+n+' |'));
+for(const n of as0501Record.principles)assert.ok((await sourceArticle('archonian-national-identity')).includes('| '+n+' |'));
+for(const n of as0501Record.regions)assert.ok((await sourceArticle('archonian-regional-cultures')).includes('| '+n+' |'));
+assert.ok((await sourceArticle('archonian-national-identity')).includes('does not establish different grades of citizenship'));
+assert.ok((await sourceArticle('archonian-regional-cultures')).includes('not exclusive racial enclaves'));
+for(const item of as0501Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0501Record.masterTimelineChanges,0);
+assert.equal(as0501Record.atlasChanges,0);

@@ -1,0 +1,33 @@
+---
+title: "Archonian National Identity"
+summary: "Shared civic identity shaped by cultural convergence, the Great Settlement and common citizenship."
+section: peoples
+status: canon
+infobox:
+  "Civilisation": "Archon Sphere"
+  "Reference year": "1762 A.Di."
+related:
+  - archon-sphere
+  - great-settlement
+  - archonian-citizenship-and-legal-identity
+  - archonian-peoples
+  - archonian-cultural-traditions
+  - archonian-regional-cultures
+---
+**Archonian national identity** developed through cultural convergence rather than compulsory assimilation or the preservation of entirely separate societies. The Great Settlement of 851 A.Di. and the foundation of the Sphere in 852 A.Di. form a central national narrative.
+
+## Prevailing civic ideals
+
+| Principle | Cultural significance |
+| --- | --- |
+| Common citizenship | National belonging is not determined solely by ancestry. |
+| Shared historical memory | The Great Settlement and collapse of imperial caste privilege form a central national narrative. |
+| Professional dignity | Scholarship, craftsmanship, public service and skilled labour are respected across communities. |
+| Cultural plurality | Ancestral customs coexist with shared civic traditions. |
+| Institutional belonging | Schools, workplaces, civilian government and public institutions connect different peoples. |
+
+These are prevailing ideals, not values necessarily embraced by every individual. Prejudice, inherited wealth disparities and competing interpretations of national history persist. Guaranteed communal representation does not establish different grades of citizenship or describe numerical population composition.
+
+## Related context
+
+[Archon Sphere](/Galatonia/articles/archon-sphere/); [Great Settlement](/Galatonia/articles/great-settlement/); [Archonian Citizenship and Legal Identity](/Galatonia/articles/archonian-citizenship-and-legal-identity/); [Archonian Peoples](/Galatonia/articles/archonian-peoples/); [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/); [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).

@@ -46,6 +46,7 @@ related:
   - calden
   - archonian-transportation-networks
   - archonian-inland-commerce
+  - archonian-regional-cultures
 ---
 The **Archon Territories** encompass the central continental region administered by the Archon Sphere.
 
@@ -204,6 +205,8 @@ A concentration of Dwarven settlements is associated with the southeastern mount
 Dwarven inhabitants of the Archon Sphere are politically distinct from the independent Dwarven city-states.
 
 ## Population geography
+
+Regional cultures reflect geography, history, economic activity and cultural exchange, not exclusive racial enclaves. See [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).
 
 ### Elven communities
 

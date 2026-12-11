@@ -1,0 +1,26 @@
+---
+title: "Archonian Cultural Traditions"
+summary: "Convergence of ancestral customs and shared civilian traditions."
+section: peoples
+status: canon
+infobox:
+  "Civilisation": "Archon Sphere"
+  "Reference year": "1762 A.Di."
+related:
+  - archon-sphere
+  - fornstein
+  - archonian-peoples
+  - archonian-national-identity
+  - archonian-regional-cultures
+---
+**Archonian cultural traditions** reflect centuries of interaction among the constituent peoples. Ancestral customs coexist with shared national traditions; cultural convergence does not require their abandonment.
+
+## Cultural exchange
+
+Schools, workplaces, scholarship, commerce, civilian institutions and neighbourhoods connect people of different ancestries. Professional dignity and institutional belonging are common ideals. The metropolitan society of Fornstein illustrates the coexistence of communal institutions and shared civic life. Cultural exchange varies among regions, households and settlements.
+
+The development of a common culture has not eliminated differences in ancestral practices or social experience. Specific languages, religious observances, festivals, household practices and artistic traditions remain unspecified.
+
+## Related context
+
+[Archon Sphere](/Galatonia/articles/archon-sphere/); [Fornstein](/Galatonia/articles/fornstein/); [Archonian Peoples](/Galatonia/articles/archonian-peoples/); [Archonian National Identity](/Galatonia/articles/archonian-national-identity/); [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).

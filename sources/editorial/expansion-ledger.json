@@ -3677,7 +3677,9 @@
         "queen-toura",
         "archonian-territorial-government",
         "archonian-transportation-networks",
-        "archonian-railway-system"
+        "archonian-railway-system",
+        "archonian-cultural-traditions",
+        "archonian-regional-cultures"
       ],
       "workPackage": "AS02.5.1 — Fornstein and imperial influence",
       "sources": [
@@ -3704,6 +3706,10 @@
         {
           "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
           "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+          "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
         }
       ],
       "withheld": [
@@ -4719,7 +4725,8 @@
         "archonian-electoral-system",
         "archonian-civilian-government",
         "archonian-judiciary",
-        "constitutional-rights-of-the-archon-sphere"
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-national-identity"
       ],
       "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "sources": [
@@ -4746,6 +4753,10 @@
         {
           "source": "Author approval, consolidated AS02.18 constitutional rights package",
           "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+        },
+        {
+          "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+          "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
         }
       ],
       "withheld": [
@@ -5463,13 +5474,19 @@
         "archonian-civilian-government",
         "archonian-electoral-system",
         "archonian-territorial-government",
-        "archonian-judiciary"
+        "archonian-judiciary",
+        "archonian-peoples",
+        "archonian-national-identity"
       ],
       "workPackage": "AS02.19 — integrated citizenship and legal identity",
       "sources": [
         {
           "source": "Author approval, consolidated AS02.19 Option C",
           "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+        },
+        {
+          "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+          "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
         }
       ],
       "withheld": [
@@ -6074,6 +6091,94 @@
       "withheld": [
         "Individual operators, railway gauges and propulsion arrangements, vehicle models, route alignments, distances, schedules, fares, facility locations, construction dates and detailed regulations remain unspecified.",
         "Capital punishment and prison labour remain unresolved from Part II."
+      ]
+    },
+    "archonian-peoples": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-citizenship-and-legal-identity",
+        "archonian-national-identity",
+        "archonian-cultural-traditions"
+      ],
+      "workPackage": "AS05.1 — peoples and national identity",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+          "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
+        }
+      ],
+      "withheld": [
+        "Population figures, racial demographics, languages and naming, religious composition, family and mixed-ancestry practices, specific festivals and customs, social classes and contemporary political tensions remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-national-identity": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "great-settlement",
+        "archonian-citizenship-and-legal-identity",
+        "archonian-peoples",
+        "archonian-cultural-traditions",
+        "archonian-regional-cultures"
+      ],
+      "workPackage": "AS05.1 — peoples and national identity",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+          "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
+        }
+      ],
+      "withheld": [
+        "Population figures, racial demographics, languages and naming, religious composition, family and mixed-ancestry practices, specific festivals and customs, social classes and contemporary political tensions remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-cultural-traditions": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "fornstein",
+        "archonian-peoples",
+        "archonian-national-identity",
+        "archonian-regional-cultures"
+      ],
+      "workPackage": "AS05.1 — peoples and national identity",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+          "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
+        }
+      ],
+      "withheld": [
+        "Population figures, racial demographics, languages and naming, religious composition, family and mixed-ancestry practices, specific festivals and customs, social classes and contemporary political tensions remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-regional-cultures": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archon-territories",
+        "fornstein",
+        "archonian-national-identity",
+        "archonian-cultural-traditions"
+      ],
+      "workPackage": "AS05.1 — peoples and national identity",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+          "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
+        }
+      ],
+      "withheld": [
+        "Population figures, racial demographics, languages and naming, religious composition, family and mixed-ancestry practices, specific festivals and customs, social classes and contemporary political tensions remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
       ]
     }
   },
@@ -7875,6 +7980,31 @@
       "withheld": [
         "Individual operators, railway gauges and propulsion arrangements, vehicle models, route alignments, distances, schedules, fares, facility locations, construction dates and detailed regulations remain unspecified.",
         "Capital punishment and prison labour remain unresolved from Part II."
+      ]
+    },
+    "AS05.1": {
+      "newArticles": [
+        "archonian-peoples",
+        "archonian-national-identity",
+        "archonian-cultural-traditions",
+        "archonian-regional-cultures"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archon-territories",
+        "archonian-citizenship-and-legal-identity",
+        "fornstein",
+        "great-settlement"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+          "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
+        }
+      ],
+      "withheld": [
+        "Population figures, racial demographics, languages and naming, religious composition, family and mixed-ancestry practices, specific festivals and customs, social classes and contemporary political tensions remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
       ]
     }
   }
