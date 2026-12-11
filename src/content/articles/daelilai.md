@@ -47,7 +47,7 @@ The Daelilai emerged as a loose association of Elven clans governed by a High El
 
 ### High Elven council
 
-The principal governing institution of the Daelilai was a council composed of High Elves. It provided a common political institution for its constituent clans.
+The principal governing institution of the Daelilai was a council composed of High Elves. The council provided a common political institution for its constituent clans.
 
 The Daelilai remained a loosely organised community rather than a highly centralised territorial empire.
 
@@ -81,7 +81,7 @@ The Lorelei Conclaves represented a distinct tradition of Elven political organi
 
 The downfall of the Daelilai resulted from external aggression and internal conflict. Lorelei Conclave raids and encroachment weakened the Daelilai while internal divisions undermined its cohesion. Its destruction was therefore the result of both external and internal pressures.
 
-The collapse of its collective political institutions resulted in the fragmentation of its constituent societies.
+The collapse of its collective political institutions fragmented its constituent societies.
 
 ## Successor societies
 

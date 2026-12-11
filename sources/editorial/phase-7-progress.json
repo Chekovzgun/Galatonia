@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 28,
-  "articlesRemaining": 406,
+  "articlesFullyReviewed": 34,
+  "articlesRemaining": 400,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -196,14 +196,20 @@
           "id": "ER05.2",
           "title": "Ethnocultural identities and biological variants",
           "articles": 6,
-          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
-          "record": "sources/editorial/phase-7-er05-2-review.json"
+          "status": "validated",
+          "record": "sources/editorial/phase-7-er05-2-review.json",
+          "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+          "ci": 361,
+          "runId": 48778539210,
+          "visualArtifactId": 16518703866,
+          "acceptedArticles": 6
         },
         {
           "id": "ER05.3",
           "title": "Historical political entities and comparative overview",
           "articles": 5,
-          "status": "pending"
+          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
+          "record": "sources/editorial/phase-7-er05-3-review.json"
         },
         {
           "id": "ER05.4",
@@ -269,8 +275,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER05.2 exact-head CI and rendered acceptance before ER05.3; explicit production release approval required",
-  "visualReview": "ER03, ER04 and ER05.1 accepted; ER05.2 rendered evidence pending; ER11 introduction, contents and comparative table polish outstanding",
-  "articlesSourceReviewed": 34,
-  "articlesEdited": 31
+  "approvalGate": "ER05.3 exact-head CI and rendered acceptance before ER05.4; explicit production release approval required",
+  "visualReview": "ER03, ER04, ER05.1 and ER05.2 accepted; ER05.3 evidence pending; ER11 presentation polish outstanding",
+  "articlesSourceReviewed": 39,
+  "articlesEdited": 36
 }

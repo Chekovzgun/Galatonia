@@ -104,8 +104,29 @@
         "notImmutableER03Pilot": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+        "ci": 361,
+        "runId": 48778539210,
+        "visualArtifactId": 16518703866,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Four default viewport/theme screenshots inspected per article; no blocking visual defect. Long mobile infoboxes and contents preceding opening deferred to ER11."
+      }
     },
     {
       "id": "lumos",
@@ -169,8 +190,29 @@
         "notImmutableER03Pilot": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+        "ci": 361,
+        "runId": 48778539210,
+        "visualArtifactId": 16518703866,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Four default viewport/theme screenshots inspected per article; no blocking visual defect. Long mobile infoboxes and contents preceding opening deferred to ER11."
+      }
     },
     {
       "id": "paradisians",
@@ -250,8 +292,29 @@
         "notImmutableER03Pilot": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+        "ci": 361,
+        "runId": 48778539210,
+        "visualArtifactId": 16518703866,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Four default viewport/theme screenshots inspected per article; no blocking visual defect. Long mobile infoboxes and contents preceding opening deferred to ER11."
+      }
     },
     {
       "id": "sofogos",
@@ -365,8 +428,29 @@
         "notImmutableER03Pilot": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+        "ci": 361,
+        "runId": 48778539210,
+        "visualArtifactId": 16518703866,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Four default viewport/theme screenshots inspected per article; no blocking visual defect. Long mobile infoboxes and contents preceding opening deferred to ER11."
+      }
     },
     {
       "id": "oceanic-mermaids",
@@ -540,8 +624,29 @@
         "notImmutableER03Pilot": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+        "ci": 361,
+        "runId": 48778539210,
+        "visualArtifactId": 16518703866,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Four default viewport/theme screenshots inspected per article; no blocking visual defect. Long mobile infoboxes and contents preceding opening deferred to ER11."
+      }
     },
     {
       "id": "river-mermaids",
@@ -699,9 +804,39 @@
         "notImmutableER03Pilot": true,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+        "ci": 361,
+        "runId": 48778539210,
+        "visualArtifactId": 16518703866,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Four default viewport/theme screenshots inspected per article; no blocking visual defect. Long mobile infoboxes and contents preceding opening deferred to ER11."
+      }
     }
   ],
-  "limitations": "No ER03 pilots edited; all original source/provenance, dates, headings, status and validation scripts unchanged. Genuine uncertainty and unspecified mechanisms preserved. No new lore. Full CI and rendered acceptance pending."
+  "limitations": "No ER03 pilots edited; all original source/provenance, dates, headings, status and validation scripts unchanged. Genuine uncertainty and unspecified mechanisms preserved. No new lore. Full CI and rendered acceptance pending.",
+  "acceptance": {
+    "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+    "ci": 361,
+    "runId": 48778539210,
+    "visualArtifactId": 16518703866,
+    "screenshots": 48,
+    "directlyInspected": 24,
+    "articles": 6
+  }
 }

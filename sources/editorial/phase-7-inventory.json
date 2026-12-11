@@ -2342,8 +2342,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-3-review.json"
     },
     {
       "id": "arkosian-articles-of-settlement",
@@ -2786,8 +2786,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-3-review.json"
     },
     {
       "id": "dating-conventions",
@@ -3542,7 +3542,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-2-review.json"
     },
     {
@@ -3890,8 +3890,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-3-review.json"
     },
     {
       "id": "lekoa",
@@ -3938,8 +3938,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-3-review.json"
     },
     {
       "id": "loretician-artillery-and-military-magic",
@@ -4034,7 +4034,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-2-review.json"
     },
     {
@@ -4394,8 +4394,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-3-review.json"
     },
     {
       "id": "nessel-and-vale-aviation",
@@ -4430,7 +4430,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-2-review.json"
     },
     {
@@ -4478,7 +4478,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-2-review.json"
     },
     {
@@ -4670,7 +4670,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-2-review.json"
     },
     {
@@ -4814,7 +4814,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-2-review.json"
     },
     {

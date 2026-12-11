@@ -33,7 +33,7 @@ related:
   - atlas-of-the-known-world
   - master-historical-chronology
 ---
-The **Known World** encompasses numerous political entities whose origins lie in the recovery and reorganisation of surviving populations following the Amalgamation. Their approaches to governance, territorial authority, economic organisation and cultural identity differ considerably.
+The **Known World** encompasses numerous political entities whose origins lie in the recovery and reorganisation of surviving populations following the Amalgamation. They differ considerably in governance, territorial authority, economic organisation and cultural identity.
 
 Political affiliation does not necessarily correspond to racial or ethnocultural identity.
 

@@ -123,7 +123,7 @@ Their expansion extended into regions including:
 - The Direwolf Forests.
 - The Aglecian Mountain Range.
 
-These territorial developments preceded their transformation into a more extensive imperial civilisation.
+This territorial expansion preceded their transformation into a more extensive imperial civilisation.
 
 ## Establishment of the Loretician Empire
 
@@ -133,7 +133,7 @@ This transformation marked the emergence of a hereditary imperial government und
 
 The Empire inherited the historical traditions of the Conclaves while developing its own political, magical, industrial and military institutions.
 
-The establishment of the Empire did not constitute the emergence of an entirely new Elven people. Rather, it represented the political transformation of an existing civilisation.
+The establishment of the Empire marked the political transformation of an existing civilisation, not the emergence of an entirely new Elven people.
 
 ## Historical legacy
 

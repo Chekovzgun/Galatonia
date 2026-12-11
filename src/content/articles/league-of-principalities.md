@@ -55,7 +55,7 @@ These conflicts contributed to the development of fortified settlements and incr
 
 Independent Human principalities [formed the League of Principalities](/Galatonia/history/#event-024) in 2900–2500 B.A.
 
-Its formation was motivated primarily by the necessity of coordinating resistance against Mermaid aggression.
+The principal motivation for its formation was the need to coordinate resistance against Mermaid aggression.
 
 The League provided its constituent principalities with a framework for collective defence without abolishing their individual political identities.
 
@@ -184,7 +184,7 @@ Its decline was associated with several interconnected circumstances:
 - Rivalries between constituent princes.
 - Difficulties coordinating collective resistance.
 
-These circumstances contributed to the progressive deterioration of the League as an effective political confederation.
+These circumstances progressively weakened the League as an effective political confederation.
 
 ## Hero Algion
 
