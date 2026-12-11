@@ -363,11 +363,17 @@
       "head": "180a1807373f93a80147f00149b65d5927417bd4",
       "ci": 372,
       "runId": 48829335559,
-      "consolidationRecord": "sources/editorial/phase-7-er06-consolidation.json"
+      "consolidationRecord": "sources/editorial/phase-7-er06-consolidation.json",
+      "consolidationValidation": {
+        "head": "7ecf5882eac69fed416908a30d58881fc54211d3",
+        "ci": 373,
+        "runId": 48830360719,
+        "conclusion": "success"
+      }
     },
     {
       "id": "ER07",
-      "status": "awaiting-author-approval",
+      "status": "in-progress",
       "proposal": "sources/editorial/phase-7-er07-proposal.json",
       "articles": 43,
       "recommendedOption": "C",
@@ -376,7 +382,11 @@
           "id": "ER07.1",
           "title": "Religion, pantheons and religious traditions",
           "articles": 8,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er07-1-review.json",
+          "sourceReviewedArticles": 8,
+          "sourceChanges": 8,
+          "retainedPassages": 15
         },
         {
           "id": "ER07.2",
@@ -414,7 +424,9 @@
           "articles": 3,
           "status": "pending"
         }
-      ]
+      ],
+      "option": "C",
+      "acceptedArticles": 0
     },
     {
       "id": "ER08",
@@ -452,8 +464,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER06 consolidation CI and obtain author approval for ER07 Option C before reader-facing edits; explicit production release approval required",
-  "visualReview": "ER03–ER06 accepted; ER07 proposal awaiting author approval; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 71,
-  "articlesEdited": 64
+  "approvalGate": "Verify ER07.1 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER06 accepted; ER07.1 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 79,
+  "articlesEdited": 72
 }

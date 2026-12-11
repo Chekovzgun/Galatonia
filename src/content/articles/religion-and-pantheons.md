@@ -44,7 +44,7 @@ The Archon Sphere's religiously plural constitutional order accommodates ancestr
 | [Tidal Pantheon](/Galatonia/articles/tidal-pantheon/) | Mermaids | Tidal cycles; personal belief and intention |
 | [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) | Humans and Mermaids | The One-Eyed Serpent |
 
-These associations describe historical and cultural relationships rather than the beliefs of every individual. The six traditions do not encompass every individual's beliefs.
+These associations describe historical and cultural relationships rather than the beliefs of every individual.
 
 The ancestral realities possessed their own mythologies and deities. During the [Amalgamation](/Galatonia/history/#event-002), surviving divine entities were displaced or transformed and lost varying degrees of power. The [Book of All Things](/Galatonia/articles/book-of-all-things/) provides the underlying cosmological account; religious traditions preserve differing interpretations of the new world's origins. The [reconstruction of civilisation](/Galatonia/history/#event-005) in 6500–6000 B.A. included the adaptation of inherited religious traditions to unfamiliar environments.
 
@@ -112,7 +112,7 @@ Organised League–Mermaid warfare began in 2450 B.A., but this date does not es
 
 ## Religion and magic
 
-Faith Magic appears in the documented religious traditions of Gorgos and Selemina. Its application varies with the religious tradition concerned. The practice of [Faith Magic](/Galatonia/articles/faith-magic/) involves divine conduits, with effects differing according to the deity concerned.
+Faith Magic appears in the documented religious traditions of Gorgos and Selemina. The practice of [Faith Magic](/Galatonia/articles/faith-magic/) involves divine conduits, with effects differing according to the deity concerned.
 
 
 The defining characteristic of Faith Magic is the practitioner serving as a conduit for divine power through prayer or ritual. Its potency depends upon the power retained by the deity following the Amalgamation. Gorgonian priests' intellectual and process-accelerating effects differ from the courage, will and belief strengthened by the prayers of Selemina's priests. These examples do not establish equivalent powers for the Paradisian Pantheon, the Tidal Pantheon or the One-Eyed Serpent.

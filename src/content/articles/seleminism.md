@@ -61,7 +61,7 @@ The [War of the Seas](/Galatonia/history/#event-097) in 676 A.Di. resulted in th
 
 In [719 A.Di.](/Galatonia/history/#event-104), Algion established the [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) following the dissolution of the League. The Kingdom comprises three fortified hilltop cities: Rukia, Sodono and Revitide.
 
-[Rukia](/Galatonia/articles/rukia/) became the capital and an important holy centre of Selemina. Its association with the faith gives it religious as well as political significance within Algonia.
+[Rukia](/Galatonia/articles/rukia/) became the capital and an important holy centre of Selemina. This association gives Rukia religious as well as political significance within Algonia.
 
 ## The Church of the One-Eyed Serpent
 
@@ -71,6 +71,6 @@ The Church remains present among Human communities, including within Algonia, in
 
 ## Contemporary significance
 
-Selemina remains among the religious traditions shaping the Known World in 1762 A.Di. Seleminism retains its historical association with Sofogos culture and Rukia.
+In 1762 A.Di., Seleminism remains a religious tradition of the Known World, retaining its historical association with Sofogos culture and Rukia.
 
 The Sofogos are an ethnocultural community rather than a sovereign nation. Sofogos ancestry, Algonian citizenship and adherence to Seleminism are therefore distinct concepts; none automatically establishes the others.

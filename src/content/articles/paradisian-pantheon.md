@@ -55,7 +55,7 @@ The Human populations that survived the Amalgamation inherited religious traditi
 
 The precise origins of the pantheon predate or remain distinct from the recorded consolidation of Paradisian identity.
 
-[Paradisian refugees arrived](/Galatonia/history/#event-012) in the [Cradle](/Galatonia/articles/the-cradle/) between 5000 and 4600 B.A. Human indentured servitude became institutionalised in Gnomish communities between 4200 and 3800 B.A. These developments form part of the history of the dispersed Paradisian population.
+[Paradisian refugees arrived](/Galatonia/history/#event-012) in the [Cradle](/Galatonia/articles/the-cradle/) between 5000 and 4600 B.A. Human indentured servitude became institutionalised in Gnomish communities between 4200 and 3800 B.A. These developments shaped the history of the dispersed Paradisian population.
 
 ## Distribution and cultural identity
 
@@ -65,4 +65,4 @@ The historical association between the pantheon and the Paradisians does not est
 
 ## Contemporary significance
 
-The Paradisian Pantheon remains part of the religious landscape of the Known World in 1762 A.Di. The pantheon remains part of the documented religious heritage of the Paradisian communities despite their varied political and economic circumstances.
+In 1762 A.Di., the Paradisian Pantheon remains part of the religious heritage of Paradisian communities despite their varied political and economic circumstances.

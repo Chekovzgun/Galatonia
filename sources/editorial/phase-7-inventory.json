@@ -2618,8 +2618,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
       "id": "brannock-textile-cooperative",
@@ -2714,8 +2714,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
       "id": "communications-technology",
@@ -3446,8 +3446,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
       "id": "government-of-arkos",
@@ -4466,8 +4466,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
       "id": "paradisians",
@@ -4610,8 +4610,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
       "id": "remote-machinery-and-control",
@@ -4778,8 +4778,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
       "id": "siege-of-rosenfeld",
@@ -4970,8 +4970,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
       "id": "touran-reforms",
@@ -5198,8 +5198,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
       "id": "world-tree",

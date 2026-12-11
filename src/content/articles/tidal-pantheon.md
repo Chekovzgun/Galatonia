@@ -37,7 +37,7 @@ The Amalgamation dispersed Mermaid communities throughout newly formed oceans an
 
 Religion among Mermaids is regarded as a deeply personal matter. A shared understanding of the pantheon and the concept of gods does not require every adherent to practise religion in an identical manner.
 
-The intention underlying an individual's actions is significant to their understanding of devotion. A Mermaid who regards becoming an effective killer as a means of respecting the pantheon is no less religious than a Mermaid who regards planting coral reefs along ocean shores as a divine act.
+An individual's intention shapes their understanding of devotion. A Mermaid who regards becoming an effective killer as a means of respecting the pantheon is no less religious than a Mermaid who regards planting coral reefs along ocean shores as a divine act.
 
 These examples illustrate the distinction between religious belief and prescribed ritual. The nature of an activity alone does not establish whether it constitutes an act of worship. Personal belief and intention determine its religious significance to the individual.
 
@@ -45,7 +45,7 @@ These examples illustrate the distinction between religious belief and prescribe
 
 ### Martial excellence
 
-Martial ability occupies an important place in Mermaid culture. Individuals may regard the pursuit of martial excellence as an expression of their devotion to the pantheon.
+Martial ability is important in Mermaid culture. Individuals may regard the pursuit of martial excellence as an expression of their devotion to the pantheon.
 
 Martial capability also holds political and social significance within Mermaid pack societies, independently of an individual's religious intentions.
 

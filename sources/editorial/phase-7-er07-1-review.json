@@ -1,0 +1,717 @@
+{
+  "package": "ER07.1",
+  "option": "C",
+  "parent": "7ecf5882eac69fed416908a30d58881fc54211d3",
+  "approvedScope": [
+    "religion-and-pantheons",
+    "world-tree-worship",
+    "gorgonian-faith",
+    "paradisian-pantheon",
+    "seleminism",
+    "tidal-pantheon",
+    "church-of-the-one-eyed-serpent",
+    "book-of-all-things"
+  ],
+  "articleCount": 8,
+  "articlesEdited": 8,
+  "passageCount": 15,
+  "historicalMappingCount": 53,
+  "protectedPhaseVPassages": 9,
+  "additionalProtectedPassageChecks": 53,
+  "records": [
+    {
+      "id": "religion-and-pantheons",
+      "path": "src/content/articles/religion-and-pantheons.md",
+      "baselineBlob": "077497344db37b8c8bb767c728302f68b9ca728f",
+      "passages": [
+        {
+          "before": "These associations describe historical and cultural relationships rather than the beliefs of every individual. The six traditions do not encompass every individual's beliefs.",
+          "after": "These associations describe historical and cultural relationships rather than the beliefs of every individual.",
+          "rationale": "Remove adjacent repetition; retain distinction between historical association and individual belief.",
+          "originalLine": 47,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its application varies with the religious tradition concerned. The practice of [Faith Magic](/Galatonia/articles/faith-magic/) involves divine conduits, with effects differing according to the deity concerned.",
+          "after": "The practice of [Faith Magic](/Galatonia/articles/faith-magic/) involves divine conduits, with effects differing according to the deity concerned.",
+          "rationale": "Remove redundant statement while preserving linked definition and divine differences.",
+          "originalLine": 115,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "The Archon Sphere's religiously plural constitutional order accommodates ancestral and cross-cultural traditions without an official state religion.",
+        "The physiological dependence upon the Tree, its religious significance and the practice of druidic magic should not be treated as interchangeable concepts.",
+        "Gorgonian Priests employ Faith Magic associated with intellectual capabilities and the acceleration of Human processes.",
+        "Followers of Selemina attribute the creation of the world and the Amalgamation to their deity. This is a religious interpretation, distinct from the underlying cosmological account.",
+        "The deity's precise origins remain unknown."
+      ],
+      "protectedPhaseVPassages": 9,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "1042 A.Di.",
+          "title": "The Great Coral Restoration",
+          "id": "event-129"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original dedicated religious discussions/codexes not independently recovered. No exhaustive pantheon census, Gnomish or Dwarven pantheon, World Tree doctrines, specific Gorgonian limits, Paradisian priestly powers, creation narrative or rites, tidal deity names/domains or hierarchy, precise One-Eyed Serpent emergence year or identity with Roson established. No additional divine abilities inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 5,
+        "phaseVPassagesPreserved": 9,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+    },
+    {
+      "id": "world-tree-worship",
+      "path": "src/content/articles/world-tree-worship.md",
+      "baselineBlob": "7ee4c55971a7897d15853970c1a0cc095e6523e5",
+      "passages": [
+        {
+          "before": "The Tree occupies an enduring place in High Elven life as a source of longevity and a focus of spiritual reverence.",
+          "after": "The Tree remains central to High Elven life as a source of longevity and a focus of spiritual reverence.",
+          "rationale": "Use direct description without conflating physiology and worship.",
+          "originalLine": 22,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The Branches thus became significant not only to High Elven spiritual life but also to the organisation of their settlements and political institutions.",
+          "after": "The Branches thus shaped High Elven spiritual life, settlement patterns and political institutions.",
+          "rationale": "Clarify the three established dimensions of Branch significance.",
+          "originalLine": 56,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "it does not establish that contemporary ordinary Elves are excluded from reverence for the Tree.",
+        "The primordial Tree's exact origins remain unknown.",
+        "The magical effects of druidic rites are distinct from the religious significance of those ceremonies.",
+        "High Elven longevity depends upon their connection to a living Branch of the World Tree. With that connection, High Elves can live for up to approximately one thousand years. Without it, their lifespans approach those of ordinary Elves, approximately one hundred years.",
+        "Longevity derives from the connection to a living Branch, not from a demonstrated reward for piety.",
+        "Custodianship concerns the maintenance and control of Branches and is distinct from the wider spiritual traditions associated with the Tree."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6950–6700 B.A.",
+          "title": "The Great Dispersal",
+          "id": "event-003"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5400–5000 B.A.",
+          "title": "The Consolidation of Early Political Institutions",
+          "id": "event-011"
+        },
+        {
+          "date": "626–685 A.Di.",
+          "title": "The Loretician Expansion",
+          "id": "event-096"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Complete original transcript not independently recovered. Exact Tree origin, number/location of Branches, ritual steps, priestly ranks, dates, formal hierarchy, doctrines, deity distinct from Tree and faith effects on longevity unspecified. No claim druidic magic is Faith Magic, requires worship, or ordinary Elves excluded; retain distinction of physiological dependence and spiritual reverence."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 6,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+    },
+    {
+      "id": "gorgonian-faith",
+      "path": "src/content/articles/gorgonian-faith.md",
+      "baselineBlob": "6ab3f6c2050c531f1a8773ec8531b01de8fb8c73",
+      "passages": [
+        {
+          "before": "Their established use of Faith Magic is characterised by two described effects:",
+          "after": "Their documented Faith Magic has two described effects:",
+          "rationale": "Remove abstract construction without broadening the documented capabilities.",
+          "originalLine": 43,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Lumos culture places considerable importance upon intellectual development, ingenuity and practical problem-solving.",
+          "after": "Lumos culture places considerable importance on intellectual development, ingenuity and practical problem-solving.",
+          "rationale": "House-style preposition; preserve cultural description.",
+          "originalLine": 39,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Worship of Gorgos recognises machinery and magic as two aspects of Innovation, rather than opposing means of understanding or changing the world.",
+        "These dates establish the historical consolidation of the religious identity, not a precise date for the first worship of Gorgos, the deity's origin or the establishment of a priesthood.",
+        "- Expansion of intellectual capabilities.\n- Acceleration of Human processes.",
+        "Its effects and potency depend upon the deity concerned.",
+        "The Gorgonian faith does not constitute a sovereign political entity, and the Lumos are an ethnocultural community rather than an independent nation.",
+        "The association between the faith and Lumos culture does not imply uniform individual adherence."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Exact origin/founding date, religious commandments, hierarchy, doctrines, initiation, rituals, scripture, holy sites, official imperial status, exclusivity, distribution and interfaith relationships unspecified. 'Acceleration of Human processes' preserved without specifying targets, organs, machinery, effects, duration, recipients, restrictions or costs. Original transcript incomplete."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 6,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+    },
+    {
+      "id": "paradisian-pantheon",
+      "path": "src/content/articles/paradisian-pantheon.md",
+      "baselineBlob": "b5a2633c862eb381614fad5febb6ebe2699ef1fa",
+      "passages": [
+        {
+          "before": "The Paradisian Pantheon remains part of the religious landscape of the Known World in 1762 A.Di. The pantheon remains part of the documented religious heritage of the Paradisian communities despite their varied political and economic circumstances.",
+          "after": "In 1762 A.Di., the Paradisian Pantheon remains part of the religious heritage of Paradisian communities despite their varied political and economic circumstances.",
+          "rationale": "Combine repetitive contemporary statements without implying universal adherence.",
+          "originalLine": 68,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "These developments form part of the history of the dispersed Paradisian population.",
+          "after": "These developments shaped the history of the dispersed Paradisian population.",
+          "rationale": "Use direct historical expression; retain contextual character.",
+          "originalLine": 58,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Among its deities are Urdat, Roson and Samithia.",
+        "| Urdat | Eagle | Freedom |",
+        "| Roson | Snake | Fortune |",
+        "| Samithia | Boar | War |",
+        "but their relationship remains unknown.",
+        "Paradisian traditions include physical conditioning and versatile enhancement magic.",
+        "The Paradisian Pantheon belongs to their ethnocultural religious heritage rather than to a sovereign Paradisian state.",
+        "The historical association between the pantheon and the Paradisians does not establish uniform individual adherence, an exclusive geographical territory for worship, or a common political allegiance among its followers."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Three known gods not necessarily exhaustive. Exact origin, doctrine, priestly powers, specific meaning of Fortune, relationships among deities, rites, texts, temples and effects of diaspora on religious institutions unspecified. No Urdat resistance doctrine or divine source of Paradisian enhancement magic or Samithia-related martial achievements inferred. No identity between Roson and One-Eyed Serpent assumed. Original transcript incomplete."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 8,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+    },
+    {
+      "id": "seleminism",
+      "path": "src/content/articles/seleminism.md",
+      "baselineBlob": "73628966b29b83cebee5fe14eb4b505afdb859e1",
+      "passages": [
+        {
+          "before": "Its association with the faith gives it religious as well as political significance within Algonia.",
+          "after": "This association gives Rukia religious as well as political significance within Algonia.",
+          "rationale": "Clarify antecedent and retain both aspects of the city's identity.",
+          "originalLine": 64,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Selemina remains among the religious traditions shaping the Known World in 1762 A.Di. Seleminism retains its historical association with Sofogos culture and Rukia.",
+          "after": "In 1762 A.Di., Seleminism remains a religious tradition of the Known World, retaining its historical association with Sofogos culture and Rukia.",
+          "rationale": "Distinguish deity from named religious tradition and remove repetition.",
+          "originalLine": 74,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Followers of Selemina attribute the creation of the world and the Amalgamation to their deity.",
+        "It is distinct from the underlying cosmological account involving the [Book of All Things](/Galatonia/articles/book-of-all-things/), its Closing and the resulting convergence of previously separate realities.",
+        "Priests of Selemina employ [Faith Magic](/Galatonia/articles/faith-magic/) through prayers that strengthen courage, will and belief among allies within an affected area. The effect requires continued prayer and concentration.",
+        "[Rukia](/Galatonia/articles/rukia/) became the capital and an important holy centre of Selemina.",
+        "The Church remains present among Human communities, including within Algonia, in 1762 A.Di.",
+        "Sofogos ancestry, Algonian citizenship and adherence to Seleminism are therefore distinct concepts; none automatically establishes the others."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "3600–2900 B.A.",
+          "title": "The Development of the Sofogos Principalities",
+          "id": "event-019"
+        },
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original dedicated codex and complete discussion not independently recovered. Exact deity origin, scripture, complete creation narrative, relationship to Book of All Things, prayer radius/duration/strength/recipient count, immunity to fear and universal ability not established. No inferred postwar doctrinal change, temple, holy-institution foundation date, priestly hierarchy, official state religion, theological relationship or exclusive allegiance. Creation belief distinguished from cosmological account. Continued prayer and concentration preserved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 6,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+    },
+    {
+      "id": "tidal-pantheon",
+      "path": "src/content/articles/tidal-pantheon.md",
+      "baselineBlob": "04296ba59f7c52f9d2f21139957bbfed75877b2d",
+      "passages": [
+        {
+          "before": "The intention underlying an individual's actions is significant to their understanding of devotion.",
+          "after": "An individual's intention shapes their understanding of devotion.",
+          "rationale": "Use direct expression of personal belief and intention.",
+          "originalLine": 40,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Martial ability occupies an important place in Mermaid culture.",
+          "after": "Martial ability is important in Mermaid culture.",
+          "rationale": "Simplify expression while retaining cultural context.",
+          "originalLine": 48,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "religious practice is determined principally by an individual's belief and intention.",
+        "A shared understanding of the pantheon and the concept of gods does not require every adherent to practise religion in an identical manner.",
+        "A Mermaid who regards becoming an effective killer as a means of respecting the pantheon is no less religious than a Mermaid who regards planting coral reefs along ocean shores as a divine act.",
+        "Personal belief and intention determine its religious significance to the individual.",
+        "Martial capability also holds political and social significance within Mermaid pack societies, independently of an individual's religious intentions.",
+        "Mermaid biological husbandry supports their settlements, material culture and technological development independently of the religious intentions of particular individuals.",
+        "In 1042 A.Di., several Mesomaic settlements undertook extensive underwater habitat cultivation",
+        "The deity's relationship to the earlier gods remains unexplained."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6950–6700 B.A.",
+          "title": "The Great Dispersal",
+          "id": "event-003"
+        },
+        {
+          "date": "6400–5900 B.A.",
+          "title": "The Restoration of Aquatic Husbandry",
+          "id": "event-006"
+        },
+        {
+          "date": "5800 B.A.",
+          "title": "The First Great Reef Cities",
+          "id": "event-009"
+        },
+        {
+          "date": "1042 A.Di.",
+          "title": "The Great Coral Restoration",
+          "id": "event-129"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original complete discussion and codex not independently recovered. No exact pantheon formation date, deity names, number, domains, Faith Magic, formal clergy, liturgy, ritual calendar or separate freshwater pantheon established. No prohibition of ceremonies, automatic devotion of all activities, or assumption early cultivation was worship. No theological relationship, simultaneous-adherence rules or exact emergence date for Serpent inferred. Personal belief and intention, both martial and coral examples preserved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 8,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+    },
+    {
+      "id": "church-of-the-one-eyed-serpent",
+      "path": "src/content/articles/church-of-the-one-eyed-serpent.md",
+      "baselineBlob": "863f02a8352ef3c3af13df21a853781cef9ca896",
+      "passages": [
+        {
+          "before": "The Church is a syncretic religious tradition associated with both peoples.",
+          "after": "The Church is a syncretic tradition shared by both peoples.",
+          "rationale": "Reduce repetition; retain cross-cultural identity.",
+          "originalLine": 61,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its historical association with both Human and Mermaid communities endures as a distinctive feature of the faith.",
+          "after": "Its historical association with both Human and Mermaid communities remains a distinctive feature of the faith.",
+          "rationale": "Use consistent contemporary description.",
+          "originalLine": 83,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Accounts of its emergence describe individuals converting to the faith without apparent previous exposure to its teachings.",
+        "Neither society initially regarded the development as particularly remarkable.",
+        "The exact date of the deity's appearance remains unknown.",
+        "The shared religion did not necessarily establish political cooperation, social equality or a common allegiance among its followers. Religious affiliation is distinct from ethnicity, nationality and political status.",
+        "The Church is a minority religious tradition among the wider Sofogos population.",
+        "The relationship between the deity and the older Mermaid gods remains unexplained.",
+        "is not established to be identical to the One-Eyed Serpent. Their serpentine associations are not evidence of a shared identity."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "2450 B.A.",
+          "title": "The Beginning of Organised League–Mermaid Warfare",
+          "id": "event-027"
+        },
+        {
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations",
+          "id": "event-063"
+        },
+        {
+          "date": "37–62 A.Di.",
+          "title": "The First Coastal Wars",
+          "id": "event-064"
+        },
+        {
+          "date": "603–669 A.Di.",
+          "title": "The Escalation of Maritime Restrictions",
+          "id": "event-095"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original complete discussion and codex not independently recovered. Exact emergence, first conversion and institutional founding dates, mechanism of conversions, identity of earliest adherents, divine domain, powers, scriptures, clergy, rites, sites, hierarchy, institutional/legal standing, adherent numbers and syncretic doctrine details unspecified. No event causation, displacement of older pantheon, political equality, doctrinal conflict, or rules of dual adherence inferred. Roson not identified with Serpent. Sudden appearance, conversions without prior exposure and initial lack of concern retained."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 7,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+    },
+    {
+      "id": "book-of-all-things",
+      "path": "src/content/articles/book-of-all-things.md",
+      "baselineBlob": "973a21eb330473bcd6e163dbdf359f4d1197ca12",
+      "passages": [
+        {
+          "before": "The resulting universe is an uneven amalgamation of surviving elements, including physical laws, magical phenomena, spiritual entities and life.",
+          "after": "The resulting universe comprises an uneven amalgamation of surviving elements, including physical laws, magical phenomena, spiritual entities and life.",
+          "rationale": "Improve cosmological prose without changing the composition of the universe.",
+          "originalLine": 30,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "It encapsulated everything that could possibly exist, giving rise to infinitely many distinct realities.",
+        "For reasons unknown, the Book closed. Previously separate realities collided violently.",
+        "Only surviving essences became constituent elements of the amalgamated existence.",
+        "Surviving deities were displaced or transformed and lost varying degrees of power.",
+        "[Faith Magic](/Galatonia/articles/faith-magic/) channels surviving gods through prayer and ritual.",
+        "The peoples' cultural interpretations of creation are distinct from the underlying cosmological events.",
+        "The cause of the Closing remains unknown."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        }
+      ],
+      "withheld": [
+        "Retain unknown cause of Closing; omit unsupported claims about Book's origin, current state and reopening rather than invent answers.",
+        "Two original historical rows moved to ledger; link cosmological events in prose."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 7,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "otherFoundationsUnchanged": true,
+    "immutableAuxComputerUnchanged": true,
+    "allPhaseVRecordsUntouched": true
+  },
+  "consistencyReview": [
+    {
+      "topic": "Religious interpretation and cosmology",
+      "sources": [
+        "seleminism",
+        "book-of-all-things",
+        "religion-and-pantheons"
+      ],
+      "assessment": "Creation belief remains distinct from underlying cosmological account; cause of Closing unknown."
+    },
+    {
+      "topic": "World Tree dependency and druidic rites",
+      "sources": [
+        "world-tree-worship",
+        "religion-and-pantheons"
+      ],
+      "assessment": "Physiological longevity is distinct from individual piety, custodianship and druidic magic."
+    },
+    {
+      "topic": "Documented divine effects",
+      "sources": [
+        "gorgonian-faith",
+        "seleminism",
+        "religion-and-pantheons"
+      ],
+      "assessment": "Preserve existing effects and prayer requirements; no equivalent capabilities inferred for other traditions."
+    },
+    {
+      "topic": "Cross-cultural faith and uncertain deity identity",
+      "sources": [
+        "paradisian-pantheon",
+        "tidal-pantheon",
+        "church-of-the-one-eyed-serpent"
+      ],
+      "assessment": "No identification of Roson with One-Eyed Serpent; no established appearance date, conversion mechanism, or political allegiance; personal Mermaid devotion preserved."
+    }
+  ],
+  "limitations": "Source review complete; exact-head CI and rendered acceptance mandatory. Original incomplete transcripts remain subject to provenance limitations, not expanded. No new gods, doctrines, powers, institutions, rituals or historical dates inferred. Metadata, links, headings, tables, numeric tokens, atlas, chronology, immutable presentation pilots and validation scripts unchanged."
+}
