@@ -49,7 +49,7 @@ The **Gnomes** are one of the five principal peoples of the Known World. They ar
 
 Gnomish populations survived the Amalgamation comparatively well. Many originated from realities possessing magi-technological traditions. Their settlement in mountainous environments established the foundations of the Cradle, while successive generations and intermingling contributed to a comparatively homogeneous civilisation.
 
-Gnomes retained written accounts of their ancestral realities. Their short lifespans and generational succession contributed to disagreements concerning these records. Some accept them, others question their authenticity, and certain groups interpret the Known World as a promised land for continued advancement. No universal Gnomish interpretation of the Amalgamation exists.
+Gnomes retained written accounts of their ancestral realities. Their short lifespans and generational succession contributed to disagreements about these records. Some Gnomes accept them, others question their authenticity, and certain groups interpret the Known World as a promised land for continued advancement. No universal Gnomish interpretation of the Amalgamation exists.
 
 ## Biology and culture
 
@@ -61,7 +61,7 @@ Their intensely competitive capitalist culture also contributes to economic ineq
 
 ## The Cradle
 
-The mountainous Cradle constitutes the principal Gnomish homeland. Its settlements developed distinctive engineering and industrial traditions. Gnomish political organisation is not equivalent to a conventional unified territorial nation-state.
+The mountainous Cradle is the principal Gnomish homeland. Its settlements developed distinctive engineering and industrial traditions. Gnomish political organisation is not equivalent to a conventional unified territorial nation-state.
 
 ## Magi-technology
 
@@ -81,7 +81,7 @@ Gnomish wartime professional unions established an internal forum for communicat
 
 The early Forum supported communication between Gnomish communities through messenger golems. Professional unions and parties subsequently developed around shared expertise.
 
-Parties formed blocs with complementary professional interests. The development of magical communications facilitated greater coordination. These arrangements eventually produced the [Cradle Parliament](/Galatonia/articles/cradle-parliament/), which represents Gnomish professional interests and conducts foreign diplomacy. Its blocs need not act as a single conventional national government.
+Parties formed blocs with complementary professional interests. Magical communications enabled greater coordination. These arrangements eventually produced the [Cradle Parliament](/Galatonia/articles/cradle-parliament/), which represents Gnomish professional interests and conducts foreign diplomacy. Its blocs need not act as a single conventional national government.
 
 ## Relations with other peoples
 

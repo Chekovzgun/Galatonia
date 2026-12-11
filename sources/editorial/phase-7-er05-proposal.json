@@ -1,6 +1,6 @@
 {
   "package": "ER05",
-  "status": "proposed-awaiting-author-approval",
+  "status": "approved",
   "recommendedOption": "C",
   "primaryArticles": 25,
   "cohorts": [
@@ -114,5 +114,7 @@
     "Historical succession and foundation dates remain exact.",
     "Archon constitutional rules and established racial distinctions remain intact."
   ],
-  "limitations": "Proposal only. No ER05 reader-facing edits authorised or performed; verify consolidation CI and obtain explicit author approval before implementation. AS07–AS10 paused."
+  "limitations": "Approved editorial scope only; one consolidated commit per cohort and mandatory exact-head CI and rendered acceptance. No new lore or production release. AS07–AS10 paused.",
+  "approvedOption": "C",
+  "approval": "Author approved ER05 Option C and ER05.1 in the current conversation."
 }

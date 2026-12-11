@@ -42,19 +42,19 @@ related:
 ---
 **Humans** are one of the five principal peoples of the Known World. Their history is distinguished by widespread displacement following the Amalgamation, the development of separate ethnocultural communities and their varied relationships with other peoples.
 
-Unlike a single unified territorial civilisation, Humanity encompasses populations dispersed across several political entities.
+Humanity encompasses populations dispersed across several political entities rather than a single unified territorial civilisation.
 
 ## Origins and diaspora
 
 The Amalgamation brought surviving Human communities from different realities into the Known World. The [Great Dispersal](/Galatonia/history/#event-003) left many communities within territories inhabited or governed by other peoples.
 
-Human experiences varied according to their circumstances. Some communities obtained refuge and integrated into their host societies; others experienced indentured servitude, political subordination or displacement. The diaspora contributed to the emergence of distinct cultural identities and political interests.
+Some Human communities obtained refuge and integrated into their host societies; others experienced indentured servitude, political subordination or displacement. The diaspora contributed to the emergence of distinct cultural identities and political interests.
 
 ## Ethnocultural groups
 
 ### Lumos
 
-The [Lumos](/Galatonia/articles/lumos/) are associated particularly with northern Human communities and the Loretician Empire. Their religious traditions centre on Gorgos, the deity of Innovation. Technological innovation is a significant element of their cultural identity, and Lumos engineers have contributed to the technological development of the Loretician Empire.
+The [Lumos](/Galatonia/articles/lumos/) are associated particularly with northern Human communities and the Loretician Empire. Their religious traditions centre on Gorgos, the deity of Innovation. Technological innovation is a significant element of their cultural identity, and Lumos engineers have contributed to the Loretician Empire's technological development.
 
 ### Paradisians
 
@@ -76,7 +76,7 @@ Human wartime contributions provided grounds for demands for greater autonomy du
 
 ### Arkos Empire and Archon Sphere
 
-The Arkos Empire maintained a racial hierarchy in which Humans occupied subordinate positions. Human resistance received support from Algonia. Following the third Arkos civil war and the establishment of the Archon Sphere, Human enclaves sought improved political standing, with Algonian assistance in negotiations.
+The Arkos Empire maintained a racial hierarchy in which Humans occupied subordinate positions. Human resistance received support from Algonia. Following the Third Arkos Civil War and the establishment of the Archon Sphere, Human enclaves sought improved political standing, with Algonian assistance in negotiations.
 
 ### League of Principalities
 

@@ -159,14 +159,60 @@
       "ci": 357,
       "runId": 48774651368,
       "acceptedArticles": 22,
-      "consolidationRecord": "sources/editorial/phase-7-er04-consolidation.json"
+      "consolidationRecord": "sources/editorial/phase-7-er04-consolidation.json",
+      "consolidationValidation": {
+        "head": "a6cb7cdf97d927235767c39d8c33b44e42c86927",
+        "ci": 358,
+        "runId": 48775764860,
+        "conclusion": "success"
+      }
     },
     {
       "id": "ER05",
-      "status": "proposed-awaiting-author-approval",
+      "status": "in-progress",
       "proposal": "sources/editorial/phase-7-er05-proposal.json",
       "articles": 25,
-      "recommendedOption": "C"
+      "recommendedOption": "C",
+      "option": "C",
+      "cohorts": [
+        {
+          "id": "ER05.1",
+          "title": "Principal peoples and comparative overview",
+          "articles": 6,
+          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
+          "record": "sources/editorial/phase-7-er05-1-review.json"
+        },
+        {
+          "id": "ER05.2",
+          "title": "Ethnocultural identities and biological variants",
+          "articles": 6,
+          "status": "pending"
+        },
+        {
+          "id": "ER05.3",
+          "title": "Historical political entities and comparative overview",
+          "articles": 5,
+          "status": "pending"
+        },
+        {
+          "id": "ER05.4",
+          "title": "Loretician Empire, Misan and Algonia",
+          "articles": 3,
+          "status": "pending"
+        },
+        {
+          "id": "ER05.5",
+          "title": "Cradle, Dwarven and Mermaid political institutions",
+          "articles": 4,
+          "status": "pending"
+        },
+        {
+          "id": "ER05.6",
+          "title": "Archon Sphere flagship",
+          "articles": 1,
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "ER06",
@@ -212,8 +258,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER05 author approval required; verify exact-head consolidation CI before ER05 implementation; explicit production release approval required",
-  "visualReview": "ER03 and all ER04 cohorts accepted; shared long-contents, introduction overlap and infobox label wrapping remain ER11 polish",
-  "articlesSourceReviewed": 22,
-  "articlesEdited": 20
+  "approvalGate": "ER05.1 exact-head CI and individual rendered review required before ER05.2; explicit production release approval required",
+  "visualReview": "ER03 and ER04 accepted; ER05.1 rendered evidence pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 28,
+  "articlesEdited": 26
 }

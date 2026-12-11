@@ -2954,8 +2954,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-1-review.json"
     },
     {
       "id": "edric-veyr",
@@ -3014,8 +3014,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-1-review.json"
     },
     {
       "id": "estates-affair",
@@ -3374,8 +3374,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-1-review.json"
     },
     {
       "id": "gnomish-historical-chronology",
@@ -3590,8 +3590,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-1-review.json"
     },
     {
       "id": "ii-crownshield-corps",
@@ -4226,8 +4226,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-1-review.json"
     },
     {
       "id": "mesomaic-coastal-territories",
@@ -4574,8 +4574,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-1-review.json"
     },
     {
       "id": "racial-interpretations-of-the-amalgamation",

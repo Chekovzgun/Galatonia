@@ -34,11 +34,11 @@ related:
   - science-and-technology
   - mermaid-biological-technology
 ---
-The **Mermaids** are one of the five principal peoples of the Known World, distinguished by aquatic physiology, predominantly female populations, martial cultures and matriarchal social organisation. Although originating from multiple pre-Amalgamation realities, they constitute a comparatively homogeneous species. Oceanic and River Mermaids are variants of the same species adapted to different aquatic environments.
+The **Mermaids** are one of the five principal peoples of the Known World, distinguished by aquatic physiology, predominantly female populations, martial cultures and matriarchal social organisation. Although they originated in multiple pre-Amalgamation realities, they constitute a comparatively homogeneous species. Oceanic and River Mermaids are variants of the same species adapted to different aquatic environments.
 
 ## Origins
 
-Ancestral Mermaid societies inhabited oceanic and freshwater environments and possessed broadly similar traditions of territorial packs, matriarchal leadership, martial culture and aquatic husbandry. Following the Amalgamation, surviving populations became dispersed across the oceans and inland waterways of the Known World.
+Ancestral Mermaid societies inhabited oceanic and freshwater environments and possessed broadly similar traditions of territorial packs, matriarchal leadership, martial culture and aquatic husbandry. Following the Amalgamation, surviving populations dispersed across the oceans and inland waterways of the Known World.
 
 ## Biology and physiology
 
@@ -76,7 +76,7 @@ Mermaid religious traditions include the [Tidal Pantheon](/Galatonia/articles/ti
 
 ### One-Eyed Serpent
 
-The One-Eyed Serpent appeared after the traditional pantheon, around the period of conflict between the Mesomaic Matriarchy and the League of Principalities. Humans and Mermaids converted to the faith, sometimes without apparent previous exposure. The circumstances of its emergence remain unexplained. The [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) reflects religious interaction between the two peoples.
+The One-Eyed Serpent appeared after the traditional pantheon, around the time of conflict between the Mesomaic Matriarchy and the League of Principalities. Humans and Mermaids converted to the faith, sometimes without apparent previous exposure. The circumstances of its emergence remain unexplained. The [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) reflects religious interaction between the two peoples.
 
 ## Political divergence
 
