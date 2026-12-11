@@ -103,8 +103,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions.",
+      "reviewedBlob": "5f7afdce7a60494eacb5131d02fb74afa33bcb7c",
+      "acceptance": {
+        "validatedHead": "b78dfbbc8992e7aca3b9ff85b656e819bb51c2a6",
+        "ci": 374,
+        "runId": 48831507094,
+        "visualArtifactId": 16548165371,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 10 headings and 2 prose tables. No blocking visual defect observed. Large contents panels, repeated introductory text and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "world-tree-worship",
@@ -186,8 +208,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions.",
+      "reviewedBlob": "ec280ad5cb1a50580f8f1102d84a2931d27fc781",
+      "acceptance": {
+        "validatedHead": "b78dfbbc8992e7aca3b9ff85b656e819bb51c2a6",
+        "ci": 374,
+        "runId": 48831507094,
+        "visualArtifactId": 16548165371,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 6 headings and 0 prose tables. No blocking visual defect observed. Large contents panels, repeated introductory text and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "gorgonian-faith",
@@ -259,8 +303,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions.",
+      "reviewedBlob": "5e9e6e80bd7f8f824b86b7811f354526945818ec",
+      "acceptance": {
+        "validatedHead": "b78dfbbc8992e7aca3b9ff85b656e819bb51c2a6",
+        "ci": 374,
+        "runId": 48831507094,
+        "visualArtifactId": 16548165371,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 5 headings and 0 prose tables. No blocking visual defect observed. Large contents panels, repeated introductory text and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "paradisian-pantheon",
@@ -339,8 +405,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions.",
+      "reviewedBlob": "73b6a0b834c85e004e4525a1ec0151cf36cd6130",
+      "acceptance": {
+        "validatedHead": "b78dfbbc8992e7aca3b9ff85b656e819bb51c2a6",
+        "ci": 374,
+        "runId": 48831507094,
+        "visualArtifactId": 16548165371,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 7 headings and 1 prose tables. No blocking visual defect observed. Large contents panels, repeated introductory text and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "seleminism",
@@ -432,8 +520,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions.",
+      "reviewedBlob": "4d832f215576f3feddf222a6693f5b49f9db07d3",
+      "acceptance": {
+        "validatedHead": "b78dfbbc8992e7aca3b9ff85b656e819bb51c2a6",
+        "ci": 374,
+        "runId": 48831507094,
+        "visualArtifactId": 16548165371,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 7 headings and 1 prose tables. No blocking visual defect observed. Large contents panels, repeated introductory text and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "tidal-pantheon",
@@ -517,8 +627,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions.",
+      "reviewedBlob": "82612a5c801fe53695dec5b1a1b6576c6c68f607",
+      "acceptance": {
+        "validatedHead": "b78dfbbc8992e7aca3b9ff85b656e819bb51c2a6",
+        "ci": 374,
+        "runId": 48831507094,
+        "visualArtifactId": 16548165371,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 9 headings and 0 prose tables. No blocking visual defect observed. Large contents panels, repeated introductory text and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "church-of-the-one-eyed-serpent",
@@ -611,8 +743,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions.",
+      "reviewedBlob": "c6ddf32440d61e912bae7e98d948c3e4470ff782",
+      "acceptance": {
+        "validatedHead": "b78dfbbc8992e7aca3b9ff85b656e819bb51c2a6",
+        "ci": 374,
+        "runId": 48831507094,
+        "visualArtifactId": 16548165371,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 8 headings and 0 prose tables. No blocking visual defect observed. Large contents panels, repeated introductory text and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "book-of-all-things",
@@ -664,8 +818,30 @@
         "ledgerMappingsMatchTimeline": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; expression-only edits. Preserve established religious distinctions, canonical historical context, precise magical limitations and unresolved theological questions.",
+      "reviewedBlob": "2965cd3bf3a8fe6689782864cd0c5d4f1c141fa8",
+      "acceptance": {
+        "validatedHead": "b78dfbbc8992e7aca3b9ff85b656e819bb51c2a6",
+        "ci": 374,
+        "runId": 48831507094,
+        "visualArtifactId": 16548165371,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 4 headings and 0 prose tables. No blocking visual defect observed. Large contents panels, repeated introductory text and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
     }
   ],
   "foundationPreservation": {
@@ -713,5 +889,16 @@
       "assessment": "No identification of Roson with One-Eyed Serpent; no established appearance date, conversion mechanism, or political allegiance; personal Mermaid devotion preserved."
     }
   ],
-  "limitations": "Source review complete; exact-head CI and rendered acceptance mandatory. Original incomplete transcripts remain subject to provenance limitations, not expanded. No new gods, doctrines, powers, institutions, rituals or historical dates inferred. Metadata, links, headings, tables, numeric tokens, atlas, chronology, immutable presentation pilots and validation scripts unchanged."
+  "limitations": "Eight articles accepted. Expanded views not individually inspected. Original incomplete transcripts and artwork remain subject to their existing provenance limits. ER11 shared presentation polish outstanding.",
+  "acceptance": {
+    "head": "b78dfbbc8992e7aca3b9ff85b656e819bb51c2a6",
+    "ci": 374,
+    "runId": 48831507094,
+    "visualArtifactId": 16548165371,
+    "screenshots": 64,
+    "directlyInspected": 32,
+    "articles": 8,
+    "automatedBrowserChecks": "passed",
+    "note": "All 32 default viewport screenshots inspected in eight contact sheets. 32 expanded views archived but not individually inspected. Manifest: 56 headings, four prose tables. Archive contains 264 PNGs, including 200 immutable comparative screenshots."
+  }
 }

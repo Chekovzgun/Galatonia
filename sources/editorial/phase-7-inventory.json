@@ -2618,7 +2618,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
@@ -2714,7 +2714,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
@@ -3446,7 +3446,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
@@ -3926,8 +3926,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-2-review.json"
     },
     {
       "id": "lorelei-conclaves",
@@ -4058,8 +4058,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-2-review.json"
     },
     {
       "id": "magical-artillery-ammunition",
@@ -4106,8 +4106,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-2-review.json"
     },
     {
       "id": "mana-density-mapping",
@@ -4130,8 +4130,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-2-review.json"
     },
     {
       "id": "marenthal",
@@ -4466,7 +4466,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
@@ -4610,7 +4610,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
@@ -4778,7 +4778,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
@@ -4970,7 +4970,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
@@ -5198,7 +5198,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er07-1-review.json"
     },
     {
@@ -5210,8 +5210,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER07",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er07-2-review.json"
     },
     {
       "id": "yukon-artillery-works",

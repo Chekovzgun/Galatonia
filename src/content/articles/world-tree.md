@@ -27,7 +27,7 @@ The Long-Lived Elves originated in a reality distinct from that of the Century E
 
 The World Tree survived [the Amalgamation](/Galatonia/history/#event-002), but its power was considerably diminished. It became divided into branches, which surviving Long-Lived Elven communities maintained.
 
-The preservation of these branches allowed the population's extended longevity to persist in the Known World.
+Preserving these branches allowed the population to retain its extended longevity in the Known World.
 
 ## Relationship with High Elven longevity
 
@@ -43,6 +43,6 @@ The distinction between High Elves and ordinary Elves is not readily apparent in
 
 ## Significance to High Elven communities
 
-High Elven communities maintain the surviving branches because of their importance to the preservation of longevity. This dependence gives the branches enduring significance to the continuity of the High Elven population.
+High Elven communities maintain the surviving branches to preserve their longevity. This dependence gives the branches enduring significance for the continuity of the High Elven population.
 
 High Elven ancestral traditions also include druidic rites associated with vegetation, growth and life energy.

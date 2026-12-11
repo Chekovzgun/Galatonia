@@ -36,7 +36,7 @@ Three methods are used to charge mana containers: direct charging by mages, conv
 
 Mana containers permit mana to be retained for later use rather than relying solely upon the immediate supply available to a practitioner.
 
-Their artificial storage function is distinct from the naturally occurring internal reserves of individuals and the concentrated natural deposits known as ley lines.
+Artificial storage is distinct from the naturally occurring internal reserves of individuals and the concentrated natural deposits known as ley lines.
 
 For the established properties of mana, see [Mana](/Galatonia/articles/mana/).
 
@@ -78,7 +78,7 @@ Applications such as [weight-reduction technology](/Galatonia/articles/weight-re
 
 ## Technological significance
 
-The existence of artificial mana containers allows more advanced magical technologies to be developed. Stored mana provides a resource for subsequent use.
+Artificial mana containers enable more advanced magical technologies by retaining mana for subsequent use.
 
 The [expansion of technical exchange](/Galatonia/history/#event-128) in 1041–1080 A.Di. forms part of the history of magical and industrial engineering. By 1762 A.Di., magical engineering, golems, extraordinary metallurgy and conventional industrial technologies coexist.
 

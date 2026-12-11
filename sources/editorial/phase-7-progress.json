@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 71,
-  "articlesRemaining": 363,
+  "articlesFullyReviewed": 79,
+  "articlesRemaining": 355,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -382,17 +382,26 @@
           "id": "ER07.1",
           "title": "Religion, pantheons and religious traditions",
           "articles": 8,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er07-1-review.json",
           "sourceReviewedArticles": 8,
           "sourceChanges": 8,
-          "retainedPassages": 15
+          "retainedPassages": 15,
+          "head": "b78dfbbc8992e7aca3b9ff85b656e819bb51c2a6",
+          "ci": 374,
+          "runId": 48831507094,
+          "visualArtifactId": 16548165371,
+          "acceptedArticles": 8
         },
         {
           "id": "ER07.2",
           "title": "Mana, the World Tree and resource constraints",
           "articles": 5,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er07-2-review.json",
+          "sourceReviewedArticles": 5,
+          "sourceChanges": 5,
+          "retainedPassages": 9
         },
         {
           "id": "ER07.3",
@@ -426,7 +435,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 0
+      "acceptedArticles": 8
     },
     {
       "id": "ER08",
@@ -464,8 +473,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER07.1 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER06 accepted; ER07.1 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 79,
-  "articlesEdited": 72
+  "approvalGate": "Verify ER07.2 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER06 and ER07.1 accepted; ER07.2 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 84,
+  "articlesEdited": 77
 }
