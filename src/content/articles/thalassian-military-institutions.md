@@ -39,7 +39,7 @@ During the [Misantha Crisis](/Galatonia/history/#event-054) of 45 B.A., River Me
 
 Numerous River Mermaid Matriarchies joined [Aurora's alliance](/Galatonia/history/#event-055) in 30 B.A. Participating communities contributed aquatic combat, riverine defence, transportation and logistical support. Individual communities determined their participation independently.
 
-The [Great Peace](/Galatonia/history/#event-061) in 1 B.A. formally recognised the Thalassian River Concord and its Confluence Assembly. This recognition does not establish a founding date for either a standing army or the earliest River Mermaid territorial leagues.
+The [Great Peace](/Galatonia/history/#event-061) in 1 B.A. formally recognised the Thalassian River Concord and its Confluence Assembly. This recognition is not a verified founding date for either a standing army or the earliest River Mermaid territorial leagues.
 
 ## Autonomous Matriarchies and collective authority
 

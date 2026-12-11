@@ -532,8 +532,15 @@
           "status": "edited-awaiting-rendered-review-and-ci",
           "record": "sources/editorial/phase-7-er08-2-review.json",
           "sourceReviewedArticles": 7,
-          "sourceChanges": 7,
-          "retainedPassages": 14
+          "sourceChanges": 6,
+          "retainedPassages": 11,
+          "correction": {
+            "ci": [
+              384
+            ],
+            "reason": "Existing check-site assertions preserve exact Mesomaic founding and political-rank wording and Thalassian founding-date qualification. Restore three original passages rather than alter tests.",
+            "retainedPassages": 11
+          }
         },
         {
           "id": "ER08.3",
@@ -658,5 +665,5 @@
   "approvalGate": "Verify ER08.2 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
   "visualReview": "ER03–ER07 and ER08.1 accepted; ER08.2 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
   "articlesSourceReviewed": 126,
-  "articlesEdited": 118
+  "articlesEdited": 117
 }

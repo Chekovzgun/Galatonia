@@ -12,8 +12,8 @@
     "thalassian-military-institutions"
   ],
   "articleCount": 7,
-  "articlesEdited": 7,
-  "passageCount": 14,
+  "articlesEdited": 6,
+  "passageCount": 11,
   "historicalMappingCount": 79,
   "protectedPhaseVPassages": 0,
   "additionalProtectedPassageChecks": 0,
@@ -342,22 +342,7 @@
       "id": "mesomaic-military-institutions",
       "path": "src/content/articles/mesomaic-military-institutions.md",
       "baselineBlob": "0b6563fa0368ac83222e05cdfa26b438ee273d5f",
-      "passages": [
-        {
-          "before": "The Coastal Labour Legions were established in 74 A.Di. by Oceanic Mermaid rulers, preceding the formal foundation of the Matriarchy.",
-          "after": "Oceanic Mermaid rulers established the Coastal Labour Legions in 74 A.Di., before the formal foundation of the Matriarchy.",
-          "rationale": "Use active voice while preserving the date and pre-Matriarchy provenance.",
-          "originalLine": 43,
-          "classification": "editorial expression only"
-        },
-        {
-          "before": "These political ranks and succession procedures do not independently establish a corresponding modern military rank hierarchy.",
-          "after": "These political ranks and succession procedures do not, by themselves, establish a corresponding modern military rank hierarchy.",
-          "rationale": "Clarify the existing qualification without assigning military grades.",
-          "originalLine": 39,
-          "classification": "editorial expression only"
-        }
-      ],
+      "passages": [],
       "protectedPhaseVPassages": 0,
       "originalHistoricalReferences": [
         {
@@ -466,7 +451,7 @@
         "immutableER03Pilot": false
       },
       "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved."
+      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved. Both proposed refinements reverted; source retained verbatim."
     },
     {
       "id": "misan-military-institutions",
@@ -573,13 +558,6 @@
           "after": "Cooperation between communities thus preceded the formal diplomatic recognition of the Concord.",
           "rationale": "Replace abstract phrasing while retaining the sequence.",
           "originalLine": 30,
-          "classification": "editorial expression only"
-        },
-        {
-          "before": "This recognition is not a verified founding date for either a standing army or the earliest River Mermaid territorial leagues.",
-          "after": "This recognition does not establish a founding date for either a standing army or the earliest River Mermaid territorial leagues.",
-          "rationale": "Retain the historical qualification in direct prose.",
-          "originalLine": 42,
           "classification": "editorial expression only"
         }
       ],
@@ -691,7 +669,7 @@
         "immutableER03Pilot": false
       },
       "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved."
+      "editorialAssessment": "Full source, corresponding national reference article and original refinement-ledger record reviewed. Nontechnical language changes only; institutional qualifications, technical descriptions, chronology and all existing provenance preserved. Founding-date qualification restored verbatim."
     }
   ],
   "foundationPreservation": {
@@ -725,5 +703,44 @@
       "assessment": "Preserve delegated Human military authority versus political sovereignty; historical mercenary influence versus unconfirmed present command arrangements; autonomous Matriarchies and limits of collective authority."
     }
   ],
-  "limitations": "Source review complete, exact-head CI and rendered acceptance pending. Original complete military transcripts not independently recovered; withheld proposals remain withheld. All text outside fourteen recorded nontechnical passages preserved verbatim; no new operational or technical content. National Phase V sources, original provenance, chronology, atlas, immutable pilots and validation scripts untouched."
+  "limitations": "Source review complete, exact-head CI and rendered acceptance pending. Original complete military transcripts not independently recovered; withheld proposals remain withheld. All text outside eleven recorded nontechnical passages preserved verbatim; no new operational or technical content. National Phase V sources, original provenance, chronology, atlas, immutable pilots and validation scripts untouched. Mesomaic article retained verbatim; all seven remain pending rendered acceptance.",
+  "correction": {
+    "failedHead": "fc1f73c00360605240e08e569c3286aebd6f4369",
+    "ci": [
+      384
+    ],
+    "runId": 48851510936,
+    "reason": "Existing check-site assertions preserve exact Mesomaic founding and political-rank wording and Thalassian founding-date qualification. Restore three original passages rather than alter tests.",
+    "restoredPassages": [
+      {
+        "id": "mesomaic-military-institutions",
+        "before": "The Coastal Labour Legions were established in 74 A.Di. by Oceanic Mermaid rulers, preceding the formal foundation of the Matriarchy.",
+        "after": "Oceanic Mermaid rulers established the Coastal Labour Legions in 74 A.Di., before the formal foundation of the Matriarchy.",
+        "rationale": "Use active voice while preserving the date and pre-Matriarchy provenance.",
+        "originalLine": 43,
+        "classification": "editorial expression only",
+        "disposition": "Original restored verbatim to satisfy existing source safeguard."
+      },
+      {
+        "id": "mesomaic-military-institutions",
+        "before": "These political ranks and succession procedures do not independently establish a corresponding modern military rank hierarchy.",
+        "after": "These political ranks and succession procedures do not, by themselves, establish a corresponding modern military rank hierarchy.",
+        "rationale": "Clarify the existing qualification without assigning military grades.",
+        "originalLine": 39,
+        "classification": "editorial expression only",
+        "disposition": "Original restored verbatim to satisfy existing source safeguard."
+      },
+      {
+        "id": "thalassian-military-institutions",
+        "before": "This recognition is not a verified founding date for either a standing army or the earliest River Mermaid territorial leagues.",
+        "after": "This recognition does not establish a founding date for either a standing army or the earliest River Mermaid territorial leagues.",
+        "rationale": "Retain the historical qualification in direct prose.",
+        "originalLine": 42,
+        "classification": "editorial expression only",
+        "disposition": "Original restored verbatim to satisfy existing source safeguard."
+      }
+    ],
+    "retainedPassages": 11,
+    "validationScriptsChanged": false
+  }
 }
