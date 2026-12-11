@@ -12,10 +12,14 @@ related:
   - archon-maritime-forces
   - stillbank
   - westmere
+  - archonian-international-trade
+  - archonian-commercial-logistics
 ---
 **Archonian inland commerce** connects bulk transport and regional trade through the Sphere's landlocked waterways. Merchant companies, cooperatives and public operators participate in inland shipping within the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/).
 
 ## Commercial geography
+
+Inland shipping supports domestic logistics and international trade. Foreign waterway and port access remains subject to lawful arrangements. See [Archonian International Trade](/Galatonia/articles/archonian-international-trade/); [Archonian Commercial Logistics](/Galatonia/articles/archonian-commercial-logistics/).
 
 The western corridor supports river freight and trade with Misan. [Stillbank](/Galatonia/articles/stillbank/) is a major inland port, with shipyards, freight terminals and merchant establishments; [Westmere](/Galatonia/articles/westmere/) combines river commerce and regional aviation. Agricultural produce, timber, raw materials and heavy industrial goods are important categories of inland cargo.
 

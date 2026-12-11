@@ -154,6 +154,8 @@ related:
   - archonian-energy-economy
   - archonian-labour-and-employment
   - archonian-social-welfare
+  - archonian-domestic-commerce
+  - archonian-international-trade
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -314,6 +316,8 @@ The [Archonian Education System](/Galatonia/articles/archonian-education-system/
 The [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) combine railways as the national passenger and freight backbone, inland waterways for bulk commerce, road transportation for regional distribution and premium [Archonian Civilian Aviation](/Galatonia/articles/archonian-civilian-aviation/). Public and private operators participate in the [Archonian Railway System](/Galatonia/articles/archonian-railway-system/) and [Archonian Inland Commerce](/Galatonia/articles/archonian-inland-commerce/); Fornstein is a major hub rather than the sole route for regional commerce.
 
 ## International relations
+
+Regulated open commerce supports independent domestic and foreign trade, subject to strategic safeguards and lawful foreign access. The Sphere remains landlocked. See [Archonian Domestic Commerce](/Galatonia/articles/archonian-domestic-commerce/); [Archonian International Trade](/Galatonia/articles/archonian-international-trade/).
 
 ### Algonian Tri-City Kingdom
 

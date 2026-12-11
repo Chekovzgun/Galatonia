@@ -36,10 +36,14 @@ related:
   - archonian-labour-and-employment
   - archonian-employment-standards
   - archonian-industrial-relations
+  - archonian-domestic-commerce
+  - archonian-merchant-enterprises
 ---
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed market economy in which private enterprise, cooperative production and selected public enterprises coexist. The Departments of Commerce and Industry and Labour and Employment within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) administer their respective economic and employment responsibilities.
 
 ## Economic institutions
+
+Independent merchant enterprises, commercial cooperatives, wholesalers, retailers and commercial agents conduct trade under common law. See [Archonian Domestic Commerce](/Galatonia/articles/archonian-domestic-commerce/); [Archonian Merchant Enterprises](/Galatonia/articles/archonian-merchant-enterprises/).
 
 Mixed commercial banking, cooperative credit, industrial and agricultural financing, investment and insurance establishments support civilian commerce. Physical currency, cheques, drafts, transfers, letters of credit and Aux-assisted written instructions are available payment arrangements. See [Archonian Banking and Financial Institutions](/Galatonia/articles/archonian-banking-and-financial-institutions/).
 

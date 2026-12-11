@@ -27,10 +27,15 @@ related:
   - archonian-food-production-and-distribution
   - archonian-energy-economy
   - archonian-labour-and-employment
+  - archonian-domestic-commerce
+  - archonian-international-trade
+  - archonian-international-commercial-finance
 ---
 The **economy of the Archon Sphere** is a strategic mixed market economy in which independent commercial enterprises, cooperatives and selected public enterprises coexist. Government coordinates national infrastructure, strategic resources, industrial standards and economic development without controlling all civilian production.
 
 ## Enterprise structure
+
+Domestic and international commerce connect producers, merchants, wholesalers and customers. Foreign currency settlements and access to foreign goods operate within the established financial and commercial framework. See [Archonian Domestic Commerce](/Galatonia/articles/archonian-domestic-commerce/); [Archonian International Trade](/Galatonia/articles/archonian-international-trade/); [Archonian International Commercial Finance](/Galatonia/articles/archonian-international-commercial-finance/).
 
 Independent employment and collective bargaining coexist with statutory protections and contributory welfare within the mixed market economy. See [Archonian Labour and Employment](/Galatonia/articles/archonian-labour-and-employment/).
 

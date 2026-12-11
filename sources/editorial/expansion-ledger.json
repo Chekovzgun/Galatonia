@@ -5713,13 +5713,19 @@
       "related": [
         "archon-sphere",
         "archonian-civilian-government",
-        "archonian-civil-service"
+        "archonian-civil-service",
+        "archonian-international-trade",
+        "archonian-strategic-trade-regulation"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
         {
           "source": "Author approval, consolidated AS02.21 civilian institutions package",
           "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+        },
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
         }
       ],
       "withheld": [
@@ -5759,7 +5765,9 @@
         "archonian-industrial-production-and-research",
         "archonian-labour-and-employment",
         "archonian-employment-standards",
-        "archonian-industrial-relations"
+        "archonian-industrial-relations",
+        "archonian-domestic-commerce",
+        "archonian-merchant-enterprises"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5798,6 +5806,10 @@
         {
           "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
           "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
         }
       ],
       "withheld": [
@@ -6370,13 +6382,18 @@
         "eisenbruck",
         "velstara",
         "marenthal",
-        "calden"
+        "calden",
+        "archonian-commercial-logistics"
       ],
       "workPackage": "AS04.4 — transportation and settlement networks",
       "sources": [
         {
           "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
           "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
         }
       ],
       "withheld": [
@@ -6413,13 +6430,19 @@
         "archon-territories",
         "archon-maritime-forces",
         "stillbank",
-        "westmere"
+        "westmere",
+        "archonian-international-trade",
+        "archonian-commercial-logistics"
       ],
       "workPackage": "AS04.4 — transportation and settlement networks",
       "sources": [
         {
           "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
           "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
         }
       ],
       "withheld": [
@@ -7449,7 +7472,10 @@
         "archonian-mining-and-mineral-resources",
         "archonian-food-production-and-distribution",
         "archonian-energy-economy",
-        "archonian-labour-and-employment"
+        "archonian-labour-and-employment",
+        "archonian-domestic-commerce",
+        "archonian-international-trade",
+        "archonian-international-commercial-finance"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
@@ -7476,6 +7502,10 @@
         {
           "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
           "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
         }
       ],
       "withheld": [
@@ -7494,7 +7524,8 @@
         "archonian-economy",
         "archonian-economic-governance",
         "archonian-banking-and-financial-institutions",
-        "archonian-taxation-and-revenue"
+        "archonian-taxation-and-revenue",
+        "archonian-merchant-enterprises"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
@@ -7505,6 +7536,10 @@
         {
           "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
           "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
         }
       ],
       "withheld": [
@@ -7590,7 +7625,9 @@
         "archonian-monetary-system",
         "archonian-taxation-and-revenue",
         "archonian-energy-economy",
-        "archonian-public-utilities"
+        "archonian-public-utilities",
+        "archonian-customs-administration",
+        "archonian-strategic-trade-regulation"
       ],
       "workPackage": "AS06.1 — economic structure and enterprise",
       "sources": [
@@ -7605,6 +7642,10 @@
         {
           "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
           "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
         }
       ],
       "withheld": [
@@ -7670,13 +7711,18 @@
         "archonian-commerce-and-labour",
         "archonian-crown",
         "archonian-reserve-bank",
-        "archonian-monetary-system"
+        "archonian-monetary-system",
+        "archonian-international-commercial-finance"
       ],
       "workPackage": "AS06.2 — currency, banking and public finance",
       "sources": [
         {
           "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
           "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
         }
       ],
       "withheld": [
@@ -7716,13 +7762,18 @@
         "archonian-civilian-government",
         "archonian-commercial-enterprises",
         "archonian-wealth-and-class-relations",
-        "archonian-public-debt-and-expenditure"
+        "archonian-public-debt-and-expenditure",
+        "archonian-customs-administration"
       ],
       "workPackage": "AS06.2 — currency, banking and public finance",
       "sources": [
         {
           "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
           "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
         }
       ],
       "withheld": [
@@ -7983,13 +8034,19 @@
         "archonian-cooperative-enterprises",
         "archonian-public-infrastructure",
         "calden",
-        "archonian-agriculture"
+        "archonian-agriculture",
+        "archonian-domestic-commerce",
+        "archonian-commercial-logistics"
       ],
       "workPackage": "AS06.4 — agriculture, forestry and natural resources",
       "sources": [
         {
           "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
           "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        },
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
         }
       ],
       "withheld": [
@@ -8309,6 +8366,166 @@
       ],
       "withheld": [
         "Exact statutory hours, minimum wages, leave, maturity and retirement ages, pension formulas, contribution rates, eligibility thresholds, benefit durations, named unions and dispute institutions, actuarial calculations and historical incidents remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-domestic-commerce": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-commerce-and-labour",
+        "archonian-food-production-and-distribution",
+        "archonian-merchant-enterprises",
+        "archonian-commercial-logistics",
+        "archonian-strategic-trade-regulation"
+      ],
+      "workPackage": "AS06.7 — domestic and international commerce",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+        }
+      ],
+      "withheld": [
+        "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-international-trade": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-economy",
+        "archon-territories",
+        "archonian-inland-commerce",
+        "archonian-diplomatic-service",
+        "archonian-merchant-enterprises",
+        "archonian-commercial-logistics",
+        "archonian-customs-administration",
+        "archonian-international-commercial-finance",
+        "archonian-strategic-trade-regulation"
+      ],
+      "workPackage": "AS06.7 — domestic and international commerce",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+        }
+      ],
+      "withheld": [
+        "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-merchant-enterprises": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-domestic-commerce",
+        "archonian-international-trade",
+        "archonian-commercial-logistics",
+        "archonian-commercial-enterprises",
+        "archonian-commerce-and-labour"
+      ],
+      "workPackage": "AS06.7 — domestic and international commerce",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+        }
+      ],
+      "withheld": [
+        "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-commercial-logistics": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-domestic-commerce",
+        "archonian-international-trade",
+        "archonian-merchant-enterprises",
+        "archonian-inland-commerce",
+        "archonian-transportation-networks",
+        "archonian-food-production-and-distribution",
+        "archon-territories"
+      ],
+      "workPackage": "AS06.7 — domestic and international commerce",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+        }
+      ],
+      "withheld": [
+        "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-customs-administration": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-international-trade",
+        "archonian-taxation-and-revenue",
+        "archonian-economic-governance",
+        "archonian-strategic-trade-regulation"
+      ],
+      "workPackage": "AS06.7 — domestic and international commerce",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+        }
+      ],
+      "withheld": [
+        "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-international-commercial-finance": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-international-trade",
+        "archonian-banking-and-financial-institutions",
+        "archonian-economy"
+      ],
+      "workPackage": "AS06.7 — domestic and international commerce",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+        }
+      ],
+      "withheld": [
+        "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-strategic-trade-regulation": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archonian-domestic-commerce",
+        "archonian-international-trade",
+        "archonian-customs-administration",
+        "archonian-economic-governance",
+        "archonian-diplomatic-service"
+      ],
+      "workPackage": "AS06.7 — domestic and international commerce",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+        }
+      ],
+      "withheld": [
+        "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -10533,6 +10750,41 @@
       ],
       "withheld": [
         "Exact statutory hours, minimum wages, leave, maturity and retirement ages, pension formulas, contribution rates, eligibility thresholds, benefit durations, named unions and dispute institutions, actuarial calculations and historical incidents remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS06.7": {
+      "newArticles": [
+        "archonian-domestic-commerce",
+        "archonian-international-trade",
+        "archonian-merchant-enterprises",
+        "archonian-commercial-logistics",
+        "archonian-customs-administration",
+        "archonian-international-commercial-finance",
+        "archonian-strategic-trade-regulation"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-economy",
+        "archonian-commerce-and-labour",
+        "archonian-commercial-enterprises",
+        "archonian-inland-commerce",
+        "archonian-transportation-networks",
+        "archonian-banking-and-financial-institutions",
+        "archonian-taxation-and-revenue",
+        "archonian-diplomatic-service",
+        "archonian-economic-governance",
+        "archon-territories",
+        "archonian-food-production-and-distribution"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+          "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+        }
+      ],
+      "withheld": [
+        "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }

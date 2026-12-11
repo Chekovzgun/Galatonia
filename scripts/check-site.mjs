@@ -3172,3 +3172,19 @@ assert.ok((await sourceArticle('archonian-social-welfare')).includes('No additio
 assert.ok((await sourceArticle('archonian-social-insurance')).includes('institutionally distinct from public social assistance'));
 assert.equal(as0606Record.masterTimelineChanges,0);
 assert.equal(as0606Record.atlasChanges,0);
+
+// AS06.7 — domestic and international commerce.
+const as0607Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-commerce.json',import.meta.url),'utf8'));
+assert.equal(as0607Record.model,'Option C — regulated open commerce');
+assert.equal(as0607Record.newArticles.length,7);
+assert.equal(as0607Record.revisedArticles.length,12);
+for(const [field,id,n] of [['establishments','archonian-domestic-commerce',8],['centres','archonian-commercial-logistics',7],['partners','archonian-international-trade',6],['customs','archonian-customs-administration',7],['finance','archonian-international-commercial-finance',6],['restrictions','archonian-strategic-trade-regulation',6],['responsibilities','archonian-strategic-trade-regulation',7]]){assert.equal(as0607Record[field].length,n);const article=await sourceArticle(id);for(const row of as0607Record[field])assert.ok(article.includes('| '+row.join(' | ')+' |'));}
+const as0607Trade=await sourceArticle('archonian-international-trade');
+for(const field of ['imports','exports']){assert.equal(as0607Record[field].length,7);for(const term of as0607Record[field])assert.ok(as0607Trade.includes(term.toLowerCase()));}
+assert.ok(as0607Trade.includes('No sovereign Archonian ocean ports, guaranteed access to Mesomaic waters'));
+assert.ok(as0607Trade.includes('No new treaties, exclusive trading privileges or formal economic alliances are established'));
+assert.ok((await sourceArticle('archonian-international-commercial-finance')).includes('ordinary civilian Aux networks lack native encryption'));
+assert.ok((await sourceArticle('archonian-strategic-trade-regulation')).includes('No additional principal government department is established'));
+for(const item of as0607Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0607Record.masterTimelineChanges,0);
+assert.equal(as0607Record.atlasChanges,0);

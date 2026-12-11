@@ -13,10 +13,13 @@ related:
   - archonian-commercial-enterprises
   - archonian-wealth-and-class-relations
   - archonian-public-debt-and-expenditure
+  - archonian-customs-administration
 ---
 **Archonian taxation and revenue** fall within the existing fiscal responsibilities of the Treasury. National revenue supports authorised public expenditure under the established constitutional arrangements.
 
 ## Revenue categories
+
+Customs revenue administration falls within Treasury responsibilities and coordinates with Commerce and Industry and other relevant authorities. See [Archonian Customs Administration](/Galatonia/articles/archonian-customs-administration/).
 
 | Revenue category | Application |
 | --- | --- |

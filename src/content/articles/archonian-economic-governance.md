@@ -21,10 +21,14 @@ related:
   - archonian-taxation-and-revenue
   - archonian-energy-economy
   - archonian-public-utilities
+  - archonian-customs-administration
+  - archonian-strategic-trade-regulation
 ---
 **Archonian economic governance** combines independent civilian production with national coordination under the established constitutional and departmental framework.
 
 ## Forms of government participation
+
+Customs administration and selective strategic trade regulation operate through existing departmental and constitutional authority. See [Archonian Customs Administration](/Galatonia/articles/archonian-customs-administration/); [Archonian Strategic Trade Regulation](/Galatonia/articles/archonian-strategic-trade-regulation/).
 
 The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Energy Economy](/Galatonia/articles/archonian-energy-economy/); [Archonian Public Utilities](/Galatonia/articles/archonian-public-utilities/).
 

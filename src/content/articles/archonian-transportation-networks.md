@@ -25,6 +25,7 @@ related:
   - velstara
   - marenthal
   - calden
+  - archonian-commercial-logistics
 ---
 The **Archonian transportation networks** connect the settlements and economic regions of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Railways form the national backbone, inland waterways carry bulk commerce, road transportation provides regional distribution and aviation provides premium transport. The system combines public and private operations under the established responsibilities of Public Works and other civilian authorities.
 
@@ -40,6 +41,8 @@ The **Archonian transportation networks** connect the settlements and economic r
 The [Archonian Railway System](/Galatonia/articles/archonian-railway-system/), [Archonian Inland Commerce](/Galatonia/articles/archonian-inland-commerce/) and [Archonian Civilian Aviation](/Galatonia/articles/archonian-civilian-aviation/) describe the corresponding specialised sectors. Roads connect rural settlements and commercial distribution services to the wider network.
 
 ## Regional corridors
+
+Commercial logistics use established regional transport connections without assigning new routes, distances or exclusive commercial corridors. See [Archonian Commercial Logistics](/Galatonia/articles/archonian-commercial-logistics/).
 
 | Corridor | Principal function |
 | --- | --- |

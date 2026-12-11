@@ -15,6 +15,7 @@ related:
   - archonian-economic-governance
   - archonian-banking-and-financial-institutions
   - archonian-taxation-and-revenue
+  - archonian-merchant-enterprises
 ---
 **Archonian commercial enterprises** include independent proprietorships, partnerships, incorporated companies and family enterprises. Independent businesses may operate shops, workshops, farms or professional services; partnerships combine several owners, while incorporated companies may distinguish ownership from professional management. Family enterprises may maintain commercial interests across generations without acquiring hereditary governmental authority.
 
@@ -25,6 +26,8 @@ Existing civilian producers include the Orlenschau Optical Company, Brannock Tex
 Detailed incorporation requirements, competition rules, corporate taxation, ownership percentages and company accounts remain unspecified.
 
 Commercial enterprises may use business banking, lending, investment services and customary financial settlements under common regulation. Commercial taxation applies to profits and taxable activities; exact rates remain unspecified. See [Archonian Banking and Financial Institutions](/Galatonia/articles/archonian-banking-and-financial-institutions/), [Archonian Taxation and Revenue](/Galatonia/articles/archonian-taxation-and-revenue/).
+
+Merchant companies, agents and other commercial enterprises participate in regional and international commerce without automatic exclusive privileges. See [Archonian Merchant Enterprises](/Galatonia/articles/archonian-merchant-enterprises/).
 
 ## Related context
 

@@ -15,6 +15,7 @@ related:
   - archonian-crown
   - archonian-reserve-bank
   - archonian-monetary-system
+  - archonian-international-commercial-finance
 ---
 **Archonian financial institutions** operate within a mixed financial sector. Public and private institutions may coexist under common financial regulations.
 
@@ -31,6 +32,8 @@ related:
 | Insurance establishments | Financial protection against specified commercial and personal risks. |
 
 ## Payment methods
+
+International commercial finance includes foreign exchange, letters of credit, drafts, insurance, trade credit and documentary settlement. Aux transmission remains subject to separate authentication. See [Archonian International Commercial Finance](/Galatonia/articles/archonian-international-commercial-finance/).
 
 | Method | Application |
 | --- | --- |

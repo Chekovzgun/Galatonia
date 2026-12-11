@@ -14,10 +14,14 @@ related:
   - archonian-public-infrastructure
   - calden
   - archonian-agriculture
+  - archonian-domestic-commerce
+  - archonian-commercial-logistics
 ---
 **Archonian food production and distribution** connects independent farms, agricultural estates, cooperatives, fisheries, food processing establishments, wholesalers and civilian consumers. Cooperatives may share machinery, storage, processing and distribution facilities.
 
 ## Distribution framework
+
+Wholesale establishments, merchants, cooperatives and freight operators link agricultural production with domestic commerce and civilian customers. See [Archonian Domestic Commerce](/Galatonia/articles/archonian-domestic-commerce/); [Archonian Commercial Logistics](/Galatonia/articles/archonian-commercial-logistics/).
 
 Central and southern agricultural communities supply rural and urban markets. The western waterways support freshwater fisheries, river commerce and agricultural distribution. Fornstein participates in food processing, wholesale distribution, research and consumption. Calden retains its established southern commercial connections with Algonia.
 
