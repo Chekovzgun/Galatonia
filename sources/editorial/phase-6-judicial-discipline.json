@@ -1,0 +1,35 @@
+{
+  "baseline": "10bf6c05ee8fe3b4f3dadb9ed724aae6fdbea6ab",
+  "authorDecisions": [
+    {
+      "source": "Author approval, AS02.16.9",
+      "decision": "Option C: Independent Judicial Disciplinary Tribunal convened for serious judicial misconduct allegations; Commission investigates and refers by at least 10/15 votes; tribunal hears evidence and determines allegations independently. Binding disciplinary decisions for subordinate judges; Supreme Court removal requires prior tribunal determination and removal recommendation and at least 80/120 Council votes. Council cannot remove independently. Grounds: corruption, bribery or deliberate abuse of office; serious criminal misconduct; persistent and wilful violation of judicial obligations; permanent incapacity. Unpopular judgments, political disagreement or rulings against government are not grounds. Supreme Court nomination 10/15 Commission votes and confirmation 80/120 Council votes."
+    }
+  ],
+  "commissionSeats": 15,
+  "nominationVotes": 10,
+  "referralVotes": 10,
+  "councilSeats": 120,
+  "confirmationVotes": 80,
+  "removalVotes": 80,
+  "tribunalPriorDeterminationAndRecommendation": true,
+  "subordinateDecisionsBinding": true,
+  "grounds": [
+    "Corruption, bribery or deliberate abuse of judicial office",
+    "Serious criminal misconduct",
+    "Persistent and wilful violation of judicial obligations",
+    "Permanent incapacity to discharge judicial duties"
+  ],
+  "withheld": [
+    "Tribunal composition, selection mechanism, appeal procedures, detailed sanctions and procedures, treatment of commissioners accused of misconduct, remaining recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, prosecutorial independence, civil rights, military justice and historical implementation remain open."
+  ],
+  "newArticles": [],
+  "revisedArticles": [
+    "archonian-judiciary",
+    "matriarch-council",
+    "archon-sphere",
+    "judicial-appointments-commission"
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

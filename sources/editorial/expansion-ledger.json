@@ -4791,6 +4791,10 @@
         {
           "source": "Author approval, AS02.16.8",
           "decision": "Option C: unified Supreme Court uses rotating five-judge appellate panels, one judge from each recognised racial community, with at least three affirmative votes for judgment; constitutional interpretation in plenary with quorum ten eligible judges including all five communities, at least eight affirmative votes for plenary judgment and ten to invalidate unconstitutional legislation. Chief Justice and Deputy Chief Justice elected internally by at least ten of fifteen judges, four-year leadership terms within existing twelve-year judicial appointments, different communities, equal voting weight and no casting vote. Chief presides and coordinates administration; Deputy assists and presides when necessary. Majority, concurring and dissenting opinions permitted; no direction of other judges' rulings by Chief or Council."
+        },
+        {
+          "source": "Author approval, AS02.16.9",
+          "decision": "Option C: Independent Judicial Disciplinary Tribunal convened for serious judicial misconduct allegations; Commission investigates and refers by at least 10/15 votes; tribunal hears evidence and determines allegations independently. Binding disciplinary decisions for subordinate judges; Supreme Court removal requires prior tribunal determination and removal recommendation and at least 80/120 Council votes. Council cannot remove independently. Grounds: corruption, bribery or deliberate abuse of office; serious criminal misconduct; persistent and wilful violation of judicial obligations; permanent incapacity. Unpopular judgments, political disagreement or rulings against government are not grounds. Supreme Court nomination 10/15 Commission votes and confirmation 80/120 Council votes."
         }
       ],
       "withheld": [
@@ -5036,10 +5040,14 @@
         {
           "source": "Author approval, AS02.16.8",
           "decision": "Option C: unified Supreme Court uses rotating five-judge appellate panels, one judge from each recognised racial community, with at least three affirmative votes for judgment; constitutional interpretation in plenary with quorum ten eligible judges including all five communities, at least eight affirmative votes for plenary judgment and ten to invalidate unconstitutional legislation. Chief Justice and Deputy Chief Justice elected internally by at least ten of fifteen judges, four-year leadership terms within existing twelve-year judicial appointments, different communities, equal voting weight and no casting vote. Chief presides and coordinates administration; Deputy assists and presides when necessary. Majority, concurring and dissenting opinions permitted; no direction of other judges' rulings by Chief or Council."
+        },
+        {
+          "source": "Author approval, AS02.16.9",
+          "decision": "Option C: Independent Judicial Disciplinary Tribunal convened for serious judicial misconduct allegations; Commission investigates and refers by at least 10/15 votes; tribunal hears evidence and determines allegations independently. Binding disciplinary decisions for subordinate judges; Supreme Court removal requires prior tribunal determination and removal recommendation and at least 80/120 Council votes. Council cannot remove independently. Grounds: corruption, bribery or deliberate abuse of office; serious criminal misconduct; persistent and wilful violation of judicial obligations; permanent incapacity. Unpopular judgments, political disagreement or rulings against government are not grounds. Supreme Court nomination 10/15 Commission votes and confirmation 80/120 Council votes."
         }
       ],
       "withheld": [
-        "Supreme Court confirmation threshold, detailed recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, detailed discipline and removal, specific eligible commissioner nominating organisations, eligibility review administration, prosecutorial independence, civil rights, military justice, foundation dates and historical implementation remain open."
+        "Tribunal composition, selection mechanism, appeal procedures, detailed sanctions and procedures, treatment of commissioners accused of misconduct, remaining recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, prosecutorial independence, civil rights, military justice and historical implementation remain open."
       ]
     },
     "judicial-appointments-commission": {
@@ -5068,10 +5076,14 @@
         {
           "source": "Author approval, AS02.16.8",
           "decision": "Option C: unified Supreme Court uses rotating five-judge appellate panels, one judge from each recognised racial community, with at least three affirmative votes for judgment; constitutional interpretation in plenary with quorum ten eligible judges including all five communities, at least eight affirmative votes for plenary judgment and ten to invalidate unconstitutional legislation. Chief Justice and Deputy Chief Justice elected internally by at least ten of fifteen judges, four-year leadership terms within existing twelve-year judicial appointments, different communities, equal voting weight and no casting vote. Chief presides and coordinates administration; Deputy assists and presides when necessary. Majority, concurring and dissenting opinions permitted; no direction of other judges' rulings by Chief or Council."
+        },
+        {
+          "source": "Author approval, AS02.16.9",
+          "decision": "Option C: Independent Judicial Disciplinary Tribunal convened for serious judicial misconduct allegations; Commission investigates and refers by at least 10/15 votes; tribunal hears evidence and determines allegations independently. Binding disciplinary decisions for subordinate judges; Supreme Court removal requires prior tribunal determination and removal recommendation and at least 80/120 Council votes. Council cannot remove independently. Grounds: corruption, bribery or deliberate abuse of office; serious criminal misconduct; persistent and wilful violation of judicial obligations; permanent incapacity. Unpopular judgments, political disagreement or rulings against government are not grounds. Supreme Court nomination 10/15 Commission votes and confirmation 80/120 Council votes."
         }
       ],
       "withheld": [
-        "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, leadership succession and re-election arrangements, vacancies, staggering, lawful removal and detailed disciplinary powers, Supreme Court confirmation threshold and remaining court procedures, civil rights, military justice, foundation date and historical stages remain open."
+        "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, leadership succession and re-election arrangements, vacancies, staggering, commissioner removal and detailed tribunal powers, composition, selection and appeals, remaining court procedures, civil rights, military justice, foundation date and historical stages remain open."
       ]
     }
   },
@@ -6496,6 +6508,24 @@
       ],
       "withheld": [
         "Supreme Court confirmation threshold, detailed recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, detailed discipline and removal, specific eligible commissioner nominating organisations, eligibility review administration, prosecutorial independence, civil rights, military justice, foundation dates and historical implementation remain open."
+      ]
+    },
+    "AS02.16.9": {
+      "newArticles": [],
+      "revisedArticles": [
+        "archonian-judiciary",
+        "matriarch-council",
+        "archon-sphere",
+        "judicial-appointments-commission"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, AS02.16.9",
+          "decision": "Option C: Independent Judicial Disciplinary Tribunal convened for serious judicial misconduct allegations; Commission investigates and refers by at least 10/15 votes; tribunal hears evidence and determines allegations independently. Binding disciplinary decisions for subordinate judges; Supreme Court removal requires prior tribunal determination and removal recommendation and at least 80/120 Council votes. Council cannot remove independently. Grounds: corruption, bribery or deliberate abuse of office; serious criminal misconduct; persistent and wilful violation of judicial obligations; permanent incapacity. Unpopular judgments, political disagreement or rulings against government are not grounds. Supreme Court nomination 10/15 Commission votes and confirmation 80/120 Council votes."
+        }
+      ],
+      "withheld": [
+        "Tribunal composition, selection mechanism, appeal procedures, detailed sanctions and procedures, treatment of commissioners accused of misconduct, remaining recusal and judicial remedies, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, prosecutorial independence, civil rights, military justice and historical implementation remain open."
       ]
     }
   }

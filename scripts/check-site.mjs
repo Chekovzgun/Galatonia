@@ -2618,3 +2618,23 @@ assert.match(as02161,/Neither the Chief Justice nor the Matriarch Council may di
 for(const id of as02168Record.revisedArticles)assert.match(await sourceArticle(id),/four-year leadership terms/);
 assert.equal(as02168Record.masterTimelineChanges,0);
 assert.equal(as02168Record.atlasChanges,0);
+
+// AS02.16.9 — independent disciplinary adjudication and confirmation/removal safeguards.
+const as02169Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-judicial-discipline.json',import.meta.url),'utf8'));
+assert.equal(as02169Record.commissionSeats,15);
+assert.equal(as02169Record.nominationVotes,10);
+assert.equal(as02169Record.referralVotes,10);
+assert.equal(as02169Record.councilSeats,120);
+assert.equal(as02169Record.confirmationVotes,80);
+assert.equal(as02169Record.removalVotes,80);
+assert.equal(as02169Record.tribunalPriorDeterminationAndRecommendation,true);
+assert.equal(as02169Record.subordinateDecisionsBinding,true);
+for(const ground of as02169Record.grounds)assert.ok(as02161.includes('| '+ground+' |'));
+assert.match(as02161,/Nomination requires at least ten affirmative votes of the fifteen authorised commissioners; confirmation requires at least 80 affirmative votes/);
+assert.match(as02161,/refers serious cases to the tribunal with at least ten affirmative votes/);
+assert.match(as02161,/disciplinary decisions concerning subordinate judges are binding/);
+assert.match(as02161,/Council cannot independently remove a Supreme Court judge without that prior determination and recommendation/);
+assert.match(as02161,/An unpopular judgment, political disagreement or a ruling against the government does not constitute grounds for removal/);
+for(const id of as02169Record.revisedArticles){const article=await sourceArticle(id);assert.match(article,/Independent Judicial Disciplinary Tribunal/);assert.match(article,/80 affirmative/);}
+assert.equal(as02169Record.masterTimelineChanges,0);
+assert.equal(as02169Record.atlasChanges,0);

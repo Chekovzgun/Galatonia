@@ -76,11 +76,11 @@ A permanent non-voting Secretariat administers records, examinations, applicatio
 
 ## Responsibilities
 
-The Commission assesses judicial candidates, administers professional qualifications and maintains judicial professional and ethical standards. It appoints and promotes judges of the Municipal Courts, District Courts and Territorial Courts of Appeal. It nominates qualified candidates for the Supreme Court, whose appointments require Council confirmation. The Supreme Court elects its own Chief Justice and Deputy Chief Justice for four-year leadership terms; these internal leadership elections are distinct from judicial nominations and appointments.
+The Commission assesses judicial candidates, administers professional qualifications and maintains judicial professional and ethical standards. It appoints and promotes judges of the Municipal Courts, District Courts and Territorial Courts of Appeal. It nominates qualified candidates for the Supreme Court, whose appointments require at least 80 affirmative votes from the 120 authorised voting seats of the Council. The Supreme Court elects its own Chief Justice and Deputy Chief Justice for four-year leadership terms; these internal leadership elections are distinct from judicial nominations and appointments.
 
 It monitors racial representation without compromising professional competence. Supreme Court nominations must comply with the court's mandatory racial allocations, whereas subordinate judicial appointments remain merit-based without mandatory numerical quotas.
 
-The Commission investigates allegations of judicial misconduct and refers serious cases to an independent disciplinary process. The precise powers, procedures and institutional arrangements for discipline remain unspecified.
+The Commission investigates allegations of judicial misconduct and refers serious cases to an independent disciplinary process. Referral to the Independent Judicial Disciplinary Tribunal requires at least ten affirmative votes of the fifteen authorised commissioners. The tribunal hears evidence and determines allegations independently; its disciplinary decisions concerning subordinate judges are binding, while removal of Supreme Court judges requires a tribunal determination and removal recommendation followed by at least 80 affirmative Council votes. The tribunal's composition, selection mechanism, appeal procedures and treatment of commissioners accused of misconduct remain unspecified.
 
 ## Independence and safeguards
 
