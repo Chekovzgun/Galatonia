@@ -14,7 +14,7 @@ related:
   - archonian-music-and-performing-arts
   - archonian-mass-media-and-journalism
 ---
-Conventional motion-picture technology forms part of contemporary Archonian civilisation. Cinema includes silent and sound motion pictures, historical dramas, fictional adventures, documentaries, newsreels, comedies and romantic stories. Commercial film studios and independent productions coexist.
+Conventional motion-picture technology forms part of contemporary Archonian civilisation. Cinema includes silent and sound motion pictures, historical dramas, adventure stories, documentaries, newsreels, comedies and romantic stories. Commercial film studios and independent productions coexist.
 
 Cinema attendance is particularly associated with developed urban centres; smaller settlements may possess travelling exhibitions or modest screening establishments. Access is uneven and depends upon infrastructure and affordability. Conventional motion-picture and sound technologies do not establish audiovisual transmission through Aux networks or domestic television.
 
