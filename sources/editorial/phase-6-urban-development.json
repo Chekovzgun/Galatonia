@@ -1,0 +1,132 @@
+{
+  "baseline": "4d2f5f5809acbe6de7a93362e428a1dc9f704c89",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
+      "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+    }
+  ],
+  "districts": [
+    [
+      "Imperial Quarter",
+      "Former imperial administrative buildings and historic architecture"
+    ],
+    [
+      "Council Quarter",
+      "National government, legislative and executive institutions"
+    ],
+    [
+      "Collegiate Quarter",
+      "Universities, libraries and scholarly establishments"
+    ],
+    [
+      "Merchant Quarter",
+      "Commercial houses, banks, markets and professional offices"
+    ],
+    [
+      "Foundry Quarter",
+      "Engineering workshops, manufacturing and industrial establishments"
+    ],
+    [
+      "Central Exchange",
+      "Railway terminals, transport connections and distribution facilities"
+    ],
+    [
+      "Residential districts",
+      "Multiracial neighbourhoods of varying socioeconomic character"
+    ]
+  ],
+  "architecturalLayers": [
+    [
+      "Imperial architecture",
+      "Monumental stone construction, enclosed courtyards, ornate façades and buildings originally associated with imperial authority."
+    ],
+    [
+      "Post-Settlement civic architecture",
+      "Public squares, government buildings and monuments reflecting the Sphere's multiracial constitutional identity."
+    ],
+    [
+      "Industrial-era architecture",
+      "Steel-framed buildings, railway stations, commercial offices and modern public infrastructure."
+    ]
+  ],
+  "majorCities": [
+    {
+      "id": "northgarde",
+      "identity": "Historic fortifications, forestry industries, military heritage and remembrance of the Loretician wars.",
+      "check": "Northgarde is a major regional city representing the northern frontier. Historic fortifications and forestry industries contribute to its urban character. Its military heritage and remembrance of the Loretician wars connect civilian life to the frontier's historical experience; the histories of individual fortifications and commemorative sites remain unspecified."
+    },
+    {
+      "id": "rosenfeld",
+      "identity": "Reconstructed urban communities, public memorials and a strong civic identity rooted in the Third Arkos Civil War.",
+      "check": "Rosenfeld is a major regional city representing the central heartland. Reconstructed urban communities and public memorials express its civic identity rooted in the Third Arkos Civil War. Remembrance forms part of contemporary civic life; the names, dates and locations of individual memorials remain unspecified."
+    },
+    {
+      "id": "stillbank",
+      "identity": "Shipyards, inland freight terminals, merchant establishments and maritime engineering.",
+      "check": "Stillbank is a major regional city representing the western waterways. Shipyards, inland freight terminals, merchant establishments and maritime engineering distinguish its civilian economy. The military river station is distinct from civilian port administration; individual shipyards and freight facilities remain unnamed."
+    },
+    {
+      "id": "eisenbruck",
+      "identity": "Railway workshops, foundries, heavy engineering and multiracial industrial communities.",
+      "check": "Eisenbruck is a major regional city representing the eastern highlands. Railway workshops, foundries and heavy engineering support its industrial character. Multiracial industrial communities form part of its urban society. Individual manufacturers, workshops and industrial development dates remain unspecified."
+    },
+    {
+      "id": "marenthal",
+      "identity": "Produce exchanges, food processing, agricultural commerce and surrounding rural communities.",
+      "check": "Marenthal is a major regional city representing the southern territories. Produce exchanges, food processing and agricultural commerce connect its urban economy with surrounding rural communities. Individual markets, processing enterprises and agricultural production figures remain unspecified."
+    }
+  ],
+  "specialisedSettlements": [
+    {
+      "id": "richvern",
+      "identity": "Academic and military education",
+      "check": "Richvern is a significant specialised settlement associated with academic and military education. The academy forms part of its professional identity; other educational establishments and their histories remain unspecified."
+    },
+    {
+      "id": "valdren",
+      "identity": "Forestry and timber processing",
+      "check": "Valdren is a significant specialised settlement associated with forestry and timber processing. Its woodland commerce reflects its northern regional identity. Individual enterprises and production figures remain unspecified."
+    },
+    {
+      "id": "westmere",
+      "identity": "River commerce and aviation",
+      "check": "Westmere is a significant specialised settlement associated with river commerce and aviation. Its regional identity does not imply that the established military air station is a civilian airport; the detailed arrangements for civilian aviation remain unspecified."
+    },
+    {
+      "id": "velstara",
+      "identity": "Precision manufacturing and Gnomish trade",
+      "check": "Velstara is a significant specialised settlement associated with precision manufacturing and Gnomish trade. Its industrial character reflects the eastern highlands' commercial and technical exchanges. Individual manufacturers and trade arrangements remain unspecified."
+    },
+    {
+      "id": "calden",
+      "identity": "Cross-border commerce and Algonian connections",
+      "check": "Calden is a significant specialised settlement associated with cross-border commerce and Algonian connections. Its role does not establish the location of a particular frontier crossing or a specified trade route."
+    }
+  ],
+  "districtsAutonomousGovernment": false,
+  "legallyEnforcedRacialResidentialSegregation": false,
+  "urbanSocioeconomicVariation": true,
+  "newArticles": [],
+  "revisedArticles": [
+    "fornstein",
+    "rosenfeld",
+    "richvern",
+    "northgarde",
+    "valdren",
+    "westmere",
+    "stillbank",
+    "eisenbruck",
+    "velstara",
+    "marenthal",
+    "calden",
+    "archon-territories",
+    "archon-sphere"
+  ],
+  "withheld": [
+    "Exact population figures, founding years, city rank ordering, district boundaries, coordinates, individual monument and institutional histories remain unspecified.",
+    "Unresolved capital punishment and prison labour policies unchanged."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

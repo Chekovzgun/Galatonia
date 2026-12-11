@@ -2900,3 +2900,21 @@ for(const item of as0402Record.settlements){assert.ok(as0401.includes('| ['+item
 assert.match(as0401,/not an additional layer of government/);
 assert.equal(as0402Record.masterTimelineChanges,0);
 assert.equal(as0402Record.atlasChanges,0);
+
+// AS04.3 — consolidated urban identities.
+const as0403Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-urban-development.json',import.meta.url),'utf8'));
+const as0403Capital=await sourceArticle('fornstein');
+assert.equal(as0403Record.districts.length,7);
+assert.equal(as0403Record.architecturalLayers.length,3);
+for(const row of [...as0403Record.districts,...as0403Record.architecturalLayers])assert.ok(as0403Capital.includes('| '+row.join(' | ')+' |'));
+assert.equal(as0403Record.majorCities.length,5);
+assert.equal(as0403Record.specialisedSettlements.length,5);
+for(const item of [...as0403Record.majorCities,...as0403Record.specialisedSettlements])assert.ok((await sourceArticle(item.id)).includes(item.check));
+assert.equal(as0403Record.districtsAutonomousGovernment,false);
+assert.equal(as0403Record.legallyEnforcedRacialResidentialSegregation,false);
+assert.equal(as0403Record.urbanSocioeconomicVariation,true);
+assert.match(as0403Capital,/descriptive neighbourhoods, not additional autonomous governmental subdivisions/);
+assert.match(as0401,/legally enforced racial residential segregation is inconsistent with the Sphere's constitutional foundation/);
+assert.match(as0401,/socioeconomic problems persist/);
+assert.equal(as0403Record.masterTimelineChanges,0);
+assert.equal(as0403Record.atlasChanges,0);

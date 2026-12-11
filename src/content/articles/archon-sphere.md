@@ -124,6 +124,8 @@ The five broad geographical identities of the Sphere are the northern frontier, 
 
 Notable settlements include [Rosenfeld](/Galatonia/articles/rosenfeld/), [Richvern](/Galatonia/articles/richvern/), [Northgarde](/Galatonia/articles/northgarde/), [Valdren](/Galatonia/articles/valdren/), [Westmere](/Galatonia/articles/westmere/), [Stillbank](/Galatonia/articles/stillbank/), [Eisenbruck](/Galatonia/articles/eisenbruck/), [Velstara](/Galatonia/articles/velstara/), [Marenthal](/Galatonia/articles/marenthal/), [Calden](/Galatonia/articles/calden/). Their regional roles are catalogued in the [Archon Territories](/Galatonia/articles/archon-territories/); the catalogue is not a complete list of cities or administrative territories.
 
+Fornstein's urban districts and architectural layers reflect imperial inheritance, post-Settlement civic development and industrialisation. Five major regional cities complement the capital: [Northgarde](/Galatonia/articles/northgarde/), [Rosenfeld](/Galatonia/articles/rosenfeld/), [Stillbank](/Galatonia/articles/stillbank/), [Eisenbruck](/Galatonia/articles/eisenbruck/), [Marenthal](/Galatonia/articles/marenthal/). Other significant settlements have specialised academic, industrial and commercial roles. Urban communities vary in wealth, infrastructure and cultural composition within the common constitutional order.
+
 ## History
 
 ### Arkos Empire

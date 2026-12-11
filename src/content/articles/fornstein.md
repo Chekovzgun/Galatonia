@@ -53,8 +53,36 @@ The capital is a centre of government, scholarship and national commerce.
 
 Fornstein is the capital of the central continental civilisation described in [Archon Territories](/Galatonia/articles/archon-territories/). Its established institutions include the Fornstein University of Science and [Fornstein Defence House](/Galatonia/articles/fornstein-defence-house/), the permanent General Headquarters premises established in 1538 A.Di. The university's research contributed to the Sphere's engineering tradition.
 
-The foundation histories of the university and other civilian institutions, the survival or repurposing of imperial buildings, city districts and precise geography remain to be established. The existence of contemporary institutions does not itself establish their imperial ancestry.
+The foundation histories of the university and other civilian institutions, the survival or repurposing of particular imperial buildings, exact district boundaries and precise geography remain to be established. The existence of contemporary institutions does not itself establish their imperial ancestry.
 
 The Sphere's general [territorial government](/Galatonia/articles/archonian-territorial-government/) framework combines regional representation and professional administration. Fornstein constitutes the National Capital Territory rather than belonging to an ordinary territory. It is directly answerable to the national government while possessing its own elected municipal council. Its special status reflects its distinct historical administrative identity without restoring imperial authority. The precise founding date of this status, boundaries, electoral allocations, municipal appointments and powers remain unspecified.
 
 The National Capital Territory is treated separately from the five broad geographical and socioeconomic identities described in the Archon Territories. This distinction does not assign the city a precise geographical location or alter its municipal arrangements.
+
+## Urban districts
+
+The former imperial capital retains a layered urban character, with historic administrative buildings alongside the civic and industrial establishments of the successor state. Its urban districts are descriptive neighbourhoods, not additional autonomous governmental subdivisions.
+
+| District | Character |
+| --- | --- |
+| Imperial Quarter | Former imperial administrative buildings and historic architecture |
+| Council Quarter | National government, legislative and executive institutions |
+| Collegiate Quarter | Universities, libraries and scholarly establishments |
+| Merchant Quarter | Commercial houses, banks, markets and professional offices |
+| Foundry Quarter | Engineering workshops, manufacturing and industrial establishments |
+| Central Exchange | Railway terminals, transport connections and distribution facilities |
+| Residential districts | Multiracial neighbourhoods of varying socioeconomic character |
+
+## Architectural identity
+
+Three broad architectural layers reflect the city's imperial inheritance, constitutional reconstruction and industrial development.
+
+| Layer | Characteristics |
+| --- | --- |
+| Imperial architecture | Monumental stone construction, enclosed courtyards, ornate façades and buildings originally associated with imperial authority. |
+| Post-Settlement civic architecture | Public squares, government buildings and monuments reflecting the Sphere's multiracial constitutional identity. |
+| Industrial-era architecture | Steel-framed buildings, railway stations, commercial offices and modern public infrastructure. |
+
+## Urban society
+
+Residential, commercial and industrial neighbourhoods coexist. Racial communities may maintain distinct cultural traditions and communal institutions, but legally enforced racial residential segregation is inconsistent with the constitutional foundation of the Sphere. Neighbourhoods differ in wealth, infrastructure and population composition. Exact boundaries, population figures and individual monument histories remain unspecified.

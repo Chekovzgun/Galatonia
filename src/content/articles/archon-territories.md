@@ -119,7 +119,13 @@ The capital, former Castle cities, industrial settlements and rural communities 
 | [Marenthal](/Galatonia/articles/marenthal/) | Southern territories | Agricultural markets and food processing |
 | [Calden](/Galatonia/articles/calden/) | Southern territories | Overland trade with Algonia |
 
-The catalogue is selective, not exhaustive. The settlement classification distinguishes the national capital, major regional cities, towns and specialised settlements, and villages and rural communities. It is not an additional layer of government. Individual settlement ranks beyond the capital, exact locations, boundaries, founding dates and populations remain unspecified.
+The catalogue is selective, not exhaustive. The settlement classification distinguishes the national capital, major regional cities, towns and specialised settlements, and villages and rural communities. It is not an additional layer of government. Individual settlement ranks beyond the capital, the five major regional cities and the significant specialised settlements, together with exact locations, boundaries, founding dates and populations, remain unspecified.
+
+### Urban development
+
+Five major regional cities represent their respective regions: [Northgarde](/Galatonia/articles/northgarde/), [Rosenfeld](/Galatonia/articles/rosenfeld/), [Stillbank](/Galatonia/articles/stillbank/), [Eisenbruck](/Galatonia/articles/eisenbruck/), [Marenthal](/Galatonia/articles/marenthal/). Other significant specialised settlements include [Richvern](/Galatonia/articles/richvern/), [Valdren](/Galatonia/articles/valdren/), [Westmere](/Galatonia/articles/westmere/), [Velstara](/Galatonia/articles/velstara/), [Calden](/Galatonia/articles/calden/). The distinction describes urban functions rather than establishing a fixed population ranking or new tier of government.
+
+Archonian cities contain mixed residential, commercial and industrial neighbourhoods. Racial communities may maintain distinct cultural traditions and communal institutions, but legally enforced racial residential segregation is inconsistent with the Sphere's constitutional foundation. Wealth, infrastructure, architecture and population composition differ between cities and neighbourhoods; socioeconomic problems persist.
 
 ## Historical geography
 
