@@ -5979,7 +5979,7 @@
       ]
     },
     "archonian-transportation-networks": {
-      "section": "technology",
+      "section": "magic-technology",
       "status": "canon",
       "related": [
         "archon-sphere",
@@ -6014,7 +6014,7 @@
       ]
     },
     "archonian-railway-system": {
-      "section": "technology",
+      "section": "magic-technology",
       "status": "canon",
       "related": [
         "archonian-transportation-networks",
@@ -6035,7 +6035,7 @@
       ]
     },
     "archonian-inland-commerce": {
-      "section": "technology",
+      "section": "magic-technology",
       "status": "canon",
       "related": [
         "archonian-transportation-networks",
@@ -6057,7 +6057,7 @@
       ]
     },
     "archonian-civilian-aviation": {
-      "section": "technology",
+      "section": "magic-technology",
       "status": "canon",
       "related": [
         "archonian-transportation-networks",
