@@ -15,10 +15,14 @@ related:
   - archonian-marriage-and-adoption
   - archonian-intergenerational-relations
   - archonian-community-institutions
+  - archonian-housing-and-domestic-life
+  - archonian-domestic-technology
 ---
 **Archonian family life** reflects cultural convergence and the biological and ancestral diversity of the constituent peoples. A common civilian legal framework recognises different household arrangements and protects individual rights without prescribing a uniform family structure.
 
 ## Household arrangements
+
+Residential forms and domestic technologies vary with household needs, wealth and infrastructure; fittings may accommodate different biological requirements. See [Archonian Housing and Domestic Life](/Galatonia/articles/archonian-housing-and-domestic-life/), [Archonian Domestic Technology](/Galatonia/articles/archonian-domestic-technology/).
 
 | Household type | Characteristics |
 | --- | --- |

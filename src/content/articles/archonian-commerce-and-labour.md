@@ -16,10 +16,16 @@ related:
   - archonian-research-institutions
   - archonian-healthcare-and-welfare
   - archonian-transportation-networks
+  - archonian-everyday-life
+  - archonian-civilian-clothing-and-fashion
+  - archonian-cuisine-and-dining-culture
+  - archonian-domestic-technology
 ---
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) maintains a mixed market economy in which private enterprise, cooperative production and selected public enterprises coexist. The Departments of Commerce and Industry and Labour and Employment within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) administer their respective economic and employment responsibilities.
 
 ## Economic institutions
+
+Civilian commerce includes markets, cafés, retailers, canteens, repair workshops, textile manufacturers and independent outfitters. Household technologies remain subject to affordability and supply. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Civilian Clothing and Fashion](/Galatonia/articles/archonian-civilian-clothing-and-fashion/), [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/), [Archonian Domestic Technology](/Galatonia/articles/archonian-domestic-technology/).
 
 | Participant | Role |
 | --- | --- |

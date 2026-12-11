@@ -11,10 +11,15 @@ related:
   - archon-territories
   - archon-sphere
   - archonian-transportation-networks
+  - archonian-everyday-life
+  - archonian-housing-and-domestic-life
+  - archonian-cuisine-and-dining-culture
 ---
 **Calden** is an Archonian settlement in the southern territories of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its contemporary identity is associated with overland trade with Algonia.
 
 ## Contemporary character
+
+Rural homesteads, local commerce and regional agricultural cuisine illustrate civilian life in the surrounding agricultural communities. Access to modern conveniences varies. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Housing and Domestic Life](/Galatonia/articles/archonian-housing-and-domestic-life/), [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/).
 
 Calden is a significant specialised settlement associated with cross-border commerce and Algonian connections. Its role does not establish the location of a particular frontier crossing or a specified trade route.
 

@@ -3681,7 +3681,10 @@
         "archonian-cultural-traditions",
         "archonian-regional-cultures",
         "archonian-family-and-household-life",
-        "archonian-community-institutions"
+        "archonian-community-institutions",
+        "archonian-everyday-life",
+        "archonian-housing-and-domestic-life",
+        "archonian-cuisine-and-dining-culture"
       ],
       "workPackage": "AS02.5.1 — Fornstein and imperial influence",
       "sources": [
@@ -3716,6 +3719,10 @@
         {
           "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
           "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
         }
       ],
       "withheld": [
@@ -5598,7 +5605,11 @@
         "archonian-education-system",
         "archonian-research-institutions",
         "archonian-healthcare-and-welfare",
-        "archonian-transportation-networks"
+        "archonian-transportation-networks",
+        "archonian-everyday-life",
+        "archonian-civilian-clothing-and-fashion",
+        "archonian-cuisine-and-dining-culture",
+        "archonian-domestic-technology"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5609,6 +5620,10 @@
         {
           "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
           "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
         }
       ],
       "withheld": [
@@ -5648,7 +5663,9 @@
         "archonian-commerce-and-labour",
         "archonian-agriculture-and-resources",
         "archonian-transportation-networks",
-        "archonian-railway-system"
+        "archonian-railway-system",
+        "archonian-housing-and-domestic-life",
+        "archonian-domestic-technology"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5659,6 +5676,10 @@
         {
           "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
           "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
         }
       ],
       "withheld": [
@@ -5941,7 +5962,9 @@
         "archon-territories",
         "archon-sphere",
         "archonian-transportation-networks",
-        "archonian-railway-system"
+        "archonian-railway-system",
+        "archonian-everyday-life",
+        "archonian-housing-and-domestic-life"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -5956,6 +5979,10 @@
         {
           "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
           "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
         }
       ],
       "withheld": [
@@ -6025,7 +6052,10 @@
       "related": [
         "archon-territories",
         "archon-sphere",
-        "archonian-transportation-networks"
+        "archonian-transportation-networks",
+        "archonian-everyday-life",
+        "archonian-housing-and-domestic-life",
+        "archonian-cuisine-and-dining-culture"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -6040,6 +6070,10 @@
         {
           "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
           "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
         }
       ],
       "withheld": [
@@ -6224,7 +6258,10 @@
         "archonian-naming-conventions",
         "archonian-civilian-worship",
         "archonian-family-and-household-life",
-        "archonian-community-institutions"
+        "archonian-community-institutions",
+        "archonian-everyday-life",
+        "archonian-civilian-clothing-and-fashion",
+        "archonian-cuisine-and-dining-culture"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6243,6 +6280,10 @@
         {
           "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
           "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
         }
       ],
       "withheld": [
@@ -6259,7 +6300,8 @@
         "fornstein",
         "archonian-national-identity",
         "archonian-cultural-traditions",
-        "archonian-linguistic-traditions"
+        "archonian-linguistic-traditions",
+        "archonian-cuisine-and-dining-culture"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -6270,6 +6312,10 @@
         {
           "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
           "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+        },
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
         }
       ],
       "withheld": [
@@ -6424,13 +6470,19 @@
         "fornstein",
         "archonian-marriage-and-adoption",
         "archonian-intergenerational-relations",
-        "archonian-community-institutions"
+        "archonian-community-institutions",
+        "archonian-housing-and-domestic-life",
+        "archonian-domestic-technology"
       ],
       "workPackage": "AS05.4 — family, households and community life",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
           "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+        },
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
         }
       ],
       "withheld": [
@@ -6503,6 +6555,124 @@
       ],
       "withheld": [
         "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-everyday-life": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-cultural-traditions",
+        "archonian-commerce-and-labour",
+        "fornstein",
+        "eisenbruck",
+        "calden",
+        "archonian-housing-and-domestic-life",
+        "archonian-civilian-clothing-and-fashion",
+        "archonian-cuisine-and-dining-culture",
+        "archonian-domestic-technology"
+      ],
+      "workPackage": "AS05.5 — everyday life and material culture",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        }
+      ],
+      "withheld": [
+        "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-housing-and-domestic-life": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-family-and-household-life",
+        "archonian-public-infrastructure",
+        "fornstein",
+        "eisenbruck",
+        "calden",
+        "archonian-everyday-life",
+        "archonian-domestic-technology"
+      ],
+      "workPackage": "AS05.5 — everyday life and material culture",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        }
+      ],
+      "withheld": [
+        "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-civilian-clothing-and-fashion": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archonian-cultural-traditions",
+        "archonian-commerce-and-labour",
+        "archonian-everyday-life"
+      ],
+      "workPackage": "AS05.5 — everyday life and material culture",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        }
+      ],
+      "withheld": [
+        "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-cuisine-and-dining-culture": {
+      "section": "peoples",
+      "status": "canon",
+      "related": [
+        "archonian-cultural-traditions",
+        "archonian-regional-cultures",
+        "archonian-commerce-and-labour",
+        "fornstein",
+        "calden",
+        "archonian-everyday-life"
+      ],
+      "workPackage": "AS05.5 — everyday life and material culture",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        }
+      ],
+      "withheld": [
+        "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "archonian-domestic-technology": {
+      "section": "magic-technology",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-family-and-household-life",
+        "archonian-public-infrastructure",
+        "archonian-commerce-and-labour",
+        "archonian-everyday-life",
+        "archonian-housing-and-domestic-life"
+      ],
+      "workPackage": "AS05.5 — everyday life and material culture",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        }
+      ],
+      "withheld": [
+        "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }
@@ -8410,6 +8580,36 @@
       ],
       "withheld": [
         "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "AS05.5": {
+      "newArticles": [
+        "archonian-everyday-life",
+        "archonian-housing-and-domestic-life",
+        "archonian-civilian-clothing-and-fashion",
+        "archonian-cuisine-and-dining-culture",
+        "archonian-domestic-technology"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-cultural-traditions",
+        "archonian-regional-cultures",
+        "archonian-family-and-household-life",
+        "archonian-commerce-and-labour",
+        "archonian-public-infrastructure",
+        "fornstein",
+        "eisenbruck",
+        "calden"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        }
+      ],
+      "withheld": [
+        "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
         "Capital punishment and prison labour remain unresolved."
       ]
     }

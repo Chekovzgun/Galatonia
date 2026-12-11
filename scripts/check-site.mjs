@@ -3010,3 +3010,20 @@ assert.ok(as0504Community.includes('rather than additional branches of governmen
 for(const item of as0504Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0504Record.masterTimelineChanges,0);
 assert.equal(as0504Record.atlasChanges,0);
+
+// AS05.5 — everyday life and material culture.
+const as0505Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-archonian-material-culture.json',import.meta.url),'utf8'));
+assert.equal(as0505Record.model,'Option C — industrial civilisation with selective magical integration');
+assert.equal(as0505Record.newArticles.length,5);
+assert.equal(as0505Record.revisedArticles.length,9);
+for(const [field,id] of [['housing','archonian-housing-and-domestic-life'],['technology','archonian-domestic-technology'],['clothing','archonian-civilian-clothing-and-fashion'],['cuisine','archonian-cuisine-and-dining-culture'],['routines','archonian-everyday-life']]){const article=await sourceArticle(id);for(const n of as0505Record[field])assert.ok(article.includes('| '+n+' |'));}
+const as0505Life=await sourceArticle('archonian-everyday-life');
+const as0505Tech=await sourceArticle('archonian-domestic-technology');
+assert.ok(as0505Life.includes('Mana supply is limited'));
+assert.ok(as0505Life.includes('civilian aviation remains expensive'));
+assert.ok(as0505Tech.includes('written information and diagrams'));
+assert.ok(as0505Tech.includes('rather than modern personal computers'));
+assert.ok(as0505Tech.includes('do not imply unlimited household energy'));
+for(const item of as0505Record.institutions){const article=await sourceArticle(item.id);assert.match(article,/^status: canon$/m);for(const id of item.related){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0505Record.masterTimelineChanges,0);
+assert.equal(as0505Record.atlasChanges,0);
