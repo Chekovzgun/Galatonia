@@ -86,8 +86,30 @@
         "expansionLedgerRelationshipsPreserved": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date.",
+      "reviewedBlob": "1bbdb6317cd23886ba8086fde70064e5a6b79228",
+      "acceptance": {
+        "validatedHead": "180a1807373f93a80147f00149b65d5927417bd4",
+        "ci": 372,
+        "runId": 48829335559,
+        "visualArtifactId": 16546222566,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes through paired contact sheets. One section heading, no prose tables. No blocking layout defect observed; repeated summary, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "valdren",
@@ -157,8 +179,30 @@
         "expansionLedgerRelationshipsPreserved": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date.",
+      "reviewedBlob": "ff94cb561ea127b086c1577f9be091f40bc708c8",
+      "acceptance": {
+        "validatedHead": "180a1807373f93a80147f00149b65d5927417bd4",
+        "ci": 372,
+        "runId": 48829335559,
+        "visualArtifactId": 16546222566,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes through paired contact sheets. One section heading, no prose tables. No blocking layout defect observed; repeated summary, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "westmere",
@@ -229,8 +273,30 @@
         "expansionLedgerRelationshipsPreserved": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date.",
+      "reviewedBlob": "b950cc343f605af2a3b527077d08c7d3c81486f1",
+      "acceptance": {
+        "validatedHead": "180a1807373f93a80147f00149b65d5927417bd4",
+        "ci": 372,
+        "runId": 48829335559,
+        "visualArtifactId": 16546222566,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes through paired contact sheets. One section heading, no prose tables. No blocking layout defect observed; repeated summary, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "velstara",
@@ -300,8 +366,30 @@
         "expansionLedgerRelationshipsPreserved": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date.",
+      "reviewedBlob": "599e30638014013b1cf15ef178a130d10e0afaca",
+      "acceptance": {
+        "validatedHead": "180a1807373f93a80147f00149b65d5927417bd4",
+        "ci": 372,
+        "runId": 48829335559,
+        "visualArtifactId": 16546222566,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes through paired contact sheets. One section heading, no prose tables. No blocking layout defect observed; repeated summary, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
     },
     {
       "id": "calden",
@@ -381,8 +469,30 @@
         "expansionLedgerRelationshipsPreserved": true,
         "immutableER03Pilot": false
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date.",
+      "reviewedBlob": "c58bfa0a3e64bee230814551aec59e309c6a1571",
+      "acceptance": {
+        "validatedHead": "180a1807373f93a80147f00149b65d5927417bd4",
+        "ci": 372,
+        "runId": 48829335559,
+        "visualArtifactId": 16546222566,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes through paired contact sheets. One section heading, no prose tables. No blocking layout defect observed; repeated summary, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
     }
   ],
   "atlasPreservation": {
@@ -422,5 +532,16 @@
       "assessment": "All five specialised settlement identities preserved; distinct from major regional cities; no new administrative classifications, economic exclusivity, surveyed routes or border crossings."
     }
   ],
-  "limitations": "Source review complete; exact-head CI and rendered acceptance required. Expansion-ledger entries; not original refinement-ledger historical mapping entries. Phase V files, immutable pilots, atlas, chronology, provenance and validation scripts unchanged. Original map artwork unverified. Summary metadata retained; shared presentation polish deferred to ER11."
+  "limitations": "Five specialised settlements accepted; expanded views not individually inspected. Original master map artwork remains unverified and not installed. ER11 shared presentation polish outstanding.",
+  "acceptance": {
+    "head": "180a1807373f93a80147f00149b65d5927417bd4",
+    "ci": 372,
+    "runId": 48829335559,
+    "visualArtifactId": 16546222566,
+    "screenshots": 40,
+    "directlyInspected": 20,
+    "articles": 5,
+    "automatedBrowserChecks": "passed",
+    "note": "20 default screenshots inspected across six contact sheets; 20 expanded views archived but not individually inspected. Manifest confirms five articles, one heading per article and no prose tables. Total archive 240 PNGs including 200 immutable comparative screenshots."
+  }
 }

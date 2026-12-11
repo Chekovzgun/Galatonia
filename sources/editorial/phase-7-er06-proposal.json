@@ -1,6 +1,6 @@
 {
   "package": "ER06",
-  "status": "approved-in-progress",
+  "status": "validated",
   "recommendedOption": "C",
   "primaryArticles": 24,
   "cohorts": [
@@ -111,12 +111,19 @@
     "B": "Extensive structural rewriting, with unacceptable risk of changing protected map and settlement distinctions.",
     "C": "Controlled comprehensive refinement: review source and provenance, check protected text and immutable pilots, retain canonical geography, make only justified editorial changes, consolidate per cohort, require exact-head CI and rendered acceptance."
   },
-  "limitations": "Proposal only; no ER06 reader-facing edits or atlas changes performed. Consolidation CI and explicit author approval required. AS07–AS10 remain paused.",
+  "limitations": "All 24 assigned articles accepted. Consolidation checkpoint requires CI. Approved master map artwork not recovered; no map substitute. ER11 shared presentation improvements deferred.",
   "option": "C",
   "approval": {
     "scope": "ER06 Option C; ER06.1 implementation authorised",
     "validatedParent": "fb7ffa972c1412970401c287dec1077f95ba74fc",
     "ci": 366,
     "runId": 48810174151
+  },
+  "completion": {
+    "head": "180a1807373f93a80147f00149b65d5927417bd4",
+    "ci": 372,
+    "runId": 48829335559,
+    "acceptedArticles": 24,
+    "consolidationRecord": "sources/editorial/phase-7-er06-consolidation.json"
   }
 }

@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 66,
-  "articlesRemaining": 368,
+  "articlesFullyReviewed": 71,
+  "articlesRemaining": 363,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -262,7 +262,7 @@
     },
     {
       "id": "ER06",
-      "status": "in-progress",
+      "status": "validated",
       "proposal": "sources/editorial/phase-7-er06-proposal.json",
       "articles": 24,
       "recommendedOption": "C",
@@ -347,18 +347,74 @@
           "id": "ER06.6",
           "title": "Other named Archonian settlements",
           "articles": 5,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er06-6-review.json",
           "sourceReviewedArticles": 5,
           "sourceChanges": 5,
-          "retainedPassages": 10
+          "retainedPassages": 10,
+          "head": "180a1807373f93a80147f00149b65d5927417bd4",
+          "ci": 372,
+          "runId": 48829335559,
+          "visualArtifactId": 16546222566,
+          "acceptedArticles": 5
         }
       ],
-      "acceptedArticles": 19
+      "acceptedArticles": 24,
+      "head": "180a1807373f93a80147f00149b65d5927417bd4",
+      "ci": 372,
+      "runId": 48829335559,
+      "consolidationRecord": "sources/editorial/phase-7-er06-consolidation.json"
     },
     {
       "id": "ER07",
-      "status": "pending"
+      "status": "awaiting-author-approval",
+      "proposal": "sources/editorial/phase-7-er07-proposal.json",
+      "articles": 43,
+      "recommendedOption": "C",
+      "cohorts": [
+        {
+          "id": "ER07.1",
+          "title": "Religion, pantheons and religious traditions",
+          "articles": 8,
+          "status": "pending"
+        },
+        {
+          "id": "ER07.2",
+          "title": "Mana, the World Tree and resource constraints",
+          "articles": 5,
+          "status": "pending"
+        },
+        {
+          "id": "ER07.3",
+          "title": "Established magical disciplines",
+          "articles": 4,
+          "status": "pending"
+        },
+        {
+          "id": "ER07.4",
+          "title": "Industrial traditions and technical exchange",
+          "articles": 8,
+          "status": "pending"
+        },
+        {
+          "id": "ER07.5",
+          "title": "Aux computation, communications and sensing",
+          "articles": 8,
+          "status": "pending"
+        },
+        {
+          "id": "ER07.6",
+          "title": "Machinery, transport and aviation",
+          "articles": 7,
+          "status": "pending"
+        },
+        {
+          "id": "ER07.7",
+          "title": "Military technology reference articles",
+          "articles": 3,
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "ER08",
@@ -396,8 +452,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER06.6 exact-head CI and rendered evidence before acceptance and ER06 consolidation; explicit production release approval required",
-  "visualReview": "ER03–ER05 and ER06.1–ER06.5 accepted; ER06.6 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "approvalGate": "Verify ER06 consolidation CI and obtain author approval for ER07 Option C before reader-facing edits; explicit production release approval required",
+  "visualReview": "ER03–ER06 accepted; ER07 proposal awaiting author approval; ER11 shared presentation polish outstanding",
   "articlesSourceReviewed": 71,
   "articlesEdited": 64
 }
