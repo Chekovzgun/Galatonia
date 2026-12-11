@@ -173,8 +173,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source, Phase V records and applicable check-site assertions reviewed before editing. Only grammatical refinements outside protected passages; all distinctions of jurisdiction, autonomy, succession, collective authority, political status, history and uncertainty retained."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source, Phase V records and applicable check-site assertions reviewed before editing. Only grammatical refinements outside protected passages; all distinctions of jurisdiction, autonomy, succession, collective authority, political status, history and uncertainty retained.",
+      "acceptance": {
+        "validatedHead": "236cc59583a134740d2d66b96720823d9336e0cb",
+        "ci": 364,
+        "runId": 48804713113,
+        "visualArtifactId": 16533912322,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI passed. Four default views per article inspected across 1440/390 widths and both themes. No blocking defect in inspected views. Remaining introductory overlap and mobile infobox height reserved for ER11. Expanded screenshots preserved, not directly inspected."
+      }
     },
     {
       "id": "dwarven-city-states",
@@ -356,8 +377,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source, Phase V records and applicable check-site assertions reviewed before editing. Only grammatical refinements outside protected passages; all distinctions of jurisdiction, autonomy, succession, collective authority, political status, history and uncertainty retained."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source, Phase V records and applicable check-site assertions reviewed before editing. Only grammatical refinements outside protected passages; all distinctions of jurisdiction, autonomy, succession, collective authority, political status, history and uncertainty retained.",
+      "acceptance": {
+        "validatedHead": "236cc59583a134740d2d66b96720823d9336e0cb",
+        "ci": 364,
+        "runId": 48804713113,
+        "visualArtifactId": 16533912322,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI passed. Four default views per article inspected across 1440/390 widths and both themes. No blocking defect in inspected views. Remaining introductory overlap and mobile infobox height reserved for ER11. Expanded screenshots preserved, not directly inspected."
+      }
     },
     {
       "id": "mesomaic-matriarchy",
@@ -601,8 +643,29 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source, Phase V records and applicable check-site assertions reviewed before editing. Only grammatical refinements outside protected passages; all distinctions of jurisdiction, autonomy, succession, collective authority, political status, history and uncertainty retained."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source, Phase V records and applicable check-site assertions reviewed before editing. Only grammatical refinements outside protected passages; all distinctions of jurisdiction, autonomy, succession, collective authority, political status, history and uncertainty retained.",
+      "acceptance": {
+        "validatedHead": "236cc59583a134740d2d66b96720823d9336e0cb",
+        "ci": 364,
+        "runId": 48804713113,
+        "visualArtifactId": 16533912322,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI passed. Four default views per article inspected across 1440/390 widths and both themes. No blocking defect in inspected views. Remaining introductory overlap and mobile infobox height reserved for ER11. Expanded screenshots preserved, not directly inspected."
+      }
     },
     {
       "id": "thalassian-concord",
@@ -773,9 +836,41 @@
         "immutableER03Pilot": false,
         "ledgerMappingsMatchTimeline": true
       },
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Full source, Phase V records and applicable check-site assertions reviewed before editing. Only grammatical refinements outside protected passages; all distinctions of jurisdiction, autonomy, succession, collective authority, political status, history and uncertainty retained."
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source, Phase V records and applicable check-site assertions reviewed before editing. Only grammatical refinements outside protected passages; all distinctions of jurisdiction, autonomy, succession, collective authority, political status, history and uncertainty retained.",
+      "acceptance": {
+        "validatedHead": "236cc59583a134740d2d66b96720823d9336e0cb",
+        "ci": 364,
+        "runId": 48804713113,
+        "visualArtifactId": 16533912322,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI passed. Four default views per article inspected across 1440/390 widths and both themes. No blocking defect in inspected views. Remaining introductory overlap and mobile infobox height reserved for ER11. Expanded screenshots preserved, not directly inspected."
+      }
     }
   ],
-  "limitations": "All original Phase V protections, validation scripts and provenance retained. No new lore. Exact-head CI and rendered acceptance pending."
+  "limitations": "Four articles accepted; 51 Phase V protected passages unchanged. Expanded views not individually inspected. ER11 shared presentation polish outstanding.",
+  "acceptance": {
+    "head": "236cc59583a134740d2d66b96720823d9336e0cb",
+    "ci": 364,
+    "runId": 48804713113,
+    "visualArtifactId": 16533912322,
+    "screenshots": 32,
+    "directlyInspected": 16,
+    "articles": 4,
+    "automatedBrowserChecks": "passed",
+    "note": "16 default-view screenshots inspected via four contact sheets; 16 expanded screenshots retained in archive."
+  }
 }

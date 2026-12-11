@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 42,
-  "articlesRemaining": 392,
+  "articlesFullyReviewed": 46,
+  "articlesRemaining": 388,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -232,14 +232,21 @@
           "id": "ER05.5",
           "title": "Cradle, Dwarven and Mermaid political institutions",
           "articles": 4,
-          "status": "edited-awaiting-exact-head-ci-and-rendered-review",
-          "record": "sources/editorial/phase-7-er05-5-review.json"
+          "status": "validated",
+          "record": "sources/editorial/phase-7-er05-5-review.json",
+          "head": "236cc59583a134740d2d66b96720823d9336e0cb",
+          "ci": 364,
+          "runId": 48804713113,
+          "visualArtifactId": 16533912322,
+          "acceptedArticles": 4
         },
         {
           "id": "ER05.6",
           "title": "Archon Sphere flagship",
           "articles": 1,
-          "status": "pending"
+          "status": "retained-awaiting-exact-head-ci-and-rendered-review",
+          "record": "sources/editorial/phase-7-er05-6-review.json",
+          "sourceChanges": 0
         }
       ]
     },
@@ -287,8 +294,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER05.5 exact-head CI and rendered acceptance before ER05.6; explicit production release approval required",
-  "visualReview": "ER03, ER04 and ER05.1–ER05.4 accepted; ER05.5 rendered evidence pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 46,
+  "approvalGate": "ER05.6 exact-head CI and rendered acceptance required before ER05 consolidation and ER06 author approval; explicit production release approval required",
+  "visualReview": "ER03, ER04, ER05.1–ER05.5 accepted; ER05.6 rendered evidence pending; ER11 flagship density and shared presentation polish outstanding",
+  "articlesSourceReviewed": 47,
   "articlesEdited": 42
 }

@@ -1022,8 +1022,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er05-6-review.json"
     },
     {
       "id": "archon-standard-infantry-platoon",
@@ -2774,7 +2774,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-5-review.json"
     },
     {
@@ -2882,7 +2882,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-5-review.json"
     },
     {
@@ -4250,7 +4250,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-5-review.json"
     },
     {
@@ -4898,7 +4898,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER05",
       "proposedArchetype": "nation-and-civilisation",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "accepted",
       "reviewRecord": "sources/editorial/phase-7-er05-5-review.json"
     },
     {
