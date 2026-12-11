@@ -34,6 +34,16 @@ related:
   - arkosian-castle-clans
   - fornstein
   - archonian-territorial-government
+  - rosenfeld
+  - richvern
+  - northgarde
+  - valdren
+  - westmere
+  - stillbank
+  - eisenbruck
+  - velstara
+  - marenthal
+  - calden
 ---
 The **Archon Territories** encompass the central continental region administered by the Archon Sphere.
 
@@ -79,9 +89,37 @@ Five broad geographical and socioeconomic regions characterise the Sphere. These
 
 [Fornstein](/Galatonia/articles/fornstein/) is treated separately as the National Capital Territory. Its precise geographical location within the Sphere remains unspecified. The five regions do not constitute a fixed number of administrative territories, and no boundaries or settlement coordinates are assigned.
 
+### Regional character
+
+| Region | Cultural and economic character |
+| --- | --- |
+| Northern frontier | Forestry communities, historic fortifications and settlements shaped by the two Loretician–Archon wars; military service and remembrance. |
+| Central heartland | Older Castle cities, agricultural estates, established market towns and commerce; visible imperial architectural inheritance. |
+| Western waterways | River ports, merchant communities, inland shipping, trade with Misan, waterfront architecture and warehousing. |
+| Eastern highlands | Mountain settlements, precision manufacturing, railway engineering and Gnomish trade; Dwarven and Gnomish craftsmanship influences local industry. |
+| Southern territories | Agricultural communities, overland trading centres and commerce with Algonia and Mesomaic-controlled coastal territories. |
+
 ## Settlement patterns
 
 The capital, former Castle cities, industrial settlements and rural communities illustrate distinct aspects of the Sphere's urban and rural development. Former Castle cities retain an historical relationship to the Arkosian system of Clan seats, without inheriting hereditary governmental authority. Industrial settlements include manufacturing centres and railway junctions; rural communities include agricultural villages, forestry settlements and regional markets. These categories may overlap. Individual settlement histories, names, locations and the survival or transformation of particular Castle seats require separate historical treatment.
+
+### Notable settlements
+
+| Settlement | Region | Principal identity |
+| --- | --- | --- |
+| [Fornstein](/Galatonia/articles/fornstein/) | National Capital Territory | Government, scholarship and national commerce |
+| [Rosenfeld](/Galatonia/articles/rosenfeld/) | Central heartland | Historic revolutionary city and centre of remembrance |
+| [Richvern](/Galatonia/articles/richvern/) | Central heartland | Academic and professional education |
+| [Northgarde](/Galatonia/articles/northgarde/) | Northern frontier | Historic fortified city and forestry centre |
+| [Valdren](/Galatonia/articles/valdren/) | Northern frontier | Timber processing and woodland commerce |
+| [Westmere](/Galatonia/articles/westmere/) | Western waterways | River commerce and regional aviation |
+| [Stillbank](/Galatonia/articles/stillbank/) | Western waterways | Inland port and shipbuilding |
+| [Eisenbruck](/Galatonia/articles/eisenbruck/) | Eastern highlands | Railway engineering and heavy industry |
+| [Velstara](/Galatonia/articles/velstara/) | Eastern highlands | Precision engineering and Gnomish trade |
+| [Marenthal](/Galatonia/articles/marenthal/) | Southern territories | Agricultural markets and food processing |
+| [Calden](/Galatonia/articles/calden/) | Southern territories | Overland trade with Algonia |
+
+The catalogue is selective, not exhaustive. The settlement classification distinguishes the national capital, major regional cities, towns and specialised settlements, and villages and rural communities. It is not an additional layer of government. Individual settlement ranks beyond the capital, exact locations, boundaries, founding dates and populations remain unspecified.
 
 ## Historical geography
 

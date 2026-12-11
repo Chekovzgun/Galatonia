@@ -1,0 +1,16 @@
+---
+title: "Northgarde"
+summary: "Northgarde, an Archonian settlement associated with historic fortified city and forestry centre."
+section: geography
+status: canon
+infobox:
+  "Civilisation": "Archon Sphere"
+  "Region": "Northern frontier"
+  "Principal identity": "Historic fortified city and forestry centre"
+related:
+  - archon-territories
+  - archon-sphere
+---
+**Northgarde** is an Archonian settlement in the northern frontier of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its contemporary identity is associated with historic fortified city and forestry centre.
+
+Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/). Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.

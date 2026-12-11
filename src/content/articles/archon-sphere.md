@@ -97,6 +97,16 @@ related:
   - archonian-education-system
   - archonian-healthcare-and-welfare
   - archonian-research-institutions
+  - rosenfeld
+  - richvern
+  - northgarde
+  - valdren
+  - westmere
+  - stillbank
+  - eisenbruck
+  - velstara
+  - marenthal
+  - calden
 ---
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
 
@@ -111,6 +121,8 @@ Fornstein is the capital of the Archon Sphere.
 The capital is home to the Fornstein University of Science and [Fornstein Defence House](/Galatonia/articles/fornstein-defence-house/), a permanent premises of General Headquarters constructed in 1538 A.Di. The university and defence premises illustrate the capital's academic and administrative functions. Beyond the capital, the [Archon Territories](/Galatonia/articles/archon-territories/) encompass the forests, hills, plains and inland waterways that distinguish the central region.
 
 The five broad geographical identities of the Sphere are the northern frontier, central heartland, western waterways, eastern highlands and southern territories. They describe physical and socioeconomic characteristics rather than fixed administrative territories. Fornstein is treated separately as the National Capital Territory; exact regional boundaries and settlement locations remain unspecified.
+
+Notable settlements include [Rosenfeld](/Galatonia/articles/rosenfeld/), [Richvern](/Galatonia/articles/richvern/), [Northgarde](/Galatonia/articles/northgarde/), [Valdren](/Galatonia/articles/valdren/), [Westmere](/Galatonia/articles/westmere/), [Stillbank](/Galatonia/articles/stillbank/), [Eisenbruck](/Galatonia/articles/eisenbruck/), [Velstara](/Galatonia/articles/velstara/), [Marenthal](/Galatonia/articles/marenthal/), [Calden](/Galatonia/articles/calden/). Their regional roles are catalogued in the [Archon Territories](/Galatonia/articles/archon-territories/); the catalogue is not a complete list of cities or administrative territories.
 
 ## History
 

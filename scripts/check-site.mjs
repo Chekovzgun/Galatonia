@@ -2888,3 +2888,15 @@ assert.match(as0401,/Former Castle cities retain an historical relationship/);
 assert.match(await sourceArticle('archonian-territorial-government'),/do not determine the number or boundaries of territorial subdivisions/);
 assert.equal(as0401Record.masterTimelineChanges,0);
 assert.equal(as0401Record.atlasChanges,0);
+
+// AS04.2 — regional character and approved settlements.
+const as0402Record=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-settlement-catalogue.json',import.meta.url),'utf8'));
+assert.equal(as0402Record.regions.length,5);
+assert.equal(as0402Record.settlements.length,11);
+assert.equal(as0402Record.newArticles.length,10);
+assert.equal(as0402Record.descriptiveNotGovernmental,true);
+for(const row of as0402Record.regions)assert.ok(as0401.includes('| '+row.join(' | ')+' |'));
+for(const item of as0402Record.settlements){assert.ok(as0401.includes('| ['+item.name+'](/Galatonia/articles/'+item.id+'/) | '+item.region+' | '+item.identity+' |'));const a=await sourceArticle(item.id);assert.ok(a.includes('title: "'+item.name+'"'));if(item.id!=='fornstein'){assert.ok(a.includes('  "Region": "'+item.region+'"'));assert.ok(a.includes('  "Principal identity": "'+item.identity+'"'));}if(item.association){assert.ok(a.includes('/Galatonia/articles/'+item.association+'/'));assert.ok((await sourceArticle(item.association)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.match(as0401,/not an additional layer of government/);
+assert.equal(as0402Record.masterTimelineChanges,0);
+assert.equal(as0402Record.atlasChanges,0);

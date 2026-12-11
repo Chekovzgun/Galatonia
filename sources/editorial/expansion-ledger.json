@@ -487,7 +487,8 @@
         "archon-general-headquarters",
         "archon-military-ranks-and-uniforms",
         "archon-military-personnel-and-recruitment",
-        "archon-officer-career-development"
+        "archon-officer-career-development",
+        "richvern"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -502,6 +503,10 @@
         {
           "source": "Existing A02–A06 articles and master chronology",
           "decision": "Professional merit, abolition of purchased commissions, racial equality and GHQ personnel oversight preserved."
+        },
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
         }
       ],
       "withheld": [
@@ -2938,7 +2943,8 @@
       "related": [
         "archon-military-installations",
         "14th-kestrel-squadron",
-        "archon-air-station-establishments"
+        "archon-air-station-establishments",
+        "westmere"
       ],
       "workPackage": "AF11 — military installations",
       "sources": [
@@ -2949,6 +2955,10 @@
         {
           "source": "Delegated AF11 development",
           "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        },
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
         }
       ],
       "withheld": [
@@ -2961,7 +2971,8 @@
       "related": [
         "archon-military-installations",
         "6th-lockkeepers-flotilla",
-        "archon-river-stations"
+        "archon-river-stations",
+        "stillbank"
       ],
       "workPackage": "AF11 — military installations",
       "sources": [
@@ -2972,6 +2983,10 @@
         {
           "source": "Delegated AF11 development",
           "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        },
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
         }
       ],
       "withheld": [
@@ -3670,6 +3685,10 @@
         {
           "source": "Author approval, AS04.1 regional geography framework",
           "decision": "Five descriptive geographical and socioeconomic regions: northern frontier, central heartland, western waterways, eastern highlands and southern territories, with approved characteristics. Fornstein treated separately as National Capital Territory. Settlement development covers the capital, former Castle cities, industrial settlements and rural communities; no fixed administrative territories, new borders, exact city positions or population figures inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
         }
       ],
       "withheld": [
@@ -4530,7 +4549,8 @@
         "arkosian-revolutionary-council",
         "third-arkos-civil-war",
         "imperial-house-of-arkos",
-        "browncoats"
+        "browncoats",
+        "rosenfeld"
       ],
       "workPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
       "sources": [
@@ -4545,6 +4565,10 @@
         {
           "source": "Editorial implementation",
           "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+        },
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
         }
       ],
       "withheld": [
@@ -5638,6 +5662,200 @@
       "withheld": [
         "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
         "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+      ]
+    },
+    "rosenfeld": {
+      "section": "geography",
+      "status": "canon",
+      "related": [
+        "archon-territories",
+        "archon-sphere",
+        "siege-of-rosenfeld"
+      ],
+      "workPackage": "AS04.2 — regional identities and named settlements",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "richvern": {
+      "section": "geography",
+      "status": "canon",
+      "related": [
+        "archon-territories",
+        "archon-sphere",
+        "richvern-military-academy"
+      ],
+      "workPackage": "AS04.2 — regional identities and named settlements",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "northgarde": {
+      "section": "geography",
+      "status": "canon",
+      "related": [
+        "archon-territories",
+        "archon-sphere"
+      ],
+      "workPackage": "AS04.2 — regional identities and named settlements",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "valdren": {
+      "section": "geography",
+      "status": "canon",
+      "related": [
+        "archon-territories",
+        "archon-sphere"
+      ],
+      "workPackage": "AS04.2 — regional identities and named settlements",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "westmere": {
+      "section": "geography",
+      "status": "canon",
+      "related": [
+        "archon-territories",
+        "archon-sphere",
+        "westmere-air-station"
+      ],
+      "workPackage": "AS04.2 — regional identities and named settlements",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "stillbank": {
+      "section": "geography",
+      "status": "canon",
+      "related": [
+        "archon-territories",
+        "archon-sphere",
+        "stillbank-river-station"
+      ],
+      "workPackage": "AS04.2 — regional identities and named settlements",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "eisenbruck": {
+      "section": "geography",
+      "status": "canon",
+      "related": [
+        "archon-territories",
+        "archon-sphere"
+      ],
+      "workPackage": "AS04.2 — regional identities and named settlements",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "velstara": {
+      "section": "geography",
+      "status": "canon",
+      "related": [
+        "archon-territories",
+        "archon-sphere"
+      ],
+      "workPackage": "AS04.2 — regional identities and named settlements",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "marenthal": {
+      "section": "geography",
+      "status": "canon",
+      "related": [
+        "archon-territories",
+        "archon-sphere"
+      ],
+      "workPackage": "AS04.2 — regional identities and named settlements",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ]
+    },
+    "calden": {
+      "section": "geography",
+      "status": "canon",
+      "related": [
+        "archon-territories",
+        "archon-sphere"
+      ],
+      "workPackage": "AS04.2 — regional identities and named settlements",
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
       ]
     }
   },
@@ -7341,6 +7559,39 @@
       "withheld": [
         "Exact administrative subdivision names, numbers and boundaries, individual city and Castle-seat histories, precise settlement locations, distances, populations and atlas scale remain unspecified.",
         "Capital punishment and prison labour policies remain unresolved from Part II."
+      ]
+    },
+    "AS04.2": {
+      "newArticles": [
+        "rosenfeld",
+        "richvern",
+        "northgarde",
+        "valdren",
+        "westmere",
+        "stillbank",
+        "eisenbruck",
+        "velstara",
+        "marenthal",
+        "calden"
+      ],
+      "revisedArticles": [
+        "archon-territories",
+        "archon-sphere",
+        "fornstein",
+        "siege-of-rosenfeld",
+        "richvern-military-academy",
+        "westmere-air-station",
+        "stillbank-river-station"
+      ],
+      "sources": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
       ]
     }
   }

@@ -1,0 +1,144 @@
+{
+  "baseline": "7d5c96db61f85cb540f67f223e8be7a671f4cc5c",
+  "authorDecisions": [
+    {
+      "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+      "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+    }
+  ],
+  "regions": [
+    [
+      "Northern frontier",
+      "Forestry communities, historic fortifications and settlements shaped by the two Loretician–Archon wars; military service and remembrance."
+    ],
+    [
+      "Central heartland",
+      "Older Castle cities, agricultural estates, established market towns and commerce; visible imperial architectural inheritance."
+    ],
+    [
+      "Western waterways",
+      "River ports, merchant communities, inland shipping, trade with Misan, waterfront architecture and warehousing."
+    ],
+    [
+      "Eastern highlands",
+      "Mountain settlements, precision manufacturing, railway engineering and Gnomish trade; Dwarven and Gnomish craftsmanship influences local industry."
+    ],
+    [
+      "Southern territories",
+      "Agricultural communities, overland trading centres and commerce with Algonia and Mesomaic-controlled coastal territories."
+    ]
+  ],
+  "settlements": [
+    {
+      "id": "fornstein",
+      "name": "Fornstein",
+      "region": "National Capital Territory",
+      "identity": "Government, scholarship and national commerce",
+      "association": null
+    },
+    {
+      "id": "rosenfeld",
+      "name": "Rosenfeld",
+      "region": "Central heartland",
+      "identity": "Historic revolutionary city and centre of remembrance",
+      "association": "siege-of-rosenfeld"
+    },
+    {
+      "id": "richvern",
+      "name": "Richvern",
+      "region": "Central heartland",
+      "identity": "Academic and professional education",
+      "association": "richvern-military-academy"
+    },
+    {
+      "id": "northgarde",
+      "name": "Northgarde",
+      "region": "Northern frontier",
+      "identity": "Historic fortified city and forestry centre",
+      "association": null
+    },
+    {
+      "id": "valdren",
+      "name": "Valdren",
+      "region": "Northern frontier",
+      "identity": "Timber processing and woodland commerce",
+      "association": null
+    },
+    {
+      "id": "westmere",
+      "name": "Westmere",
+      "region": "Western waterways",
+      "identity": "River commerce and regional aviation",
+      "association": "westmere-air-station"
+    },
+    {
+      "id": "stillbank",
+      "name": "Stillbank",
+      "region": "Western waterways",
+      "identity": "Inland port and shipbuilding",
+      "association": "stillbank-river-station"
+    },
+    {
+      "id": "eisenbruck",
+      "name": "Eisenbruck",
+      "region": "Eastern highlands",
+      "identity": "Railway engineering and heavy industry",
+      "association": null
+    },
+    {
+      "id": "velstara",
+      "name": "Velstara",
+      "region": "Eastern highlands",
+      "identity": "Precision engineering and Gnomish trade",
+      "association": null
+    },
+    {
+      "id": "marenthal",
+      "name": "Marenthal",
+      "region": "Southern territories",
+      "identity": "Agricultural markets and food processing",
+      "association": null
+    },
+    {
+      "id": "calden",
+      "name": "Calden",
+      "region": "Southern territories",
+      "identity": "Overland trade with Algonia",
+      "association": null
+    }
+  ],
+  "newArticles": [
+    "rosenfeld",
+    "richvern",
+    "northgarde",
+    "valdren",
+    "westmere",
+    "stillbank",
+    "eisenbruck",
+    "velstara",
+    "marenthal",
+    "calden"
+  ],
+  "revisedArticles": [
+    "archon-territories",
+    "archon-sphere",
+    "fornstein",
+    "siege-of-rosenfeld",
+    "richvern-military-academy",
+    "westmere-air-station",
+    "stillbank-river-station"
+  ],
+  "settlementClassification": [
+    "National capital",
+    "Major regional cities",
+    "Towns and specialised settlements",
+    "Villages and rural communities"
+  ],
+  "descriptiveNotGovernmental": true,
+  "withheld": [
+    "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+    "Capital punishment and prison labour remain unresolved."
+  ],
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0
+}

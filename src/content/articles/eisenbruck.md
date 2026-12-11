@@ -1,0 +1,16 @@
+---
+title: "Eisenbruck"
+summary: "Eisenbruck, an Archonian settlement associated with railway engineering and heavy industry."
+section: geography
+status: canon
+infobox:
+  "Civilisation": "Archon Sphere"
+  "Region": "Eastern highlands"
+  "Principal identity": "Railway engineering and heavy industry"
+related:
+  - archon-territories
+  - archon-sphere
+---
+**Eisenbruck** is an Archonian settlement in the eastern highlands of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its contemporary identity is associated with railway engineering and heavy industry.
+
+Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/). Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.

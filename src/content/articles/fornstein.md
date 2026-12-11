@@ -49,6 +49,8 @@ Following the collapse of the Empire and the [Great Settlement](/Galatonia/histo
 
 ## Contemporary institutions
 
+The capital is a centre of government, scholarship and national commerce.
+
 Fornstein is the capital of the central continental civilisation described in [Archon Territories](/Galatonia/articles/archon-territories/). Its established institutions include the Fornstein University of Science and [Fornstein Defence House](/Galatonia/articles/fornstein-defence-house/), the permanent General Headquarters premises established in 1538 A.Di. The university's research contributed to the Sphere's engineering tradition.
 
 The foundation histories of the university and other civilian institutions, the survival or repurposing of imperial buildings, city districts and precise geography remain to be established. The existence of contemporary institutions does not itself establish their imperial ancestry.
