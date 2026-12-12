@@ -1,0 +1,338 @@
+{
+  "package": "EM05",
+  "status": "proposal awaiting author approval",
+  "baselineCommit": "8a42741843a653ac63d4b496e8867021f44a5e46",
+  "items": [
+    {
+      "id": "AS-IV01",
+      "placement": "Government / Matriarch Council",
+      "kind": "constitutional allocation chart and accessible table",
+      "source": {
+        "path": "src/content/articles/matriarch-council.md",
+        "blob": "f754515aee60b8ea5ec8d17dea604f8117aa428e",
+        "table": [
+          "| People | Territorial seats | Community seats | Total | Share |",
+          "| --- | ---: | ---: | ---: | ---: |",
+          "| Humans | 24 | 12 | 36 | 30% |",
+          "| Ordinary Elves | 20 | 10 | 30 | 25% |",
+          "| High Elves | 12 | 6 | 18 | 15% |",
+          "| Dwarves | 12 | 6 | 18 | 15% |",
+          "| Gnomes | 12 | 6 | 18 | 15% |",
+          "| **Total** | **80** | **40** | **120** | **100%** |"
+        ]
+      },
+      "values": [
+        {
+          "people": "Humans",
+          "territorial": 24,
+          "community": 12,
+          "total": 36,
+          "share": 30
+        },
+        {
+          "people": "Ordinary Elves",
+          "territorial": 20,
+          "community": 10,
+          "total": 30,
+          "share": 25
+        },
+        {
+          "people": "High Elves",
+          "territorial": 12,
+          "community": 6,
+          "total": 18,
+          "share": 15
+        },
+        {
+          "people": "Dwarves",
+          "territorial": 12,
+          "community": 6,
+          "total": 18,
+          "share": 15
+        },
+        {
+          "people": "Gnomes",
+          "territorial": 12,
+          "community": 6,
+          "total": 18,
+          "share": 15
+        }
+      ],
+      "limitations": "Seats not population shares or political parties. Archon outside 120 voting seats."
+    },
+    {
+      "id": "AS-IV02",
+      "placement": "Government / Civilian administration",
+      "kind": "constitutional institutional diagram",
+      "sources": [
+        {
+          "path": "src/content/articles/matriarch-council.md",
+          "blob": "f754515aee60b8ea5ec8d17dea604f8117aa428e",
+          "passage": "The Archon, a female High Elf, presides over the Council. The Council authorises war and approves national defence resources; the Archon represents its authority without holding a military commission by virtue of her office. The Archon is elected by the Council with at least 80 affirmative votes from its 120 ordinary seats. She serves a renewable twelve-year term, limited to two consecutive terms. She presides, coordinates the execution of Council decisions and represents the state, but has no ordinary vote, casting vote or unilateral legislative veto. The Council retains legislative authority, approval of public expenditure and authorisation of war."
+        },
+        {
+          "path": "src/content/articles/archonian-civilian-government.md",
+          "blob": "c105f71f9aa1248c8a68d895ba9cfdc8b930dc9c",
+          "passage": "The **civilian government of the Archon Sphere** implements national policy through a permanent professional administrative establishment. The [Matriarch Council](/Galatonia/articles/matriarch-council/) determines legislation, national policy and expenditure; the Archon coordinates execution and represents the state. Neither departmental officials nor the Secretariat exercise independent sovereign authority."
+        },
+        {
+          "path": "src/content/articles/archonian-civilian-government.md",
+          "blob": "c105f71f9aa1248c8a68d895ba9cfdc8b930dc9c",
+          "passage": "The Executive Secretariat operates under the Office of the Archon. It coordinates departments, assists policy preparation, monitors implementation, maintains executive records, manages government communications and reports to the Council. The Chief Secretary is the Archon's principal civilian administrative adviser and coordinates the professional administration without superseding departmental statutory responsibilities."
+        },
+        {
+          "path": "src/content/articles/archonian-judiciary.md",
+          "blob": "21cdc97806a421afff5e98aa7fbf1a44360ed17f",
+          "passage": "The **Archonian judiciary** is the independent unified national court system of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It culminates in a Supreme Court with authority over ordinary appeals and constitutional interpretation. Courts exercise adjudicative authority distinct from the legislative functions of the [Matriarch Council](/Galatonia/articles/matriarch-council/) and the executive responsibilities of the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/)."
+        },
+        {
+          "path": "src/content/articles/archonian-judiciary.md",
+          "blob": "21cdc97806a421afff5e98aa7fbf1a44360ed17f",
+          "passage": "The Supreme Court interprets the constitution, reviews government action against constitutional requirements and enforces constitutional protections. The Council retains legislative authority and its established constitutional voting thresholds; judicial review concerns the conformity of government action with the constitution rather than the transfer of legislative power to judges. Under the [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/), citizens and other persons possessing applicable legal rights may challenge unlawful government action. Courts may provide remedies within their lawful jurisdiction, including release from unlawful detention, compensation where legally justified and cessation of unlawful administrative action. Judicial oversight is retained during emergencies; the Supreme Court's existing constitutional voting thresholds remain unchanged."
+        }
+      ],
+      "nodes": [
+        [
+          "Matriarch Council",
+          "Legislation, national policy, expenditure, war authorisation"
+        ],
+        [
+          "Archon",
+          "Presiding office; coordinates implementation; no ordinary or casting vote"
+        ],
+        [
+          "Executive Secretariat",
+          "Chief Secretary; professional administrative coordination"
+        ],
+        [
+          "Eleven principal departments",
+          "Implementation through professional civil service"
+        ],
+        [
+          "Independent judiciary",
+          "Constitutional review and adjudication; not subordinate to executive"
+        ]
+      ],
+      "edges": [
+        [
+          "Matriarch Council",
+          "Archon",
+          "elects; at least 80 votes"
+        ],
+        [
+          "Archon",
+          "Executive Secretariat",
+          "coordinates"
+        ],
+        [
+          "Executive Secretariat",
+          "Eleven principal departments",
+          "administrative coordination"
+        ]
+      ],
+      "limitations": "Judiciary shown separately; not a complete constitutional hierarchy."
+    },
+    {
+      "id": "AS-IV03",
+      "placement": "Geography / Regions and settlements",
+      "kind": "regional identities and selected settlements tables",
+      "source": {
+        "path": "src/content/articles/archon-territories.md",
+        "blob": "8366e078beafafc6762edbb3edcfd7fae2164b5b",
+        "tables": [
+          [
+            "| Region | Principal characteristics |",
+            "| --- | --- |",
+            "| Northern frontier | Deep forests, forestry, historical Loretician conflicts and frontier settlements. |",
+            "| Central heartland | Rolling hills, agricultural plains, established cities and administrative centres. |",
+            "| Western waterways | River commerce, inland transport and trade with Misan. |",
+            "| Eastern highlands | Mountainous settlements, industrial activity and Gnomish commercial influence. |",
+            "| Southern territories | Agricultural communities, overland commerce and connections with Algonia and Mesomaic territories. |"
+          ],
+          [
+            "| Settlement | Region | Principal identity |",
+            "| --- | --- | --- |",
+            "| [Fornstein](/Galatonia/articles/fornstein/) | National Capital Territory | Government, scholarship and national commerce |",
+            "| [Rosenfeld](/Galatonia/articles/rosenfeld/) | Central heartland | Historic revolutionary city and centre of remembrance |",
+            "| [Richvern](/Galatonia/articles/richvern/) | Central heartland | Academic and professional education |",
+            "| [Northgarde](/Galatonia/articles/northgarde/) | Northern frontier | Historic fortified city and forestry centre |",
+            "| [Valdren](/Galatonia/articles/valdren/) | Northern frontier | Timber processing and woodland commerce |",
+            "| [Westmere](/Galatonia/articles/westmere/) | Western waterways | River commerce and regional aviation |",
+            "| [Stillbank](/Galatonia/articles/stillbank/) | Western waterways | Inland port and shipbuilding |",
+            "| [Eisenbruck](/Galatonia/articles/eisenbruck/) | Eastern highlands | Railway engineering and heavy industry |",
+            "| [Velstara](/Galatonia/articles/velstara/) | Eastern highlands | Precision engineering and Gnomish trade |",
+            "| [Marenthal](/Galatonia/articles/marenthal/) | Southern territories | Agricultural markets and food processing |",
+            "| [Calden](/Galatonia/articles/calden/) | Southern territories | Overland trade with Algonia |"
+          ]
+        ]
+      },
+      "limitations": "Five descriptive regions, not legal divisions. Eleven settlements, not population-ranked or exhaustive. No coordinates."
+    },
+    {
+      "id": "AS-IV04",
+      "placement": "History",
+      "kind": "selected historical chronology table",
+      "source": {
+        "path": "src/data/timeline.json",
+        "blob": "76b205bb4cc583c5b051d2530cda2354e21fa428"
+      },
+      "events": [
+        {
+          "id": "event-076",
+          "date": "311–375 A.Di.",
+          "title": "The Formation of the Arkos Empire",
+          "description": "High Elven dynasties consolidate several Daelilai successor territories into the Arkos Empire.\n\nThe Empire develops a hierarchical political system centred upon High Elven aristocratic authority.\n\nOrdinary Elves, Humans, Gnomes and Dwarves occupy unequal positions within its institutions.\n\nFormal racial privilege becomes an enduring source of political instability."
+        },
+        {
+          "id": "event-082",
+          "date": "376–430 A.Di.",
+          "title": "The First Arkos Civil War",
+          "description": "Disputes over taxation, racial privilege and political authority develop into armed conflict.\n\nThe imperial hierarchy survives, but the war exposes deep institutional weaknesses.\n\nThe grievances remain unresolved."
+        },
+        {
+          "id": "event-100",
+          "date": "686–720 A.Di.",
+          "title": "The Second Arkos Civil War",
+          "description": "Renewed disputes over taxation, political authority and racial privilege destabilise the Arkos Empire.\n\nThe imperial order survives, but Human opposition and broader dissatisfaction continue increasing.\n\nThe war contributes to the long decline of the Empire's caste-based political institutions."
+        },
+        {
+          "id": "event-114",
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "description": "Armed revolt erupts across the Empire.\n\nHuman communities form an important part of the opposition, supported by Gnomish, Dwarven and Elven reformist interests.\n\nAlgonian advisers assist selected Human enclaves.\n\nThe conflict destroys the existing imperial political order."
+        },
+        {
+          "id": "event-115",
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "description": "Representatives negotiate a new constitutional arrangement.\n\nFormal racial caste privileges are abolished, and broader political participation is recognised.\n\nThe highest office nevertheless remains reserved for a female High Elf.\n\nThe settlement establishes the constitutional foundations of the Archon Sphere."
+        },
+        {
+          "id": "event-116",
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "description": "The Archon Sphere replaces the Arkos Empire.\n\nIts political system centres upon a multiracial Matriarch Council under a female High Elven Archon.\n\nHumans, Gnomes, Dwarves and Elves gain broader opportunities for political participation.\n\nThe Sphere becomes one of the continent's principal powers."
+        },
+        {
+          "id": "event-117",
+          "date": "853–900 A.Di.",
+          "title": "The First Archonal Reforms",
+          "description": "The new government reorganises its administration and incorporates formerly subordinate populations into the constitutional order.\n\nHuman representatives gain greater influence.\n\nDwarven and Gnomish communities strengthen their positions within the economy and political institutions.\n\nAlgonia develops increasingly close diplomatic relations with the Sphere."
+        },
+        {
+          "id": "event-126",
+          "date": "1001–1040 A.Di.",
+          "title": "The Loretician–Archon Frontier Disputes",
+          "description": "Territorial disagreements increase between the Loretician Empire and Archon Sphere.\n\nTheir competing political interests and unresolved border questions establish the foundations of a prolonged rivalry."
+        },
+        {
+          "id": "event-131",
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "description": "Gnomish inventors develop gunpowder.\n\nThe discovery offers applications in mining, construction, excavation and warfare.\n\nIndependent enterprises begin investigating its potential.\n\nThe Cradle's decentralised political structure prevents any single authority from exercising exclusive control over the technology.\n\nGunpowder becomes one of the most consequential inventions in recorded history."
+        },
+        {
+          "id": "event-140",
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "description": "War erupts between the Loretician Empire and Archon Sphere.\n\nBoth powers employ increasingly sophisticated gunpowder artillery and industrial manufacturing.\n\nThe conflict demonstrates the growing importance of logistics, fortifications and production capacity.\n\nNeither side achieves a decisive victory.\n\nA negotiated settlement ends the fighting in 1282 A.Di., but the underlying rivalry remains unresolved."
+        },
+        {
+          "id": "event-167",
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "description": "War erupts between the Loretician Empire and Archon Sphere.\n\nBoth powers mobilise modern industrial armies equipped with increasingly sophisticated firearms, artillery and mechanical transport.\n\nIndustrial production, transportation networks and the ability to sustain prolonged military operations become central to the conflict.\n\nThe Cradle, Dwarven city-states and Mermaid powers observe the war closely without becoming principal belligerents."
+        },
+        {
+          "id": "event-174",
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "description": "The Second Loretician–Archon War ends through an armistice.\n\nBoth powers emerge militarily exhausted and politically dissatisfied.\n\nThe conflict transforms military planning throughout the known world.\n\nThe underlying rivalry remains unresolved."
+        },
+        {
+          "id": "event-175",
+          "date": "1621–1640 A.Di.",
+          "title": "The Reconstruction of Continental Industry",
+          "description": "The former belligerents begin rebuilding damaged infrastructure and reorganising their military establishments.\n\nWartime innovations increasingly enter civilian production.\n\nDwarven manufacturers expand their work in engines, industrial machinery and armaments.\n\nGnomish enterprises investigate new applications for communications, transportation and mechanical technology."
+        },
+        {
+          "id": "event-177",
+          "date": "1641–1665 A.Di.",
+          "title": "The Expansion of Civilian Mechanisation",
+          "description": "Automobiles, electrical infrastructure and radio communications become increasingly widespread.\n\nIndustrial manufacturing improves the availability of machinery and consumer goods.\n\nRailways and road networks strengthen commercial connections between major settlements.\n\nTechnological development increasingly transforms everyday life."
+        },
+        {
+          "id": "event-184",
+          "date": "1701–1720 A.Di.",
+          "title": "The Expansion of Modern Industry",
+          "description": "Mass production and increasingly sophisticated manufacturing systems transform the economies of the known world.\n\nRailways, automobiles, electrical systems and communications networks become more widespread.\n\nDwarven city-states remain important centres of mechanical engineering and metallurgy.\n\nGnomish enterprises continue pursuing innovation through competition and specialist cooperation.\n\nThe principal continental powers invest in industrial infrastructure and military modernisation.\n\nAquatic societies adopt selected technologies according to their geographical and political circumstances."
+        },
+        {
+          "id": "event-195",
+          "date": "1756–1761 A.Di.",
+          "title": "The Intensification of Strategic Competition",
+          "description": "International rivalries increasingly influence military planning, industrial investment and diplomacy.\n\nThe Loretician Empire and Archon Sphere remain wary of one another.\n\nMisan balances its commercial interests against regional security concerns.\n\nAlgonia maintains close relationships with the Archon Sphere and Dwarven city-states while continuing its opposition to Gnomish systems of Human subordination.\n\nThe Cradle Parliament coordinates common interests through specialist Blocs."
+        }
+      ],
+      "limitations": "Exact event labels and dates. 1612 war outbreak and 1620 armistice separate."
+    },
+    {
+      "id": "AS-IV05",
+      "placement": "Economy",
+      "kind": "civilian manufacturing catalogue",
+      "source": {
+        "path": "src/content/articles/archonian-manufacturing-enterprises.md",
+        "blob": "3f781b2790133fedd001463cc764cc91e77e4296",
+        "table": [
+          "| Enterprise | Founded (A.Di.) | Principal industry | Civilian product categories |",
+          "| --- | ---: | --- | --- |",
+          "| [Orlenschau Optical Company](/Galatonia/articles/orlenschau-optical-company/) | 1516 | Optical instruments and lenses | Surveying, academic observation, civilian navigation, optical assemblies and inspection instruments. |",
+          "| [Brannock Textile Cooperative](/Galatonia/articles/brannock-textile-cooperative/) | 1547 | Clothing, canvas and personal equipment | Working clothing, durable fabrics, cloth, canvas goods, socks and fabric personal equipment. |",
+          "| [Drevik Commercial Motors](/Galatonia/articles/drevik-commercial-motors/) | 1604 | Utility vehicles and freight transport | Utility automobiles, cargo lorries and workshop vehicles. |",
+          "| [Halden & Rusk Electrical](/Galatonia/articles/halden-and-rusk-electrical/) | 1638 | Radio and electrical equipment | Electrical fittings, commercial instruments, radio receivers and communications equipment. |",
+          "| [Alderwick Energy Instruments](/Galatonia/articles/alderwick-energy-instruments/) | 1652 | Mana containers and industrial regulators | Artificial mana containers, industrial measurement and flow-regulation equipment. |",
+          "| [Miravell Inscription Laboratories](/Galatonia/articles/miravell-inscription-laboratories/) | 1674 | Inked components and Aux equipment | Commercial inscribed components and qualified Aux equipment for industrial and institutional customers. |"
+        ]
+      },
+      "limitations": "No output rankings, revenue, market shares or invented factory locations."
+    },
+    {
+      "id": "AS-IV06",
+      "placement": "Geography",
+      "kind": "authoritative atlas reference",
+      "sources": [
+        {
+          "path": "src/content/articles/atlas-of-the-known-world.md",
+          "blob": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+          "passage": "The Archon Sphere occupies the central continental region and is landlocked. The Mesomaic buffer zone and mainland coastal possessions lie between the Sphere and the southern ocean."
+        }
+      ],
+      "limitations": "Existing atlas link only; no new geometry. Actual map image only if exact approved asset is identified and separately authorised."
+    },
+    {
+      "id": "AS-IV07",
+      "placement": "Government / Civilian administration",
+      "kind": "eleven department reference table",
+      "source": {
+        "path": "src/content/articles/archonian-civilian-government.md",
+        "blob": "c105f71f9aa1248c8a68d895ba9cfdc8b930dc9c",
+        "table": [
+          "| Department | Responsibilities |",
+          "| --- | --- |",
+          "| Home Affairs | Citizenship, civil registration, domestic administration and policing. |",
+          "| Treasury | Taxation, national revenue, expenditure and financial regulation. |",
+          "| Foreign Affairs | Diplomacy, treaties and international representation. |",
+          "| Justice | Legal administration, public prosecution and correctional institutions; adjudication is distinct. |",
+          "| Commerce and Industry | Trade, manufacturing, business regulation and industrial development. |",
+          "| Agriculture and Resources | Food production, forestry, mining and resource management. |",
+          "| Public Works | Infrastructure, roads, bridges, waterways and public construction. |",
+          "| Education and Scholarship | Schools, universities, academic standards and historical preservation. |",
+          "| Health and Welfare | Healthcare, public sanitation, social assistance and civilian healing services. |",
+          "| Labour and Employment | Working conditions, employment standards and industrial relations. |",
+          "| Science and Advancement | Scientific and magical research, technological innovation and national research programmes. |"
+        ]
+      },
+      "limitations": "Contemporary responsibilities only; judicial adjudication distinct."
+    }
+  ]
+}
