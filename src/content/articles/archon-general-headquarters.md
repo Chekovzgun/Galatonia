@@ -45,7 +45,7 @@ related:
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
-Its responsibilities extend beyond the management of the land forces. General Headquarters serves as a point of coordination between the different service branches of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
+Its responsibilities extend beyond the management of the land forces. General Headquarters serves as a point of coordination between the service branches of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
 
 ## Origins and institutional development
 

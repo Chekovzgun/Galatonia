@@ -141,4 +141,4 @@ Further detail on military recognition appears in [Archon Formation Honours](/Ga
 
 ## Selected formation histories
 
-Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/).
+Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/) and [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/).

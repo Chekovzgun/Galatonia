@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 126,
-  "articlesRemaining": 308,
+  "articlesFullyReviewed": 135,
+  "articlesRemaining": 299,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -552,17 +552,26 @@
           "id": "ER08.3",
           "title": "Non-Archonian equipment and specialist institutions",
           "articles": 9,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-3-review.json",
           "sourceReviewedArticles": 9,
           "sourceChanges": 5,
-          "retainedPassages": 5
+          "retainedPassages": 5,
+          "head": "36d3aa8cca240f749056ea79163600daab80eda4",
+          "ci": 387,
+          "runId": 48912788728,
+          "visualArtifactId": 16590525645,
+          "acceptedArticles": 9
         },
         {
           "id": "ER08.4",
           "title": "Archon Armed Forces flagship and service institutions",
           "articles": 6,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-4-review.json",
+          "sourceReviewedArticles": 6,
+          "sourceChanges": 4,
+          "retainedPassages": 4
         },
         {
           "id": "ER08.5",
@@ -638,7 +647,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 12
+      "acceptedArticles": 21
     },
     {
       "id": "ER09",
@@ -672,8 +681,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.3 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER07 and ER08.1–ER08.2 accepted; ER08.3 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 135,
-  "articlesEdited": 122
+  "approvalGate": "Verify ER08.4 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER07 and ER08.1–ER08.3 accepted; ER08.4 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 141,
+  "articlesEdited": 126
 }

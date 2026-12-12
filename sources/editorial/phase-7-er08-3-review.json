@@ -814,5 +814,16 @@
       "assessment": "Retain separate procurement, communal defence, specialist authority and autonomous Matriarchies; no technical changes."
     }
   ],
-  "limitations": "Original complete transcripts not independently recovered; original ledger and withheld claims unchanged. Four articles retained verbatim. Exact-head CI and rendered acceptance pending."
+  "limitations": "Original complete transcripts not independently recovered; original ledger and withheld claims unchanged. Four articles retained verbatim. Exact-head CI and rendered acceptance pending.",
+  "acceptance": {
+    "head": "36d3aa8cca240f749056ea79163600daab80eda4",
+    "ci": 387,
+    "runId": 48912788728,
+    "visualArtifactId": 16590525645,
+    "screenshots": 72,
+    "directlyInspected": 72,
+    "articles": 9,
+    "automatedBrowserChecks": "passed",
+    "note": "18 default views inspected in preceding session; remaining 54 inspected in six scaled contact sheets this session. Both themes, 1440px and 390px, default and expanded. ZIP SHA-256 verified against GitHub digest cc1071db008c8bbe2698ab66a41b52f741cf8fdf300436729db2ca5a403bec42. No blocking layout defects observed at contact-sheet scale; full resolution archived."
+  }
 }
