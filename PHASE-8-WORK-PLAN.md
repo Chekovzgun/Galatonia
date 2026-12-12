@@ -53,3 +53,22 @@ Asset lifecycle: proposed -> concept -> canon review -> author approved -> integ
 One consolidated commit per approved bounded package. Draft PR until explicit release approval. Verify exact-head prior CI before advancing; failures repaired without weakening assertions. Separate planning from implementation and visual acceptance. Require source mappings and canon pass/fail; preserve Phase VII rubric (90/100 target, no critical defects), no automated scores. Desktop/mobile screenshots both themes, actual inspection recorded; test captions, layout, load performance, table facts, links, anchors, no-JavaScript content, accessibility, full roster. Production only after explicit approval, successful exact-head CI, merge and verified push deployment. No AS07–AS10 resumption.
 
 EM01: framework committed pending exact-head CI; no public article, asset, validation or canonical source modifications. Next: EM02 proposal after validation; reconstructing immutable flagship requires explicit narrowly scoped change control before source editing.
+
+
+---
+
+# EM02 — National presentation prototype (Option C)
+
+Author approved 12 December 2026. Previous exact-head CI #418 completed successfully (48975618945). EM01 baseline aeefa8c94af2e47bcdd12b2a1bf06d4d6cdc96c2.
+
+Archon Sphere only: retain all six existing infobox fields and add sixteen source-linked facts (22 total); preserve original order, prose, anchors, TOC, figure metadata, related links and existing progressive disclosure. Existing source article status unchanged. Reusable national-profile component uses explicit opt-in configuration; no other polity affected. Regional atlas link uses the existing atlas article rather than inventing map geometry. Extended profile opens on desktop, is initially collapsed on mobile with native disclosure, remains open without JavaScript, and is expanded for printing. Original parchment and dark theme tokens retained.
+
+No approved new visual assets yet: media array empty; no visible placeholders or fabricated flags, national symbols, demographics, statistics or landmarks. Contextual figure placement, charts, galleries and major article restructuring remain staged for EM03–EM06; existing illustration and navigation components remain intact. New unit test checks original corpus and explicit source evidence; additive browser validation captures 20 screenshots at five widths in both themes and tests no-JavaScript, source links and non-pilot exclusion. Existing regression assertions are unchanged. CI and actual screenshot inspection remain required before acceptance. AS07–AS10 paused; no deployment or merge authorised.
+
+## CI #419 corrective follow-up
+
+Exact head b3d0cb44c380ebe546df81f75c9d57dd9f9dc77f failed in check-reading-browser.mjs:118 (22 !== 6), because the added definition lists matched the legacy fact-panel selector. Existing six facts and their original markup remain unchanged. The supplementary profile uses four native, accessible labelled tables with row headers, source links and the same sixteen facts. New EM02 assertions verify original definition count and all supplemental table rows separately in both JS and no-JS configurations; wait for profile enhancement before testing disclosure. No legacy tests changed. Screenshot artifacts were skipped on #419, so no rendered acceptance claimed. Require fresh exact-head CI and actual evidence inspection before EM03. Author's EM03 Option C approval recorded; no flagship source editing until EM02 acceptance.
+
+## CI #420 corrective follow-up
+
+Exact head 97145a3167b12bcf6b96722e7de592e755874577 passed the prior reading-mode assertion and subsequent browser checks until the existing ER11 protected-tree assertion rejected the newly added Phase VIII review file under sources/editorial/. Relocated this complete review record into the root Phase VIII work plan, outside the protected source tree. No legacy assertion, article, protected source, data or asset changed. Fresh exact-head CI and rendered acceptance remain mandatory.
