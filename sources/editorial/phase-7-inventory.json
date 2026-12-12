@@ -482,8 +482,8 @@
       "originPackage": "E01 A09.2-armour",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "archon-artillery-battalion",
@@ -818,7 +818,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -1046,7 +1046,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -3038,8 +3038,8 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "fa-33-iron-hull",
@@ -3050,8 +3050,8 @@
       "originPackage": "AF03 — domestic vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "fa-42-boars",
@@ -3062,8 +3062,8 @@
       "originPackage": "AF03 — domestic vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "fa-97-pattern-landship",
@@ -3074,8 +3074,8 @@
       "originPackage": "AF03 — domestic vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "fa-97a",
@@ -3086,8 +3086,8 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "fa-97b",
@@ -3098,8 +3098,8 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "fa-97c",
@@ -3110,8 +3110,8 @@
       "originPackage": "AF03 — domestic vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "faith-magic",
@@ -3134,8 +3134,8 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "fc-24-stoneback",
@@ -3146,8 +3146,8 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "fc-51-courier",
@@ -3158,8 +3158,8 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "ferida-korilane",
@@ -3278,8 +3278,8 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "fx-16-lantern",
@@ -3290,8 +3290,8 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "fx-21-atlas",
@@ -3302,8 +3302,8 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
       "id": "galatonia-in-1762",
@@ -3722,7 +3722,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -3734,7 +3734,7 @@
       "originPackage": "AF04 — supplementary artillery",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -3746,7 +3746,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -3758,7 +3758,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -3770,7 +3770,7 @@
       "originPackage": "AF04 — supplementary artillery",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -3782,7 +3782,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -3794,7 +3794,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -3806,7 +3806,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -3818,7 +3818,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -3830,7 +3830,7 @@
       "originPackage": "AF04 — supplementary artillery",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -3842,7 +3842,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -3854,7 +3854,7 @@
       "originPackage": "AF04 — supplementary artillery",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
@@ -4562,7 +4562,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {

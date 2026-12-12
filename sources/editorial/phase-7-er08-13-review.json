@@ -922,5 +922,16 @@
       "assessment": "Direct parent-blob checks matched the three recorded immutable hashes, including Ka12 RICA. No pilot source or presentation component modified."
     }
   ],
-  "limitations": "Original complete discussion transcripts and original illustrations not independently recovered; retained existing provenance qualifications. Fourteen articles retained verbatim; one nontechnical cross-reference wording change in the general catalogue. 49 directly applicable literal and regular-expression assertions checked. Full exact-head CI and rendered acceptance required."
+  "limitations": "Original complete discussion transcripts and original illustrations not independently recovered; retained existing provenance qualifications. Fourteen articles retained verbatim; one nontechnical cross-reference wording change in the general catalogue. 49 directly applicable literal and regular-expression assertions checked. Full exact-head CI and rendered acceptance required.",
+  "acceptance": {
+    "head": "302f0c0f986c2e0374924095c54adbb52bbd0221",
+    "ci": 397,
+    "runId": 48933388375,
+    "visualArtifactId": 16599586604,
+    "screenshots": 120,
+    "directlyInspected": 120,
+    "articles": 15,
+    "automatedBrowserChecks": "passed",
+    "note": "Prior session retrieved the exact-head archive, verified SHA-256 f8dff07036e9fa0833e59191ebf121dc0fbf06f6b62cddeb8309ab0c28fced64 and inspected all 120 default and expanded views at 1440px and 390px in light and dark. No blocking layout defects apparent at contact-sheet scale; no claim of independent manual interaction testing."
+  }
 }

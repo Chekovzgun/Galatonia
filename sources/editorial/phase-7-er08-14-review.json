@@ -1,0 +1,874 @@
+{
+  "package": "ER08.14",
+  "option": "C",
+  "parent": "302f0c0f986c2e0374924095c54adbb52bbd0221",
+  "approvedScope": [
+    "archon-armoured-vehicles",
+    "fa-18-rampart",
+    "fa-33-iron-hull",
+    "fa-42-boars",
+    "fa-97-pattern-landship",
+    "fa-97a",
+    "fa-97b",
+    "fa-97c",
+    "fc-12-reed",
+    "fc-24-stoneback",
+    "fc-51-courier",
+    "fx-08-feather",
+    "fx-16-lantern",
+    "fx-21-atlas"
+  ],
+  "articleCount": 14,
+  "articlesEdited": 9,
+  "passageCount": 9,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 4,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "archon-armoured-vehicles",
+      "path": "src/content/articles/archon-armoured-vehicles.md",
+      "baselineBlob": "7dcc287c9f15a9858681bed8b9e4ce7262fe383e",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-equipment",
+          "military-transport-and-mechanisation",
+          "archon-armed-forces",
+          "archon-regiment",
+          "archon-infantry-doctrine",
+          "gnomish-military-golems",
+          "archon-armoured-battalion",
+          "fa-97-pattern-landship",
+          "fa-33-iron-hull",
+          "fa-42-boars",
+          "fa-97c",
+          "fa-97a",
+          "fa-18-rampart",
+          "fa-97b",
+          "fc-12-reed",
+          "fc-24-stoneback",
+          "fc-51-courier",
+          "fx-08-feather",
+          "fx-16-lantern",
+          "fx-21-atlas",
+          "archon-military-manufacturers",
+          "ferida-korilane"
+        ],
+        "workPackage": "E01 A09.2-armour",
+        "sources": [
+          {
+            "source": "Author's A09.2 account and continuation",
+            "decision": "Loretician Vaelthirs develop from failed Golem imitation and tracked vehicles; Archon provisionally allied with War Munition Bloc; proceed with indigenous conventional tracked vehicles consistent with infantry-first tradition."
+          },
+          {
+            "source": "Master chronology and existing Archon engineering articles",
+            "decision": "Preserve 1617 introduction, 1620 armistice, 1686–1700 debates, 1721–1740 modernisation; conventional engineering and selective magical integration."
+          },
+          {
+            "source": "Delegated creative discretion",
+            "decision": "Tracked Fighting Carriage (TFC) term and postwar indigenous industry, crewed rather than remote-controlled; broad vehicle categories."
+          },
+          {
+            "source": "Author's explicit nomenclature correction, current conversation",
+            "decision": "All Archon armoured vehicles receive the F designation; the previously proposed TFC designation is superseded. No expansion of F or model numbers established."
+          },
+          {
+            "source": "Author's AF03 armoured vehicle design direction, current conversation",
+            "decision": "Many Archon tanks resemble late Great War era vehicles, reflecting infantry-focused approach; most vehicle field guns for anti-personnel work, cannon-equipped variants short-range and short-barrelled. Real-world visual comparison translated into in-universe early industrial-war terminology. No specific models, calibre, range figures or mechanical designs inferred."
+          },
+          {
+            "source": "Author's explicit AF03 designation system, current conversation",
+            "decision": "Fa standard core domestically produced tanks; Fc foreign-procured tanks filling niches or specialised formations; Fx experimental armoured vehicles not widely adopted but still fielded in specialised roles. Preserve exact case and distinctions; no letter etymologies or unapproved codes assigned."
+          }
+        ],
+        "withheld": [
+          "Specific indigenous introduction date, manufacturers, named vehicle models, crew sizes, armour or weapon specifications, vehicle inventories, and armoured or artillery battalion personnel establishments. No master timeline changes. Individual F model identifiers and the meaning of F are unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [
+        "event-167",
+        "event-171",
+        "event-182",
+        "event-186"
+      ],
+      "withheld": [
+        "Specific indigenous introduction date, manufacturers, named vehicle models, crew sizes, armour or weapon specifications, vehicle inventories, and armoured or artillery battalion personnel establishments. No master timeline changes. Individual F model identifiers and the meaning of F are unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing historical and institutional qualifications preserved."
+    },
+    {
+      "id": "fa-18-rampart",
+      "path": "src/content/articles/fa-18-rampart.md",
+      "baselineBlob": "bae930df8de9ccfb866f26ea96076681dd13807e",
+      "passages": [
+        {
+          "before": ". A compact, broad-fronted domestic infantry-support vehicle and the conceptual predecessor of the Fa-42 Boars.",
+          "after": ". It is a compact, broad-fronted domestic infantry-support vehicle and the conceptual predecessor of the Fa-42 Boars.",
+          "originalLine": 22,
+          "rationale": "Convert the introductory sentence fragment into a grammatical sentence; retain every descriptive and historical qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armoured-vehicles",
+          "archon-military-equipment",
+          "archon-land-forces",
+          "fa-42-boars"
+        ],
+        "workPackage": "AF03 — expanded vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+            "decision": "New fictional model Fa-18 Rampart, production 1678–1716, broad nominal catalogue characteristics and history. A compact, broad-fronted domestic infantry-support vehicle and the conceptual predecessor of the Fa-42 Boars."
+          },
+          {
+            "source": "Existing armoured vehicle tradition and respective supplier lore",
+            "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; existing descriptions, specifications, dates and attributions retained."
+    },
+    {
+      "id": "fa-33-iron-hull",
+      "path": "src/content/articles/fa-33-iron-hull.md",
+      "baselineBlob": "05c57f488ca0d5f50ff93de5ca15108be9d20daf",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-equipment",
+          "archon-armoured-vehicles",
+          "archon-land-forces"
+        ],
+        "workPackage": "AF03 — domestic vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's explicit vehicle descriptions, current conversation",
+            "decision": "Mainstay Fa-33 Iron Hull; Sherman-like visual character, heavily shortened main cannon and lower overall height. Real-world visual comparison paraphrased in public in-universe prose."
+          },
+          {
+            "source": "Established AF03 designation system and historical chronology",
+            "decision": "First tank means first indigenous Archon tank, consistent with earlier Loretician first in 1617. Fa-97c direct modernisation; no sequence or shared design ancestry inferred for Fa-33 and Fa-42."
+          },
+          {
+            "source": "Author's current delegation to assign production dates and specifications",
+            "decision": "New proposed production period 1732–present, nominal crew, mass, dimensions, road speed and general armament classification; preserve author's established appearance and role."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing historical and institutional qualifications preserved."
+    },
+    {
+      "id": "fa-42-boars",
+      "path": "src/content/articles/fa-42-boars.md",
+      "baselineBlob": "59cd33291770246dbb5c7e48eb9cc0af09d14b7a",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-equipment",
+          "archon-armoured-vehicles",
+          "archon-land-forces",
+          "fa-18-rampart"
+        ],
+        "workPackage": "AF03 — domestic vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's explicit vehicle descriptions, current conversation",
+            "decision": "Mainstay Fa-42 Boars; stout vehicle, two machine guns on either side and flat shield-like front. Exact phrase preserved; no total weapon count inferred."
+          },
+          {
+            "source": "Established AF03 designation system and historical chronology",
+            "decision": "First tank means first indigenous Archon tank, consistent with earlier Loretician first in 1617. Fa-97c direct modernisation; no sequence or shared design ancestry inferred for Fa-33 and Fa-42."
+          },
+          {
+            "source": "Author's current delegation to assign production dates and specifications",
+            "decision": "New proposed production period 1738–present, nominal crew, mass, dimensions, road speed and general armament classification; preserve author's established appearance and role."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing historical and institutional qualifications preserved."
+    },
+    {
+      "id": "fa-97-pattern-landship",
+      "path": "src/content/articles/fa-97-pattern-landship.md",
+      "baselineBlob": "e21e77d39f2b4722e19bdf48c1508c6e5e5a6fd6",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-equipment",
+          "archon-armoured-vehicles",
+          "archon-land-forces",
+          "fa-97c",
+          "fa-97a",
+          "levina-lorkurt"
+        ],
+        "workPackage": "AF03 — domestic vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's explicit vehicle descriptions, current conversation",
+            "decision": "First Archon tank; designer Dr. Levina Lorkurt, Elven Matriarch at Fornstein University of Science; Fornstein capital; two tracks, central box hull, front and side machine guns, sloped armour, exposed rear engine."
+          },
+          {
+            "source": "Established AF03 designation system and historical chronology",
+            "decision": "First tank means first indigenous Archon tank, consistent with earlier Loretician first in 1617. Fa-97c direct modernisation; no sequence or shared design ancestry inferred for Fa-33 and Fa-42."
+          },
+          {
+            "source": "Author's current delegation to assign production dates and specifications",
+            "decision": "New proposed production period 1623–1646, nominal crew, mass, dimensions, road speed and general armament classification; preserve author's established appearance and role."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing historical and institutional qualifications preserved."
+    },
+    {
+      "id": "fa-97a",
+      "path": "src/content/articles/fa-97a.md",
+      "baselineBlob": "5ad0d1888e3a87dd249d98dc9f3aeefa862b0153",
+      "passages": [
+        {
+          "before": ". The first substantial refinement of the Pattern Landship, with an enclosed engine and improved accommodations for its crew.",
+          "after": ". It was the first substantial refinement of the Pattern Landship, with an enclosed engine and improved accommodations for its crew.",
+          "originalLine": 23,
+          "rationale": "Convert the introductory sentence fragment into a grammatical sentence; retain every descriptive and historical qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armoured-vehicles",
+          "archon-military-equipment",
+          "archon-land-forces",
+          "fa-97-pattern-landship",
+          "fa-97b"
+        ],
+        "workPackage": "AF03 — expanded vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+            "decision": "New fictional model Fa-97a, production 1647–1681, broad nominal catalogue characteristics and history. The first substantial refinement of the Pattern Landship, with an enclosed engine and improved accommodations for its crew."
+          },
+          {
+            "source": "Existing armoured vehicle tradition and respective supplier lore",
+            "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; existing descriptions, specifications, dates and attributions retained."
+    },
+    {
+      "id": "fa-97b",
+      "path": "src/content/articles/fa-97b.md",
+      "baselineBlob": "901ade4c54796a3f3b812b8c81174af6b7b4dcbd",
+      "passages": [
+        {
+          "before": ". The intermediate cannon-equipped landship, retaining the protected engine of the Fa-97a.",
+          "after": ". It was the intermediate cannon-equipped landship, retaining the protected engine of the Fa-97a.",
+          "originalLine": 23,
+          "rationale": "Convert the introductory sentence fragment into a grammatical sentence; retain every descriptive and historical qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armoured-vehicles",
+          "archon-military-equipment",
+          "archon-land-forces",
+          "fa-97a",
+          "fa-97c"
+        ],
+        "workPackage": "AF03 — expanded vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+            "decision": "New fictional model Fa-97b, production 1695–1735, broad nominal catalogue characteristics and history. The intermediate cannon-equipped landship, retaining the protected engine of the Fa-97a."
+          },
+          {
+            "source": "Existing armoured vehicle tradition and respective supplier lore",
+            "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; existing descriptions, specifications, dates and attributions retained."
+    },
+    {
+      "id": "fa-97c",
+      "path": "src/content/articles/fa-97c.md",
+      "baselineBlob": "b5115108dae6b2f4f27cea8f8382f95223925873",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-equipment",
+          "archon-armoured-vehicles",
+          "archon-land-forces",
+          "fa-97-pattern-landship",
+          "fa-97b"
+        ],
+        "workPackage": "AF03 — domestic vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's explicit vehicle descriptions, current conversation",
+            "decision": "Mainstay modernised Fa-97 variant, longer cannon, protected engine, accommodation to deploy a Riflemen Team from rear; no unapproved nickname or original-model cannon inferred."
+          },
+          {
+            "source": "Established AF03 designation system and historical chronology",
+            "decision": "First tank means first indigenous Archon tank, consistent with earlier Loretician first in 1617. Fa-97c direct modernisation; no sequence or shared design ancestry inferred for Fa-33 and Fa-42."
+          },
+          {
+            "source": "Author's current delegation to assign production dates and specifications",
+            "decision": "New proposed production period 1744–present, nominal crew, mass, dimensions, road speed and general armament classification; preserve author's established appearance and role."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing historical and institutional qualifications preserved."
+    },
+    {
+      "id": "fc-12-reed",
+      "path": "src/content/articles/fc-12-reed.md",
+      "baselineBlob": "f6d46ac3570aec0c24c45de0950b05126e09fa34",
+      "passages": [
+        {
+          "before": ". Compact Misan-procured tracked tank associated with the Republic's riverland automotive engineering.",
+          "after": ". It is a compact Misan-procured tracked tank associated with the Republic's riverland automotive engineering.",
+          "originalLine": 22,
+          "rationale": "Convert the introductory sentence fragment into a grammatical sentence; retain every descriptive and historical qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armoured-vehicles",
+          "archon-military-equipment",
+          "archon-land-forces"
+        ],
+        "workPackage": "AF03 — expanded vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+            "decision": "New fictional model Fc-12 Reed, archon procurement 1731–1737, broad nominal catalogue characteristics and history. Compact Misan-procured tracked tank associated with the Republic's riverland automotive engineering."
+          },
+          {
+            "source": "Existing armoured vehicle tradition and respective supplier lore",
+            "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; existing descriptions, specifications, dates and attributions retained."
+    },
+    {
+      "id": "fc-24-stoneback",
+      "path": "src/content/articles/fc-24-stoneback.md",
+      "baselineBlob": "754d1fcc1c67d0b820507195e88ae02eb8ab9c00",
+      "passages": [
+        {
+          "before": ". A heavy, robust tank commissioned from Dwarven manufacturers, notable for its substantial hull and industrial workmanship.",
+          "after": ". It is a heavy, robust tank commissioned from Dwarven manufacturers, notable for its substantial hull and industrial workmanship.",
+          "originalLine": 22,
+          "rationale": "Convert the introductory sentence fragment into a grammatical sentence; retain every descriptive and historical qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armoured-vehicles",
+          "archon-military-equipment",
+          "archon-land-forces"
+        ],
+        "workPackage": "AF03 — expanded vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+            "decision": "New fictional model Fc-24 Stoneback, archon procurement 1740–1748, broad nominal catalogue characteristics and history. A heavy, robust tank commissioned from Dwarven manufacturers, notable for its substantial hull and industrial workmanship."
+          },
+          {
+            "source": "Existing armoured vehicle tradition and respective supplier lore",
+            "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; existing descriptions, specifications, dates and attributions retained."
+    },
+    {
+      "id": "fc-51-courier",
+      "path": "src/content/articles/fc-51-courier.md",
+      "baselineBlob": "4f2ef7645534695310524cf64f84afd4fecf0053",
+      "passages": [
+        {
+          "before": ". A small, comparatively mobile armoured vehicle acquired through Algonian procurement channels.",
+          "after": ". It is a small, comparatively mobile armoured vehicle acquired through Algonian procurement channels.",
+          "originalLine": 22,
+          "rationale": "Convert the introductory sentence fragment into a grammatical sentence; retain every descriptive and historical qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armoured-vehicles",
+          "archon-military-equipment",
+          "archon-land-forces"
+        ],
+        "workPackage": "AF03 — expanded vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+            "decision": "New fictional model Fc-51 Courier, archon procurement 1749–1755, broad nominal catalogue characteristics and history. A small, comparatively mobile armoured vehicle acquired through Algonian procurement channels."
+          },
+          {
+            "source": "Existing armoured vehicle tradition and respective supplier lore",
+            "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; existing descriptions, specifications, dates and attributions retained."
+    },
+    {
+      "id": "fx-08-feather",
+      "path": "src/content/articles/fx-08-feather.md",
+      "baselineBlob": "ebdd667aa7a0b9ed273d9e9cddaf886ccd702c8f",
+      "passages": [
+        {
+          "before": ". Experimental armoured vehicle associated with inscription-based weight-reduction research.",
+          "after": ". It is an experimental armoured vehicle associated with inscription-based weight-reduction research.",
+          "originalLine": 21,
+          "rationale": "Convert the introductory sentence fragment into a grammatical sentence; retain every descriptive and historical qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armoured-vehicles",
+          "archon-military-equipment",
+          "archon-land-forces"
+        ],
+        "workPackage": "AF03 — expanded vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+            "decision": "New fictional model Fx-08 Feather, limited production 1742–1746, broad nominal catalogue characteristics and history. Experimental armoured vehicle associated with inscription-based weight-reduction research."
+          },
+          {
+            "source": "Existing armoured vehicle tradition and respective supplier lore",
+            "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; existing descriptions, specifications, dates and attributions retained."
+    },
+    {
+      "id": "fx-16-lantern",
+      "path": "src/content/articles/fx-16-lantern.md",
+      "baselineBlob": "4effc7385e7fc7a47d64eb753794ef036460ad4d",
+      "passages": [
+        {
+          "before": ". An experimental armoured observation and communications vehicle distinguished by its raised compartment.",
+          "after": ". It is an experimental armoured observation and communications vehicle distinguished by its raised compartment.",
+          "originalLine": 21,
+          "rationale": "Convert the introductory sentence fragment into a grammatical sentence; retain every descriptive and historical qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armoured-vehicles",
+          "archon-military-equipment",
+          "archon-land-forces"
+        ],
+        "workPackage": "AF03 — expanded vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+            "decision": "New fictional model Fx-16 Lantern, limited production 1750–1754, broad nominal catalogue characteristics and history. An experimental armoured observation and communications vehicle distinguished by its raised compartment."
+          },
+          {
+            "source": "Existing armoured vehicle tradition and respective supplier lore",
+            "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; existing descriptions, specifications, dates and attributions retained."
+    },
+    {
+      "id": "fx-21-atlas",
+      "path": "src/content/articles/fx-21-atlas.md",
+      "baselineBlob": "7bae99e20d679de478834af4be26200798af53ef",
+      "passages": [
+        {
+          "before": ". A large experimental armoured engineering vehicle with a distinctive broad hull.",
+          "after": ". It is a large experimental armoured engineering vehicle with a distinctive broad hull.",
+          "originalLine": 21,
+          "rationale": "Convert the introductory sentence fragment into a grammatical sentence; retain every descriptive and historical qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armoured-vehicles",
+          "archon-military-equipment",
+          "archon-land-forces"
+        ],
+        "workPackage": "AF03 — expanded vehicle catalogue",
+        "sources": [
+          {
+            "source": "Author's current delegation to develop intermediate, Fc and Fx vehicles",
+            "decision": "New fictional model Fx-21 Atlas, limited production 1756–1760, broad nominal catalogue characteristics and history. A large experimental armoured engineering vehicle with a distinctive broad hull."
+          },
+          {
+            "source": "Existing armoured vehicle tradition and respective supplier lore",
+            "decision": "Fa domestic lineage; Fc commissioned foreign procurements; Fx limited adoption. Misan compact tracked engineering, Dwarven manufacturing and Algonian procurement relationships used without establishing new national mass-production traditions."
+          }
+        ],
+        "withheld": [
+          "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "No exact production quantities, named manufacturers, individual combat histories, detailed internal layouts, armour thicknesses, ammunition specifications, or canonical artwork. Nominal catalogue measurements do not define every variant."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; existing descriptions, specifications, dates and attributions retained."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "302f0c0f986c2e0374924095c54adbb52bbd0221",
+    "ci": 397,
+    "runId": 48933388375,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Historical lineage and terminology",
+      "assessment": "Fa domestic, Fc foreign-procured and Fx experimental distinctions, production and acquisition periods, and established landship and Rampart lineages preserved."
+    },
+    {
+      "topic": "Institutional and industrial provenance",
+      "assessment": "Designer and contractor distinctions, service status, reference establishments and existing qualifications retained verbatim."
+    },
+    {
+      "topic": "Technical limitations",
+      "assessment": "All frontmatter, specification tables, numbers and descriptive claims retained. Continuous mana requirement, separate radio and written Aux, and limited-adoption qualifications unchanged."
+    }
+  ],
+  "limitations": "All fourteen original expansion-ledger entries retained; complete original transcripts not independently recovered. Nine introductory fragments corrected; five articles retained verbatim. Source guards checked locally in the connector workflow; full exact-head CI and rendered acceptance required. No Phase V record or immutable pilot path modified."
+}

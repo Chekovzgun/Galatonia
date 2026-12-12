@@ -20,7 +20,7 @@ related:
   - fa-97a
   - fa-97c
 ---
-The **Fa-97b** is a historical vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). The intermediate cannon-equipped landship, retaining the protected engine of the Fa-97a. It belongs to the Fa designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
+The **Fa-97b** is a historical vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). It was the intermediate cannon-equipped landship, retaining the protected engine of the Fa-97a. It belongs to the Fa designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
 
 ## Development and service
 

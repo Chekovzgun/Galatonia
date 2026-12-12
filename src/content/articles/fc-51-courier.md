@@ -19,7 +19,7 @@ related:
   - archon-military-equipment
   - archon-land-forces
 ---
-The **Fc-51 Courier** is a specialised armoured vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). A small, comparatively mobile armoured vehicle acquired through Algonian procurement channels. It belongs to the Fc designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
+The **Fc-51 Courier** is a specialised armoured vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). It is a small, comparatively mobile armoured vehicle acquired through Algonian procurement channels. It belongs to the Fc designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
 
 ## Development and service
 

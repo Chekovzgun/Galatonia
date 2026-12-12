@@ -19,7 +19,7 @@ related:
   - archon-military-equipment
   - archon-land-forces
 ---
-The **Fc-12 Reed** is a specialised armoured vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). Compact Misan-procured tracked tank associated with the Republic's riverland automotive engineering. It belongs to the Fc designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
+The **Fc-12 Reed** is a specialised armoured vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). It is a compact Misan-procured tracked tank associated with the Republic's riverland automotive engineering. It belongs to the Fc designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
 
 ## Development and service
 

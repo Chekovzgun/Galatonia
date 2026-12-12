@@ -19,7 +19,7 @@ related:
   - archon-land-forces
   - fa-42-boars
 ---
-The **Fa-18 Rampart** is a historical vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). A compact, broad-fronted domestic infantry-support vehicle and the conceptual predecessor of the Fa-42 Boars. It belongs to the Fa designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
+The **Fa-18 Rampart** is a historical vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). It is a compact, broad-fronted domestic infantry-support vehicle and the conceptual predecessor of the Fa-42 Boars. It belongs to the Fa designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
 
 ## Development and service
 

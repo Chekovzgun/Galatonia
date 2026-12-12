@@ -20,7 +20,7 @@ related:
   - fa-97-pattern-landship
   - fa-97b
 ---
-The **Fa-97a** is a historical vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). The first substantial refinement of the Pattern Landship, with an enclosed engine and improved accommodations for its crew. It belongs to the Fa designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
+The **Fa-97a** is a historical vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). It was the first substantial refinement of the Pattern Landship, with an enclosed engine and improved accommodations for its crew. It belongs to the Fa designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
 
 ## Development and service
 

@@ -19,7 +19,7 @@ related:
   - archon-military-equipment
   - archon-land-forces
 ---
-The **Fc-24 Stoneback** is a specialised armoured vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). A heavy, robust tank commissioned from Dwarven manufacturers, notable for its substantial hull and industrial workmanship. It belongs to the Fc designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
+The **Fc-24 Stoneback** is a specialised armoured vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). It is a heavy, robust tank commissioned from Dwarven manufacturers, notable for its substantial hull and industrial workmanship. It belongs to the Fc designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
 
 ## Development and service
 
