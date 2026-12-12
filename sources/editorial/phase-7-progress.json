@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 274,
-  "articlesRemaining": 160,
+  "articlesFullyReviewed": 281,
+  "articlesRemaining": 153,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -804,17 +804,26 @@
           "id": "ER09.1",
           "title": "Arkosian origins and imperial constitution",
           "articles": 7,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er09-1-review.json",
           "sourceReviewedArticles": 7,
           "sourceChanges": 7,
-          "retainedPassages": 7
+          "retainedPassages": 7,
+          "head": "b1117fe0f702795b562b90069ed3981bcc3e9c55",
+          "ci": 402,
+          "runId": 48947443334,
+          "visualArtifactId": 16605057397,
+          "acceptedArticles": 7
         },
         {
           "id": "ER09.2",
           "title": "Imperial institutions and political reform",
           "articles": 7,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er09-2-review.json",
+          "sourceReviewedArticles": 7,
+          "sourceChanges": 6,
+          "retainedPassages": 6
         },
         {
           "id": "ER09.3",
@@ -860,7 +869,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 0
+      "acceptedArticles": 7
     },
     {
       "id": "ER10",
@@ -890,8 +899,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER09.1 exact-head CI and rendered evidence before formal acceptance; subsequent cohorts require checkpoint authorisation; explicit production release approval required",
-  "visualReview": "ER08 consolidation validated; ER09.1 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 281,
-  "articlesEdited": 184
+  "approvalGate": "Verify ER09.2 exact-head CI and rendered evidence before formal acceptance; subsequent cohorts require checkpoint authorisation; explicit production release approval required",
+  "visualReview": "ER09.1 accepted; ER09.2 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 288,
+  "articlesEdited": 190
 }

@@ -26,7 +26,7 @@ Purchased commissions persisted alongside the professional pathway. The reform t
 
 ## Wider institutional significance
 
-The reforms expanded opportunities in selected areas of employment, commerce, education and administration while leaving the underlying political hierarchy intact. Their purpose was pragmatic preservation of imperial government rather than abolition of racial stratification. Specific legal provisions and the extent of individual concessions remain to be established.
+The reforms expanded opportunities in selected areas of employment, commerce, education and administration while leaving the underlying political hierarchy intact. Their purpose was the pragmatic preservation of imperial government rather than the abolition of racial stratification. Specific legal provisions and the extent of individual concessions remain to be established.
 
 The conclusion of the Second Civil War also generated [Human political parties and dissident movements](/Galatonia/articles/arkosian-human-political-movements/). Greater professional opportunity did not resolve demands for political equality. For the [Browncoats](/Galatonia/articles/browncoats/) and other military associations, limited commissioned access did not eliminate the grievances associated with racial discrimination and aristocratic privilege.
 

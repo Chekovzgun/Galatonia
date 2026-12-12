@@ -690,5 +690,16 @@
       "assessment": "Early economic mobility distinguished from political inequality; increasing barriers, Clan outcomes and Great Settlement retained. No newly assigned motives, dates or rights."
     }
   ],
-  "limitations": "All seven original expansion-ledger entries preserved. Explicit expansion and inline event IDs checked against master chronology; no full source transcript independently recovered. Historical uncertainties retained; no new quotations or factual amendments. Phase V and immutable sources not edited; full exact-head CI and rendered review required."
+  "limitations": "All seven original expansion-ledger entries preserved. Explicit expansion and inline event IDs checked against master chronology; no full source transcript independently recovered. Historical uncertainties retained; no new quotations or factual amendments. Phase V and immutable sources not edited; full exact-head CI and rendered review required.",
+  "acceptance": {
+    "head": "b1117fe0f702795b562b90069ed3981bcc3e9c55",
+    "ci": 402,
+    "runId": 48947443334,
+    "visualArtifactId": 16605057397,
+    "screenshots": 56,
+    "directlyInspected": 56,
+    "articles": 7,
+    "automatedBrowserChecks": "passed",
+    "note": "All 56 default and expanded views inspected in sixteen scaled contact sheets at 1440px and 390px, light and dark. Archive SHA-256 3423bacce977302d459e873c5d65ed71e0da12601b2ac258a1f6901dca55ea04 matches GitHub digest. Manifest contains 28 rows and 56 unique files. No blocking defects apparent at contact-sheet scale. Wide mobile reference tables require horizontal scrolling; interaction not independently tested; shared presentation concern deferred to ER11."
+  }
 }

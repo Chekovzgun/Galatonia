@@ -1,0 +1,559 @@
+{
+  "package": "ER09.2",
+  "option": "C",
+  "parent": "b1117fe0f702795b562b90069ed3981bcc3e9c55",
+  "approvedScope": [
+    "arkosian-articles-of-settlement",
+    "arkosian-imperial-civil-service",
+    "arkosian-inquisition",
+    "imperial-assembly-of-arkos",
+    "arkosian-human-political-movements",
+    "arkosian-fiscal-crisis",
+    "touran-reforms"
+  ],
+  "articleCount": 7,
+  "articlesEdited": 6,
+  "passageCount": 6,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 19,
+  "inlineHistoricalEventReferences": 3,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "arkosian-articles-of-settlement",
+      "path": "src/content/articles/arkosian-articles-of-settlement.md",
+      "baselineBlob": "6eebef33eec9a76b4f621aafd20c2d3b8f562ffd",
+      "passages": [
+        {
+          "before": "It provided greater constitutional stability, but did not establish equal access to political authority or economic opportunities.",
+          "after": "It provided greater constitutional stability but did not establish equal access to political authority or economic opportunities.",
+          "originalLine": 43,
+          "rationale": "Improve encyclopaedic expression without changing the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "first-arkos-civil-war",
+          "arkos-empire",
+          "government-of-arkos",
+          "twelve-founding-clans",
+          "veyrath-system",
+          "arkosian-imperial-formations"
+        ],
+        "workPackage": "AS02.13.2 — settlement of 430 A.Di.",
+        "sources": [
+          {
+            "source": "Master historical chronology, event-082",
+            "decision": "First Civil War ends in 430 A.Di.; hierarchy survives and underlying grievances remain unresolved."
+          },
+          {
+            "source": "Author acceptance, Phase VI AS02.13.2",
+            "decision": "Negotiated settlement primarily resolves aristocratic and territorial grievances while neglecting lower-stratum concerns; adopt proposed Arkosian Articles of Settlement and broad constitutional and administrative concessions."
+          }
+        ],
+        "withheld": [
+          "Precise treaty text, signatories, individual concessions, fiscal rates and military quotas remain unspecified. No second-war proposals canonised."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-082"
+      ],
+      "inlineHistoricalEventIds": [
+        "event-082",
+        "event-115"
+      ],
+      "withheld": [
+        "Precise treaty text, signatories, individual concessions, fiscal rates and military quotas remain unspecified. No second-war proposals canonised."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions and historical qualifications retained."
+    },
+    {
+      "id": "arkosian-imperial-civil-service",
+      "path": "src/content/articles/arkosian-imperial-civil-service.md",
+      "baselineBlob": "0f1805d9a5dd61d09d085f4221087f6a22ad47d2",
+      "passages": [
+        {
+          "before": "The precise transfer of particular offices, personnel, examination systems and institutional names remains to be established.",
+          "after": "The precise transfer of particular offices, personnel, examination systems and institutional names is not established.",
+          "originalLine": 44,
+          "rationale": "Improve encyclopaedic expression without changing the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "arkos-empire",
+          "government-of-arkos",
+          "imperial-house-of-arkos",
+          "fornstein",
+          "arkosian-peerage",
+          "veyrath-system",
+          "arkosian-settlements-and-urban-society",
+          "archon-sphere",
+          "archonian-civil-service"
+        ],
+        "workPackage": "AS02.8.1 — imperial civil service",
+        "sources": [
+          {
+            "source": "Author approval and qualification, Phase VI AS02.8",
+            "decision": "Imperial House develops more merit-oriented recruitment to reduce dependence on Great Clans; examinations and recruiters remain affected by longstanding racial stigma and societal views, limiting practical meritocracy."
+          }
+        ],
+        "withheld": [
+          "Specific offices, examinations, dates, legal eligibility and actual post-imperial transfer remain unspecified. The user directs discussion towards civil war root causes and successive achievements; no new conflict outcomes established yet."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Specific offices, examinations, dates, legal eligibility and actual post-imperial transfer remain unspecified. The user directs discussion towards civil war root causes and successive achievements; no new conflict outcomes established yet."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions and historical qualifications retained."
+    },
+    {
+      "id": "arkosian-inquisition",
+      "path": "src/content/articles/arkosian-inquisition.md",
+      "baselineBlob": "a981a806110d2de922561b176ee7762468c841ca",
+      "passages": [
+        {
+          "before": "Its establishment backfired, contributing to the political crisis",
+          "after": "Its establishment instead contributed to the political crisis",
+          "originalLine": 20,
+          "rationale": "Improve encyclopaedic expression without changing the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "arkosian-human-political-movements",
+          "third-arkos-civil-war",
+          "imperial-house-of-arkos",
+          "government-of-arkos",
+          "great-walkout",
+          "directorate-of-state-intelligence"
+        ],
+        "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
+        "sources": [
+          {
+            "source": "Author approval, AS02.13.6",
+            "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+          },
+          {
+            "source": "Author addition, AS02.13.7",
+            "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+          },
+          {
+            "source": "Master historical chronology events 100, 110, 113–116",
+            "decision": "Preserve established dates and outcomes."
+          }
+        ],
+        "withheld": [
+          "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-100",
+        "event-110",
+        "event-113",
+        "event-114",
+        "event-115",
+        "event-116"
+      ],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions and historical qualifications retained."
+    },
+    {
+      "id": "imperial-assembly-of-arkos",
+      "path": "src/content/articles/imperial-assembly-of-arkos.md",
+      "baselineBlob": "6807596e1a88b60308623010ae199f6f01180705",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "great-walkout",
+          "government-of-arkos",
+          "touran-reforms",
+          "arkosian-fiscal-crisis",
+          "matriarch-council",
+          "archonian-electoral-system"
+        ],
+        "workPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
+        "sources": [
+          {
+            "source": "Author approval, AS02.13.9",
+            "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+          },
+          {
+            "source": "Author approval and addition, AS02.13.10",
+            "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+          }
+        ],
+        "withheld": [
+          "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; deliberative authority, unequal representation and successor distinction preserved."
+    },
+    {
+      "id": "arkosian-human-political-movements",
+      "path": "src/content/articles/arkosian-human-political-movements.md",
+      "baselineBlob": "d19c108dd23750653c06717ca9518ff8f05b4498",
+      "passages": [
+        {
+          "before": "when the taxation decision was called to a vote",
+          "after": "when the taxation proposal was put to a vote",
+          "originalLine": 28,
+          "rationale": "Improve encyclopaedic expression without changing the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "touran-reforms",
+          "arkosian-inquisition",
+          "third-arkos-civil-war",
+          "second-arkos-civil-war",
+          "arkos-empire",
+          "arkosian-fiscal-crisis",
+          "great-walkout",
+          "arkosian-revolutionary-council"
+        ],
+        "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
+        "sources": [
+          {
+            "source": "Author approval, AS02.13.6",
+            "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+          },
+          {
+            "source": "Author addition, AS02.13.7",
+            "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+          },
+          {
+            "source": "Master historical chronology events 100, 110, 113–116",
+            "decision": "Preserve established dates and outcomes."
+          }
+        ],
+        "withheld": [
+          "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-100",
+        "event-110",
+        "event-113",
+        "event-114",
+        "event-115",
+        "event-116"
+      ],
+      "inlineHistoricalEventIds": [
+        "event-110"
+      ],
+      "withheld": [
+        "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions and historical qualifications retained."
+    },
+    {
+      "id": "arkosian-fiscal-crisis",
+      "path": "src/content/articles/arkosian-fiscal-crisis.md",
+      "baselineBlob": "f14a14a994dc47ef776af1a23ca9f95b7510bf05",
+      "passages": [
+        {
+          "before": "possessed disproportionately little voting influence relative to their population",
+          "after": "exercised disproportionately little voting influence relative to their population",
+          "originalLine": 21,
+          "rationale": "Improve encyclopaedic expression without changing the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "third-arkos-civil-war",
+          "government-of-arkos",
+          "arkosian-human-political-movements",
+          "veyrath-system",
+          "imperial-house-of-arkos",
+          "arkos-empire",
+          "imperial-assembly-of-arkos",
+          "great-walkout"
+        ],
+        "workPackage": "AS02.13.8 — fiscal crisis and unequal representation",
+        "sources": [
+          {
+            "source": "Author approval and addition, Phase VI AS02.13.8",
+            "decision": "Increasing cost of imperial military, bureaucracy, Inquisition, infrastructure and security, and reluctance to tax Great Clans more heavily, motivated disproportionate taxation. When called to a vote, Humans had disproportionately few representative votes relative to population; Great Clans and Elves held greater voting power."
+          },
+          {
+            "source": "Author approval, AS02.13.9",
+            "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+          },
+          {
+            "source": "Author approval and addition, AS02.13.10",
+            "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+          }
+        ],
+        "withheld": [
+          "Exact tax rates and instruments, date and name of representative body, appointment or election procedures, Gnomish and Dwarven votes, voting tally, constitutional relation to existing Great Clan agreement and individual positions remain unspecified. No proportional figures or new timeline dates assigned."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact tax rates and instruments, date and name of representative body, appointment or election procedures, Gnomish and Dwarven votes, voting tally, constitutional relation to existing Great Clan agreement and individual positions remain unspecified. No proportional figures or new timeline dates assigned."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions and historical qualifications retained."
+    },
+    {
+      "id": "touran-reforms",
+      "path": "src/content/articles/touran-reforms.md",
+      "baselineBlob": "cc062778483f98e6e97c98a7c5167cf9faacc439",
+      "passages": [
+        {
+          "before": "Their purpose was pragmatic preservation of imperial government rather than abolition of racial stratification.",
+          "after": "Their purpose was the pragmatic preservation of imperial government rather than the abolition of racial stratification.",
+          "originalLine": 29,
+          "rationale": "Improve encyclopaedic expression without changing the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "queen-toura",
+          "second-arkos-civil-war",
+          "arkosian-imperial-formations",
+          "browncoats",
+          "arkosian-human-political-movements",
+          "imperial-assembly-of-arkos",
+          "public-execution-of-yulia-merenault"
+        ],
+        "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
+        "sources": [
+          {
+            "source": "Author approval, AS02.13.6",
+            "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+          },
+          {
+            "source": "Author addition, AS02.13.7",
+            "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+          },
+          {
+            "source": "Master historical chronology events 100, 110, 113–116",
+            "decision": "Preserve established dates and outcomes."
+          }
+        ],
+        "withheld": [
+          "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-100",
+        "event-110",
+        "event-113",
+        "event-114",
+        "event-115",
+        "event-116"
+      ],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions and historical qualifications retained."
+    }
+  ],
+  "foundationPreservation": {
+    "immutableER03Pilots": [
+      {
+        "id": "archon-armed-forces",
+        "blob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+        "decision": "Review source and provenance; retain verbatim."
+      },
+      {
+        "id": "ka12-rica",
+        "blob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+        "decision": "Review source and provenance; retain verbatim."
+      }
+    ],
+    "protectedFlagship": {
+      "article": "archon-armed-forces",
+      "records": [
+        {
+          "record": "sources/editorial/phase-5-aaf-culture.json",
+          "recordedPassages": 4,
+          "verifiedPresent": 4,
+          "blob": "2b2ff23a69394c352835dab388e5c28c141d0cab"
+        },
+        {
+          "record": "sources/editorial/phase-5-aaf-documents.json",
+          "recordedPassages": 3,
+          "verifiedPresent": 3,
+          "blob": "0fe7a7008f383503fe5f5fac0053b85a619e44ea"
+        },
+        {
+          "record": "sources/editorial/phase-5-aaf-history.json",
+          "recordedPassages": 6,
+          "verifiedPresent": 6,
+          "blob": "cbd358d98ed256217d078ac4190a8ba056404755"
+        },
+        {
+          "record": "sources/editorial/phase-5-aaf-structure.json",
+          "recordedPassages": 11,
+          "verifiedPresent": 11,
+          "blob": "5297ff852a94b72e2bdae5a591ce96733ca4942b"
+        }
+      ],
+      "recordedPassagesVerified": 24,
+      "additionalHistoricalEdit": "Preserve entire immutable source, including separate history otherEdit and quote, works and biography records."
+    },
+    "phaseVRecordPathsModified": 0,
+    "immutablePilotPathsModified": 0
+  },
+  "priorAcceptanceValidation": {
+    "head": "b1117fe0f702795b562b90069ed3981bcc3e9c55",
+    "ci": 402,
+    "runId": 48947443334,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Settlement and imperial recruitment",
+      "assessment": "430 A.Di. settlement distinct from 851 A.Di. Great Settlement; aristocratic concessions and unresolved grievances retained. Recruitment examinations coexist with discrimination and patronage."
+    },
+    {
+      "topic": "Political representation and reforms",
+      "assessment": "Touran Reforms limited rather than abolition of caste; Imperial Assembly distinct from Great Clan electoral authority and successor Matriarch Council; exact voting and procedural details remain unspecified."
+    },
+    {
+      "topic": "Final imperial crisis",
+      "assessment": "Disproportionate taxation remains principal cause of Third Civil War, persecution contributing catalyst. Human political movements distinct from Browncoats; Inquisition distinct from later DSI. No new historical details added."
+    }
+  ],
+  "limitations": "Seven original expansion-ledger entries retained; explicit source and inline event identifiers checked against chronology. Complete original transcripts not independently recovered. One article retained verbatim. Phase V records and immutable pilots not edited. Exact-head CI and rendered acceptance required."
+}

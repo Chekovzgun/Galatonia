@@ -2354,8 +2354,8 @@
       "originPackage": "AS02.13.2 — settlement of 430 A.Di.",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
       "id": "arkosian-castle-clans",
@@ -2366,7 +2366,7 @@
       "originPackage": "AS02.1 — pre-imperial Arkos",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
@@ -2378,8 +2378,8 @@
       "originPackage": "AS02.13.8 — fiscal crisis and unequal representation",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
       "id": "arkosian-human-political-movements",
@@ -2390,8 +2390,8 @@
       "originPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
       "id": "arkosian-imperial-civil-service",
@@ -2402,8 +2402,8 @@
       "originPackage": "AS02.8.1 — imperial civil service",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
       "id": "arkosian-imperial-formations",
@@ -2438,8 +2438,8 @@
       "originPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
       "id": "arkosian-peerage",
@@ -2450,7 +2450,7 @@
       "originPackage": "AS02.4 — Arkosian peerage and Clan networks",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
@@ -3458,7 +3458,7 @@
       "originPackage": "AS02.2 — imperial constitution",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
@@ -3614,8 +3614,8 @@
       "originPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
       "id": "imperial-house-civil-war",
@@ -3638,7 +3638,7 @@
       "originPackage": "AS02.2 — imperial constitution",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
@@ -4514,7 +4514,7 @@
       "originPackage": "AS02.1 — pre-imperial Arkos",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
@@ -4982,8 +4982,8 @@
       "originPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
       "id": "twelve-founding-clans",
@@ -4994,7 +4994,7 @@
       "originPackage": "AS02.1 — pre-imperial Arkos",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
@@ -5138,7 +5138,7 @@
       "originPackage": "AS02.1 — pre-imperial Arkos",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
