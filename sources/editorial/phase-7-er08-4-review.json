@@ -596,9 +596,10 @@
   "followUp": [
     {
       "id": "ER08.4-F01",
-      "status": "deferred",
+      "status": "corrected-awaiting-revalidation",
       "scope": "ER08.6–ER08.7",
-      "issue": "Corps article refers to four regiments; flagship and land forces distinguish four principal regiments plus separate DSR. Preserve present wording and reconcile terminology with detailed division and support articles under separate authorised review."
+      "issue": "Corps article refers to four regiments; flagship and land forces distinguish four principal regiments plus separate DSR. Preserve present wording and reconcile terminology with detailed division and support articles under separate authorised review.",
+      "reconciliationRecord": "sources/editorial/phase-7-er08-7-review.json"
     },
     {
       "id": "ER08.4-F02",

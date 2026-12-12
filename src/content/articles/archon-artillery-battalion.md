@@ -103,4 +103,4 @@ The artillery battalion's personnel strength varies with its equipment and assoc
 
 See [Artillery of the Known World](/Galatonia/articles/artillery-of-the-known-world/) for the comparative and technological context.
 
-The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.
+[Archon Land Forces](/Galatonia/articles/archon-land-forces/) describes the army's history, organisation and relationship with the wider Armed Forces.

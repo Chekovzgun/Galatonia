@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 148,
-  "articlesRemaining": 286,
+  "articlesFullyReviewed": 156,
+  "articlesRemaining": 278,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -517,13 +517,16 @@
           "ci": 382,
           "runId": 48848588607,
           "visualArtifactId": 16555719969,
-          "acceptedArticles": 5,
+          "acceptedArticles": 4,
           "acceptanceRecordValidation": {
             "head": "a34796042d702d3602f49ed9725a4f504fe6fa0a",
             "ci": 383,
             "runId": 48850766184,
             "conclusion": "success"
-          }
+          },
+          "revalidationPending": [
+            "military-institutions"
+          ]
         },
         {
           "id": "ER08.2",
@@ -576,7 +579,10 @@
           "ci": 388,
           "runId": 48916317087,
           "visualArtifactId": 16591376496,
-          "acceptedArticles": 6
+          "acceptedArticles": 5,
+          "revalidationPending": [
+            "archon-corps-and-field-army-headquarters"
+          ]
         },
         {
           "id": "ER08.5",
@@ -597,17 +603,30 @@
           "id": "ER08.6",
           "title": "Archon land formations and institutional organisation",
           "articles": 10,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-6-review.json",
           "sourceReviewedArticles": 10,
           "sourceChanges": 4,
-          "retainedPassages": 4
+          "retainedPassages": 4,
+          "head": "c5b00a9b2cc008bc679f12cabd2985d851e54e66",
+          "ci": 390,
+          "runId": 48917856714,
+          "visualArtifactId": 16592361744,
+          "acceptedArticles": 10
         },
         {
           "id": "ER08.7",
           "title": "Support institutions and specialised formations",
           "articles": 9,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-7-review.json",
+          "sourceReviewedArticles": 9,
+          "sourceChanges": 2,
+          "retainedPassages": 2,
+          "crossCohortRevalidationArticles": [
+            "military-institutions",
+            "archon-corps-and-field-army-headquarters"
+          ]
         },
         {
           "id": "ER08.8",
@@ -665,7 +684,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 34
+      "acceptedArticles": 42
     },
     {
       "id": "ER09",
@@ -699,8 +718,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.6 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER07 and ER08.1–ER08.5 accepted; ER08.6 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 158,
-  "articlesEdited": 135
+  "approvalGate": "Verify ER08.7 exact-head CI and rendered evidence for nine cohort articles and two reopened cross-cohort terminology corrections; explicit production release approval required",
+  "visualReview": "ER08.6 accepted; ER08.7 nine new articles and two prior accepted articles require rendered revalidation. Prior acceptance evidence retained; ER11 presentation polish outstanding.",
+  "articlesSourceReviewed": 167,
+  "articlesEdited": 138
 }
