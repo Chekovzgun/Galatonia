@@ -33,7 +33,7 @@ const state=page=>page.evaluate(()=>{
  const box=n=>n?.getBoundingClientRect();
  return {mode:q('.article-layout')?.dataset.leadMode||'baseline',lead:norm(lead.textContent),
   opening:norm(q('.article-opening')?.textContent),firstParagraph:norm(prose.querySelector(':scope > p:first-child')?.textContent),
-  prose:norm(prose.textContent),headings:[...prose.querySelectorAll('h2,h3,h4,h5,h6')].map(n=>[n.id,n.textContent]),
+  prose:norm(prose.textContent),paragraphs:[...prose.querySelectorAll('p')].map(n=>({text:norm(n.textContent),links:[...n.querySelectorAll('a')].map(a=>[norm(a.textContent),a.getAttribute('href')])})),headings:[...prose.querySelectorAll('h2,h3,h4,h5,h6')].map(n=>[n.id,n.textContent]),
   facts:[...document.querySelectorAll('.article-side dl div')].map(n=>norm(n.textContent)),
   tables:[...prose.querySelectorAll('table')].map(n=>norm(n.textContent)),
   related:hrefs('[aria-labelledby="related-heading"] a'),toc:hrefs('.article-contents a'),
@@ -50,7 +50,23 @@ try{
   const a=await nojs.newPage(),b=await nojs.newPage();
   await a.goto(baseline.origin+base+'articles/'+id+'/');await b.goto(candidate.origin+base+'articles/'+id+'/');
   const x=await state(a),y=await state(b);
-  for(const key of ['prose','headings','facts','tables','related','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+  if(id==='archon-sphere'){
+   // EM03 replaces only order-sensitive equality for the specifically authorised flagship.
+   // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
+   const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
+   assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,45);
+   const remaining=y.paragraphs.map(p=>JSON.stringify(p));
+   for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
+   assert.equal(remaining.length,y.paragraphs.length-x.paragraphs.length);
+   assert.deepEqual(y.headings.map(h=>h[1]),m.newHeadings);
+   for(const h of x.headings)assert.ok(y.headings.some(j=>j[0]===h[0]&&j[1]===h[1]),'original heading and anchor '+h[0]);
+   assert.equal(new Set(y.headings.map(h=>h[0])).size,45);
+   for(const href of x.toc)assert.ok(y.toc.includes(href),'original TOC anchor '+href);
+   assert.equal(y.toc.length,45);assert.equal(new Set(y.toc).size,45);
+   for(const key of ['facts','tables','related'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+  }else{
+   for(const key of ['prose','headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+  }
   assert.ok(y.leadVisible&&y.lead.includes(x.lead),id+' summary lost');
   if(y.mode!=='summary'){assert.equal(y.opening,x.firstParagraph,id+' opening changed');assert.ok(y.originalOpeningHidden,id+' duplicate opening visible');}
   else assert.equal(y.originalOpeningHidden,false,id+' original paragraph hidden');
@@ -87,11 +103,27 @@ try{
  const inventory=JSON.parse(await readFile(resolve('sources/editorial/phase-7-inventory.json'),'utf8'));
  const pending=inventory.articles.filter(a=>a.reviewStatus==='edited-awaiting-rendered-review-and-ci');
  const cohortRows=[];
+ const flagshipRows=[];
  for(const viewport of [widths[0],widths[3]])for(const theme of ['light','dark']){
    const context=await browser.newContext({viewport,colorScheme:theme,deviceScaleFactor:1});
    await context.addInitScript(t=>localStorage.setItem('galatonia-theme',t),theme);
    const page=await context.newPage();
    const errors=[];page.on('pageerror',e=>errors.push(e.message));
+   // Dedicated EM03 expanded-section captures, in both themes and desktop/mobile.
+   await page.goto(candidate.origin+base+'articles/archon-sphere/');
+   await page.locator('.article-layout[data-references-ready="true"]').waitFor();
+   await page.evaluate(()=>document.fonts.ready);
+   await page.locator('details.article-section,details.article-long-table,details.article-facts-more,details.national-profile-details').evaluateAll(nodes=>nodes.forEach(n=>n.open=true));
+   const flagshipPanels=page.locator('.prose details.article-section');
+   const panelCount=await flagshipPanels.count();
+   assert.equal(panelCount,13,'EM03 major sections');
+   for(let i=0;i<panelCount;i++){
+     const panel=flagshipPanels.nth(i),heading=await panel.locator(':scope > summary > h2').getAttribute('id');
+     assert.ok(heading);
+     const file='em03-'+viewport.width+'-'+theme+'-'+heading+'.png';
+     await panel.screenshot({path:resolve(output,file),animations:'disabled'});
+     flagshipRows.push({viewport:viewport.width,theme,heading,file});
+   }
    for(const article of pending){
      errors.length=0;
      const id=article.id,response=await page.goto(candidate.origin+base+'articles/'+id+'/');
@@ -113,6 +145,8 @@ try{
    }
    await context.close();
  }
+ assert.equal(flagshipRows.length,52);
+ await writeFile(resolve(output,'em03-manifest.json'),JSON.stringify({article:'archon-sphere',sectionCount:13,screenshotCount:flagshipRows.length,rows:flagshipRows},null,2));
  assert.equal(cohortRows.length,pending.length*4);
  await writeFile(resolve(output,'cohort-manifest.json'),JSON.stringify({articleCount:pending.length,screenshotCount:cohortRows.length*2,rows:cohortRows,phase:progress.phase},null,2));
  console.log('Phase VII cohort visual evidence: '+JSON.stringify({articleCount:pending.length,screenshotCount:cohortRows.length*2}));

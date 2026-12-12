@@ -1994,7 +1994,16 @@ for(const link of le07.originalLinks) assert.ok(le07Article.includes(link));
 const le081=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-archon.json',import.meta.url),'utf8'));
 const le081Source=await sourceArticle(le081.article);
 const le081Body=le081Source.split(/^---$/m)[2];
-assert.deepEqual(le081Body.split('\n').filter(l=>/^#{2,4} /.test(l)),le081.currentHeadings);
+// EM03 author-approved single-source migration: retain the original exact heading gate on the archived source, and require the staged public heading sequence.
+const em03Archive=await readFile(new URL('../phase-viii/archon-sphere-baseline.md',import.meta.url),'utf8');
+const em03Draft=await readFile(new URL('../phase-viii/archon-sphere-reconstruction-draft.md',import.meta.url),'utf8');
+const em03Map=JSON.parse(await readFile(new URL('../phase-viii/archon-sphere-passage-map.json',import.meta.url),'utf8'));
+assert.deepEqual(em03Archive.split(/^---$/m)[2].split('\n').filter(l=>/^#{2,4} /.test(l)),le081.currentHeadings);
+assert.equal(le081Source,em03Draft);
+const em03Headings=le081Body.split('\n').filter(l=>/^#{2,4} /.test(l));
+assert.deepEqual(em03Headings.map(l=>l.replace(/^#+ /,'')),em03Map.newHeadings);
+assert.equal(em03Headings.length,45);
+for(const h of le081.currentHeadings)assert.ok(em03Headings.some(l=>l.replace(/^#+ /,'')===h.replace(/^#+ /,'')),'legacy heading retained: '+h);
 assert.deepEqual([...le081.currentHeadings].sort(),[...le081.originalHeadings].sort());
 assert.deepEqual(le081Body.split('\n').filter(l=>l.startsWith('|')).sort(),le081.originalTableRows);
 for(const link of [...le081.originalLinks,...le081.newContextualLinks]) assert.ok(le081Source.includes(link));

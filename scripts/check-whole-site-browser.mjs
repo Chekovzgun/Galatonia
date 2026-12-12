@@ -22,7 +22,16 @@ export async function checkWholeSite(browser,origin,base) {
   assert.deepEqual(inventory.map(a=>'articles/'+a.id+'/').sort(),articles,'inventory matches complete article roster');
   assert.ok(inventory.every(a=>['accepted','validated'].includes(a.reviewStatus)),'all substantive reviews accepted');
   const protectedBlobs=protectedTree('HEAD');
-  assert.deepEqual(protectedBlobs,protectedTree(er11Baseline),'ER11 protected source, data, asset and original provenance blobs unchanged');
+  // Narrow EM03 exception: compare the archived byte-identical Archon source in its original slot.
+  // All other protected paths and blobs must still match the ER11 baseline exactly.
+  const em03Path='src/content/articles/archon-sphere.md';
+  const em03OldBlob='69ac1653c78d21f6391c65212169817b7f7063c4';
+  const em03NewBlob='73e6f0a116972ced3354b308f963811a6e7c2e2d';
+  const em03ArchiveBlob=execFileSync('git',['rev-parse','HEAD:phase-viii/archon-sphere-baseline.md'],{encoding:'utf8'}).trim();
+  assert.equal(em03ArchiveBlob,em03OldBlob,'EM03 original archived blob');
+  const em03Entry=protectedBlobs.filter(l=>l.endsWith('\t'+em03Path));
+  assert.deepEqual(em03Entry,['100644 blob '+em03NewBlob+'\t'+em03Path],'only the approved reconstruction blob');
+  assert.deepEqual(protectedBlobs.map(l=>l.endsWith('\t'+em03Path)?'100644 blob '+em03ArchiveBlob+'\t'+em03Path:l),protectedTree(er11Baseline),'ER11 protected source, data, asset and original provenance blobs unchanged (Archon archival baseline substituted)');
   const known=new Set(routes.map(route=>base+route));
   const expandedResults=[],visualRows=[];
   const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/'));
