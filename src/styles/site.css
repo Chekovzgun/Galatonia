@@ -614,9 +614,9 @@ footer > div { flex-wrap: wrap; }
 .exhibit-note {margin:.5rem 0 .75rem;}
 .exhibit-table-wrap {max-width:100%;overflow-x:auto;margin:.65rem 0;border:1px solid var(--rule);}
 .exhibit-table-wrap:focus-visible {outline:2px solid var(--accent);outline-offset:2px;}
-.national-exhibit .exhibit-table {width:100%;min-width:0;table-layout:fixed;border-collapse:collapse;font:.85rem/1.45 var(--sans);margin:0;}
+.national-exhibit .exhibit-table {width:100%;min-width:16rem;table-layout:auto;border-collapse:collapse;font:.85rem/1.45 var(--sans);margin:0;}
 .national-exhibit .exhibit-table caption {text-align:left;font-weight:600;padding:.5rem;}
-.national-exhibit .exhibit-table :is(th,td) {text-align:left;vertical-align:top;border:1px solid var(--line);padding:.4rem;overflow-wrap:anywhere;word-break:normal;}
+.national-exhibit .exhibit-table :is(th,td) {text-align:left;vertical-align:top;border:1px solid var(--line);padding:.4rem;overflow-wrap:normal;word-break:normal;}
 .national-exhibit .exhibit-table thead th {background:var(--binding);color:var(--binding-ink);}
 .exhibit-legend {display:flex;flex-wrap:wrap;gap:.5rem 1rem;font-size:.8rem;}
 .exhibit-legend span {display:flex;align-items:center;gap:.3rem;}
@@ -637,3 +637,15 @@ footer > div { flex-wrap: wrap; }
 .exhibit-atlas {padding:.7rem;border:1px solid var(--rule);}
 @media(max-width:600px){.national-exhibit{padding:.55rem;}.exhibit-government{grid-template-columns:minmax(0,1fr);}.national-exhibit .exhibit-table :is(th,td){padding:.3rem;font-size:.8rem;}.national-exhibit[data-exhibit-id="AS-IV01"] .exhibit-table{min-width:24rem;}.national-exhibit[data-exhibit-id="AS-IV05"] .exhibit-table{min-width:28rem;}}
 @media print{.national-exhibit{break-inside:auto;background:transparent;}.exhibit-table-wrap{overflow:visible;}.national-exhibit .exhibit-table{min-width:0;}.exhibit-context{display:none;}.exhibit-track{print-color-adjust:exact;-webkit-print-color-adjust:exact;}}
+
+/* EM05 CI #427 follow-up: honour the existing natural-word table contract.
+   Native scroll regions contain intrinsic width without forcing narrow columns. */
+.national-exhibit .article-table-scroll .exhibit-table:has(tr > :nth-child(3)) {min-width:26rem;}
+.national-exhibit .article-table-scroll .exhibit-table:has(tr > :nth-child(4)) {min-width:36rem;}
+.national-exhibit .article-table-scroll .exhibit-table:has(tr > :nth-child(5)) {min-width:30rem;}
+.national-exhibit .article-table-scroll :is(th,td) {overflow-wrap:normal;word-break:normal;}
+@media print {
+ .national-exhibit .article-table-scroll .exhibit-table {min-width:0 !important;width:100%;table-layout:fixed;}
+ .national-exhibit .article-table-scroll :is(th,td){overflow-wrap:break-word;}
+ .national-exhibit .article-table-hint {display:none !important;}
+}
