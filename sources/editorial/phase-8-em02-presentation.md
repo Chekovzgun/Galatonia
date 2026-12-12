@@ -1,0 +1,7 @@
+# EM02 — National presentation prototype (Option C)
+
+Author approved 12 December 2026. Previous exact-head CI #418 completed successfully (48975618945). EM01 baseline aeefa8c94af2e47bcdd12b2a1bf06d4d6cdc96c2.
+
+Archon Sphere only: retain all six existing infobox fields and add sixteen source-linked facts (22 total); preserve original order, prose, anchors, TOC, figure metadata, related links and existing progressive disclosure. Existing source article status unchanged. Reusable national-profile component uses explicit opt-in configuration; no other polity affected. Regional atlas link uses the existing atlas article rather than inventing map geometry. Extended profile opens on desktop, is initially collapsed on mobile with native disclosure, remains open without JavaScript, and is expanded for printing. Original parchment and dark theme tokens retained.
+
+No approved new visual assets yet: media array empty; no visible placeholders or fabricated flags, national symbols, demographics, statistics or landmarks. Contextual figure placement, charts, galleries and major article restructuring remain staged for EM03–EM06; existing illustration and navigation components remain intact. New unit test checks original corpus and explicit source evidence; additive browser validation captures 20 screenshots at five widths in both themes and tests no-JavaScript, source links and non-pilot exclusion. Existing regression assertions are unchanged. CI and actual screenshot inspection remain required before acceptance. AS07–AS10 paused; no deployment or merge authorised.

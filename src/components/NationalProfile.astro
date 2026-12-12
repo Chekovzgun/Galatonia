@@ -1,0 +1,30 @@
+---
+import { articlePath, sitePath } from '../lib/navigation.mjs';
+const { profile } = Astro.props;
+---
+<section class="national-profile" aria-label="National profile" data-pagefind-ignore="all">
+  <p class="national-reference-year">National profile · {profile.referenceYear}</p>
+  {profile.media.length > 0 && <div class="national-media">
+    {profile.media.map(item => <figure>
+      <img src={sitePath(item.src)} alt={item.alt} width={item.width} height={item.height} loading="lazy" />
+      <figcaption>{item.caption}</figcaption>
+    </figure>)}
+  </div>}
+  <p class="national-atlas"><a href={articlePath(profile.atlas)}>Regional atlas and geographical context</a></p>
+  <details class="national-profile-details" open>
+    <summary>Extended national profile</summary>
+    {profile.groups.map(group => <section class="national-fact-group" aria-label={group.title}>
+      <h3>{group.title}</h3>
+      <dl class="national-fact-list">
+        {group.rows.map(row => <><dt>{row.label}</dt><dd><a href={articlePath(row.source)}>{row.value}</a></dd></>)}
+      </dl>
+    </section>)}
+  </details>
+</section>
+<script>
+  const extended = document.querySelector<HTMLDetailsElement>('.national-profile-details');
+  if (extended && matchMedia('(max-width: 899px)').matches) extended.open = false;
+  let printState = true;
+  window.addEventListener('beforeprint', () => { if (extended) { printState=extended.open; extended.open=true; } });
+  window.addEventListener('afterprint', () => { if (extended) extended.open=printState; });
+</script>

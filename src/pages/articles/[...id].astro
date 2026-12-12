@@ -1,6 +1,8 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Site from '../../layouts/Site.astro';
+import NationalProfile from '../../components/NationalProfile.astro';
+import { nationalProfiles } from '../../lib/national-profiles.mjs';
 import { planArticleLead, presentationPilots } from '../../lib/article-presentation.mjs';
 import visualCollections from '../../data/visual-collections.json';
 import { articlePath, sections, sitePath } from '../../lib/navigation.mjs';
@@ -35,6 +37,7 @@ const { Content, headings } = await render(entry);
 const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3 || (entry.id === 'archon-armed-forces' && heading.depth === 4));
 const section = sections.find(section => section.slug === data.section)!;
 const facts = Object.entries(data.infobox ?? {});
+const nationalProfile = nationalProfiles[entry.id];
 const hasSide = Boolean(data.figure || facts.length);
 ---
 <Site title={data.title} description={data.summary} active={section.slug}>
@@ -42,7 +45,7 @@ const hasSide = Boolean(data.figure || facts.length);
   <header class="article-top">
     <h1 data-pagefind-meta="title" data-pagefind-filter="Type:Article" data-pagefind-weight="10">{data.title}</h1>
   </header>
-  <article class:list={['article-layout', { 'with-side': hasSide }]} data-lead-mode={leadPlan.mode}>
+  <article class:list={['article-layout', { 'with-side': hasSide }]} data-lead-mode={leadPlan.mode} data-national-profile={nationalProfile ? entry.id : undefined}>
     <div class="article-lead" data-pagefind-weight="2">
       {leadPlan.mode !== 'exact-repeat' && <p class="article-standfirst">{data.summary}</p>}
       {leadPlan.mode !== 'summary' && <p class="article-opening">{leadPlan.parts.map(part => part.bold ? <strong>{part.raw}</strong> : part.raw)}</p>}
@@ -62,6 +65,7 @@ const hasSide = Boolean(data.figure || facts.length);
       {facts.length > 0 && <dl>
         {facts.map(([key, value]) => <div><dt>{key}</dt><dd>{value}</dd></div>)}
       </dl>}
+      {nationalProfile && <NationalProfile profile={nationalProfile} />}
     </aside>}
     <div class="article-body">
       <div class="prose"><Content /></div>

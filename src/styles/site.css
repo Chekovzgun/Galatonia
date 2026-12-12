@@ -580,3 +580,26 @@ footer > div { flex-wrap: wrap; }
     word-break: normal;
   }
 }
+
+/* Phase VIII EM02 — opt-in national reading profile. Existing article DOM and facts retained. */
+.article-layout[data-national-profile] .article-contents { width:100%; max-width:100%; }
+.article-layout[data-national-profile] .article-side { min-width:0; }
+.national-profile { border-top: 2px solid var(--rule); min-width:0; }
+.national-reference-year { margin:0; padding:.65rem .7rem; font:600 .9rem/1.5 var(--serif); background:var(--tint); }
+.national-atlas { margin:0; padding:.65rem .7rem; font:.875rem/1.5 var(--sans); }
+.national-profile-details > summary { padding:.65rem .7rem; min-height:44px; color:var(--accent); border-top:1px solid var(--rule); font:600 .875rem/1.5 var(--sans); }
+.national-fact-group h3 { margin:0; padding:.5rem .7rem; color:var(--binding-ink); background:var(--binding); font:600 .95rem/1.4 var(--serif); }
+.national-fact-list { display:grid; grid-template-columns:minmax(0, 38%) minmax(0,1fr); margin:0; }
+.national-fact-list > dt,.national-fact-list > dd { margin:0; min-width:0; padding:.45rem .55rem; border-top:1px solid var(--line); overflow-wrap:anywhere; }
+.national-fact-list > :nth-child(4n+1),.national-fact-list > :nth-child(4n+2) { background:var(--tint); }
+.national-media { display:grid; gap:.65rem; padding:.65rem; }
+.national-media figure { margin:0; padding:0; min-width:0; }
+.national-media img { max-width:100%; height:auto; }
+@media screen and (min-width:1100px) {
+ .article-layout[data-national-profile].with-side { grid-template-columns:minmax(0,1fr) minmax(15rem,34%); column-gap:1.35rem; }
+}
+@media screen and (max-width:360px) {
+ .national-fact-list { grid-template-columns:minmax(0,1fr); }
+ .national-fact-list > dd { border-top:0; padding-top:0; }
+}
+@media print { .national-profile-details > summary { display:none; } }
