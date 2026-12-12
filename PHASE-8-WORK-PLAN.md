@@ -1,0 +1,55 @@
+# Phase VIII — Encyclopaedic Maturity and Information Showcase
+
+EM01 authorised to commence by author, 12 December 2026. Baseline main 45a4279b34f9350955c67891cb09c723c4ef2058; push CI #417 (48968669572) completed successfully. Phase VII dossier records 434 accepted articles (433 substantive codices and one guide), 144 original provenance records and 289 expansions. No fresh production rendering audit performed in EM01. Phase VI AS07–AS10 remain paused. Phase VII house style, living-encyclopaedia standard, release safeguards and original provenance remain authoritative.
+
+## Scope and sequence
+
+| Package | Deliverable |
+| --- | --- |
+| EM01 | Standards, visual canon framework, baseline and approval gates |
+| EM02 | National infobox and layout prototype; existing source unchanged |
+| EM03 | Archon Sphere source-to-section mapping and flagship reconstruction proposal |
+| EM04 | Historical narrative and chronology integration |
+| EM05 | Evidence-led tables, maps, charts and diagrams |
+| EM06 | Archonian visual archive, asset review and contextual placement |
+| EM07 | Civilian and cultural specificity gap analysis; new lore separately approved |
+| EM08 | Historical citations and archival provenance |
+| EM09 | Extension to other national flagships, individually approved |
+| EM10 | Whole-site regression, visual acceptance and explicit release approval |
+
+No blanket approval for future source edits, new canon, or release. EM01 changes only this work plan. The Archon Sphere is an immutable ER03 pilot: first map source and propose targeted author-approved change control (archival original, protected passage mapping, equivalent or stronger regression assertions); no exception presumed. All other pilot sources remain byte-for-byte immutable. No weakening existing safeguards. Preserve article IDs, relationship graph, anchors (or approved compatible alias mapping), original maps, 200 events, 15 eras, calendar, quotes, factual limits, tables, technical figures and protected Phase V passages. Do not promote article status without explicit approval.
+
+## National flagship standard
+
+Lead: concise national identity, origins, geography, institutions, contemporary economy and significance. Infobox: verified facts only; omit unavailable population, area, leaders, symbols and statistics rather than inventing. Section order: etymology where attested, history, geography, government/law, foreign relations, military, economy, infrastructure, demographics, society, religion, science/technology, culture, national identity/heritage, references. Adjust to polity; retain legacy anchors and avoid duplication. Distinguish physical regional identities from administrative divisions; no unapproved boundaries or population rankings. Use coherent prose before contextual main-article links; keep complete existing relationship graph and search discoverability. Specialist coverage must not be replaced by thin summaries or link clusters. Historical narrative follows master chronology, distinguishes contemporary institutions from earlier practice, and makes no unsupported intermediate events. Concrete names and dates only when verified from codices. British English, neutral in-world register; private gap register distinguishes author-unsettled facts from in-world historical uncertainty. Each new synthesis records source article/path, blob, passage, destination, rationale, protected content and canonical limitations; do not fabricate sources, quotations, artist attributions or exact dates.
+
+## Visual canon framework
+
+Images are authored fictional representations, not genuine historical evidence. The public caption should identify subject, date or era if established, and depiction type (historical reconstruction, illustrative cityscape, etc.). Do not invent a historical artist, archival institution, photographic date, exact event participants or documentary provenance. Store generation provenance, concept/revision details, source paths, approved canon claims and speculative elements in a private editorial record (repository working records are public; no secrets). Distinguish image approval from approval of new canon. No generated borders, watermarks, labels or invented heraldry by default. Existing parchment site styling provides framing.
+
+Historical artwork: era-appropriate murals, manuscripts, engravings, oil paintings and portraits. Industrial era: lithographs, period photography and technical drawings. Contemporary 1762 A.Di.: restrained interwar documentary aesthetic, practical civilian clothing, conventional machinery and established magical applications. Avoid generic medieval-fantasy uniformity, modern vehicles, unsupported airships, futuristic infrastructure and exaggerated steampunk. Maintain character and architectural continuity with approved reference sheets. No national symbols invented by the generator; authoritative map geometry only, no generated geography. Diagram figures must be data-driven and checked against sources. Use neutral, specific alt text; captions separate. Appropriate landscape/portrait aspect ratio; preserve uncropped master, optimise publication derivatives, responsive sizes, lazy-load below fold; no text-only information confined to an image. Test both themes and mobile, no-JavaScript content and accessible captions/links.
+
+Asset lifecycle: proposed -> concept -> canon review -> author approved -> integrated -> rendered accepted -> released. Stable IDs AS-AV02-001 etc.; record title, subject, depiction type, era, article targets, source references, visual constraints, speculative design decisions, version, generation provenance, checksum, dimensions, master and derivative paths, alt, caption, approval and CI/rendered evidence. Do not imply any unapproved concepts are published. Counts distinguish unique assets from article placements, concepts from approved assets.
+
+| Batch | Subject | Provisional target |
+| --- | --- | ---: |
+| AV01 | National identity and authorised map | 3 |
+| AV02 | Historical artwork | 12 |
+| AV03 | Historical figures | 10 |
+| AV04 | Geography and settlements | 10 |
+| AV05 | Government | 6 |
+| AV06 | Economy and infrastructure | 10 |
+| AV07 | Civilian society | 10 |
+| AV08 | Culture | 10 |
+| AV09 | Military history | 12 |
+| AV10 | Historical artefacts | 8 |
+
+91 provisional unique assets, two external chat concepts, zero approved, zero integrated. Do not create images merely to meet numerical targets. Initial concept review:
+- AS-AV02-001: Great Settlement, 851 A.Di. Existing concept rejected for publication: central male human instead of Tekan (female High Elf), speculative banners, precise participants/setting and signing ceremony unsupported. Source: src/content/articles/great-settlement.md, tekan.md. New depiction should present Tekan centrally in a restrained allegorical reconstruction of dialogue, not an asserted precise historical signing scene. No post-1127 gunpowder equipment in 851.
+- AS-AV04-001: Fornstein, 1762 A.Di. Existing concept rejected for publication: unsupported airship, speculative national banners, ornamental border, unverified landmark design, overly romantic styling. Source: src/content/articles/fornstein.md, archon-sphere.md. Revised concept: ordinary urban street/railway district, historically layered architecture, period vehicles, diverse residents, no invented flags/identifiable landmarks. Visual specifics still subject to author review. Neither concept file is stored in this repository.
+
+## Acceptance and release
+
+One consolidated commit per approved bounded package. Draft PR until explicit release approval. Verify exact-head prior CI before advancing; failures repaired without weakening assertions. Separate planning from implementation and visual acceptance. Require source mappings and canon pass/fail; preserve Phase VII rubric (90/100 target, no critical defects), no automated scores. Desktop/mobile screenshots both themes, actual inspection recorded; test captions, layout, load performance, table facts, links, anchors, no-JavaScript content, accessibility, full roster. Production only after explicit approval, successful exact-head CI, merge and verified push deployment. No AS07–AS10 resumption.
+
+EM01: framework committed pending exact-head CI; no public article, asset, validation or canonical source modifications. Next: EM02 proposal after validation; reconstructing immutable flagship requires explicit narrowly scoped change control before source editing.
