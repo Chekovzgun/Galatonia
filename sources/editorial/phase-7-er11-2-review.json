@@ -2,7 +2,7 @@
   "package": "ER11.2",
   "option": "C",
   "parent": "927804bca3007b02fb193ffec184c8ed6aabdaed",
-  "status": "implemented-awaiting-ci-and-rendered-review",
+  "status": "validated",
   "approvedScope": "Screen-only shared typography and paragraph rhythm",
   "changes": [
     "Body line-height 1.72 desktop, 1.70 mobile; lead line-height 1.68 desktop and 1.65 mobile.",
@@ -39,5 +39,20 @@
     "AS08",
     "AS09",
     "AS10"
-  ]
+  ],
+  "acceptance": {
+    "head": "3fbe3b12fec12cd113989bd4a589de5faf6a3456",
+    "ci": 411,
+    "runId": 48963899634,
+    "readingArtifactId": 16612611096,
+    "sha256": "4a7bd89c2488f1e106f1a05f1ac8ece0f99edc37b2dfbbd383da4f254c7b791e",
+    "successfulSteps": 23,
+    "configurations": 24,
+    "semanticMatches": 24,
+    "screenshots": 48,
+    "contactSheetInspected": 48,
+    "originalResolutionInspected": 2,
+    "conclusion": "accepted",
+    "findings": "Digest verified, report confirms 24 successful configurations and semantic equivalence, 48 images present. Two full-resolution samples (390px light Archon Sphere and 1440px dark Aux Computer) and all 48 reduced screenshots inspected; no blocking typography defects. Mobile floating Contents control overlaps lower prose, already assigned to ER11.4. Full manual interaction and corpus-wide individual readability review deferred to ER11.6."
+  }
 }

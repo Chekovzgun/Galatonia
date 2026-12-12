@@ -1007,8 +1007,18 @@
         {
           "id": "ER11.2",
           "title": "Typography, paragraph density and visual hierarchy",
+          "status": "validated",
+          "record": "sources/editorial/phase-7-er11-2-review.json",
+          "head": "3fbe3b12fec12cd113989bd4a589de5faf6a3456",
+          "ci": 411,
+          "runId": 48963899634,
+          "visualArtifactId": 16612611096
+        },
+        {
+          "id": "ER11.3",
+          "title": "Illustrations, captions and infoboxes",
           "status": "implemented-awaiting-ci-and-rendered-review",
-          "record": "sources/editorial/phase-7-er11-2-review.json"
+          "record": "sources/editorial/phase-7-er11-3-review.json"
         }
       ]
     },
@@ -1032,7 +1042,7 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER11.2 exact-head CI and rendered acceptance required; ER11.3–ER11.6, ER12 and explicit production approval remain outstanding.",
+  "approvalGate": "ER11.3 exact-head CI and rendered acceptance required; ER11.4–ER11.6, ER12 and explicit production approval remain outstanding.",
   "visualReview": "ER04–ER10 accepted; ER11 detailed shared presentation review outstanding.",
   "articlesSourceReviewed": 434,
   "articlesEdited": 237

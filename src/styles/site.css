@@ -460,3 +460,51 @@ footer > div { flex-wrap: wrap; }
   .article-body .prose h3 { margin-block-start: 1.3rem; }
   .article-body .prose h4 { margin-block-start: 1rem; }
 }
+
+/* Phase VII ER11.3: responsive illustrations and fact panels.
+   Keep original media, captions, attribution, fact order and disclosure semantics. */
+@media screen {
+  .article-body .prose figure.article-illustration {
+    max-inline-size: min(100%, 36rem);
+    margin-block: 1.5rem;
+    padding: .75rem;
+  }
+  .article-body .prose figure.article-illustration img,
+  .article-side figure img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin-inline: auto;
+  }
+  .article-body .prose figure.article-illustration figcaption,
+  .article-side figure figcaption {
+    text-align: start;
+    font: normal .9rem/1.5 var(--sans);
+    color: var(--muted);
+    margin: .65rem 0 0;
+    padding-block-start: .6rem;
+    border-block-start: 1px solid var(--line);
+    overflow-wrap: break-word;
+  }
+  .article-side h2 { overflow-wrap: break-word; }
+  .article-side dl div {
+    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+    align-items: start;
+    gap: .6rem;
+    padding: .5rem .7rem;
+  }
+  .article-side dt, .article-side dd {
+    min-width: 0;
+    overflow-wrap: break-word;
+    word-break: normal;
+    line-height: 1.5;
+  }
+  .article-side dt { font-size: .875rem; }
+  .article-side dd { font-size: .9rem; }
+}
+@media screen and (max-width: 899px) {
+  .article-side { inline-size: 100%; max-inline-size: 42rem; justify-self: start; }
+  .article-body .prose figure.article-illustration { padding: .5rem; margin-block: 1.2rem; }
+  .article-side dl div { gap: .5rem; padding: .45rem .6rem; }
+}
