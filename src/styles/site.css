@@ -508,3 +508,28 @@ footer > div { flex-wrap: wrap; }
   .article-body .prose figure.article-illustration { padding: .5rem; margin-block: 1.2rem; }
   .article-side dl div { gap: .5rem; padding: .45rem .6rem; }
 }
+
+/* Phase VII ER11.4: non-overlay contents navigation. The original shortcut
+   remains accessible at article end, with in-flow shortcuts in open sections. */
+@media screen {
+  .article-contents-jump, .article-contents-return {
+    position: static;
+    inset: auto;
+    z-index: auto;
+    display: block;
+    inline-size: fit-content;
+    max-inline-size: 100%;
+    min-height: 44px;
+    margin: .75rem 0 .5rem auto;
+    padding: .55rem .85rem;
+    background: var(--binding);
+    color: var(--binding-ink);
+    border: 1px solid var(--binding-line);
+    border-radius: .25rem;
+    font: 600 .85rem/1.4 var(--sans);
+    box-shadow: none;
+  }
+  .article-contents-return:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .article-contents a { scroll-margin-block: .35rem; }
+}
+@media print { .article-contents-return { display: none !important; } }

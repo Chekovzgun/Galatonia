@@ -209,13 +209,14 @@ const hasSide = Boolean(data.figure || facts.length);
     jump.setAttribute('aria-label', 'Return to article contents');
     jump.setAttribute('aria-controls', 'contents-heading');
     jump.setAttribute('data-pagefind-ignore', 'all');
-    jump.hidden = true;
-    contentsNav.after(jump);
+    // ER11.4: a return control in document flow cannot obscure reading content.
+    const articleBody = document.querySelector<HTMLElement>('.article-body');
+    if (articleBody) articleBody.append(jump);
+    else contentsNav.after(jump);
     let queued = false;
     function updateContents() {
       queued = false;
       if (!contentsNav) return;
-      jump.hidden = contentsNav.getBoundingClientRect().bottom >= 0;
       let active = -1;
       for (let i = 0; i < destinations.length; i++) {
         const heading = destinations[i];
@@ -229,12 +230,27 @@ const hasSide = Boolean(data.figure || facts.length);
     function scheduleContents() {
       if (!queued) { queued = true; requestAnimationFrame(updateContents); }
     }
-    jump.addEventListener('click', () => {
+    function returnToContents() {
+      if (!contentsDetails || !contentsSummary || !contentsNav) return;
       contentsDetails.open = true;
       contentsSummary.focus({ preventScroll: true });
       contentsNav.scrollIntoView({ block: 'start' });
       scheduleContents();
-    });
+    }
+    jump.addEventListener('click', returnToContents);
+    // Place a shortcut after each expanded section, outside its source content.
+    // Native details hide it together with the section when collapsed.
+    for (const panel of document.querySelectorAll<HTMLDetailsElement>('.prose details.article-section')) {
+      const back = document.createElement('button');
+      back.type = 'button';
+      back.className = 'article-contents-return';
+      back.textContent = 'Contents ↑';
+      back.setAttribute('aria-label', 'Back to contents');
+      back.setAttribute('aria-controls', 'contents-heading');
+      back.setAttribute('data-pagefind-ignore', 'all');
+      back.addEventListener('click', returnToContents);
+      panel.append(back);
+    }
     contentsDetails.addEventListener('click', event => {
       const link = (event.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
       if (!link || event.defaultPrevented || (event instanceof MouseEvent && (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey))) return;
