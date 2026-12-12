@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 266,
-  "articlesRemaining": 168,
+  "articlesFullyReviewed": 274,
+  "articlesRemaining": 160,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -499,7 +499,7 @@
     },
     {
       "id": "ER08",
-      "status": "in-progress",
+      "status": "validated",
       "proposal": "sources/editorial/phase-7-er08-proposal.json",
       "articles": 160,
       "recommendedOption": "C",
@@ -768,19 +768,87 @@
           "id": "ER08.16",
           "title": "Watercraft catalogue",
           "articles": 8,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-16-review.json",
           "sourceReviewedArticles": 8,
           "sourceChanges": 7,
-          "retainedPassages": 7
+          "retainedPassages": 7,
+          "head": "d16a17b23d80e0ff764549001192ff50746fc63d",
+          "ci": 400,
+          "runId": 48946466267,
+          "visualArtifactId": 16604623786,
+          "acceptedArticles": 8
         }
       ],
       "option": "C",
-      "acceptedArticles": 115
+      "acceptedArticles": 160,
+      "head": "d16a17b23d80e0ff764549001192ff50746fc63d",
+      "ci": 400,
+      "runId": 48946466267,
+      "consolidationRecord": "sources/editorial/phase-7-er08-consolidation.json"
     },
     {
       "id": "ER09",
-      "status": "pending"
+      "status": "awaiting-author-approval",
+      "proposal": "sources/editorial/phase-7-er09-proposal.json",
+      "articles": 64,
+      "recommendedOption": "C",
+      "cohorts": [
+        {
+          "id": "ER09.1",
+          "title": "Arkosian origins and imperial constitution",
+          "articles": 7,
+          "status": "pending"
+        },
+        {
+          "id": "ER09.2",
+          "title": "Imperial institutions and political reform",
+          "articles": 7,
+          "status": "pending"
+        },
+        {
+          "id": "ER09.3",
+          "title": "Civil wars and revolutionary origins",
+          "articles": 6,
+          "status": "pending"
+        },
+        {
+          "id": "ER09.4",
+          "title": "Revolutionary events and postwar settlement",
+          "articles": 9,
+          "status": "pending"
+        },
+        {
+          "id": "ER09.5",
+          "title": "Constitutional and civilian government",
+          "articles": 8,
+          "status": "pending"
+        },
+        {
+          "id": "ER09.6",
+          "title": "Judicial, policing and intelligence institutions",
+          "articles": 7,
+          "status": "pending"
+        },
+        {
+          "id": "ER09.7",
+          "title": "Arkosian and revolutionary historical figures",
+          "articles": 7,
+          "status": "pending"
+        },
+        {
+          "id": "ER09.8",
+          "title": "Military and industrial historical figures",
+          "articles": 10,
+          "status": "pending"
+        },
+        {
+          "id": "ER09.9",
+          "title": "Loretician–Archon wars and reference index",
+          "articles": 3,
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "ER10",
@@ -810,8 +878,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.16 exact-head CI and rendered evidence before formal acceptance and ER08 consolidation; explicit production release approval required",
-  "visualReview": "ER08.15 accepted; ER08.16 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "approvalGate": "Verify ER08 consolidation exact-head CI and obtain explicit author approval of ER09 Option C and initial cohort before implementation; explicit production release approval required",
+  "visualReview": "ER08 all sixteen cohorts accepted; ER09 proposal awaiting approval; ER11 shared presentation polish outstanding",
   "articlesSourceReviewed": 274,
   "articlesEdited": 177
 }

@@ -496,5 +496,16 @@
       "assessment": "Reference crew and unpowered barge distinction retained; no fixed inventory, allocation, new specifications or capabilities introduced."
     }
   ],
-  "limitations": "All eight expansion-ledger entries retained; original complete transcripts not independently recovered. Seven grammar-only refinements; flagship retained verbatim. Duplicate word in Millback metadata summary deferred to preserve frontmatter identity. Source guards passed; exact-head CI and rendered acceptance required. No Phase V record or immutable pilot path modified."
+  "limitations": "All eight expansion-ledger entries retained; original complete transcripts not independently recovered. Seven grammar-only refinements; flagship retained verbatim. Duplicate word in Millback metadata summary deferred to preserve frontmatter identity. Source guards passed; exact-head CI and rendered acceptance required. No Phase V record or immutable pilot path modified.",
+  "acceptance": {
+    "head": "d16a17b23d80e0ff764549001192ff50746fc63d",
+    "ci": 400,
+    "runId": 48946466267,
+    "visualArtifactId": 16604623786,
+    "screenshots": 64,
+    "directlyInspected": 64,
+    "articles": 8,
+    "automatedBrowserChecks": "passed",
+    "note": "All 64 default and expanded views inspected in eight scaled contact sheets, 1440px and 390px, light and dark. Archive SHA-256 3a979fe55936ca62d60640d707582f2e8b0067920c80000b2da17453abe956bf matches GitHub digest; manifest confirms 32 rows, eight articles, 64 unique files. No blocking layout defect apparent at contact-sheet scale. Wide flagship table reviewed visually, manual scrolling not independently tested. Millback duplicate summary word deferred."
+  }
 }

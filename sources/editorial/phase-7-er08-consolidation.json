@@ -1,0 +1,340 @@
+{
+  "package": "ER08",
+  "status": "validated",
+  "option": "C",
+  "validatedHead": "d16a17b23d80e0ff764549001192ff50746fc63d",
+  "ci": 400,
+  "runId": 48946466267,
+  "articlesAccepted": 160,
+  "articlesWithEdits": 71,
+  "articlesRetainedVerbatim": [
+    "mesomaic-military-institutions",
+    "gnomish-military-golems",
+    "loretician-artillery-and-military-magic",
+    "loretician-firearms",
+    "loretician-military-detection-systems",
+    "archon-armed-forces",
+    "archon-military-ranks-and-uniforms",
+    "archonian-military-justice",
+    "archon-infantry-battalion",
+    "archon-company-headquarters-element",
+    "archon-battalion-headquarters-company",
+    "archon-standard-infantry-platoon",
+    "archon-heavy-gun-teams",
+    "archon-infantry-doctrine",
+    "archon-combat-support-company",
+    "archon-logistics-company",
+    "archon-divisional-support-regiment",
+    "archon-corps-sustainment-regiment",
+    "archon-armoured-battalion",
+    "archon-specialised-support-battalions",
+    "archon-military-communications",
+    "archon-waterway-commands",
+    "archon-river-stations",
+    "archon-aviation-groups",
+    "archon-air-station-establishments",
+    "archon-maritime-training-establishments",
+    "archon-aviation-training-establishments",
+    "harrowmere-training-grounds",
+    "stillbank-river-station",
+    "valour-barracks",
+    "westmere-air-station",
+    "archon-military-historical-figures",
+    "archon-military-honours-and-decorations",
+    "archon-campaign-and-service-medals",
+    "archon-named-military-formations",
+    "arkosian-imperial-military-service",
+    "arkosian-imperial-formations",
+    "browncoats",
+    "garuda-rifles",
+    "hawthorn-spears",
+    "11th-rodrot-rifles",
+    "12th-ironbound-battalion",
+    "23rd-thornwood-regiment",
+    "27th-assault-company",
+    "34th-alder-battalion",
+    "3rd-bastion-division",
+    "3rd-stillwater-command",
+    "41st-thunderbell-battalion",
+    "5th-skylark-aviation-group",
+    "6th-lockkeepers-flotilla",
+    "8th-colour-company",
+    "9th-embercrest-division",
+    "archon-military-manufacturers",
+    "avren-aeronautical-works",
+    "brannock-textile-cooperative",
+    "drevik-commercial-motors",
+    "dunmere-riverworks",
+    "halden-and-rusk-electrical",
+    "keldran-central-stores",
+    "kesselmann-motor-works",
+    "nessel-and-vale-aviation",
+    "orlenschau-optical-company",
+    "rothschild-arms-company",
+    "rudinsger-precision-industries",
+    "swindon-mechanical-works",
+    "tebetlin-engineering-company",
+    "varnholt-industrial-company",
+    "yukon-artillery-works",
+    "archon-standard-rifleman-equipment",
+    "ka10-carbine",
+    "ka12-rica",
+    "ka17-b-amr",
+    "ka279-raw",
+    "ka350-c-tmfg",
+    "ka36-t-pas",
+    "ka48-rudmig",
+    "ka7-rha",
+    "ra9-reap",
+    "ka116-swindon-long-range-artillery-platform",
+    "ka204-stonebell",
+    "ka63-yukon-field-artillery-pattern-1608",
+    "ka81-tebetlin-heavy-field-gun",
+    "archon-armoured-vehicles",
+    "fa-33-iron-hull",
+    "fa-42-boars",
+    "fa-97-pattern-landship",
+    "fa-97c",
+    "archon-military-aircraft",
+    "archon-military-watercraft"
+  ],
+  "passageRefinements": 85,
+  "primaryCohortPassageRefinements": 83,
+  "primaryCohortEditedArticles": 70,
+  "historicalMappings": 434,
+  "crossCohortHistoricalMappingRechecks": 24,
+  "directExpansionHistoricalLinks": 13,
+  "inlineHistoricalEventReferencesRecorded": 106,
+  "expansionProvenanceRecords": 111,
+  "phaseVProtectedPassages": 24,
+  "additionalProtectedPassageChecks": 1,
+  "cohortScreenshots": 1296,
+  "cohortScreenshotsDirectlyInspectedOrSampled": 1276,
+  "reviewRecords": [
+    "sources/editorial/phase-7-er08-1-review.json",
+    "sources/editorial/phase-7-er08-2-review.json",
+    "sources/editorial/phase-7-er08-3-review.json",
+    "sources/editorial/phase-7-er08-4-review.json",
+    "sources/editorial/phase-7-er08-5-review.json",
+    "sources/editorial/phase-7-er08-6-review.json",
+    "sources/editorial/phase-7-er08-7-review.json",
+    "sources/editorial/phase-7-er08-8-review.json",
+    "sources/editorial/phase-7-er08-9-review.json",
+    "sources/editorial/phase-7-er08-10-review.json",
+    "sources/editorial/phase-7-er08-11-review.json",
+    "sources/editorial/phase-7-er08-12-review.json",
+    "sources/editorial/phase-7-er08-13-review.json",
+    "sources/editorial/phase-7-er08-14-review.json",
+    "sources/editorial/phase-7-er08-15-review.json",
+    "sources/editorial/phase-7-er08-16-review.json"
+  ],
+  "cohorts": [
+    {
+      "id": "ER08.1",
+      "articles": 5,
+      "ci": 382,
+      "head": "429f02014625a375241e89bfc029d1c8210fa61c",
+      "runId": 48848588607,
+      "visualArtifactId": 16555719969
+    },
+    {
+      "id": "ER08.2",
+      "articles": 7,
+      "ci": 386,
+      "head": "773ef45fbad701f2eadef2e8028e168ceb938303",
+      "runId": 48890231309,
+      "visualArtifactId": 16576436264
+    },
+    {
+      "id": "ER08.3",
+      "articles": 9,
+      "ci": 387,
+      "head": "36d3aa8cca240f749056ea79163600daab80eda4",
+      "runId": 48912788728,
+      "visualArtifactId": 16590525645
+    },
+    {
+      "id": "ER08.4",
+      "articles": 6,
+      "ci": 388,
+      "head": "ba533562f87d187a231a0410ecfe330993e35ca5",
+      "runId": 48916317087,
+      "visualArtifactId": 16591376496
+    },
+    {
+      "id": "ER08.5",
+      "articles": 7,
+      "ci": 389,
+      "head": "dccbcfbb5e5d6b7483a8b7c616f21110588b3efa",
+      "runId": 48916932316,
+      "visualArtifactId": 16591207916
+    },
+    {
+      "id": "ER08.6",
+      "articles": 10,
+      "ci": 390,
+      "head": "c5b00a9b2cc008bc679f12cabd2985d851e54e66",
+      "runId": 48917856714,
+      "visualArtifactId": 16592361744
+    },
+    {
+      "id": "ER08.7",
+      "articles": 9,
+      "ci": 391,
+      "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+      "runId": 48919349660,
+      "visualArtifactId": 16592163232
+    },
+    {
+      "id": "ER08.8",
+      "articles": 6,
+      "ci": 392,
+      "head": "852a50b6e152cee5fc882060adfb4fd351483960",
+      "runId": 48920414662,
+      "visualArtifactId": 16592844959
+    },
+    {
+      "id": "ER08.9",
+      "articles": 8,
+      "ci": 393,
+      "head": "3bf0c428c14917b488ab8629b88aeec6a1b978f9",
+      "runId": 48924366374,
+      "visualArtifactId": 16595520539
+    },
+    {
+      "id": "ER08.10",
+      "articles": 12,
+      "ci": 394,
+      "head": "53137be30750f213042dcc64d13a7dece46b7c5a",
+      "runId": 48925909805,
+      "visualArtifactId": 16595083437
+    },
+    {
+      "id": "ER08.11",
+      "articles": 16,
+      "ci": 395,
+      "head": "b49d41b0dc8361d88de07854ef25fd53c0059a8b",
+      "runId": 48931521457,
+      "visualArtifactId": 16598003045
+    },
+    {
+      "id": "ER08.12",
+      "articles": 20,
+      "ci": 396,
+      "head": "65c9d0fb4ac93104835628194f3384579099c839",
+      "runId": 48932574835,
+      "visualArtifactId": 16598861312
+    },
+    {
+      "id": "ER08.13",
+      "articles": 15,
+      "ci": 397,
+      "head": "302f0c0f986c2e0374924095c54adbb52bbd0221",
+      "runId": 48933388375,
+      "visualArtifactId": 16599586604
+    },
+    {
+      "id": "ER08.14",
+      "articles": 14,
+      "ci": 398,
+      "head": "e5e47f04eb126ac9c4c18489785898b3cda148ce",
+      "runId": 48945274241,
+      "visualArtifactId": 16604740709
+    },
+    {
+      "id": "ER08.15",
+      "articles": 8,
+      "ci": 399,
+      "head": "2fa478e02b27f23dfe5d7ff8f21e7523072ca5ce",
+      "runId": 48945896212,
+      "visualArtifactId": 16604454268
+    },
+    {
+      "id": "ER08.16",
+      "articles": 8,
+      "ci": 400,
+      "head": "d16a17b23d80e0ff764549001192ff50746fc63d",
+      "runId": 48946466267,
+      "visualArtifactId": 16604623786
+    }
+  ],
+  "crossCohortReconciliation": {
+    "record": "sources/editorial/phase-7-er08-7-review.json",
+    "articles": [
+      "military-institutions",
+      "archon-corps-and-field-army-headquarters"
+    ],
+    "status": "validated",
+    "acceptance": {
+      "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+      "ci": 391,
+      "runId": 48919349660,
+      "visualArtifactId": 16592163232,
+      "screenshots": 16,
+      "directlyInspected": 16,
+      "articles": 2,
+      "automatedBrowserChecks": "passed",
+      "note": "Both cross-cohort sources confirmed revised wording; their 16 views included in the 88 above, not additive."
+    }
+  },
+  "preservation": {
+    "immutableER03Pilots": [
+      {
+        "id": "archon-armed-forces",
+        "blob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+        "decision": "Review source and provenance; retain verbatim."
+      },
+      {
+        "id": "ka12-rica",
+        "blob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+        "decision": "Review source and provenance; retain verbatim."
+      }
+    ],
+    "protectedFlagship": {
+      "article": "archon-armed-forces",
+      "records": [
+        {
+          "record": "sources/editorial/phase-5-aaf-culture.json",
+          "recordedPassages": 4,
+          "verifiedPresent": 4,
+          "blob": "2b2ff23a69394c352835dab388e5c28c141d0cab"
+        },
+        {
+          "record": "sources/editorial/phase-5-aaf-documents.json",
+          "recordedPassages": 3,
+          "verifiedPresent": 3,
+          "blob": "0fe7a7008f383503fe5f5fac0053b85a619e44ea"
+        },
+        {
+          "record": "sources/editorial/phase-5-aaf-history.json",
+          "recordedPassages": 6,
+          "verifiedPresent": 6,
+          "blob": "cbd358d98ed256217d078ac4190a8ba056404755"
+        },
+        {
+          "record": "sources/editorial/phase-5-aaf-structure.json",
+          "recordedPassages": 11,
+          "verifiedPresent": 11,
+          "blob": "5297ff852a94b72e2bdae5a591ce96733ca4942b"
+        }
+      ],
+      "recordedPassagesVerified": 24,
+      "additionalHistoricalEdit": "Preserve entire immutable source, including separate history otherEdit and quote, works and biography records."
+    },
+    "validationScriptsChanged": false,
+    "canonAmendments": 0,
+    "newCodices": 0
+  },
+  "reconciliation": {
+    "stalePackageAcceptedArticles": 115,
+    "cohortTotalBeforeFinalAcceptance": 152,
+    "acceptedArticles": 160,
+    "uniqueArticleRecords": 160,
+    "inventoryScope": 160,
+    "missing": 0,
+    "duplicates": 0,
+    "recordedCohortPassages": 83,
+    "crossCohortPassages": 2
+  },
+  "limitations": "Aggregate reconciles existing passage-level records and cohort acceptance evidence; earlier rendered inspections and source/provenance checks are inherited from those records, not independently repeated at this checkpoint. ER08.1 expanded views archived but not directly inspected; aggregate includes the 16 cross-cohort screenshots once. Original transcripts not independently recovered. Shared illustration spacing, mobile table wrapping/scrolling, and deferred metadata copy issues remain outstanding for authorised presentation/metadata review."
+}
