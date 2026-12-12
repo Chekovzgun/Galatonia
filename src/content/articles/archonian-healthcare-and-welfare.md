@@ -26,7 +26,7 @@ The Department of Health and Welfare within the [Archonian Civilian Government](
 
 Independent religious institutions may cooperate with civilian healthcare and welfare within the existing mixed establishment. Religious affiliation does not define a national system of worship. See [Archonian Religious Institutions](/Galatonia/articles/archonian-religious-institutions/).
 
-Conventional medicine and magical healing are complementary disciplines. Healthcare institutions must accommodate the physiological differences of the Sphere's constituent peoples. Professional preparation intersects with the [Archonian Education System](/Galatonia/articles/archonian-education-system/); employment-related injuries intersect with the protections of [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/).
+Conventional medicine and magical healing are complementary disciplines. Healthcare institutions must accommodate the physiological differences of the Sphere's constituent peoples. Professional training is linked to the [Archonian Education System](/Galatonia/articles/archonian-education-system/); employment-related injuries intersect with the protections of [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/).
 
 ## Social welfare
 

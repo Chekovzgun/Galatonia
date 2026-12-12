@@ -302,7 +302,7 @@
       "originPackage": "AS02.13.12 — Garuda declaration attribution",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     },
     {
@@ -1094,8 +1094,8 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-agriculture",
@@ -1118,8 +1118,8 @@
       "originPackage": "AS05.7 — arts, literature, media and sports",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-banking-and-financial-institutions",
@@ -1142,8 +1142,8 @@
       "originPackage": "AS05.7 — arts, literature, media and sports",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-citizenship-and-legal-identity",
@@ -1154,7 +1154,7 @@
       "originPackage": "AS02.19 — integrated citizenship and legal identity",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
@@ -1166,8 +1166,8 @@
       "originPackage": "AS05.6 — national holidays and commemorations",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-civil-engineering",
@@ -1190,7 +1190,7 @@
       "originPackage": "AS02.14.4 — civilian government and civil service",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
@@ -1202,8 +1202,8 @@
       "originPackage": "AS05.8 — social classes and contemporary tensions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-civilian-aux-infrastructure",
@@ -1226,8 +1226,8 @@
       "originPackage": "AS04.4 — transportation and settlement networks",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-civilian-clothing-and-fashion",
@@ -1238,8 +1238,8 @@
       "originPackage": "AS05.5 — everyday life and material culture",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-civilian-communications",
@@ -1262,7 +1262,7 @@
       "originPackage": "AS02.14.4 — civilian government and civil service",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
@@ -1298,8 +1298,8 @@
       "originPackage": "AS05.3 — religion, faith and civilian worship",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-commerce-and-labour",
@@ -1310,8 +1310,8 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-commercial-enterprises",
@@ -1358,8 +1358,8 @@
       "originPackage": "AS05.4 — family, households and community life",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-constabulary",
@@ -1370,7 +1370,7 @@
       "originPackage": "AS02.14.6 — Constabulary identity and representation",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
@@ -1382,8 +1382,8 @@
       "originPackage": "AS05.8 — social classes and contemporary tensions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-conventional-fuel-industry",
@@ -1418,7 +1418,7 @@
       "originPackage": "AS02.17.5 — differentiated national correctional establishment",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
@@ -1442,8 +1442,8 @@
       "originPackage": "AS05.5 — everyday life and material culture",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-cultural-traditions",
@@ -1454,8 +1454,8 @@
       "originPackage": "AS05.1 — peoples and national identity",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-customs-administration",
@@ -1478,8 +1478,8 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-domestic-commerce",
@@ -1502,8 +1502,8 @@
       "originPackage": "AS05.5 — everyday life and material culture",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-economic-governance",
@@ -1538,8 +1538,8 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-electoral-system",
@@ -1550,7 +1550,7 @@
       "originPackage": "AS02.14.3 — electoral and Council constitutional framework",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
@@ -1598,8 +1598,8 @@
       "originPackage": "AS05.5 — everyday life and material culture",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-family-and-household-life",
@@ -1610,8 +1610,8 @@
       "originPackage": "AS05.4 — family, households and community life",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-food-production-and-distribution",
@@ -1646,8 +1646,8 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-housing-and-domestic-life",
@@ -1658,8 +1658,8 @@
       "originPackage": "AS05.5 — everyday life and material culture",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-industrial-production-and-research",
@@ -1694,8 +1694,8 @@
       "originPackage": "AS04.4 — transportation and settlement networks",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-intergenerational-relations",
@@ -1706,8 +1706,8 @@
       "originPackage": "AS05.4 — family, households and community life",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-international-commercial-finance",
@@ -1742,7 +1742,7 @@
       "originPackage": "AS02.16.1 — independent unified judiciary",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
@@ -1766,8 +1766,8 @@
       "originPackage": "AS05.2 — languages and naming conventions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-linguistic-traditions",
@@ -1778,8 +1778,8 @@
       "originPackage": "AS05.2 — languages and naming conventions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-literature-and-publishing",
@@ -1790,8 +1790,8 @@
       "originPackage": "AS05.7 — arts, literature, media and sports",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-mana-charging-and-distribution",
@@ -1826,8 +1826,8 @@
       "originPackage": "AS05.4 — family, households and community life",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-mass-media-and-journalism",
@@ -1838,8 +1838,8 @@
       "originPackage": "AS05.7 — arts, literature, media and sports",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-merchant-enterprises",
@@ -1910,8 +1910,8 @@
       "originPackage": "AS05.7 — arts, literature, media and sports",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-naming-conventions",
@@ -1922,8 +1922,8 @@
       "originPackage": "AS05.2 — languages and naming conventions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-national-holidays",
@@ -1934,8 +1934,8 @@
       "originPackage": "AS05.6 — national holidays and commemorations",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-national-identity",
@@ -1946,8 +1946,8 @@
       "originPackage": "AS05.1 — peoples and national identity",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-natural-resource-management",
@@ -1982,8 +1982,8 @@
       "originPackage": "AS05.1 — peoples and national identity",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-postal-and-courier-services",
@@ -2042,8 +2042,8 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-public-infrastructure",
@@ -2054,8 +2054,8 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-public-prosecution-service",
@@ -2066,7 +2066,7 @@
       "originPackage": "AS02.17.1 — administratively situated, professionally independent public prosecution",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
@@ -2090,8 +2090,8 @@
       "originPackage": "AS04.4 — transportation and settlement networks",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-regional-and-institutional-observances",
@@ -2102,8 +2102,8 @@
       "originPackage": "AS05.6 — national holidays and commemorations",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-regional-cultures",
@@ -2114,8 +2114,8 @@
       "originPackage": "AS05.1 — peoples and national identity",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-religion",
@@ -2126,8 +2126,8 @@
       "originPackage": "AS05.3 — religion, faith and civilian worship",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-religious-institutions",
@@ -2138,8 +2138,8 @@
       "originPackage": "AS05.3 — religion, faith and civilian worship",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-remembrance-traditions",
@@ -2150,8 +2150,8 @@
       "originPackage": "AS05.6 — national holidays and commemorations",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-research-institutions",
@@ -2162,8 +2162,8 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-reserve-bank",
@@ -2210,8 +2210,8 @@
       "originPackage": "AS05.8 — social classes and contemporary tensions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-social-structure",
@@ -2222,8 +2222,8 @@
       "originPackage": "AS05.8 — social classes and contemporary tensions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-social-welfare",
@@ -2246,8 +2246,8 @@
       "originPackage": "AS05.7 — arts, literature, media and sports",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-strategic-trade-regulation",
@@ -2294,7 +2294,7 @@
       "originPackage": "AS02.15.1 — mixed territorial government",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
@@ -2306,8 +2306,8 @@
       "originPackage": "AS04.4 — transportation and settlement networks",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "archonian-urban-planning-and-development",
@@ -2330,8 +2330,8 @@
       "originPackage": "AS05.8 — social classes and contemporary tensions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "arkos-empire",
@@ -2462,7 +2462,7 @@
       "originPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
@@ -2474,8 +2474,8 @@
       "originPackage": "AS02.6–7 — territorial administration and urban society",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
       "id": "artillery-of-the-known-world",
@@ -2582,7 +2582,7 @@
       "originPackage": "AS02.13.14 — Hawthorn Spears and revolutionary infighting",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
@@ -2654,7 +2654,7 @@
       "originPackage": "AS02.13.13 — notable wartime events",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
@@ -2666,7 +2666,7 @@
       "originPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     },
     {
@@ -2690,7 +2690,7 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
@@ -2702,7 +2702,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-9-review.json"
     },
     {
@@ -2750,7 +2750,7 @@
       "originPackage": "AS02.18 — constitutional rights and civil liberties",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
@@ -2762,7 +2762,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
@@ -2822,7 +2822,7 @@
       "originPackage": "AS02.14.8–9 — separate civilian intelligence and wartime origins",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
@@ -2846,7 +2846,7 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
@@ -2966,7 +2966,7 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
@@ -2990,7 +2990,7 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
@@ -3026,7 +3026,7 @@
       "originPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
@@ -3170,7 +3170,7 @@
       "originPackage": "AF12.2 — author-directed military personalities",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
@@ -3194,7 +3194,7 @@
       "originPackage": "AS02.13.1 — First Civil War origins",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
@@ -3206,7 +3206,7 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-9-review.json"
     },
     {
@@ -3338,7 +3338,7 @@
       "originPackage": "AS02.13.11 — Garuda abstention and military fracture",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
@@ -3482,7 +3482,7 @@
       "originPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
@@ -3494,7 +3494,7 @@
       "originPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
@@ -3626,7 +3626,7 @@
       "originPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
@@ -3662,7 +3662,7 @@
       "originPackage": "AS02.16.10 — permanent registry and convened disciplinary tribunals",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
@@ -3698,7 +3698,7 @@
       "originPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     },
     {
@@ -3710,7 +3710,7 @@
       "originPackage": "AS02.16.5 — mixed professional Judicial Appointments Commission",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
@@ -3914,7 +3914,7 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
@@ -4022,7 +4022,7 @@
       "originPackage": "AF12.2 — author-directed military personalities",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
@@ -4046,7 +4046,7 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
@@ -4154,7 +4154,7 @@
       "originPackage": "AS02.13.13 — notable wartime events",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
@@ -4178,7 +4178,7 @@
       "originPackage": "AS02.14.2 — mixed representation and mandatory ratios",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
@@ -4310,7 +4310,7 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
@@ -4490,7 +4490,7 @@
       "originPackage": "AS02.14.1 — postwar Great Clan outcomes",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
@@ -4538,7 +4538,7 @@
       "originPackage": "AS02.13.13 — notable wartime events",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
@@ -4550,7 +4550,7 @@
       "originPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     },
     {
@@ -4730,7 +4730,7 @@
       "originPackage": "AF12.2 — author-directed military personalities",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
@@ -4754,7 +4754,7 @@
       "originPackage": "AS02.13.3 — Second Civil War economic catalyst",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
@@ -4766,7 +4766,7 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-9-review.json"
     },
     {
@@ -4790,7 +4790,7 @@
       "originPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
@@ -4862,7 +4862,7 @@
       "originPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     },
     {
@@ -4886,7 +4886,7 @@
       "originPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     },
     {
@@ -4958,7 +4958,7 @@
       "originPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
@@ -5234,7 +5234,7 @@
       "originPackage": "AS02.13.13 — notable wartime events",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     }
   ]

@@ -36,7 +36,7 @@ These examples are illustrative rather than universal schedules or accounts of p
 
 ## Material boundaries
 
-Mana supply is limited; Aux communication conveys written information and diagrams rather than unsupported audio; civilian aviation remains expensive rather than ordinary mass transport. Contemporary digital consumer electronics are not part of this technological framework. Ancestral traditions coexist with industrial goods, and buildings and products may accommodate biological differences.
+Mana supply is limited; Aux communication conveys written information and diagrams rather than sound; civilian aviation remains expensive rather than ordinary mass transport. Contemporary digital consumer electronics are not part of this technological framework. Ancestral traditions coexist with industrial goods, and buildings and products may accommodate biological differences.
 
 ## Related context
 

@@ -412,5 +412,17 @@
       "assessment": "Garuda and Eludo quotations retained verbatim; titles, affiliations, established actions and uncertainties preserved. No invented biographical particulars."
     }
   ],
-  "limitations": "Original provenance ledgers retained; full original transcripts not independently recovered. No Phase V source record or immutable presentation pilot edited. Consolidated exact-head CI and risk-based rendered acceptance required."
+  "limitations": "Original provenance ledgers retained; full original transcripts not independently recovered. No Phase V source record or immutable presentation pilot edited. Consolidated exact-head CI and risk-based rendered acceptance required.",
+  "acceptance": {
+    "head": "20eda2ece634013074275571207597ab9c64820a",
+    "ci": 405,
+    "runId": 48956491781,
+    "visualArtifactId": 16609188951,
+    "screenshots": 56,
+    "directlyInspected": 0,
+    "articles": 7,
+    "automatedBrowserChecks": "passed",
+    "sampledArticles": [],
+    "note": "Accepted under authorised consolidated risk-based sampling; all cohort articles automatically validated. Shared evidence and sampling limitations documented in consolidated batch record."
+  }
 }

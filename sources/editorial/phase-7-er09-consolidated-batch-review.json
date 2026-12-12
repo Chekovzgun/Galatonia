@@ -1,6 +1,6 @@
 {
   "package": "ER09.3–ER09.9",
-  "status": "edited-awaiting-rendered-review-and-ci",
+  "status": "validated",
   "option": "C",
   "parent": "afa7a55792982aac8d20dfd56dc777468c4c889f",
   "approvedScope": [
@@ -164,5 +164,27 @@
       }
     ],
     "validation": "exact-head CI required"
+  },
+  "acceptance": {
+    "head": "20eda2ece634013074275571207597ab9c64820a",
+    "ci": 405,
+    "runId": 48956491781,
+    "visualArtifactId": 16609188951,
+    "screenshots": 400,
+    "directlyInspected": 18,
+    "articles": 50,
+    "automatedBrowserChecks": "passed",
+    "sampledArticles": [
+      "third-arkos-civil-war",
+      "estates-affair",
+      "great-settlement",
+      "matriarch-council",
+      "archonian-civilian-government",
+      "archonian-judiciary",
+      "archonian-public-prosecution-service",
+      "lorraine-voltrune",
+      "characters-and-historical-figures"
+    ],
+    "note": "Archive SHA-256 3be773a7a17c0ac22390ac91a85c97635313a3cece552bfe8296dd166c7dacbd verified. Manifest 200 rows and 400 unique present files. Risk-based manual sample of nine articles in expanded desktop light and mobile dark views, three contact sheets; no blocking layout defects apparent at contact-sheet scale. Long mobile views heavily scaled; no independent interaction or text-legibility verification. Existing automated coverage for all 50 articles and ten protected comparison pages passed. Full manual presentation review deferred to ER11."
   }
 }

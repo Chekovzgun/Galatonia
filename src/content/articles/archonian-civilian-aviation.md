@@ -11,7 +11,7 @@ related:
   - powered-aviation
   - westmere
 ---
-**Archonian civilian aviation** provides premium travel, urgent cargo and specialised civilian applications within the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/). Commercial operators operate under national regulation.
+**Archonian civilian aviation** provides premium travel, urgent cargo and specialised civilian applications within the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/). Commercial operators are subject to national regulation.
 
 ## Technology and access
 

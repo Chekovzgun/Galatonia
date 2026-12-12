@@ -15,7 +15,7 @@ related:
   - archonian-international-trade
   - archonian-commercial-logistics
 ---
-**Archonian inland commerce** connects bulk transport and regional trade through the Sphere's landlocked waterways. Merchant companies, cooperatives and public operators participate in inland shipping within the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/).
+**Archonian inland commerce** supports bulk transport and regional trade through the Sphere's inland waterways. Merchant companies, cooperatives and public operators participate in inland shipping within the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/).
 
 ## Commercial geography
 

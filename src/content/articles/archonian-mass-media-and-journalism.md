@@ -17,7 +17,7 @@ related:
   - archonian-civilian-communications
   - archonian-civilian-radio-services
 ---
-Archonian mass media operate through privately owned publications, independent journalists, commercial broadcasters and public information services. Government may issue official statements and operate public information channels, but does not possess an exclusive monopoly over civilian journalism. Existing constitutional freedom of expression and lawful restrictions remain in force.
+Archonian mass media operate through privately owned publications, independent journalists, commercial broadcasters and public information services. The government may issue official statements and operate public information channels, but does not possess an exclusive monopoly over civilian journalism. Existing constitutional freedom of expression and lawful restrictions remain in force.
 
 ## Media formats
 

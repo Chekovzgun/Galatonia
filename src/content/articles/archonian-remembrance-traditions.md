@@ -20,7 +20,7 @@ related:
 
 The Day of Remembrance is observed on 12 Elaris. Flags may be lowered, wreaths placed at memorials and periods of silence observed. Civilian victims, military personnel and those who suffered during the nation's historical conflicts are remembered. The observance encompasses losses in war, political upheaval and civilian catastrophes, including the Siege of Rosenfeld.
 
-Rosenfeld possesses particular commemorative significance because of its established history during the Third Arkos Civil War. The observance remains solemn rather than becoming a celebration of military victory.
+Rosenfeld possesses particular commemorative significance because of its established history during the Third Arkos Civil War. The observance remains a solemn commemoration rather than a celebration of military victory.
 
 The modern observance date does not establish the historical date of the Siege of Rosenfeld. Specific memorial names, ceremonial schedules and institutional dates remain unspecified.
 

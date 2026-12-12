@@ -1,0 +1,934 @@
+{
+  "package": "ER10.A",
+  "segment": 2,
+  "option": "C",
+  "parent": "20eda2ece634013074275571207597ab9c64820a",
+  "approvedScope": [
+    "archonian-education-system",
+    "archonian-everyday-life",
+    "archonian-family-and-household-life",
+    "archonian-healthcare-and-welfare",
+    "archonian-housing-and-domestic-life",
+    "archonian-inland-commerce",
+    "archonian-intergenerational-relations",
+    "archonian-language",
+    "archonian-linguistic-traditions",
+    "archonian-literature-and-publishing",
+    "archonian-marriage-and-adoption",
+    "archonian-mass-media-and-journalism",
+    "archonian-music-and-performing-arts",
+    "archonian-naming-conventions",
+    "archonian-national-holidays",
+    "archonian-national-identity"
+  ],
+  "articleCount": 16,
+  "articlesEdited": 4,
+  "passageCount": 4,
+  "records": [
+    {
+      "id": "archonian-education-system",
+      "path": "src/content/articles/archonian-education-system.md",
+      "baselineBlob": "09e20e78d15363a4ac46debf1ba328e672b728af",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-civilian-government",
+          "archonian-commerce-and-labour",
+          "archonian-research-institutions",
+          "archonian-healthcare-and-welfare",
+          "archonian-language",
+          "archonian-religious-institutions",
+          "archonian-intergenerational-relations",
+          "archonian-literature-and-publishing",
+          "archonian-sports-and-recreation",
+          "archonian-social-mobility",
+          "archonian-professional-qualifications"
+        ],
+        "workPackage": "AS02.21 — consolidated civilian institutions",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS02.21 civilian institutions package",
+            "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+          },
+          {
+            "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
+            "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+          },
+          {
+            "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+            "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+          },
+          {
+            "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+            "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+          },
+          {
+            "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+            "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+          },
+          {
+            "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+            "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+          },
+          {
+            "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+            "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+          }
+        ],
+        "withheld": [
+          "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+          "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+        "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no justified wording change identified."
+    },
+    {
+      "id": "archonian-everyday-life",
+      "path": "src/content/articles/archonian-everyday-life.md",
+      "baselineBlob": "d45ac715a287a48c73497e1b12e419adc20036d3",
+      "passages": [
+        {
+          "before": "rather than unsupported audio",
+          "after": "rather than sound",
+          "originalLine": 39,
+          "rationale": "Improve encyclopaedic expression without altering the established practice or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "peoples",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-cultural-traditions",
+          "archonian-commerce-and-labour",
+          "fornstein",
+          "eisenbruck",
+          "calden",
+          "archonian-housing-and-domestic-life",
+          "archonian-civilian-clothing-and-fashion",
+          "archonian-cuisine-and-dining-culture",
+          "archonian-domestic-technology"
+        ],
+        "workPackage": "AS05.5 — everyday life and material culture",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+            "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+          }
+        ],
+        "withheld": [
+          "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Expression only; institutional responsibilities, technology and cultural qualifications unchanged."
+    },
+    {
+      "id": "archonian-family-and-household-life",
+      "path": "src/content/articles/archonian-family-and-household-life.md",
+      "baselineBlob": "5065cd4aeb5eac917a2385a8352655aeb7ad66f8",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "peoples",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-peoples",
+          "archonian-cultural-traditions",
+          "postwar-fate-of-the-great-clans",
+          "fornstein",
+          "archonian-marriage-and-adoption",
+          "archonian-intergenerational-relations",
+          "archonian-community-institutions",
+          "archonian-housing-and-domestic-life",
+          "archonian-domestic-technology"
+        ],
+        "workPackage": "AS05.4 — family, households and community life",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+            "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+          },
+          {
+            "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+            "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+          }
+        ],
+        "withheld": [
+          "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no justified wording change identified."
+    },
+    {
+      "id": "archonian-healthcare-and-welfare",
+      "path": "src/content/articles/archonian-healthcare-and-welfare.md",
+      "baselineBlob": "2e9294dad4b362d817feb50606c91ba519541d86",
+      "passages": [
+        {
+          "before": "Professional preparation intersects with the",
+          "after": "Professional training is linked to the",
+          "originalLine": 29,
+          "rationale": "Improve encyclopaedic expression without altering the established practice or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-civilian-government",
+          "archonian-education-system",
+          "archonian-commerce-and-labour",
+          "archonian-religious-institutions",
+          "archonian-marriage-and-adoption",
+          "archonian-community-institutions",
+          "archonian-contemporary-social-tensions",
+          "archonian-civilian-associations",
+          "archonian-occupational-safety",
+          "archonian-social-insurance",
+          "archonian-social-welfare"
+        ],
+        "workPackage": "AS02.21 — consolidated civilian institutions",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS02.21 civilian institutions package",
+            "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+          },
+          {
+            "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+            "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+          },
+          {
+            "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+            "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+          },
+          {
+            "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+            "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+          },
+          {
+            "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+            "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+          }
+        ],
+        "withheld": [
+          "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+          "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact founding dates, institutional names beyond approved codices, tax rates, education ages, welfare payments, economic statistics, detailed statutory implementation and historical stages remain unspecified.",
+        "Previously unresolved capital punishment and prison labour remain unresolved; no new policy inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Expression only; institutional responsibilities, technology and cultural qualifications unchanged."
+    },
+    {
+      "id": "archonian-housing-and-domestic-life",
+      "path": "src/content/articles/archonian-housing-and-domestic-life.md",
+      "baselineBlob": "de0a52f50ba95262461a64f28f880e8eccc50b17",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "peoples",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-family-and-household-life",
+          "archonian-public-infrastructure",
+          "fornstein",
+          "eisenbruck",
+          "calden",
+          "archonian-everyday-life",
+          "archonian-domestic-technology"
+        ],
+        "workPackage": "AS05.5 — everyday life and material culture",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+            "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+          }
+        ],
+        "withheld": [
+          "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Named brands, dishes, garment names, prices, wages, exact adoption statistics, racial nutritional requirements, infrastructure coverage, device specifications and precise building standards remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no justified wording change identified."
+    },
+    {
+      "id": "archonian-inland-commerce",
+      "path": "src/content/articles/archonian-inland-commerce.md",
+      "baselineBlob": "7ec4b44fdfab0643470f6c1e8df0c810a274396f",
+      "passages": [
+        {
+          "before": "connects bulk transport and regional trade through the Sphere's landlocked waterways.",
+          "after": "supports bulk transport and regional trade through the Sphere's inland waterways.",
+          "originalLine": 18,
+          "rationale": "Improve encyclopaedic expression without altering the established practice or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "magic-technology",
+        "status": "canon",
+        "related": [
+          "archonian-transportation-networks",
+          "archon-territories",
+          "archon-maritime-forces",
+          "stillbank",
+          "westmere",
+          "archonian-international-trade",
+          "archonian-commercial-logistics"
+        ],
+        "workPackage": "AS04.4 — transportation and settlement networks",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+            "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+          },
+          {
+            "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+            "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+          }
+        ],
+        "withheld": [
+          "Individual operators, railway gauges and propulsion arrangements, vehicle models, route alignments, distances, schedules, fares, facility locations, construction dates and detailed regulations remain unspecified.",
+          "Capital punishment and prison labour remain unresolved from Part II."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Individual operators, railway gauges and propulsion arrangements, vehicle models, route alignments, distances, schedules, fares, facility locations, construction dates and detailed regulations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved from Part II."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Expression only; institutional responsibilities, technology and cultural qualifications unchanged."
+    },
+    {
+      "id": "archonian-intergenerational-relations",
+      "path": "src/content/articles/archonian-intergenerational-relations.md",
+      "baselineBlob": "81c0f93a7ea751984845ce6b57c6d780a399732b",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "peoples",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-peoples",
+          "archonian-education-system",
+          "archonian-family-and-household-life",
+          "archonian-marriage-and-adoption",
+          "archonian-community-institutions",
+          "archonian-wealth-and-class-relations"
+        ],
+        "workPackage": "AS05.4 — family, households and community life",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+            "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+          },
+          {
+            "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+            "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+          }
+        ],
+        "withheld": [
+          "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no justified wording change identified."
+    },
+    {
+      "id": "archonian-language",
+      "path": "src/content/articles/archonian-language.md",
+      "baselineBlob": "bdf13ecd7ffc4411e3c8d0ac859cb094345d9bdb",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "peoples",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-national-identity",
+          "archonian-education-system",
+          "archonian-linguistic-traditions",
+          "archonian-naming-conventions"
+        ],
+        "workPackage": "AS05.2 — languages and naming conventions",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
+            "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+          }
+        ],
+        "withheld": [
+          "Exact grammar, alphabet, ancestral language names, linguistic origins and demographics, dates of linguistic reforms, precise etymologies and detailed name registration rules remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact grammar, alphabet, ancestral language names, linguistic origins and demographics, dates of linguistic reforms, precise etymologies and detailed name registration rules remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no justified wording change identified."
+    },
+    {
+      "id": "archonian-linguistic-traditions",
+      "path": "src/content/articles/archonian-linguistic-traditions.md",
+      "baselineBlob": "1eb6ab24c33d295889f8ea301bf027d0047bc17c",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "peoples",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-peoples",
+          "archonian-cultural-traditions",
+          "archonian-regional-cultures",
+          "archonian-language",
+          "archonian-naming-conventions"
+        ],
+        "workPackage": "AS05.2 — languages and naming conventions",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
+            "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+          }
+        ],
+        "withheld": [
+          "Exact grammar, alphabet, ancestral language names, linguistic origins and demographics, dates of linguistic reforms, precise etymologies and detailed name registration rules remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact grammar, alphabet, ancestral language names, linguistic origins and demographics, dates of linguistic reforms, precise etymologies and detailed name registration rules remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no justified wording change identified."
+    },
+    {
+      "id": "archonian-literature-and-publishing",
+      "path": "src/content/articles/archonian-literature-and-publishing.md",
+      "baselineBlob": "56c2a9f38033e7dc95856730cd8f802f30f0d256",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "peoples",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-cultural-traditions",
+          "archonian-education-system",
+          "archonian-commerce-and-labour",
+          "archonian-mass-media-and-journalism"
+        ],
+        "workPackage": "AS05.7 — arts, literature, media and sports",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+            "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+          }
+        ],
+        "withheld": [
+          "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no justified wording change identified."
+    },
+    {
+      "id": "archonian-marriage-and-adoption",
+      "path": "src/content/articles/archonian-marriage-and-adoption.md",
+      "baselineBlob": "063bcf59759f96504ad0318cbafe02d4396ca2dc",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "peoples",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-citizenship-and-legal-identity",
+          "archonian-healthcare-and-welfare",
+          "archonian-family-and-household-life",
+          "archonian-intergenerational-relations"
+        ],
+        "workPackage": "AS05.4 — family, households and community life",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+            "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+          }
+        ],
+        "withheld": [
+          "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Detailed inheritance, legal adulthood, retirement, divorce and adoption procedures, reproductive compatibility, hybrid offspring, mixed-ancestry electoral classification, demographic distributions and named community organisations remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no justified wording change identified."
+    },
+    {
+      "id": "archonian-mass-media-and-journalism",
+      "path": "src/content/articles/archonian-mass-media-and-journalism.md",
+      "baselineBlob": "c6c0073888d3ccd6eac1656244a7223e1f6cbc45",
+      "passages": [
+        {
+          "before": "Government may issue official statements and operate public information channels, but does not possess an exclusive monopoly over civilian journalism.",
+          "after": "The government may issue official statements and operate public information channels, but does not possess an exclusive monopoly over civilian journalism.",
+          "originalLine": 20,
+          "rationale": "Improve encyclopaedic expression without altering the established practice or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "peoples",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-commerce-and-labour",
+          "archonian-domestic-technology",
+          "constitutional-rights-of-the-archon-sphere",
+          "archonian-literature-and-publishing",
+          "archonian-music-and-performing-arts",
+          "archonian-cinema-and-popular-entertainment",
+          "archonian-civilian-communications",
+          "archonian-civilian-radio-services"
+        ],
+        "workPackage": "AS05.7 — arts, literature, media and sports",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+            "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+          },
+          {
+            "source": "Author approval of consolidated AS06.8 communications and civilian infrastructure, Option C",
+            "decision": "Nationally coordinated mixed-ownership infrastructure; six communications modes, eight civilian Aux applications and seven technological limits, national postal service under Home Affairs with six service categories, wired telephone networks, six civilian radio uses, eight civil engineering categories, eight municipal responsibilities, four settlement types, six regional priorities, six resilience principles and nine institutional responsibilities. No military Aux connection, new magical capabilities, monopoly, universal access, independent municipal police or additional principal department."
+          }
+        ],
+        "withheld": [
+          "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Expression only; institutional responsibilities, technology and cultural qualifications unchanged."
+    },
+    {
+      "id": "archonian-music-and-performing-arts",
+      "path": "src/content/articles/archonian-music-and-performing-arts.md",
+      "baselineBlob": "a861c3d3710191c7bf7af6f44550db0c73ce70ec",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "peoples",
+        "status": "canon",
+        "related": [
+          "archonian-cultural-traditions",
+          "archonian-domestic-technology",
+          "archonian-civic-celebrations",
+          "fornstein",
+          "archonian-arts-and-artistic-traditions",
+          "archonian-mass-media-and-journalism",
+          "archonian-cinema-and-popular-entertainment"
+        ],
+        "workPackage": "AS05.7 — arts, literature, media and sports",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+            "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+          }
+        ],
+        "withheld": [
+          "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Named artists, composers, authors, works, media establishments, studios, sporting clubs, leagues, rules, championships, cultural institutions, precise invention dates, device specifications and participation or circulation statistics remain unspecified. Real-world visual references are not canonical depictions.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no justified wording change identified."
+    },
+    {
+      "id": "archonian-naming-conventions",
+      "path": "src/content/articles/archonian-naming-conventions.md",
+      "baselineBlob": "2a29c9db620cdc668fc41bc1f57a1e92c2c17c90",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "peoples",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-peoples",
+          "archonian-cultural-traditions",
+          "archonian-citizenship-and-legal-identity",
+          "archonian-language",
+          "archonian-linguistic-traditions"
+        ],
+        "workPackage": "AS05.2 — languages and naming conventions",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
+            "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+          }
+        ],
+        "withheld": [
+          "Exact grammar, alphabet, ancestral language names, linguistic origins and demographics, dates of linguistic reforms, precise etymologies and detailed name registration rules remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact grammar, alphabet, ancestral language names, linguistic origins and demographics, dates of linguistic reforms, precise etymologies and detailed name registration rules remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no justified wording change identified."
+    },
+    {
+      "id": "archonian-national-holidays",
+      "path": "src/content/articles/archonian-national-holidays.md",
+      "baselineBlob": "0c188c84ae7ea860402e5b90354b5536560d72b4",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "calendar",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "concordant-calendar",
+          "archonian-national-identity",
+          "great-settlement",
+          "archonian-civic-celebrations",
+          "archonian-remembrance-traditions",
+          "archonian-regional-and-institutional-observances"
+        ],
+        "workPackage": "AS05.6 — national holidays and commemorations",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+            "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+          }
+        ],
+        "withheld": [
+          "Exact historical dates, first adoption dates of holidays, substitution rules, holiday pay and closure requirements, named memorials, detailed ceremonial schedules, individual institutional anniversaries and specific religious festivals remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact historical dates, first adoption dates of holidays, substitution rules, holiday pay and closure requirements, named memorials, detailed ceremonial schedules, individual institutional anniversaries and specific religious festivals remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no justified wording change identified."
+    },
+    {
+      "id": "archonian-national-identity",
+      "path": "src/content/articles/archonian-national-identity.md",
+      "baselineBlob": "553ebfac4e5402b5692a7d8cfe3afa356c7886ff",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "peoples",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "great-settlement",
+          "archonian-citizenship-and-legal-identity",
+          "archonian-peoples",
+          "archonian-cultural-traditions",
+          "archonian-regional-cultures",
+          "archonian-language",
+          "archonian-religion",
+          "archonian-national-holidays",
+          "archonian-civic-celebrations",
+          "archonian-social-structure",
+          "archonian-contemporary-social-tensions"
+        ],
+        "workPackage": "AS05.1 — peoples and national identity",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+            "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
+          },
+          {
+            "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
+            "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+          },
+          {
+            "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+            "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+          },
+          {
+            "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+            "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+          },
+          {
+            "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+            "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+          }
+        ],
+        "withheld": [
+          "Population figures, racial demographics, languages and naming, religious composition, family and mixed-ancestry practices, specific festivals and customs, social classes and contemporary political tensions remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Population figures, racial demographics, languages and naming, religious composition, family and mixed-ancestry practices, specific festivals and customs, social classes and contemporary political tensions remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no justified wording change identified."
+    }
+  ],
+  "limitations": "Source review and structural checks; rendered acceptance pending. No complete original transcripts recovered."
+}

@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 288,
-  "articlesRemaining": 146,
+  "articlesFullyReviewed": 338,
+  "articlesRemaining": 96,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -795,7 +795,7 @@
     },
     {
       "id": "ER09",
-      "status": "in-progress",
+      "status": "validated",
       "proposal": "sources/editorial/phase-7-er09-proposal.json",
       "articles": 64,
       "recommendedOption": "C",
@@ -834,79 +834,140 @@
           "id": "ER09.3",
           "title": "Civil wars and revolutionary origins",
           "articles": 6,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er09-3-review.json",
           "sourceReviewedArticles": 6,
           "sourceChanges": 4,
-          "retainedPassages": 4
+          "retainedPassages": 4,
+          "head": "20eda2ece634013074275571207597ab9c64820a",
+          "ci": 405,
+          "runId": 48956491781,
+          "visualArtifactId": 16609188951,
+          "acceptedArticles": 6
         },
         {
           "id": "ER09.4",
           "title": "Revolutionary events and postwar settlement",
           "articles": 9,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er09-4-review.json",
           "sourceReviewedArticles": 9,
           "sourceChanges": 5,
-          "retainedPassages": 7
+          "retainedPassages": 7,
+          "head": "20eda2ece634013074275571207597ab9c64820a",
+          "ci": 405,
+          "runId": 48956491781,
+          "visualArtifactId": 16609188951,
+          "acceptedArticles": 9
         },
         {
           "id": "ER09.5",
           "title": "Constitutional and civilian government",
           "articles": 8,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er09-5-review.json",
           "sourceReviewedArticles": 8,
           "sourceChanges": 5,
-          "retainedPassages": 10
+          "retainedPassages": 10,
+          "head": "20eda2ece634013074275571207597ab9c64820a",
+          "ci": 405,
+          "runId": 48956491781,
+          "visualArtifactId": 16609188951,
+          "acceptedArticles": 8
         },
         {
           "id": "ER09.6",
           "title": "Judicial, policing and intelligence institutions",
           "articles": 7,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er09-6-review.json",
           "sourceReviewedArticles": 7,
           "sourceChanges": 6,
-          "retainedPassages": 9
+          "retainedPassages": 9,
+          "head": "20eda2ece634013074275571207597ab9c64820a",
+          "ci": 405,
+          "runId": 48956491781,
+          "visualArtifactId": 16609188951,
+          "acceptedArticles": 7
         },
         {
           "id": "ER09.7",
           "title": "Arkosian and revolutionary historical figures",
           "articles": 7,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er09-7-review.json",
           "sourceReviewedArticles": 7,
           "sourceChanges": 4,
-          "retainedPassages": 4
+          "retainedPassages": 4,
+          "head": "20eda2ece634013074275571207597ab9c64820a",
+          "ci": 405,
+          "runId": 48956491781,
+          "visualArtifactId": 16609188951,
+          "acceptedArticles": 7
         },
         {
           "id": "ER09.8",
           "title": "Military and industrial historical figures",
           "articles": 10,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er09-8-review.json",
           "sourceReviewedArticles": 10,
           "sourceChanges": 6,
-          "retainedPassages": 6
+          "retainedPassages": 6,
+          "head": "20eda2ece634013074275571207597ab9c64820a",
+          "ci": 405,
+          "runId": 48956491781,
+          "visualArtifactId": 16609188951,
+          "acceptedArticles": 10
         },
         {
           "id": "ER09.9",
           "title": "Loretician–Archon wars and reference index",
           "articles": 3,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er09-9-review.json",
           "sourceReviewedArticles": 3,
           "sourceChanges": 2,
-          "retainedPassages": 2
+          "retainedPassages": 2,
+          "head": "20eda2ece634013074275571207597ab9c64820a",
+          "ci": 405,
+          "runId": 48956491781,
+          "visualArtifactId": 16609188951,
+          "acceptedArticles": 3
         }
       ],
       "option": "C",
-      "acceptedArticles": 14
+      "acceptedArticles": 64,
+      "head": "20eda2ece634013074275571207597ab9c64820a",
+      "ci": 405,
+      "runId": 48956491781,
+      "consolidationRecord": "sources/editorial/phase-7-er09-consolidation.json"
     },
     {
       "id": "ER10",
-      "status": "pending"
+      "status": "in-progress",
+      "option": "C",
+      "articles": 96,
+      "acceptedArticles": 0,
+      "proposal": "sources/editorial/phase-7-er10-proposal.json",
+      "cohorts": [
+        {
+          "id": "ER10.A",
+          "title": "Society, culture, civilian institutions and transport",
+          "articles": 47,
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er10-a-review.json",
+          "sourceReviewedArticles": 47,
+          "sourceChanges": 12,
+          "retainedPassages": 12
+        },
+        {
+          "id": "ER10.B",
+          "title": "Economy, industry, labour, commerce and infrastructure",
+          "articles": 49,
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "ER11",
@@ -932,8 +993,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify consolidated ER09.3–ER09.9 exact-head CI and risk-based rendered acceptance; reconcile all ER09 records, then prepare ER10 consolidated batches. Explicit production release approval required.",
-  "visualReview": "ER09 consolidated CI #404 failed protected comparison; Third Arkos Civil War restored verbatim; corrected exact-head CI and targeted rendered acceptance pending.",
-  "articlesSourceReviewed": 338,
-  "articlesEdited": 222
+  "approvalGate": "Verify consolidated ER10.A exact-head CI and risk-based rendered acceptance before committing ER10.B; explicit production release approval required",
+  "visualReview": "ER09 accepted and consolidated; ER10.A source-reviewed; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 385,
+  "articlesEdited": 234
 }

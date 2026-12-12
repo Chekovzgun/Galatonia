@@ -28,7 +28,7 @@ The **Archon Sphere** is a religiously plural constitutional republic with no of
 | Church of the One-Eyed Serpent | A minority tradition associated with cross-cultural and commercial connections. |
 | Other beliefs | Ancestral traditions, personal spiritual practices and individuals without religious affiliation. |
 
-These associations do not determine the beliefs of every member of a people or profession. The [Paradisian Pantheon](/Galatonia/articles/paradisian-pantheon/) includes Urdat, Roson and Samithia; Roson is not established to be identical to the One-Eyed Serpent. The wider religious landscape also includes the [Tidal Pantheon](/Galatonia/articles/tidal-pantheon/); cultural exchange does not establish Mermaids as a sixth constitutionally represented community. Dwarven and Gnomish religious traditions remain open to further development.
+These associations do not determine the beliefs of every member of a people or profession. The [Paradisian Pantheon](/Galatonia/articles/paradisian-pantheon/) includes Urdat, Roson and Samithia; Roson is not established to be identical to the One-Eyed Serpent. The wider religious landscape also includes the [Tidal Pantheon](/Galatonia/articles/tidal-pantheon/); cultural exchange does not establish Mermaids as a sixth constitutionally represented community. The details of Dwarven and Gnomish religious traditions remain unspecified.
 
 ## Constitutional position
 

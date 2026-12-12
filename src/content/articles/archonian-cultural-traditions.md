@@ -44,7 +44,7 @@ Ancestral languages and naming customs coexist with national linguistic practice
 
 Schools, workplaces, scholarship, commerce, civilian institutions and neighbourhoods connect people of different ancestries. Professional dignity and institutional belonging are common ideals. The metropolitan society of Fornstein illustrates the coexistence of communal institutions and shared civic life. Cultural exchange varies among regions, households and settlements.
 
-The development of a common culture has not eliminated differences in ancestral practices or social experience. Specific ancestral language names, specific religious and local festivals, specific household customs and individual artistic works remain unspecified.
+The development of a common culture has not eliminated differences in ancestral practices or social experience. Ancestral language names, particular religious and local festivals, household customs and individual artistic works remain unspecified.
 
 ## Related context
 

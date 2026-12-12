@@ -478,5 +478,20 @@
       }
     ],
     "validation": "exact-head CI required"
+  },
+  "acceptance": {
+    "head": "20eda2ece634013074275571207597ab9c64820a",
+    "ci": 405,
+    "runId": 48956491781,
+    "visualArtifactId": 16609188951,
+    "screenshots": 48,
+    "directlyInspected": 4,
+    "articles": 6,
+    "automatedBrowserChecks": "passed",
+    "sampledArticles": [
+      "third-arkos-civil-war",
+      "estates-affair"
+    ],
+    "note": "Accepted under authorised consolidated risk-based sampling; all cohort articles automatically validated. Shared evidence and sampling limitations documented in consolidated batch record."
   }
 }
