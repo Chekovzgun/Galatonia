@@ -1,0 +1,284 @@
+{
+  "package": "EM04",
+  "status": "proposed; public migration requires explicit author approval",
+  "baselineCommit": "7ae1dfa2a07f3a615773a23971cb6d30c8529b79",
+  "baselineBlob": "73e6f0a116972ced3354b308f963811a6e7c2e2d",
+  "originalHistory": "### Arkos Empire\n\nArkos developed from ancient Branch sanctuaries and competing Castle domains. The [pre-imperial history](/Galatonia/articles/pre-imperial-arkos/) traces Clan Veyrath's victory in 311–375 A.Di., the [Twelve Great Clans](/Galatonia/articles/twelve-founding-clans/) and the [Veyrath System](/Galatonia/articles/veyrath-system/) that ultimately became a source of enduring political conflict.\n\nThe Sphere traces its origins to the Arkos Empire, a civilisation organised around High Elven castles and a racial hierarchy. High Elves occupied the highest position in imperial society, followed by century-lived Elves, Gnomes and Dwarves, with Humans occupying the lowest position.\n\nThe [government of the Arkos Empire](/Galatonia/articles/government-of-arkos/) combined an elected Imperial Matriarch with the authority of the Twelve Great Clans and their Castle domains. The later Great Settlement preserved a High Elven presiding office but replaced the imperial caste-based political order with broader representation.\n\nThe Sphere also inherited the material and administrative foundations developed through [Arkosian urbanisation](/Galatonia/articles/arkosian-settlements-and-urban-society/): established settlements, markets, working populations and experience of appointed local government. The imperial legacy included both useful civilian institutions and deep socioeconomic disparities.\n\nThe [capital of Fornstein](/Galatonia/articles/fornstein/) was founded by the Imperial House in the middle to later imperial period, as a directly administered centre distinct from the increasingly powerful Great Clan networks. Its retention as the capital of the Sphere illustrates the continuity of urban and administrative foundations despite the change in political order.\n\nThe professional traditions of the [Arkosian imperial civil service](/Galatonia/articles/arkosian-imperial-civil-service/) formed part of the administrative inheritance available to the successor state. Imperial examinations had sought greater competence and independence from Clan patronage, but their administration remained affected by racial prejudice. Specific post-Settlement civil service reforms require separate historical treatment.\n\nThe inequalities of this system contributed to three civil wars. The [First Arkos Civil War](/Galatonia/history/#event-082) occurred in 376–430 A.Di., followed by the [Second Arkos Civil War](/Galatonia/history/#event-100) in 686–720 A.Di. Resistance grew during the subsequent century.\n\n### Third Arkos Civil War and foundation\n\nThe [Third Arkos Civil War](/Galatonia/history/#event-114) (843–851 A.Di.) involved a widespread Human uprising that culminated in the collapse of the empire. The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) supported Human resistance movements, and Algonian advisers assisted Human communities in advocating for improved political representation.\n\nThe opposition brought together Human rebels, Gnomish and Dwarven interests and Elven reformists. The Browncoats, named for their distinctive brown coats, included substantial numbers of disaffected former military veterans. The collapse of the empire was therefore also a rupture within its own military and political society.\n\nThe [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished formal racial caste privileges and established broader political participation while preserving a High Elven presiding office. The [foundation of the Archon Sphere](/Galatonia/history/#event-116) followed in 852 A.Di.\n\n[Tekan](/Galatonia/articles/tekan/), the youngest daughter of the Imperial House of Arkos, survived its internal civil war and opened dialogue with the revolutionary opposition. She assisted the reforms embodied in the [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. and became the first Archon when the Sphere was founded in 852 A.Di. Her imperial ancestry did not establish a hereditary right to the new office.\n\nThe [postwar fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/) reflected a distinction between hereditary authority and familial or professional continuity. Six Clan institutions survived without constitutional privilege and six were dissolved, while their individual members could remain part of civilian society.\n\nThe reconstruction of the military illustrates how the new political order affected professional life. [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), the first Grand Marshal of the Sphere, led efforts to open recruitment and commissioned appointments to the constituent peoples. Former imperial personnel and Browncoat veterans entered a common service, with advancement based on professional suitability rather than ancestry or former political affiliation.",
+  "originalPassageCount": 13,
+  "proposedHeadingCount": 12,
+  "additions": [
+    {
+      "heading": "Pre-imperial Arkos",
+      "prose": "The political ancestry of the Sphere predates the Arkos Empire. Following the Amalgamation, High Elven communities fortified surviving World Tree Branches; protection of the sanctuaries gradually developed into territorial rule by Castle Matriarchs. These domains coexisted with the Daelilai federation and persisted through its fragmentation. Rival projects of unification preceded the consolidation of Arkos. See [Pre-imperial Arkos](/Galatonia/articles/pre-imperial-arkos/).",
+      "events": [],
+      "sources": [
+        {
+          "path": "src/content/articles/pre-imperial-arkos.md",
+          "blob": "1d1701febc14b1f5cf5ac590fa1012801656157e",
+          "passage": "Following the [Amalgamation](/Galatonia/history/#event-002), High Elves fortified surviving World Tree Branches upon which their longevity depended. Ordinary Elves sought asylum within and around these defences. The protection of the Branch preceded territorial government; as communities grew, the resident High Elven clan's Matriarch increasingly governed the immediate vicinity."
+        },
+        {
+          "path": "src/content/articles/pre-imperial-arkos.md",
+          "blob": "1d1701febc14b1f5cf5ac590fa1012801656157e",
+          "passage": "The Castle tradition preceded imperial government and coexisted with the [Daelilai](/Galatonia/articles/daelilai/) federation, formed in 2400–2050 B.A. Its High Elven council coordinated affiliated clans without extinguishing their local authority. Trade with Humans, Gnomes and Dwarves flourished. Internal rivalry and Lorelei expansion contributed to the [decline of Daelilai](/Galatonia/history/#event-039) (1500–1250 B.A.). In the [consolidation of successor societies](/Galatonia/history/#event-042) (1250–950 B.A.), the future Arkos region retained dynastic authority, whereas Misantha communities developed distinct civic traditions."
+        },
+        {
+          "path": "src/content/articles/pre-imperial-arkos.md",
+          "blob": "1d1701febc14b1f5cf5ac590fa1012801656157e",
+          "passage": "These experiments occurred in the Arkos-associated successor territories between the fragmentation of Daelilai and imperial consolidation. Their collapse did not mean the destruction of every constituent Castle. The Misantha societies, which later formed the Misan Republic, were not failed attempts to unify Arkos."
+        }
+      ]
+    },
+    {
+      "heading": "First Arkos Civil War",
+      "prose": "The [First Arkos Civil War](/Galatonia/articles/first-arkos-civil-war/) principally concerned the terms of imperial unification and competing aristocratic and territorial interests. The Arkosian Articles of Settlement of 430 A.Di. clarified jurisdiction, taxation and military obligations, preserving imperial unity without equalising the political position of its peoples.",
+      "events": [],
+      "sources": [
+        {
+          "path": "src/content/articles/first-arkos-civil-war.md",
+          "blob": "ec5625231a2f4baedfb001840727a6ec055a3e2a",
+          "passage": "The imperial hierarchy survived the conflict in 430 A.Di., but the war exposed deep institutional weaknesses and left its underlying grievances unresolved. The war concluded through the negotiated [Arkosian Articles of Settlement](/Galatonia/articles/arkosian-articles-of-settlement/) of 430 A.Di. The agreement clarified imperial executive authority, ancestral territorial jurisdiction, taxation and military obligations, and recognised lesser Clan territorial rights and established local administration. It consolidated the Empire without equalising the political position of its populations. Limited concessions did not resolve the grievances of lower racial strata."
+        }
+      ]
+    },
+    {
+      "heading": "Second Arkos Civil War",
+      "prose": "Economic hardship sharpened the inequalities of an increasingly interdependent imperial society. Poor harvests and economic difficulties in 680–683 A.Di. preceded rising grain prices in 684 A.Di.; the Estates Affair of 685 A.Di. became a symbol of aristocratic indifference to civilian hardship. The [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/) began in 686 A.Di. and ended in 720 A.Di. The opposition was decentralised, while Queen Toura tightened her political circle in Fornstein. The imperial order survived.",
+      "events": [],
+      "sources": [
+        {
+          "path": "src/content/articles/second-arkos-civil-war.md",
+          "blob": "b519f9106e35507b0f1bdaefee1e6441a3920802",
+          "passage": "Poor harvests and economic difficulties in 680–683 A.Di. preceded rising grain prices and declining civilian purchasing power in 684 A.Di. The [Estates Affair](/Galatonia/articles/estates-affair/) in 685 A.Di., involving [Lady Caelistra Eludo](/Galatonia/articles/caelistra-eludo/)'s response to municipal petitions, symbolised the aristocracy's distance from wage-dependent households. Demonstrations, labour disputes and demands for reform increased in late 685 A.Di. before the outbreak of war in 686 A.Di. Exact economic indicators remain unspecified."
+        },
+        {
+          "path": "src/content/articles/second-arkos-civil-war.md",
+          "blob": "b519f9106e35507b0f1bdaefee1e6441a3920802",
+          "passage": "The conflict was heavily decentralised, with multiple rebel and opposition factions operating independently. Their conduct ranged from peaceful civil disobedience and disruption to organised armed rebellion and terrorism against civilians. The opposition was not a single army or political organisation; the character and intensity of unrest differed across the Empire. Peaceful movements were distinct from factions responsible for political violence."
+        },
+        {
+          "path": "src/content/articles/second-arkos-civil-war.md",
+          "blob": "b519f9106e35507b0f1bdaefee1e6441a3920802",
+          "passage": "[Queen Toura](/Galatonia/articles/queen-toura/), the High Elven Imperial Matriarch, responded to the Second Civil War by tightening her political circle and enforcing greater insulation within Fornstein and the Great Clans. This political retrenchment accompanied the survival of the imperial order."
+        },
+        {
+          "path": "src/content/articles/second-arkos-civil-war.md",
+          "blob": "b519f9106e35507b0f1bdaefee1e6441a3920802",
+          "passage": "The [master chronology](/Galatonia/history/#event-100) records renewed disputes over taxation, political authority and racial privilege during 686–720 A.Di. The imperial order survived, but Human opposition and broader dissatisfaction increased. The conflict contributed to the long decline of the Empire's caste-based political institutions."
+        }
+      ]
+    },
+    {
+      "heading": "Second Arkos Civil War",
+      "prose": "The [growth of resistance](/Galatonia/history/#event-110) in 790–842 A.Di. saw demands for greater representation and the abolition of racial privileges. The [breakdown of imperial authority](/Galatonia/history/#event-113) in 831–842 A.Di. preceded the final civil war.",
+      "events": [
+        {
+          "id": "event-110",
+          "date": "790–842 A.Di.",
+          "title": "The Growth of Resistance in Arkos",
+          "description": "Human communities demand greater political representation and the abolition of racial privileges.\n\nGnomish and Dwarven populations also seek improved political standing.\n\nAlgonia provides financial assistance and advice to selected resistance movements.\n\nThe Empire's inability to reconcile these demands progressively weakens its authority."
+        },
+        {
+          "id": "event-113",
+          "date": "831–842 A.Di.",
+          "title": "The Breakdown of Arkos",
+          "description": "Political unrest develops into a crisis of imperial authority.\n\nHuman opposition becomes increasingly organised, while other populations challenge the privileges of the ruling aristocracy.\n\nAttempts to preserve the existing political hierarchy deepen resistance."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "heading": "Third Arkos Civil War and foundation",
+      "prose": "The [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) followed disproportionate increases in taxation across the racial strata and political repression associated with the Inquisition. The struggle ended not simply through the defeat of imperial institutions but through a negotiated transition: the Revolutionary Council presented its demands after the siege of Rosenfeld, and the resulting internal conflict within the Imperial House brought Tekan to authority. See [Great Settlement](/Galatonia/articles/great-settlement/).",
+      "events": [],
+      "sources": [
+        {
+          "path": "src/content/articles/third-arkos-civil-war.md",
+          "blob": "11bfa51e21c986876e79bfcd8ffc3825977ff169",
+          "passage": "The **Third Arkos Civil War** (843–851 A.Di.) destroyed the imperial political order of [Arkos](/Galatonia/articles/arkos-empire/). Its principal cause was the Imperial House's disproportionate increase in taxation across the racial strata. The political repression associated with the Inquisition contributed to the outbreak."
+        },
+        {
+          "path": "src/content/articles/great-settlement.md",
+          "blob": "45fc93a59c3105aeabe7ca3f436b38dc529686ae",
+          "passage": "Following the siege of Rosenfeld, the [Arkosian Revolutionary Council](/Galatonia/articles/arkosian-revolutionary-council/) coordinated opposition interests and presented demands to the Imperial House. The resulting [internal civil war of the Imperial House](/Galatonia/articles/imperial-house-civil-war/) ended with [Tekan](/Galatonia/articles/tekan/), the youngest daughter, assuming control of the family. Tekan opened dialogue and assisted the reforms."
+        }
+      ]
+    },
+    {
+      "heading": "Early constitutional development",
+      "prose": "The [First Archonal Reforms](/Galatonia/history/#event-117) of 853–900 A.Di. reorganised administration and widened the participation of formerly subordinate populations. Human representatives acquired greater influence, while Dwarven and Gnomish communities strengthened their economic and political positions. Algonia developed increasingly close diplomatic relations with the new state. The precise dates of individual electoral and administrative reforms are not established.",
+      "events": [
+        {
+          "id": "event-117",
+          "date": "853–900 A.Di.",
+          "title": "The First Archonal Reforms",
+          "description": "The new government reorganises its administration and incorporates formerly subordinate populations into the constitutional order.\n\nHuman representatives gain greater influence.\n\nDwarven and Gnomish communities strengthen their positions within the economy and political institutions.\n\nAlgonia develops increasingly close diplomatic relations with the Sphere."
+        }
+      ],
+      "sources": [
+        {
+          "path": "src/content/articles/great-settlement.md",
+          "blob": "45fc93a59c3105aeabe7ca3f436b38dc529686ae",
+          "passage": "The constitutional reconstruction established mixed territorial and community representation within the [Matriarch Council](/Galatonia/articles/matriarch-council/), with strict mandatory racial ratios. The established [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/) fixes the Council's 120 seats at 30% Human, 25% ordinary Elf and 15% each High Elf, Dwarf and Gnome. The precise timing of individual procedural reforms and the implementation of the first elections remain unspecified."
+        }
+      ]
+    },
+    {
+      "heading": "Age of Gunpowder and frontier rivalry",
+      "prose": "Territorial disputes between the Sphere and the Loretician Empire in [1001–1040 A.Di.](/Galatonia/history/#event-126) established a prolonged rivalry. The Gnomish invention of [gunpowder](/Galatonia/history/#event-131) in 1127 A.Di. and its [international diffusion](/Galatonia/history/#event-135) in 1180–1220 A.Di. changed the technological setting of that rivalry. The Sphere was among the powers that gradually adopted the new technology.",
+      "events": [
+        {
+          "id": "event-126",
+          "date": "1001–1040 A.Di.",
+          "title": "The Loretician–Archon Frontier Disputes",
+          "description": "Territorial disagreements increase between the Loretician Empire and Archon Sphere.\n\nTheir competing political interests and unresolved border questions establish the foundations of a prolonged rivalry."
+        },
+        {
+          "id": "event-131",
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "description": "Gnomish inventors develop gunpowder.\n\nThe discovery offers applications in mining, construction, excavation and warfare.\n\nIndependent enterprises begin investigating its potential.\n\nThe Cradle's decentralised political structure prevents any single authority from exercising exclusive control over the technology.\n\nGunpowder becomes one of the most consequential inventions in recorded history."
+        },
+        {
+          "id": "event-135",
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "description": "Gunpowder knowledge spreads through commerce, travelling engineers and military procurement.\n\nGnomish associations disagree over the wisdom of exporting weapons technology.\n\nThe Cradle's political decentralisation makes universal restrictions difficult to enforce.\n\nThe Loretician Empire, Archon Sphere, Misan Republic, Algonia and Dwarven city-states gradually adopt gunpowder technologies."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "heading": "First Loretician–Archon War",
+      "prose": "The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 A.Di.) demonstrated the importance of industrial production, logistics and fortifications. Neither power secured a decisive victory, and a negotiated settlement ended the fighting in 1282 A.Di. The conflict prompted the establishment of the Directorate of State Intelligence as a separate civilian national security institution; its exact foundation date is not established. See [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/).",
+      "events": [
+        {
+          "id": "event-140",
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "description": "War erupts between the Loretician Empire and Archon Sphere.\n\nBoth powers employ increasingly sophisticated gunpowder artillery and industrial manufacturing.\n\nThe conflict demonstrates the growing importance of logistics, fortifications and production capacity.\n\nNeither side achieves a decisive victory.\n\nA negotiated settlement ends the fighting in 1282 A.Di., but the underlying rivalry remains unresolved."
+        }
+      ],
+      "sources": [
+        {
+          "path": "src/content/articles/first-loretician-archon-war.md",
+          "blob": "71f409475933d537a411cb2fff20fc68e2cd692a",
+          "passage": "The conflict also prompted the establishment of the [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state-intelligence/), a permanent civilian national security intelligence institution separate from the Constabulary and military command. Its exact foundation date remains unspecified.\n"
+        }
+      ]
+    },
+    {
+      "heading": "Industrialisation",
+      "prose": "The [expansion of military manufacturing](/Galatonia/history/#event-141) in 1283–1320 A.Di. followed the first war, with industrial innovations also finding civilian applications. By the later industrial period, the development of [mechanised military transport](/Galatonia/history/#event-163) in 1576–1600 A.Di. had altered continental transportation and supply. Deteriorating relations between the two powers produced the [Loretician–Archon arms race](/Galatonia/history/#event-165) of 1601–1611 A.Di.",
+      "events": [
+        {
+          "id": "event-141",
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "description": "The First Loretician–Archon War stimulates investment in metallurgy, machinery and weapons production.\n\nGnomish enterprises develop increasingly sophisticated manufacturing methods.\n\nDwarven foundries expand conventional industrial production while preserving their extraordinary smithing traditions.\n\nThe growth of military industry produces innovations with civilian applications."
+        },
+        {
+          "id": "event-163",
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "description": "Military trucks, armoured cars and aircraft begin influencing continental military doctrine.\n\nDwarven manufacturers provide engines and machinery through commercial arrangements.\n\nGnomish engineers develop specialised military equipment.\n\nThe principal continental powers increasingly recognise the importance of mechanised logistics."
+        },
+        {
+          "id": "event-165",
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "description": "Relations between the Loretician Empire and Archon Sphere deteriorate.\n\nBoth powers undertake extensive military modernisation.\n\nArtillery, machine guns, motor vehicles, aircraft and modern communications become important components of military planning."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "heading": "Second Loretician–Archon War",
+      "prose": "The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 1612 A.Di. Industrial capacity and transport became central to sustaining the conflict; the [Air War](/Galatonia/history/#event-170) of 1616 A.Di. accelerated aviation development. Archon's provisional arrangement with the War Munition Bloc did not make the entire Cradle a belligerent. The [armistice](/Galatonia/history/#event-174) of 1620 A.Di. ended the fighting without resolving the underlying rivalry. See [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/).",
+      "events": [
+        {
+          "id": "event-167",
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "description": "War erupts between the Loretician Empire and Archon Sphere.\n\nBoth powers mobilise modern industrial armies equipped with increasingly sophisticated firearms, artillery and mechanical transport.\n\nIndustrial production, transportation networks and the ability to sustain prolonged military operations become central to the conflict.\n\nThe Cradle, Dwarven city-states and Mermaid powers observe the war closely without becoming principal belligerents."
+        },
+        {
+          "id": "event-170",
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "description": "Aircraft become increasingly important in reconnaissance, interception and bombing operations.\n\nSpecialised fighter and bomber roles develop.\n\nThe conflict accelerates advances in aircraft performance, communications and military aviation doctrine."
+        },
+        {
+          "id": "event-174",
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "description": "The Second Loretician–Archon War ends through an armistice.\n\nBoth powers emerge militarily exhausted and politically dissatisfied.\n\nThe conflict transforms military planning throughout the known world.\n\nThe underlying rivalry remains unresolved."
+        }
+      ],
+      "sources": [
+        {
+          "path": "src/content/articles/second-loretician-archon-war.md",
+          "blob": "a5b30d858db06554662c8d76e352b36a9191f4a5",
+          "passage": "Archon's provisional alliance with the War Munition Bloc within the Cradle provided rudimentary anti-personnel Golems. This arrangement did not make the entire Cradle a belligerent. Loretician experiments with construct-inspired vehicles preceded the [introduction of tracked armoured vehicles](/Galatonia/history/#event-171) in 1617 A.Di., known in the Empire as Vaelthirs. The [development of combined-arms operations](/Galatonia/history/#event-172) followed in 1618 A.Di."
+        }
+      ]
+    },
+    {
+      "heading": "Reconstruction and civilian mechanisation",
+      "prose": "During the [reconstruction of continental industry](/Galatonia/history/#event-175) (1621–1640 A.Di.), the former belligerents rebuilt infrastructure and reorganised their military establishments. Wartime innovations increasingly entered civilian production. The subsequent [expansion of civilian mechanisation](/Galatonia/history/#event-177) (1641–1665 A.Di.) and [expansion of aviation](/Galatonia/history/#event-180) (1666–1685 A.Di.) broadened the industrial and commercial applications of these technologies.",
+      "events": [
+        {
+          "id": "event-175",
+          "date": "1621–1640 A.Di.",
+          "title": "The Reconstruction of Continental Industry",
+          "description": "The former belligerents begin rebuilding damaged infrastructure and reorganising their military establishments.\n\nWartime innovations increasingly enter civilian production.\n\nDwarven manufacturers expand their work in engines, industrial machinery and armaments.\n\nGnomish enterprises investigate new applications for communications, transportation and mechanical technology."
+        },
+        {
+          "id": "event-177",
+          "date": "1641–1665 A.Di.",
+          "title": "The Expansion of Civilian Mechanisation",
+          "description": "Automobiles, electrical infrastructure and radio communications become increasingly widespread.\n\nIndustrial manufacturing improves the availability of machinery and consumer goods.\n\nRailways and road networks strengthen commercial connections between major settlements.\n\nTechnological development increasingly transforms everyday life."
+        },
+        {
+          "id": "event-180",
+          "date": "1666–1685 A.Di.",
+          "title": "The Expansion of Aviation",
+          "description": "Aircraft become increasingly useful for commercial transportation, reconnaissance and military operations.\n\nImproved engines, manufacturing techniques and aerodynamic knowledge increase their reliability and performance.\n\nThe growth of aviation creates new industries and changes the strategic importance of distance and geography."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "heading": "Modern Age",
+      "prose": "The [expansion of modern industry](/Galatonia/history/#event-184) in 1701–1720 A.Di. brought more widespread mass production, transport and communications across the known world. During the [uneasy continental peace](/Galatonia/history/#event-190) (1741–1750 A.Di.), the Sphere and its neighbours continued modernisation amid persistent industrial competition. [Strategic competition](/Galatonia/history/#event-195) intensified in 1756–1761 A.Di., with Archon and the Loretician Empire remaining wary of one another and Algonia retaining close relationships with the Sphere and Dwarven city-states.",
+      "events": [
+        {
+          "id": "event-184",
+          "date": "1701–1720 A.Di.",
+          "title": "The Expansion of Modern Industry",
+          "description": "Mass production and increasingly sophisticated manufacturing systems transform the economies of the known world.\n\nRailways, automobiles, electrical systems and communications networks become more widespread.\n\nDwarven city-states remain important centres of mechanical engineering and metallurgy.\n\nGnomish enterprises continue pursuing innovation through competition and specialist cooperation.\n\nThe principal continental powers invest in industrial infrastructure and military modernisation.\n\nAquatic societies adopt selected technologies according to their geographical and political circumstances."
+        },
+        {
+          "id": "event-190",
+          "date": "1741–1750 A.Di.",
+          "title": "The Uneasy Continental Peace",
+          "description": "The Loretician Empire, Archon Sphere and other regional powers continue modernising their armed forces.\n\nIndustrial competition and strategic rivalry persist despite the absence of another major continental war.\n\nMisan maintains its commercial and republican institutions.\n\nAlgonia preserves its sovereignty through diplomacy, specialised military capability and strong external relationships.\n\nThe Cradle remains economically influential but politically decentralised.\n\nDwarven city-states continue pursuing commerce, engineering and internal development."
+        },
+        {
+          "id": "event-195",
+          "date": "1756–1761 A.Di.",
+          "title": "The Intensification of Strategic Competition",
+          "description": "International rivalries increasingly influence military planning, industrial investment and diplomacy.\n\nThe Loretician Empire and Archon Sphere remain wary of one another.\n\nMisan balances its commercial interests against regional security concerns.\n\nAlgonia maintains close relationships with the Archon Sphere and Dwarven city-states while continuing its opposition to Gnomish systems of Human subordination.\n\nThe Cradle Parliament coordinates common interests through specialist Blocs."
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "limitations": [
+    "No new events or altered event dates.",
+    "Chronology entries describing the wider continent are not treated as specifically dated Archonian reforms.",
+    "No inference of contemporary constitutional procedures at foundation.",
+    "No invented historical quotations, national figures or numerical statistics.",
+    "Existing EM03 article and all current validation safeguards remain untouched."
+  ]
+}
