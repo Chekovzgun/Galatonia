@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 385,
-  "articlesRemaining": 49,
+  "articlesFullyReviewed": 434,
+  "articlesRemaining": 0,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -945,10 +945,10 @@
     },
     {
       "id": "ER10",
-      "status": "in-progress",
+      "status": "validated",
       "option": "C",
       "articles": 96,
-      "acceptedArticles": 47,
+      "acceptedArticles": 96,
       "proposal": "sources/editorial/phase-7-er10-proposal.json",
       "cohorts": [
         {
@@ -970,17 +970,28 @@
           "id": "ER10.B",
           "title": "Economy, industry, labour, commerce and infrastructure",
           "articles": 49,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er10-b-review.json",
           "sourceReviewedArticles": 49,
           "sourceChanges": 5,
-          "retainedPassages": 6
+          "retainedPassages": 6,
+          "head": "d015650244589e1c202fda04bf4ff41c390d0fdc",
+          "ci": 408,
+          "runId": 48961996490,
+          "visualArtifactId": 16611284381,
+          "acceptedArticles": 49
         }
-      ]
+      ],
+      "head": "d015650244589e1c202fda04bf4ff41c390d0fdc",
+      "ci": 408,
+      "runId": 48961996490,
+      "consolidationRecord": "sources/editorial/phase-7-er10-consolidation.json"
     },
     {
       "id": "ER11",
-      "status": "pending"
+      "status": "proposed-awaiting-approval",
+      "proposal": "sources/editorial/phase-7-er11-proposal.json",
+      "recommendedOption": "C"
     },
     {
       "id": "ER12",
@@ -1002,8 +1013,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER10.B exact-head CI and representative rendered evidence; consolidate ER10 and all editorial source reviews; ER11 shared presentation scope and explicit production approval remain required.",
-  "visualReview": "ER10.A accepted; ER10.B source-reviewed and pending exact-head automated and risk-based rendered acceptance; ER11 presentation review outstanding",
+  "approvalGate": "ER11 shared presentation scope and exact-head regression review, ER12 consolidation and explicit production release approval remain required.",
+  "visualReview": "ER04–ER10 accepted; ER11 detailed shared presentation review outstanding.",
   "articlesSourceReviewed": 434,
   "articlesEdited": 237
 }

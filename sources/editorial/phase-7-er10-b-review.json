@@ -2663,5 +2663,23 @@
       "arkosian-settlements-and-urban-society"
     ],
     "note": "Verified archive SHA-256 a097c2099e726bbf980163cc87f681ec749403e0914383548b00452be90525c8; all 47 articles, 188 manifest rows, four theme/viewport combinations each, 376 unique screenshot files present. Sixteen expanded desktop light/mobile dark views for eight representative and higher-risk articles inspected in two contact sheets; no blocking layout defects evident at contact-sheet scale. Long mobile pages heavily scaled; text legibility and manual interaction not independently verified. Full automated coverage passed. ER11 retains detailed presentation review."
+  },
+  "acceptance": {
+    "head": "d015650244589e1c202fda04bf4ff41c390d0fdc",
+    "ci": 408,
+    "runId": 48961996490,
+    "visualArtifactId": 16611284381,
+    "screenshots": 392,
+    "directlyInspected": 4,
+    "contactSheetScreenshotsInspected": 196,
+    "articles": 49,
+    "automatedBrowserChecks": "passed",
+    "sampledArticles": [
+      "archonian-manufacturing-enterprises",
+      "archonian-banking-and-financial-institutions",
+      "archonian-public-utilities",
+      "archonian-international-trade"
+    ],
+    "note": "Archive SHA-256 7de592cc90384fe630cbb0d3279bcc5eaab6eed425e7c799602a769b0dffe530 matches GitHub artifact digest. All 49 article IDs match approved scope and inventory; 196 manifest rows across 1440/390 widths and light/dark themes, 392 screenshot files present. All 196 viewport captures inspected at contact-sheet scale, plus four expanded representative captures. No blocking editorial rendering defect apparent; manufacturing table has narrow cells and awkward mid-word wrapping with horizontal scrolling, deferred to ER11. Manual scrolling, keyboard interaction, full-size text legibility across all pages and accessibility contrast not independently verified."
   }
 }

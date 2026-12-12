@@ -1,0 +1,53 @@
+{
+  "package": "ER11",
+  "status": "proposed-awaiting-approval",
+  "baselineHead": "d015650244589e1c202fda04bf4ff41c390d0fdc",
+  "baselineCI": 408,
+  "recommendedOption": "C",
+  "scope": "Shared presentation and readability only; no article source, canon, provenance, timeline, protected passage, immutable pilot or validation safeguard modifications.",
+  "options": {
+    "A": "Audit only; record defects without implementation.",
+    "B": "Narrow mobile table fixes only.",
+    "C": "Staged shared CSS/template/interaction improvements, with additive regression tests and visual evidence; preserve semantic equivalence and article bytes."
+  },
+  "stages": [
+    {
+      "id": "ER11.1",
+      "title": "Mobile table readability",
+      "evidence": "Manufacturing catalogue at 390px: awkward mid-word wrapping and partially visible wide columns despite scroll hint.",
+      "criteria": "Prevent page-level overflow, preserve semantic table and cell content, usable local horizontal scrolling, avoid excessive forced word breaks; test narrow and wide tables at existing viewports and both themes."
+    },
+    {
+      "id": "ER11.2",
+      "title": "Typography and paragraph density",
+      "criteria": "Improve measure, line height, section hierarchy and paragraph spacing through shared presentation; no prose edits."
+    },
+    {
+      "id": "ER11.3",
+      "title": "Illustrations, captions and infoboxes",
+      "criteria": "Preserve image assets, captions, alt text and semantic order; check fit and readable metadata."
+    },
+    {
+      "id": "ER11.4",
+      "title": "Navigation, article organisation and reading mode",
+      "criteria": "Accessible contents, search, section controls, keyboard operation and no-JavaScript fallback; retain all links and source order."
+    },
+    {
+      "id": "ER11.5",
+      "title": "Parchment and dark-mode consistency",
+      "criteria": "Preserve the established visual identity; check contrast and responsive theme consistency."
+    },
+    {
+      "id": "ER11.6",
+      "title": "Whole-site presentation regression",
+      "criteria": "Exact-head CI, representative visual comparison, automated corpus checks, manual risk-based interaction and readability checks; document remaining limitations."
+    }
+  ],
+  "release": "ER12 and explicit author approval required before merge or deployment.",
+  "paused": [
+    "AS07",
+    "AS08",
+    "AS09",
+    "AS10"
+  ]
+}
