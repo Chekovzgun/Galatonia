@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 338,
-  "articlesRemaining": 96,
+  "articlesFullyReviewed": 385,
+  "articlesRemaining": 49,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -948,24 +948,33 @@
       "status": "in-progress",
       "option": "C",
       "articles": 96,
-      "acceptedArticles": 0,
+      "acceptedArticles": 47,
       "proposal": "sources/editorial/phase-7-er10-proposal.json",
       "cohorts": [
         {
           "id": "ER10.A",
           "title": "Society, culture, civilian institutions and transport",
           "articles": 47,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er10-a-review.json",
           "sourceReviewedArticles": 47,
           "sourceChanges": 10,
-          "retainedPassages": 10
+          "retainedPassages": 10,
+          "head": "a84af40a6511e25747d1bf10c6b15fdcb595f66f",
+          "ci": 407,
+          "runId": 48960596984,
+          "visualArtifactId": 16610719453,
+          "acceptedArticles": 47
         },
         {
           "id": "ER10.B",
           "title": "Economy, industry, labour, commerce and infrastructure",
           "articles": 49,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er10-b-review.json",
+          "sourceReviewedArticles": 49,
+          "sourceChanges": 5,
+          "retainedPassages": 6
         }
       ]
     },
@@ -993,8 +1002,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify consolidated ER10.A exact-head CI and risk-based rendered acceptance before committing ER10.B; explicit production release approval required",
-  "visualReview": "ER10.A CI #406 failed literal canon assertion; two protected phrases restored; exact-head validation and rendered acceptance pending.",
-  "articlesSourceReviewed": 385,
-  "articlesEdited": 232
+  "approvalGate": "Verify ER10.B exact-head CI and representative rendered evidence; consolidate ER10 and all editorial source reviews; ER11 shared presentation scope and explicit production approval remain required.",
+  "visualReview": "ER10.A accepted; ER10.B source-reviewed and pending exact-head automated and risk-based rendered acceptance; ER11 presentation review outstanding",
+  "articlesSourceReviewed": 434,
+  "articlesEdited": 237
 }

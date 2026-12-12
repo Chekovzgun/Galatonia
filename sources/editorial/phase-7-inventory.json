@@ -1082,8 +1082,8 @@
       "originPackage": "AS06.4 — agriculture, forestry and natural resources",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-agriculture-and-resources",
@@ -1094,7 +1094,7 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1106,8 +1106,8 @@
       "originPackage": "AS06.4 — agriculture, forestry and natural resources",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-arts-and-artistic-traditions",
@@ -1118,7 +1118,7 @@
       "originPackage": "AS05.7 — arts, literature, media and sports",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1130,8 +1130,8 @@
       "originPackage": "AS06.2 — currency, banking and public finance",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-cinema-and-popular-entertainment",
@@ -1142,7 +1142,7 @@
       "originPackage": "AS05.7 — arts, literature, media and sports",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1166,7 +1166,7 @@
       "originPackage": "AS05.6 — national holidays and commemorations",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1178,8 +1178,8 @@
       "originPackage": "AS06.8 — communications and civilian infrastructure",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-civil-service",
@@ -1202,7 +1202,7 @@
       "originPackage": "AS05.8 — social classes and contemporary tensions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1214,8 +1214,8 @@
       "originPackage": "AS06.8 — communications and civilian infrastructure",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-civilian-aviation",
@@ -1226,7 +1226,7 @@
       "originPackage": "AS04.4 — transportation and settlement networks",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1238,7 +1238,7 @@
       "originPackage": "AS05.5 — everyday life and material culture",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1250,8 +1250,8 @@
       "originPackage": "AS06.8 — communications and civilian infrastructure",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-civilian-government",
@@ -1274,8 +1274,8 @@
       "originPackage": "AS06.3 — civilian industry and manufacturing",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-civilian-radio-services",
@@ -1286,8 +1286,8 @@
       "originPackage": "AS06.8 — communications and civilian infrastructure",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-civilian-worship",
@@ -1298,7 +1298,7 @@
       "originPackage": "AS05.3 — religion, faith and civilian worship",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1310,7 +1310,7 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1322,8 +1322,8 @@
       "originPackage": "AS06.1 — economic structure and enterprise",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-commercial-logistics",
@@ -1334,8 +1334,8 @@
       "originPackage": "AS06.7 — domestic and international commerce",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-commercial-mana-industry",
@@ -1346,8 +1346,8 @@
       "originPackage": "AS06.5 — energy, mana and public utilities",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-community-institutions",
@@ -1358,7 +1358,7 @@
       "originPackage": "AS05.4 — family, households and community life",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1382,7 +1382,7 @@
       "originPackage": "AS05.8 — social classes and contemporary tensions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1394,8 +1394,8 @@
       "originPackage": "AS06.5 — energy, mana and public utilities",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-cooperative-enterprises",
@@ -1406,8 +1406,8 @@
       "originPackage": "AS06.1 — economic structure and enterprise",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-correctional-service",
@@ -1430,8 +1430,8 @@
       "originPackage": "AS06.2 — currency, banking and public finance",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-cuisine-and-dining-culture",
@@ -1442,7 +1442,7 @@
       "originPackage": "AS05.5 — everyday life and material culture",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1454,7 +1454,7 @@
       "originPackage": "AS05.1 — peoples and national identity",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1466,8 +1466,8 @@
       "originPackage": "AS06.7 — domestic and international commerce",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-diplomatic-service",
@@ -1478,7 +1478,7 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1490,8 +1490,8 @@
       "originPackage": "AS06.7 — domestic and international commerce",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-domestic-technology",
@@ -1502,7 +1502,7 @@
       "originPackage": "AS05.5 — everyday life and material culture",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1514,8 +1514,8 @@
       "originPackage": "AS06.1 — economic structure and enterprise",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-economy",
@@ -1526,8 +1526,8 @@
       "originPackage": "AS06.1 — economic structure and enterprise",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-education-system",
@@ -1538,7 +1538,7 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1562,8 +1562,8 @@
       "originPackage": "AS06.5 — energy, mana and public utilities",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-employment-standards",
@@ -1574,8 +1574,8 @@
       "originPackage": "AS06.6 — labour, employment and welfare",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-energy-economy",
@@ -1586,8 +1586,8 @@
       "originPackage": "AS06.5 — energy, mana and public utilities",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-everyday-life",
@@ -1598,7 +1598,7 @@
       "originPackage": "AS05.5 — everyday life and material culture",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1610,7 +1610,7 @@
       "originPackage": "AS05.4 — family, households and community life",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1622,8 +1622,8 @@
       "originPackage": "AS06.4 — agriculture, forestry and natural resources",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-forestry",
@@ -1634,8 +1634,8 @@
       "originPackage": "AS06.4 — agriculture, forestry and natural resources",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-healthcare-and-welfare",
@@ -1646,7 +1646,7 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1658,7 +1658,7 @@
       "originPackage": "AS05.5 — everyday life and material culture",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1670,8 +1670,8 @@
       "originPackage": "AS06.3 — civilian industry and manufacturing",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-industrial-relations",
@@ -1682,8 +1682,8 @@
       "originPackage": "AS06.6 — labour, employment and welfare",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-inland-commerce",
@@ -1694,7 +1694,7 @@
       "originPackage": "AS04.4 — transportation and settlement networks",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1706,7 +1706,7 @@
       "originPackage": "AS05.4 — family, households and community life",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1718,8 +1718,8 @@
       "originPackage": "AS06.7 — domestic and international commerce",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-international-trade",
@@ -1730,8 +1730,8 @@
       "originPackage": "AS06.7 — domestic and international commerce",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-judiciary",
@@ -1754,8 +1754,8 @@
       "originPackage": "AS06.6 — labour, employment and welfare",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-language",
@@ -1766,7 +1766,7 @@
       "originPackage": "AS05.2 — languages and naming conventions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1778,7 +1778,7 @@
       "originPackage": "AS05.2 — languages and naming conventions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1790,7 +1790,7 @@
       "originPackage": "AS05.7 — arts, literature, media and sports",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1802,8 +1802,8 @@
       "originPackage": "AS06.5 — energy, mana and public utilities",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-manufacturing-enterprises",
@@ -1814,8 +1814,8 @@
       "originPackage": "AS06.3 — civilian industry and manufacturing",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-marriage-and-adoption",
@@ -1826,7 +1826,7 @@
       "originPackage": "AS05.4 — family, households and community life",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1838,7 +1838,7 @@
       "originPackage": "AS05.7 — arts, literature, media and sports",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1850,8 +1850,8 @@
       "originPackage": "AS06.7 — domestic and international commerce",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-military-justice",
@@ -1874,8 +1874,8 @@
       "originPackage": "AS06.4 — agriculture, forestry and natural resources",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-monetary-system",
@@ -1886,8 +1886,8 @@
       "originPackage": "AS06.2 — currency, banking and public finance",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-municipal-services",
@@ -1898,8 +1898,8 @@
       "originPackage": "AS06.8 — communications and civilian infrastructure",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-music-and-performing-arts",
@@ -1910,7 +1910,7 @@
       "originPackage": "AS05.7 — arts, literature, media and sports",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1922,7 +1922,7 @@
       "originPackage": "AS05.2 — languages and naming conventions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1934,7 +1934,7 @@
       "originPackage": "AS05.6 — national holidays and commemorations",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1946,7 +1946,7 @@
       "originPackage": "AS05.1 — peoples and national identity",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1958,8 +1958,8 @@
       "originPackage": "AS06.4 — agriculture, forestry and natural resources",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-occupational-safety",
@@ -1970,8 +1970,8 @@
       "originPackage": "AS06.6 — labour, employment and welfare",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-peoples",
@@ -1982,7 +1982,7 @@
       "originPackage": "AS05.1 — peoples and national identity",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -1994,8 +1994,8 @@
       "originPackage": "AS06.8 — communications and civilian infrastructure",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-professional-qualifications",
@@ -2006,8 +2006,8 @@
       "originPackage": "AS06.6 — labour, employment and welfare",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-public-debt-and-expenditure",
@@ -2018,8 +2018,8 @@
       "originPackage": "AS06.2 — currency, banking and public finance",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-public-enterprises",
@@ -2030,8 +2030,8 @@
       "originPackage": "AS06.1 — economic structure and enterprise",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-public-finance",
@@ -2042,7 +2042,7 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2054,7 +2054,7 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2078,8 +2078,8 @@
       "originPackage": "AS06.5 — energy, mana and public utilities",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-railway-system",
@@ -2090,7 +2090,7 @@
       "originPackage": "AS04.4 — transportation and settlement networks",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2102,7 +2102,7 @@
       "originPackage": "AS05.6 — national holidays and commemorations",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2114,7 +2114,7 @@
       "originPackage": "AS05.1 — peoples and national identity",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2126,7 +2126,7 @@
       "originPackage": "AS05.3 — religion, faith and civilian worship",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2138,7 +2138,7 @@
       "originPackage": "AS05.3 — religion, faith and civilian worship",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2150,7 +2150,7 @@
       "originPackage": "AS05.6 — national holidays and commemorations",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2162,7 +2162,7 @@
       "originPackage": "AS02.21 — consolidated civilian institutions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2174,8 +2174,8 @@
       "originPackage": "AS06.2 — currency, banking and public finance",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-retirement-and-pensions",
@@ -2186,8 +2186,8 @@
       "originPackage": "AS06.6 — labour, employment and welfare",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-social-insurance",
@@ -2198,8 +2198,8 @@
       "originPackage": "AS06.6 — labour, employment and welfare",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-social-mobility",
@@ -2210,7 +2210,7 @@
       "originPackage": "AS05.8 — social classes and contemporary tensions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2222,7 +2222,7 @@
       "originPackage": "AS05.8 — social classes and contemporary tensions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2234,8 +2234,8 @@
       "originPackage": "AS06.6 — labour, employment and welfare",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-sports-and-recreation",
@@ -2246,7 +2246,7 @@
       "originPackage": "AS05.7 — arts, literature, media and sports",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2258,8 +2258,8 @@
       "originPackage": "AS06.7 — domestic and international commerce",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-taxation-and-revenue",
@@ -2270,8 +2270,8 @@
       "originPackage": "AS06.2 — currency, banking and public finance",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-telephone-networks",
@@ -2282,8 +2282,8 @@
       "originPackage": "AS06.8 — communications and civilian infrastructure",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-territorial-government",
@@ -2306,7 +2306,7 @@
       "originPackage": "AS04.4 — transportation and settlement networks",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2318,8 +2318,8 @@
       "originPackage": "AS06.8 — communications and civilian infrastructure",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er10-b-review.json"
     },
     {
       "id": "archonian-wealth-and-class-relations",
@@ -2330,7 +2330,7 @@
       "originPackage": "AS05.8 — social classes and contemporary tensions",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "peoples-and-cultures",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {
@@ -2474,7 +2474,7 @@
       "originPackage": "AS02.6–7 — territorial administration and urban society",
       "primaryReviewPackage": "ER10",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er10-a-review.json"
     },
     {

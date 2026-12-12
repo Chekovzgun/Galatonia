@@ -2921,5 +2921,26 @@
       }
     ],
     "validation": "Exact-head CI required; safeguards unchanged."
+  },
+  "acceptance": {
+    "head": "a84af40a6511e25747d1bf10c6b15fdcb595f66f",
+    "ci": 407,
+    "runId": 48960596984,
+    "visualArtifactId": 16610719453,
+    "screenshots": 376,
+    "directlyInspected": 16,
+    "articles": 47,
+    "automatedBrowserChecks": "passed",
+    "sampledArticles": [
+      "archonian-civilian-aviation",
+      "archonian-remembrance-traditions",
+      "archonian-arts-and-artistic-traditions",
+      "archonian-civilian-worship",
+      "archonian-cultural-traditions",
+      "archonian-healthcare-and-welfare",
+      "archonian-transportation-networks",
+      "arkosian-settlements-and-urban-society"
+    ],
+    "note": "Verified archive SHA-256 a097c2099e726bbf980163cc87f681ec749403e0914383548b00452be90525c8; all 47 articles, 188 manifest rows, four theme/viewport combinations each, 376 unique screenshot files present. Sixteen expanded desktop light/mobile dark views for eight representative and higher-risk articles inspected in two contact sheets; no blocking layout defects evident at contact-sheet scale. Long mobile pages heavily scaled; text legibility and manual interaction not independently verified. Full automated coverage passed. ER11 retains detailed presentation review."
   }
 }

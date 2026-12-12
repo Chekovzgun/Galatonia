@@ -29,7 +29,7 @@ Agricultural produce, manufactured goods and imports move through wholesale esta
 | Valdren | Timber processing and woodland commerce. |
 | Calden | Overland commerce with Algonia. |
 
-These roles preserve the established settlement catalogue. Commerce need not pass through Fornstein; no settlement possesses an automatic monopoly over its associated industry. Exact route alignments, distances, cargo volumes, facilities and timetables remain unspecified.
+These commercial roles reflect the established settlement geography. Commerce need not pass through Fornstein; no settlement possesses an automatic monopoly over its associated industry. Exact route alignments, distances, cargo volumes, facilities and timetables remain unspecified.
 
 ## Related context
 

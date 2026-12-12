@@ -1,0 +1,64 @@
+{
+  "package": "ER10.B",
+  "segment": 4,
+  "option": "C",
+  "parent": "a84af40a6511e25747d1bf10c6b15fdcb595f66f",
+  "approvedScope": [
+    "archonian-urban-planning-and-development"
+  ],
+  "articleCount": 1,
+  "articlesEdited": 0,
+  "passageCount": 0,
+  "records": [
+    {
+      "id": "archonian-urban-planning-and-development",
+      "path": "src/content/articles/archonian-urban-planning-and-development.md",
+      "baselineBlob": "4cfaa7036fdae197d7249aed735d097105250d48",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-territorial-government",
+          "archonian-public-infrastructure",
+          "archonian-civil-engineering",
+          "archonian-municipal-services"
+        ],
+        "workPackage": "AS06.8 — communications and civilian infrastructure",
+        "sources": [
+          {
+            "source": "Author approval of consolidated AS06.8 communications and civilian infrastructure, Option C",
+            "decision": "Nationally coordinated mixed-ownership infrastructure; six communications modes, eight civilian Aux applications and seven technological limits, national postal service under Home Affairs with six service categories, wired telephone networks, six civilian radio uses, eight civil engineering categories, eight municipal responsibilities, four settlement types, six regional priorities, six resilience principles and nine institutional responsibilities. No military Aux connection, new magical capabilities, monopoly, universal access, independent municipal police or additional principal department."
+          }
+        ],
+        "withheld": [
+          "Postal rates, telephone numbers, broadcasting frequencies, station names, construction dates, coverage statistics, named operators, specific local powers and exact infrastructure alignments remain unspecified.",
+          "Unrecovered additional details of the interrupted AS06.3 proposal remain open.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Postal rates, telephone numbers, broadcasting frequencies, station names, construction dates, coverage statistics, named operators, specific local powers and exact infrastructure alignments remain unspecified.",
+        "Unrecovered additional details of the interrupted AS06.3 proposal remain open.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; regional planning priorities, jurisdiction and existing departmental constraints remain intact."
+    }
+  ],
+  "limitations": "Source and structural checks; exact-head CI and rendered acceptance required. Full original transcripts not independently recovered."
+}

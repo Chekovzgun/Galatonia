@@ -13,7 +13,7 @@ related:
   - archonian-commercial-enterprises
   - archonian-commerce-and-labour
 ---
-Independent retailers, merchant companies, wholesalers, commercial cooperatives, commercial agents and freight and warehousing companies participate in the regulated open commercial economy. Larger urban establishments coexist with local and travelling commercial services. Merchants may represent manufacturers and foreign suppliers and participate in regional or international transactions. Common commercial law and applicable financial, customs and strategic trade regulations govern their activities. No exclusive commercial privileges, named new companies or ownership arrangements are established.
+Independent retailers, merchant companies, wholesalers, commercial cooperatives, commercial agents and freight and warehousing companies participate in the regulated open commercial economy. Larger urban establishments coexist with local and travelling commercial services. Merchants may represent manufacturers and foreign suppliers and participate in regional or international transactions. Common commercial law and applicable financial, customs and strategic trade regulations govern their activities. No exclusive commercial privileges, additional named companies or ownership arrangements are established.
 
 ## Related context
 
