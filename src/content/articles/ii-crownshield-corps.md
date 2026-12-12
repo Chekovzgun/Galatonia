@@ -25,6 +25,6 @@ Formed in the post-war reorganisation of the Land Forces, the corps emphasises c
 
 ## Organisation
 
-Selected constituent formations include [3rd Bastion Division](/Galatonia/articles/3rd-bastion-division/), [9th Embercrest Division](/Galatonia/articles/9th-embercrest-division/). This list is not exhaustive.
+Selected constituent formations include [3rd Bastion Division](/Galatonia/articles/3rd-bastion-division/) and [9th Embercrest Division](/Galatonia/articles/9th-embercrest-division/). This list is not exhaustive.
 
 Its reference organisation follows the [established formation model](/Galatonia/articles/archon-corps-and-field-army-headquarters/): Multiple divisions; 1,000-person headquarters and 3,160-person sustainment regiment. The reference arrangement is not a verified headcount or equipment inventory. The motto does not itself constitute a formal formation honour.

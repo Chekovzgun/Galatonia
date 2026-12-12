@@ -825,5 +825,24 @@
       "assessment": "All lifetimes, historical titles, designations and lineage qualifications unchanged; no new quotations, honours or historical claims."
     }
   ],
-  "limitations": "All twelve original expansion-ledger entries preserved. No original transcripts or insignia artwork independently recovered. Nine articles retained verbatim; five reference-only passages refined. 25 direct source assertions and named-formation links checked; exact-head CI and rendered acceptance required."
+  "limitations": "All twelve original expansion-ledger entries preserved. No original transcripts or insignia artwork independently recovered. Nine articles retained verbatim; five reference-only passages refined. 25 direct source assertions and named-formation links checked; exact-head CI and rendered acceptance required.",
+  "acceptance": {
+    "head": "53137be30750f213042dcc64d13a7dece46b7c5a",
+    "ci": 394,
+    "runId": 48925909805,
+    "visualArtifactId": 16595083437,
+    "screenshots": 96,
+    "directlyInspected": 96,
+    "articles": 12,
+    "automatedBrowserChecks": "passed",
+    "note": "All 96 default and expanded views inspected in sixteen scaled contact sheets at 1440px and 390px in both themes. Archive SHA-256 7618b420f5e87fb6ce161bd4f0861ed28b1385ee75d3a80f30441b9964503255 matches GitHub digest. No blocking layout defects apparent at contact-sheet scale. Wide reference tables for Distinguished Personnel and Named Formations have horizontal-scroll instructions; interaction not independently exercised. Full-resolution originals retained."
+  },
+  "followUp": [
+    {
+      "id": "ER08.10-F01",
+      "status": "deferred",
+      "scope": "ER11",
+      "issue": "Include wide Distinguished Personnel and Named Formations reference tables in existing ER08.9-F01 mobile table visibility and horizontal scrolling review; no shared layout changes."
+    }
+  ]
 }

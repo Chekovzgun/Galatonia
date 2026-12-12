@@ -30,7 +30,7 @@ Formed in the reforms following the Second Loretician–Archon War, the battalio
 
 In 1762 A.Di., the formation belongs to the [7th Concord Regiment](/Galatonia/articles/7th-concord-regiment/). This current assignment is distinct from historical lineage.
 
-Selected constituent formations include [27th Assault Company](/Galatonia/articles/27th-assault-company/), [8th Colour Company](/Galatonia/articles/8th-colour-company/). This list is not exhaustive.
+Selected constituent formations include [27th Assault Company](/Galatonia/articles/27th-assault-company/) and [8th Colour Company](/Galatonia/articles/8th-colour-company/). This list is not exhaustive.
 
 Its reference organisation follows the [established formation model](/Galatonia/articles/archon-infantry-battalion/): 1,118 military personnel, excluding seconded Faith Healers. The reference arrangement is not a verified headcount or equipment inventory. The motto does not itself constitute a formal formation honour.
 
