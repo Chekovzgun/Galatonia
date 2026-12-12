@@ -20,7 +20,7 @@ The **training establishments of the Archon Land Forces** prepare personnel for 
 
 ## Occupational education
 
-Personnel undertake occupational preparation after common recruit education. The instructional responsibilities of the Land Forces reflect its infantry-first tradition and the increasing diversity of professional occupations associated with industrial military service.
+Personnel undertake occupational preparation after common recruit education. The instructional responsibilities of the Land Forces reflect their infantry-first tradition and the increasing diversity of professional occupations associated with industrial military service.
 
 | Educational area | Professional emphasis |
 | --- | --- |

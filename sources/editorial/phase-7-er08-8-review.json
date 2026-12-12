@@ -367,5 +367,16 @@
       "assessment": "Common GHQ standards, distinct service responsibilities, separate conventional maintenance and mana sustainment, and seconded Faith Healers retained."
     }
   ],
-  "limitations": "All six original expansion-ledger entries preserved; no direct original transcript recovery claimed. Four articles retained verbatim. 6 directly applicable literal and regex assertions checked; full exact-head CI and rendered acceptance required."
+  "limitations": "All six original expansion-ledger entries preserved; no direct original transcript recovery claimed. Four articles retained verbatim. 6 directly applicable literal and regex assertions checked; full exact-head CI and rendered acceptance required.",
+  "acceptance": {
+    "head": "852a50b6e152cee5fc882060adfb4fd351483960",
+    "ci": 392,
+    "runId": 48920414662,
+    "visualArtifactId": 16592844959,
+    "screenshots": 48,
+    "directlyInspected": 48,
+    "articles": 6,
+    "automatedBrowserChecks": "passed",
+    "note": "All 48 default and expanded views inspected in eight scaled contact sheets at 1440px and 390px in both themes. Archive SHA-256 6653b959d8d1194d88ec62aae942d21476478768ddcc2591aafee231eb14fde3 verified against GitHub digest. Manifest confirms 17 headings and four prose tables per viewport/theme. No blocking layout defects observed at contact-sheet scale. Full-resolution originals retained."
+  }
 }

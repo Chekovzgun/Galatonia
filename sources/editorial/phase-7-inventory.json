@@ -434,7 +434,7 @@
       "originPackage": "AF05.2 — aviation organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-8-review.json"
     },
     {
@@ -446,7 +446,7 @@
       "originPackage": "AF05.2 — aviation organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-8-review.json"
     },
     {
@@ -506,7 +506,7 @@
       "originPackage": "AF05.2 — aviation organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-8-review.json"
     },
     {
@@ -518,8 +518,8 @@
       "originPackage": "AF05.2 — aviation organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
       "id": "archon-battalion-headquarters-company",
@@ -722,8 +722,8 @@
       "originPackage": "AF08 — military education and career progression",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
       "id": "archon-land-forces",
@@ -758,7 +758,7 @@
       "originPackage": "AF06.2 — Maritime Forces organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-8-review.json"
     },
     {
@@ -782,8 +782,8 @@
       "originPackage": "AF06.2 — Maritime Forces organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
       "id": "archon-military-aircraft",
@@ -866,8 +866,8 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
       "id": "archon-military-manufacturers",
@@ -986,7 +986,7 @@
       "originPackage": "AF06.2 — Maritime Forces organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-8-review.json"
     },
     {
@@ -1070,7 +1070,7 @@
       "originPackage": "AF06.2 — Maritime Forces organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-8-review.json"
     },
     {
@@ -3518,8 +3518,8 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
       "id": "hawthorn-spears",
@@ -4826,8 +4826,8 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
       "id": "stillbank",
@@ -5102,8 +5102,8 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
       "id": "varnholt-industrial-company",
@@ -5174,8 +5174,8 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
       "id": "westmere",

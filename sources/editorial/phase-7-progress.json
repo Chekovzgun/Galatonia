@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 167,
-  "articlesRemaining": 267,
+  "articlesFullyReviewed": 173,
+  "articlesRemaining": 261,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -648,17 +648,26 @@
           "id": "ER08.8",
           "title": "Maritime and aerial organisation",
           "articles": 6,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-8-review.json",
           "sourceReviewedArticles": 6,
           "sourceChanges": 2,
-          "retainedPassages": 2
+          "retainedPassages": 2,
+          "head": "852a50b6e152cee5fc882060adfb4fd351483960",
+          "ci": 392,
+          "runId": 48920414662,
+          "visualArtifactId": 16592844959,
+          "acceptedArticles": 6
         },
         {
           "id": "ER08.9",
           "title": "Training and installations",
           "articles": 8,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-9-review.json",
+          "sourceReviewedArticles": 8,
+          "sourceChanges": 2,
+          "retainedPassages": 2
         },
         {
           "id": "ER08.10",
@@ -704,7 +713,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 53
+      "acceptedArticles": 59
     },
     {
       "id": "ER09",
@@ -738,8 +747,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.8 exact-head CI and rendered evidence before formal acceptance; explicit production release approval required",
-  "visualReview": "ER08.7 and both cross-cohort corrections accepted; ER08.8 source-reviewed, rendered acceptance pending; ER11 presentation polish outstanding",
-  "articlesSourceReviewed": 173,
-  "articlesEdited": 140
+  "approvalGate": "Verify ER08.9 exact-head CI and rendered evidence before formal acceptance; explicit production release approval required",
+  "visualReview": "ER08.8 accepted; ER08.9 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 181,
+  "articlesEdited": 142
 }
