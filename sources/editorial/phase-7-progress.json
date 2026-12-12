@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 173,
-  "articlesRemaining": 261,
+  "articlesFullyReviewed": 181,
+  "articlesRemaining": 253,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -663,17 +663,26 @@
           "id": "ER08.9",
           "title": "Training and installations",
           "articles": 8,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-9-review.json",
           "sourceReviewedArticles": 8,
           "sourceChanges": 2,
-          "retainedPassages": 2
+          "retainedPassages": 2,
+          "head": "3bf0c428c14917b488ab8629b88aeec6a1b978f9",
+          "ci": 393,
+          "runId": 48924366374,
+          "visualArtifactId": 16595520539,
+          "acceptedArticles": 8
         },
         {
           "id": "ER08.10",
           "title": "History, identity, honours and predecessor formations",
           "articles": 12,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-10-review.json",
+          "sourceReviewedArticles": 12,
+          "sourceChanges": 3,
+          "retainedPassages": 5
         },
         {
           "id": "ER08.11",
@@ -713,7 +722,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 59
+      "acceptedArticles": 67
     },
     {
       "id": "ER09",
@@ -747,8 +756,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.9 exact-head CI and rendered evidence before formal acceptance; explicit production release approval required",
-  "visualReview": "ER08.8 accepted; ER08.9 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 181,
-  "articlesEdited": 142
+  "approvalGate": "Verify ER08.10 exact-head CI and rendered evidence before formal acceptance; explicit production release approval required",
+  "visualReview": "ER08.9 accepted; ER08.10 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 193,
+  "articlesEdited": 145
 }

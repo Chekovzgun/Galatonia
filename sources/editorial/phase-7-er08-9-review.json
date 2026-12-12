@@ -468,5 +468,24 @@
       "assessment": "All installation dates, existing formation associations and distinction between facility administration and formation command retained. No new capacities or technical details."
     }
   ],
-  "limitations": "All eight original expansion-ledger entries preserved; no original transcript recovery claimed. Six articles retained verbatim. 11 direct source assertions and register links checked; full exact-head CI and rendered acceptance required."
+  "limitations": "All eight original expansion-ledger entries preserved; no original transcript recovery claimed. Six articles retained verbatim. 11 direct source assertions and register links checked; full exact-head CI and rendered acceptance required.",
+  "acceptance": {
+    "head": "3bf0c428c14917b488ab8629b88aeec6a1b978f9",
+    "ci": 393,
+    "runId": 48924366374,
+    "visualArtifactId": 16595520539,
+    "screenshots": 64,
+    "directlyInspected": 64,
+    "articles": 8,
+    "automatedBrowserChecks": "passed",
+    "note": "All 64 default and expanded views inspected in eight scaled contact sheets at 1440px and 390px, both themes. Archive SHA-256 509808876f082334d3faf7edfc1a7b0ca0f2ae962b0431f019475984029b9583 matches GitHub digest. No blocking layout defects apparent at contact-sheet scale. Wide installation-register table extends beyond visible mobile table area; horizontal scroll interaction not independently exercised. Full-resolution originals retained."
+  },
+  "followUp": [
+    {
+      "id": "ER08.9-F01",
+      "status": "deferred",
+      "scope": "ER11",
+      "issue": "Review mobile installation register wide table visibility and horizontal scrolling; no shared layout change in this cohort."
+    }
+  ]
 }

@@ -518,7 +518,7 @@
       "originPackage": "AF05.2 — aviation organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
@@ -542,8 +542,8 @@
       "originPackage": "AF09 — honours and distinctions",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-10-review.json"
     },
     {
       "id": "archon-combat-support-company",
@@ -638,8 +638,8 @@
       "originPackage": "AF09 — honours and distinctions",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-10-review.json"
     },
     {
       "id": "archon-general-headquarters",
@@ -722,7 +722,7 @@
       "originPackage": "AF08 — military education and career progression",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
@@ -782,7 +782,7 @@
       "originPackage": "AF06.2 — Maritime Forces organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
@@ -830,8 +830,8 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-10-review.json"
     },
     {
       "id": "archon-military-honours-and-decorations",
@@ -842,8 +842,8 @@
       "originPackage": "AF09 — honours and distinctions",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-10-review.json"
     },
     {
       "id": "archon-military-identity-and-traditions",
@@ -854,8 +854,8 @@
       "originPackage": "E01 A10",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-10-review.json"
     },
     {
       "id": "archon-military-installations",
@@ -866,7 +866,7 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
@@ -950,8 +950,8 @@
       "originPackage": "AF10 — named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-10-review.json"
     },
     {
       "id": "archon-officer-career-development",
@@ -2414,8 +2414,8 @@
       "originPackage": "AS02.11.1 — origins and professionalisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-10-review.json"
     },
     {
       "id": "arkosian-imperial-military-service",
@@ -2426,8 +2426,8 @@
       "originPackage": "AS02.11.2 — military service and Browncoat origins",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-10-review.json"
     },
     {
       "id": "arkosian-inquisition",
@@ -2606,8 +2606,8 @@
       "originPackage": "AS02.13.15 — Talvoss and Tavern Bosch",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-10-review.json"
     },
     {
       "id": "book-of-all-things",
@@ -2642,8 +2642,8 @@
       "originPackage": "AS02.11.2 — military service and Browncoat origins",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-10-review.json"
     },
     {
       "id": "burning-of-house-chantelle",
@@ -3350,8 +3350,8 @@
       "originPackage": "AF10 — named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-10-review.json"
     },
     {
       "id": "geography-of-the-known-world",
@@ -3518,7 +3518,7 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
@@ -3530,8 +3530,8 @@
       "originPackage": "AS02.13.14 — Hawthorn Spears and revolutionary infighting",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-10-review.json"
     },
     {
       "id": "high-elves",
@@ -4826,7 +4826,7 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
@@ -5102,7 +5102,7 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {
@@ -5174,7 +5174,7 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-9-review.json"
     },
     {

@@ -73,7 +73,7 @@ See [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ran
 
 ## Professional customs and remembrance
 
-Military institutional observances, Browncoat remembrance and formation anniversaries coexist with national commemorations. The Day of Remembrance on 12 Elaris honours civilian and military losses rather than celebrating military victory. See [Archonian Remembrance Traditions](/Galatonia/articles/archonian-remembrance-traditions/), [Archonian Regional and Institutional Observances](/Galatonia/articles/archonian-regional-and-institutional-observances/).
+Military institutional observances, Browncoat remembrance and formation anniversaries coexist with national commemorations. The Day of Remembrance on 12 Elaris honours civilian and military losses rather than celebrating military victory. See [Archonian Remembrance Traditions](/Galatonia/articles/archonian-remembrance-traditions/) and [Archonian Regional and Institutional Observances](/Galatonia/articles/archonian-regional-and-institutional-observances/).
 
 The historical reconstruction of the military informs the professional education of its personnel. The imperial inheritance and the Browncoat experience are treated as parts of the same institutional history, with the abolition of hereditary privilege and racial restrictions distinguishing the contemporary Armed Forces from their predecessor.
 
@@ -81,7 +81,7 @@ Commemorative observances and institutional histories preserve the memory of ear
 
 The military's traditions are shared across its service branches, while individual formations and establishments retain their own professional histories. These arrangements do not establish a uniform ceremonial practice for every branch or formation.
 
-Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/) and [Archon Campaign and Service Medals](/Galatonia/articles/archon-campaign-and-service-medals/) and [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).
+Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/), [Archon Campaign and Service Medals](/Galatonia/articles/archon-campaign-and-service-medals/) and [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).
 
 ## Education and continuity
 
@@ -91,7 +91,7 @@ The military's professional identity does not depend upon descent from either th
 
 ## Selected formation histories
 
-Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [Garuda Rifles](/Galatonia/articles/garuda-rifles/), [8th Colour Company](/Galatonia/articles/8th-colour-company/).
+Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [Garuda Rifles](/Galatonia/articles/garuda-rifles/) and [8th Colour Company](/Galatonia/articles/8th-colour-company/).
 
 The [Arkosian Imperial Formations](/Galatonia/articles/arkosian-imperial-formations/) had evolved from Clan military establishments into predominantly professional standing forces before the collapse of Arkos. Their professional experience was distinct from the aristocratic and racial restrictions later abolished by the Sphere.
 
