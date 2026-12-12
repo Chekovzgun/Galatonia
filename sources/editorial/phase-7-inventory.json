@@ -530,8 +530,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-6-review.json"
     },
     {
       "id": "archon-campaign-and-service-medals",
@@ -566,8 +566,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-6-review.json"
     },
     {
       "id": "archon-corps-and-field-army-headquarters",
@@ -602,8 +602,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-6-review.json"
     },
     {
       "id": "archon-divisional-support-regiment",
@@ -626,7 +626,7 @@
       "originPackage": "AF08 — military education and career progression",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-5-review.json"
     },
     {
@@ -662,8 +662,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-6-review.json"
     },
     {
       "id": "archon-industrial-supply",
@@ -686,8 +686,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-6-review.json"
     },
     {
       "id": "archon-infantry-company",
@@ -698,8 +698,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-6-review.json"
     },
     {
       "id": "archon-infantry-doctrine",
@@ -710,8 +710,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-6-review.json"
     },
     {
       "id": "archon-land-forces-training-establishments",
@@ -890,7 +890,7 @@
       "originPackage": "E01 A07",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-5-review.json"
     },
     {
@@ -902,7 +902,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-5-review.json"
     },
     {
@@ -926,7 +926,7 @@
       "originPackage": "E01 A08",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-5-review.json"
     },
     {
@@ -962,7 +962,7 @@
       "originPackage": "AF08 — military education and career progression",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-5-review.json"
     },
     {
@@ -974,8 +974,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-6-review.json"
     },
     {
       "id": "archon-river-stations",
@@ -1010,8 +1010,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-6-review.json"
     },
     {
       "id": "archon-sphere",
@@ -1034,8 +1034,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-6-review.json"
     },
     {
       "id": "archon-standard-rifleman-equipment",
@@ -1862,7 +1862,7 @@
       "originPackage": "AS02.20 — integrated military justice",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-5-review.json"
     },
     {
@@ -4646,7 +4646,7 @@
       "originPackage": "E01 A07",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-5-review.json"
     },
     {

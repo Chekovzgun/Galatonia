@@ -88,7 +88,7 @@ The five directorates contain 60 personnel including their leaders. The headquar
 
 ## Relationship to the division
 
-An [Archon Division](/Galatonia/articles/archon-division/) comprises four principal regiments and a separate fifth [Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/). The regiment remains a permanent organisational formation within this wider hierarchy. The divisional organisation and its institutional responsibilities are addressed in that dedicated reference.
+An [Archon Division](/Galatonia/articles/archon-division/) comprises four principal regiments and a separate fifth [Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/). The regiment remains a permanent organisational formation within this wider hierarchy. That reference describes the divisional organisation and its institutional responsibilities.
 
 See [Military Institutions of the Known World](/Galatonia/articles/military-institutions/) for the wider institutional collection.
 

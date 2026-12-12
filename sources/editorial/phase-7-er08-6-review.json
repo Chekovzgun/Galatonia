@@ -1,0 +1,668 @@
+{
+  "package": "ER08.6",
+  "option": "C",
+  "parent": "dccbcfbb5e5d6b7483a8b7c616f21110588b3efa",
+  "approvedScope": [
+    "archon-division",
+    "archon-regiment",
+    "archon-infantry-battalion",
+    "archon-infantry-company",
+    "archon-company-headquarters-element",
+    "archon-battalion-headquarters-company",
+    "archon-standard-infantry-platoon",
+    "archon-heavy-gun-teams",
+    "archon-specialist-platoon",
+    "archon-infantry-doctrine"
+  ],
+  "articleCount": 10,
+  "articlesEdited": 4,
+  "passageCount": 4,
+  "historicalMappingCount": 56,
+  "inlineHistoricalEventReferences": 14,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "archon-division",
+      "path": "src/content/articles/archon-division.md",
+      "baselineBlob": "87e1a0c5932fc5e7639c2ba1e2432d1aa536ed56",
+      "passages": [
+        {
+          "before": "The four constituent regiments follow the institutional model described in",
+          "after": "The four principal regiments follow the institutional model described in",
+          "rationale": "Align terminology with the established separate Divisional Support Regiment distinction.",
+          "originalLine": 39,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "inlineHistoricalEventIds": [
+        "event-167"
+      ],
+      "withheld": [
+        "Four constituent regiments and institutional responsibilities retained from attributed summary; no fixed divisional battalion or personnel total, command grades or staff structure inferred. No additional brigade, permanent field army or new operational procedures. Full original transcript not independently recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Editorial expression or punctuation only; all establishment figures, technical descriptions and qualifications retained."
+    },
+    {
+      "id": "archon-regiment",
+      "path": "src/content/articles/archon-regiment.md",
+      "baselineBlob": "b67666e3048e4c55df93164625a6b315cfe6a2c7",
+      "passages": [
+        {
+          "before": "The divisional organisation and its institutional responsibilities are addressed in that dedicated reference.",
+          "after": "That reference describes the divisional organisation and its institutional responsibilities.",
+          "rationale": "Simplify cross-reference wording.",
+          "originalLine": 91,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "inlineHistoricalEventIds": [
+        "event-140",
+        "event-167"
+      ],
+      "withheld": [
+        "Typical permanent regiment comprises three infantry and two specialised battalions, augmentative and not fixed specialist mix. Regimental HQ not company, summary-level source; no brigade inferred. No universal five-battalion requirement, wholly armoured/artillery standard, total personnel strength, command rank or HQ staffing calculated. Original attributed summaries, not complete transcript."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Editorial expression or punctuation only; all establishment figures, technical descriptions and qualifications retained."
+    },
+    {
+      "id": "archon-infantry-battalion",
+      "path": "src/content/articles/archon-infantry-battalion.md",
+      "baselineBlob": "1ca1c299817b36f38e751eaa3db8ace0cc3c4f5c",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "inlineHistoricalEventIds": [
+        "event-140",
+        "event-167"
+      ],
+      "withheld": [
+        "Accepted seven-company 1118 total and company allocations from consolidation; command appointments corroborated by attributed summaries. Two to three independent Faith Healers per medical element excluded, not extrapolated to battalion aggregate. No new formations, dates, equipment or procedures."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; established organisation, technical descriptions, command appointments and provisional source qualifications preserved."
+    },
+    {
+      "id": "archon-infantry-company",
+      "path": "src/content/articles/archon-infantry-company.md",
+      "baselineBlob": "bbb4c33eee192eafbfc3c17749271f016a4decf3",
+      "passages": [
+        {
+          "before": "[11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/), [8th Colour Company](/Galatonia/articles/8th-colour-company/).",
+          "after": "[11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/) and [8th Colour Company](/Galatonia/articles/8th-colour-company/).",
+          "rationale": "Correct the list conjunction.",
+          "originalLine": 81,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "inlineHistoricalEventIds": [
+        "event-167"
+      ],
+      "withheld": [
+        "Usual four-to-five-platoon description retained alongside standard five-element 140-person company including HQ; no alternative establishment calculated. HQ internal distribution unresolved. No extra command personnel, new appointments, allocations or operational procedures. Senior Lieutenant is seniority, not separate rank. Original attributed summaries preserved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Editorial expression or punctuation only; all establishment figures, technical descriptions and qualifications retained."
+    },
+    {
+      "id": "archon-company-headquarters-element",
+      "path": "src/content/articles/archon-company-headquarters-element.md",
+      "baselineBlob": "a9acfa5a97142cc1573b4ad79ce21110302e065d",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "inlineHistoricalEventIds": [
+        "event-167"
+      ],
+      "withheld": [
+        "32 total and three command appointments established in attributed user summaries. Day-to-day XO leadership, two rifle teams, one HG, one four-person communications team replacing second HG, four-person medical team and Second Sergeant HG lead are summary-level, not newly authenticated. Component tables and provisional status retained; 20 remainder arithmetic only, exact rifle team strengths and command distribution unconfirmed. No additional billets or operational procedures."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; established organisation, technical descriptions, command appointments and provisional source qualifications preserved."
+    },
+    {
+      "id": "archon-battalion-headquarters-company",
+      "path": "src/content/articles/archon-battalion-headquarters-company.md",
+      "baselineBlob": "4f1fa32ba7c3d3114c96d34a7f20b5d9789a7e91",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "inlineHistoricalEventIds": [
+        "event-167"
+      ],
+      "withheld": [
+        "133 total and 36/27/30/40 confirmed in user-attributed acceptance. D-I–D-V 6/6/8/6/4 from assistant consolidation, explicitly provisional, not direct user confirmation. Six remainder arithmetic only. D-IV planning distinction preserved; formal titles, duties and individual allocations unconfirmed. Security structure not inferred from numerical equality. Faith Healers excluded; no aggregate inferred. Original source descriptions and table provenance preserved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; established organisation, technical descriptions, command appointments and provisional source qualifications preserved."
+    },
+    {
+      "id": "archon-standard-infantry-platoon",
+      "path": "src/content/articles/archon-standard-infantry-platoon.md",
+      "baselineBlob": "71053e03633df18a7838012c82273746196361c2",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "inlineHistoricalEventIds": [
+        "event-167"
+      ],
+      "withheld": [
+        "Original reference to three sections alongside four teams remains recorded; no additional section HQ or billets inferred. Earlier Captain/XO wording superseded by 23 November 2026 attributed Lieutenant command and 27-person establishment. All appointments included in counts. No full individual roster, extra equipment allocations or operational procedures inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; established organisation, technical descriptions, command appointments and provisional source qualifications preserved."
+    },
+    {
+      "id": "archon-heavy-gun-teams",
+      "path": "src/content/articles/archon-heavy-gun-teams.md",
+      "baselineBlob": "f718e58eb62012162de70767de337354c8d1a3a6",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "inlineHistoricalEventIds": [
+        "event-186"
+      ],
+      "withheld": [
+        "Original assistant codex description of teams as self-sustaining as practicable with company-level resupply retained internally as supplementary context pending direct confirmation; no verified separate logistical establishment inferred. Team leader crew billet unspecified. No new personnel, equipment allocations or tactical procedures. Original role and command tables retained."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; established organisation, technical descriptions, command appointments and provisional source qualifications preserved."
+    },
+    {
+      "id": "archon-specialist-platoon",
+      "path": "src/content/articles/archon-specialist-platoon.md",
+      "baselineBlob": "23857f7b0d8f87397b75cc2429a7cce958d3596c",
+      "passages": [
+        {
+          "before": "The engineering specialisation encompasses both offensive and defensive engineering responsibilities,.",
+          "after": "The engineering specialisation encompasses both offensive and defensive engineering responsibilities.",
+          "rationale": "Correct duplicate punctuation only; no substantive change.",
+          "originalLine": 50,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "inlineHistoricalEventIds": [
+        "event-167"
+      ],
+      "withheld": [
+        "27 total and specialist teams confirmed in attributed statements; 10/9 split retained from prior assistant consolidation, not independently repeated by user; exact original source-basis column and wording preserved in baseline and ledger. Leadership included; individual crew assignments unconfirmed. No new equipment, personnel or operational procedures."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Editorial expression or punctuation only; all establishment figures, technical descriptions and qualifications retained."
+    },
+    {
+      "id": "archon-infantry-doctrine",
+      "path": "src/content/articles/archon-infantry-doctrine.md",
+      "baselineBlob": "e3b94131bcddbe7c51fa85eda70f75a9df146f87",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1613–1614 A.Di.",
+          "title": "The Development of Trench Warfare",
+          "id": "event-168"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "inlineHistoricalEventIds": [
+        "event-140",
+        "event-167",
+        "event-168"
+      ],
+      "withheld": [
+        "Original user-attributed statements and prior assistant codex preserved; not a complete transcript. No new operational procedures, tactical prescriptions, equipment specifications, doctrine manual, other service doctrine or introduction date. Prior assistant supplementary material is not independent user approval."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; established organisation, technical descriptions, command appointments and provisional source qualifications preserved."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "dccbcfbb5e5d6b7483a8b7c616f21110588b3efa",
+    "ci": 389,
+    "runId": 48916932316,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Divisional terminology",
+      "assessment": "Division and DSR source agree on four principal regiments plus a separate fifth support regiment. Division prose uses principal in place of constituent. Comparative table and corps article retain older four-regiment shorthand; linked follow-ups reviewed but not closed, as cross-cohort amendments await ER08.7 support review."
+    },
+    {
+      "topic": "Institutional establishments",
+      "assessment": "All numerical values, table rows and command appointments unchanged; provisional personnel distributions remain provisional and conditional subtotals remain conditional. No additional personnel or organisational grades introduced."
+    },
+    {
+      "topic": "Technical and doctrinal material",
+      "assessment": "Verbatim retention for technical and operational descriptions; no new operational guidance, allocations or tactical procedures."
+    }
+  ],
+  "followUp": [
+    {
+      "id": "ER08.1-F01",
+      "status": "reviewed-deferred",
+      "scope": "ER08.7",
+      "issue": "Comparative Military Institutions table uses four regiments and battlefront responsibility while separately listing fifth DSR. Reconcile wording jointly with corps shorthand after support review."
+    },
+    {
+      "id": "ER08.4-F01",
+      "status": "reviewed-deferred",
+      "scope": "ER08.7",
+      "issue": "Corps article says each division contains four regiments; qualify as four principal regiments with separate DSR following support review. No numerical change and no out-of-cohort source edits in ER08.6."
+    }
+  ],
+  "limitations": "Complete original military transcripts not independently recovered; all original provenance and provisional distinctions retained. Six articles retained verbatim. Exact-head CI and rendered acceptance pending. Static preflight: 39 direct literal/regex assertions checked; full CI required."
+}

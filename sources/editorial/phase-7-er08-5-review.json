@@ -487,5 +487,16 @@
       "assessment": "All five jurisdiction categories and seven sanctions match the approved AS02.20 record. Council legislative authority, GHQ resource administration without judicial interference, civilian appellate and constitutional oversight, lawful orders, protections and unresolved capital punishment policy remain verbatim."
     }
   ],
-  "limitations": "Original complete transcripts and original rank artwork not independently reinspected; preserve prior provenance limitations. Ranks and justice retained verbatim. Exact-head CI and rendered acceptance pending. Static preflight: 48 directly applicable literal and regex assertions plus twelve AS02.20 table rows checked; full CI remains required."
+  "limitations": "Original complete transcripts and original rank artwork not independently reinspected; preserve prior provenance limitations. Ranks and justice retained verbatim. Exact-head CI and rendered acceptance pending. Static preflight: 48 directly applicable literal and regex assertions plus twelve AS02.20 table rows checked; full CI remains required.",
+  "acceptance": {
+    "head": "dccbcfbb5e5d6b7483a8b7c616f21110588b3efa",
+    "ci": 389,
+    "runId": 48916932316,
+    "visualArtifactId": 16591207916,
+    "screenshots": 56,
+    "directlyInspected": 56,
+    "articles": 7,
+    "automatedBrowserChecks": "passed",
+    "note": "28 default and 28 expanded views inspected in eight scaled contact sheets at 1440px and 390px, both themes. Archive SHA-256 f338e51f85ed4408d98312b8d6152240c36b118c3ddd8c8ae270b8ef45ca42d2 verified against GitHub digest. No blocking layout defects observed at contact-sheet scale; full-resolution archive retained."
+  }
 }
