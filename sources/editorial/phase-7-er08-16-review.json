@@ -1,0 +1,500 @@
+{
+  "package": "ER08.16",
+  "option": "C",
+  "parent": "2fa478e02b27f23dfe5d7ff8f21e7523072ca5ce",
+  "approvedScope": [
+    "archon-military-watercraft",
+    "v-04-waypost",
+    "v-17-lockward",
+    "v-26-watchreed",
+    "v-32-ferryhand",
+    "v-41-millback",
+    "v-45-loadmere",
+    "v-53-crosswell"
+  ],
+  "articleCount": 8,
+  "articlesEdited": 7,
+  "passageCount": 7,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 0,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "archon-military-watercraft",
+      "path": "src/content/articles/archon-military-watercraft.md",
+      "baselineBlob": "28c03fb9b04477bee2ff7d7164682d9c8b347f88",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-maritime-forces",
+          "archon-military-equipment",
+          "military-transport-and-mechanisation",
+          "archon-military-manufacturers",
+          "dunmere-riverworks",
+          "v-04-waypost",
+          "v-17-lockward",
+          "v-26-watchreed",
+          "v-32-ferryhand",
+          "v-41-millback",
+          "v-45-loadmere",
+          "v-53-crosswell",
+          "archon-maritime-flotillas-and-detachments"
+        ],
+        "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+        "sources": [
+          {
+            "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+            "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+          }
+        ],
+        "withheld": [
+          "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional qualifications preserved."
+    },
+    {
+      "id": "v-04-waypost",
+      "path": "src/content/articles/v-04-waypost.md",
+      "baselineBlob": "c72dcc449d6fd3053f26f8596221b9169e8a9350",
+      "passages": [
+        {
+          "before": "Its visual identity is characterised by open working deck, small sheltered helm.",
+          "after": "Its visual identity is characterised by an open working deck and a small sheltered helm.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering established vessel descriptions.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-watercraft",
+          "archon-maritime-forces"
+        ],
+        "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+        "sources": [
+          {
+            "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+            "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+          }
+        ],
+        "withheld": [
+          "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and contractor attribution retained."
+    },
+    {
+      "id": "v-17-lockward",
+      "path": "src/content/articles/v-17-lockward.md",
+      "baselineBlob": "dd31736f19fd61fc8be96bfb892b926ce0270702",
+      "passages": [
+        {
+          "before": "Its visual identity is characterised by low hull, enclosed wheelhouse.",
+          "after": "Its visual identity is characterised by a low hull and an enclosed wheelhouse.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering established vessel descriptions.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-watercraft",
+          "archon-maritime-forces"
+        ],
+        "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+        "sources": [
+          {
+            "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+            "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+          }
+        ],
+        "withheld": [
+          "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and contractor attribution retained."
+    },
+    {
+      "id": "v-26-watchreed",
+      "path": "src/content/articles/v-26-watchreed.md",
+      "baselineBlob": "9e1da34b5da6a2a8760d7a164479ad503d0ff8f2",
+      "passages": [
+        {
+          "before": "Its visual identity is characterised by compact hull, raised wheelhouse, open stern deck.",
+          "after": "Its visual identity is characterised by a compact hull, a raised wheelhouse and an open stern deck.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering established vessel descriptions.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-watercraft",
+          "archon-maritime-forces"
+        ],
+        "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+        "sources": [
+          {
+            "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+            "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+          }
+        ],
+        "withheld": [
+          "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and contractor attribution retained."
+    },
+    {
+      "id": "v-32-ferryhand",
+      "path": "src/content/articles/v-32-ferryhand.md",
+      "baselineBlob": "3e69255961a4c129be360ee80a75f540f72c2dfb",
+      "passages": [
+        {
+          "before": "Its visual identity is characterised by broad deck, sheltered wheelhouse.",
+          "after": "Its visual identity is characterised by a broad deck and a sheltered wheelhouse.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering established vessel descriptions.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-watercraft",
+          "archon-maritime-forces"
+        ],
+        "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+        "sources": [
+          {
+            "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+            "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+          }
+        ],
+        "withheld": [
+          "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and contractor attribution retained."
+    },
+    {
+      "id": "v-41-millback",
+      "path": "src/content/articles/v-41-millback.md",
+      "baselineBlob": "a4085df1838cac8b0337470bd45bfa21e74ed51e",
+      "passages": [
+        {
+          "before": "Its visual identity is characterised by stout hull, compact wheelhouse.",
+          "after": "Its visual identity is characterised by a stout hull and a compact wheelhouse.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering established vessel descriptions.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-watercraft",
+          "archon-maritime-forces"
+        ],
+        "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+        "sources": [
+          {
+            "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+            "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+          }
+        ],
+        "withheld": [
+          "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and contractor attribution retained."
+    },
+    {
+      "id": "v-45-loadmere",
+      "path": "src/content/articles/v-45-loadmere.md",
+      "baselineBlob": "bcfc873cc95e61a9886eb586509f99e37e448934",
+      "passages": [
+        {
+          "before": "Its visual identity is characterised by broad rectangular cargo deck, low freeboard.",
+          "after": "Its visual identity is characterised by a broad rectangular cargo deck and low freeboard.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering established vessel descriptions.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-watercraft",
+          "archon-maritime-forces"
+        ],
+        "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+        "sources": [
+          {
+            "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+            "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+          }
+        ],
+        "withheld": [
+          "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and contractor attribution retained."
+    },
+    {
+      "id": "v-53-crosswell",
+      "path": "src/content/articles/v-53-crosswell.md",
+      "baselineBlob": "2ee01ba264c4645c9b759a64d541e6feac18f098",
+      "passages": [
+        {
+          "before": "Its visual identity is characterised by flat working deck, sheltered operating compartment.",
+          "after": "Its visual identity is characterised by a flat working deck and a sheltered operating compartment.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering established vessel descriptions.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-watercraft",
+          "archon-maritime-forces"
+        ],
+        "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+        "sources": [
+          {
+            "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+            "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+          }
+        ],
+        "withheld": [
+          "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and contractor attribution retained."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "2fa478e02b27f23dfe5d7ff8f21e7523072ca5ce",
+    "ci": 399,
+    "runId": 48945896212,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Historical nomenclature",
+      "assessment": "V designation, historical production periods, service statuses and inland vessel roles retained."
+    },
+    {
+      "topic": "Industrial and institutional provenance",
+      "assessment": "Dunmere Riverworks remains principal rather than exclusive contractor; landlocked geography, separate foreign territorial jurisdiction and civilian policing qualifications unchanged."
+    },
+    {
+      "topic": "Existing limitations",
+      "assessment": "Reference crew and unpowered barge distinction retained; no fixed inventory, allocation, new specifications or capabilities introduced."
+    }
+  ],
+  "limitations": "All eight expansion-ledger entries retained; original complete transcripts not independently recovered. Seven grammar-only refinements; flagship retained verbatim. Duplicate word in Millback metadata summary deferred to preserve frontmatter identity. Source guards passed; exact-head CI and rendered acceptance required. No Phase V record or immutable pilot path modified."
+}

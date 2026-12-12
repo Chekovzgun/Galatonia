@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 258,
-  "articlesRemaining": 176,
+  "articlesFullyReviewed": 266,
+  "articlesRemaining": 168,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -753,17 +753,26 @@
           "id": "ER08.15",
           "title": "Aviation catalogue",
           "articles": 8,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-15-review.json",
           "sourceReviewedArticles": 8,
           "sourceChanges": 7,
-          "retainedPassages": 8
+          "retainedPassages": 8,
+          "head": "2fa478e02b27f23dfe5d7ff8f21e7523072ca5ce",
+          "ci": 399,
+          "runId": 48945896212,
+          "visualArtifactId": 16604454268,
+          "acceptedArticles": 8
         },
         {
           "id": "ER08.16",
           "title": "Watercraft catalogue",
           "articles": 8,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-16-review.json",
+          "sourceReviewedArticles": 8,
+          "sourceChanges": 7,
+          "retainedPassages": 7
         }
       ],
       "option": "C",
@@ -801,8 +810,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.15 exact-head CI and rendered evidence before formal acceptance; explicit production release approval required",
-  "visualReview": "ER08.14 accepted; ER08.15 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 266,
-  "articlesEdited": 170
+  "approvalGate": "Verify ER08.16 exact-head CI and rendered evidence before formal acceptance and ER08 consolidation; explicit production release approval required",
+  "visualReview": "ER08.15 accepted; ER08.16 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 274,
+  "articlesEdited": 177
 }

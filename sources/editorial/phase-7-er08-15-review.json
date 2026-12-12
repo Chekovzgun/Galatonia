@@ -505,5 +505,16 @@
       "assessment": "Hybrid propeller-driven Volume Engine context, all crew and passenger capacities and original aircraft descriptions retained; no specifications or capabilities added."
     }
   ],
-  "limitations": "All eight expansion-ledger entries retained; original complete transcripts not independently recovered. Seven individual articles received eight grammar-only refinements; flagship retained verbatim. Duplicate word in Wayfarer frontmatter summary deferred to preserve frontmatter identity. Source guards passed; exact-head CI and rendered acceptance required. No Phase V record or immutable pilot path modified."
+  "limitations": "All eight expansion-ledger entries retained; original complete transcripts not independently recovered. Seven individual articles received eight grammar-only refinements; flagship retained verbatim. Duplicate word in Wayfarer frontmatter summary deferred to preserve frontmatter identity. Source guards passed; exact-head CI and rendered acceptance required. No Phase V record or immutable pilot path modified.",
+  "acceptance": {
+    "head": "2fa478e02b27f23dfe5d7ff8f21e7523072ca5ce",
+    "ci": 399,
+    "runId": 48945896212,
+    "visualArtifactId": 16604454268,
+    "screenshots": 64,
+    "directlyInspected": 64,
+    "articles": 8,
+    "automatedBrowserChecks": "passed",
+    "note": "All 64 default and expanded views inspected in eight scaled contact sheets at 1440px and 390px, light and dark. Archive SHA-256 0f91a36ff7511698d163426944dbfb68cb5bdf04f2ef16020391ed4cde8aa380 matches GitHub digest; manifest covers eight articles. No blocking layout defects apparent at contact-sheet scale. Wide flagship tables require horizontal scrolling; manual scrolling interaction not independently tested. Wayfarer duplicate metadata word deferred under frontmatter safeguard."
+  }
 }

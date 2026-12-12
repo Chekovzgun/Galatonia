@@ -218,7 +218,7 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
@@ -230,7 +230,7 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
@@ -242,7 +242,7 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
@@ -254,7 +254,7 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
@@ -266,7 +266,7 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
@@ -278,7 +278,7 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
@@ -290,7 +290,7 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
@@ -794,7 +794,7 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
@@ -938,8 +938,8 @@
       "originPackage": "AF06 — Maritime Forces watercraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-16-review.json"
     },
     {
       "id": "archon-named-military-formations",
@@ -5006,8 +5006,8 @@
       "originPackage": "AF06 — Maritime Forces watercraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-16-review.json"
     },
     {
       "id": "v-17-lockward",
@@ -5018,8 +5018,8 @@
       "originPackage": "AF06 — Maritime Forces watercraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-16-review.json"
     },
     {
       "id": "v-26-watchreed",
@@ -5030,8 +5030,8 @@
       "originPackage": "AF06 — Maritime Forces watercraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-16-review.json"
     },
     {
       "id": "v-32-ferryhand",
@@ -5042,8 +5042,8 @@
       "originPackage": "AF06 — Maritime Forces watercraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-16-review.json"
     },
     {
       "id": "v-41-millback",
@@ -5054,8 +5054,8 @@
       "originPackage": "AF06 — Maritime Forces watercraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-16-review.json"
     },
     {
       "id": "v-45-loadmere",
@@ -5066,8 +5066,8 @@
       "originPackage": "AF06 — Maritime Forces watercraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-16-review.json"
     },
     {
       "id": "v-53-crosswell",
@@ -5078,8 +5078,8 @@
       "originPackage": "AF06 — Maritime Forces watercraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-16-review.json"
     },
     {
       "id": "valdren",

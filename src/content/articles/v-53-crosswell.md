@@ -16,7 +16,7 @@ related:
   - archon-military-watercraft
   - archon-maritime-forces
 ---
-The **V-53 Crosswell** is an inland vessel of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/), associated with [Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/). Its visual identity is characterised by flat working deck, sheltered operating compartment.
+The **V-53 Crosswell** is an inland vessel of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/), associated with [Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/). Its visual identity is characterised by a flat working deck and a sheltered operating compartment.
 
 ## Development and service
 

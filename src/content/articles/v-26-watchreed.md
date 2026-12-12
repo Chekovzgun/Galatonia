@@ -16,7 +16,7 @@ related:
   - archon-military-watercraft
   - archon-maritime-forces
 ---
-The **V-26 Watchreed** is an inland vessel of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/), associated with [Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/). Its visual identity is characterised by compact hull, raised wheelhouse, open stern deck.
+The **V-26 Watchreed** is an inland vessel of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/), associated with [Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/). Its visual identity is characterised by a compact hull, a raised wheelhouse and an open stern deck.
 
 ## Development and service
 

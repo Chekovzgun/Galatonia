@@ -16,7 +16,7 @@ related:
   - archon-military-watercraft
   - archon-maritime-forces
 ---
-The **V-41 Millback** is an inland vessel of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/), associated with [Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/). Its visual identity is characterised by stout hull, compact wheelhouse.
+The **V-41 Millback** is an inland vessel of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/), associated with [Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/). Its visual identity is characterised by a stout hull and a compact wheelhouse.
 
 ## Development and service
 
