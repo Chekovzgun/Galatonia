@@ -1,6 +1,6 @@
 {
   "package": "ER11",
-  "status": "proposed-awaiting-approval",
+  "status": "approved",
   "baselineHead": "d015650244589e1c202fda04bf4ff41c390d0fdc",
   "baselineCI": 408,
   "recommendedOption": "C",
@@ -49,5 +49,6 @@
     "AS08",
     "AS09",
     "AS10"
-  ]
+  ],
+  "option": "C"
 }

@@ -989,9 +989,18 @@
     },
     {
       "id": "ER11",
-      "status": "proposed-awaiting-approval",
+      "status": "in-progress",
       "proposal": "sources/editorial/phase-7-er11-proposal.json",
-      "recommendedOption": "C"
+      "recommendedOption": "C",
+      "option": "C",
+      "cohorts": [
+        {
+          "id": "ER11.1",
+          "title": "Mobile table readability and horizontal scrolling",
+          "status": "implemented-awaiting-ci-and-rendered-review",
+          "record": "sources/editorial/phase-7-er11-1-review.json"
+        }
+      ]
     },
     {
       "id": "ER12",
@@ -1013,7 +1022,7 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER11 shared presentation scope and exact-head regression review, ER12 consolidation and explicit production release approval remain required.",
+  "approvalGate": "ER11.1 exact-head CI and rendered acceptance required; ER11.2–ER11.6, ER12 and explicit production release approval remain outstanding.",
   "visualReview": "ER04–ER10 accepted; ER11 detailed shared presentation review outstanding.",
   "articlesSourceReviewed": 434,
   "articlesEdited": 237

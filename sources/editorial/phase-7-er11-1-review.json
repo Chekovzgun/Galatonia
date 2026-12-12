@@ -1,0 +1,29 @@
+{
+  "package": "ER11.1",
+  "option": "C",
+  "parent": "9138887dce41a8b92d285e8c87891ddab3eb450b",
+  "status": "implemented-awaiting-ci-and-rendered-review",
+  "approvedScope": "Mobile article table presentation only",
+  "rootCause": "A single 28rem width floor for three or more columns and overflow-wrap:anywhere on body cells compressed wide catalogues and split words.",
+  "changes": [
+    "Mobile/tablet-only width floors scaled by column count (28, 42, 54, 72rem); normal word wrapping and word breaking in wrapped article tables; inset focus outline for scroll regions.",
+    "Additive browser checks run through existing check-search-browser entrypoint; 18 configurations at 320/390/768px, two themes, three representative articles; semantic table cell and link comparison with no-JavaScript rendering, local overflow, hints, keyboard scroll, screenshot evidence."
+  ],
+  "preservation": {
+    "articleSourceChanges": 0,
+    "canonAmendments": 0,
+    "phaseVRecordChanges": 0,
+    "immutablePilotSourceChanges": 0,
+    "originalProvenanceChanges": 0,
+    "existingValidationAssertionsRemoved": 0,
+    "productionChanges": 0
+  },
+  "evidence": "Existing mobile QA artifact, er11-tables/; exact-head CI and manual rendered inspection required.",
+  "limitations": "No browser execution or rendered acceptance claimed prior to exact-head CI. Width floors selected as responsive layout defaults; may require adjustment based on real browser results.",
+  "paused": [
+    "AS07",
+    "AS08",
+    "AS09",
+    "AS10"
+  ]
+}

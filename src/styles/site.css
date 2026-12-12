@@ -422,3 +422,17 @@ footer > div { flex-wrap: wrap; }
   .related-more { break-inside: auto; }
   .related-group { break-inside: avoid; }
 }
+
+/* Phase VII ER11.1: keep catalogue columns readable without changing table semantics. */
+@media screen and (max-width: 899px) {
+  .article-body .prose .article-table-scroll { min-width: 0; max-width: 100%; }
+  .article-body .prose .article-table-scroll :is(th, td) {
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  .article-table-scroll table:has(tr > :nth-child(3)) { min-width: 28rem; }
+  .article-table-scroll table:has(tr > :nth-child(4)) { min-width: 42rem; }
+  .article-table-scroll table:has(tr > :nth-child(5)) { min-width: 54rem; }
+  .article-table-scroll table:has(tr > :nth-child(7)) { min-width: 72rem; }
+  .article-table-scroll[tabindex="0"]:focus-visible { outline-offset: -2px; }
+}
