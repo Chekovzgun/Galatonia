@@ -374,8 +374,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-3-review.json"
     },
     {
       "id": "algonian-military-institutions",
@@ -386,7 +386,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
@@ -2894,7 +2894,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
@@ -2906,8 +2906,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-3-review.json"
     },
     {
       "id": "dwarven-historical-chronology",
@@ -3410,8 +3410,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-3-review.json"
     },
     {
       "id": "gnomish-military-institutions",
@@ -3422,7 +3422,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
@@ -3950,8 +3950,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-3-review.json"
     },
     {
       "id": "loretician-empire",
@@ -3974,8 +3974,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-3-review.json"
     },
     {
       "id": "loretician-magical-ammunition",
@@ -3986,8 +3986,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-3-review.json"
     },
     {
       "id": "loretician-military-detection-systems",
@@ -3998,8 +3998,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-3-review.json"
     },
     {
       "id": "loretician-military-institutions",
@@ -4010,7 +4010,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
@@ -4190,8 +4190,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-3-review.json"
     },
     {
       "id": "mermaid-biological-technology",
@@ -4262,7 +4262,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
@@ -4334,8 +4334,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-3-review.json"
     },
     {
       "id": "misan-military-institutions",
@@ -4346,7 +4346,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {
@@ -4910,7 +4910,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-2-review.json"
     },
     {

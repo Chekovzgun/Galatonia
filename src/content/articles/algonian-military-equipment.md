@@ -47,4 +47,4 @@ Domestic research and development coexist with foreign commissions and modificat
 
 The Kingdom's limited territory and population encouraged the [development of Algonian specialised forces](/Galatonia/history/#event-124) between 960 and 1040 A.Di.
 
-The international spread of gunpowder and expansion of military manufacturing provide wider industrial context. The deepening of Algonian–Dwarven relations and the strengthening of their friendship in 1734 A.Di. are significant historical milestones, rather than dates of individual equipment contracts.
+The international spread of gunpowder and expansion of military manufacturing provide wider industrial context. The deepening of Algonian–Dwarven relations and the strengthening of their friendship in 1734 A.Di. mark historical milestones rather than dates of individual equipment contracts.

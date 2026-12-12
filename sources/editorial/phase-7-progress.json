@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 119,
-  "articlesRemaining": 315,
+  "articlesFullyReviewed": 126,
+  "articlesRemaining": 308,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -529,7 +529,7 @@
           "id": "ER08.2",
           "title": "Non-Archonian military institutions",
           "articles": 7,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-2-review.json",
           "sourceReviewedArticles": 7,
           "sourceChanges": 6,
@@ -541,13 +541,22 @@
             ],
             "reason": "Existing check-site assertions preserve exact Mesomaic founding and political-rank wording and Thalassian founding-date qualification. Restore three original passages rather than alter tests. Also restore Gnomish autonomy clause required by line 1671.",
             "retainedPassages": 10
-          }
+          },
+          "head": "773ef45fbad701f2eadef2e8028e168ceb938303",
+          "ci": 386,
+          "runId": 48890231309,
+          "visualArtifactId": 16576436264,
+          "acceptedArticles": 7
         },
         {
           "id": "ER08.3",
           "title": "Non-Archonian equipment and specialist institutions",
           "articles": 9,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-3-review.json",
+          "sourceReviewedArticles": 9,
+          "sourceChanges": 5,
+          "retainedPassages": 5
         },
         {
           "id": "ER08.4",
@@ -629,7 +638,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 5
+      "acceptedArticles": 12
     },
     {
       "id": "ER09",
@@ -663,8 +672,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.2 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER07 and ER08.1 accepted; ER08.2 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 126,
-  "articlesEdited": 117
+  "approvalGate": "Verify ER08.3 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER07 and ER08.1–ER08.2 accepted; ER08.3 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 135,
+  "articlesEdited": 122
 }

@@ -45,7 +45,7 @@ See [Mesomaic Military Institutions](/Galatonia/articles/mesomaic-military-insti
 
 ## Freshwater equipment
 
-The [River Mermaids](/Galatonia/articles/river-mermaids/) adapt ancestral husbandry to freshwater habitats. The autonomous Matriarchies of the [Thalassian Concord](/Galatonia/articles/thalassian-concord/) possess differing resources and relationships with surface communities.
+The [River Mermaids](/Galatonia/articles/river-mermaids/) adapt ancestral husbandry to freshwater habitats. The autonomous Matriarchies of the [Thalassian Concord](/Galatonia/articles/thalassian-concord/) vary in their resources and relationships with surface communities.
 
 Riverine mechanisation between 1290 and 1340 A.Di. and again between 1572 and 1596 A.Di. illustrates the uneven incorporation of mechanical equipment alongside living systems. The centralised Mesomaic equipment tradition is not transferred to the Thalassian Concord by analogy. See [Thalassian Military Institutions](/Galatonia/articles/thalassian-military-institutions/) for the distinct institutional context.
 

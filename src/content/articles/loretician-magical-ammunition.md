@@ -46,7 +46,7 @@ The Empire's magic bullets are distinct from [Magical Artillery Ammunition](/Gal
 
 The specialised ammunition tradition is associated with the Empire's specialist military equipment.
 
-The institutional distinction between ordinary personnel and the Mage Corps is described in [Loretician Military Institutions and Mage Corps](/Galatonia/articles/loretician-military-institutions/).
+[Loretician Military Institutions and Mage Corps](/Galatonia/articles/loretician-military-institutions/) describes the institutional distinction between ordinary personnel and the Mage Corps.
 
 ## Historical context
 

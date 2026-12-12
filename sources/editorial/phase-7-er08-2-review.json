@@ -751,5 +751,16 @@
       "runId": 48890020037,
       "reason": "Existing check-site.mjs line 1671 exact Gnomish autonomy phrase; restored source, no changes to validation."
     }
+  },
+  "acceptance": {
+    "head": "773ef45fbad701f2eadef2e8028e168ceb938303",
+    "ci": 386,
+    "runId": 48890231309,
+    "visualArtifactId": 16576436264,
+    "screenshots": 56,
+    "directlyInspected": 56,
+    "articles": 7,
+    "automatedBrowserChecks": "passed",
+    "note": "All 56 default and expanded views inspected as scaled contact sheets at 1440px and 390px in both themes. No blocking layout defects observed. Manifest: 39 headings and one prose table per viewport/theme. Full-resolution individual screenshots archived."
   }
 }
