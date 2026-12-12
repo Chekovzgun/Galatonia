@@ -56,15 +56,15 @@
     "characters-and-historical-figures"
   ],
   "articleCount": 50,
-  "articlesEdited": 33,
-  "articlesRetainedVerbatim": 17,
-  "passageCount": 43,
+  "articlesEdited": 32,
+  "articlesRetainedVerbatim": 18,
+  "passageCount": 42,
   "cohorts": [
     {
       "id": "ER09.3",
       "articles": 6,
-      "edited": 5,
-      "passages": 5,
+      "edited": 4,
+      "passages": 4,
       "record": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
@@ -114,7 +114,19 @@
     "authorApproval": "Author approved consolidation into 30–60 article batches and risk-based representative manual visual review after discussion of inefficient repeated cycles.",
     "automatedSafeguards": "Unchanged. Existing browser tests and evidence capture for every pending article remain enabled.",
     "manualVisualAcceptance": "Sample representative and higher-risk layouts, particularly long constitutional/judicial passages and quote-bearing articles, on desktop/mobile and light/dark themes. Inspect any flagged anomaly individually. Reserve exhaustive manual visual review for ER11.",
-    "deferred": "One proposed Matriarch Council paragraph break omitted because exact original text not unique or absent; no forced edit. Full original conversation transcripts not independently recovered."
+    "deferred": "One proposed Matriarch Council paragraph break omitted because exact original text not unique or absent; no forced edit. Full original conversation transcripts not independently recovered.",
+    "protectedPresentationComparisonPages": [
+      "archon-sphere",
+      "archon-armed-forces",
+      "misan-republic",
+      "mermaids",
+      "fornstein",
+      "third-arkos-civil-war",
+      "lorraine-voltrune",
+      "aux-computer",
+      "ka12-rica",
+      "archonian-public-utilities"
+    ]
   },
   "priorAcceptance": {
     "head": "afa7a55792982aac8d20dfd56dc777468c4c889f",
@@ -134,5 +146,23 @@
     "AS08",
     "AS09",
     "AS10"
-  ]
+  ],
+  "correction": {
+    "ci": 404,
+    "runId": 48954720635,
+    "failedHead": "63882f3c2e36ce3c644d788fe5929ac959126f58",
+    "article": "third-arkos-civil-war",
+    "reason": "ER03 no-JavaScript semantic comparison requires unchanged prose for all ten presentation comparison pages. Restore source byte-for-byte; do not modify safeguards.",
+    "restoredBlob": "11bfa51e21c986876e79bfcd8ffc3825977ff169",
+    "revertedPassages": [
+      {
+        "before": "but its establishment backfired and intensified the crisis.",
+        "after": "but its establishment instead intensified the crisis.",
+        "originalLine": 36,
+        "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+        "classification": "editorial expression only"
+      }
+    ],
+    "validation": "exact-head CI required"
+  }
 }

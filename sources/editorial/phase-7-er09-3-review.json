@@ -11,8 +11,8 @@
     "third-arkos-civil-war"
   ],
   "articleCount": 6,
-  "articlesEdited": 5,
-  "passageCount": 5,
+  "articlesEdited": 4,
+  "passageCount": 4,
   "historicalMappingCount": 0,
   "expansionSourceEventReferences": 8,
   "inlineHistoricalEventReferences": 7,
@@ -341,15 +341,7 @@
       "id": "third-arkos-civil-war",
       "path": "src/content/articles/third-arkos-civil-war.md",
       "baselineBlob": "11bfa51e21c986876e79bfcd8ffc3825977ff169",
-      "passages": [
-        {
-          "before": "but its establishment backfired and intensified the crisis.",
-          "after": "but its establishment instead intensified the crisis.",
-          "originalLine": 36,
-          "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
-          "classification": "editorial expression only"
-        }
-      ],
+      "passages": [],
       "originalHistoricalReferences": [],
       "originalExpansionProvenance": {
         "section": "history",
@@ -455,10 +447,11 @@
         "numericTokensIdentical": true,
         "quotationBlocksIdentical": true,
         "allUneditedSourceVerbatim": true,
-        "ledgerMappingsMatchTimeline": true
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": true
       },
       "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Wording only; all canonical events, responsibility, qualifications and quotations retained."
+      "editorialAssessment": "Reviewed and retained verbatim following CI #404. Original full source restored; presentation comparison safeguard preserved."
     }
   ],
   "consistencyReview": [
@@ -467,5 +460,23 @@
       "assessment": "Historical dates, established responsibility, quoted material, institutional distinctions and uncertainties retained. No new historical facts or inferred responsibility."
     }
   ],
-  "limitations": "Original provenance ledgers retained; full historical discussion transcripts not independently recovered. No Phase V source record or immutable presentation pilot edited. Consolidated exact-head CI and risk-based rendered acceptance required."
+  "limitations": "Original provenance ledgers retained; full historical discussion transcripts not independently recovered. No Phase V source record or immutable presentation pilot edited. Consolidated exact-head CI and risk-based rendered acceptance required.",
+  "correction": {
+    "ci": 404,
+    "runId": 48954720635,
+    "failedHead": "63882f3c2e36ce3c644d788fe5929ac959126f58",
+    "article": "third-arkos-civil-war",
+    "reason": "ER03 no-JavaScript semantic comparison requires unchanged prose for all ten presentation comparison pages. Restore source byte-for-byte; do not modify safeguards.",
+    "restoredBlob": "11bfa51e21c986876e79bfcd8ffc3825977ff169",
+    "revertedPassages": [
+      {
+        "before": "but its establishment backfired and intensified the crisis.",
+        "after": "but its establishment instead intensified the crisis.",
+        "originalLine": 36,
+        "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+        "classification": "editorial expression only"
+      }
+    ],
+    "validation": "exact-head CI required"
+  }
 }

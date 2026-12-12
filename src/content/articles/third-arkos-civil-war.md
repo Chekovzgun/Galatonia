@@ -33,7 +33,7 @@ The **Third Arkos Civil War** (843–851 A.Di.) destroyed the imperial political
 
 ## Political background
 
-The [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/) ended in 720 A.Di. without abolishing the imperial racial hierarchy. Human political parties and dissident movements emerged in its aftermath, while successive Queens became increasingly distrustful of political opposition. The [Inquisition](/Galatonia/articles/arkosian-inquisition/) was formed to root out political dissidents as traitors, but its establishment instead intensified the crisis.
+The [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/) ended in 720 A.Di. without abolishing the imperial racial hierarchy. Human political parties and dissident movements emerged in its aftermath, while successive Queens became increasingly distrustful of political opposition. The [Inquisition](/Galatonia/articles/arkosian-inquisition/) was formed to root out political dissidents as traitors, but its establishment backfired and intensified the crisis.
 
 The [growth of resistance](/Galatonia/history/#event-110) in 790–842 A.Di. included Human demands for political representation and abolition of racial privileges, as well as demands for improved standing among Gnomish and Dwarven populations. Algonia provided assistance and advice to selected resistance movements. The [breakdown of Arkos](/Galatonia/history/#event-113) in 831–842 A.Di. preceded the outbreak of war.
 

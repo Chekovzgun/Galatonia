@@ -837,8 +837,8 @@
           "status": "edited-awaiting-rendered-review-and-ci",
           "record": "sources/editorial/phase-7-er09-3-review.json",
           "sourceReviewedArticles": 6,
-          "sourceChanges": 5,
-          "retainedPassages": 5
+          "sourceChanges": 4,
+          "retainedPassages": 4
         },
         {
           "id": "ER09.4",
@@ -933,7 +933,7 @@
     "AS10"
   ],
   "approvalGate": "Verify consolidated ER09.3–ER09.9 exact-head CI and risk-based rendered acceptance; reconcile all ER09 records, then prepare ER10 consolidated batches. Explicit production release approval required.",
-  "visualReview": "ER09.2 accepted via risk-based sample; ER09.3–ER09.9 source reviewed, exact-head automated coverage and targeted rendered acceptance pending; exhaustive presentation review reserved for ER11.",
+  "visualReview": "ER09 consolidated CI #404 failed protected comparison; Third Arkos Civil War restored verbatim; corrected exact-head CI and targeted rendered acceptance pending.",
   "articlesSourceReviewed": 338,
-  "articlesEdited": 223
+  "articlesEdited": 222
 }
