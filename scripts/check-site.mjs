@@ -1999,8 +1999,12 @@ const em03Archive=await readFile(new URL('../phase-viii/archon-sphere-baseline.m
 const em03Draft=await readFile(new URL('../phase-viii/archon-sphere-reconstruction-draft.md',import.meta.url),'utf8');
 const em03Map=JSON.parse(await readFile(new URL('../phase-viii/archon-sphere-passage-map.json',import.meta.url),'utf8'));
 assert.deepEqual(em03Archive.split(/^---$/m)[2].split('\n').filter(l=>/^#{2,4} /.test(l)),le081.currentHeadings);
-assert.equal(le081Source,em03Draft);
-const em03Headings=le081Body.split('\n').filter(l=>/^#{2,4} /.test(l));
+const em04Approved=await readFile(new URL('../phase-viii/em04-approved-article.md',import.meta.url),'utf8');
+assert.equal(le081Source,em04Approved);
+const em03Headings=em03Draft.split(/^---$/m)[2].split('\n').filter(l=>/^#{2,4} /.test(l));
+const em04Headings=le081Body.split('\n').filter(l=>/^#{2,4} /.test(l));
+assert.equal(em04Headings.length,55);
+for(const h of em03Headings)assert.ok(em04Headings.includes(h),'EM03 heading retained '+h);
 assert.deepEqual(em03Headings.map(l=>l.replace(/^#+ /,'')),em03Map.newHeadings);
 assert.equal(em03Headings.length,45);
 for(const h of le081.currentHeadings)assert.ok(em03Headings.some(l=>l.replace(/^#+ /,'')===h.replace(/^#+ /,'')),'legacy heading retained: '+h);

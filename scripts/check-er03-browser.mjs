@@ -54,15 +54,18 @@ try{
    // EM03 replaces only order-sensitive equality for the specifically authorised flagship.
    // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
-   assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,45);
+   assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,55);
+   assert.equal(y.paragraphs.length,119);
    const remaining=y.paragraphs.map(p=>JSON.stringify(p));
    for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
    assert.equal(remaining.length,y.paragraphs.length-x.paragraphs.length);
-   assert.deepEqual(y.headings.map(h=>h[1]),m.newHeadings);
+   const expected=(await readFile(resolve('phase-viii/em04-approved-article.md'),'utf8')).split('\n').filter(l=>/^#{2,4} /.test(l)).map(l=>l.replace(/^#+ /,''));
+   assert.deepEqual(y.headings.map(h=>h[1]),expected);
+   for(const h of m.newHeadings)assert.ok(expected.includes(h),'EM03 heading retained '+h);
    for(const h of x.headings)assert.ok(y.headings.some(j=>j[0]===h[0]&&j[1]===h[1]),'original heading and anchor '+h[0]);
-   assert.equal(new Set(y.headings.map(h=>h[0])).size,45);
+   assert.equal(new Set(y.headings.map(h=>h[0])).size,55);
    for(const href of x.toc)assert.ok(y.toc.includes(href),'original TOC anchor '+href);
-   assert.equal(y.toc.length,45);assert.equal(new Set(y.toc).size,45);
+   assert.equal(y.toc.length,55);assert.equal(new Set(y.toc).size,55);
    for(const key of ['facts','tables','related'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
   }else{
    for(const key of ['prose','headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
@@ -104,6 +107,7 @@ try{
  const pending=inventory.articles.filter(a=>a.reviewStatus==='edited-awaiting-rendered-review-and-ci');
  const cohortRows=[];
  const flagshipRows=[];
+ const historyRows=[];
  for(const viewport of [widths[0],widths[3]])for(const theme of ['light','dark']){
    const context=await browser.newContext({viewport,colorScheme:theme,deviceScaleFactor:1});
    await context.addInitScript(t=>localStorage.setItem('galatonia-theme',t),theme);
@@ -123,6 +127,25 @@ try{
      const file='em03-'+viewport.width+'-'+theme+'-'+heading+'.png';
      await panel.screenshot({path:resolve(output,file),animations:'disabled'});
      flagshipRows.push({viewport:viewport.width,theme,heading,file});
+   }
+   const historyPanel=flagshipPanels.filter({has:page.locator('h2#history')});
+   assert.equal(await historyPanel.count(),1);
+   const subheads=historyPanel.locator('h3');
+   assert.equal(await subheads.count(),12);
+   for(let i=0;i<12;i++){
+     const item=subheads.nth(i),id=await item.getAttribute('id');
+     assert.ok(id);
+     const file='em04-'+viewport.width+'-'+theme+'-'+id+'.png';
+     await item.scrollIntoViewIfNeeded();
+     const clip=await item.evaluate(n=>{
+       const first=n.getBoundingClientRect();let last=first;
+       for(let next=n.nextElementSibling;next&&!/^H[1-3]$/.test(next.tagName);next=next.nextElementSibling){const r=next.getBoundingClientRect();if(r.height)last=r;}
+       const parent=n.parentElement.getBoundingClientRect();
+       return {x:Math.max(0,parent.left+scrollX),y:first.top+scrollY,width:Math.min(parent.width,innerWidth),height:Math.max(first.height,last.bottom-first.top)};
+     });
+     assert.ok(clip.height>0&&clip.width>0);
+     await page.screenshot({path:resolve(output,file),clip,animations:'disabled',fullPage:true});
+     historyRows.push({viewport:viewport.width,theme,heading:id,file});
    }
    for(const article of pending){
      errors.length=0;
@@ -145,6 +168,8 @@ try{
    }
    await context.close();
  }
+ assert.equal(historyRows.length,48);
+ await writeFile(resolve(output,'em04-manifest.json'),JSON.stringify({article:'archon-sphere',subsectionCount:12,screenshotCount:historyRows.length,rows:historyRows},null,2));
  assert.equal(flagshipRows.length,52);
  await writeFile(resolve(output,'em03-manifest.json'),JSON.stringify({article:'archon-sphere',sectionCount:13,screenshotCount:flagshipRows.length,rows:flagshipRows},null,2));
  assert.equal(cohortRows.length,pending.length*4);

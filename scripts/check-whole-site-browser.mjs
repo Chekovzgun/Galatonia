@@ -27,10 +27,13 @@ export async function checkWholeSite(browser,origin,base) {
   const em03Path='src/content/articles/archon-sphere.md';
   const em03OldBlob='69ac1653c78d21f6391c65212169817b7f7063c4';
   const em03NewBlob='73e6f0a116972ced3354b308f963811a6e7c2e2d';
+  assert.equal(execFileSync('git',['rev-parse','HEAD:phase-viii/archon-sphere-reconstruction-draft.md'],{encoding:'utf8'}).trim(),em03NewBlob,'EM03 accepted source archived');
+  const em04NewBlob='9be86adc2051b09f4cf4d4219be645361832c1d0';
+  assert.equal(execFileSync('git',['rev-parse','HEAD:phase-viii/em04-approved-article.md'],{encoding:'utf8'}).trim(),em04NewBlob,'EM04 approved article archive');
   const em03ArchiveBlob=execFileSync('git',['rev-parse','HEAD:phase-viii/archon-sphere-baseline.md'],{encoding:'utf8'}).trim();
   assert.equal(em03ArchiveBlob,em03OldBlob,'EM03 original archived blob');
   const em03Entry=protectedBlobs.filter(l=>l.endsWith('\t'+em03Path));
-  assert.deepEqual(em03Entry,['100644 blob '+em03NewBlob+'\t'+em03Path],'only the approved reconstruction blob');
+  assert.deepEqual(em03Entry,['100644 blob '+em04NewBlob+'\t'+em03Path],'only the approved reconstruction blob');
   assert.deepEqual(protectedBlobs.map(l=>l.endsWith('\t'+em03Path)?'100644 blob '+em03ArchiveBlob+'\t'+em03Path:l),protectedTree(er11Baseline),'ER11 protected source, data, asset and original provenance blobs unchanged (Archon archival baseline substituted)');
   const known=new Set(routes.map(route=>base+route));
   const expandedResults=[],visualRows=[];
