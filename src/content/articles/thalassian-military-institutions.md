@@ -27,7 +27,7 @@ The Concord provides a collective political identity without establishing a unif
 
 ## Historical foundations
 
-Between 4800 and 4200 B.A., River Mermaid packs formed temporary leagues around important waterways and breeding grounds. These arrangements demonstrate that cooperation between communities preceded the formal diplomatic recognition of the Concord.
+Between 4800 and 4200 B.A., River Mermaid packs formed temporary leagues around important waterways and breeding grounds. Cooperation between communities thus preceded the formal diplomatic recognition of the Concord.
 
 Disputes with Oceanic Mermaid Matriarchies over estuaries between 1750 and 1550 B.A. contributed to a customary distinction between oceanic and riverine spheres of influence. Later conflicts with terrestrial Misantha settlements concerned navigation, fishing rights and access to river passages.
 

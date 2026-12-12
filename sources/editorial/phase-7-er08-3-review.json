@@ -1,0 +1,829 @@
+{
+  "package": "ER08.3",
+  "option": "C",
+  "parent": "773ef45fbad701f2eadef2e8028e168ceb938303",
+  "approvedScope": [
+    "algonian-military-equipment",
+    "dwarven-defensive-equipment",
+    "gnomish-military-golems",
+    "loretician-artillery-and-military-magic",
+    "loretician-firearms",
+    "loretician-magical-ammunition",
+    "loretician-military-detection-systems",
+    "mermaid-aquatic-military-equipment",
+    "misan-military-equipment"
+  ],
+  "articleCount": 9,
+  "articlesEdited": 5,
+  "passageCount": 5,
+  "historicalMappingCount": 101,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "algonian-military-equipment",
+      "path": "src/content/articles/algonian-military-equipment.md",
+      "baselineBlob": "55902dca6daf1cd9dc08623cf1bcf94d5de175eb",
+      "passages": [
+        {
+          "before": "The deepening of Algonian–Dwarven relations and the strengthening of their friendship in 1734 A.Di. are significant historical milestones, rather than dates of individual equipment contracts.",
+          "after": "The deepening of Algonian–Dwarven relations and the strengthening of their friendship in 1734 A.Di. mark historical milestones rather than dates of individual equipment contracts.",
+          "rationale": "Distinguish diplomatic chronology from equipment contracts.",
+          "originalLine": 50,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        },
+        {
+          "date": "890–960 A.Di.",
+          "title": "The Deepening of Algonian–Dwarven Relations",
+          "id": "event-120"
+        },
+        {
+          "date": "960–1040 A.Di.",
+          "title": "The Development of Algonian Specialised Forces",
+          "id": "event-124"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1734 A.Di.",
+          "title": "The Strengthening of Algonian–Dwarven Friendship",
+          "id": "event-188"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Earlier assistant proposals are not independent confirmation of a classified programme. Existing summary-level classified project leads retained without additional particulars; foreign suppliers and domestic research distinguished."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Nontechnical expression only; all other source retained verbatim."
+    },
+    {
+      "id": "dwarven-defensive-equipment",
+      "path": "src/content/articles/dwarven-defensive-equipment.md",
+      "baselineBlob": "dfecc6690cbfcc876ab63ee5417bba02ccb786a0",
+      "passages": [
+        {
+          "before": "The communal orientation does not preclude collective defence, as demonstrated by Dwarven participation in Aurora's alliance.",
+          "after": "Dwarven participation in Aurora's alliance demonstrates that this communal orientation does not preclude collective defence.",
+          "rationale": "Lead with historical evidence.",
+          "originalLine": 39,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "2900–2700 B.A.",
+          "title": "The First Dwarven Surface City-States",
+          "id": "event-025"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1143–1176 A.Di.",
+          "title": "The Dwarven Gunpowder Mining Revolution",
+          "id": "event-133"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1644 A.Di.",
+          "title": "The Council of Commercial Neutrality",
+          "id": "event-178"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Dwarven ancestral arts remain integral to manufacturing; no separate arts-free tradition inferred. Foreign equipment contracts distinguished from autonomous communal militia inventories; individual disciplines and effects not assigned."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Nontechnical expression only; all other source retained verbatim."
+    },
+    {
+      "id": "gnomish-military-golems",
+      "path": "src/content/articles/gnomish-military-golems.md",
+      "baselineBlob": "b8cf3c2e33f636576fd754be82ebb737f0d9bed8",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "350–150 B.A.",
+          "title": "The First Demonic Incursion",
+          "id": "event-050"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1320–1380 A.Di.",
+          "title": "The Integration of Golems and Gunpowder",
+          "id": "event-144"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Tracked artillery description remains a summary-level source lead. Original operator, receiver, interface and platform descriptions preserved in baseline; no central ownership or uniform configuration inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source retained verbatim; technical descriptions and qualifications require no editorial change."
+    },
+    {
+      "id": "loretician-artillery-and-military-magic",
+      "path": "src/content/articles/loretician-artillery-and-military-magic.md",
+      "baselineBlob": "c37316f7677bd64768276818ffe493fb2dc6a951",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1615 A.Di.",
+          "title": "The Expansion of Chemical and Artillery Warfare",
+          "id": "event-169"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Precise artillery corps subordination to Mage Corps remains provisional. Original magical ignition and fictional earth-strut descriptions preserved in baseline; no model or establishment added."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source retained verbatim; technical descriptions and qualifications require no editorial change."
+    },
+    {
+      "id": "loretician-firearms",
+      "path": "src/content/articles/loretician-firearms.md",
+      "baselineBlob": "b32dd437d6edf2b4692146ba9532a591622a4eb8",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original source-attributed magical-industrial distinctions, historical ignition tradition and broad calibre variation retained in baseline. Public descriptions condensed to general technological identity; no new designs, specifications, allocations or dates. Complete original transcript not independently recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source retained verbatim; technical descriptions and qualifications require no editorial change."
+    },
+    {
+      "id": "loretician-magical-ammunition",
+      "path": "src/content/articles/loretician-magical-ammunition.md",
+      "baselineBlob": "c54458d987865489429f1a390145a172d1292b84",
+      "passages": [
+        {
+          "before": "The institutional distinction between ordinary personnel and the Mage Corps is described in [Loretician Military Institutions and Mage Corps](/Galatonia/articles/loretician-military-institutions/).",
+          "after": "[Loretician Military Institutions and Mage Corps](/Galatonia/articles/loretician-military-institutions/) describes the institutional distinction between ordinary personnel and the Mage Corps.",
+          "rationale": "Direct reference wording.",
+          "originalLine": 49,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original summary-level magical enhancement and specialised equipment association retained in baseline and source record, not elaborated publicly. Fresh targeted search in original article did not recover original passages; their exact wording remains unverified. Monopoly is limited to the particular technology, not all ammunition or magical disciplines. No new specifications, quantities or dates."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Nontechnical expression only; all other source retained verbatim."
+    },
+    {
+      "id": "loretician-military-detection-systems",
+      "path": "src/content/articles/loretician-military-detection-systems.md",
+      "baselineBlob": "3455a83f2e1642e7792dc0369b71102c00949418",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1551–1575 A.Di.",
+          "title": "The Emergence of Powered Aviation",
+          "id": "event-161"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1666–1685 A.Di.",
+          "title": "The Expansion of Aviation",
+          "id": "event-180"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Mana-net terminology and four-mage staffing remain provisional; radar analogy is not conventional radio-wave operation. Exact original passages not recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source retained verbatim; technical descriptions and qualifications require no editorial change."
+    },
+    {
+      "id": "mermaid-aquatic-military-equipment",
+      "path": "src/content/articles/mermaid-aquatic-military-equipment.md",
+      "baselineBlob": "53c859a7c18396664327dc2fbea52e6769e9a47d",
+      "passages": [
+        {
+          "before": "The autonomous Matriarchies of the [Thalassian Concord](/Galatonia/articles/thalassian-concord/) possess differing resources and relationships with surface communities.",
+          "after": "The autonomous Matriarchies of the [Thalassian Concord](/Galatonia/articles/thalassian-concord/) vary in their resources and relationships with surface communities.",
+          "rationale": "Clarify institutional variation.",
+          "originalLine": 48,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "6400–5900 B.A.",
+          "title": "The Restoration of Aquatic Husbandry",
+          "id": "event-006"
+        },
+        {
+          "date": "3400–3250 B.A.",
+          "title": "The Development of Living Arsenals",
+          "id": "event-021"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "318 A.Di.",
+          "title": "The Foundation of the Mesomaic Matriarchy",
+          "id": "event-077"
+        },
+        {
+          "date": "1158–1230 A.Di.",
+          "title": "The Aquatic Response to Gunpowder",
+          "id": "event-134"
+        },
+        {
+          "date": "1254 A.Di.",
+          "title": "The Mesomaic Coastal Defence Programme",
+          "id": "event-138"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1438–1460 A.Di.",
+          "title": "The Growth of Hybrid Transport",
+          "id": "event-149"
+        },
+        {
+          "date": "1482 A.Di.",
+          "title": "The Mesomaic Military Review",
+          "id": "event-156"
+        },
+        {
+          "date": "1501–1530 A.Di.",
+          "title": "The Development of Hybrid Coastal Defences",
+          "id": "event-157"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1656 A.Di.",
+          "title": "The Modernisation of the Mesomaic Fleet",
+          "id": "event-179"
+        },
+        {
+          "date": "1712 A.Di.",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "id": "event-185"
+        },
+        {
+          "date": "1751–1755 A.Di.",
+          "title": "The Expansion of Modern Engineering",
+          "id": "event-193"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Crossbow analogy remains summary-level terminology, not a verified original passage; original description retained in baseline. Civilian transport distinguished from military roles, and Mesomaic arrangements not transferred to autonomous Thalassian Matriarchies."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Nontechnical expression only; all other source retained verbatim."
+    },
+    {
+      "id": "misan-military-equipment",
+      "path": "src/content/articles/misan-military-equipment.md",
+      "baselineBlob": "da20a7c0e9acc99e44b9984487093b487580ac45",
+      "passages": [
+        {
+          "before": "The Misantha Border Incidents of 1757 A.Di. reflect the continuing significance of its waterways.",
+          "after": "The Misantha Border Incidents of 1757 A.Di. illustrate the continuing significance of the Republic's waterways.",
+          "rationale": "Clarify geographical referent.",
+          "originalLine": 45,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "762–810 A.Di.",
+          "title": "The Consolidation of the Misan Republic",
+          "id": "event-108"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1757 A.Di.",
+          "title": "The Misantha Border Incidents",
+          "id": "event-196"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Compact mortar-like description remains summary-level provenance. No universal procurement or inventory inferred; no newly recovered original conversation passage is claimed."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Nontechnical expression only; all other source retained verbatim."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "773ef45fbad701f2eadef2e8028e168ceb938303",
+    "ci": 386,
+    "runId": 48890231309,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Institutional autonomy and historical provenance",
+      "assessment": "Retain separate procurement, communal defence, specialist authority and autonomous Matriarchies; no technical changes."
+    }
+  ],
+  "limitations": "Original complete transcripts not independently recovered; original ledger and withheld claims unchanged. Four articles retained verbatim. Exact-head CI and rendered acceptance pending.",
+  "acceptance": {
+    "head": "36d3aa8cca240f749056ea79163600daab80eda4",
+    "ci": 387,
+    "runId": 48912788728,
+    "visualArtifactId": 16590525645,
+    "screenshots": 72,
+    "directlyInspected": 72,
+    "articles": 9,
+    "automatedBrowserChecks": "passed",
+    "note": "18 default views inspected in preceding session; remaining 54 inspected in six scaled contact sheets this session. Both themes, 1440px and 390px, default and expanded. ZIP SHA-256 verified against GitHub digest cc1071db008c8bbe2698ab66a41b52f741cf8fdf300436729db2ca5a403bec42. No blocking layout defects observed at contact-sheet scale; full resolution archived."
+  }
+}

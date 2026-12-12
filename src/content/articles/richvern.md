@@ -13,7 +13,7 @@ related:
   - richvern-military-academy
   - archonian-transportation-networks
 ---
-**Richvern** is an Archonian settlement in the central heartland of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its contemporary identity is associated with academic and professional education.
+**Richvern** is an Archonian settlement in the central heartland of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It is known for academic and professional education.
 
 The settlement is associated with [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/). The institution's history does not establish the date of foundation of the civilian settlement, its exact location or municipal boundaries.
 
@@ -21,6 +21,6 @@ The settlement is associated with [Richvern Military Academy](/Galatonia/article
 
 Richvern is a significant specialised settlement associated with academic and military education. The academy forms part of its professional identity; other educational establishments and their histories remain unspecified.
 
-Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/). Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.
+See [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context. Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.
 
 The heartland network of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) provides regional connections for settlements associated with education and professional activity.

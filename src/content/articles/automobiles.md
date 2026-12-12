@@ -64,7 +64,7 @@ This principle is integral to [Dwarven manufacturing and metallurgy](/Galatonia/
 
 The development of smaller locomotive engines contributed to the earliest automobiles. Subsequent automotive development was not restricted to the original Dwarven manufacturing approach.
 
-Other peoples adapted automobile manufacturing to their available technologies.
+Other peoples adapted automobile manufacturing to the technologies available to them.
 
 | Approach | Description |
 | --- | --- |
@@ -76,7 +76,7 @@ Other peoples adapted automobile manufacturing to their available technologies.
 
 ## International adoption and domestic industries
 
-Dwarven inventions could be purchased, traded or obtained through negotiated arrangements. International acquisition of automobiles expanded with machinery trade.
+Dwarven inventions could be purchased, traded or obtained through negotiated arrangements. International acquisition of automobiles grew with machinery trade.
 
 Dwarven migrants participated in the development of automotive manufacturing within their host societies.
 

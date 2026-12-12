@@ -48,7 +48,7 @@ related:
 ---
 The **Dwarven Historical Chronology** traces the Great Dwarven Diaspora, the three smithing traditions, independent city-states, inter-city deliberation, surface contact and industrial development. The expansion of the Council of City Elders in 4500 B.A. was an institutional milestone in inter-city cooperation.
 
-The entries are arranged by [historical era](/Galatonia/articles/historical-eras/), including events shared with other peoples. See the [historical timeline](/Galatonia/history/#timeline) for the broader chronology.
+The entries are arranged by [historical era](/Galatonia/articles/historical-eras/) and include events shared with other peoples. See the [historical timeline](/Galatonia/history/#timeline) for the broader chronology.
 
 ## I. The Age of Amalgamation
 

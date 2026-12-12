@@ -36,7 +36,7 @@ Mechanised supporting operations coexist with the ancestral arts; this does not 
 
 ## Communal defence
 
-[Dwarven Communal Militias](/Galatonia/articles/dwarven-communal-militias/) protect their settlements rather than forming an extensive standing expeditionary army. Defence arrangements remain autonomous within each city-state. The communal orientation does not preclude collective defence, as demonstrated by Dwarven participation in Aurora's alliance.
+[Dwarven Communal Militias](/Galatonia/articles/dwarven-communal-militias/) protect their settlements rather than forming an extensive standing expeditionary army. Defence arrangements remain autonomous within each city-state. Dwarven participation in Aurora's alliance demonstrates that this communal orientation does not preclude collective defence.
 
 ## Industry and foreign contracts
 

@@ -23,7 +23,7 @@ Concentrated deposits arise over long periods, and extraction reduces the densit
 
 ## Natural formation
 
-Ley lines originate from the accumulation of mana over time. Dense mana activity over centuries has produced concentrated natural deposits.
+Dense mana activity over centuries produces concentrated natural deposits known as ley lines.
 
 ## Ambient mana and concentrated deposits
 
@@ -45,7 +45,7 @@ Tapping ley lines is the most popular method of charging [mana containers](/Gala
 
 ## Depletion
 
-As mana is extracted from a ley line, the density of mana available for charging containers thins.
+Extraction from a ley line reduces the density of mana available for charging containers.
 
 This depletion concerns the concentrated resource rather than the disappearance of all mana from the surrounding environment. Ambient mana remains naturally present even as the concentration useful for charging declines.
 

@@ -1,0 +1,572 @@
+{
+  "package": "ER09.8",
+  "option": "C",
+  "parent": "afa7a55792982aac8d20dfd56dc777468c4c889f",
+  "approvedScope": [
+    "celene-arkwright",
+    "dorren-feldrik",
+    "edric-veyr",
+    "elara-renn",
+    "ferida-korilane",
+    "levina-lorkurt",
+    "lorraine-voltrune",
+    "maereth-voss",
+    "mira-dalen",
+    "samuel-tarson"
+  ],
+  "articleCount": 10,
+  "articlesEdited": 6,
+  "passageCount": 6,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 4,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "celene-arkwright",
+      "path": "src/content/articles/celene-arkwright.md",
+      "baselineBlob": "b9590b2e18de6f229862e25786f065d67ad7d661",
+      "passages": [
+        {
+          "before": "for the associated formation, equipment or honours tradition.",
+          "after": "for the formation's history.",
+          "originalLine": 26,
+          "rationale": "Replace generic cross-reference wording or awkward phrasing with precise encyclopaedic language.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "archon-military-historical-figures",
+          "14th-kestrel-squadron",
+          "second-loretician-archon-war"
+        ],
+        "workPackage": "AF12 — campaigns and distinguished personnel",
+        "sources": [
+          {
+            "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+            "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+          },
+          {
+            "source": "Delegated AF12 development",
+            "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+          }
+        ],
+        "withheld": [
+          "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Editorial wording only; service, institutional legacy, chronology and titles retained."
+    },
+    {
+      "id": "dorren-feldrik",
+      "path": "src/content/articles/dorren-feldrik.md",
+      "baselineBlob": "b1274c6ba022d158c147e50c52f674ce50309d72",
+      "passages": [
+        {
+          "before": "for the associated formation, equipment or honours tradition.",
+          "after": "for the formation's history.",
+          "originalLine": 24,
+          "rationale": "Replace generic cross-reference wording or awkward phrasing with precise encyclopaedic language.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "archon-military-historical-figures",
+          "12th-ironbound-battalion"
+        ],
+        "workPackage": "AF12 — campaigns and distinguished personnel",
+        "sources": [
+          {
+            "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+            "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+          },
+          {
+            "source": "Delegated AF12 development",
+            "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+          }
+        ],
+        "withheld": [
+          "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Editorial wording only; service, institutional legacy, chronology and titles retained."
+    },
+    {
+      "id": "edric-veyr",
+      "path": "src/content/articles/edric-veyr.md",
+      "baselineBlob": "53715efbb849ef717d1981509dc3491acede08d0",
+      "passages": [
+        {
+          "before": "for the associated formation, equipment or honours tradition.",
+          "after": "for the formation's history.",
+          "originalLine": 26,
+          "rationale": "Replace generic cross-reference wording or awkward phrasing with precise encyclopaedic language.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "archon-military-historical-figures",
+          "garuda-rifles",
+          "first-loretician-archon-war"
+        ],
+        "workPackage": "AF12 — campaigns and distinguished personnel",
+        "sources": [
+          {
+            "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+            "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+          },
+          {
+            "source": "Delegated AF12 development",
+            "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+          }
+        ],
+        "withheld": [
+          "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Editorial wording only; service, institutional legacy, chronology and titles retained."
+    },
+    {
+      "id": "elara-renn",
+      "path": "src/content/articles/elara-renn.md",
+      "baselineBlob": "ab04b1c52c8f56147dc424416301ee5f2e21d2ab",
+      "passages": [
+        {
+          "before": "for the associated formation, equipment or honours tradition.",
+          "after": "for the wider honours system.",
+          "originalLine": 25,
+          "rationale": "Replace generic cross-reference wording or awkward phrasing with precise encyclopaedic language.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "archon-military-historical-figures",
+          "archon-military-honours-and-decorations"
+        ],
+        "workPackage": "AF12 — campaigns and distinguished personnel",
+        "sources": [
+          {
+            "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+            "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+          },
+          {
+            "source": "Delegated AF12 development",
+            "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+          }
+        ],
+        "withheld": [
+          "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Editorial wording only; service, institutional legacy, chronology and titles retained."
+    },
+    {
+      "id": "ferida-korilane",
+      "path": "src/content/articles/ferida-korilane.md",
+      "baselineBlob": "b892db0a22c867c228eaf6db5bf3b2cfe9decfbd",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "archon-military-historical-figures",
+          "archon-armoured-battalion",
+          "archon-infantry-doctrine",
+          "archon-armoured-vehicles"
+        ],
+        "workPackage": "AF12.2 — author-directed military personalities",
+        "sources": [
+          {
+            "source": "Author direction AF12.2",
+            "decision": "Colonel Ferida Korilane, Elf, armoured-company background and regular advocate for armour."
+          },
+          {
+            "source": "Delegated development",
+            "decision": "Expanded biography, proposed written works, Voltrune maxim and doctrine name, institutional reception; historical title and prior company service interpreted conservatively."
+          }
+        ],
+        "withheld": [
+          "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing prose and biographical or historical distinctions appropriate."
+    },
+    {
+      "id": "levina-lorkurt",
+      "path": "src/content/articles/levina-lorkurt.md",
+      "baselineBlob": "c38fb618bed1ad3b1fb5a5856cc3856a67d9cebb",
+      "passages": [
+        {
+          "before": "for the associated formation, equipment or honours tradition.",
+          "after": "for the vehicle's history.",
+          "originalLine": 25,
+          "rationale": "Replace generic cross-reference wording or awkward phrasing with precise encyclopaedic language.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "archon-military-historical-figures",
+          "fa-97-pattern-landship",
+          "second-loretician-archon-war"
+        ],
+        "workPackage": "AF12 — campaigns and distinguished personnel",
+        "sources": [
+          {
+            "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+            "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+          },
+          {
+            "source": "Delegated AF12 development",
+            "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+          }
+        ],
+        "withheld": [
+          "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Editorial wording only; service, institutional legacy, chronology and titles retained."
+    },
+    {
+      "id": "lorraine-voltrune",
+      "path": "src/content/articles/lorraine-voltrune.md",
+      "baselineBlob": "3acc95bff40979bc7868b017adb223976a63eeaf",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "archon-military-historical-figures",
+          "archon-general-headquarters",
+          "archon-military-personnel-and-recruitment",
+          "archon-military-ranks-and-uniforms",
+          "archon-armed-forces"
+        ],
+        "workPackage": "AF12.2 — author-directed military personalities",
+        "sources": [
+          {
+            "source": "Author direction AF12.2",
+            "decision": "Elf Matriarch, first Grand Marshal following formation of Sphere, spearheaded inclusion and racial equality."
+          },
+          {
+            "source": "Delegated development",
+            "decision": "Expanded biography, proposed written works, Voltrune maxim and doctrine name, institutional reception; historical title and prior company service interpreted conservatively."
+          }
+        ],
+        "withheld": [
+          "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [
+        "event-114",
+        "event-115",
+        "event-116"
+      ],
+      "withheld": [
+        "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing prose and biographical or historical distinctions appropriate."
+    },
+    {
+      "id": "maereth-voss",
+      "path": "src/content/articles/maereth-voss.md",
+      "baselineBlob": "2dc5875497c7f6ee621f7ec46a0284afa59a2290",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "archon-military-historical-figures",
+          "second-loretician-archon-war"
+        ],
+        "workPackage": "AF12 — campaigns and distinguished personnel",
+        "sources": [
+          {
+            "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+            "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+          },
+          {
+            "source": "Delegated AF12 development",
+            "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+          }
+        ],
+        "withheld": [
+          "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing prose and biographical or historical distinctions appropriate."
+    },
+    {
+      "id": "mira-dalen",
+      "path": "src/content/articles/mira-dalen.md",
+      "baselineBlob": "d78887465d5d0b3a3219ebaea1f26f8f53091daf",
+      "passages": [
+        {
+          "before": "for the associated formation, equipment or honours tradition.",
+          "after": "for the formation's history.",
+          "originalLine": 25,
+          "rationale": "Replace generic cross-reference wording or awkward phrasing with precise encyclopaedic language.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "archon-military-historical-figures",
+          "6th-lockkeepers-flotilla"
+        ],
+        "workPackage": "AF12 — campaigns and distinguished personnel",
+        "sources": [
+          {
+            "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+            "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+          },
+          {
+            "source": "Delegated AF12 development",
+            "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+          }
+        ],
+        "withheld": [
+          "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Editorial wording only; service, institutional legacy, chronology and titles retained."
+    },
+    {
+      "id": "samuel-tarson",
+      "path": "src/content/articles/samuel-tarson.md",
+      "baselineBlob": "777aa50daed67b06f65adbcf0cd47420db12bfc5",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "archon-military-historical-figures",
+          "second-loretician-archon-war",
+          "archon-infantry-doctrine",
+          "archon-military-training-and-education"
+        ],
+        "workPackage": "AF12.2 — author-directed military personalities",
+        "sources": [
+          {
+            "source": "Author direction AF12.2",
+            "decision": "Lieutenant Samuel Tarson, leading modern war theorist after Second Loretician–Archon War."
+          },
+          {
+            "source": "Delegated development",
+            "decision": "Expanded biography, proposed written works, Voltrune maxim and doctrine name, institutional reception; historical title and prior company service interpreted conservatively."
+          }
+        ],
+        "withheld": [
+          "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [
+        "event-182"
+      ],
+      "withheld": [
+        "Exact lifetimes, Elven subtypes, Tarson's people, precise appointments and dates of service, publication dates, formal award records, named battles and definitive portraits remain unspecified. Grand Marshal is provisionally interpreted as a historical appointment rather than a new contemporary rank. Korilane's company reference is interpreted as earlier service before promotion to Colonel; exact company and current appointment withheld."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing prose and biographical or historical distinctions appropriate."
+    }
+  ],
+  "consistencyReview": [
+    {
+      "topic": "Military biographies, historical wars and reference index",
+      "assessment": "Preserve all dates, ranks, honours, institutional distinctions, technical limitations, historical uncertainty and original writings. Voltrune quotation and entire biography retained unchanged; no inferred capabilities or service records."
+    }
+  ],
+  "limitations": "Original provenance ledgers retained; full original transcripts not independently recovered. No Phase V source record or immutable presentation pilot edited. Consolidated exact-head CI and risk-based rendered acceptance required.",
+  "acceptance": {
+    "head": "20eda2ece634013074275571207597ab9c64820a",
+    "ci": 405,
+    "runId": 48956491781,
+    "visualArtifactId": 16609188951,
+    "screenshots": 80,
+    "directlyInspected": 2,
+    "articles": 10,
+    "automatedBrowserChecks": "passed",
+    "sampledArticles": [
+      "lorraine-voltrune"
+    ],
+    "note": "Accepted under authorised consolidated risk-based sampling; all cohort articles automatically validated. Shared evidence and sampling limitations documented in consolidated batch record."
+  }
+}

@@ -18,7 +18,7 @@ related:
   - archon-military-equipment
   - archon-land-forces
 ---
-The **Fx-21 Atlas** is a specialised armoured vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). A large experimental armoured engineering vehicle with a distinctive broad hull. It belongs to the Fx designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
+The **Fx-21 Atlas** is a specialised armoured vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). It is a large experimental armoured engineering vehicle with a distinctive broad hull. It belongs to the Fx designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
 
 ## Development and service
 

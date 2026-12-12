@@ -34,7 +34,7 @@ related:
 ---
 The **Elves** are one of the five principal peoples of the Known World. They descend from two physically indistinguishable populations brought together by the Amalgamation: Century Elves and Long-Lived Elves. The latter subsequently became known as [High Elves](/Galatonia/articles/high-elves/).
 
-In contemporary usage, Elf commonly distinguishes the century-lived population from High Elves, although the term also encompasses both populations collectively.
+In contemporary usage, Elf commonly refers to the century-lived population in distinction to High Elves, although the term also encompasses both populations collectively.
 
 ## Origins
 
@@ -56,7 +56,7 @@ Physical appearance alone does not distinguish the two populations.
 
 The World Tree survived the Amalgamation in a weakened state and became divided into branches. High Elven populations cultivate surviving branches to preserve the source of their longevity.
 
-The maintenance of these branches is therefore fundamental to the continued existence of long-lived Elven communities.
+Maintaining these branches is therefore fundamental to the continued existence of long-lived Elven communities.
 
 ## Magical traditions
 
@@ -64,7 +64,7 @@ Century Elven magic traditionally employs [spoken incantations](/Galatonia/artic
 
 Long-Lived Elven traditions emphasise ceremonial druidic rites associated with nature and life, including the manipulation of vegetation and the channelling of life energy.
 
-These are characteristic historical traditions, rather than an assertion that every Elf practises magic or that individual capabilities are identical.
+These historical traditions do not imply that every Elf practises magic or that all Elves possess identical capabilities.
 
 ## Culture and historical memory
 
@@ -98,4 +98,4 @@ Aurora, an Elven hero, united Elves and other participating peoples against the 
 
 ## Contemporary distribution
 
-The Loretician Empire, Misan Republic and Archon Sphere represent distinct political and historical traditions with Elven origins. Their political identities should not be equated with a single racial allegiance. Their populations and institutions differ, and the Archon Sphere in particular encompasses multiple peoples.
+The Loretician Empire, Misan Republic and Archon Sphere represent distinct political and historical traditions with Elven origins. Their political identities do not represent a single racial allegiance. Their populations and institutions differ, and the Archon Sphere in particular encompasses multiple peoples.

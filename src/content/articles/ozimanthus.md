@@ -37,7 +37,7 @@ A Poison Rune can impart poisonous properties to a blade, allowing it to poison 
 
 ## Limitations
 
-Material variation affects the safety and effectiveness of runic inscriptions. Accurate construction and precision are essential. Excessive or contradictory runes may interfere with one another or produce backlash. The number of inscriptions alone does not determine an object's effectiveness.
+Material variation affects the safety and effectiveness of runic inscriptions. Accurate construction and precision are essential. Excessive or contradictory runes may interfere with one another or produce backlash. An object's effectiveness does not depend on the number of inscriptions alone.
 
 ## Industrial application
 

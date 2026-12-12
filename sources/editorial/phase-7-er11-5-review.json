@@ -1,0 +1,62 @@
+{
+  "package": "ER11.5",
+  "option": "C",
+  "parent": "587a92a0c4c1b7479b79d40a08e6cab2f15735dd",
+  "status": "validated",
+  "approvedScope": "Shared screen theme contrast and consistency; retain existing palette and visual identity.",
+  "changes": [
+    "Preserve every existing core palette token. Introduce dedicated interactive boundary colours #8d7049 light and #a88d66 dark. Use for form controls, contents panels, long reference tables, sidebar and atlas boundaries, and table header rules; maintain separate binding colours for navigation controls.",
+    "Integrate Pagefind control border, readable placeholder and focus styling with the shared palette. Preserve native theme selection and default light behavior.",
+    "Frame the original national-defence illustration with theme-compatible outline; no recolouring, image filters, caption edits or asset changes.",
+    "Add 24 browser configurations for home, search and flagship at 320/390/768/1440px in both themes, including unchanged palette, computed text contrast, interactive border contrast, native theme switching/persistence, original artwork and screenshots."
+  ],
+  "priorAcceptance": {
+    "head": "587a92a0c4c1b7479b79d40a08e6cab2f15735dd",
+    "ci": 413,
+    "runId": 48965528722,
+    "readingArtifactId": 16613228646,
+    "sha256": "db9cbbdcb33df5195e8c5102f52be93e78d96a82974bf7c78fecf46bf8a5f9e6",
+    "successfulSteps": 23,
+    "configurations": 24,
+    "semanticMatches": 24,
+    "screenshots": 48,
+    "contactSheetInspected": 48,
+    "originalResolutionInspected": 2,
+    "conclusion": "accepted",
+    "findings": "Archive digest verified; report confirms all 24 placements static, keyboard return and semantic equivalence. All 48 contact sheet captures and original resolution 390px light Archon Armed Forces and 320px dark manufacturing return screenshots inspected. In-flow controls do not obscure original content. Persistent viewport shortcut intentionally replaced by section-end and article-end controls. Independent full-corpus manual interaction deferred to ER11.6."
+  },
+  "preservation": {
+    "articleSourceChanges": 0,
+    "assetChanges": 0,
+    "captionChanges": 0,
+    "canonAmendments": 0,
+    "phaseVRecordChanges": 0,
+    "immutablePilotSourceChanges": 0,
+    "originalProvenanceChanges": 0,
+    "headingAnchorChanges": 0,
+    "navigationDestinationChanges": 0,
+    "existingValidationAssertionsRemoved": 0,
+    "productionChanges": 0
+  },
+  "limitations": "Targeted contrast checks use WCAG contrast formula thresholds 4.5:1 text and 3:1 interactive boundaries; not a complete accessibility conformance audit. Decorative rules remain intentionally subdued. Exact-head browser validation and rendered acceptance pending.",
+  "paused": [
+    "AS07",
+    "AS08",
+    "AS09",
+    "AS10"
+  ],
+  "acceptance": {
+    "head": "ff72104b99c12272cbd6b782c4758071408812a2",
+    "ci": 414,
+    "runId": 48966535381,
+    "readingArtifactId": 16613850496,
+    "sha256": "f97ee0dc04c99a80186ab2b952f7ab1695fe478df14d71b1cb803c5a4baf51b4",
+    "successfulSteps": 23,
+    "configurations": 24,
+    "screenshots": 40,
+    "contactSheetInspected": 40,
+    "originalResolutionInspected": 2,
+    "conclusion": "accepted",
+    "findings": "Verified archive digest, 24 passed configurations and 40 images. Inspected both theme sheets and original-resolution 390px dark search focus and 1440px light original illustration. Minimum tested body contrast 10.147:1, muted 5.258:1, accent 5.848:1, interactive boundary 3.236:1. Palette and artwork retained; targeted checks do not establish complete accessibility conformance."
+  }
+}

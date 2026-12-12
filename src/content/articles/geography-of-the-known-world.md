@@ -47,9 +47,7 @@ The documented continental region does not constitute the entirety of the planet
 
 ### Mountain ranges
 
-Mountainous terrain constitutes a prominent feature of the documented continent.
-
-Mountain ranges influence the distribution of settlements, transportation networks and political boundaries.
+Mountain ranges are a prominent feature of the continent, shaping settlement patterns, transport networks and political boundaries.
 
 The Cradle, situated east of the Archon Sphere, forms the principal geographical homeland of Gnomish civilisation.
 
@@ -59,7 +57,7 @@ These mountainous regions have different historical associations. The [Cradle](/
 
 ### Forests
 
-Extensive forests cover considerable portions of the continent.
+Extensive forests cover much of the continent.
 
 The central territories of the Archon Sphere contain deep forests alongside rolling hills and open plains.
 
@@ -69,19 +67,17 @@ The [Direwolf Forests](/Galatonia/articles/direwolf-forests/) and Aglecian Mount
 
 ### Hills and plains
 
-Rolling hills and open plains constitute important geographical features of the central continental region.
-
-These environments exist alongside the mountainous and forested territories characteristic of the Archon Sphere.
+Rolling hills and open plains are characteristic of the central continental region, alongside the mountainous and forested territories of the Archon Sphere.
 
 ### Northeastern desert
 
-A comparatively small desert region occupies part of the northeastern area of the documented continent.
+A comparatively small desert occupies part of the northeastern region of the continent.
 
 ### Rivers and inland waterways
 
 Extensive river networks characterise the western continental region occupied by the Misan Republic.
 
-The Misantha River possesses particular historical significance owing to the development of Elven river-fishing settlements and the participation of local River Mermaid communities in Aurora's alliance.
+The Misantha River is historically significant for its Elven river-fishing settlements and the participation of local River Mermaid communities in Aurora's alliance.
 
 Communities associated with the Thalassian Concord inhabit these interconnected waterways rather than occupying a single consolidated terrestrial territory.
 
@@ -119,9 +115,9 @@ Its northern territories include environments historically associated with the L
 
 The [Misan Republic](/Galatonia/articles/misan-republic/) occupies territories west of the Archon Sphere.
 
-Its geographical identity is closely associated with river systems and inland waterways, which influence its settlements, economy, transportation and military development.
+River systems and inland waterways shape its settlements, economy, transport and military development.
 
-The Misantha River constitutes an important feature of its historical geography.
+The Misantha River is central to its historical geography.
 
 ### Thalassian Concord
 
@@ -135,7 +131,7 @@ The Concord's geographical presence overlaps with Misan without necessarily esta
 
 The Cradle is situated east of the Archon Sphere.
 
-Its mountainous environment constitutes the principal geographical homeland of Gnomish civilisation.
+Its mountainous terrain forms the principal homeland of Gnomish civilisation.
 
 The Cradle is associated with Gnomish settlements, engineering industries and the representative institutions of the Cradle Parliament.
 

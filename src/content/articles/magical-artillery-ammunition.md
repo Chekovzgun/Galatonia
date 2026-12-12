@@ -19,7 +19,7 @@ related:
 
 ## Relationship with conventional artillery
 
-The adoption of magical engineering in artillery does not necessarily entail the use of magical ammunition. In the Loretician Empire, for example, magical specialists operate principally conventional towed artillery incorporating magical assistance. See [Loretician Artillery and Military Magic](/Galatonia/articles/loretician-artillery-and-military-magic/).
+The adoption of magical engineering in artillery does not necessarily imply the use of magical ammunition. In the Loretician Empire, for example, magical specialists operate principally conventional towed artillery incorporating magical assistance. See [Loretician Artillery and Military Magic](/Galatonia/articles/loretician-artillery-and-military-magic/).
 
 | Category | Distinction |
 | --- | --- |

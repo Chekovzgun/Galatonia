@@ -47,13 +47,13 @@ The **Dwarves** are one of the five principal peoples of the Known World. Their 
 
 ## Origins and subterranean diaspora
 
-Dwarven populations originated from three distinct ancestral realities associated with the Ozimanthus, Forusins and Lekoa traditions. The Amalgamation devastated their subterranean civilisations and isolated surviving communities. Many spent years or generations excavating passages to find resources and other survivors.
+Dwarven populations originated from three distinct ancestral realities associated with the Ozimanthus, Forusins and Lekoa traditions. The Amalgamation devastated their subterranean civilisations and isolated surviving communities. Many spent years or generations excavating passages in search of resources and other survivors.
 
 Their experiences reinforced communal cooperation and contributed to the emergence of independent city-states. In 3000 B.A., the [Great Dwarven Emergence](/Galatonia/history/#event-023) brought Dwarves into the collective historical awareness of surface peoples, approximately four thousand years after the Amalgamation.
 
 ## Communal culture and governance
 
-Dwarven society emphasises communal responsibility and the contribution of individuals to their communities. Unlike a unified territorial nation, Dwarven civilisation consists of independent city-states.
+Dwarven society emphasises communal responsibility and individual contributions to their communities. Unlike a unified territorial nation, Dwarven civilisation consists of independent city-states.
 
 Flag-bearers exemplify qualities and values respected by their communities. Elders are recognised experts entitled to speak on matters concerning their expertise. Councils of Elders and Councils of City Elders constitute important governing institutions. Individual city-states retain distinct customs and arrangements.
 
@@ -71,7 +71,7 @@ The [Ozimanthus](/Galatonia/articles/ozimanthus/) employ runes, the [Forusins](/
 
 ## Transportation
 
-Dwarves developed [trains](/Galatonia/articles/dwarven-railways/) for their underground settlements. Railway technology progressed from steam power through ink-based heating and rune-based electrical rail systems. Development of train engines subsequently contributed to the creation of [automobiles](/Galatonia/articles/automobiles/) for surface travel. Other civilisations adopted Dwarven automotive technology.
+Dwarves developed [trains](/Galatonia/articles/dwarven-railways/) for their underground settlements. Railway technology progressed from steam power through ink-based heating and rune-based electrical rail systems. The development of train engines subsequently contributed to the creation of [automobiles](/Galatonia/articles/automobiles/) for surface travel. Other civilisations adopted Dwarven automotive technology.
 
 ## Surface settlements
 
@@ -83,7 +83,7 @@ Dwarven communities contributed militia formations, metallurgical expertise and 
 
 ## Military traditions
 
-Dwarven military organisation emphasises militias, fortified surface settlements, artillery and explosive weapons. Their defensive orientation reflects the importance of protecting their communities. Warfare between Dwarven city-states is comparatively uncommon.
+Dwarven military organisation emphasises militias, fortified surface settlements, artillery and explosive weapons. This defensive orientation reflects the importance of protecting their communities. Warfare between Dwarven city-states is comparatively uncommon.
 
 ## Relations with Humans
 

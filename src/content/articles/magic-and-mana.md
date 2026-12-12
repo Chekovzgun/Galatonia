@@ -98,7 +98,7 @@ Similarly, the three ancestral Dwarven arts belong to an established manufacturi
 
 ## Mana storage and acquisition
 
-[Artificial mana containers](/Galatonia/articles/mana-containers/) are complex devices that permit stored mana to be used in advanced technologies. Three methods are used to charge the containers:
+[Artificial mana containers](/Galatonia/articles/mana-containers/) are complex devices that permit stored mana to be used in advanced technologies. Containers are charged by three methods:
 
 | Charging method | Established characteristics |
 | --- | --- |

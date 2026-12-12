@@ -1,0 +1,842 @@
+{
+  "package": "ER05.2",
+  "option": "C",
+  "parent": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+  "approvedScope": [
+    "high-elves",
+    "lumos",
+    "paradisians",
+    "sofogos",
+    "oceanic-mermaids",
+    "river-mermaids"
+  ],
+  "articleCount": 6,
+  "passageCount": 11,
+  "historicalMappingCount": 83,
+  "protectedPassages": 31,
+  "timelineEvents": 200,
+  "timelineEras": 15,
+  "records": [
+    {
+      "id": "high-elves",
+      "path": "src/content/articles/high-elves.md",
+      "baselineBlob": "87bc2243fcac4bd8eb76df939bb75c681a7f99b8",
+      "passages": [
+        {
+          "before": "Its surviving branches became the basis upon which High Elven populations maintained their longevity.",
+          "after": "High Elven populations maintained their longevity through its surviving branches.",
+          "rationale": "Clarify dependence on surviving branches.",
+          "originalLine": 45,
+          "classification": "editorial expression; canon and genuine uncertainty retained"
+        },
+        {
+          "before": "They describe ancestral magical traditions rather than exclusive abilities or universal aptitude among individuals.",
+          "after": "These ancestral magical traditions imply neither exclusive abilities nor universal aptitude among individuals.",
+          "rationale": "Retain both limitations in direct prose.",
+          "originalLine": 53,
+          "classification": "editorial expression; canon and genuine uncertainty retained"
+        }
+      ],
+      "protectedPassages": [
+        "Their lifespan can extend to approximately one thousand years. This longevity is not an independent biological characteristic: it depends upon the continued connection to surviving branches of the World Tree. Without that connection, their lifespan approaches that of ordinary Elves, approximately one hundred years.",
+        "Physical appearance alone does not distinguish a High Elf from a century-lived Elf.",
+        "Rapid visible ageing occurs towards the end of life.",
+        "These historical institutions do not imply that all High Elves share a political allegiance or occupy positions of authority."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5400–5000 B.A.",
+          "title": "The Consolidation of Early Political Institutions",
+          "id": "event-011"
+        },
+        {
+          "date": "2400–2050 B.A.",
+          "title": "The Formation of Daelilai",
+          "id": "event-028"
+        },
+        {
+          "date": "311–375 A.Di.",
+          "title": "The Formation of the Arkos Empire",
+          "id": "event-076"
+        },
+        {
+          "date": "626–685 A.Di.",
+          "title": "The Loretician Expansion",
+          "id": "event-096"
+        },
+        {
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "id": "event-115"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        }
+      ],
+      "withheld": [
+        "Exact distance, duration and mechanisms of World Tree connection are unspecified; removed article-scope notice rather than inventing them."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 4,
+        "existingR05AssertionsPassed": true,
+        "notImmutableER03Pilot": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+        "ci": 361,
+        "runId": 48778539210,
+        "visualArtifactId": 16518703866,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Four default viewport/theme screenshots inspected per article; no blocking visual defect. Long mobile infoboxes and contents preceding opening deferred to ER11."
+      }
+    },
+    {
+      "id": "lumos",
+      "path": "src/content/articles/lumos.md",
+      "baselineBlob": "0a835fd017a946766aa2a6fe459dcddc0f3b2310",
+      "passages": [
+        {
+          "before": "Machinery and magic are both regarded as expressions of innovation, rather than mutually exclusive approaches to technological advancement.",
+          "after": "Both machinery and magic are regarded as expressions of innovation rather than mutually exclusive approaches to technological advancement.",
+          "rationale": "Clarify relationship between magic and machinery.",
+          "originalLine": 39,
+          "classification": "editorial expression; canon and genuine uncertainty retained"
+        },
+        {
+          "before": "During the Age of Catastrophe, Lumos engineers associated with the Lorelei Conclaves interacted with Gnomish engineers in the allied effort against the Demons during the [construction of the Great Wall](/Galatonia/history/#event-058).",
+          "after": "During the Age of Catastrophe, Lumos engineers associated with the Lorelei Conclaves interacted with Gnomish engineers during the [construction of the Great Wall](/Galatonia/history/#event-058), as part of the allied effort against the Demons.",
+          "rationale": "Remove repeated temporal framing without changing participants, affiliation, event or historical purpose.",
+          "originalLine": 61,
+          "classification": "editorial expression; canon and genuine uncertainty retained"
+        }
+      ],
+      "protectedPassages": [
+        "The Lumos constitute an ethnocultural group, not an independent state.",
+        "Their political assimilation did not eliminate their distinctive ethnocultural and religious identity.",
+        "Gorgonian Priests employ Faith Magic to expand intellectual capabilities and accelerate Human processes.",
+        "Cooperation was sometimes strained."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Precise limits and mechanisms of Gorgonian priestly abilities unspecified; no sovereign Lumos state or separate national industry asserted."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 4,
+        "existingR05AssertionsPassed": true,
+        "notImmutableER03Pilot": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+        "ci": 361,
+        "runId": 48778539210,
+        "visualArtifactId": 16518703866,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Four default viewport/theme screenshots inspected per article; no blocking visual defect. Long mobile infoboxes and contents preceding opening deferred to ER11."
+      }
+    },
+    {
+      "id": "paradisians",
+      "path": "src/content/articles/paradisians.md",
+      "baselineBlob": "78020aacf36d1d76f57a63748965ae3cc2ec5e2d",
+      "passages": [
+        {
+          "before": "They are widely dispersed and possess diverse political and economic circumstances.",
+          "after": "They are widely dispersed and live under varied political and economic circumstances.",
+          "rationale": "Use concrete phrasing.",
+          "originalLine": 33,
+          "classification": "editorial expression; canon and genuine uncertainty retained"
+        },
+        {
+          "before": "Examples of possible capabilities associated with their conditioning and magical practices include acute hearing, night vision and exceptional physical conditioning.",
+          "after": "Their conditioning and magical practices are associated with possible capabilities such as acute hearing, night vision and exceptional physical conditioning.",
+          "rationale": "Preserve possibility rather than asserting universal capabilities.",
+          "originalLine": 41,
+          "classification": "editorial expression; canon and genuine uncertainty retained"
+        }
+      ],
+      "protectedPassages": [
+        "These are not universal racial abilities, and their precise biological or magical mechanisms are uncertain.",
+        "which is distinct from chattel slavery but involves restricted freedom, economic dependence and exploitation.",
+        "This condition does not encompass every Paradisian.",
+        "The Paradisians have been subject to the derogatory characterisation of a “wandering beggar race.” This prejudice reflects their dispersed circumstances rather than their abilities or culture.",
+        "The Paradisians are an ethnocultural group, not a sovereign nation."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4600–4200 B.A.",
+          "title": "The Growth of Human Labour Settlements",
+          "id": "event-014"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "751–760 A.Di.",
+          "title": "The Second Demonic Incursion",
+          "id": "event-106"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "762–810 A.Di.",
+          "title": "The Consolidation of the Misan Republic",
+          "id": "event-108"
+        }
+      ],
+      "withheld": [
+        "Mechanisms of enhanced senses and conditioning, specific priestly powers, rites and doctrines unspecified. Retain possible capabilities as non-universal; preserve derogatory description only as a documented prejudice."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 5,
+        "existingR05AssertionsPassed": true,
+        "notImmutableER03Pilot": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+        "ci": 361,
+        "runId": 48778539210,
+        "visualArtifactId": 16518703866,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Four default viewport/theme screenshots inspected per article; no blocking visual defect. Long mobile infoboxes and contents preceding opening deferred to ER11."
+      }
+    },
+    {
+      "id": "sofogos",
+      "path": "src/content/articles/sofogos.md",
+      "baselineBlob": "d537aef5bc7d9da5e6ed09b0cde71111929a71bc",
+      "passages": [
+        {
+          "before": "surviving Human communities became dispersed throughout the Known World.",
+          "after": "surviving Human communities were dispersed throughout the Known World.",
+          "rationale": "Improve sentence construction.",
+          "originalLine": 40,
+          "classification": "editorial expression; canon and genuine uncertainty retained"
+        },
+        {
+          "before": "around the period of conflict between the Mesomaic Matriarchy and the League of Principalities.",
+          "after": "around the time of conflict between the Mesomaic Matriarchy and the League of Principalities.",
+          "rationale": "Preserve approximate timing.",
+          "originalLine": 54,
+          "classification": "editorial expression; canon and genuine uncertainty retained"
+        }
+      ],
+      "protectedPassages": [
+        "Conversions occurred among both populations, including individuals without apparent prior exposure to the faith. The circumstances of the deity's emergence remain unexplained.",
+        "Adherence to it does not define every Sofogos individual, and its followers are not exclusively Human.",
+        "The association between Sofogos history and Algonia does not make Sofogos identity synonymous with Algonian nationality.",
+        "By 1762 A.Di., the Sofogos remain an ethnocultural community rather than a sovereign nation. Their historical religious and political associations distinguish them from the Lumos and Paradisians, but do not establish uniform beliefs or political allegiances among individuals."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "3600–2900 B.A.",
+          "title": "The Development of the Sofogos Principalities",
+          "id": "event-019"
+        },
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "2450 B.A.",
+          "title": "The Beginning of Organised League–Mermaid Warfare",
+          "id": "event-027"
+        },
+        {
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations",
+          "id": "event-063"
+        },
+        {
+          "date": "37–62 A.Di.",
+          "title": "The First Coastal Wars",
+          "id": "event-064"
+        },
+        {
+          "date": "603–669 A.Di.",
+          "title": "The Escalation of Maritime Restrictions",
+          "id": "event-095"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Exact date of emergence of the One-Eyed Serpent and limits, range or duration of Selemina-associated magic remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 4,
+        "existingR05AssertionsPassed": true,
+        "notImmutableER03Pilot": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+        "ci": 361,
+        "runId": 48778539210,
+        "visualArtifactId": 16518703866,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Four default viewport/theme screenshots inspected per article; no blocking visual defect. Long mobile infoboxes and contents preceding opening deferred to ER11."
+      }
+    },
+    {
+      "id": "oceanic-mermaids",
+      "path": "src/content/articles/oceanic-mermaids.md",
+      "baselineBlob": "b983a71ac2f419501e13b2bb1e9e214318d7f1a1",
+      "passages": [
+        {
+          "before": "the specialised employment of marine organisms.",
+          "after": "the specialised use of marine organisms.",
+          "rationale": "Prefer plain language without changing the technological claim.",
+          "originalLine": 54,
+          "classification": "editorial expression; canon and genuine uncertainty retained"
+        }
+      ],
+      "protectedPassages": [
+        "Their adaptations to saltwater distinguish them from River Mermaids without making them a separate species.",
+        "Oceanic Mermaids fought the Demons independently at sea and did not participate in Aurora's land campaign.",
+        "The War of the Seven Deepwater Thrones (271–305 A.Di.) prepared the foundation of the Mesomaic Matriarchy in 318 A.Di. The Vote of Pursuance was institutionalised in 342 A.Di.",
+        "The Matriarchy is governed by a Quintessa, supported by Hexadoras and Quadridoras.",
+        "Its emergence remains unexplained.",
+        "Individual communities need not possess identical allegiances."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "6650 B.A.",
+          "title": "The Wars of the Broken Reefs",
+          "id": "event-004"
+        },
+        {
+          "date": "6400–5900 B.A.",
+          "title": "The Restoration of Aquatic Husbandry",
+          "id": "event-006"
+        },
+        {
+          "date": "5800 B.A.",
+          "title": "The First Great Reef Cities",
+          "id": "event-009"
+        },
+        {
+          "date": "5500–4900 B.A.",
+          "title": "The Age of Wandering Matriarchs",
+          "id": "event-010"
+        },
+        {
+          "date": "4000–3850 B.A.",
+          "title": "The First Great Oceanic Confederations",
+          "id": "event-017"
+        },
+        {
+          "date": "3700–3450 B.A.",
+          "title": "The Wars of the Hundred Matriarchs",
+          "id": "event-018"
+        },
+        {
+          "date": "3400–3250 B.A.",
+          "title": "The Development of Living Arsenals",
+          "id": "event-021"
+        },
+        {
+          "date": "2150–1950 B.A.",
+          "title": "The Great Reef Consolidations",
+          "id": "event-031"
+        },
+        {
+          "date": "1500 B.A.",
+          "title": "The Rise of the Great Deepwater Houses",
+          "id": "event-038"
+        },
+        {
+          "date": "825–750 B.A.",
+          "title": "The Wars of the Southern Currents",
+          "id": "event-045"
+        },
+        {
+          "date": "550–400 B.A.",
+          "title": "The Disturbance of the Deep",
+          "id": "event-049"
+        },
+        {
+          "date": "145 B.A.",
+          "title": "The Battles of the Black Trenches",
+          "id": "event-052"
+        },
+        {
+          "date": "12–5 B.A.",
+          "title": "The Final Oceanic Campaigns",
+          "id": "event-059"
+        },
+        {
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations",
+          "id": "event-063"
+        },
+        {
+          "date": "37–62 A.Di.",
+          "title": "The First Coastal Wars",
+          "id": "event-064"
+        },
+        {
+          "date": "74 A.Di.",
+          "title": "The Establishment of the Coastal Labour Legions",
+          "id": "event-066"
+        },
+        {
+          "date": "238 A.Di.",
+          "title": "The Pact of the Great Depths",
+          "id": "event-073"
+        },
+        {
+          "date": "271–305 A.Di.",
+          "title": "The War of the Seven Deepwater Thrones",
+          "id": "event-075"
+        },
+        {
+          "date": "318 A.Di.",
+          "title": "The Foundation of the Mesomaic Matriarchy",
+          "id": "event-077"
+        },
+        {
+          "date": "342 A.Di.",
+          "title": "The Vote of Pursuance",
+          "id": "event-078"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "1042 A.Di.",
+          "title": "The Great Coral Restoration",
+          "id": "event-129"
+        },
+        {
+          "date": "1158–1230 A.Di.",
+          "title": "The Aquatic Response to Gunpowder",
+          "id": "event-134"
+        },
+        {
+          "date": "1656 A.Di.",
+          "title": "The Modernisation of the Mesomaic Fleet",
+          "id": "event-179"
+        },
+        {
+          "date": "1712 A.Di.",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "id": "event-185"
+        },
+        {
+          "date": "1746 A.Di.",
+          "title": "The Mesomaic Succession Settlement",
+          "id": "event-192"
+        },
+        {
+          "date": "1760 A.Di.",
+          "title": "The Deepwater Security Assessment",
+          "id": "event-198"
+        }
+      ],
+      "withheld": [
+        "No new offices, jurisdictions, dates or universal political allegiances assigned. Genuine uncertainty over the Serpent's emergence retained."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 6,
+        "existingR05AssertionsPassed": true,
+        "notImmutableER03Pilot": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+        "ci": 361,
+        "runId": 48778539210,
+        "visualArtifactId": 16518703866,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Four default viewport/theme screenshots inspected per article; no blocking visual defect. Long mobile infoboxes and contents preceding opening deferred to ER11."
+      }
+    },
+    {
+      "id": "river-mermaids",
+      "path": "src/content/articles/river-mermaids.md",
+      "baselineBlob": "042a5e77fd699ba23fbd583dc07ca1caf95f6f28",
+      "passages": [
+        {
+          "before": "River Mermaids are better adapted to freshwater salinity, whereas Oceanic Mermaids are adapted to saltwater.",
+          "after": "River Mermaids are better adapted to the salinity of freshwater, whereas Oceanic Mermaids are adapted to saltwater.",
+          "rationale": "Clarify salinity distinction.",
+          "originalLine": 38,
+          "classification": "editorial expression; canon and genuine uncertainty retained"
+        },
+        {
+          "before": "Trade, exchange of ideas and cultural intermingling with other peoples increased after the war.",
+          "after": "Trade, the exchange of ideas and cultural intermingling with other peoples increased after the war.",
+          "rationale": "Correct parallel construction.",
+          "originalLine": 62,
+          "classification": "editorial expression; canon and genuine uncertainty retained"
+        }
+      ],
+      "protectedPassages": [
+        "River and Oceanic Mermaids belong to the same species.",
+        "Riverine territorial leagues facilitate cooperation between communities without necessarily abolishing their autonomy.",
+        "Other communities determined their participation independently, often seeking martial accolades.",
+        "The [Great Peace](/Galatonia/history/#event-061) of 1 B.A. formally recognised the Thalassian River Concord, whose Confluence Assembly serves as a forum for negotiation among autonomous Matriarchies.",
+        "The Concord developed a collective political identity as a loose confederation rather than a centralised sovereign authority.",
+        "Geographical overlap does not establish political subordination of the Concord to the Republic.",
+        "These differences reflect geographical adaptation and political history rather than separate species.",
+        "The Thalassian River Concord, recognised in 1 B.A., provides a collective political identity while preserving the autonomy of its constituent communities."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "4800–4200 B.A.",
+          "title": "The Expansion of Regional Communities",
+          "id": "event-013"
+        },
+        {
+          "date": "3500–2900 B.A.",
+          "title": "The Growth of the Misantha Settlements",
+          "id": "event-020"
+        },
+        {
+          "date": "1900 B.A.",
+          "title": "The Riverine Trading Passages",
+          "id": "event-034"
+        },
+        {
+          "date": "1750–1550 B.A.",
+          "title": "The First Estuary Disputes",
+          "id": "event-036"
+        },
+        {
+          "date": "1100–950 B.A.",
+          "title": "The Misantha Passage Conflicts",
+          "id": "event-043"
+        },
+        {
+          "date": "900 B.A.",
+          "title": "The Establishment of Mixed River Markets",
+          "id": "event-044"
+        },
+        {
+          "date": "45 B.A.",
+          "title": "The Misantha Crisis",
+          "id": "event-054"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "405–450 A.Di.",
+          "title": "The Riverine Alliance Period",
+          "id": "event-084"
+        },
+        {
+          "date": "503–529 A.Di.",
+          "title": "The Wars of the Broken Confluence",
+          "id": "event-090"
+        },
+        {
+          "date": "783–816 A.Di.",
+          "title": "The Republican River Skirmishes",
+          "id": "event-109"
+        },
+        {
+          "date": "829 A.Di.",
+          "title": "The Confluence Trade Agreements",
+          "id": "event-112"
+        },
+        {
+          "date": "981–1014 A.Di.",
+          "title": "The River Wars of Three Currents",
+          "id": "event-125"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1362 A.Di.",
+          "title": "The War of the Five Tributaries",
+          "id": "event-145"
+        },
+        {
+          "date": "1547 A.Di.",
+          "title": "The Confluence Industrial Disputes",
+          "id": "event-160"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1674 A.Di.",
+          "title": "The Second Confluence Trade Expansion",
+          "id": "event-181"
+        },
+        {
+          "date": "1691–1703 A.Di.",
+          "title": "The Northern Tributary Conflicts",
+          "id": "event-183"
+        },
+        {
+          "date": "1738 A.Di.",
+          "title": "The Confluence Neutrality Disputes",
+          "id": "event-189"
+        },
+        {
+          "date": "1757 A.Di.",
+          "title": "The Misantha Border Incidents",
+          "id": "event-196"
+        }
+      ],
+      "withheld": [
+        "Exact founding date of Concord remains unknown; recognition in 1 B.A. is not its founding. Specific Second Demonic Incursion role, jurisdictional arrangements and religious differences unspecified. Removed stray orphan table separator."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 8,
+        "existingR05AssertionsPassed": true,
+        "notImmutableER03Pilot": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and provenance reviewed; relevant existing R05 exact-text assertions and ER03 immutable pilot roster checked. No changes to ancestry, species, sovereignty, magic, religion, historical participation, event precision or uncertainties. Earlier audit qualifications are substantive and retained. No new lore; CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+        "ci": 361,
+        "runId": 48778539210,
+        "visualArtifactId": 16518703866,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Four default viewport/theme screenshots inspected per article; no blocking visual defect. Long mobile infoboxes and contents preceding opening deferred to ER11."
+      }
+    }
+  ],
+  "limitations": "No ER03 pilots edited; all original source/provenance, dates, headings, status and validation scripts unchanged. Genuine uncertainty and unspecified mechanisms preserved. No new lore. Full CI and rendered acceptance pending.",
+  "acceptance": {
+    "head": "ed5765fc8aa5952f687b4b036e49586168874909",
+    "ci": 361,
+    "runId": 48778539210,
+    "visualArtifactId": 16518703866,
+    "screenshots": 48,
+    "directlyInspected": 24,
+    "articles": 6
+  }
+}

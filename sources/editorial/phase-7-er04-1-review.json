@@ -1,0 +1,982 @@
+{
+  "package": "ER04.1",
+  "option": "C",
+  "parent": "7ee2e5450f3e193d3bf647a88c5d8e1b2758b684",
+  "approvedScope": [
+    "the-amalgamation",
+    "racial-interpretations-of-the-amalgamation",
+    "pre-recorded-history",
+    "great-human-diaspora",
+    "age-of-catastrophe",
+    "aurora",
+    "beginning-of-recorded-history",
+    "age-of-gunpowder"
+  ],
+  "articleCount": 8,
+  "passageCount": 17,
+  "historicalMappingCount": 80,
+  "timelineEvents": 200,
+  "timelineEras": 15,
+  "records": [
+    {
+      "id": "the-amalgamation",
+      "path": "src/content/articles/the-amalgamation.md",
+      "baselineBlob": "d5023b8839079b2a84005b296ff585ec9bdb26a5",
+      "passages": [
+        {
+          "before": "Gnomish accounts of former realities became increasingly subject to scepticism over successive generations.\n\n\nElven accounts",
+          "after": "Gnomish accounts of former realities became increasingly subject to scepticism over successive generations.\n\nElven accounts",
+          "rationale": "Remove extra blank line.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 100
+        }
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6950–6700 B.A.",
+          "title": "The Great Dispersal",
+          "id": "event-003"
+        },
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        }
+      ],
+      "withheld": [
+        "Preserve cosmological account and racial/metaphysical consequences; distinguish religious traditions without editorial framing.",
+        "Four historical mappings retained internally; link selected events naturally."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "dateTokenSetIdentical": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
+    },
+    {
+      "id": "racial-interpretations-of-the-amalgamation",
+      "path": "src/content/articles/racial-interpretations-of-the-amalgamation.md",
+      "baselineBlob": "a2ccf14e074eae2d85ee00349c6c97b54e77317e",
+      "passages": [
+        {
+          "before": "The five principal peoples of the Known World possess different understandings of the Amalgamation.",
+          "after": "The five principal peoples of the Known World interpret the Amalgamation in different ways.",
+          "rationale": "Prefer active expression.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 20
+        },
+        {
+          "before": "their deity.  The One-Eyed Serpent",
+          "after": "their deity. The One-Eyed Serpent",
+          "rationale": "Remove double space.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 40
+        },
+        {
+          "before": "Their short lifespans and generational succession contributed to scepticism concerning these records. Some accept them; others scrutinise their authenticity, attempt to disprove them, or ignore them.",
+          "after": "Their short lifespans and the succession of generations contributed to scepticism about these records. Some Gnomes accept them; others scrutinise their authenticity, attempt to disprove them or ignore them.",
+          "rationale": "Clarify subject and preserve all contrasting positions.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 44
+        }
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        }
+      ],
+      "withheld": [
+        "Omit unsupported specific creation accounts for Elves, Lumos, Paradisians and Dwarves; preserve documented beliefs, fragmented records and absence of a shared Gnomish belief.",
+        "Do not turn missing source material into in-world certainty. Three historical mappings retained internally."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "dateTokenSetIdentical": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
+    },
+    {
+      "id": "pre-recorded-history",
+      "path": "src/content/articles/pre-recorded-history.md",
+      "baselineBlob": "2a2653b4b37b77ca502e9eacd0fe07bfe33d5fec",
+      "passages": [
+        {
+          "before": "The foundations of their engineering and professional traditions developed across generations.",
+          "after": "Over successive generations, they laid the foundations of their engineering and professional traditions.",
+          "rationale": "Use active voice; retain gradual development.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 74
+        },
+        {
+          "before": "Aurora's subsequent disappearance marks 1 A.Di., the beginning of recorded history.",
+          "after": "Aurora's subsequent disappearance marks the beginning of recorded history in 1 A.Di.",
+          "rationale": "Clarify the relationship between event and chronological epoch.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 90
+        }
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6300–6000 B.A.",
+          "title": "The First Reconstructed Dwarven Cities",
+          "id": "event-007"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "4500 B.A.",
+          "title": "The Expansion of the Council of City Elders",
+          "id": "event-015"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "4000–3850 B.A.",
+          "title": "The First Great Oceanic Confederations",
+          "id": "event-017"
+        },
+        {
+          "date": "3000 B.A.",
+          "title": "The Great Dwarven Emergence",
+          "id": "event-023"
+        },
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "2400–2050 B.A.",
+          "title": "The Formation of Daelilai",
+          "id": "event-028"
+        },
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "1500–1250 B.A.",
+          "title": "The Decline of Daelilai",
+          "id": "event-039"
+        },
+        {
+          "date": "650 B.A.",
+          "title": "The Beginning of the Age of Catastrophe",
+          "id": "event-047"
+        },
+        {
+          "date": "350–150 B.A.",
+          "title": "The First Demonic Incursion",
+          "id": "event-050"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "2 B.A.",
+          "title": "The Defeat of the Demonic Threat",
+          "id": "event-060"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "1 A.Di.",
+          "title": "Aurora's Disappearance",
+          "id": "event-062"
+        }
+      ],
+      "withheld": [
+        "Preserve five eras and selected chronology as subject-relevant reference; remove source-era and editorial terminology.",
+        "All 18 historical mappings retained internally and publicly; the Era I range includes the ancestral period."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "dateTokenSetIdentical": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 95,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
+    },
+    {
+      "id": "great-human-diaspora",
+      "path": "src/content/articles/great-human-diaspora.md",
+      "baselineBlob": "c03fcda6c6ef4e7a78276ee67aec6ffd96df40f3",
+      "passages": [
+        {
+          "before": "Some clans ignored Human settlements or maintained peaceful relations; others coexisted with them. Hostile clans fought Human communities or exterminated them on sight.",
+          "after": "Some clans ignored Human settlements, maintained peaceful relations or coexisted with them. Hostile clans fought Human communities or exterminated them on sight.",
+          "rationale": "Consolidate overlapping alternatives without removing any.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 50
+        },
+        {
+          "before": "Their populations were assimilated into Loretician civilisation.",
+          "after": "Lumos populations were assimilated into Loretician civilisation.",
+          "rationale": "Clarify pronoun referent.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 60
+        },
+        {
+          "before": "The diaspora remains a defining historical experience rather than a single migration with a known end date.",
+          "after": "The diaspora remains a defining historical experience, not a single migration with a known end date.",
+          "rationale": "Improve cadence; retain open-ended historical distinction.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 92
+        }
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6950–6700 B.A.",
+          "title": "The Great Dispersal",
+          "id": "event-003"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4600–4200 B.A.",
+          "title": "The Growth of Human Labour Settlements",
+          "id": "event-014"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "650–550 B.A.",
+          "title": "The First Great Displacements",
+          "id": "event-048"
+        },
+        {
+          "date": "47 A.Di.",
+          "title": "The First Great Human Refuge",
+          "id": "event-065"
+        },
+        {
+          "date": "83–130 A.Di.",
+          "title": "The Growth of Mixed Communities",
+          "id": "event-067"
+        },
+        {
+          "date": "175–220 A.Di.",
+          "title": "The Emergence of Mesomaic Human Identity",
+          "id": "event-070"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "790–842 A.Di.",
+          "title": "The Growth of Resistance in Arkos",
+          "id": "event-110"
+        },
+        {
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "id": "event-114"
+        },
+        {
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "id": "event-115"
+        },
+        {
+          "date": "1725 A.Di.",
+          "title": "The Growth of Mesomaic Human Communities",
+          "id": "event-187"
+        }
+      ],
+      "withheld": [
+        "No fixed end date, new population estimates, exclusive ethnic boundaries or new political institutions asserted."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "dateTokenSetIdentical": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 95,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
+    },
+    {
+      "id": "age-of-catastrophe",
+      "path": "src/content/articles/age-of-catastrophe.md",
+      "baselineBlob": "360611f7bcc26b830c056ed8cd5ec8da719a5f8b",
+      "passages": [],
+      "originalHistoricalReferences": [
+        {
+          "date": "650 B.A.",
+          "title": "The Beginning of the Age of Catastrophe",
+          "id": "event-047"
+        },
+        {
+          "date": "650–550 B.A.",
+          "title": "The First Great Displacements",
+          "id": "event-048"
+        },
+        {
+          "date": "550–400 B.A.",
+          "title": "The Disturbance of the Deep",
+          "id": "event-049"
+        },
+        {
+          "date": "350–150 B.A.",
+          "title": "The First Demonic Incursion",
+          "id": "event-050"
+        },
+        {
+          "date": "150–100 B.A.",
+          "title": "The Wars of Survival",
+          "id": "event-051"
+        },
+        {
+          "date": "145 B.A.",
+          "title": "The Battles of the Black Trenches",
+          "id": "event-052"
+        },
+        {
+          "date": "100–50 B.A.",
+          "title": "The Formation of the Great Coalition",
+          "id": "event-053"
+        },
+        {
+          "date": "45 B.A.",
+          "title": "The Misantha Crisis",
+          "id": "event-054"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "12–5 B.A.",
+          "title": "The Final Oceanic Campaigns",
+          "id": "event-059"
+        },
+        {
+          "date": "2 B.A.",
+          "title": "The Defeat of the Demonic Threat",
+          "id": "event-060"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        }
+      ],
+      "withheld": [
+        "Retain all 15 chronological rows as relevant to the era; remove administrative source-era discussion, preserve Great Peace and transition to Age of Restoration.",
+        "No change to canonical era assignments or timeline data."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "dateTokenSetIdentical": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
+    },
+    {
+      "id": "aurora",
+      "path": "src/content/articles/aurora.md",
+      "baselineBlob": "13d148ee81e2cf1870a8b576fe5db806f8560d1a",
+      "passages": [
+        {
+          "before": "Regional defensive cooperation preceded Aurora's alliance. The [formation of the Great Coalition](/Galatonia/history/#event-053) in 100–50 B.A. and the [Misantha Crisis](/Galatonia/history/#event-054) of 45 B.A. preceded the formation of Aurora's alliance.",
+          "after": "Regional defensive cooperation developed before Aurora's alliance. The [formation of the Great Coalition](/Galatonia/history/#event-053) in 100–50 B.A. and the [Misantha Crisis](/Galatonia/history/#event-054) of 45 B.A. preceded the formation of Aurora's alliance.",
+          "rationale": "Avoid repetitive wording while retaining exact tested chronological proposition.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 37
+        },
+        {
+          "before": "Aurora disappeared following the war and peace settlement. Aurora's disappearance is dated to 1 Aurelis, 1 A.Di. Its circumstances and her subsequent fate remain unknown.",
+          "after": "Aurora's disappearance followed the war and peace settlement and is dated to 1 Aurelis, 1 A.Di. Its circumstances and her subsequent fate remain unknown.",
+          "rationale": "Consolidate date and sequence; retain the exact existing uncertainty assertion.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 51
+        },
+        {
+          "before": "Many Human communities returned to the previous political status quo.",
+          "after": "Many Human communities returned to their previous political arrangements.",
+          "rationale": "Prefer plain language, preserving postwar reversal.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 51
+        }
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "650 B.A.",
+          "title": "The Beginning of the Age of Catastrophe",
+          "id": "event-047"
+        },
+        {
+          "date": "350–150 B.A.",
+          "title": "The First Demonic Incursion",
+          "id": "event-050"
+        },
+        {
+          "date": "100–50 B.A.",
+          "title": "The Formation of the Great Coalition",
+          "id": "event-053"
+        },
+        {
+          "date": "45 B.A.",
+          "title": "The Misantha Crisis",
+          "id": "event-054"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "12–5 B.A.",
+          "title": "The Final Oceanic Campaigns",
+          "id": "event-059"
+        },
+        {
+          "date": "2 B.A.",
+          "title": "The Defeat of the Demonic Threat",
+          "id": "event-060"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "1 A.Di.",
+          "title": "Aurora's Disappearance",
+          "id": "event-062"
+        }
+      ],
+      "withheld": [
+        "Do not assert unknown ancestry, birth date, affiliations or magical abilities; no attribution of pre-30 B.A. coalition events to Aurora personally.",
+        "Preserve genuine uncertainty about disappearance, precise date and fate; twelve contextual event mappings remain in ledger, selected events linked in prose.",
+        "Calendar approval supersedes earlier uncertainty about the epoch month and day. Original timeline labels and mappings remain intact."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "dateTokenSetIdentical": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
+    },
+    {
+      "id": "beginning-of-recorded-history",
+      "path": "src/content/articles/beginning-of-recorded-history.md",
+      "baselineBlob": "cfcd5f52fbae94fe4bc7f8314e211c95bbd1c3e6",
+      "passages": [
+        {
+          "before": "The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history of the Known World. Her disappearance established the chronological reference for the new era, beginning in 1 A.Di. The date of her disappearance is 1 Aurelis, 1 A.Di.",
+          "after": "The disappearance of [Aurora](/Galatonia/articles/aurora/) marks the beginning of recorded history in the Known World and establishes the chronological reference for the new era. The date of her disappearance is 1 Aurelis, 1 A.Di.",
+          "rationale": "Consolidate redundant epoch statements while preserving exact tested date and linked subject.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 36
+        },
+        {
+          "before": "The distinction between pre-recorded and recorded history therefore concerns the common historical reference, rather than the first appearance of writing or historical knowledge.",
+          "after": "The distinction between pre-recorded and recorded history therefore concerns the common historical reference rather than the first appearance of writing or historical knowledge.",
+          "rationale": "Remove unnecessary comma.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 58
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "withheld": [
+        "Remove out-of-world storyline and canonical proposal discussion; preserve year-only dating, no year zero, historical traditions and political transition.",
+        "Specific epoch day remains unconfirmed; proposed month/weekday mechanics are not activated. Existing unlinked date table retained with neutral labels.",
+        "Calendar approval supersedes earlier uncertainty about the epoch month and day. Original timeline labels and mappings remain intact."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "dateTokenSetIdentical": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
+    },
+    {
+      "id": "age-of-gunpowder",
+      "path": "src/content/articles/age-of-gunpowder.md",
+      "baselineBlob": "062894db16dbb508accd861ce2792f9570b2c01e",
+      "passages": [
+        {
+          "before": "The **Age of Gunpowder (1127–1282 A.Di.)** began in 1127 A.Di. with the Gnomish invention of gunpowder. Its subsequent diffusion contributed to the transformation of warfare and the development of distinct military-industrial traditions.",
+          "after": "The **Age of Gunpowder (1127–1282 A.Di.)** began with the Gnomish invention of gunpowder. Its subsequent spread contributed to the transformation of warfare and the development of distinct military-industrial traditions.",
+          "rationale": "Remove redundant start date and simplify diffusion wording; retain era range and technological significance.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 37
+        },
+        {
+          "before": "The following descriptions concern technology by the Modern Age, not equipment already established during 1127–1282 A.Di.",
+          "after": "The technological traditions described below belong to the Modern Age; they do not describe equipment already established during 1127–1282 A.Di.",
+          "rationale": "Provide historical framing without backdating later equipment.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 47
+        },
+        {
+          "before": "Magical disciplines support various technological functions, including material preservation and thermal management.",
+          "after": "Magical disciplines support technological functions such as material preservation and thermal management.",
+          "rationale": "Simplify wording without removing applications.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 75
+        }
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1130–1180 A.Di.",
+          "title": "The Development of Early Firearms",
+          "id": "event-132"
+        },
+        {
+          "date": "1143–1176 A.Di.",
+          "title": "The Dwarven Gunpowder Mining Revolution",
+          "id": "event-133"
+        },
+        {
+          "date": "1158–1230 A.Di.",
+          "title": "The Aquatic Response to Gunpowder",
+          "id": "event-134"
+        },
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1249 A.Di.",
+          "title": "The Council on Explosive Safety",
+          "id": "event-137"
+        },
+        {
+          "date": "1254 A.Di.",
+          "title": "The Mesomaic Coastal Defence Programme",
+          "id": "event-138"
+        },
+        {
+          "date": "1251–1273 A.Di.",
+          "title": "The Armed Peace",
+          "id": "event-139"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        }
+      ],
+      "withheld": [
+        "Retain all ten chronology rows, exact era limits and distinction between era and subsequent technological legacy; remove reference-year and storyline framing."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "dateTokenSetIdentical": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "editorialAssessment": "Full source read; conservative passage-level refinement; no change to historical assertions, proper names, chronology, source status or genuine uncertainty intended. Canon source comparison passed; rendered and exact-head acceptance pending.",
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "8638e27e15b3496dffce622cac8bd76912ed4457",
+        "ci": 353,
+        "runId": 48770719918,
+        "visualArtifactId": 16517485893,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Source and preserved passage checks, full automated rendered checks in desktop/mobile and both themes, plus direct representative inspection of desktop light, mobile dark and expanded desktop light. Remaining introductory overlap, lengthy contents and minor presentation limitations reflected in scores and reserved for ER11. No critical defect observed."
+      }
+    }
+  ],
+  "limitations": "Eight articles accepted; seven retained changes, one retained verbatim. No canon amendment.",
+  "correctiveMaintenance": [
+    {
+      "failedCI": 351,
+      "runId": 48769562596,
+      "failedAssertion": "scripts/check-site.mjs:878 — exact protected wording of no intervening year zero",
+      "revertedPassage": {
+        "before": "There is no intervening year zero between 1 B.A. and 1 A.Di.",
+        "after": "There is no year zero between 1 B.A. and 1 A.Di.",
+        "rationale": "Remove redundant adjective.",
+        "classification": "editorial expression; substantive limitations retained",
+        "originalLine": 56
+      },
+      "resolution": "Restore original sentence exactly. No test changes. No canon change."
+    },
+    {
+      "failedCI": 352,
+      "runId": 48770466167,
+      "failedAssertion": "scripts/check-site.mjs:2125 — original Phase V approved passage exact-match; also proactively checked adjacent Catastrophe exact-match assertions at 2142",
+      "revertedPassages": [
+        {
+          "article": "the-amalgamation",
+          "before": "was the primordial cosmological event through which fragments of countless previously independent realities converged into a single existence.",
+          "after": "was the primordial cosmological event in which fragments of countless previously independent realities converged into a single existence.",
+          "rationale": "Simplify syntax; retain primordial event, fragments, prior independence and convergence.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 36
+        },
+        {
+          "article": "the-amalgamation",
+          "before": "The diaspora eventually produced distinct ethnocultural populations including the Lumos, Paradisians and Sofogos.\n\nThe [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/) produced widely scattered communities whose experiences ranged from refuge and integration to political subordination. During the emergence of post-Amalgamation identities in 6200–5800 B.A., the Lumos, Paradisians and Sofogos developed distinct ethnocultural traditions. These identities did not constitute three sovereign nations.",
+          "after": "The [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/) produced widely scattered communities whose experiences ranged from refuge and integration to political subordination. During the emergence of post-Amalgamation identities in 6200–5800 B.A., the Lumos, Paradisians and Sofogos developed as distinct ethnocultural populations with their own traditions, rather than as three sovereign nations.",
+          "rationale": "Consolidate overlapping Human identity statements; retain all three names, date, experiences, political distinction and link.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 64
+        },
+        {
+          "article": "the-amalgamation",
+          "before": "The survival of the population did not imply the survival of all its accumulated knowledge.",
+          "after": "Thus, much accumulated Elven knowledge was lost despite the survival of the population.",
+          "rationale": "State the already described knowledge loss directly.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 60
+        },
+        {
+          "article": "age-of-catastrophe",
+          "before": "These developments preceded Aurora's formal alliance; they did not yet constitute a single unified military institution.",
+          "after": "These developments preceded Aurora's formal alliance, although resistance had yet to become a single unified military institution.",
+          "rationale": "Preserve sequence and institutional distinction.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 61
+        },
+        {
+          "article": "age-of-catastrophe",
+          "before": "The structure occupies a narrow mountainous bottleneck, rather than extending across the entire continental frontier.",
+          "after": "The structure occupies a narrow mountainous bottleneck rather than extending across the entire continental frontier.",
+          "rationale": "Remove unnecessary comma; preserve geographical limit.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 77
+        },
+        {
+          "article": "age-of-catastrophe",
+          "before": "Their independent victories formed part of the wider struggle against the Demons, but must be distinguished from the continental alliance and the participating River Mermaid communities whose cooperation contributed to the recognition of the Thalassian Concord.",
+          "after": "Their independent victories formed part of the wider struggle against the Demons. In contrast, participating River Mermaid communities fought alongside the continental alliance, and their cooperation contributed to the recognition of the Thalassian Concord.",
+          "rationale": "Replace editorial instruction with direct historical distinction.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 83
+        },
+        {
+          "article": "age-of-catastrophe",
+          "before": "Aurora's subsequent disappearance marked the beginning of recorded history.\n\nAurora disappeared on 1 Aurelis, 1 A.Di. Her fate remains unknown.",
+          "after": "Aurora disappeared on 1 Aurelis, 1 A.Di., marking the beginning of recorded history. Her fate remains unknown.",
+          "rationale": "Remove duplicated transition; preserve exact date and genuine uncertainty.",
+          "classification": "editorial expression; substantive limitations retained",
+          "originalLine": 91
+        }
+      ],
+      "resolution": "Restored all seven overlapping refinements in their entirety; verified every LE09.1 and LE09.2 protected passage exists verbatim; no test or original approval ledger changes."
+    }
+  ],
+  "acceptance": {
+    "head": "8638e27e15b3496dffce622cac8bd76912ed4457",
+    "ci": 353,
+    "runId": 48770719918,
+    "visualArtifactId": 16517485893,
+    "screenshots": 64,
+    "directlyInspected": 24,
+    "articles": 8,
+    "automatedBrowserChecks": "passed",
+    "note": "Representative inspection of three screenshot views per article; 64 generated and checked by CI. No blocking defect. Accepted within Phase VII standards; ER11 broader design polish remains."
+  }
+}

@@ -27,7 +27,7 @@ related:
 
 ## Geography
 
-Revitide lies within Algonian territory, southeast of the Archon Sphere. It forms part of the Kingdom's comparatively small territorial extent.
+Revitide lies within the comparatively small territory of Algonia, southeast of the Archon Sphere.
 
 ## Historical background
 
@@ -39,6 +39,6 @@ Algion established the Kingdom in [719 A.Di.](/Galatonia/history/#event-104), wi
 
 ## Political and cultural significance
 
-Revitide forms part of the exclusively Human Algonian kingdom, rather than an independent sovereign city-state. The wider civilisation is closely associated with the Sofogos ethnocultural community, whose traditions encompass technological ingenuity, devotion to Selemina and Human self-determination.
+Revitide belongs to the exclusively Human Algonian kingdom and is not an independent sovereign city-state. The wider civilisation is closely associated with the Sofogos ethnocultural community, whose traditions encompass technological ingenuity, devotion to Selemina and Human self-determination.
 
 Algonia's close diplomatic and technological relationships with the Archon Sphere and Dwarven city-states contribute to its continued sovereignty and industrial development. By 1762 A.Di., Revitide remains one of the three cities defining the Kingdom's political and geographical identity.

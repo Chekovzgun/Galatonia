@@ -36,11 +36,11 @@ These dates establish the historical consolidation of the religious identity, no
 
 The Gorgonian faith considers machinery and magic to be two aspects of Innovation. Technological development is consequently compatible with the religious traditions of the Lumos; magical and mechanical approaches are not treated as inherently contradictory.
 
-Lumos culture places considerable importance upon intellectual development, ingenuity and practical problem-solving. These characteristics provide the cultural context for devotion to Gorgos.
+Lumos culture places considerable importance on intellectual development, ingenuity and practical problem-solving. These characteristics provide the cultural context for devotion to Gorgos.
 
 ## Gorgonian Priests
 
-Gorgonian Priests are religious practitioners associated with the worship of Gorgos. Their established use of Faith Magic is characterised by two described effects:
+Gorgonian Priests are religious practitioners associated with the worship of Gorgos. Their documented Faith Magic has two described effects:
 
 - Expansion of intellectual capabilities.
 - Acceleration of Human processes.

@@ -1,0 +1,270 @@
+{
+  "package": "ER06",
+  "status": "validated",
+  "option": "C",
+  "validatedHead": "180a1807373f93a80147f00149b65d5927417bd4",
+  "ci": 372,
+  "runId": 48829335559,
+  "articlesAccepted": 24,
+  "articlesWithEdits": 22,
+  "articlesRetainedVerbatim": [
+    "atlas-of-the-known-world",
+    "fornstein"
+  ],
+  "passageRefinements": 61,
+  "historicalMappings": 118,
+  "directExpansionHistoricalLinks": 2,
+  "expansionProvenanceDecisions": 46,
+  "phaseVProtectedPassages": 12,
+  "additionalProtectedPassageChecks": 124,
+  "cohortScreenshots": 192,
+  "cohortScreenshotsDirectlyInspectedOrSampled": 98,
+  "reviewRecords": [
+    "sources/editorial/phase-7-er06-1-review.json",
+    "sources/editorial/phase-7-er06-2-review.json",
+    "sources/editorial/phase-7-er06-3-review.json",
+    "sources/editorial/phase-7-er06-4-review.json",
+    "sources/editorial/phase-7-er06-5-review.json",
+    "sources/editorial/phase-7-er06-6-review.json"
+  ],
+  "scores": [
+    {
+      "id": "geography-of-the-known-world",
+      "score": 92,
+      "ci": 367,
+      "canonPass": true
+    },
+    {
+      "id": "atlas-of-the-known-world",
+      "score": 92,
+      "ci": 367,
+      "canonPass": true
+    },
+    {
+      "id": "aglecian-mountain-range",
+      "score": 92,
+      "ci": 368,
+      "canonPass": true
+    },
+    {
+      "id": "direwolf-forests",
+      "score": 92,
+      "ci": 368,
+      "canonPass": true
+    },
+    {
+      "id": "the-cradle",
+      "score": 92,
+      "ci": 368,
+      "canonPass": true
+    },
+    {
+      "id": "the-wall",
+      "score": 92,
+      "ci": 368,
+      "canonPass": true
+    },
+    {
+      "id": "misantha-river",
+      "score": 92,
+      "ci": 368,
+      "canonPass": true
+    },
+    {
+      "id": "mesomaic-coastal-territories",
+      "score": 92,
+      "ci": 368,
+      "canonPass": true
+    },
+    {
+      "id": "archon-territories",
+      "score": 91,
+      "ci": 369,
+      "canonPass": true
+    },
+    {
+      "id": "fornstein",
+      "score": 92,
+      "ci": 369,
+      "canonPass": true
+    },
+    {
+      "id": "algion",
+      "score": 92,
+      "ci": 370,
+      "canonPass": true
+    },
+    {
+      "id": "rukia",
+      "score": 92,
+      "ci": 370,
+      "canonPass": true
+    },
+    {
+      "id": "sodono",
+      "score": 92,
+      "ci": 370,
+      "canonPass": true
+    },
+    {
+      "id": "revitide",
+      "score": 92,
+      "ci": 370,
+      "canonPass": true
+    },
+    {
+      "id": "northgarde",
+      "score": 92,
+      "ci": 371,
+      "canonPass": true
+    },
+    {
+      "id": "rosenfeld",
+      "score": 92,
+      "ci": 371,
+      "canonPass": true
+    },
+    {
+      "id": "stillbank",
+      "score": 92,
+      "ci": 371,
+      "canonPass": true
+    },
+    {
+      "id": "eisenbruck",
+      "score": 92,
+      "ci": 371,
+      "canonPass": true
+    },
+    {
+      "id": "marenthal",
+      "score": 92,
+      "ci": 371,
+      "canonPass": true
+    },
+    {
+      "id": "richvern",
+      "score": 92,
+      "ci": 372,
+      "canonPass": true
+    },
+    {
+      "id": "valdren",
+      "score": 92,
+      "ci": 372,
+      "canonPass": true
+    },
+    {
+      "id": "westmere",
+      "score": 92,
+      "ci": 372,
+      "canonPass": true
+    },
+    {
+      "id": "velstara",
+      "score": 92,
+      "ci": 372,
+      "canonPass": true
+    },
+    {
+      "id": "calden",
+      "score": 92,
+      "ci": 372,
+      "canonPass": true
+    }
+  ],
+  "cohorts": [
+    {
+      "id": "ER06.1",
+      "articles": 2,
+      "ci": 367,
+      "head": "42bbcfe1bf19c41f990bdef0445da692cba15008",
+      "runId": 48811785473,
+      "visualArtifactId": 16537915659
+    },
+    {
+      "id": "ER06.2",
+      "articles": 6,
+      "ci": 368,
+      "head": "1bd011845e06d7b00ebc91abaed66d97c8d24fcd",
+      "runId": 48813264757,
+      "visualArtifactId": 16535269799
+    },
+    {
+      "id": "ER06.3",
+      "articles": 2,
+      "ci": 369,
+      "head": "a880c8dffb9e9021f1268f6dd307db442edde0c4",
+      "runId": 48820180449,
+      "visualArtifactId": 16543170701
+    },
+    {
+      "id": "ER06.4",
+      "articles": 4,
+      "ci": 370,
+      "head": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+      "runId": 48821717211,
+      "visualArtifactId": 16542472052
+    },
+    {
+      "id": "ER06.5",
+      "articles": 5,
+      "ci": 371,
+      "head": "99b0bfbcc9271861ce77fe0b8ad5c222cc5a1f06",
+      "runId": 48828285409,
+      "visualArtifactId": 16545328046
+    },
+    {
+      "id": "ER06.6",
+      "articles": 5,
+      "ci": 372,
+      "head": "180a1807373f93a80147f00149b65d5927417bd4",
+      "runId": 48829335559,
+      "visualArtifactId": 16546222566
+    }
+  ],
+  "preservation": {
+    "phaseVRecord": "sources/editorial/phase-5-foundation-geography.json",
+    "passages": 12,
+    "immutableER03Pilots": [
+      "fornstein"
+    ],
+    "atlasDataBlob": "f0c5b1e56bde5eab7bce5cf8673f0f1faba0f48f",
+    "atlasState": {
+      "map": null,
+      "markers": []
+    },
+    "atlasImplementationBlob": "e86543c69955a77816bf81da2b3f50c015a9fd3c",
+    "atlasArticleBlob": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "limitations": "Approved regional map conventions preserved, but the active atlas is unconfigured. No original master-map artwork verified in this review; do not fabricate, substitute, redraw, add coordinates or change the atlas. Recovery/import of the exact approved master artwork would require a separate authorised task.",
+    "geographyProtectedPassagesVerified": 12,
+    "fornsteinBlob": "5855bf4b0c85bb0bb23e632e3758ba06ddb1ae2a",
+    "regionalIdentity": "Five descriptive regional identities, five major regional cities and five specialised settlements; Fornstein is separate National Capital Territory. No inferred boundaries or positions.",
+    "mandatoryDistinctions": [
+      "Regional continental atlas, not whole world; unknown territory extends beyond the Wall.",
+      "Landlocked central Archon Sphere; Misan west, Cradle east, small Algonia southeast, Loretician Empire north, Mesomaic buffer and coastal holdings south.",
+      "Thalassian waterways overlap Misan geographically without political subordination.",
+      "Dwarven gold cross settlement markers represent independent city-states, not a single territorial state.",
+      "The Wall occupies a narrow mountainous bottleneck, not the whole frontier; preserve 25–5 B.A. construction date.",
+      "Preserve original political legend, distinction between grey waterways and demonic territory, terrain, established relative locations and geographical scope.",
+      "Five broad Archonian geographical identities are not fixed administrative boundaries; Fornstein National Capital Territory distinct.",
+      "No invented coordinates, distances, population counts, boundaries, dimensions, settlement roles or founding dates.",
+      "Preserve original refinement and expansion provenance, Phase V exact passages, historical dates, all current metadata and links; verify applicable existing tests before edits."
+    ]
+  },
+  "limitations": [
+    "Default viewport screenshots reviewed; expanded screenshots archived, only two ER06.1 expanded desktop views sampled.",
+    "Atlas article and data preserved verbatim; original approved master artwork not verified or installed.",
+    "Algion is a historical figure, included for contextual consistency, not reclassified as a settlement.",
+    "No production release authorised. ER11 shared visual and summary polish outstanding."
+  ],
+  "counters": {
+    "articlesFullyReviewed": 71,
+    "articlesSourceReviewed": 71,
+    "articlesEdited": 64,
+    "articlesRemaining": 363,
+    "packagesValidated": 6,
+    "newCodices": 0,
+    "canonAmendments": 0
+  }
+}

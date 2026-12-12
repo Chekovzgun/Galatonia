@@ -381,3 +381,202 @@ footer > div { flex-wrap: wrap; }
 .prose .historical-quotation blockquote p { margin:0; }
 .prose .historical-quotation figcaption { margin-top:.75rem; padding-top:.55rem; border-top:1px solid var(--line); font:normal .875rem/1.5 var(--sans); color:var(--muted); overflow-wrap:anywhere; }
 @media(max-width:899px) { .prose .historical-quotation { padding:.8rem; } .prose .historical-quotation blockquote { font-size:1.05rem; } }
+
+
+/* Phase VII ER03: controlled reading architecture. Original palette, binding,
+   source paragraphs, heading IDs, table cells and related-link graph retained. */
+.article-lead { min-width: 0; overflow-wrap: anywhere; }
+.article-lead > p { margin: 0; }
+.article-lead > .article-opening { font: inherit; }
+.article-lead > .article-standfirst + .article-opening {
+  margin-top: .8rem; padding-top: .75rem; border-top: 1px solid var(--line);
+}
+.article-layout[data-lead-mode="relocated"] .article-body > .prose > p:first-child,
+.article-layout[data-lead-mode="exact-repeat"] .article-body > .prose > p:first-child {
+  display: none; /* identical opening text is rendered above contents; no JS required */
+}
+.article-body .prose { line-height: 1.68; }
+.article-body .prose p { margin-block: .8em; }
+.article-body .prose > :first-child { margin-top: 0; }
+.article-contents li:not(.nested) > a { padding-block: .36rem; }
+.article-contents .nested > a { font-weight: 400; }
+.article-side dt { font-weight: 600; }
+.article-side dd, .article-body .prose table td { overflow-wrap: anywhere; }
+.article-side figcaption { line-height: 1.5; }
+.article-body .prose table { font-variant-numeric: tabular-nums; }
+.article-body .prose table th { border-bottom: 2px solid var(--rule); }
+.article-body .prose table caption { text-align: start; font-weight: 600; padding-block: .4rem; }
+.related-groups { display: grid; gap: .85rem; min-width: 0; }
+.related-group { min-width: 0; border-top: 1px solid var(--line); padding-top: .55rem; }
+.related-group h3 { margin: 0 0 .35rem; font: 600 1rem/1.4 var(--serif); }
+.related-group .related-links { margin-block: .15rem .35rem; columns: 1; }
+.related-group a { overflow-wrap: anywhere; }
+@media (min-width: 650px) {
+  .related-groups { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem 1.25rem; }
+}
+@media (max-width: 899px) {
+  .article-body .prose { line-height: 1.65; }
+  .article-contents li:not(.nested) > a { padding-block: .35rem; }
+}
+@media print {
+  .related-more { break-inside: auto; }
+  .related-group { break-inside: avoid; }
+}
+
+/* Phase VII ER11.1: keep catalogue columns readable without changing table semantics. */
+@media screen and (max-width: 899px) {
+  .article-body .prose .article-table-scroll { min-width: 0; max-width: 100%; }
+  .article-body .prose .article-table-scroll :is(th, td) {
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  .article-table-scroll table:has(tr > :nth-child(3)) { min-width: 28rem; }
+  .article-table-scroll table:has(tr > :nth-child(4)) { min-width: 42rem; }
+  .article-table-scroll table:has(tr > :nth-child(5)) { min-width: 54rem; }
+  .article-table-scroll table:has(tr > :nth-child(7)) { min-width: 72rem; }
+  .article-table-scroll[tabindex="0"]:focus-visible { outline-offset: -2px; }
+}
+
+/* Phase VII ER11.2: typography and paragraph rhythm, without changing content.
+   Limit prose measure rather than the container, preserving wide reference tables. */
+@media screen {
+  .article-body .prose { line-height: 1.72; }
+  .article-lead { max-width: 70ch; line-height: 1.68; }
+  .article-body .prose > p:not(.article-hatnote, .article-table-hint),
+  .article-body .prose .article-section-content > p:not(.article-hatnote, .article-table-hint) {
+    max-inline-size: 70ch;
+    margin-block: .95em;
+  }
+  .article-body .prose > p:first-child:not(.article-table-hint) { margin-block-start: 0; }
+  .article-body .prose .article-section-content > p:first-child:not(.article-table-hint) { margin-block-start: .25rem; }
+  .article-body .prose .article-section-content > p:last-child:not(.article-table-hint) { margin-block-end: .4em; }
+  .article-body .prose :is(h2,h3,h4) { font-weight: 600; line-height: 1.28; }
+  .article-body .prose h3 { margin-block: 1.55rem .55rem; }
+  .article-body .prose h4 { margin-block: 1.15rem .45rem; }
+}
+@media screen and (max-width: 899px) {
+  .article-body .prose { line-height: 1.7; }
+  .article-lead { line-height: 1.65; }
+  .article-body .prose h3 { margin-block-start: 1.3rem; }
+  .article-body .prose h4 { margin-block-start: 1rem; }
+}
+
+/* Phase VII ER11.3: responsive illustrations and fact panels.
+   Keep original media, captions, attribution, fact order and disclosure semantics. */
+@media screen {
+  .article-body .prose figure.article-illustration {
+    max-inline-size: min(100%, 36rem);
+    margin-block: 1.5rem;
+    padding: .75rem;
+  }
+  .article-body .prose figure.article-illustration img,
+  .article-side figure img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin-inline: auto;
+  }
+  .article-body .prose figure.article-illustration figcaption,
+  .article-side figure figcaption {
+    text-align: start;
+    font: normal .9rem/1.5 var(--sans);
+    color: var(--muted);
+    margin: .65rem 0 0;
+    padding-block-start: .6rem;
+    border-block-start: 1px solid var(--line);
+    overflow-wrap: break-word;
+  }
+  .article-side h2 { overflow-wrap: break-word; }
+  .article-side dl div {
+    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+    align-items: start;
+    gap: .6rem;
+    padding: .5rem .7rem;
+  }
+  .article-side dt, .article-side dd {
+    min-width: 0;
+    overflow-wrap: break-word;
+    word-break: normal;
+    line-height: 1.5;
+  }
+  .article-side dt { font-size: .875rem; }
+  .article-side dd { font-size: .9rem; }
+}
+@media screen and (max-width: 899px) {
+  .article-side { inline-size: 100%; max-inline-size: 42rem; justify-self: start; }
+  .article-body .prose figure.article-illustration { padding: .5rem; margin-block: 1.2rem; }
+  .article-side dl div { gap: .5rem; padding: .45rem .6rem; }
+}
+
+/* Phase VII ER11.4: non-overlay contents navigation. The original shortcut
+   remains accessible at article end, with in-flow shortcuts in open sections. */
+@media screen {
+  .article-contents-jump, .article-contents-return {
+    position: static;
+    inset: auto;
+    z-index: auto;
+    display: block;
+    inline-size: fit-content;
+    max-inline-size: 100%;
+    min-height: 44px;
+    margin: .75rem 0 .5rem auto;
+    padding: .55rem .85rem;
+    background: var(--binding);
+    color: var(--binding-ink);
+    border: 1px solid var(--binding-line);
+    border-radius: .25rem;
+    font: 600 .85rem/1.4 var(--sans);
+    box-shadow: none;
+  }
+  .article-contents-return:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .article-contents a { scroll-margin-block: .35rem; }
+}
+@media print { .article-contents-return { display: none !important; } }
+
+/* Phase VII ER11.5: preserve the parchment/binding palette while separating
+   interactive boundaries from low-contrast decorative rules. */
+@media screen {
+  :root { --control-line: #8d7049; }
+  :root[data-theme=dark] { --control-line: #a88d66; }
+  main :is(button, input, select):not(.article-section-controls button),
+  .article-contents,
+  .article-long-table,
+  .sidebar details,
+  main .atlas-viewport {
+    border-color: var(--control-line);
+  }
+  /* Retain the leather binding and its own contrast pairing. */
+  .article-body .article-contents-jump,
+  .article-body .article-contents-return { border-color: var(--binding-line); }
+  #search { --pagefind-ui-border: var(--control-line); }
+  #search .pagefind-ui__search-input,
+  #search .pagefind-ui__search-clear { border-color: var(--control-line); }
+  #search .pagefind-ui__search-input::placeholder { color: var(--muted); opacity: 1; }
+  #search :is(input, button, a):focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  .article-body .prose table th { border-bottom-color: var(--control-line); }
+  .article-body .prose figure.article-illustration img {
+    /* Original artwork is not recoloured or inverted in either theme. */
+    outline: 1px solid var(--control-line);
+    outline-offset: -1px;
+  }
+}
+
+/* ER11.6: avoid cramped fact-label columns on the narrowest reading sheets.
+   Keep the original definition-list order, with labels above values. */
+@media screen and (max-width: 360px) {
+  .article-side dl div { grid-template-columns: minmax(0,1fr); gap: .15rem; }
+  .article-side dd { padding-inline-start: .5rem; }
+}
+
+/* ER12 final visual follow-up: preserve whole words in desktop reference tables,
+   allowing their existing scroll wrappers to accommodate intrinsic column widths. */
+@media screen and (min-width: 900px) {
+  .article-body .prose .article-table-scroll :is(th, td) {
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+}

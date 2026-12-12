@@ -27,7 +27,7 @@ related:
   - halden-and-rusk-electrical
   - archonian-civilian-radio-services
 ---
-**Radio communications** in the Known World employ ordinary radio waves rather than relying upon magical written transmission. Conventional radio constitutes an important component of modern communications technology, particularly within military establishments.
+**Radio communications** in the Known World employ ordinary radio waves rather than relying upon magical written transmission. Conventional radio is an important part of modern communications technology, particularly within military establishments.
 
 Conventional radio is the economically practical approach, while mana-powered radio is economically infeasible. Radio coexists with Gnomish-derived Aux communications, which developed primarily through the exchange and processing of written information.
 
@@ -49,7 +49,7 @@ By 1762 A.Di., radio is among the established technologies of the Known World. T
 
 ## Military applications
 
-Military communications constitute the principal application of conventional radio.
+Military communications are the principal application of conventional radio.
 
 ### Archon Sphere
 

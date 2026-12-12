@@ -1,0 +1,829 @@
+{
+  "package": "ER08.7",
+  "option": "C",
+  "parent": "c5b00a9b2cc008bc679f12cabd2985d851e54e66",
+  "approvedScope": [
+    "archon-combat-support-company",
+    "archon-logistics-company",
+    "archon-divisional-support-regiment",
+    "archon-corps-sustainment-regiment",
+    "archon-armoured-battalion",
+    "archon-artillery-battalion",
+    "archon-specialised-support-battalions",
+    "archon-military-support-institutions",
+    "archon-military-communications"
+  ],
+  "articleCount": 9,
+  "articlesEdited": 2,
+  "passageCount": 2,
+  "historicalMappingCount": 16,
+  "inlineHistoricalEventReferences": 7,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "archon-combat-support-company",
+      "path": "src/content/articles/archon-combat-support-company.md",
+      "baselineBlob": "ae98848d93c01ec0780c50886063e948178cf6b0",
+      "parentBlob": "ae98848d93c01ec0780c50886063e948178cf6b0",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-165"
+      ],
+      "withheld": [
+        "231 total accepted in attributed user summary; six specialist platoons, component names, individual strengths and command appointments retain consolidation-level provenance from earlier assistant establishment. Public component strengths remain provisional. Original designation Anti-Material retained. No extra HQ billets, team arrangements, vehicle or weapon allocations inferred; no new operational procedures or dates."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source retained verbatim; institutional descriptions and provenance retained."
+    },
+    {
+      "id": "archon-logistics-company",
+      "path": "src/content/articles/archon-logistics-company.md",
+      "baselineBlob": "35d1c388144e0e553bc6cdf931bf384e7f23a7ee",
+      "parentBlob": "35d1c388144e0e553bc6cdf931bf384e7f23a7ee",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-163"
+      ],
+      "withheld": [
+        "194 total and five elements accepted in attributed user statements. Individual allocation 24/40/60/40/30 and responsibilities retain consolidation-level provenance from earlier assistant table and Codex 27; public individual strengths explicitly provisional. Original responsibility-table heading preserved internally. D-IV planning distinct from implementation; title, exact authority, command grades, billets and internal allocations unconfirmed. No invented details."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source retained verbatim; institutional descriptions and provenance retained."
+    },
+    {
+      "id": "archon-divisional-support-regiment",
+      "path": "src/content/articles/archon-divisional-support-regiment.md",
+      "baselineBlob": "131362cc38b301df6a2948f20b76df2dca4d6a73",
+      "parentBlob": "131362cc38b301df6a2948f20b76df2dca4d6a73",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-division",
+          "archon-regiment",
+          "archon-logistics-company",
+          "archon-armed-forces",
+          "military-institutions",
+          "archon-corps-sustainment-regiment",
+          "archon-specialised-support-battalions"
+        ],
+        "workPackage": "E01 A09.1",
+        "sources": [
+          {
+            "source": "Recovered Archon Military Lore conversation, 2026-11-24",
+            "decision": "DSR fifth separate regiment, five permanent battalions; CSR permanent formation and support remit; manpower previously deferred."
+          },
+          {
+            "source": "Current author instruction to complete deferred institutions and delegated discretion",
+            "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+          }
+        ],
+        "withheld": [
+          "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source retained verbatim; institutional descriptions and provenance retained."
+    },
+    {
+      "id": "archon-corps-sustainment-regiment",
+      "path": "src/content/articles/archon-corps-sustainment-regiment.md",
+      "baselineBlob": "92fd0c6e20d4a3c061f852b5b85428ac18e9b15a",
+      "parentBlob": "92fd0c6e20d4a3c061f852b5b85428ac18e9b15a",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-corps-and-field-army-headquarters",
+          "archon-general-headquarters",
+          "archon-armed-forces",
+          "military-institutions",
+          "archon-divisional-support-regiment",
+          "archon-specialised-support-battalions"
+        ],
+        "workPackage": "E01 A09.1",
+        "sources": [
+          {
+            "source": "Recovered Archon Military Lore conversation, 2026-11-24",
+            "decision": "DSR fifth separate regiment, five permanent battalions; CSR permanent formation and support remit; manpower previously deferred."
+          },
+          {
+            "source": "Current author instruction to complete deferred institutions and delegated discretion",
+            "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+          }
+        ],
+        "withheld": [
+          "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source retained verbatim; institutional descriptions and provenance retained."
+    },
+    {
+      "id": "archon-armoured-battalion",
+      "path": "src/content/articles/archon-armoured-battalion.md",
+      "baselineBlob": "b1f55489cd132506a4b2c6a9b23fad28cf2226d9",
+      "parentBlob": "b1f55489cd132506a4b2c6a9b23fad28cf2226d9",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armoured-vehicles",
+          "archon-regiment",
+          "archon-armed-forces",
+          "archon-infantry-battalion",
+          "military-institutions",
+          "archon-artillery-battalion",
+          "ferida-korilane"
+        ],
+        "workPackage": "E01 A09.2-battalion-framework",
+        "sources": [
+          {
+            "source": "Current author-defined F designation and specialised platoon structure",
+            "decision": "Two vehicle teams, three vehicles per team; at least one Riflemen Team per vehicle team; LT in leading vehicle and PSG/XO with riflemen."
+          },
+          {
+            "source": "Existing Archon artillery, infantry, regiment and support articles",
+            "decision": "Predominantly towed artillery, variable specialised battalions, distinct infantry and sustainment establishments."
+          },
+          {
+            "source": "Author's delegated creative discretion",
+            "decision": "Common five-company administrative framework, three specialist companies, three platoons per Armoured Company, standard command appointments; artillery organisation kept equipment-dependent."
+          },
+          {
+            "source": "A09.2 personnel planning under delegated author discretion",
+            "decision": "Reference administrative personnel establishments: armoured 750, artillery 676. These are conditional planning complements and not vehicle/gun-specific requirements."
+          }
+        ],
+        "withheld": [
+          "Individual model crew complements and equipment inventories, exact weapon-specific artillery establishments, universal formation strengths, and seconded Faith Healer numbers."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Individual model crew complements and equipment inventories, exact weapon-specific artillery establishments, universal formation strengths, and seconded Faith Healer numbers."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source retained verbatim; institutional descriptions and provenance retained."
+    },
+    {
+      "id": "archon-artillery-battalion",
+      "path": "src/content/articles/archon-artillery-battalion.md",
+      "baselineBlob": "700bd27c86d6e22e3257f656f1ba62def4da8d4b",
+      "parentBlob": "700bd27c86d6e22e3257f656f1ba62def4da8d4b",
+      "passages": [
+        {
+          "before": "The [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.",
+          "after": "[Archon Land Forces](/Galatonia/articles/archon-land-forces/) describes the army's history, organisation and relationship with the wider Armed Forces.",
+          "rationale": "Remove redundant article label in reference sentence.",
+          "originalLine": 106,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "artillery-of-the-known-world",
+          "archon-regiment",
+          "archon-armed-forces",
+          "archon-infantry-battalion",
+          "military-institutions",
+          "archon-armoured-battalion",
+          "ka63-yukon-field-artillery-pattern-1608",
+          "ka81-tebetlin-heavy-field-gun",
+          "ka116-swindon-long-range-artillery-platform",
+          "ka204-stonebell"
+        ],
+        "workPackage": "E01 A09.2-battalion-framework",
+        "sources": [
+          {
+            "source": "Current author-defined F designation and specialised platoon structure",
+            "decision": "Two vehicle teams, three vehicles per team; at least one Riflemen Team per vehicle team; LT in leading vehicle and PSG/XO with riflemen."
+          },
+          {
+            "source": "Existing Archon artillery, infantry, regiment and support articles",
+            "decision": "Predominantly towed artillery, variable specialised battalions, distinct infantry and sustainment establishments."
+          },
+          {
+            "source": "Author's delegated creative discretion",
+            "decision": "Common five-company administrative framework, three specialist companies, three platoons per Armoured Company, standard command appointments; artillery organisation kept equipment-dependent."
+          },
+          {
+            "source": "A09.2 personnel planning under delegated author discretion",
+            "decision": "Reference administrative personnel establishments: armoured 750, artillery 676. These are conditional planning complements and not vehicle/gun-specific requirements."
+          }
+        ],
+        "withheld": [
+          "Individual model crew complements and equipment inventories, exact weapon-specific artillery establishments, universal formation strengths, and seconded Faith Healer numbers."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Individual model crew complements and equipment inventories, exact weapon-specific artillery establishments, universal formation strengths, and seconded Faith Healer numbers."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Terminological or reference wording only; technical and establishment descriptions unchanged."
+    },
+    {
+      "id": "archon-specialised-support-battalions",
+      "path": "src/content/articles/archon-specialised-support-battalions.md",
+      "baselineBlob": "74e6ed8e96b62c4bad455d3e4d343013e2016c96",
+      "parentBlob": "74e6ed8e96b62c4bad455d3e4d343013e2016c96",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-logistics-company",
+          "archon-battalion-headquarters-company",
+          "archon-combat-support-company",
+          "archon-armed-forces",
+          "military-institutions",
+          "archon-divisional-support-regiment",
+          "archon-corps-sustainment-regiment"
+        ],
+        "workPackage": "E01 A09.1",
+        "sources": [
+          {
+            "source": "Recovered Archon Military Lore conversation, 2026-11-24",
+            "decision": "DSR fifth separate regiment, five permanent battalions; CSR permanent formation and support remit; manpower previously deferred."
+          },
+          {
+            "source": "Current author instruction to complete deferred institutions and delegated discretion",
+            "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+          }
+        ],
+        "withheld": [
+          "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact individual specialist billets, named formations, equipment inventories and distinct specialised armour/artillery battalion establishments."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source retained verbatim; institutional descriptions and provenance retained."
+    },
+    {
+      "id": "archon-military-support-institutions",
+      "path": "src/content/articles/archon-military-support-institutions.md",
+      "baselineBlob": "28502c017279c5262fddc061e22d0b04acd758c8",
+      "parentBlob": "28502c017279c5262fddc061e22d0b04acd758c8",
+      "passages": [
+        {
+          "before": "The broader religious and magical context is described in [Faith Magic](/Galatonia/articles/faith-magic/).",
+          "after": "[Faith Magic](/Galatonia/articles/faith-magic/) describes the broader religious and magical context.",
+          "rationale": "Direct cross-reference wording.",
+          "originalLine": 74,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armed-forces",
+          "archon-general-headquarters",
+          "archon-logistics-company",
+          "archon-battalion-headquarters-company",
+          "archon-combat-support-company",
+          "archon-military-communications",
+          "faith-magic",
+          "military-institutions",
+          "archon-air-station-establishments",
+          "archon-river-stations",
+          "archon-industrial-supply",
+          "keldran-central-stores"
+        ],
+        "workPackage": "E01 A09",
+        "sources": [
+          {
+            "source": "Existing Archon Logistics Company, Battalion Headquarters Company, Combat Support Company, Military Communications and Faith Magic articles",
+            "decision": "Preserve confirmed totals, provisional breakdowns, seconded Faith Healers and radio/Aux distinction."
+          },
+          {
+            "source": "A02–A08 institutional development and master chronology",
+            "decision": "GHQ national administration, branch-specific support, professional qualifications and historical context."
+          },
+          {
+            "source": "Author's delegated creative discretion",
+            "decision": "Consolidated common support framework across three existing branches; distinct planning and implementation roles; no additional service branches."
+          }
+        ],
+        "withheld": [
+          "Divisional Support Regiment and Corps Sustainment Regiment remain deferred; no new higher-level formation tables or personnel totals.",
+          "Existing provisional company and battalion internal allocations are not promoted to confirmed status.",
+          "No new religious healing effects, named medical institutions, technical procedures, equipment specifications, precise inventories or support service command titles."
+        ]
+      },
+      "inlineHistoricalEventIds": [
+        "event-116",
+        "event-140",
+        "event-163",
+        "event-167"
+      ],
+      "withheld": [
+        "Divisional Support Regiment and Corps Sustainment Regiment remain deferred; no new higher-level formation tables or personnel totals.",
+        "Existing provisional company and battalion internal allocations are not promoted to confirmed status.",
+        "No new religious healing effects, named medical institutions, technical procedures, equipment specifications, precise inventories or support service command titles."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Terminological or reference wording only; technical and establishment descriptions unchanged."
+    },
+    {
+      "id": "archon-military-communications",
+      "path": "src/content/articles/archon-military-communications.md",
+      "baselineBlob": "4f88384a4df30428ede628217fc94c77f0856f3d",
+      "parentBlob": "4f88384a4df30428ede628217fc94c77f0856f3d",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1641–1665 A.Di.",
+          "title": "The Expansion of Civilian Mechanisation",
+          "id": "event-177"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-074"
+      ],
+      "withheld": [
+        "Original summary-level sound vibration and ink explanation, ordinary unencrypted networks and separately inscribed military Aux networks retained in editorial ledger and baseline; omitted from public prose/infobox consistent with Aux Communications Networks refinement, not rejected. Network separation does not independently establish encryption, authentication or immunity from interception. Platoon communications specialist and four-person company team remain provisional; 30-person battalion element established. Mana Sustainment support retained at consolidation level. No new equipment, procedures, protocols or allocations. Full original conversation not independently recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source retained verbatim; institutional descriptions and provenance retained."
+    }
+  ],
+  "crossCohortReconciliation": {
+    "articles": [
+      {
+        "id": "military-institutions",
+        "path": "src/content/articles/military-institutions.md",
+        "baselineBlob": "4f22f688cbc63371a28f37445df2d20a6de32a39",
+        "parentBlob": "3d8b264444a7fc615e4c2275bea2539680dd85e3",
+        "passages": [
+          {
+            "before": "| [Archon Division](/Galatonia/articles/archon-division/) | Four regiments and battlefront responsibility |",
+            "after": "| [Archon Division](/Galatonia/articles/archon-division/) | Four principal regiments, separate Divisional Support Regiment and battlefront responsibility |",
+            "rationale": "ER08.1-F01: align comparative table with established divisional terminology; only this cell changed.",
+            "originalLine": 177,
+            "classification": "editorial expression only"
+          }
+        ],
+        "protectedPhaseVPassages": 0,
+        "originalHistoricalReferences": [
+          {
+            "date": "2450 B.A.",
+            "title": "The Beginning of Organised League–Mermaid Warfare",
+            "id": "event-027"
+          },
+          {
+            "date": "30–20 B.A.",
+            "title": "The Gnomish Military Forum",
+            "id": "event-056"
+          },
+          {
+            "date": "25–5 B.A.",
+            "title": "The Construction of the Great Wall",
+            "id": "event-058"
+          },
+          {
+            "date": "1127 A.Di.",
+            "title": "The Invention of Gunpowder",
+            "id": "event-131"
+          },
+          {
+            "date": "1208–1250 A.Di.",
+            "title": "The Standardisation of Firearms and Artillery",
+            "id": "event-136"
+          },
+          {
+            "date": "1254 A.Di.",
+            "title": "The Mesomaic Coastal Defence Programme",
+            "id": "event-138"
+          },
+          {
+            "date": "1274–1282 A.Di.",
+            "title": "The First Loretician–Archon War",
+            "id": "event-140"
+          },
+          {
+            "date": "1283–1320 A.Di.",
+            "title": "The Expansion of Military Manufacturing",
+            "id": "event-141"
+          },
+          {
+            "date": "1471 A.Di.",
+            "title": "The Outbreak of the Bushfire War",
+            "id": "event-151"
+          },
+          {
+            "date": "1476 A.Di.",
+            "title": "The Conclusion of the Bushfire War",
+            "id": "event-154"
+          },
+          {
+            "date": "1576–1600 A.Di.",
+            "title": "The Mechanisation of Military Transport",
+            "id": "event-163"
+          },
+          {
+            "date": "1601–1611 A.Di.",
+            "title": "The Loretician–Archon Arms Race",
+            "id": "event-165"
+          },
+          {
+            "date": "1612 A.Di.",
+            "title": "The Second Loretician–Archon War",
+            "id": "event-167"
+          },
+          {
+            "date": "1618 A.Di.",
+            "title": "The Development of Combined-Arms Operations",
+            "id": "event-172"
+          },
+          {
+            "date": "1644 A.Di.",
+            "title": "The Council of Commercial Neutrality",
+            "id": "event-178"
+          },
+          {
+            "date": "1686–1700 A.Di.",
+            "title": "The Debate over Modern Warfare",
+            "id": "event-182"
+          },
+          {
+            "date": "1721–1740 A.Di.",
+            "title": "The Mechanised Arms Race",
+            "id": "event-186"
+          },
+          {
+            "date": "1762 A.Di.",
+            "title": "The Beginning of the Storyline",
+            "id": "event-200"
+          }
+        ],
+        "originalExpansionProvenance": null,
+        "inlineHistoricalEventIds": [
+          "event-027",
+          "event-058",
+          "event-131",
+          "event-140",
+          "event-167",
+          "event-178"
+        ],
+        "withheld": [
+          "Comparative overview based on original chronology and Batch 09 inventory, not independent complete original codex. Original Earth era benchmark retained internally. No national totals, comparative military ranking, new command hierarchy, force strengths, allocations, campaigns, uniform defence agreement or central Thalassian/Gnomish army inferred. DSR deferred; detailed establishments reserved for individual sources. Original references to migration batches retained only in editorial record."
+        ],
+        "checks": {
+          "frontmatterIdentical": true,
+          "linksIdentical": true,
+          "headingsIdentical": true,
+          "tableRowsIdentical": false,
+          "numericTokensIdentical": true,
+          "allUneditedSourceVerbatim": true,
+          "phaseVPassagesPreserved": 0,
+          "ledgerMappingsMatchTimeline": true,
+          "immutableER03Pilot": false
+        },
+        "reviewStatus": "validated",
+        "editorialAssessment": "Terminological or reference wording only; technical and establishment descriptions unchanged.",
+        "previousReviewRecord": "sources/editorial/phase-7-er08-1-review.json",
+        "followUp": "ER08.1-F01"
+      },
+      {
+        "id": "archon-corps-and-field-army-headquarters",
+        "path": "src/content/articles/archon-corps-and-field-army-headquarters.md",
+        "baselineBlob": "e99b8b16219d441903c6db56cbd011ce2da9c873",
+        "parentBlob": "e99b8b16219d441903c6db56cbd011ce2da9c873",
+        "passages": [
+          {
+            "before": "Each [Archon Division](/Galatonia/articles/archon-division/) contains four regiments, but the institutional arrangement does not establish a standard number of divisions per corps.",
+            "after": "Each [Archon Division](/Galatonia/articles/archon-division/) contains four principal regiments and a separate Divisional Support Regiment, but the institutional arrangement does not establish a standard number of divisions per corps.",
+            "rationale": "ER08.4-F01: reconcile principal/support distinction without changing establishments.",
+            "originalLine": 34,
+            "classification": "editorial expression only"
+          }
+        ],
+        "protectedPhaseVPassages": 0,
+        "originalHistoricalReferences": [
+          {
+            "date": "1274–1282 A.Di.",
+            "title": "The First Loretician–Archon War",
+            "id": "event-140"
+          },
+          {
+            "date": "1612 A.Di.",
+            "title": "The Second Loretician–Archon War",
+            "id": "event-167"
+          },
+          {
+            "date": "1618 A.Di.",
+            "title": "The Development of Combined-Arms Operations",
+            "id": "event-172"
+          },
+          {
+            "date": "1686–1700 A.Di.",
+            "title": "The Debate over Modern Warfare",
+            "id": "event-182"
+          },
+          {
+            "date": "1721–1740 A.Di.",
+            "title": "The Mechanised Arms Race",
+            "id": "event-186"
+          },
+          {
+            "date": "1762 A.Di.",
+            "title": "The Beginning of the Storyline",
+            "id": "event-200"
+          }
+        ],
+        "originalExpansionProvenance": null,
+        "inlineHistoricalEventIds": [
+          "event-140",
+          "event-167"
+        ],
+        "withheld": [
+          "Original prior-conversation excerpts and attributed summaries retained; no complete original transcript independently recovered. Corps multiple divisions; staff-only Field Army HQ usually within existing constituent corps; lean GHQ and wartime reassignment preserved. No fixed corps count, HQ staff, grades, total strength, foundation date or brigade inferred."
+        ],
+        "checks": {
+          "frontmatterIdentical": true,
+          "linksIdentical": true,
+          "headingsIdentical": true,
+          "tableRowsIdentical": true,
+          "numericTokensIdentical": true,
+          "allUneditedSourceVerbatim": true,
+          "phaseVPassagesPreserved": 0,
+          "ledgerMappingsMatchTimeline": true,
+          "immutableER03Pilot": false
+        },
+        "reviewStatus": "validated",
+        "editorialAssessment": "Terminological or reference wording only; technical and establishment descriptions unchanged.",
+        "previousReviewRecord": "sources/editorial/phase-7-er08-4-review.json",
+        "followUp": "ER08.4-F01"
+      }
+    ],
+    "articleCount": 2,
+    "historicalMappingCount": 24,
+    "status": "validated",
+    "note": "Previous acceptance records remain historical evidence. Two revised articles reopened for exact-head CI and rendered review; counters temporarily exclude them. Only authorised comparative table cell changes; all other table rows and numeric tokens preserved.",
+    "acceptance": {
+      "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+      "ci": 391,
+      "runId": 48919349660,
+      "visualArtifactId": 16592163232,
+      "screenshots": 16,
+      "directlyInspected": 16,
+      "articles": 2,
+      "automatedBrowserChecks": "passed",
+      "note": "Both cross-cohort sources confirmed revised wording; their 16 views included in the 88 above, not additive."
+    }
+  },
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "c5b00a9b2cc008bc679f12cabd2985d851e54e66",
+    "ci": 390,
+    "runId": 48917856714,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Divisional terminology",
+      "assessment": "The separate fifth DSR is already established in the division, flagship and DSR sources. Comparative index and corps prose now use matching terminology without changing establishment figures."
+    },
+    {
+      "topic": "Support institutional distinctions",
+      "assessment": "Existing planning/implementation boundaries, independent religious secondment, professional functions, provisional figures and technical distinctions retained."
+    }
+  ],
+  "limitations": "Original complete transcripts not independently recovered. Seven cohort articles retained verbatim. 35 directly applicable source assertions checked. Full exact-head CI and rendered acceptance of all eleven pending articles required.",
+  "acceptance": {
+    "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+    "ci": 391,
+    "runId": 48919349660,
+    "visualArtifactId": 16592163232,
+    "screenshots": 88,
+    "directlyInspected": 88,
+    "articles": 11,
+    "automatedBrowserChecks": "passed",
+    "note": "All eleven articles in manifest, including both cross-cohort corrections. 44 default and 44 expanded views inspected in sixteen scaled contact sheets at 1440px and 390px in both themes. SHA-256 1f50dcfb83737390e19882b3729bf9cce094e89367bcdc2c8bf531f396813ff8 verified. No blocking layout defects apparent at contact-sheet scale; full-resolution original archive retained."
+  }
+}

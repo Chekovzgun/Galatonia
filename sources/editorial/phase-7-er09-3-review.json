@@ -1,0 +1,497 @@
+{
+  "package": "ER09.3",
+  "option": "C",
+  "parent": "afa7a55792982aac8d20dfd56dc777468c4c889f",
+  "approvedScope": [
+    "first-arkos-civil-war",
+    "second-arkos-civil-war",
+    "estates-affair",
+    "great-walkout",
+    "garuda-abstention",
+    "third-arkos-civil-war"
+  ],
+  "articleCount": 6,
+  "articlesEdited": 4,
+  "passageCount": 4,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 8,
+  "inlineHistoricalEventReferences": 7,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "first-arkos-civil-war",
+      "path": "src/content/articles/first-arkos-civil-war.md",
+      "baselineBlob": "24073a16b8de7adafc34210461fa9bb88fb204b7",
+      "passages": [
+        {
+          "before": "It represented the unresolved struggle over the organisation of the newly unified Empire.",
+          "after": "The conflict reflected unresolved disputes over the organisation of the newly unified Empire.",
+          "originalLine": 30,
+          "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "arkos-empire",
+          "government-of-arkos",
+          "pre-imperial-arkos",
+          "veyrath-system",
+          "twelve-founding-clans",
+          "arkosian-articles-of-settlement",
+          "second-arkos-civil-war"
+        ],
+        "workPackage": "AS02.13.1 — First Civil War origins",
+        "sources": [
+          {
+            "source": "Master historical chronology, event-082",
+            "decision": "376–430 A.Di.; taxation, racial privilege and political authority; imperial hierarchy survives; grievances unresolved."
+          },
+          {
+            "source": "Author approval, Phase VI AS02.13.1",
+            "decision": "First Civil War principally involves competing aristocratic and territorial interests with Human and other population grievances entangled; conflict over terms of unification rather than an exclusively Human-led revolution."
+          },
+          {
+            "source": "Author acceptance, Phase VI AS02.13.2",
+            "decision": "Negotiated settlement primarily resolves aristocratic and territorial grievances while neglecting lower-stratum concerns; adopt proposed Arkosian Articles of Settlement and broad constitutional and administrative concessions."
+          }
+        ],
+        "withheld": [
+          "Specific factions, named leaders, military chronology, precise terms and signatories of the Articles of Settlement and causes of the Second Civil War beyond existing canon remain open."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-082"
+      ],
+      "inlineHistoricalEventIds": [
+        "event-076",
+        "event-082"
+      ],
+      "withheld": [
+        "Specific factions, named leaders, military chronology, precise terms and signatories of the Articles of Settlement and causes of the Second Civil War beyond existing canon remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Wording only; all canonical events, responsibility, qualifications and quotations retained."
+    },
+    {
+      "id": "second-arkos-civil-war",
+      "path": "src/content/articles/second-arkos-civil-war.md",
+      "baselineBlob": "45d42721a10d9eeadb23258375cec0c57cb45de7",
+      "passages": [
+        {
+          "before": "individual reform instruments, mechanisms ending the war and specific measures of retrenchment remain open.",
+          "after": "individual reform instruments, the mechanisms that ended the war and specific measures of retrenchment remain unspecified.",
+          "originalLine": 49,
+          "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "arkos-empire",
+          "first-arkos-civil-war",
+          "arkosian-settlements-and-urban-society",
+          "veyrath-system",
+          "estates-affair",
+          "caelistra-eludo",
+          "queen-toura",
+          "touran-reforms",
+          "arkosian-human-political-movements",
+          "third-arkos-civil-war"
+        ],
+        "workPackage": "AS02.13.3 — Second Civil War economic catalyst",
+        "sources": [
+          {
+            "source": "Master historical chronology, event-100",
+            "decision": "686–720 A.Di.; renewed taxation, political authority and racial privilege disputes; imperial order survives while opposition increases."
+          },
+          {
+            "source": "Author approval, Phase VI AS02.13.3",
+            "decision": "Economic crisis as catalyst for Second Civil War, exposing systemic grievances and tensions over preservation of aristocratic revenues and privileges."
+          },
+          {
+            "source": "Author approval, Phase VI AS02.13.4",
+            "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+          },
+          {
+            "source": "Author clarification, Phase VI AS02.13.5",
+            "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+          },
+          {
+            "source": "Author approval, AS02.13.6",
+            "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+          },
+          {
+            "source": "Author addition, AS02.13.7",
+            "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+          }
+        ],
+        "withheld": [
+          "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-100"
+      ],
+      "inlineHistoricalEventIds": [
+        "event-100"
+      ],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Wording only; all canonical events, responsibility, qualifications and quotations retained."
+    },
+    {
+      "id": "estates-affair",
+      "path": "src/content/articles/estates-affair.md",
+      "baselineBlob": "e17a71d4af27c4e926a684e260ef8f63992f4393",
+      "passages": [
+        {
+          "before": "The remark became widely circulated and satirised in pamphlets, markets, public meetings and veteran associations.",
+          "after": "The remark circulated widely and was satirised in pamphlets, markets, public meetings and veteran associations.",
+          "originalLine": 30,
+          "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "caelistra-eludo",
+          "second-arkos-civil-war",
+          "arkosian-settlements-and-urban-society"
+        ],
+        "workPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
+        "sources": [
+          {
+            "source": "Author approval, Phase VI AS02.13.4",
+            "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+          },
+          {
+            "source": "Author clarification, Phase VI AS02.13.5",
+            "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+          }
+        ],
+        "withheld": [
+          "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Wording only; all canonical events, responsibility, qualifications and quotations retained."
+    },
+    {
+      "id": "great-walkout",
+      "path": "src/content/articles/great-walkout.md",
+      "baselineBlob": "b2730c80ab07d1091d74b3714d98440243c6c35a",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "imperial-assembly-of-arkos",
+          "arkosian-fiscal-crisis",
+          "third-arkos-civil-war",
+          "arkosian-inquisition",
+          "arkosian-human-political-movements"
+        ],
+        "workPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
+        "sources": [
+          {
+            "source": "Author approval, AS02.13.9",
+            "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+          },
+          {
+            "source": "Author approval and addition, AS02.13.10",
+            "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+          }
+        ],
+        "withheld": [
+          "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; no justified non-substantive change."
+    },
+    {
+      "id": "garuda-abstention",
+      "path": "src/content/articles/garuda-abstention.md",
+      "baselineBlob": "b3ced741c6b348b5de5399030a66801b889c3f4b",
+      "passages": [
+        {
+          "before": "the refusal of Garuda Elves to involve themselves on behalf of the imperial establishment",
+          "after": "the refusal of Garuda Elves to intervene on behalf of the imperial establishment",
+          "originalLine": 21,
+          "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "third-arkos-civil-war",
+          "browncoats",
+          "twelve-founding-clans",
+          "arkosian-imperial-formations",
+          "isabelle-terio",
+          "archon-military-identity-and-traditions",
+          "aelandra-garuda",
+          "postwar-fate-of-the-great-clans"
+        ],
+        "workPackage": "AS02.13.11 — Garuda abstention and military fracture",
+        "sources": [
+          {
+            "source": "Author approval and addition, Phase VI AS02.13.11",
+            "decision": "Substantial defections from Imperial Formations including Elven officers and commanders; many Garuda Elves valued honour, camaraderie and soldiering, aided former soldiers and famously declared non-intervention, leaving the determination of will to decide the Empire's fate."
+          },
+          {
+            "source": "Author instruction, Phase VI AS02.13.12",
+            "decision": "Attribute the previously proposed Garuda declaration to a Garuda clanswoman."
+          },
+          {
+            "source": "Editorial implementation of delegated attribution",
+            "decision": "Name Lady Aelandra Garuda, High Elven clanswoman and senior officer of Garuda Imperial Formations; 843 A.Di.; in-world document title The Garuda Declaration of Abstention. Preserve proposed quotation verbatim."
+          }
+        ],
+        "withheld": [
+          "Precise rank, lifetime, day and venue, archival particulars, command authority, individual assistance and postwar career remain unspecified. No assumed relationship to Isabelle Terio or modern Garuda Rifles."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Precise rank, lifetime, day and venue, archival particulars, command authority, individual assistance and postwar career remain unspecified. No assumed relationship to Isabelle Terio or modern Garuda Rifles."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Wording only; all canonical events, responsibility, qualifications and quotations retained."
+    },
+    {
+      "id": "third-arkos-civil-war",
+      "path": "src/content/articles/third-arkos-civil-war.md",
+      "baselineBlob": "11bfa51e21c986876e79bfcd8ffc3825977ff169",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "arkos-empire",
+          "second-arkos-civil-war",
+          "veyrath-system",
+          "arkosian-human-political-movements",
+          "arkosian-inquisition",
+          "browncoats",
+          "arkosian-fiscal-crisis",
+          "great-walkout",
+          "isabelle-terio",
+          "garuda-abstention",
+          "burning-of-house-chantelle",
+          "massacre-of-tavern-bosch",
+          "public-execution-of-yulia-merenault",
+          "hawthorn-spears",
+          "black-talvoss-guard",
+          "siege-of-rosenfeld",
+          "arkosian-revolutionary-council",
+          "imperial-house-civil-war",
+          "great-settlement"
+        ],
+        "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
+        "sources": [
+          {
+            "source": "Author approval, AS02.13.6",
+            "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+          },
+          {
+            "source": "Author addition, AS02.13.7",
+            "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+          },
+          {
+            "source": "Master historical chronology events 100, 110, 113–116",
+            "decision": "Preserve established dates and outcomes."
+          },
+          {
+            "source": "Author approval and addition, Phase VI AS02.13.8",
+            "decision": "Increasing cost of imperial military, bureaucracy, Inquisition, infrastructure and security, and reluctance to tax Great Clans more heavily, motivated disproportionate taxation. When called to a vote, Humans had disproportionately few representative votes relative to population; Great Clans and Elves held greater voting power."
+          },
+          {
+            "source": "Author approval, AS02.13.9",
+            "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+          },
+          {
+            "source": "Author approval and addition, AS02.13.10",
+            "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+          },
+          {
+            "source": "Author additions, Phase VI AS02.13.13",
+            "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+          },
+          {
+            "source": "Author approval and additions, AS02.13.14",
+            "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+          },
+          {
+            "source": "Author clarification, Phase VI AS02.13.15",
+            "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+          },
+          {
+            "source": "Author clarification, AS02.13.16",
+            "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+          },
+          {
+            "source": "Author approval and addition, AS02.13.17",
+            "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+          },
+          {
+            "source": "Author decision, AS02.13.18",
+            "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+          }
+        ],
+        "withheld": [
+          "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-100",
+        "event-110",
+        "event-113",
+        "event-114",
+        "event-115",
+        "event-116"
+      ],
+      "inlineHistoricalEventIds": [
+        "event-110",
+        "event-113",
+        "event-114",
+        "event-116"
+      ],
+      "withheld": [
+        "Specific nonmilitary reform provisions, Proclamation of Imperial Restoration, precise war-ending mechanism, party names and alignments, Inquisition founder and exact date, legal remit and methods, fiscal rates and dates, final war leaders and course remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Reviewed and retained verbatim following CI #404. Original full source restored; presentation comparison safeguard preserved."
+    }
+  ],
+  "consistencyReview": [
+    {
+      "topic": "Arkosian historical causation, political affiliations and constitutional transition",
+      "assessment": "Historical dates, established responsibility, quoted material, institutional distinctions and uncertainties retained. No new historical facts or inferred responsibility."
+    }
+  ],
+  "limitations": "Original provenance ledgers retained; full historical discussion transcripts not independently recovered. No Phase V source record or immutable presentation pilot edited. Consolidated exact-head CI and risk-based rendered acceptance required.",
+  "correction": {
+    "ci": 404,
+    "runId": 48954720635,
+    "failedHead": "63882f3c2e36ce3c644d788fe5929ac959126f58",
+    "article": "third-arkos-civil-war",
+    "reason": "ER03 no-JavaScript semantic comparison requires unchanged prose for all ten presentation comparison pages. Restore source byte-for-byte; do not modify safeguards.",
+    "restoredBlob": "11bfa51e21c986876e79bfcd8ffc3825977ff169",
+    "revertedPassages": [
+      {
+        "before": "but its establishment backfired and intensified the crisis.",
+        "after": "but its establishment instead intensified the crisis.",
+        "originalLine": 36,
+        "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+        "classification": "editorial expression only"
+      }
+    ],
+    "validation": "exact-head CI required"
+  },
+  "acceptance": {
+    "head": "20eda2ece634013074275571207597ab9c64820a",
+    "ci": 405,
+    "runId": 48956491781,
+    "visualArtifactId": 16609188951,
+    "screenshots": 48,
+    "directlyInspected": 4,
+    "articles": 6,
+    "automatedBrowserChecks": "passed",
+    "sampledArticles": [
+      "third-arkos-civil-war",
+      "estates-affair"
+    ],
+    "note": "Accepted under authorised consolidated risk-based sampling; all cohort articles automatically validated. Shared evidence and sampling limitations documented in consolidated batch record."
+  }
+}

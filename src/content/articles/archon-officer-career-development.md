@@ -45,4 +45,4 @@ Professional assessment considers competence, conduct, experience, educational a
 
 [General Headquarters](/Galatonia/articles/archon-general-headquarters/) oversees common officer standards and appointment assessment. Service authorities administer branch preparation within those standards. Constitutional responsibility for national defence remains with the Matriarch Council; senior military appointments do not confer independent civil authority.
 
-Further details of professional preparation and contractual obligations appear in [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) and [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/).
+Further information on professional preparation and contractual obligations appears in [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) and [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/).

@@ -41,6 +41,6 @@ Unequal educational opportunities and material resources could further constrain
 
 ## Historical significance
 
-The imperial administrative tradition illustrates both the capacity of Arkos to develop useful civilian institutions and the limitations imposed by its social order. Its professional knowledge and methods formed part of the administrative inheritance available to the [Archon Sphere](/Galatonia/articles/archon-sphere/) after the Great Settlement of 851 A.Di. The precise transfer of particular offices, personnel, examination systems and institutional names remains to be established.
+The imperial administrative tradition illustrates both the capacity of Arkos to develop useful civilian institutions and the limitations imposed by its social order. Its professional knowledge and methods formed part of the administrative inheritance available to the [Archon Sphere](/Galatonia/articles/archon-sphere/) after the Great Settlement of 851 A.Di. The precise transfer of particular offices, personnel, examination systems and institutional names is not established.
 
 The contemporary [Archonian Civil Service](/Galatonia/articles/archonian-civil-service/) employs competitive examinations, qualifications and experience without racial restrictions or hereditary entitlement. The continuity of useful professional methods does not establish the uninterrupted survival of particular imperial offices.

@@ -1,0 +1,631 @@
+{
+  "package": "ER08.4",
+  "option": "C",
+  "parent": "36d3aa8cca240f749056ea79163600daab80eda4",
+  "approvedScope": [
+    "archon-armed-forces",
+    "archon-general-headquarters",
+    "archon-land-forces",
+    "archon-maritime-forces",
+    "archon-aerial-forces",
+    "archon-corps-and-field-army-headquarters"
+  ],
+  "articleCount": 6,
+  "articlesEdited": 4,
+  "passageCount": 4,
+  "historicalMappingCount": 29,
+  "expansionSourceEventReferences": 8,
+  "inlineHistoricalEventReferences": 43,
+  "protectedPhaseVPassages": 24,
+  "additionalProtectedPassageChecks": 1,
+  "records": [
+    {
+      "id": "archon-armed-forces",
+      "path": "src/content/articles/archon-armed-forces.md",
+      "baselineBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+      "passages": [],
+      "protectedPhaseVPassages": 24,
+      "additionalProtectedPassageChecks": 1,
+      "originalHistoricalReferences": [
+        {
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "id": "event-115"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "853–900 A.Di.",
+          "title": "The First Archonal Reforms",
+          "id": "event-117"
+        },
+        {
+          "date": "1001–1040 A.Di.",
+          "title": "The Loretician–Archon Frontier Disputes",
+          "id": "event-126"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-082",
+        "event-100",
+        "event-114",
+        "event-115",
+        "event-116",
+        "event-126",
+        "event-131",
+        "event-135",
+        "event-140",
+        "event-141",
+        "event-161",
+        "event-163",
+        "event-165",
+        "event-167",
+        "event-170",
+        "event-171",
+        "event-172",
+        "event-174",
+        "event-182",
+        "event-186"
+      ],
+      "withheld": [
+        "Original complete Archon codex not recovered. No brigade echelon inferred; no separate official service titles, service HQs, maritime/aerial establishments, national totals, wartime ceiling, precise political command relationship, GHQ founding date, or claim all formations established during wars. DSR explicitly deferred. Original 27-person Lieutenant-commanded platoon attribution retained."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 24,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Immutable pilot retained verbatim; all 24 Phase V recorded passages and additional historical correction verified exact."
+    },
+    {
+      "id": "archon-general-headquarters",
+      "path": "src/content/articles/archon-general-headquarters.md",
+      "baselineBlob": "d664b0befb18caf941896af65c2b1f868da40f20",
+      "passages": [
+        {
+          "before": "General Headquarters serves as a point of coordination between the different service branches of the",
+          "after": "General Headquarters serves as a point of coordination between the service branches of the",
+          "rationale": "Remove redundant qualifier without changing scope.",
+          "originalLine": 48,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "additionalProtectedPassageChecks": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-163"
+      ],
+      "withheld": [
+        "GHQ remit, lean peace staffing, wartime reassignment and Field Army HQ embedded within existing corps retained. No founding date, staff counts, rank appointments, independent service HQs, service chiefs, constitutional command authorities or inference all personnel transfer or GHQ ceases to exist. Earlier attributed summaries and user excerpts, not complete original transcript."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Nontechnical expression only; all technical content and institutional establishments retained verbatim."
+    },
+    {
+      "id": "archon-land-forces",
+      "path": "src/content/articles/archon-land-forces.md",
+      "baselineBlob": "1d0022f930312bcdc82f25c39f4ffb14d6f49d85",
+      "passages": [
+        {
+          "before": "Their responsibilities are exercised within national defence policy established by the Matriarch Council.",
+          "after": "They exercise these responsibilities within national defence policy established by the Matriarch Council.",
+          "rationale": "Use active voice while preserving constitutional authority.",
+          "originalLine": 79,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "additionalProtectedPassageChecks": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armed-forces",
+          "archon-sphere",
+          "archon-general-headquarters",
+          "archon-infantry-doctrine",
+          "archon-regiment",
+          "archon-division",
+          "archon-corps-and-field-army-headquarters",
+          "archon-military-equipment",
+          "military-institutions",
+          "fa-97-pattern-landship",
+          "fa-33-iron-hull",
+          "fa-42-boars",
+          "fa-97c",
+          "fa-97a",
+          "fa-18-rampart",
+          "fa-97b",
+          "fc-12-reed",
+          "fc-24-stoneback",
+          "fc-51-courier",
+          "fx-08-feather",
+          "fx-16-lantern",
+          "fx-21-atlas",
+          "archon-land-forces-training-establishments",
+          "archon-formation-honours",
+          "archon-named-military-formations",
+          "27th-assault-company",
+          "garuda-rifles",
+          "11th-rodrot-rifles",
+          "8th-colour-company"
+        ],
+        "workPackage": "AF02",
+        "sources": [
+          {
+            "source": "E01 flagship and supporting articles",
+            "decision": "Consolidate existing army history, command, infantry organisation, conditional reference establishments, equipment nomenclature and common personnel standards. Preserve the author-established specialised platoon structure and DSR/CSR distinction."
+          },
+          {
+            "source": "Author-approved AF editorial direction and continuation",
+            "decision": "Original historical encyclopaedic lead, clear section headings and readable narrative. No new personnel totals or military equipment models assigned."
+          }
+        ],
+        "withheld": [
+          "Exact independent branch founding date, branch commander title and grade, total service strength, named formations, individual equipment models and inventories, detailed equipment-specific personnel complements and original artwork."
+        ]
+      },
+      "inlineHistoricalEventIds": [
+        "event-114",
+        "event-115",
+        "event-116",
+        "event-131",
+        "event-140",
+        "event-163",
+        "event-167",
+        "event-182",
+        "event-186"
+      ],
+      "withheld": [
+        "Exact independent branch founding date, branch commander title and grade, total service strength, named formations, individual equipment models and inventories, detailed equipment-specific personnel complements and original artwork."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Nontechnical expression only; all technical content and institutional establishments retained verbatim."
+    },
+    {
+      "id": "archon-maritime-forces",
+      "path": "src/content/articles/archon-maritime-forces.md",
+      "baselineBlob": "5025a02b65d60637d55464d4a3784c85963a54b1",
+      "passages": [
+        {
+          "before": "Their service identity derives from their professional responsibilities in aquatic environments, rather than possession of a sovereign coastline.",
+          "after": "Their service identity reflects professional responsibilities in aquatic environments rather than possession of a sovereign coastline.",
+          "rationale": "Clarify institutional identity while preserving inland geography.",
+          "originalLine": 39,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "additionalProtectedPassageChecks": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armed-forces",
+          "archon-general-headquarters",
+          "archon-sphere",
+          "archon-territories",
+          "mesomaic-coastal-territories",
+          "military-institutions",
+          "archon-military-watercraft",
+          "v-04-waypost",
+          "v-17-lockward",
+          "v-26-watchreed",
+          "v-32-ferryhand",
+          "v-41-millback",
+          "v-45-loadmere",
+          "v-53-crosswell",
+          "archon-maritime-flotillas-and-detachments",
+          "archon-waterway-commands",
+          "archon-river-stations",
+          "archon-maritime-training-establishments",
+          "archon-formation-honours",
+          "archon-named-military-formations",
+          "6th-lockkeepers-flotilla",
+          "archonian-inland-commerce"
+        ],
+        "workPackage": "E01 A06",
+        "sources": [
+          {
+            "source": "Author-provided regional map, current conversation",
+            "decision": "Author explicitly confirms Archon is landlocked; map depicts blue Archon territory separated from ocean by Mesomaic buffer zone and coastal territory, Misan to west, Thalassian waterways within Misan."
+          },
+          {
+            "source": "A06 author-approved continuation and A02 delegated creative discretion",
+            "decision": "Inland-waterway military service; inherited waterborne support, riverine security, transport, inspection, engineering support and professional liaison; variable watercraft detachments/flotillas and shore establishments."
+          },
+          {
+            "source": "Existing master chronology and GHQ articles",
+            "decision": "Preserved reconstruction and industrialisation milestones; constitutional accountability, racial equality and professional assessment retained."
+          },
+          {
+            "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+            "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+          }
+        ],
+        "withheld": [
+          "Exact founding date, vessel classes and specifications, inventories, crew and establishment strengths, named rivers or bases not established by map, foreign port access or naval agreements, overseas deployments, civil policing powers, senior command titles. Map scale and legend reconciliation outside landlocked geography deferred to E08."
+        ]
+      },
+      "inlineHistoricalEventIds": [
+        "event-115",
+        "event-116",
+        "event-140",
+        "event-163"
+      ],
+      "withheld": [
+        "Exact founding date, vessel classes and specifications, inventories, crew and establishment strengths, named rivers or bases not established by map, foreign port access or naval agreements, overseas deployments, civil policing powers, senior command titles. Map scale and legend reconciliation outside landlocked geography deferred to E08."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Nontechnical expression only; all technical content and institutional establishments retained verbatim."
+    },
+    {
+      "id": "archon-aerial-forces",
+      "path": "src/content/articles/archon-aerial-forces.md",
+      "baselineBlob": "5b40de1822782f3b997e2e410e83b389c610c138",
+      "passages": [
+        {
+          "before": "Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/).",
+          "after": "Selected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/) and [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/).",
+          "rationale": "Correct conjunction in the reference sentence.",
+          "originalLine": 144,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "additionalProtectedPassageChecks": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armed-forces",
+          "archon-general-headquarters",
+          "archon-sphere",
+          "powered-aviation",
+          "volume-engine",
+          "military-institutions",
+          "archon-military-aircraft",
+          "a-06-larkspur",
+          "a-19-glasswing",
+          "a-38-morrow",
+          "a-44-stormglass",
+          "a-31-vigil",
+          "a-52-longwake",
+          "a-61-wayfarer",
+          "archon-aerial-squadrons-and-flights",
+          "archon-aviation-groups",
+          "archon-air-station-establishments",
+          "archon-aviation-training-establishments",
+          "archon-formation-honours",
+          "archon-named-military-formations",
+          "14th-kestrel-squadron"
+        ],
+        "workPackage": "E01 A05",
+        "sources": [
+          {
+            "source": "Master chronology",
+            "events": [
+              "event-161",
+              "event-163",
+              "event-165",
+              "event-170",
+              "event-174",
+              "event-180",
+              "event-182",
+              "event-186"
+            ],
+            "decision": "Preserved dated aviation and industrial development."
+          },
+          {
+            "source": "Existing Powered Aviation, Volume Engine and GHQ articles",
+            "decision": "Hybrid propeller engineering, separate service branches, common national military administration."
+          },
+          {
+            "source": "Author's delegated creative discretion in A02 and continuation instruction",
+            "decision": "Distinct service history, broad flying and ground establishment organisation, professional personnel and support functions."
+          }
+        ],
+        "withheld": [
+          "Precise service founding date, appointment titles and ranks, personnel and aircraft inventories, squadron sizes, aircraft models and specifications, named airfields, detailed operational doctrine."
+        ]
+      },
+      "inlineHistoricalEventIds": [
+        "event-161",
+        "event-163",
+        "event-165",
+        "event-170",
+        "event-180",
+        "event-182",
+        "event-186"
+      ],
+      "withheld": [
+        "Precise service founding date, appointment titles and ranks, personnel and aircraft inventories, squadron sizes, aircraft models and specifications, named airfields, detailed operational doctrine."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Nontechnical expression only; all technical content and institutional establishments retained verbatim."
+    },
+    {
+      "id": "archon-corps-and-field-army-headquarters",
+      "path": "src/content/articles/archon-corps-and-field-army-headquarters.md",
+      "baselineBlob": "e99b8b16219d441903c6db56cbd011ce2da9c873",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "additionalProtectedPassageChecks": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-140",
+        "event-167"
+      ],
+      "withheld": [
+        "Original prior-conversation excerpts and attributed summaries retained; no complete original transcript independently recovered. Corps multiple divisions; staff-only Field Army HQ usually within existing constituent corps; lean GHQ and wartime reassignment preserved. No fixed corps count, HQ staff, grades, total strength, foundation date or brigade inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Full source retained verbatim. Existing four-regiment wording requires later comparative reconciliation; no institutional change authorised here."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "36d3aa8cca240f749056ea79163600daab80eda4",
+    "ci": 387,
+    "runId": 48912788728,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Constitutional authority",
+      "assessment": "Matriarch Council, Archon civil office, GHQ national administration, service administration and appointed formation command distinguished."
+    },
+    {
+      "topic": "Service identity",
+      "assessment": "Landlocked inland maritime service, distinct aerial service and infantry-first land service unchanged."
+    },
+    {
+      "topic": "Higher formation establishments",
+      "assessment": "All existing establishment tables and numeric values preserved. Four-regiment shorthand in corps article retained pending ER08.6/ER08.7 reconciliation with separate Divisional Support Regiment; no change to institutional establishment."
+    }
+  ],
+  "followUp": [
+    {
+      "id": "ER08.4-F01",
+      "status": "closed",
+      "scope": "ER08.6–ER08.7",
+      "issue": "Corps article refers to four regiments; flagship and land forces distinguish four principal regiments plus separate DSR. Preserve present wording and reconcile terminology with detailed division and support articles under separate authorised review.",
+      "reconciliationRecord": "sources/editorial/phase-7-er08-7-review.json",
+      "closure": {
+        "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+        "ci": 391,
+        "runId": 48919349660,
+        "visualArtifactId": 16592163232,
+        "record": "sources/editorial/phase-7-er08-7-review.json",
+        "resolution": "Authorised terminology-only correction verified and rendered revalidated; no canon change."
+      }
+    },
+    {
+      "id": "ER08.4-F02",
+      "status": "deferred",
+      "scope": "ER11",
+      "issue": "Inspect large spaces visible in expanded flagship illustration areas; distinguish screenshot capture/lazy-loading behavior from actual layout defect. Do not alter immutable pilot source."
+    }
+  ],
+  "limitations": "Original complete military discussion transcripts not independently recovered; provenance and withheld material unchanged. Immutable flagship and corps article retained verbatim. Exact-head CI and rendered acceptance pending. Direct source regex preflight passed 63 assertions; not full CI.",
+  "acceptance": {
+    "head": "ba533562f87d187a231a0410ecfe330993e35ca5",
+    "ci": 388,
+    "runId": 48916317087,
+    "visualArtifactId": 16591376496,
+    "screenshots": 48,
+    "directlyInspected": 48,
+    "articles": 6,
+    "automatedBrowserChecks": "passed",
+    "note": "24 default and 24 expanded views inspected in eight scaled contact sheets at 1440px and 390px in both themes. Archive SHA-256 fff2c95c21c66942e1197f9dfc00457f50c717db03e79dc022e4fbb7aa574342 verified against GitHub digest. No blocking layout defects observed at contact-sheet scale. Full-resolution archive retained. Flagship expanded views show large gaps in illustration areas; cause not independently determined, deferred to ER11 presentation review without changing immutable source."
+  }
+}

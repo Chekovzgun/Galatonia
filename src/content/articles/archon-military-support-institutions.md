@@ -71,7 +71,7 @@ Medical personnel provide conventional medical support within the military estab
 
 Faith Healers are attached from independent religious institutions to assist conventional surgeons. The usual allocation is two to three Faith Healers per medical element. They are seconded practitioners, excluded from the military personnel establishment, and their attachment does not incorporate them into the military rank or command structure. Their professional contribution complements conventional medicine rather than replacing it.
 
-The standard Infantry Battalion's 1,118-person military establishment excludes these seconded personnel. The total number of attached practitioners is distinct from the military establishment. The broader religious and magical context is described in [Faith Magic](/Galatonia/articles/faith-magic/).
+The standard Infantry Battalion's 1,118-person military establishment excludes these seconded personnel. The total number of attached practitioners is distinct from the military establishment. [Faith Magic](/Galatonia/articles/faith-magic/) describes the broader religious and magical context.
 
 Medical personnel also serve in maritime and aerial establishments. The land-force medical element sizes do not prescribe the establishments of these other branches.
 

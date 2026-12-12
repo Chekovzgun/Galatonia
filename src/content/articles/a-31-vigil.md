@@ -16,7 +16,7 @@ related:
   - archon-military-aircraft
   - archon-aerial-forces
 ---
-The **A-31 Vigil** is a reconnaissance aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Avren Aeronautical Works](/Galatonia/articles/avren-aeronautical-works/). Its appearance is characterised by single propeller, enclosed two-person cabin, high wing.
+The **A-31 Vigil** is a reconnaissance aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Avren Aeronautical Works](/Galatonia/articles/avren-aeronautical-works/). Its appearance is characterised by a single propeller, an enclosed two-person cabin and a high wing.
 
 ## Development and service
 

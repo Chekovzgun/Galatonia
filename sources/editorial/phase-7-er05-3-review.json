@@ -1,0 +1,617 @@
+{
+  "package": "ER05.3",
+  "option": "C",
+  "parent": "ed5765fc8aa5952f687b4b036e49586168874909",
+  "articleCount": 5,
+  "passageCount": 9,
+  "historicalMappingCount": 56,
+  "protectedPassages": 30,
+  "records": [
+    {
+      "id": "nations-and-civilisations",
+      "path": "src/content/articles/nations-and-civilisations.md",
+      "baselineBlob": "2d4bc0ea359124f57f9d486027d740e5ca016c53",
+      "passages": [
+        {
+          "before": "Their approaches to governance, territorial authority, economic organisation and cultural identity differ considerably.",
+          "after": "They differ considerably in governance, territorial authority, economic organisation and cultural identity.",
+          "rationale": "Direct comparative wording.",
+          "originalLine": 36
+        }
+      ],
+      "protectedPassages": [
+        "Political affiliation does not necessarily correspond to racial or ethnocultural identity.",
+        "Eight principal entities or groups of entities",
+        "Geographical overlap does not establish political subordination to the Republic.",
+        "Lumos, Paradisians and Sofogos are Human ethnocultural groups rather than sovereign nations.",
+        "rather than operating as a conventional territorial nation-state.",
+        "They do not constitute a unified nation."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "2400–2050 B.A.",
+          "title": "The Formation of Daelilai",
+          "id": "event-028"
+        },
+        {
+          "date": "1500–1250 B.A.",
+          "title": "The Decline of Daelilai",
+          "id": "event-039"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "311–375 A.Di.",
+          "title": "The Formation of the Arkos Empire",
+          "id": "event-076"
+        },
+        {
+          "date": "318 A.Di.",
+          "title": "The Foundation of the Mesomaic Matriarchy",
+          "id": "event-077"
+        },
+        {
+          "date": "400–480 A.Di.",
+          "title": "The Institutionalisation of the Cradle Parliament",
+          "id": "event-083"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "id": "event-115"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "901–950 A.Di.",
+          "title": "The Age of Three Continental Powers",
+          "id": "event-121"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "No exact constitutional equivalence to other worlds or current active conflict inferred from historical rivalries."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "notImmutableER03Pilot": true,
+        "protectedPassagesPreserved": 6,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+        "ci": 362,
+        "runId": 48801945818,
+        "visualArtifactId": 16530613836,
+        "canonPass": true,
+        "score": 95,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Direct inspection of 4 default viewport images in both themes across desktop and mobile for each article. No blocking defect observed. Opening placement, tall contents panels and introductory repetition remain ER11 polish. Expanded screenshots retained, not individually inspected."
+      }
+    },
+    {
+      "id": "daelilai",
+      "path": "src/content/articles/daelilai.md",
+      "baselineBlob": "e2760963316d3d5559614a1c7f2f9489867cf66d",
+      "passages": [
+        {
+          "before": "It provided a common political institution for its constituent clans.",
+          "after": "The council provided a common political institution for its constituent clans.",
+          "rationale": "Clarify the antecedent.",
+          "originalLine": 50
+        },
+        {
+          "before": "The collapse of its collective political institutions resulted in the fragmentation of its constituent societies.",
+          "after": "The collapse of its collective political institutions fragmented its constituent societies.",
+          "rationale": "Reduce nominalisation.",
+          "originalLine": 84
+        }
+      ],
+      "protectedPassages": [
+        "external aggression and internal conflict",
+        "The precise year of its final dissolution remains unknown.",
+        "These relationships do not establish political equality or citizenship within Daelilai society.",
+        "The Daelilai was not institutionally identical to either the Arkos Empire or the Archon Sphere",
+        "formed in 2400–2050 B.A."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "2400–2050 B.A.",
+          "title": "The Formation of Daelilai",
+          "id": "event-028"
+        },
+        {
+          "date": "2050–1700 B.A.",
+          "title": "The Flourishing of Daelilai",
+          "id": "event-032"
+        },
+        {
+          "date": "1850–1500 B.A.",
+          "title": "The Expansion of the Lorelei Conclaves",
+          "id": "event-035"
+        },
+        {
+          "date": "1500–1250 B.A.",
+          "title": "The Decline of Daelilai",
+          "id": "event-039"
+        },
+        {
+          "date": "1250–950 B.A.",
+          "title": "The Consolidation of the Daelilai Successor States",
+          "id": "event-042"
+        },
+        {
+          "date": "311–375 A.Di.",
+          "title": "The Formation of the Arkos Empire",
+          "id": "event-076"
+        }
+      ],
+      "withheld": [
+        "Council composition, appointment and distribution of authority, direct diplomacy with Dwarven city-states and exact dissolution year unspecified. Restored missing historical overview table header."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "notImmutableER03Pilot": true,
+        "protectedPassagesPreserved": 5,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+        "ci": 362,
+        "runId": 48801945818,
+        "visualArtifactId": 16530613836,
+        "canonPass": true,
+        "score": 96,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Direct inspection of 4 default viewport images in both themes across desktop and mobile for each article. No blocking defect observed. Opening placement, tall contents panels and introductory repetition remain ER11 polish. Expanded screenshots retained, not individually inspected."
+      }
+    },
+    {
+      "id": "lorelei-conclaves",
+      "path": "src/content/articles/lorelei-conclaves.md",
+      "baselineBlob": "7960ba916cae8d1e9d8821f9337cead2cdc14179",
+      "passages": [
+        {
+          "before": "These territorial developments preceded their transformation into a more extensive imperial civilisation.",
+          "after": "This territorial expansion preceded their transformation into a more extensive imperial civilisation.",
+          "rationale": "Clarify historical antecedent.",
+          "originalLine": 126
+        },
+        {
+          "before": "The establishment of the Empire did not constitute the emergence of an entirely new Elven people. Rather, it represented the political transformation of an existing civilisation.",
+          "after": "The establishment of the Empire marked the political transformation of an existing civilisation, not the emergence of an entirely new Elven people.",
+          "rationale": "Retain distinction between political and racial identity.",
+          "originalLine": 136
+        }
+      ],
+      "protectedPassages": [
+        "hereditary imperial government",
+        "Their cooperation with Gnomish engineers was sometimes strained.",
+        "The Conclaves preceded the establishment of a unified Loretician imperial government.",
+        "establishment of the Loretician Empire in 567 A.Di.",
+        "491–540 A.Di."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "2600–2300 B.A.",
+          "title": "The Exploitation of Gnomes Abroad",
+          "id": "event-026"
+        },
+        {
+          "date": "1850–1500 B.A.",
+          "title": "The Expansion of the Lorelei Conclaves",
+          "id": "event-035"
+        },
+        {
+          "date": "1500–1250 B.A.",
+          "title": "The Decline of Daelilai",
+          "id": "event-039"
+        },
+        {
+          "date": "491–540 A.Di.",
+          "title": "The Lorelei Frontier Campaigns",
+          "id": "event-089"
+        },
+        {
+          "date": "537–566 A.Di.",
+          "title": "The Consolidation of Imperial and Industrial Institutions",
+          "id": "event-091"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        }
+      ],
+      "withheld": [
+        "Exact hierarchy, succession practices, distribution of authority and territorial boundaries unspecified. Restored missing historical overview table header."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "notImmutableER03Pilot": true,
+        "protectedPassagesPreserved": 5,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+        "ci": 362,
+        "runId": 48801945818,
+        "visualArtifactId": 16530613836,
+        "canonPass": true,
+        "score": 95,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Direct inspection of 4 default viewport images in both themes across desktop and mobile for each article. No blocking defect observed. Opening placement, tall contents panels and introductory repetition remain ER11 polish. Expanded screenshots retained, not individually inspected."
+      }
+    },
+    {
+      "id": "arkos-empire",
+      "path": "src/content/articles/arkos-empire.md",
+      "baselineBlob": "a53a8e669a4f44adcd4c29d1f1cf716775a67c5c",
+      "passages": [
+        {
+          "before": "The subsequent development of these societies contributed to the emergence of the Arkos Empire.",
+          "after": "These societies subsequently contributed to the emergence of the Arkos Empire.",
+          "rationale": "Reduce nominalisation.",
+          "originalLine": 61
+        },
+        {
+          "before": "The Empire experienced three civil wars concerning racial politics.",
+          "after": "The Empire experienced three civil wars involving racial politics.",
+          "rationale": "Preserve scope without altering causes.",
+          "originalLine": 110
+        }
+      ],
+      "protectedPassages": [
+        "The [imperial government](/Galatonia/articles/government-of-arkos/) was an elective dynastic matriarchy.",
+        "Hereditary and legal restrictions entrenched inequality; the original administrative rationale does not erase those consequences.",
+        "Variation between domains and individual exceptions persisted.",
+        "843–851 A.Di.",
+        "852 A.Di.",
+        "The [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. abolished formal racial caste privileges and recognised broader political participation, reserving the highest office for a female High Elf.",
+        "Browncoats",
+        "Revolutionary demands precipitated internal warfare within the Imperial House; its youngest daughter, Tekan, emerged as the survivor, assumed control and opened dialogue with the opposition."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "1500–1250 B.A.",
+          "title": "The Decline of Daelilai",
+          "id": "event-039"
+        },
+        {
+          "date": "1250–950 B.A.",
+          "title": "The Consolidation of the Daelilai Successor States",
+          "id": "event-042"
+        },
+        {
+          "date": "311–375 A.Di.",
+          "title": "The Formation of the Arkos Empire",
+          "id": "event-076"
+        },
+        {
+          "date": "347 A.Di.",
+          "title": "The Expansion of Dwarven Communities Abroad",
+          "id": "event-080"
+        },
+        {
+          "date": "376–430 A.Di.",
+          "title": "The First Arkos Civil War",
+          "id": "event-082"
+        },
+        {
+          "date": "686–720 A.Di.",
+          "title": "The Second Arkos Civil War",
+          "id": "event-100"
+        },
+        {
+          "date": "790–842 A.Di.",
+          "title": "The Growth of Resistance in Arkos",
+          "id": "event-110"
+        },
+        {
+          "date": "831–842 A.Di.",
+          "title": "The Breakdown of Arkos",
+          "id": "event-113"
+        },
+        {
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "id": "event-114"
+        },
+        {
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "id": "event-115"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        }
+      ],
+      "withheld": [
+        "Exact castle administration, succession and universal legal code unspecified. Retained three civil wars, hierarchy and Great Settlement distinct from 852 foundation."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "notImmutableER03Pilot": true,
+        "protectedPassagesPreserved": 8,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+        "ci": 362,
+        "runId": 48801945818,
+        "visualArtifactId": 16530613836,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Direct inspection of 4 default viewport images in both themes across desktop and mobile for each article. No blocking defect observed. Opening placement, tall contents panels and introductory repetition remain ER11 polish. Expanded screenshots retained, not individually inspected."
+      }
+    },
+    {
+      "id": "league-of-principalities",
+      "path": "src/content/articles/league-of-principalities.md",
+      "baselineBlob": "b21b61dd4ad7a36019c0b6075702296513b7cc1c",
+      "passages": [
+        {
+          "before": "Its formation was motivated primarily by the necessity of coordinating resistance against Mermaid aggression.",
+          "after": "The principal motivation for its formation was the need to coordinate resistance against Mermaid aggression.",
+          "rationale": "Clarify motivation.",
+          "originalLine": 58
+        },
+        {
+          "before": "These circumstances contributed to the progressive deterioration of the League as an effective political confederation.",
+          "after": "These circumstances progressively weakened the League as an effective political confederation.",
+          "rationale": "Direct causal phrasing.",
+          "originalLine": 187
+        }
+      ],
+      "protectedPassages": [
+        "Principality of Princes",
+        "Sofogos identity extended beyond citizenship of the League.",
+        "Early hostilities arose from competing territorial claims rather than necessarily reflecting a coordinated Mermaid policy of territorial expansion.",
+        "The defeat in 676 A.Di. did not immediately terminate the League's existence",
+        "715–719 A.Di.",
+        "in 719 A.Di."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "3600–2900 B.A.",
+          "title": "The Development of the Sofogos Principalities",
+          "id": "event-019"
+        },
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "2450 B.A.",
+          "title": "The Beginning of Organised League–Mermaid Warfare",
+          "id": "event-027"
+        },
+        {
+          "date": "2300 B.A.",
+          "title": "The Agreements of the Outer Shoals",
+          "id": "event-030"
+        },
+        {
+          "date": "1350–1150 B.A.",
+          "title": "The Era of Maritime Accommodation",
+          "id": "event-040"
+        },
+        {
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations",
+          "id": "event-063"
+        },
+        {
+          "date": "37–62 A.Di.",
+          "title": "The First Coastal Wars",
+          "id": "event-064"
+        },
+        {
+          "date": "603–669 A.Di.",
+          "title": "The Escalation of Maritime Restrictions",
+          "id": "event-095"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        }
+      ],
+      "withheld": [
+        "Leadership selection procedure unspecified. Rukia's middle-hill position is working geography, not established by master chronology; capital and holy-city status retained."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "notImmutableER03Pilot": true,
+        "protectedPassagesPreserved": 6,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "acceptance": {
+        "validatedHead": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+        "ci": 362,
+        "runId": 48801945818,
+        "visualArtifactId": 16530613836,
+        "canonPass": true,
+        "score": 95,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI and source preservation passed. Direct inspection of 4 default viewport images in both themes across desktop and mobile for each article. No blocking defect observed. Opening placement, tall contents panels and introductory repetition remain ER11 polish. Expanded screenshots retained, not individually inspected."
+      }
+    }
+  ],
+  "limitations": "Five articles accepted; all canonical checks passed; no corrective maintenance. Shared opening placement and contents-panel height deferred to ER11.",
+  "acceptance": {
+    "head": "3f1fafa225efa198cb970dc9ba53707ceb406857",
+    "ci": 362,
+    "runId": 48801945818,
+    "visualArtifactId": 16530613836,
+    "screenshots": 40,
+    "directlyInspected": 20,
+    "articles": 5,
+    "automatedBrowserChecks": "passed",
+    "note": "All 20 default viewport views inspected via contact sheets; 20 expanded screenshots retained in archive."
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "package": "ER07",
+  "status": "validated",
+  "recommendedOption": "C",
+  "primaryArticles": 43,
+  "cohorts": [
+    {
+      "id": "ER07.1",
+      "title": "Religion, pantheons and religious traditions",
+      "articles": [
+        "religion-and-pantheons",
+        "world-tree-worship",
+        "gorgonian-faith",
+        "paradisian-pantheon",
+        "seleminism",
+        "tidal-pantheon",
+        "church-of-the-one-eyed-serpent",
+        "book-of-all-things"
+      ]
+    },
+    {
+      "id": "ER07.2",
+      "title": "Mana, the World Tree and resource constraints",
+      "articles": [
+        "magic-and-mana",
+        "mana",
+        "ley-lines",
+        "mana-containers",
+        "world-tree"
+      ]
+    },
+    {
+      "id": "ER07.3",
+      "title": "Established magical disciplines",
+      "articles": [
+        "incantation-magic",
+        "formulaic-magic",
+        "inked-magic",
+        "faith-magic"
+      ]
+    },
+    {
+      "id": "ER07.4",
+      "title": "Industrial traditions and technical exchange",
+      "articles": [
+        "science-and-technology",
+        "industrial-development-and-technical-exchange",
+        "dwarven-manufacturing-and-metallurgy",
+        "ozimanthus",
+        "forusins",
+        "lekoa",
+        "gnomish-magi-technology",
+        "mermaid-biological-technology"
+      ]
+    },
+    {
+      "id": "ER07.5",
+      "title": "Aux computation, communications and sensing",
+      "articles": [
+        "aux-letter-sender",
+        "aux-computer",
+        "aux-communications-networks",
+        "communications-technology",
+        "radio-communications",
+        "magical-visual-transmission",
+        "formulaic-computation",
+        "mana-density-mapping"
+      ]
+    },
+    {
+      "id": "ER07.6",
+      "title": "Machinery, transport and aviation",
+      "articles": [
+        "golems",
+        "remote-machinery-and-control",
+        "weight-reduction-technology",
+        "dwarven-railways",
+        "automobiles",
+        "powered-aviation",
+        "volume-engine"
+      ]
+    },
+    {
+      "id": "ER07.7",
+      "title": "Military technology reference articles",
+      "articles": [
+        "anti-armour-technology",
+        "magical-artillery-ammunition",
+        "magical-firearm-engineering"
+      ]
+    }
+  ],
+  "provenance": {
+    "refinementLedger": 34,
+    "expansionLedger": 9
+  },
+  "diagnostic": {
+    "runId": 48829335559,
+    "artifactId": 16545238716,
+    "findings": 74,
+    "articlesWithFindings": 35,
+    "categories": {
+      "qualification": 50,
+      "duplicate-lead": 13,
+      "repetition": 4,
+      "abstract-language": 2,
+      "table-density": 2,
+      "attribution": 1,
+      "long-sentence": 1,
+      "terminology-variant": 1
+    },
+    "interpretation": "Advisory screening candidates from pull-request workflow checkout, not automatic rewrite targets or proven errors. Protect canon-bearing limitations even when flagged."
+  },
+  "protectedFoundations": [
+    {
+      "id": "religion-and-pantheons",
+      "record": "sources/editorial/phase-5-foundation-religion.json",
+      "passages": 9,
+      "baselineBlob": "077497344db37b8c8bb767c728302f68b9ca728f"
+    },
+    {
+      "id": "magic-and-mana",
+      "record": "sources/editorial/phase-5-foundation-magic.json",
+      "passages": 10,
+      "baselineBlob": "19ebbed7b59133a9f5d372fcb943224dc6a9ed71"
+    },
+    {
+      "id": "science-and-technology",
+      "record": "sources/editorial/phase-5-foundation-technology.json",
+      "passages": 11,
+      "baselineBlob": "6809dd48127dfa87602245682092fd9094b14136"
+    }
+  ],
+  "immutableER03Pilots": [
+    {
+      "id": "aux-computer",
+      "blob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35",
+      "decision": "Review provenance and consistency; source retained verbatim."
+    }
+  ],
+  "mandatoryDistinctions": [
+    "Separate in-world religious beliefs from established historical events; preserve pantheon distinctions, contested theology, faith-magic limitations and original attributions.",
+    "Preserve incantation, formulaic, inked and faith magic mechanisms; no new powers, deities or metaphysical rules.",
+    "Preserve High Elven dependence on World Tree Branches, distinction from ordinary timber, mana container charging constraints and ley-line depletion; no unlimited ambient energy.",
+    "Retain Dwarven smithing distinctions, Gnomish industrial engineering and Mermaid biological husbandry; preserve ethnocultural groups versus sovereign polities.",
+    "Aux is written information and diagrams, not audio or modern multimedia; distinguish Aux networks, conventional radio and established specialised magical transmission; preserve exact immutable Aux Computer source.",
+    "Preserve approved mechanical and magical transport constraints, expensive limited-capacity civilian aviation, established technological era and historical invention provenance.",
+    "Military technology reference review limited to existing fictional encyclopaedic descriptions, no new designs, specifications or capabilities. ER08 remains distinct.",
+    "Keep all Phase V protected passages, chronology, numerical values, historical mappings, original provenance, metadata, links, tables, atlas and immutable presentation pilots. No weakened tests, new codices or canon amendments."
+  ],
+  "options": {
+    "A": "Conservative copy-editing only.",
+    "B": "Extensive structural rewriting, with elevated risk of changing technical, religious and magical constraints.",
+    "C": "Controlled comprehensive editorial review: check source provenance and cross-article consistency, preserve protected text and immutable pilots, refine only justified passages, consolidate per cohort, require exact-head CI and rendered acceptance."
+  },
+  "limitations": "All 43 articles accepted. Consolidation checkpoint requires CI. Existing withheld technical material and provenance limitations retained; ER11 presentation polish deferred.",
+  "option": "C",
+  "approval": {
+    "scope": "ER07 Option C; ER07.1 implementation authorised",
+    "validatedParent": "7ecf5882eac69fed416908a30d58881fc54211d3",
+    "ci": 373,
+    "runId": 48830360719
+  },
+  "completion": {
+    "head": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
+    "ci": 380,
+    "runId": 48846624301,
+    "acceptedArticles": 43,
+    "consolidationRecord": "sources/editorial/phase-7-er07-consolidation.json"
+  }
+}

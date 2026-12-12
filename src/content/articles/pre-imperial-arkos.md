@@ -33,7 +33,7 @@ The [Great Dispersal](/Galatonia/history/#event-003) (6950–6700 B.A.), [develo
 
 The Castle tradition preceded imperial government and coexisted with the [Daelilai](/Galatonia/articles/daelilai/) federation, formed in 2400–2050 B.A. Its High Elven council coordinated affiliated clans without extinguishing their local authority. Trade with Humans, Gnomes and Dwarves flourished. Internal rivalry and Lorelei expansion contributed to the [decline of Daelilai](/Galatonia/history/#event-039) (1500–1250 B.A.). In the [consolidation of successor societies](/Galatonia/history/#event-042) (1250–950 B.A.), the future Arkos region retained dynastic authority, whereas Misantha communities developed distinct civic traditions.
 
-Independent Castles pursued cooperation, rivalries, alliances and wars over territory, trade and allegiance. A Castle could survive the dissolution of a greater political formation because its inhabitants still depended on the Branch sanctuary and established local authority.
+Independent Castles cooperated, formed alliances and engaged in rivalries and wars over territory, trade and allegiance. A Castle could survive the dissolution of a greater political formation because its inhabitants still depended on the Branch sanctuary and established local authority.
 
 ## Failed projects of unification
 

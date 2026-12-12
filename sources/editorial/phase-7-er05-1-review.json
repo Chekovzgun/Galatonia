@@ -1,0 +1,1041 @@
+{
+  "package": "ER05.1",
+  "option": "C",
+  "parent": "a6cb7cdf97d927235767c39d8c33b44e42c86927",
+  "approvedScope": [
+    "races-and-peoples",
+    "elves",
+    "humans",
+    "gnomes",
+    "dwarves",
+    "mermaids"
+  ],
+  "articleCount": 6,
+  "passageCount": 19,
+  "historicalMappingCount": 108,
+  "protectedPassages": 22,
+  "timelineEvents": 200,
+  "timelineEras": 15,
+  "records": [
+    {
+      "id": "races-and-peoples",
+      "path": "src/content/articles/races-and-peoples.md",
+      "baselineBlob": "fa268b6bd70f268538e7240ea769a5a7e5c6d399",
+      "passages": [
+        {
+          "before": "The Known World is inhabited by five principal peoples:",
+          "after": "Five principal peoples inhabit the Known World:",
+          "rationale": "Use active voice; preserve classification.",
+          "originalLine": 34,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "The five peoples possess distinct biological characteristics, cultural traditions and historical experiences.",
+          "after": "Their biological characteristics, cultural traditions and historical experiences differ.",
+          "rationale": "Avoid immediate repetition; preserve all three distinctions.",
+          "originalLine": 36,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "Both populations share similar physical appearances.",
+          "after": "The two populations look alike.",
+          "rationale": "Use direct wording; preserve physical similarity.",
+          "originalLine": 48,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "Political entities in the Known World should not be treated as synonymous with the peoples that founded them.",
+          "after": "Political entities in the Known World are not synonymous with the peoples that founded them.",
+          "rationale": "Express the established political distinction directly.",
+          "originalLine": 102,
+          "classification": "editorial expression; canonical meaning retained"
+        }
+      ],
+      "protectedPassages": [
+        "ethnocultural rather than sovereign national classifications",
+        "Ordinary Elves possess lifespans of approximately one hundred years, while High Elves can live for up to approximately one thousand years through their connection to surviving branches of the World Tree. Without this connection, their longevity diminishes towards that of ordinary Elves.",
+        "It serves as a representative institution rather than a conventional territorial nation-state.",
+        "The [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/) is the sole exclusively Human kingdom."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "350–150 B.A.",
+          "title": "The First Demonic Incursion",
+          "id": "event-050"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Removed editorial expansion notice and reference-year label; no new demographic claims."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 4,
+        "existingPrincipalPeoplesAssertionsPassed": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending.",
+      "acceptance": {
+        "validatedHead": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+        "ci": 360,
+        "runId": 48777516173,
+        "visualArtifactId": 16518943240,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 3,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 93,
+        "canonPass": true,
+        "judgement": "Exact-head CI and canonical source checks passed. Direct inspection of four default screenshots per article at 1440/390 widths and both themes; expanded desktop Races and Peoples and Dwarves sampled. No blocking defect. Contents-before-opening on nonpilots, summary overlap, and narrow comparative table column wrapping retained for ER11; Mermaid original prose restored."
+      }
+    },
+    {
+      "id": "elves",
+      "path": "src/content/articles/elves.md",
+      "baselineBlob": "fc7eba9dea49aec90ccacf2cc5adcb04677c3cab",
+      "passages": [
+        {
+          "before": "In contemporary usage, Elf commonly distinguishes the century-lived population from High Elves, although the term also encompasses both populations collectively.",
+          "after": "In contemporary usage, Elf commonly refers to the century-lived population in distinction to High Elves, although the term also encompasses both populations collectively.",
+          "rationale": "Clarify dual usage of Elf.",
+          "originalLine": 37,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "The maintenance of these branches is therefore fundamental to the continued existence of long-lived Elven communities.",
+          "after": "Maintaining these branches is therefore fundamental to the continued existence of long-lived Elven communities.",
+          "rationale": "Prefer direct expression; retain dependency.",
+          "originalLine": 59,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "These are characteristic historical traditions, rather than an assertion that every Elf practises magic or that individual capabilities are identical.",
+          "after": "These historical traditions do not imply that every Elf practises magic or that all Elves possess identical capabilities.",
+          "rationale": "Remove editorial framing while preserving both limitations.",
+          "originalLine": 67,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "Their political identities should not be equated with a single racial allegiance.",
+          "after": "Their political identities do not represent a single racial allegiance.",
+          "rationale": "Preserve independent political identities.",
+          "originalLine": 101,
+          "classification": "editorial expression; canonical meaning retained"
+        }
+      ],
+      "protectedPassages": [
+        "Century Elves live for approximately one hundred years. High Elves can live for up to approximately one thousand years, provided their connection to a surviving branch of the World Tree is maintained. Without that connection, their lifespan diminishes towards that of ordinary Elves.",
+        "Rapid visible ageing occurs towards the end of life.",
+        "Physical appearance alone does not distinguish the two populations."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "2400–2050 B.A.",
+          "title": "The Formation of Daelilai",
+          "id": "event-028"
+        },
+        {
+          "date": "2050–1700 B.A.",
+          "title": "The Flourishing of Daelilai",
+          "id": "event-032"
+        },
+        {
+          "date": "1850–1500 B.A.",
+          "title": "The Expansion of the Lorelei Conclaves",
+          "id": "event-035"
+        },
+        {
+          "date": "1500–1250 B.A.",
+          "title": "The Decline of Daelilai",
+          "id": "event-039"
+        },
+        {
+          "date": "1250–950 B.A.",
+          "title": "The Consolidation of the Daelilai Successor States",
+          "id": "event-042"
+        },
+        {
+          "date": "311–375 A.Di.",
+          "title": "The Formation of the Arkos Empire",
+          "id": "event-076"
+        },
+        {
+          "date": "491–540 A.Di.",
+          "title": "The Lorelei Frontier Campaigns",
+          "id": "event-089"
+        },
+        {
+          "date": "567 A.Di.",
+          "title": "The Foundation of the Loretician Empire",
+          "id": "event-092"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "id": "event-114"
+        },
+        {
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "id": "event-115"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "901–950 A.Di.",
+          "title": "The Age of Three Continental Powers",
+          "id": "event-121"
+        }
+      ],
+      "withheld": [
+        "No additional mechanisms of longevity, population counts or universal magical aptitude asserted."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 3,
+        "existingPrincipalPeoplesAssertionsPassed": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending.",
+      "acceptance": {
+        "validatedHead": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+        "ci": 360,
+        "runId": 48777516173,
+        "visualArtifactId": 16518943240,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 95,
+        "canonPass": true,
+        "judgement": "Exact-head CI and canonical source checks passed. Direct inspection of four default screenshots per article at 1440/390 widths and both themes; expanded desktop Races and Peoples and Dwarves sampled. No blocking defect. Contents-before-opening on nonpilots, summary overlap, and narrow comparative table column wrapping retained for ER11; Mermaid original prose restored."
+      }
+    },
+    {
+      "id": "humans",
+      "path": "src/content/articles/humans.md",
+      "baselineBlob": "e6ab7dc98864778089846357bd7902fc6b7e0ba9",
+      "passages": [
+        {
+          "before": "Unlike a single unified territorial civilisation, Humanity encompasses populations dispersed across several political entities.",
+          "after": "Humanity encompasses populations dispersed across several political entities rather than a single unified territorial civilisation.",
+          "rationale": "Clarify contrast without changing distribution.",
+          "originalLine": 45,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "Human experiences varied according to their circumstances. Some communities obtained refuge and integrated into their host societies; others experienced indentured servitude, political subordination or displacement.",
+          "after": "Some Human communities obtained refuge and integrated into their host societies; others experienced indentured servitude, political subordination or displacement.",
+          "rationale": "Remove generic opening, retain all experiences.",
+          "originalLine": 51,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "Technological innovation is a significant element of their cultural identity, and Lumos engineers have contributed to the technological development of the Loretician Empire.",
+          "after": "Technological innovation is a significant element of their cultural identity, and Lumos engineers have contributed to the Loretician Empire's technological development.",
+          "rationale": "Improve sentence cadence without changing attribution.",
+          "originalLine": 57,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "Following the third Arkos civil war and the establishment of the Archon Sphere,",
+          "after": "Following the Third Arkos Civil War and the establishment of the Archon Sphere,",
+          "rationale": "Use the canonical event title capitalisation.",
+          "originalLine": 79,
+          "classification": "editorial expression; canonical meaning retained"
+        }
+      ],
+      "protectedPassages": [
+        "Lumos, Paradisians and Sofogos are ethnocultural identities, not sovereign nations.",
+        "These historical patterns do not establish a uniform relationship for every Human or Gnomish community.",
+        "Algonia is the sole exclusively Human kingdom."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "6950–6700 B.A.",
+          "title": "The Great Dispersal",
+          "id": "event-003"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4600–4200 B.A.",
+          "title": "The Growth of Human Labour Settlements",
+          "id": "event-014"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League",
+          "id": "event-024"
+        },
+        {
+          "date": "47 A.Di.",
+          "title": "The First Great Human Refuge",
+          "id": "event-065"
+        },
+        {
+          "date": "175–220 A.Di.",
+          "title": "The Emergence of Mesomaic Human Identity",
+          "id": "event-070"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "751–760 A.Di.",
+          "title": "The Second Demonic Incursion",
+          "id": "event-106"
+        },
+        {
+          "date": "790–842 A.Di.",
+          "title": "The Growth of Resistance in Arkos",
+          "id": "event-110"
+        },
+        {
+          "date": "843–851 A.Di.",
+          "title": "The Third Arkos Civil War",
+          "id": "event-114"
+        },
+        {
+          "date": "851 A.Di.",
+          "title": "The Great Settlement",
+          "id": "event-115"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "947 A.Di.",
+          "title": "The Debate of the Worthy Challenger",
+          "id": "event-122"
+        },
+        {
+          "date": "1725 A.Di.",
+          "title": "The Growth of Mesomaic Human Communities",
+          "id": "event-187"
+        }
+      ],
+      "withheld": [
+        "No new demographic estimates, ethnic boundaries or sovereign states assigned; original source qualification remains internal."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 3,
+        "existingPrincipalPeoplesAssertionsPassed": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending.",
+      "acceptance": {
+        "validatedHead": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+        "ci": 360,
+        "runId": 48777516173,
+        "visualArtifactId": 16518943240,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 95,
+        "canonPass": true,
+        "judgement": "Exact-head CI and canonical source checks passed. Direct inspection of four default screenshots per article at 1440/390 widths and both themes; expanded desktop Races and Peoples and Dwarves sampled. No blocking defect. Contents-before-opening on nonpilots, summary overlap, and narrow comparative table column wrapping retained for ER11; Mermaid original prose restored."
+      }
+    },
+    {
+      "id": "gnomes",
+      "path": "src/content/articles/gnomes.md",
+      "baselineBlob": "468986c57641cdf323b4c1bb801b9286aa983c1c",
+      "passages": [
+        {
+          "before": "Their short lifespans and generational succession contributed to disagreements concerning these records. Some accept them, others question their authenticity, and certain groups interpret the Known World as a promised land for continued advancement.",
+          "after": "Their short lifespans and generational succession contributed to disagreements about these records. Some Gnomes accept them, others question their authenticity, and certain groups interpret the Known World as a promised land for continued advancement.",
+          "rationale": "Clarify referent and retain distinct interpretations.",
+          "originalLine": 52,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "The mountainous Cradle constitutes the principal Gnomish homeland.",
+          "after": "The mountainous Cradle is the principal Gnomish homeland.",
+          "rationale": "Simplify abstract verb.",
+          "originalLine": 64,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "The development of magical communications facilitated greater coordination. These arrangements eventually produced the",
+          "after": "Magical communications enabled greater coordination. These arrangements eventually produced the",
+          "rationale": "Simplify wording; preserve sequence and causality.",
+          "originalLine": 84,
+          "classification": "editorial expression; canonical meaning retained"
+        }
+      ],
+      "protectedPassages": [
+        "Gnomish lifespans generally range from forty to sixty years.",
+        "No universal Gnomish interpretation of the Amalgamation exists.",
+        "Gnomish political organisation is not equivalent to a conventional unified territorial nation-state.",
+        "Its blocs need not act as a single conventional national government."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "2600–2300 B.A.",
+          "title": "The Exploitation of Gnomes Abroad",
+          "id": "event-026"
+        },
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "2000–1600 B.A.",
+          "title": "The Rise of Gnomish Voluntary Unions",
+          "id": "event-033"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "1300–1000 B.A.",
+          "title": "The Cradle's Diplomatic Recognition",
+          "id": "event-041"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "180–260 A.Di.",
+          "title": "The Rise of Gnomish Ideological Unions",
+          "id": "event-071"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "340–400 A.Di.",
+          "title": "The Emergence of Gnomish Parties",
+          "id": "event-079"
+        },
+        {
+          "date": "400–480 A.Di.",
+          "title": "The Institutionalisation of the Cradle Parliament",
+          "id": "event-083"
+        },
+        {
+          "date": "480–560 A.Di.",
+          "title": "The Emergence of Specialist Blocs",
+          "id": "event-088"
+        },
+        {
+          "date": "580–680 A.Di.",
+          "title": "The Expansion of Specialist Diplomacy",
+          "id": "event-093"
+        },
+        {
+          "date": "680–760 A.Di.",
+          "title": "The Convention of Expert Deference",
+          "id": "event-099"
+        },
+        {
+          "date": "1127 A.Di.",
+          "title": "The Invention of Gunpowder",
+          "id": "event-131"
+        },
+        {
+          "date": "1130–1180 A.Di.",
+          "title": "The Development of Early Firearms",
+          "id": "event-132"
+        },
+        {
+          "date": "1320–1380 A.Di.",
+          "title": "The Integration of Golems and Gunpowder",
+          "id": "event-144"
+        },
+        {
+          "date": "1461–1470 A.Di.",
+          "title": "The Approach of the Bushfire War",
+          "id": "event-150"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1551–1575 A.Di.",
+          "title": "The Emergence of Powered Aviation",
+          "id": "event-161"
+        }
+      ],
+      "withheld": [
+        "Separate invention date of the Aux Computer remains unspecified; no additional dates or doctrines assigned."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 4,
+        "existingPrincipalPeoplesAssertionsPassed": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending.",
+      "acceptance": {
+        "validatedHead": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+        "ci": 360,
+        "runId": 48777516173,
+        "visualArtifactId": 16518943240,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Exact-head CI and canonical source checks passed. Direct inspection of four default screenshots per article at 1440/390 widths and both themes; expanded desktop Races and Peoples and Dwarves sampled. No blocking defect. Contents-before-opening on nonpilots, summary overlap, and narrow comparative table column wrapping retained for ER11; Mermaid original prose restored."
+      }
+    },
+    {
+      "id": "dwarves",
+      "path": "src/content/articles/dwarves.md",
+      "baselineBlob": "17da290f7ec70cbf64a55b33bd97a3b5b20a7ae5",
+      "passages": [
+        {
+          "before": "Many spent years or generations excavating passages to find resources and other survivors.",
+          "after": "Many spent years or generations excavating passages in search of resources and other survivors.",
+          "rationale": "Improve narrative cadence.",
+          "originalLine": 50,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "the contribution of individuals to their communities.",
+          "after": "individual contributions to their communities.",
+          "rationale": "Simplify nominal expression.",
+          "originalLine": 56,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "Development of train engines subsequently contributed to the creation of",
+          "after": "The development of train engines subsequently contributed to the creation of",
+          "rationale": "Correct sentence construction.",
+          "originalLine": 74,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "Their defensive orientation reflects the importance of protecting their communities.",
+          "after": "This defensive orientation reflects the importance of protecting their communities.",
+          "rationale": "Clarify connection to preceding doctrine.",
+          "originalLine": 86,
+          "classification": "editorial expression; canonical meaning retained"
+        }
+      ],
+      "protectedPassages": [
+        "Specialised stages require qualified smiths",
+        "Machinery assists the manufacturing tradition rather than replacing it.",
+        "Unlike a unified territorial nation, Dwarven civilisation consists of independent city-states.",
+        "Warfare between Dwarven city-states is comparatively uncommon."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "6500–6000 B.A.",
+          "title": "The Reconstruction of Civilisation",
+          "id": "event-005"
+        },
+        {
+          "date": "6300–6000 B.A.",
+          "title": "The First Reconstructed Dwarven Cities",
+          "id": "event-007"
+        },
+        {
+          "date": "4500 B.A.",
+          "title": "The Expansion of the Council of City Elders",
+          "id": "event-015"
+        },
+        {
+          "date": "3100–3000 B.A.",
+          "title": "The Final Dwarven Ascents",
+          "id": "event-022"
+        },
+        {
+          "date": "3000 B.A.",
+          "title": "The Great Dwarven Emergence",
+          "id": "event-023"
+        },
+        {
+          "date": "2900–2700 B.A.",
+          "title": "The First Dwarven Surface City-States",
+          "id": "event-025"
+        },
+        {
+          "date": "650–550 B.A.",
+          "title": "The First Great Displacements",
+          "id": "event-048"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "47 A.Di.",
+          "title": "The First Great Human Refuge",
+          "id": "event-065"
+        },
+        {
+          "date": "126–174 A.Di.",
+          "title": "The Expansion of Inter-City Commerce",
+          "id": "event-068"
+        },
+        {
+          "date": "231–289 A.Di.",
+          "title": "The Revival of Dwarven Excavation and Manufacturing",
+          "id": "event-072"
+        },
+        {
+          "date": "347 A.Di.",
+          "title": "The Expansion of Dwarven Communities Abroad",
+          "id": "event-080"
+        },
+        {
+          "date": "426–481 A.Di.",
+          "title": "The Mechanical Workshop Movement",
+          "id": "event-085"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        },
+        {
+          "date": "817 A.Di.",
+          "title": "The First Powered Underground Railways",
+          "id": "event-111"
+        },
+        {
+          "date": "864–913 A.Di.",
+          "title": "The Expansion of Dwarven Passenger Railways",
+          "id": "event-118"
+        },
+        {
+          "date": "1143–1176 A.Di.",
+          "title": "The Dwarven Gunpowder Mining Revolution",
+          "id": "event-133"
+        },
+        {
+          "date": "1368 A.Di.",
+          "title": "The First Practical Dwarven Automobile",
+          "id": "event-146"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1644 A.Di.",
+          "title": "The Council of Commercial Neutrality",
+          "id": "event-178"
+        },
+        {
+          "date": "1754 A.Di.",
+          "title": "The Council of Industrial Cooperation",
+          "id": "event-194"
+        },
+        {
+          "date": "1758 A.Di.",
+          "title": "The Continuing Search",
+          "id": "event-197"
+        }
+      ],
+      "withheld": [
+        "Specific funerary ceremonies and local variants remain unspecified. No new production dates or manufacturing doctrines assigned."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 4,
+        "existingPrincipalPeoplesAssertionsPassed": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and original provenance reviewed. Relevant principal-peoples exact-text assertions checked before edits; original Phase V national passage records concern other articles and are untouched. Distinct biological, cultural, technological, political and historical claims and genuine qualifications retained. No new demographics, dates, mechanisms or sovereignty claims. Full exact-head CI and rendered acceptance pending.",
+      "acceptance": {
+        "validatedHead": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+        "ci": 360,
+        "runId": 48777516173,
+        "visualArtifactId": 16518943240,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 95,
+        "canonPass": true,
+        "judgement": "Exact-head CI and canonical source checks passed. Direct inspection of four default screenshots per article at 1440/390 widths and both themes; expanded desktop Races and Peoples and Dwarves sampled. No blocking defect. Contents-before-opening on nonpilots, summary overlap, and narrow comparative table column wrapping retained for ER11; Mermaid original prose restored."
+      }
+    },
+    {
+      "id": "mermaids",
+      "path": "src/content/articles/mermaids.md",
+      "baselineBlob": "f8c8ebdcf30f4a91b99d7017a74a504b2f612455",
+      "passages": [],
+      "protectedPassages": [
+        "They are not separate species.",
+        "Mermaid populations are overwhelmingly female. Mermen are comparatively rare and generally more docile. Reproduction is associated with confined aquatic environments, and competition between offspring begins before birth.",
+        "The circumstances of its emergence remain unexplained.",
+        "River Mermaid communities participated in Aurora's alliance against the Demons, whereas Oceanic Mermaids resisted independently."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "6650 B.A.",
+          "title": "The Wars of the Broken Reefs",
+          "id": "event-004"
+        },
+        {
+          "date": "6400–5900 B.A.",
+          "title": "The Restoration of Aquatic Husbandry",
+          "id": "event-006"
+        },
+        {
+          "date": "5800 B.A.",
+          "title": "The First Great Reef Cities",
+          "id": "event-009"
+        },
+        {
+          "date": "5500–4900 B.A.",
+          "title": "The Age of Wandering Matriarchs",
+          "id": "event-010"
+        },
+        {
+          "date": "4000–3850 B.A.",
+          "title": "The First Great Oceanic Confederations",
+          "id": "event-017"
+        },
+        {
+          "date": "3700–3450 B.A.",
+          "title": "The Wars of the Hundred Matriarchs",
+          "id": "event-018"
+        },
+        {
+          "date": "3400–3250 B.A.",
+          "title": "The Development of Living Arsenals",
+          "id": "event-021"
+        },
+        {
+          "date": "1750–1550 B.A.",
+          "title": "The First Estuary Disputes",
+          "id": "event-036"
+        },
+        {
+          "date": "350–150 B.A.",
+          "title": "The First Demonic Incursion",
+          "id": "event-050"
+        },
+        {
+          "date": "145 B.A.",
+          "title": "The Battles of the Black Trenches",
+          "id": "event-052"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "12–5 B.A.",
+          "title": "The Final Oceanic Campaigns",
+          "id": "event-059"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "318 A.Di.",
+          "title": "The Foundation of the Mesomaic Matriarchy",
+          "id": "event-077"
+        },
+        {
+          "date": "342 A.Di.",
+          "title": "The Vote of Pursuance",
+          "id": "event-078"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "1042 A.Di.",
+          "title": "The Great Coral Restoration",
+          "id": "event-129"
+        },
+        {
+          "date": "1158–1230 A.Di.",
+          "title": "The Aquatic Response to Gunpowder",
+          "id": "event-134"
+        },
+        {
+          "date": "1746 A.Di.",
+          "title": "The Mesomaic Succession Settlement",
+          "id": "event-192"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Additional reproductive mechanisms and lifespan figures are unspecified; no new biological or political claims assigned."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 4,
+        "existingPrincipalPeoplesAssertionsPassed": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed. All three initially proposed grammar refinements reverted to retain exact ER03 immutable comparison baseline. No canon change; Mermaid article retained verbatim. Exact-head CI and rendered acceptance pending.",
+      "retainedVerbatim": true,
+      "acceptance": {
+        "validatedHead": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+        "ci": 360,
+        "runId": 48777516173,
+        "visualArtifactId": 16518943240,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 94,
+        "canonPass": true,
+        "judgement": "Exact-head CI and canonical source checks passed. Direct inspection of four default screenshots per article at 1440/390 widths and both themes; expanded desktop Races and Peoples and Dwarves sampled. No blocking defect. Contents-before-opening on nonpilots, summary overlap, and narrow comparative table column wrapping retained for ER11; Mermaid original prose restored."
+      }
+    }
+  ],
+  "limitations": "Six accepted; five edited, Mermaids retained verbatim to preserve immutable ER03 comparison. 19 retained refinements. Existing table wrapping, introduction overlap and contents placement deferred to ER11.",
+  "correctiveMaintenance": [
+    {
+      "failedCI": 359,
+      "runId": 48777067547,
+      "failedAssertion": "scripts/check-er03-browser.mjs:53 — mermaids prose changed relative to immutable ER02 comparison baseline",
+      "revertedPassages": [
+        {
+          "before": "Although originating from multiple pre-Amalgamation realities, they constitute a comparatively homogeneous species.",
+          "after": "Although they originated in multiple pre-Amalgamation realities, they constitute a comparatively homogeneous species.",
+          "rationale": "Clarify grammatical subject.",
+          "originalLine": 37,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "Following the Amalgamation, surviving populations became dispersed across the oceans and inland waterways of the Known World.",
+          "after": "Following the Amalgamation, surviving populations dispersed across the oceans and inland waterways of the Known World.",
+          "rationale": "Remove unnecessary auxiliary without changing historical distribution.",
+          "originalLine": 41,
+          "classification": "editorial expression; canonical meaning retained"
+        },
+        {
+          "before": "The One-Eyed Serpent appeared after the traditional pantheon, around the period of conflict between the Mesomaic Matriarchy and the League of Principalities.",
+          "after": "The One-Eyed Serpent appeared after the traditional pantheon, around the time of conflict between the Mesomaic Matriarchy and the League of Principalities.",
+          "rationale": "Natural historical phrasing; retain approximate timing.",
+          "originalLine": 79,
+          "classification": "editorial expression; canonical meaning retained"
+        }
+      ],
+      "resolution": "Restore all three Mermaid prose refinements exactly; verified source identical to ER02 baseline and original inventory blob. Retain unchanged comparative semantic safeguards. No test edits."
+    }
+  ],
+  "acceptance": {
+    "head": "64d48863f92073403dd5df36d881c48ce7b8f82c",
+    "ci": 360,
+    "runId": 48777516173,
+    "visualArtifactId": 16518943240,
+    "screenshots": 48,
+    "directlyInspected": 26,
+    "articles": 6,
+    "automatedBrowserChecks": "passed",
+    "note": "24 default screenshots plus representative top/middle/bottom crops from two expanded desktop light screenshots; remaining images retained in archive."
+  }
+}

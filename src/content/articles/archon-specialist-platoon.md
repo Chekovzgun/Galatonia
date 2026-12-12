@@ -47,7 +47,7 @@ The ten- and nine-person Riflemen Team allocation follows the [standard Infantry
 | Riflemen | 2 |
 | **Total** | **4** |
 
-The engineering specialisation encompasses both offensive and defensive engineering responsibilities,.
+The engineering specialisation encompasses both offensive and defensive engineering responsibilities.
 
 | Second Specialist Team | Personnel |
 | --- | ---: |

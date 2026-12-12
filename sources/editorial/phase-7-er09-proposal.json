@@ -1,0 +1,150 @@
+{
+  "package": "ER09",
+  "status": "approved-in-progress",
+  "recommendedOption": "C",
+  "primaryArticles": 64,
+  "provenance": {
+    "expansion-ledger": 62,
+    "refinement-ledger": 2
+  },
+  "mandatoryDistinctions": [
+    "Preserve the master chronology, original historical dates, quotations and their recorded attributions, historical uncertainty, character biographies and relationships. No invented quotes, dates, events, titles or motives.",
+    "Preserve Arkosian imperial and Archon constitutional distinctions, Clan outcomes, political and racial representation, civilian and military jurisdiction, and judicial independence. Preserve Dwarven city-state autonomy.",
+    "Review encyclopaedic language, nomenclature, historical provenance and institutional consistency only; no new canon, codices, operational guidance or technical expansion.",
+    "Preserve Phase V passages, immutable presentation pilots, master atlas, all provenance ledgers, frontmatter, links, numeric tokens and validation safeguards. Any substantive inconsistency referred for author decision.",
+    "Maintain passage-level before/after records, exact-head CI and rendered acceptance for each cohort. AS07–AS10 remain paused."
+  ],
+  "options": {
+    "A": "Conservative copy-edit only.",
+    "B": "Review-only audit, no reader-facing source edits.",
+    "C": "Controlled comprehensive canon-preserving encyclopaedic, historical and institutional review with passage records and exact-head CI/rendered acceptance."
+  },
+  "cohorts": [
+    {
+      "id": "ER09.1",
+      "title": "Arkosian origins and imperial constitution",
+      "articles": [
+        "pre-imperial-arkos",
+        "arkosian-castle-clans",
+        "twelve-founding-clans",
+        "veyrath-system",
+        "arkosian-peerage",
+        "government-of-arkos",
+        "imperial-house-of-arkos"
+      ]
+    },
+    {
+      "id": "ER09.2",
+      "title": "Imperial institutions and political reform",
+      "articles": [
+        "arkosian-articles-of-settlement",
+        "arkosian-imperial-civil-service",
+        "arkosian-inquisition",
+        "imperial-assembly-of-arkos",
+        "arkosian-human-political-movements",
+        "arkosian-fiscal-crisis",
+        "touran-reforms"
+      ]
+    },
+    {
+      "id": "ER09.3",
+      "title": "Civil wars and revolutionary origins",
+      "articles": [
+        "first-arkos-civil-war",
+        "second-arkos-civil-war",
+        "estates-affair",
+        "great-walkout",
+        "garuda-abstention",
+        "third-arkos-civil-war"
+      ]
+    },
+    {
+      "id": "ER09.4",
+      "title": "Revolutionary events and postwar settlement",
+      "articles": [
+        "battle-of-the-dare-cliffs",
+        "burning-of-house-chantelle",
+        "massacre-of-tavern-bosch",
+        "public-execution-of-yulia-merenault",
+        "siege-of-rosenfeld",
+        "imperial-house-civil-war",
+        "arkosian-revolutionary-council",
+        "great-settlement",
+        "postwar-fate-of-the-great-clans"
+      ]
+    },
+    {
+      "id": "ER09.5",
+      "title": "Constitutional and civilian government",
+      "articles": [
+        "archonian-citizenship-and-legal-identity",
+        "archonian-civilian-government",
+        "archonian-electoral-system",
+        "matriarch-council",
+        "constitutional-rights-of-the-archon-sphere",
+        "archonian-territorial-government",
+        "archonian-civil-service",
+        "council-of-city-elders"
+      ]
+    },
+    {
+      "id": "ER09.6",
+      "title": "Judicial, policing and intelligence institutions",
+      "articles": [
+        "archonian-constabulary",
+        "archonian-correctional-service",
+        "archonian-judiciary",
+        "archonian-public-prosecution-service",
+        "directorate-of-state-intelligence",
+        "independent-judicial-disciplinary-tribunal",
+        "judicial-appointments-commission"
+      ]
+    },
+    {
+      "id": "ER09.7",
+      "title": "Arkosian and revolutionary historical figures",
+      "articles": [
+        "aelandra-garuda",
+        "caelistra-eludo",
+        "isabelle-terio",
+        "queen-toura",
+        "taren-frontor",
+        "tekan",
+        "yulia-merenault"
+      ]
+    },
+    {
+      "id": "ER09.8",
+      "title": "Military and industrial historical figures",
+      "articles": [
+        "celene-arkwright",
+        "dorren-feldrik",
+        "edric-veyr",
+        "elara-renn",
+        "ferida-korilane",
+        "levina-lorkurt",
+        "lorraine-voltrune",
+        "maereth-voss",
+        "mira-dalen",
+        "samuel-tarson"
+      ]
+    },
+    {
+      "id": "ER09.9",
+      "title": "Loretician–Archon wars and reference index",
+      "articles": [
+        "first-loretician-archon-war",
+        "second-loretician-archon-war",
+        "characters-and-historical-figures"
+      ]
+    }
+  ],
+  "limitations": "Proposal only; no ER09 article edits authorised or applied. Exact-head consolidation validation and explicit author approval required before implementation.",
+  "option": "C",
+  "approval": {
+    "scope": "ER09 Option C; ER09.1 all seven articles authorised",
+    "validatedParent": "51c46f9c1cb4e5522699a0bf77ec1b4a7e8fe29e",
+    "ci": 401,
+    "runId": 48947038289
+  }
+}

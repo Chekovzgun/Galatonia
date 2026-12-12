@@ -33,7 +33,7 @@ Before the invention of the Aux Letter Sender, Gnomish communities employed mess
 
 The [first Cradle Diplomatic Forum](/Galatonia/history/#event-029), established between 2300 and 2000 B.A., employed messenger Golems to circulate proposals between settlements. Improvements to bird-like messenger Golems expanded communications networks between 1600 and 1300 B.A.
 
-These systems supported increasingly frequent consultations, but required the physical conveyance of written messages. See [Golems](/Galatonia/articles/golems/) for the earlier communications constructs.
+These systems supported increasingly frequent consultations but still required the physical conveyance of written messages. See [Golems](/Galatonia/articles/golems/) for the earlier communications constructs.
 
 The Gnomish Military Forum during the Age of Catastrophe and the subsequent emergence of permanent ideological unions provide additional institutional context for the later adoption of magical written communications.
 
@@ -81,6 +81,6 @@ The Aux Letter Sender transmits writing between linked sheets, in contrast to co
 
 By 1762 A.Di., Gnomish communications technologies form part of a broader technological landscape that includes magical engineering, conventional radio and industrial machinery.
 
-The Aux Letter Sender is historically significant both as a communications invention and as a predecessor of more advanced information-processing systems.
+The Aux Letter Sender is significant both as a communications invention and as the predecessor of more advanced information-processing systems.
 
 For the broader technological tradition, see [Gnomish Magi-Technology](/Galatonia/articles/gnomish-magi-technology/) and [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/). For the associated people and historical developments, see [Gnomes](/Galatonia/articles/gnomes/) and [Gnomish Historical Chronology](/Galatonia/articles/gnomish-historical-chronology/).

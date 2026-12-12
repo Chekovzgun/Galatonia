@@ -1,0 +1,872 @@
+{
+  "package": "ER08.11",
+  "option": "C",
+  "parent": "53137be30750f213042dcc64d13a7dece46b7c5a",
+  "approvedScope": [
+    "11th-rodrot-rifles",
+    "12th-ironbound-battalion",
+    "14th-kestrel-squadron",
+    "19th-valour-battalion",
+    "23rd-thornwood-regiment",
+    "27th-assault-company",
+    "34th-alder-battalion",
+    "3rd-bastion-division",
+    "3rd-stillwater-command",
+    "41st-thunderbell-battalion",
+    "5th-skylark-aviation-group",
+    "6th-lockkeepers-flotilla",
+    "7th-concord-regiment",
+    "8th-colour-company",
+    "9th-embercrest-division",
+    "ii-crownshield-corps"
+  ],
+  "articleCount": 16,
+  "articlesEdited": 4,
+  "passageCount": 4,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 3,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "11th-rodrot-rifles",
+      "path": "src/content/articles/11th-rodrot-rifles.md",
+      "baselineBlob": "5c52ff67b13e6e9629e55700e0f6b5a31338d13c",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "archon-land-forces",
+          "archon-infantry-company",
+          "archon-formation-honours",
+          "archon-enlisted-career-progression",
+          "34th-alder-battalion"
+        ],
+        "workPackage": "AF10 — named formations",
+        "sources": [
+          {
+            "source": "Author direction AF10",
+            "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+          },
+          {
+            "source": "Delegated AF10 development; master chronology and reference organisation",
+            "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+          }
+        ],
+        "withheld": [
+          "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional content preserved."
+    },
+    {
+      "id": "12th-ironbound-battalion",
+      "path": "src/content/articles/12th-ironbound-battalion.md",
+      "baselineBlob": "a2e5b1db7372892763ddf71b1292955c6a0646e7",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "7th-concord-regiment",
+          "dorren-feldrik"
+        ],
+        "workPackage": "AF10.2 — higher named formations",
+        "sources": [
+          {
+            "source": "Author request for higher formations; AF10 and existing organisation models",
+            "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+          }
+        ],
+        "withheld": [
+          "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional content preserved."
+    },
+    {
+      "id": "14th-kestrel-squadron",
+      "path": "src/content/articles/14th-kestrel-squadron.md",
+      "baselineBlob": "3c503c878974fab514aff238bb3235c93104586d",
+      "passages": [
+        {
+          "before": "[Celene Arkwright](/Galatonia/articles/celene-arkwright/), [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) provides",
+          "after": "[Celene Arkwright](/Galatonia/articles/celene-arkwright/) and [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) provide",
+          "rationale": "Correct list conjunction and subject–verb agreement.",
+          "originalLine": 46,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "archon-aerial-forces",
+          "archon-aerial-squadrons-and-flights",
+          "archon-formation-honours",
+          "5th-skylark-aviation-group",
+          "westmere-air-station",
+          "celene-arkwright",
+          "second-loretician-archon-war"
+        ],
+        "workPackage": "AF10 — named formations",
+        "sources": [
+          {
+            "source": "Author direction AF10",
+            "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+          },
+          {
+            "source": "Delegated AF10 development; master chronology and reference organisation",
+            "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+          }
+        ],
+        "withheld": [
+          "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [
+        "event-170"
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Reference-list grammar only; all dates, mottos, institutional associations and reference establishments unchanged."
+    },
+    {
+      "id": "19th-valour-battalion",
+      "path": "src/content/articles/19th-valour-battalion.md",
+      "baselineBlob": "e09f811614ef2c5f5068c0140302343021414a13",
+      "passages": [
+        {
+          "before": "[27th Assault Company](/Galatonia/articles/27th-assault-company/), [8th Colour Company]",
+          "after": "[27th Assault Company](/Galatonia/articles/27th-assault-company/) and [8th Colour Company]",
+          "rationale": "Correct two-item list conjunction.",
+          "originalLine": 33,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "7th-concord-regiment",
+          "27th-assault-company",
+          "8th-colour-company",
+          "valour-barracks"
+        ],
+        "workPackage": "AF10.2 — higher named formations",
+        "sources": [
+          {
+            "source": "Author request for higher formations; AF10 and existing organisation models",
+            "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+          }
+        ],
+        "withheld": [
+          "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Reference-list grammar only; all dates, mottos, institutional associations and reference establishments unchanged."
+    },
+    {
+      "id": "23rd-thornwood-regiment",
+      "path": "src/content/articles/23rd-thornwood-regiment.md",
+      "baselineBlob": "3d338be0b74497da9cfaa74911a62fe995bca108",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "9th-embercrest-division",
+          "34th-alder-battalion"
+        ],
+        "workPackage": "AF10.2 — higher named formations",
+        "sources": [
+          {
+            "source": "Author request for higher formations; AF10 and existing organisation models",
+            "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+          }
+        ],
+        "withheld": [
+          "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional content preserved."
+    },
+    {
+      "id": "27th-assault-company",
+      "path": "src/content/articles/27th-assault-company.md",
+      "baselineBlob": "8bdc2b46eaf71a92798a7e5415b48f46543ce8bb",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "garuda-rifles",
+          "archon-land-forces",
+          "archon-infantry-company",
+          "archon-formation-honours",
+          "19th-valour-battalion"
+        ],
+        "workPackage": "AF10 — named formations",
+        "sources": [
+          {
+            "source": "Author direction AF10",
+            "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+          },
+          {
+            "source": "Delegated AF10 development; master chronology and reference organisation",
+            "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+          }
+        ],
+        "withheld": [
+          "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [
+        "event-140",
+        "event-167"
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional content preserved."
+    },
+    {
+      "id": "34th-alder-battalion",
+      "path": "src/content/articles/34th-alder-battalion.md",
+      "baselineBlob": "d14d74b511454fbcc4c6fce6b711dfe83e5772e4",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "23rd-thornwood-regiment",
+          "11th-rodrot-rifles"
+        ],
+        "workPackage": "AF10.2 — higher named formations",
+        "sources": [
+          {
+            "source": "Author request for higher formations; AF10 and existing organisation models",
+            "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+          }
+        ],
+        "withheld": [
+          "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional content preserved."
+    },
+    {
+      "id": "3rd-bastion-division",
+      "path": "src/content/articles/3rd-bastion-division.md",
+      "baselineBlob": "3198a6cd573b37196d7f5980d8fe3e78dbbb3488",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "ii-crownshield-corps",
+          "7th-concord-regiment"
+        ],
+        "workPackage": "AF10.2 — higher named formations",
+        "sources": [
+          {
+            "source": "Author request for higher formations; AF10 and existing organisation models",
+            "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+          }
+        ],
+        "withheld": [
+          "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional content preserved."
+    },
+    {
+      "id": "3rd-stillwater-command",
+      "path": "src/content/articles/3rd-stillwater-command.md",
+      "baselineBlob": "1e922a089dd0a1223b703f38604acaafa1becf04",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "6th-lockkeepers-flotilla"
+        ],
+        "workPackage": "AF10.2 — higher named formations",
+        "sources": [
+          {
+            "source": "Author request for higher formations; AF10 and existing organisation models",
+            "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+          }
+        ],
+        "withheld": [
+          "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional content preserved."
+    },
+    {
+      "id": "41st-thunderbell-battalion",
+      "path": "src/content/articles/41st-thunderbell-battalion.md",
+      "baselineBlob": "e35fd081cf69e0877bb9a3b5f9ba9c43f2310ada",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "7th-concord-regiment"
+        ],
+        "workPackage": "AF10.2 — higher named formations",
+        "sources": [
+          {
+            "source": "Author request for higher formations; AF10 and existing organisation models",
+            "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+          }
+        ],
+        "withheld": [
+          "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional content preserved."
+    },
+    {
+      "id": "5th-skylark-aviation-group",
+      "path": "src/content/articles/5th-skylark-aviation-group.md",
+      "baselineBlob": "fa0ffdddb5b25e292f61e258a5f260af63178e4b",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "14th-kestrel-squadron"
+        ],
+        "workPackage": "AF10.2 — higher named formations",
+        "sources": [
+          {
+            "source": "Author request for higher formations; AF10 and existing organisation models",
+            "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+          }
+        ],
+        "withheld": [
+          "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional content preserved."
+    },
+    {
+      "id": "6th-lockkeepers-flotilla",
+      "path": "src/content/articles/6th-lockkeepers-flotilla.md",
+      "baselineBlob": "650cff4661f840747020fdc8c1dfc50ad10a5692",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "archon-maritime-forces",
+          "archon-maritime-flotillas-and-detachments",
+          "archon-formation-honours",
+          "3rd-stillwater-command",
+          "stillbank-river-station",
+          "mira-dalen"
+        ],
+        "workPackage": "AF10 — named formations",
+        "sources": [
+          {
+            "source": "Author direction AF10",
+            "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+          },
+          {
+            "source": "Delegated AF10 development; master chronology and reference organisation",
+            "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+          }
+        ],
+        "withheld": [
+          "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional content preserved."
+    },
+    {
+      "id": "7th-concord-regiment",
+      "path": "src/content/articles/7th-concord-regiment.md",
+      "baselineBlob": "ce2fd07e7cae69971f6b2073f2d6fbb3823419f7",
+      "passages": [
+        {
+          "before": "[12th Ironbound Battalion](/Galatonia/articles/12th-ironbound-battalion/), [41st Thunderbell Battalion]",
+          "after": "[12th Ironbound Battalion](/Galatonia/articles/12th-ironbound-battalion/) and [41st Thunderbell Battalion]",
+          "rationale": "Complete constituent formation list grammatically.",
+          "originalLine": 33,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "3rd-bastion-division",
+          "19th-valour-battalion",
+          "12th-ironbound-battalion",
+          "41st-thunderbell-battalion"
+        ],
+        "workPackage": "AF10.2 — higher named formations",
+        "sources": [
+          {
+            "source": "Author request for higher formations; AF10 and existing organisation models",
+            "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+          }
+        ],
+        "withheld": [
+          "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Reference-list grammar only; all dates, mottos, institutional associations and reference establishments unchanged."
+    },
+    {
+      "id": "8th-colour-company",
+      "path": "src/content/articles/8th-colour-company.md",
+      "baselineBlob": "956c47ccc2db58fd5f4fe739a14a6bf7c862a000",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "archon-land-forces",
+          "archon-infantry-company",
+          "archon-formation-honours",
+          "archon-military-identity-and-traditions",
+          "19th-valour-battalion"
+        ],
+        "workPackage": "AF10 — named formations",
+        "sources": [
+          {
+            "source": "Author direction AF10",
+            "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+          },
+          {
+            "source": "Delegated AF10 development; master chronology and reference organisation",
+            "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+          }
+        ],
+        "withheld": [
+          "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional content preserved."
+    },
+    {
+      "id": "9th-embercrest-division",
+      "path": "src/content/articles/9th-embercrest-division.md",
+      "baselineBlob": "4ca364ffc44a562e49efbe8d9d00a08dbac85190",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "ii-crownshield-corps",
+          "23rd-thornwood-regiment"
+        ],
+        "workPackage": "AF10.2 — higher named formations",
+        "sources": [
+          {
+            "source": "Author request for higher formations; AF10 and existing organisation models",
+            "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+          }
+        ],
+        "withheld": [
+          "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional content preserved."
+    },
+    {
+      "id": "ii-crownshield-corps",
+      "path": "src/content/articles/ii-crownshield-corps.md",
+      "baselineBlob": "0daf7cd1f1b349ee25dfc2db4d8d95df6a528db5",
+      "passages": [
+        {
+          "before": "[3rd Bastion Division](/Galatonia/articles/3rd-bastion-division/), [9th Embercrest Division]",
+          "after": "[3rd Bastion Division](/Galatonia/articles/3rd-bastion-division/) and [9th Embercrest Division]",
+          "rationale": "Correct two-item list conjunction.",
+          "originalLine": 28,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "3rd-bastion-division",
+          "9th-embercrest-division"
+        ],
+        "workPackage": "AF10.2 — higher named formations",
+        "sources": [
+          {
+            "source": "Author request for higher formations; AF10 and existing organisation models",
+            "decision": "Develop selected named higher formations and 1762 A.Di. parent assignments without altering standard establishments."
+          }
+        ],
+        "withheld": [
+          "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, mottos and selected 1762 A.Di. parent assignments are delegated additions. Exact headcounts, complete order of battle, equipment inventories, named commanders, bases, individual campaigns, formal honours and definitive artwork remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "mottosAndQuotationsIdentical": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Reference-list grammar only; all dates, mottos, institutional associations and reference establishments unchanged."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "53137be30750f213042dcc64d13a7dece46b7c5a",
+    "ci": 394,
+    "runId": 48925909805,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Formation hierarchy",
+      "assessment": "13 named parent/subordinate relationships confirmed reciprocal by explicit link checks. Current assignments remain distinct from historical lineage; no exhaustive order of battle inferred."
+    },
+    {
+      "topic": "Formation identity",
+      "assessment": "All sixteen mottos and historical titles unchanged; reference-only grammar changes; no new quotations, honours or lineage."
+    },
+    {
+      "topic": "Establishments and institutional associations",
+      "assessment": "Reference personnel and aircraft/vessel arrangements, existing premises associations, Faith Healer exclusions, landlocked maritime geography and independent facility administration unchanged."
+    }
+  ],
+  "limitations": "All sixteen original expansion-ledger entries retained. No original discussion transcripts independently recovered. Twelve articles retained verbatim; four reference-only passages refined. 6 direct source assertions checked; full exact-head CI and rendered acceptance required.",
+  "acceptance": {
+    "head": "b49d41b0dc8361d88de07854ef25fd53c0059a8b",
+    "ci": 395,
+    "runId": 48931521457,
+    "visualArtifactId": 16598003045,
+    "screenshots": 128,
+    "directlyInspected": 128,
+    "articles": 16,
+    "automatedBrowserChecks": "passed",
+    "note": "All 128 default and expanded views inspected across sixteen scaled contact sheets, desktop 1440px and mobile 390px, light and dark. Archive SHA-256 f36a3a5fddebc232e582bba154c54a14e0e3a58b5b2994cd1e3453c4a2eb9773 matches GitHub digest. No blocking layout defects apparent at contact-sheet scale; full-resolution originals retained."
+  }
+}

@@ -17,7 +17,7 @@ related:
   - archon-military-aircraft
   - archon-aerial-forces
 ---
-The **A-61 Wayfarer** is a military transport aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Nessel & Vale Aviation](/Galatonia/articles/nessel-and-vale-aviation/). Its appearance is characterised by twin propellers, enclosed passenger cabin, high wing.
+The **A-61 Wayfarer** is a military transport aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Nessel & Vale Aviation](/Galatonia/articles/nessel-and-vale-aviation/). Its appearance is characterised by twin propellers, an enclosed passenger cabin and a high wing.
 
 ## Development and service
 

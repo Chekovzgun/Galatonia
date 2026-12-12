@@ -50,7 +50,7 @@ Dissolution of a Clan establishment did not imply extermination of its members o
 
 The six surviving Clans retained family identity without their former constitutional authority. Their continued prestige or professional connections did not confer automatic governmental or military appointments. Individual alignments were not necessarily identical to those of their Clan.
 
-World Tree Branches remained biological necessities for High Elves. Political dissolution did not entail their destruction or automatic denial of access. The precise postwar arrangements for custodianship, land ownership and regulation remain open.
+World Tree Branches remained biological necessities for High Elves. Political dissolution did not entail their destruction or automatic denial of access. The precise postwar arrangements for custodianship, land ownership and regulation remain unspecified.
 
 The survival of a family institution is distinct from the survival of a profession or public service. See [Arkosian Peerage](/Galatonia/articles/arkosian-peerage/) and [Twelve Great Clans of Arkos](/Galatonia/articles/twelve-founding-clans/). Tekan's role as first Archon did not restore the [Imperial House](/Galatonia/articles/imperial-house-of-arkos/) or the Veyrath Clan's former privileges. The different outcomes of Garuda and Talvoss should be understood alongside the [Garuda Abstention](/Galatonia/articles/garuda-abstention/) and the experience of the [Black Talvoss Guard](/Galatonia/articles/black-talvoss-guard/).
 

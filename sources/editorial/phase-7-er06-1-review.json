@@ -1,0 +1,297 @@
+{
+  "package": "ER06.1",
+  "option": "C",
+  "parent": "fb7ffa972c1412970401c287dec1077f95ba74fc",
+  "approvedScope": [
+    "geography-of-the-known-world",
+    "atlas-of-the-known-world"
+  ],
+  "articleCount": 2,
+  "articlesEdited": 1,
+  "articlesRetainedVerbatim": 1,
+  "passageCount": 8,
+  "historicalMappingCount": 13,
+  "protectedPhaseVPassages": 12,
+  "records": [
+    {
+      "id": "geography-of-the-known-world",
+      "path": "src/content/articles/geography-of-the-known-world.md",
+      "baselineBlob": "2e396639663a75901a2529386d4c9a31924e521f",
+      "reviewedBlob": "aebb2bfa3296b0162545bb482cd9ab43fd871320",
+      "passages": [
+        {
+          "before": "Mountainous terrain constitutes a prominent feature of the documented continent.\n\nMountain ranges influence the distribution of settlements, transportation networks and political boundaries.",
+          "after": "Mountain ranges are a prominent feature of the continent, shaping settlement patterns, transport networks and political boundaries.",
+          "rationale": "Combine adjacent statements without adding terrain or boundaries.",
+          "originalLine": 50,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Extensive forests cover considerable portions of the continent.",
+          "after": "Extensive forests cover much of the continent.",
+          "rationale": "Simplify redundant quantity language without specifying area.",
+          "originalLine": 62,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Rolling hills and open plains constitute important geographical features of the central continental region.\n\nThese environments exist alongside the mountainous and forested territories characteristic of the Archon Sphere.",
+          "after": "Rolling hills and open plains are characteristic of the central continental region, alongside the mountainous and forested territories of the Archon Sphere.",
+          "rationale": "Combine repeated terrain descriptions without changing relative distribution.",
+          "originalLine": 72,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "A comparatively small desert region occupies part of the northeastern area of the documented continent.",
+          "after": "A comparatively small desert occupies part of the northeastern region of the continent.",
+          "rationale": "Preserve relative size and northeastern location without quantifying either.",
+          "originalLine": 78,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The Misantha River possesses particular historical significance owing to the development of Elven river-fishing settlements and the participation of local River Mermaid communities in Aurora's alliance.",
+          "after": "The Misantha River is historically significant for its Elven river-fishing settlements and the participation of local River Mermaid communities in Aurora's alliance.",
+          "rationale": "Replace abstract wording while retaining both historical associations.",
+          "originalLine": 84,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its geographical identity is closely associated with river systems and inland waterways, which influence its settlements, economy, transportation and military development.",
+          "after": "River systems and inland waterways shape its settlements, economy, transport and military development.",
+          "rationale": "Use direct prose without changing the four identified influences.",
+          "originalLine": 122,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The Misantha River constitutes an important feature of its historical geography.",
+          "after": "The Misantha River is central to its historical geography.",
+          "rationale": "Simplify wording while retaining historical significance.",
+          "originalLine": 124,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its mountainous environment constitutes the principal geographical homeland of Gnomish civilisation.",
+          "after": "Its mountainous terrain forms the principal homeland of Gnomish civilisation.",
+          "rationale": "Preserve homeland distinction without implying sovereign jurisdiction.",
+          "originalLine": 138,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPassages": [
+        "The **Known World**, as documented within the contemporary [regional atlas](/Galatonia/articles/atlas-of-the-known-world/), encompasses the principal continental region inhabited by the major known civilisations. Mountain ranges, deep forests, rolling hills, open plains and interconnected river systems distinguish its interior, while Oceanic Mermaid powers exercise authority over maritime environments and parts of the southern coastline.\n\nIts geography reflects the convergence of formerly separate realities during the [Amalgamation](/Galatonia/articles/the-amalgamation/) and subsequent natural and historical developments. Terrestrial states, autonomous underground cities and aquatic communities occupy different kinds of territory. Their geographical distribution reflects both environmental adaptation and political history, rather than a simple division of land among the five principal peoples.\n\nThe documented continental region does not constitute the entirety of the planet.",
+        "These mountainous regions have different historical associations. The [Cradle](/Galatonia/articles/the-cradle/) became the homeland of Gnomish survivors after the Amalgamation, while the [Aglecian Mountain Range](/Galatonia/articles/aglecian-mountain-range/) is associated with the northern expansion of the Lorelei Conclaves. Dwarven settlements extend beneath the surface; the southeastern concentration of mapped cities does not establish the full extent of their underground communities.",
+        "The [Direwolf Forests](/Galatonia/articles/direwolf-forests/) and Aglecian Mountain Range were associated with the Lorelei Frontier Campaigns of 491–540 A.Di., preceding the establishment of the Loretician Empire in 567 A.Di. Their significance is therefore both geographical and historical. The northern Direwolf Forests are distinct from the forests of the central Archon Territories.",
+        "The [Misantha River](/Galatonia/articles/misantha-river/) supported fishing settlements that developed into trading communities. The Misantha Passage Conflicts of 1100–950 B.A. and the mixed river markets of 900 B.A. illustrate how shared waterways could become sources of competition as well as commerce. The aquatic territories of individual Matriarchies and the terrestrial settlements along these waterways are geographically interrelated without constituting a single political authority.",
+        "The [Mesomaic Coastal Territories](/Galatonia/articles/mesomaic-coastal-territories/) developed partly through the coastal occupations beginning in 18 A.Di. and later concessions following the War of the Seas in 676 A.Di. The subsequent displacement of Sofogos populations contributed to the formation of Algonia. The mainland buffers are only part of the Matriarchy's wider maritime domain.",
+        "The [Archon Territories](/Galatonia/articles/archon-territories/) developed their contemporary political identity after the collapse of Arkos and the foundation of the Sphere in 852 A.Di. Their inland waterways provide the geographical basis of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/), which operate within a landlocked state. The existence of these forces therefore does not imply that the Sphere possesses sovereign seaports.",
+        "The early Cradle Forum and its messenger networks connected dispersed Gnomish communities. Later written communications through the Aux Letter Sender enabled consultation without requiring a unified territorial administration. The regional identity of the Cradle should therefore be distinguished from the representative institution of the [Cradle Parliament](/Galatonia/articles/cradle-parliament/).",
+        "The Kingdom emerged from the inland displacement of former coastal populations. The three cities form one political entity rather than three independent city-states. [Rukia](/Galatonia/articles/rukia/) is both the capital and an important holy centre of Selemina, while [Sodono](/Galatonia/articles/sodono/) and [Revitide](/Galatonia/articles/revitide/) remain constituent fortified cities. Their precise locations relative to one another and their individual areas are not specified.",
+        "Underground railways link residential and industrial districts and, through agreements between cities, support inter-city transportation. Surface settlements provide points of contact with neighbouring peoples. The [Dwarven Railways](/Galatonia/articles/dwarven-railways/) thus illustrate an infrastructure network that need not correspond to a unified territorial government or a continuous mapped surface territory.",
+        "The landmass continues beyond [the Wall](/Galatonia/articles/the-wall/) into the demonic territories, whose geography remains unknown. The structure is a historical landmark rather than the edge of the continent, and its location alone does not establish exclusive ownership by either the Archon Sphere or the Cradle. The relationship between the Wall and the Second Demonic Incursion of 751–760 A.Di. remains unresolved.",
+        "The map of political territories is consequently not a map of ethnic populations. Lumos, Paradisian and Sofogos identities cross political boundaries and must not be interpreted as separate states. The same distinction applies to Dwarven residents of other civilisations and the Human communities of the Mesomaic coastal territories. The waterways occupied by Thalassian communities are not a consolidated land territory within Misan.",
+        "The atlas legend distinguishes political areas, aquatic networks, individual settlement markers and the Wall. Gold crosses identify Dwarven settlements or concentrations rather than a unified Dwarven state; the grey waterways represent the Thalassian Concord, and the black marker identifies the Wall's narrow bottleneck. White in the original annotation denotes demonic territory, not a surveyed geographical description of those lands. See the [Atlas of the Known World](/Galatonia/articles/atlas-of-the-known-world/) for the complete regional conventions."
+      ],
+      "phaseVRecord": "sources/editorial/phase-5-foundation-geography.json",
+      "originalHistoricalReferences": [
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "3000 B.A.",
+          "title": "The Great Dwarven Emergence",
+          "id": "event-023"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "491–540 A.Di.",
+          "title": "The Lorelei Frontier Campaigns",
+          "id": "event-089"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "761 A.Di.",
+          "title": "The Foundation of the Misan Republic",
+          "id": "event-107"
+        },
+        {
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere",
+          "id": "event-116"
+        },
+        {
+          "date": "1712 A.Di.",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "id": "event-185"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Exact borders, coordinates, distances, elevations, Wall dimensions and orientation, desert extent, climate, inhabitants and history remain unassigned. Original master image not available in repository. No map footprint altered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "phaseVPassagesPreserved": 12,
+        "phaseVStructurePreserved": true,
+        "integrationPlacementsPreserved": true,
+        "immutableER03Pilot": false,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; eight controlled expression-only refinements outside twelve protected passages. The continental scope, relative territorial positions, landlocked Archon Sphere, separate Cradle homeland and Parliament, politically distinct aquatic territories, coastal buffers, independent Dwarven settlements, narrow Wall and unknown lands beyond remain unchanged.",
+      "acceptance": {
+        "validatedHead": "42bbcfe1bf19c41f990bdef0445da692cba15008",
+        "ci": 367,
+        "runId": 48811785473,
+        "visualArtifactId": 16537915659,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "All four default screenshots directly inspected at 1440 and 390 in both themes; three crops from the expanded desktop light view inspected. No blocking defect observed. Mobile infobox height and repeated introductory wording remain ER11 candidates. 20 headings and one table in rendered manifest."
+      }
+    },
+    {
+      "id": "atlas-of-the-known-world",
+      "path": "src/content/articles/atlas-of-the-known-world.md",
+      "baselineBlob": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+      "reviewedBlob": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+      "passages": [],
+      "retainedVerbatim": true,
+      "originalHistoricalReferences": [
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "491–540 A.Di.",
+          "title": "The Lorelei Frontier Campaigns",
+          "id": "event-089"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original annotated master map image absent from repository; all existing legend entries preserved as recorded cartographical conventions, not independently image-verified. Keep exact reference footprint, Algonia not adjacent to Wall, demonic land beyond Wall, obscured grey demonic territory distinct from grey waterways, no arbitrary elongation or shortening, Cradle colour unassigned. Original proposed digital layers, grid and map classifications are implementation notes, not in-world historical maps. No image, markers, coordinates, scale or boundaries generated. Infobox reference, scale and summary revised; removed unconfigured digital-atlas status from public infobox, preserving exact baseline metadata in Git."
+      ],
+      "consistencyReview": [
+        {
+          "topic": "Regional scope and scale",
+          "decision": "retain verbatim",
+          "assessment": "Regional, not planetary; no inferred distances, coordinates, elevations or territorial areas."
+        },
+        {
+          "topic": "Political colour legend",
+          "decision": "retain verbatim",
+          "assessment": "All original table rows, including grey waterways, gold crosses and white original demonic annotation, preserved."
+        },
+        {
+          "topic": "Political geography",
+          "decision": "retain verbatim",
+          "assessment": "All relative positions and aquatic, subterranean and terrestrial distinctions preserved."
+        },
+        {
+          "topic": "Wall and unknown frontier",
+          "decision": "retain verbatim",
+          "assessment": "Narrow bottleneck, 25–5 B.A. construction, land continues beyond; no boundaries inferred."
+        },
+        {
+          "topic": "Digital atlas",
+          "decision": "retain verbatim",
+          "assessment": "Atlas data and implementation match recorded blobs; map null, markers empty. Original artwork not verified."
+        }
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allArticleBytesUnchanged": true,
+        "atlasDataBlobUnchanged": true,
+        "atlasImplementationBlobUnchanged": true,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete atlas source reviewed; retain verbatim as the cartographical reference. No atlas assets, scale, coordinates or implementation changes.",
+      "acceptance": {
+        "validatedHead": "42bbcfe1bf19c41f990bdef0445da692cba15008",
+        "ci": 367,
+        "runId": 48811785473,
+        "visualArtifactId": 16537915659,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "All four default screenshots directly inspected at 1440 and 390 in both themes; three crops from the expanded desktop light view inspected. No blocking defect observed. Mobile infobox height and repeated introductory wording remain ER11 candidates. 13 headings and one table in rendered manifest; original map artwork recovery deferred."
+      }
+    }
+  ],
+  "atlasPreservation": {
+    "articleBlob": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "dataBlob": "f0c5b1e56bde5eab7bce5cf8673f0f1faba0f48f",
+    "implementationBlob": "e86543c69955a77816bf81da2b3f50c015a9fd3c",
+    "state": {
+      "map": null,
+      "markers": []
+    }
+  },
+  "limitations": "Both articles accepted. Expanded screenshots sampled, not exhaustively inspected. Original map artwork unverified and not installed. ER11 shared presentation polish outstanding.",
+  "acceptance": {
+    "head": "42bbcfe1bf19c41f990bdef0445da692cba15008",
+    "ci": 367,
+    "runId": 48811785473,
+    "visualArtifactId": 16537915659,
+    "screenshots": 16,
+    "directlyInspected": 10,
+    "articles": 2,
+    "automatedBrowserChecks": "passed",
+    "note": "Eight default screenshots and three crops from each of two expanded desktop light screenshots inspected; remaining expanded views preserved."
+  }
+}

@@ -92,7 +92,7 @@ The [First Oceanic Coastal Occupations](/Galatonia/history/#event-063) in 18 A.D
 
 ### Quintessa
 
-The Quintessa constitutes the highest governing authority within the Mesomaic Matriarchy.
+The Quintessa is the highest governing authority within the Mesomaic Matriarchy.
 
 Her position represents the culmination of the traditional Mermaid political arrangement in which powerful Matriarchs exercise authority over subordinate Matriarchs.
 
@@ -112,7 +112,7 @@ Their position connects the higher governing authorities with the traditional Ma
 
 ### Matriarchs
 
-Traditional pack Matriarchs remain an important component of Mesomaic society.
+Traditional pack Matriarchs remain an important part of Mesomaic society.
 
 The establishment of the Matriarchy did not abolish the leadership traditions of individual packs. Instead, these traditions were incorporated into a wider political hierarchy.
 
@@ -220,7 +220,7 @@ The emergence of Mesomaic Human identity is recorded in 175–220 A.Di. Some Hum
 
 The Matriarchy's [technological traditions](/Galatonia/articles/mermaid-biological-technology/) are founded upon the specialised employment and husbandry of marine organisms.
 
-Living transportation systems, aquatic weapons and biological equipment constitute important components of Mesomaic technological development.
+Living transportation systems, aquatic weapons and biological equipment are important components of Mesomaic technological development.
 
 Subsequent interactions with surface civilisations encouraged the incorporation of mechanical and industrial technologies alongside traditional biological systems.
 

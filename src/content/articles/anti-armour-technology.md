@@ -33,7 +33,7 @@ Anti-materiel equipment constitutes a distinct category from equipment intended 
 
 ## Loretician Empire
 
-The Loretician Empire employs anti-armour magic and heavy anti-materiel rifles operated by two personnel. These equipment and magical traditions coexist within the Empire's military establishment.
+The Loretician Empire employs anti-armour magic and heavy anti-materiel rifles operated by two personnel. These traditions coexist within the Empire's military establishment.
 
 The Empire also possesses a distinct class of specialised magical ammunition, described in [Loretician Magical Ammunition](/Galatonia/articles/loretician-magical-ammunition/). Its monopoly over that technology does not amount to a monopoly over anti-armour equipment or military magic in general.
 
@@ -43,6 +43,6 @@ The emergence of Loretician Vaelthirs in 1617 A.Di. and subsequent domestic [Arc
 
 The [mechanisation of military transport](/Galatonia/history/#event-163) between 1576 and 1600 A.Di., the Loretician–Archon arms race of 1601–1611 A.Di. and the subsequent Second Loretician–Archon War form part of the historical setting of modern mechanised warfare. The mechanised arms race of 1721–1740 A.Di. continued military modernisation.
 
-These developments provide the wider context for specialist equipment, without assigning introduction dates to particular models or magical practices.
+These developments provide historical context for specialist equipment without establishing introduction dates for particular models or magical practices.
 
 For related institutions and technologies, see [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/) and [Loretician Artillery and Military Magic](/Galatonia/articles/loretician-artillery-and-military-magic/).

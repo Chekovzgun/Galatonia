@@ -18,7 +18,7 @@ related:
   - imperial-assembly-of-arkos
   - great-walkout
 ---
-The **Arkosian fiscal crisis** was the principal catalyst of the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) (843–851 A.Di.). The increasing cost of maintaining imperial authority led the Imperial House to pursue additional taxation, with disproportionate increases across the racial strata. The measure was submitted to a vote in which Human representatives possessed disproportionately little voting influence relative to their population.
+The **Arkosian fiscal crisis** was the principal catalyst of the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) (843–851 A.Di.). The increasing cost of maintaining imperial authority led the Imperial House to pursue additional taxation, with disproportionate increases across the racial strata. The measure was submitted to a vote in which Human representatives exercised disproportionately little voting influence relative to their population.
 
 ## Fiscal pressures
 

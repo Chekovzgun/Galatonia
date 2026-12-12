@@ -36,7 +36,7 @@ These traditions underpin its modern specialised military institutions.
 
 Algonian assistance to selected resistance movements within Arkos included financial support and advice between 790 and 842 A.Di. Algonian advisers assisted selected Human enclaves during the Third Arkos Civil War, and diplomatic relations with the emerging [Archon Sphere](/Galatonia/articles/archon-sphere/) subsequently deepened.
 
-Commercial and diplomatic relationships with the [Dwarven City-States](/Galatonia/articles/dwarven-city-states/) became increasingly established between 890 and 960 A.Di. Their shared histories of displacement and opportunities for industrial and technical cooperation contributed to Algonia's political survival.
+Commercial and diplomatic relationships with the [Dwarven City-States](/Galatonia/articles/dwarven-city-states/) deepened between 890 and 960 A.Di. Their shared histories of displacement and opportunities for industrial and technical cooperation contributed to Algonia's political survival.
 
 These relationships remained significant to Algonian sovereignty in the modern period, including the [strengthening of Algonian–Dwarven friendship](/Galatonia/history/#event-188) in 1734 A.Di. Diplomatic and industrial cooperation does not establish a common military command, a formal mutual-defence treaty or identical military establishments.
 
@@ -46,7 +46,7 @@ Algonia's opposition to Gnomish indenture and its support for Human resistance m
 
 Algonia employs centralised procurement, commissions equipment from allied and neighbouring civilisations, modifies existing equipment and conducts domestic research and development. These arrangements complement Algonia's specialised military orientation, including its established emphasis on special forces.
 
-The existence of foreign commissions does not establish the exclusive dependence of Algonian forces upon foreign manufacture. See [Algonian Military Equipment](/Galatonia/articles/algonian-military-equipment/) for the dedicated equipment reference. Details of classified projects remain undisclosed.
+Foreign commissions alone do not establish that Algonian forces depend exclusively on foreign manufacture. See [Algonian Military Equipment](/Galatonia/articles/algonian-military-equipment/) for the dedicated equipment reference. Details of classified projects remain undisclosed.
 
 ## Contemporary institutional scope
 

@@ -1,0 +1,437 @@
+{
+  "package": "ER07.3",
+  "option": "C",
+  "parent": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+  "approvedScope": [
+    "incantation-magic",
+    "formulaic-magic",
+    "inked-magic",
+    "faith-magic"
+  ],
+  "articleCount": 4,
+  "articlesEdited": 4,
+  "passageCount": 8,
+  "historicalMappingCount": 14,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 42,
+  "records": [
+    {
+      "id": "incantation-magic",
+      "path": "src/content/articles/incantation-magic.md",
+      "baselineBlob": "03f8e6b008e4c0717a2be6ccc705046ede428d5b",
+      "passages": [
+        {
+          "before": "The discipline requires both knowledge of the appropriate incantation and sufficient mana to produce its effect. The discipline is associated with ancestral Century Elven traditions, including fireballs, healing and earth manipulation.",
+          "after": "The discipline requires both knowledge of the appropriate incantation and sufficient mana to produce its effect. Its ancestral Century Elven traditions include fireballs, healing and earth manipulation.",
+          "rationale": "Remove repeated subject while retaining requirements and ancestral examples.",
+          "originalLine": 27,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The practitioner's ability to supply mana is an essential part of the magical process.",
+          "after": "The practitioner must also supply sufficient mana.",
+          "rationale": "Direct expression of the existing requirement.",
+          "originalLine": 36,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "It produces magical effects through spoken words and the expenditure of the practitioner's internal mana.",
+        "- Knowledge of the words of the intended incantation.\n- Sufficient internal mana to cast the spell.",
+        "Knowing the words alone is insufficient.",
+        "| ful'do velia foruiso | Fireball |",
+        "Internal reserves are finite but renewable and are essential to bodily function.",
+        "Excessive expenditure can cause exhaustion, breathlessness, headaches and difficulty breathing. Sufficiently severe depletion may result in death.",
+        "Internal mana can replenish.",
+        "Producing a fireball through Formulaic Magic can be less taxing than using an incantation, but the formulaic method is considerably more complex.",
+        "[Century Elven](/Galatonia/articles/elves/) incantations include fireballs, healing and earth manipulation.",
+        "The ancestral [High Elves](/Galatonia/articles/high-elves/) are associated with ceremonial druidic rites concerned with vegetation, growth and life energy."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Exact incantation spelling preserved from attributed inventory; full original transcript not authenticated. No translation, grammar, pronunciation rule, casting medium beyond spoken words, other conditions, numerical cost, range, temperature, duration, reserve/recovery threshold, universal formulaic efficiency, exclusive racial eligibility or invention date established. Spell examples not exhaustive."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 10,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed. Expression-only refinements; mechanism, constraints and distinctions preserved.",
+      "reviewedBlob": "24e8ef8f0ab2a84d995bad3bcbf97ed17d3fd17e",
+      "acceptance": {
+        "validatedHead": "96ca3cf0ee058c3b1aaa97e22422f63ab6e8f57f",
+        "ci": 376,
+        "runId": 48834568642,
+        "visualArtifactId": 16550372328,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 6 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes and contents panels deferred to ER11; expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "formulaic-magic",
+      "path": "src/content/articles/formulaic-magic.md",
+      "baselineBlob": "04c62a8d77f6741cdbb9efa863369cd0213cc532",
+      "passages": [
+        {
+          "before": "The discipline requires precise mana manipulation and control, together with what is effectively high-level mathematics.",
+          "after": "The discipline requires precise mana manipulation and control, together with advanced mathematics.",
+          "rationale": "Replace conversational wording with established terminology.",
+          "originalLine": 48,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The practitioner expends personal mana in order to manipulate mana in the environment.",
+          "after": "The practitioner expends personal mana to manipulate mana in the environment.",
+          "rationale": "Remove redundant connective without altering mechanism.",
+          "originalLine": 38,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Developed after the Amalgamation",
+        "a formulaic mage uses personal mana to interact with and manipulate surrounding mana.",
+        "Practitioners add or subtract numbers or apply equations through the interaction of their own mana with surrounding mana.",
+        "Personal mana expenditure is not eliminated by Formulaic Magic. Internal reserves remain finite and renewable.",
+        "Practitioners must understand the problem, supply accurate information and interpret the result. Increasing complexity requires greater expertise and mana expenditure. The practice does not confer independent knowledge or judgement.",
+        "Differences in mana density permit geographical mapping, with Aux computing interpreting the collected information.",
+        "| Fireball example | Requires greater exertion in this example | Less taxing in this example |",
+        "| Complexity of the example | Comparatively simpler | Considerably more complex; requires precise control and advanced mathematics |",
+        "the precise date of the discipline's emergence is unknown."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Attributed original description 'infinitely more complex' preserved in baseline as qualitative comparison, not numerical measurement. No equations, constants, notation, numerical efficiency, universal personal/ambient consumption ratio, density threshold, calculation medium, curricula, activation rules, inventor, originating civilisation or invention date established. Fireball comparison not universal efficiency claim. No automatic classification of mathematical devices or inscriptions. Full transcript/codex not recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 9,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed. Expression-only refinements; mechanism, constraints and distinctions preserved.",
+      "reviewedBlob": "79dbb077743e98db833d217f4678a2995908b0e6",
+      "acceptance": {
+        "validatedHead": "96ca3cf0ee058c3b1aaa97e22422f63ab6e8f57f",
+        "ci": 376,
+        "runId": 48834568642,
+        "visualArtifactId": 16550372328,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 8 headings and 1 prose tables. No blocking layout defect. Tall mobile infoboxes and contents panels deferred to ER11; expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "inked-magic",
+      "path": "src/content/articles/inked-magic.md",
+      "baselineBlob": "5c7348bf39bc6b5abb14a0a0ebc8eb4ec5d1d8ed",
+      "passages": [
+        {
+          "before": "The defining medium is mana-imbued writing.",
+          "after": "",
+          "rationale": "Remove repetition of the immediately preceding definition; medium retained in the lead, infobox and preceding sentence.",
+          "originalLine": 48,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The written representation of a spell and its imbuement with mana establish the basis of Inked Magic.",
+          "after": "Inked Magic is based on writing a spell and imbuing it with mana.",
+          "rationale": "Simplify nominalised description of existing mechanism; no new procedure.",
+          "originalLine": 52,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Developed by the [Gnomes](/Galatonia/articles/gnomes/)",
+        "The ink retains the spell's memory or magical attributes, allowing the effect to be activated later.",
+        "The resulting inscription retains magical information or attributes for subsequent activation.",
+        "The ink retains the precise mana manipulation associated with the spell.",
+        "Feeding mana into the same prepared inked word immediately recreates its effect",
+        "Mana expenditure is roughly equivalent to that of Incantation Magic.",
+        "The retained magical attributes do not eliminate the need for mana when the inscription is activated.",
+        "The precise origin date of Inked Magic remains unknown.",
+        "Its operation employs mimicry magic: writing at one end is automatically reproduced at the other, and replies work identically.",
+        "a date for the communications device rather than the origin of Inked Magic.",
+        "Some inscription-based applications require a continuous mana supply rather than a single activation.",
+        "Both traditions employ inscriptions, but have distinct historical origins and technical practices."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original Batch 07 attributed summaries rather than complete transcript/codex. Ink chemistry, preparation materials and costs, theory, lifespan, activation count, universal transcription, indefinite reuse, continuous operation, remote activation, exact origin date and numerical costs unspecified. Wire analogy does not require continuous ink cable; no inference all Aux Computer functions rely solely on Inked Magic. Runic Smithing distinct, theoretical relation unresolved. No invented activation or industrial procedure."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 12,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed. Expression-only refinements; mechanism, constraints and distinctions preserved.",
+      "reviewedBlob": "5576c91a2f3df1fa52283e02d8fafb54b95ba261",
+      "acceptance": {
+        "validatedHead": "96ca3cf0ee058c3b1aaa97e22422f63ab6e8f57f",
+        "ci": 376,
+        "runId": 48834568642,
+        "visualArtifactId": 16550372328,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 9 headings and 0 prose tables. No blocking layout defect. Tall mobile infoboxes and contents panels deferred to ER11; expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "faith-magic",
+      "path": "src/content/articles/faith-magic.md",
+      "baselineBlob": "2c5c1e749ef675937a2ac2397f8e5c0f16e73842",
+      "passages": [
+        {
+          "before": "Examples of the discipline include the Faith Magic of Gorgos, the God of Innovation, and that of Selemina. Their effects differ according to the religious tradition concerned.",
+          "after": "Documented examples include the Faith Magic of Gorgos, the God of Innovation, and that of Selemina. Their effects differ according to the religious tradition concerned.",
+          "rationale": "Clarify that the examples are documented rather than exhaustive.",
+          "originalLine": 29,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The defining principle of Faith Magic is the channelling of divine power.",
+          "after": "Faith Magic is defined by the channelling of divine power.",
+          "rationale": "Improve directness while retaining the divine-conduit principle.",
+          "originalLine": 35,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Through prayer or ritual, worshippers act as conduits for the power of surviving deities.",
+        "The potency of this magic depends upon the power of the deity concerned following the Amalgamation.",
+        "Archonian civilian religious life distinguishes worship from magical ability",
+        "Prayer or ritual enables the practitioner to serve as a conduit for a deity rather than establishing the same mechanism as spoken incantations, mathematical manipulation of surrounding mana or mana-imbued writing.",
+        "Surviving deities were displaced or transformed and lost varying degrees of power.",
+        "The religious interpretations of the Amalgamation are distinct from the underlying cosmological account.",
+        "- Expansion of intellectual capabilities.\n- Acceleration of Human processes.",
+        "The priests of Selemina practise Faith Magic through prayer, strengthening the courage, will and belief of allies within an affected area. Continued prayer and concentration are required.",
+        "The usual allocation is two to three practitioners per medical element. They remain distinct from the military rank and personnel establishment.",
+        "The institutional arrangement does not establish identical magical effects across religious traditions.",
+        "High Elven druidic rites are an ancestral tradition concerned with nature, growth and life energy. Paradisian enhancement and enchanting likewise form part of an ancestral magical tradition."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original full Faith Magic discussion/codex not recovered. Universal prayers, initiation, belief threshold, internal mana costs, duration, eligibility, numerical divine potency or ranking, restoration mechanism and precise origin date unspecified. No extra powers inferred for named gods; no universal immunity to fear, exact Selemina radius, Gorgonian targets or numerical effects. No classification of druidic/Paradisian practices as Faith Magic, no assumed prohibition of combining disciplines. Cosmological account distinguished from religious interpretations."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 11,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and provenance reviewed. Expression-only refinements; mechanism, constraints and distinctions preserved.",
+      "reviewedBlob": "7bb39a996a68245b1a96ededa22a11fe4130bb1a",
+      "acceptance": {
+        "validatedHead": "96ca3cf0ee058c3b1aaa97e22422f63ab6e8f57f",
+        "ci": 376,
+        "runId": 48834568642,
+        "visualArtifactId": 16550372328,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots directly inspected in light/dark desktop/mobile pairs. Manifest: 8 headings and 2 prose tables. No blocking layout defect. Tall mobile infoboxes and contents panels deferred to ER11; expanded views archived, not individually inspected."
+      }
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "immutableAuxComputerUnchanged": true,
+    "allPhaseVRecordsUntouched": true
+  },
+  "consistencyReview": [
+    {
+      "topic": "Incantation and Formulaic Magic",
+      "sources": [
+        "incantation-magic",
+        "formulaic-magic",
+        "magic-and-mana",
+        "mana"
+      ],
+      "assessment": "Spoken words and sufficient internal mana; mathematical manipulation consumes personal mana to interact with surrounding mana; comparison limited to documented fireball example, no universal efficiency or zero expenditure."
+    },
+    {
+      "topic": "Inked Magic and Dwarven arts",
+      "sources": [
+        "inked-magic",
+        "magic-and-mana",
+        "mana-containers"
+      ],
+      "assessment": "Prepared writing retains attributes, not inexhaustible power. Rough equivalence in expenditure and continuous supply constraints preserved; Aux mimicry and Runic Smithing distinct. No invented chemistry, reuse counts or activation procedures."
+    },
+    {
+      "topic": "Divine conduits and ancestral practices",
+      "sources": [
+        "faith-magic",
+        "religion-and-pantheons",
+        "world-tree-worship"
+      ],
+      "assessment": "Deity-dependent power, Gorgos and Selemina documented effects, prayer and concentration, independent Faith Healers retained. No other divine abilities or presumed classification of ancestral practices. No inferred mana cost."
+    }
+  ],
+  "limitations": "Four articles accepted; expanded views not individually inspected. Existing provenance limits and ER11 presentation follow-up remain.",
+  "acceptance": {
+    "head": "96ca3cf0ee058c3b1aaa97e22422f63ab6e8f57f",
+    "ci": 376,
+    "runId": 48834568642,
+    "visualArtifactId": 16550372328,
+    "screenshots": 32,
+    "directlyInspected": 16,
+    "articles": 4,
+    "automatedBrowserChecks": "passed",
+    "note": "All 16 default screenshots inspected in four contact sheets; 16 expanded views archived but not individually inspected. Manifest: 31 headings, four prose tables. Archive contains 232 PNGs including 200 immutable comparative screenshots."
+  }
+}

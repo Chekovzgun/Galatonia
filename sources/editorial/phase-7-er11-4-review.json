@@ -1,0 +1,63 @@
+{
+  "package": "ER11.4",
+  "option": "C",
+  "parent": "d968a3c7e71a0d52b4db1b7d1961f2a3d1b19468",
+  "status": "validated",
+  "approvedScope": "Shared navigation and reading interaction; eliminate fixed Contents obstruction without altering content or destinations.",
+  "changes": [
+    "Retain one original contents navigation list and primary Return to article contents control, but move the latter to the end of the article body in normal document flow.",
+    "Add a non-overlay return shortcut at the end of each open major section, outside original section content, excluded from search indexing. Both controls open the original contents list and restore summary focus. Closed sections hide their shortcuts naturally.",
+    "Retain native anchor actions, heading IDs, original links and source order, active-location tracking, existing disclosure and reading-mode behavior, and no-JavaScript navigation. Print excludes new navigation controls.",
+    "Add 24 browser configurations for flagship, manufacturing and equipment-reference articles at 320/390/768/1440px in both themes; compare original headings and links with no-JavaScript rendering, verify native fragments, keyboard focus, section opening, non-overlay placement and screenshots."
+  ],
+  "priorAcceptance": {
+    "head": "d968a3c7e71a0d52b4db1b7d1961f2a3d1b19468",
+    "ci": 412,
+    "runId": 48964552734,
+    "readingArtifactId": 16612777507,
+    "sha256": "50e153d1914382533898ca94f562768999acf583f7849148e0b8835bb3e53bd6",
+    "successfulSteps": 23,
+    "configurations": 24,
+    "semanticMatches": 24,
+    "screenshots": 48,
+    "contactSheetInspected": 48,
+    "originalResolutionInspected": 2,
+    "conclusion": "accepted",
+    "findings": "Digest matches GitHub; report confirms 24 successful semantic configurations and 48 images. Both theme contact sheets inspected, plus 390px light national-defence figure and 320px dark Fa-97 fact panel at original resolution. Original illustration proportions, captions and fact panels preserved. Very narrow fact labels can still wrap awkwardly; residual cosmetic limitation. Fixed Contents shortcut obscures caption/fact portions; address in ER11.4. Manual interaction across all articles not independently verified."
+  },
+  "preservation": {
+    "articleSourceChanges": 0,
+    "assetChanges": 0,
+    "captionChanges": 0,
+    "canonAmendments": 0,
+    "phaseVRecordChanges": 0,
+    "immutablePilotSourceChanges": 0,
+    "originalProvenanceChanges": 0,
+    "headingAnchorChanges": 0,
+    "navigationDestinationChanges": 0,
+    "existingValidationAssertionsRemoved": 0,
+    "productionChanges": 0
+  },
+  "limitations": "In-flow shortcuts deliberately replace persistent viewport access; readers return at section ends rather than a floating overlay. Exact-head CI and manual rendered acceptance pending. Very narrow infobox label wrapping remains cosmetic follow-up for whole-site review.",
+  "paused": [
+    "AS07",
+    "AS08",
+    "AS09",
+    "AS10"
+  ],
+  "acceptance": {
+    "head": "587a92a0c4c1b7479b79d40a08e6cab2f15735dd",
+    "ci": 413,
+    "runId": 48965528722,
+    "readingArtifactId": 16613228646,
+    "sha256": "db9cbbdcb33df5195e8c5102f52be93e78d96a82974bf7c78fecf46bf8a5f9e6",
+    "successfulSteps": 23,
+    "configurations": 24,
+    "semanticMatches": 24,
+    "screenshots": 48,
+    "contactSheetInspected": 48,
+    "originalResolutionInspected": 2,
+    "conclusion": "accepted",
+    "findings": "Archive digest verified; report confirms all 24 placements static, keyboard return and semantic equivalence. All 48 contact sheet captures and original resolution 390px light Archon Armed Forces and 320px dark manufacturing return screenshots inspected. In-flow controls do not obscure original content. Persistent viewport shortcut intentionally replaced by section-end and article-end controls. Independent full-corpus manual interaction deferred to ER11.6."
+  }
+}

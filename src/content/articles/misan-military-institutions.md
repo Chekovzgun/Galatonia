@@ -20,7 +20,7 @@ related:
   - thalassian-military-institutions
   - misan-military-equipment
 ---
-The **Misan military institutions** reflect the commercial and riverine traditions of the [Misan Republic](/Galatonia/articles/misan-republic/). The Republic relies substantially upon mercenary forces for its military responsibilities, distinguishing its institutional arrangements from those of neighbouring powers with extensive standing armed forces.
+The **Misan military institutions** reflect the commercial and riverine traditions of the [Misan Republic](/Galatonia/articles/misan-republic/). Mercenary forces undertake a substantial share of the Republic's military responsibilities, distinguishing its military institutions from those of neighbouring powers with extensive standing armed forces.
 
 ## Historical origins
 
@@ -48,7 +48,7 @@ The [Thalassian Concord](/Galatonia/articles/thalassian-concord/) encompasses au
 
 Relations have encompassed cooperation, local conflict and commercial agreement, including the Republican River Skirmishes, Confluence Trade Agreements, River Wars of Three Currents and Misantha Border Incidents. During the [Misantha Border Incidents](/Galatonia/history/#event-196) of 1757 A.Di., renewed disputes involved several Thalassian Matriarchies, while other communities continued peaceful trade and established alliances with the Republic.
 
-These events demonstrate that relations vary among individual Matriarchies. They do not establish a permanent state of hostility or a universal mutual-defence arrangement between the Republic and the Concord.
+Relations therefore vary among individual Matriarchies. They do not establish a permanent state of hostility or a universal mutual-defence arrangement between the Republic and the Concord.
 
 ## Contemporary institutional scope
 

@@ -1,0 +1,848 @@
+{
+  "package": "ER08.10",
+  "option": "C",
+  "parent": "3bf0c428c14917b488ab8629b88aeec6a1b978f9",
+  "approvedScope": [
+    "archon-military-historical-figures",
+    "archon-military-identity-and-traditions",
+    "archon-military-honours-and-decorations",
+    "archon-campaign-and-service-medals",
+    "archon-formation-honours",
+    "archon-named-military-formations",
+    "arkosian-imperial-military-service",
+    "arkosian-imperial-formations",
+    "black-talvoss-guard",
+    "browncoats",
+    "garuda-rifles",
+    "hawthorn-spears"
+  ],
+  "articleCount": 12,
+  "articlesEdited": 3,
+  "passageCount": 5,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 10,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "archon-military-historical-figures",
+      "path": "src/content/articles/archon-military-historical-figures.md",
+      "baselineBlob": "1fc9cec61b75f730472156884fb59a0818d97fd8",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "characters-and-historical-figures",
+          "archon-armed-forces",
+          "edric-veyr",
+          "maereth-voss",
+          "levina-lorkurt",
+          "celene-arkwright",
+          "dorren-feldrik",
+          "elara-renn",
+          "mira-dalen",
+          "lorraine-voltrune",
+          "samuel-tarson",
+          "ferida-korilane",
+          "isabelle-terio"
+        ],
+        "workPackage": "AF12 — campaigns and distinguished personnel",
+        "sources": [
+          {
+            "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+            "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+          },
+          {
+            "source": "Delegated AF12 development",
+            "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+          }
+        ],
+        "withheld": [
+          "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    },
+    {
+      "id": "archon-military-identity-and-traditions",
+      "path": "src/content/articles/archon-military-identity-and-traditions.md",
+      "baselineBlob": "28cfb90243d7688f99b8cef91cbeee618b9a53c4",
+      "passages": [
+        {
+          "before": "[Archonian Remembrance Traditions](/Galatonia/articles/archonian-remembrance-traditions/), [Archonian Regional and Institutional Observances]",
+          "after": "[Archonian Remembrance Traditions](/Galatonia/articles/archonian-remembrance-traditions/) and [Archonian Regional and Institutional Observances]",
+          "rationale": "Correct conjunction in two-item reference.",
+          "originalLine": 76,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "[Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/) and [Archon Campaign and Service Medals]",
+          "after": "[Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/), [Archon Campaign and Service Medals]",
+          "rationale": "Correct repeated conjunction in three-item reference.",
+          "originalLine": 84,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "[Garuda Rifles](/Galatonia/articles/garuda-rifles/), [8th Colour Company]",
+          "after": "[Garuda Rifles](/Galatonia/articles/garuda-rifles/) and [8th Colour Company]",
+          "rationale": "Complete the formation-reference list grammatically.",
+          "originalLine": 94,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armed-forces",
+          "archon-military-ranks-and-uniforms",
+          "archon-standard-rifleman-equipment",
+          "archon-sphere",
+          "arkos-empire",
+          "archon-general-headquarters",
+          "military-institutions",
+          "archon-military-honours-and-decorations",
+          "archon-campaign-and-service-medals",
+          "archon-formation-honours",
+          "archon-named-military-formations",
+          "garuda-rifles",
+          "8th-colour-company",
+          "arkosian-imperial-formations",
+          "browncoats",
+          "garuda-abstention",
+          "archonian-remembrance-traditions",
+          "archonian-regional-and-institutional-observances"
+        ],
+        "workPackage": "E01 A10",
+        "sources": [
+          {
+            "source": "A02 military reconstruction and existing Arkos Empire / Archon Armed Forces articles",
+            "decision": "Retain imperial inheritance, Browncoat veterans, abolition of purchased commissions, equality and integration."
+          },
+          {
+            "source": "Original Phase II refinement ledger, archon-military-ranks-and-uniforms and archon-standard-rifleman-equipment",
+            "decision": "Preserve ten enlisted entries and eleven commissioned officer grades; use established steel helmet, officer cap, shoulder placement and CSM pin; emblem textual description taken from prior attributed author-summary, original artwork not accessible."
+          },
+          {
+            "source": "Author's delegated creative discretion",
+            "decision": "Common professional identity, general institutional remembrance and recognition of service; no named medal, ritual, holiday or uniform design invented."
+          },
+          {
+            "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+            "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+          }
+        ],
+        "withheld": [
+          "Original approved insignia and uniform artwork not present as image files in repository; no visual reproduction or gallery alteration. Exact uniform colours beyond established officer shoulder boards, fabric patterns, ceremonial dress, formal honours and medals, named ceremonies, oaths, march music, heraldic colour specifications and individual insignia geometry not established. Emblem description retained from prior attributed author-summary record, not independently verified against original image."
+        ]
+      },
+      "inlineHistoricalEventIds": [
+        "event-114",
+        "event-115",
+        "event-116"
+      ],
+      "withheld": [
+        "Original approved insignia and uniform artwork not present as image files in repository; no visual reproduction or gallery alteration. Exact uniform colours beyond established officer shoulder boards, fabric patterns, ceremonial dress, formal honours and medals, named ceremonies, oaths, march music, heraldic colour specifications and individual insignia geometry not established. Emblem description retained from prior attributed author-summary record, not independently verified against original image."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Reference punctuation and conjunctions only; historical account, dates, titles and award criteria retained."
+    },
+    {
+      "id": "archon-military-honours-and-decorations",
+      "path": "src/content/articles/archon-military-honours-and-decorations.md",
+      "baselineBlob": "4d74cdd4d63da39ed7af67ed8591cc6cc7173d59",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armed-forces",
+          "archon-military-identity-and-traditions",
+          "archon-general-headquarters",
+          "archon-military-ranks-and-uniforms",
+          "archon-military-personnel-and-recruitment",
+          "archon-campaign-and-service-medals",
+          "archon-formation-honours",
+          "elara-renn"
+        ],
+        "workPackage": "AF09 — honours and distinctions",
+        "sources": [
+          {
+            "source": "E01 Archon identity, historical reconstruction, constitutional authority and personnel canon",
+            "decision": "Preserve merit, common grades, racial equality and distinction between award and appointment."
+          },
+          {
+            "source": "Delegated AF09 development",
+            "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+          }
+        ],
+        "withheld": [
+          "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
+        ]
+      },
+      "inlineHistoricalEventIds": [
+        "event-115",
+        "event-116"
+      ],
+      "withheld": [
+        "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    },
+    {
+      "id": "archon-campaign-and-service-medals",
+      "path": "src/content/articles/archon-campaign-and-service-medals.md",
+      "baselineBlob": "da0406ac62c62b8cc79de55598883c425312973e",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-honours-and-decorations",
+          "archon-military-identity-and-traditions",
+          "archon-military-personnel-and-recruitment",
+          "first-loretician-archon-war",
+          "second-loretician-archon-war"
+        ],
+        "workPackage": "AF09 — honours and distinctions",
+        "sources": [
+          {
+            "source": "E01 Archon identity, historical reconstruction, constitutional authority and personnel canon",
+            "decision": "Preserve merit, common grades, racial equality and distinction between award and appointment."
+          },
+          {
+            "source": "Delegated AF09 development",
+            "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+          }
+        ],
+        "withheld": [
+          "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
+        ]
+      },
+      "inlineHistoricalEventIds": [
+        "event-140",
+        "event-167"
+      ],
+      "withheld": [
+        "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    },
+    {
+      "id": "archon-formation-honours",
+      "path": "src/content/articles/archon-formation-honours.md",
+      "baselineBlob": "e2100e8d98ef41643dcdc316c2db1c1c20d60261",
+      "passages": [
+        {
+          "before": "[14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/), [6th Lockkeepers Flotilla]",
+          "after": "[14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/) and [6th Lockkeepers Flotilla]",
+          "rationale": "Correct final list conjunction.",
+          "originalLine": 52,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-honours-and-decorations",
+          "archon-military-identity-and-traditions",
+          "archon-land-forces",
+          "archon-aerial-forces",
+          "archon-maritime-forces",
+          "archon-named-military-formations",
+          "27th-assault-company",
+          "garuda-rifles",
+          "11th-rodrot-rifles",
+          "8th-colour-company",
+          "14th-kestrel-squadron",
+          "6th-lockkeepers-flotilla"
+        ],
+        "workPackage": "AF09 — honours and distinctions",
+        "sources": [
+          {
+            "source": "E01 Archon identity, historical reconstruction, constitutional authority and personnel canon",
+            "decision": "Preserve merit, common grades, racial equality and distinction between award and appointment."
+          },
+          {
+            "source": "Delegated AF09 development",
+            "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+          }
+        ],
+        "withheld": [
+          "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact institution dates, named recipients, campaign medal names and qualifying dates, complete precedence, ribbon and medal designs, ceremonial wear rules, formal approval thresholds and detailed eligibility periods remain unspecified. No new grades or privileges."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Reference punctuation and conjunctions only; historical account, dates, titles and award criteria retained."
+    },
+    {
+      "id": "archon-named-military-formations",
+      "path": "src/content/articles/archon-named-military-formations.md",
+      "baselineBlob": "1429ea653f096eaa0b2041cc5ac21b1f45ac7c03",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armed-forces",
+          "archon-land-forces",
+          "archon-aerial-forces",
+          "archon-maritime-forces",
+          "archon-formation-honours",
+          "archon-military-identity-and-traditions",
+          "27th-assault-company",
+          "garuda-rifles",
+          "11th-rodrot-rifles",
+          "8th-colour-company",
+          "14th-kestrel-squadron",
+          "6th-lockkeepers-flotilla",
+          "19th-valour-battalion",
+          "34th-alder-battalion",
+          "12th-ironbound-battalion",
+          "41st-thunderbell-battalion",
+          "7th-concord-regiment",
+          "23rd-thornwood-regiment",
+          "3rd-bastion-division",
+          "9th-embercrest-division",
+          "ii-crownshield-corps",
+          "5th-skylark-aviation-group",
+          "3rd-stillwater-command"
+        ],
+        "workPackage": "AF10 — named formations",
+        "sources": [
+          {
+            "source": "Author direction AF10",
+            "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+          },
+          {
+            "source": "Delegated AF10 development; master chronology and reference organisation",
+            "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+          }
+        ],
+        "withheld": [
+          "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    },
+    {
+      "id": "arkosian-imperial-military-service",
+      "path": "src/content/articles/arkosian-imperial-military-service.md",
+      "baselineBlob": "a2261bae11629a7340c0af7f40261bc0117e1329",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "canon",
+        "related": [
+          "arkosian-imperial-formations",
+          "arkosian-peerage",
+          "arkos-empire",
+          "veyrath-system",
+          "browncoats"
+        ],
+        "workPackage": "AS02.11.2 — military service and Browncoat origins",
+        "sources": [
+          {
+            "source": "Author approval, Phase VI AS02.11.2",
+            "decision": "Fixed renewable service contracts, conditional veteran welfare and unequal benefits; Elven Clan, collateral and subordinate House retinues accompany patrons or join service, often without formal ranks but with informal power; shared enlisted identity and origins of Browncoats in serving and former personnel associations seeking recognition, welfare and rights."
+          }
+        ],
+        "withheld": [
+          "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    },
+    {
+      "id": "arkosian-imperial-formations",
+      "path": "src/content/articles/arkosian-imperial-formations.md",
+      "baselineBlob": "a16fa53659bcdf88581d3d14df666b37a2240331",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "canon",
+        "related": [
+          "arkos-empire",
+          "arkosian-castle-clans",
+          "arkosian-articles-of-settlement",
+          "government-of-arkos",
+          "arkosian-peerage",
+          "archon-military-identity-and-traditions",
+          "arkosian-imperial-military-service",
+          "browncoats",
+          "touran-reforms",
+          "isabelle-terio",
+          "garuda-abstention",
+          "aelandra-garuda",
+          "massacre-of-tavern-bosch",
+          "battle-of-the-dare-cliffs",
+          "black-talvoss-guard"
+        ],
+        "workPackage": "AS02.11.1 — origins and professionalisation",
+        "sources": [
+          {
+            "source": "Existing Arkos Empire and Archon military identity articles",
+            "decision": "Preserve aristocratic and racial officer restrictions, purchased commissions, successive limited concessions and integration of former imperial personnel and Browncoat veterans."
+          },
+          {
+            "source": "Author assent, Phase VI AS02.11.1",
+            "decision": "Interpret brief assent as acceptance of proposed mixed recruitment evolving from Castle guards, retinues and levies towards predominantly professional standing service with continued aristocratic influence."
+          },
+          {
+            "source": "Author approval, Phase VI AS02.11.2",
+            "decision": "Fixed renewable service contracts, conditional veteran welfare and unequal benefits; Elven Clan, collateral and subordinate House retinues accompany patrons or join service, often without formal ranks but with informal power; shared enlisted identity and origins of Browncoats in serving and former personnel associations seeking recognition, welfare and rights."
+          },
+          {
+            "source": "Author approval, AS02.13.6",
+            "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+          },
+          {
+            "source": "Author addition, AS02.13.7",
+            "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+          },
+          {
+            "source": "Author clarification, Phase VI AS02.13.15",
+            "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+          }
+        ],
+        "withheld": [
+          "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    },
+    {
+      "id": "black-talvoss-guard",
+      "path": "src/content/articles/black-talvoss-guard.md",
+      "baselineBlob": "082bd8dcc3e76cf1da474b3193f7ff0df7a482e7",
+      "passages": [
+        {
+          "before": "See [Postwar Fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/). See [Twelve Great Clans of Arkos]",
+          "after": "See [Postwar Fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/) and [Twelve Great Clans of Arkos]",
+          "rationale": "Combine consecutive reference sentences without altering historical account.",
+          "originalLine": 30,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "canon",
+        "related": [
+          "massacre-of-tavern-bosch",
+          "twelve-founding-clans",
+          "arkosian-imperial-formations",
+          "third-arkos-civil-war",
+          "postwar-fate-of-the-great-clans"
+        ],
+        "workPackage": "AS02.13.15 — Talvoss and Tavern Bosch",
+        "sources": [
+          {
+            "source": "Author clarification, Phase VI AS02.13.15",
+            "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+          }
+        ],
+        "withheld": [
+          "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Reference punctuation and conjunctions only; historical account, dates, titles and award criteria retained."
+    },
+    {
+      "id": "browncoats",
+      "path": "src/content/articles/browncoats.md",
+      "baselineBlob": "cdf7bbaf0a3f9e9afeb8f5e58b4169c602e83070",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "arkosian-imperial-military-service",
+          "arkosian-imperial-formations",
+          "arkos-empire",
+          "archon-military-identity-and-traditions",
+          "touran-reforms",
+          "third-arkos-civil-war",
+          "isabelle-terio",
+          "garuda-abstention",
+          "hawthorn-spears",
+          "massacre-of-tavern-bosch",
+          "siege-of-rosenfeld",
+          "arkosian-revolutionary-council"
+        ],
+        "workPackage": "AS02.11.2 — military service and Browncoat origins",
+        "sources": [
+          {
+            "source": "Author approval, Phase VI AS02.11.2",
+            "decision": "Fixed renewable service contracts, conditional veteran welfare and unequal benefits; Elven Clan, collateral and subordinate House retinues accompany patrons or join service, often without formal ranks but with informal power; shared enlisted identity and origins of Browncoats in serving and former personnel associations seeking recognition, welfare and rights."
+          },
+          {
+            "source": "Author approval, AS02.13.6",
+            "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+          },
+          {
+            "source": "Author addition, AS02.13.7",
+            "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+          },
+          {
+            "source": "Author approval, AS02.13.9",
+            "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+          },
+          {
+            "source": "Author approval and addition, AS02.13.10",
+            "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+          },
+          {
+            "source": "Author approval and additions, AS02.13.14",
+            "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+          },
+          {
+            "source": "Author clarification, Phase VI AS02.13.15",
+            "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+          },
+          {
+            "source": "Author clarification, AS02.13.16",
+            "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+          },
+          {
+            "source": "Author approval and addition, AS02.13.17",
+            "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+          }
+        ],
+        "withheld": [
+          "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+        ]
+      },
+      "inlineHistoricalEventIds": [
+        "event-114",
+        "event-115"
+      ],
+      "withheld": [
+        "Exact service durations, benefits, rank system, retinue regulations, Browncoat founding dates, coat origin, early association names, leaders, second-war role and chronology of radicalisation remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    },
+    {
+      "id": "garuda-rifles",
+      "path": "src/content/articles/garuda-rifles.md",
+      "baselineBlob": "64ef4fc124bb1c65640db2233e0b5b8f923a6ec5",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-named-military-formations",
+          "27th-assault-company",
+          "archon-land-forces",
+          "archon-formation-honours",
+          "archon-military-identity-and-traditions",
+          "edric-veyr",
+          "first-loretician-archon-war"
+        ],
+        "workPackage": "AF10 — named formations",
+        "sources": [
+          {
+            "source": "Author direction AF10",
+            "decision": "27th Assault Company descends from Garuda Rifles distinguished against Loreticians in musket era; names 11th Rodrot Rifles and 8th Colour Company retained."
+          },
+          {
+            "source": "Delegated AF10 development; master chronology and reference organisation",
+            "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+          }
+        ],
+        "withheld": [
+          "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [
+        "event-140"
+      ],
+      "withheld": [
+        "Exact parent units, bases, commanders, actual headcounts, vessel and aircraft allocations, individual combat actions, formal honours and definitive artwork remain unspecified. No alteration to standard organisation or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    },
+    {
+      "id": "hawthorn-spears",
+      "path": "src/content/articles/hawthorn-spears.md",
+      "baselineBlob": "b3cdf9171be8a8441075998d1f71c0aa1b7ad7d0",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "battle-of-the-dare-cliffs",
+          "browncoats",
+          "third-arkos-civil-war",
+          "massacre-of-tavern-bosch"
+        ],
+        "workPackage": "AS02.13.14 — Hawthorn Spears and revolutionary infighting",
+        "sources": [
+          {
+            "source": "Author approval and additions, AS02.13.14",
+            "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+          },
+          {
+            "source": "Master chronology event-092 and author-established Human lifespan",
+            "decision": "Loretician Empire established 567 A.Di.; late imperial veteran battle identified as Loretician rather than Lorelei Conclaves on chronological grounds."
+          },
+          {
+            "source": "Author clarification, Phase VI AS02.13.15",
+            "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+          }
+        ],
+        "withheld": [
+          "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "3bf0c428c14917b488ab8629b88aeec6a1b978f9",
+    "ci": 393,
+    "runId": 48924366374,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Historical continuity",
+      "assessment": "Imperial recruitment, conditional veteran welfare, retinues, Browncoat origins and transformation, historical predecessor relationships, established civil-war responsibility and unknown details retained verbatim."
+    },
+    {
+      "topic": "Honours and identity",
+      "assessment": "All award categories and criteria, historical periods, recognition distinctions, rank and promotion limitations, commemorative dates and original attributions unchanged."
+    },
+    {
+      "topic": "Historical figures and formation lineage",
+      "assessment": "All lifetimes, historical titles, designations and lineage qualifications unchanged; no new quotations, honours or historical claims."
+    }
+  ],
+  "limitations": "All twelve original expansion-ledger entries preserved. No original transcripts or insignia artwork independently recovered. Nine articles retained verbatim; five reference-only passages refined. 25 direct source assertions and named-formation links checked; exact-head CI and rendered acceptance required.",
+  "acceptance": {
+    "head": "53137be30750f213042dcc64d13a7dece46b7c5a",
+    "ci": 394,
+    "runId": 48925909805,
+    "visualArtifactId": 16595083437,
+    "screenshots": 96,
+    "directlyInspected": 96,
+    "articles": 12,
+    "automatedBrowserChecks": "passed",
+    "note": "All 96 default and expanded views inspected in sixteen scaled contact sheets at 1440px and 390px in both themes. Archive SHA-256 7618b420f5e87fb6ce161bd4f0861ed28b1385ee75d3a80f30441b9964503255 matches GitHub digest. No blocking layout defects apparent at contact-sheet scale. Wide reference tables for Distinguished Personnel and Named Formations have horizontal-scroll instructions; interaction not independently exercised. Full-resolution originals retained."
+  },
+  "followUp": [
+    {
+      "id": "ER08.10-F01",
+      "status": "deferred",
+      "scope": "ER11",
+      "issue": "Include wide Distinguished Personnel and Named Formations reference tables in existing ER08.9-F01 mobile table visibility and horizontal scrolling review; no shared layout changes."
+    }
+  ]
+}

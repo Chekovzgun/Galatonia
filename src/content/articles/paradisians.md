@@ -30,7 +30,7 @@ related:
   - misan-military-institutions
   - veyrath-system
 ---
-The **Paradisians** are one of the three principal Human ethnocultural groups of the Known World. Their identity developed from magic-oriented and adaptive Human populations following the Amalgamation. They are widely dispersed and possess diverse political and economic circumstances.
+The **Paradisians** are one of the three principal Human ethnocultural groups of the Known World. Their identity developed from magic-oriented and adaptive Human populations following the Amalgamation. They are widely dispersed and live under varied political and economic circumstances.
 
 ## Origins and distribution
 
@@ -38,7 +38,7 @@ Paradisian populations developed around Elven clans in territories later associa
 
 ## Physical conditioning and magical traditions
 
-Paradisian culture emphasises physical fitness and adaptability. Their versatile magical traditions encompass enhancement and enchanting. Examples of possible capabilities associated with their conditioning and magical practices include acute hearing, night vision and exceptional physical conditioning. These are not universal racial abilities, and their precise biological or magical mechanisms are uncertain.
+Paradisian culture emphasises physical fitness and adaptability. Their versatile magical traditions encompass enhancement and enchanting. Their conditioning and magical practices are associated with possible capabilities such as acute hearing, night vision and exceptional physical conditioning. These are not universal racial abilities, and their precise biological or magical mechanisms are uncertain.
 
 ## Religion
 

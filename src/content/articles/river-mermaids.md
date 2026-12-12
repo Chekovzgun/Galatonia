@@ -35,7 +35,7 @@ The **River Mermaids** are one of the two principal variants of the Mermaid spec
 
 River Mermaids descend from ancestral Mermaid populations associated with freshwater environments. Following the Amalgamation, surviving communities settled throughout inland waterways.
 
-River and Oceanic Mermaids belong to the same species. River Mermaids are better adapted to freshwater salinity, whereas Oceanic Mermaids are adapted to saltwater. They share general Mermaid physiology, including humanoid upper bodies, piscine lower bodies, clawed hands, serrated teeth, predominantly female populations and the ability to breathe air with considerable discomfort.
+River and Oceanic Mermaids belong to the same species. River Mermaids are better adapted to the salinity of freshwater, whereas Oceanic Mermaids are adapted to saltwater. They share general Mermaid physiology, including humanoid upper bodies, piscine lower bodies, clawed hands, serrated teeth, predominantly female populations and the ability to breathe air with considerable discomfort.
 
 ## Social organisation
 
@@ -59,7 +59,7 @@ Oceanic Mermaids, by contrast, fought incursions at sea independently and did no
 
 River Mermaid representatives participated in the postwar negotiations. The [Great Peace](/Galatonia/history/#event-061) of 1 B.A. formally recognised the Thalassian River Concord, whose Confluence Assembly serves as a forum for negotiation among autonomous Matriarchies.
 
-The Concord developed a collective political identity as a loose confederation rather than a centralised sovereign authority. Trade, exchange of ideas and cultural intermingling with other peoples increased after the war.
+The Concord developed a collective political identity as a loose confederation rather than a centralised sovereign authority. Trade, the exchange of ideas and cultural intermingling with other peoples increased after the war.
 
 ## Relationship with Misan
 

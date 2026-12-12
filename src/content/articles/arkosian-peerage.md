@@ -22,7 +22,7 @@ related:
   - burning-of-house-chantelle
   - postwar-fate-of-the-great-clans
 ---
-The **Arkosian peerage** comprised the ancestral High Elven Castle Clans, their collateral lineages and subordinate Houses, and families whose standing derived from recognition by the Great Clans or the Imperial House. Its highest families were the Twelve Great Clans. The nobility combined inherited standing with conferred privileges, and supplied personnel to the Empire's civil, political and military institutions.
+The **Arkosian peerage** comprised the ancestral High Elven Castle Clans, their collateral lineages and subordinate Houses, and families whose standing derived from recognition by the Great Clans or the Imperial House. Its highest families were the Twelve Great Clans. The nobility combined inherited standing with conferred privileges and supplied personnel to the Empire's civil, political and military institutions.
 
 ## Origins of aristocratic influence
 

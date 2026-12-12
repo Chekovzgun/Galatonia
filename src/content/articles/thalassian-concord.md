@@ -57,7 +57,7 @@ However, River Mermaid political development did not culminate in the same exten
 
 The development of territorial leagues allowed neighbouring River Mermaid communities to cooperate while preserving their respective political identities.
 
-These arrangements formed the historical foundations of the Thalassian Concord.
+These arrangements laid the historical foundations of the Thalassian Concord.
 
 Temporary leagues around important waterways and breeding grounds developed during the [expansion of regional communities](/Galatonia/history/#event-013) in 4800–4200 B.A.
 
@@ -71,7 +71,7 @@ During the Age of Catastrophe, River Mermaid communities inhabiting waterways ne
 
 Other River Mermaid communities determined their participation independently.
 
-The pursuit of martial accolades constituted an important motivation for participating Mermaids, consistent with their traditional emphasis upon strength and martial achievement.
+The pursuit of martial accolades was an important motivation for participating Mermaids, consistent with their traditional emphasis upon strength and martial achievement.
 
 The [Misantha Crisis](/Galatonia/history/#event-054) of 45 B.A. demonstrated the importance of cooperation between terrestrial defenders and River Mermaid Matriarchies when the Demons threatened the river region. Numerous Matriarchies subsequently joined [Aurora's alliance](/Galatonia/history/#event-055) in 30 B.A., retaining many of their own martial traditions within the coalition.
 
@@ -140,7 +140,7 @@ Individual packs maintain territorial identities associated with their respectiv
 
 The Thalassian Concord's geographical presence may overlap with territories claimed or administered by terrestrial civilisations.
 
-Its contemporary association with the Misan Republic represents the most prominent example of this geographical arrangement.
+Its contemporary association with the Misan Republic is the most prominent example of this geographical arrangement.
 
 The [Misantha River](/Galatonia/articles/misantha-river/) and its surrounding waterways provide an environment shared by aquatic communities and terrestrial settlements. Territorial disputes therefore concern access to river passages, navigation and fishing rights as well as competing political interests. The independence of particular Matriarchies does not imply a single territorial boundary for the whole Concord.
 

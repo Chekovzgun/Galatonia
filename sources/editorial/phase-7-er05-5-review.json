@@ -1,0 +1,876 @@
+{
+  "package": "ER05.5",
+  "option": "C",
+  "parent": "421ece810cb75fcd7831491f80d4a8ffbd69d05a",
+  "approvedScope": [
+    "cradle-parliament",
+    "dwarven-city-states",
+    "mesomaic-matriarchy",
+    "thalassian-concord"
+  ],
+  "articleCount": 4,
+  "articlesEdited": 4,
+  "passageCount": 12,
+  "historicalMappingCount": 98,
+  "protectedPhaseVPassages": 51,
+  "records": [
+    {
+      "id": "cradle-parliament",
+      "path": "src/content/articles/cradle-parliament.md",
+      "baselineBlob": "1368858cb9007fd44a5810976ffa51e785a2cb4c",
+      "passages": [
+        {
+          "before": "These golems would subsequently return with answers.",
+          "after": "The golems then returned with answers.",
+          "rationale": "Use direct historical narration.",
+          "originalLine": 53,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "A party speaker did not necessarily constitute the leader of that party.",
+          "after": "A party speaker was not necessarily the leader of that party.",
+          "rationale": "Retain distinction between representation and leadership.",
+          "originalLine": 103,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Diplomatic representation depends upon the nature of the matter under consideration.",
+          "after": "Diplomatic representation depends upon the matter under consideration.",
+          "rationale": "Remove unnecessary wording.",
+          "originalLine": 169,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPassages": [
+        "The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation, centred upon the mountainous [Cradle](/Galatonia/articles/the-cradle/) east of the Archon Sphere. It developed from voluntary consultations between individual Gnomes, professional unions and political parties, becoming institutionalised between 400 and 480 A.Di. Its specialist blocs bring together parties possessing complementary expertise.\n\nUnlike a conventional territorial government, the Parliament derives its influence principally from recognised expertise, professional representation and the willingness of autonomous communities to defer to qualified judgement. In 1762 A.Di., it facilitates collective consultation and foreign diplomacy without constituting a centralised sovereign government. The Cradle itself is a geographical and cultural homeland, not a territory administered uniformly by the Parliament.",
+        "The origins of the Parliament can be traced to the [Cradle Forum](/Galatonia/history/#event-029) of 2300–2000 B.A., an informal system of communication between individual Gnomes that also provided a means of addressing foreign exploitation. Written proposals circulated between settlements, and participants' responses were compiled into collective diplomatic positions.",
+        "The [emergence of Gnomish parties](/Galatonia/history/#event-079) in 340–400 A.Di. marked the transformation of enduring ideological unions into permanent political associations.",
+        "For geographically separated communities, the messenger networks made collective consultation possible without the need for a permanent central authority. Their improvements between 1600 and 1300 B.A. extended the reach of written communication.",
+        "Between 2000 and 1600 B.A., enduring associations developed around commercial, scholarly and political interests. Foreign powers increasingly recognised the Cradle as a collective political association during [1300–1000 B.A.](/Galatonia/history/#event-041), although agreements reached by its representatives did not automatically bind every Gnome. Diplomats accustomed to negotiating with kings and hereditary rulers faced a different form of representation.",
+        "The [Gnomish Military Forum](/Galatonia/history/#event-056) of 30–20 B.A. brought engineers, combatants and logistical specialists into deliberation over problems confronting Aurora's alliance. Competing assessments could be communicated to Aurora, providing a precedent for the specialist blocs of the later Parliament.",
+        "The Aux Letter Sender was developed in 260–340 A.Di., following the emergence of enduring [ideological unions](/Galatonia/history/#event-071) in 180–260 A.Di. As the volume of information within the forums grew, the need to organise, search, retain and verify written material encouraged successive improvements that eventually produced the [Aux Computer](/Galatonia/articles/aux-computer/). Political consultation and information-processing technology consequently developed in close association.",
+        "The emergence of specialist blocs in 480–560 A.Di. extended cooperation beyond individual parties. The Parliament continued to provide the common framework, while participating parties retained control over their own membership, policies and representatives.",
+        "The culture underlying this arrangement is associated with the short Gnomish lifespan, generally forty to sixty years, and the importance of generational reputation. Professional knowledge passes between successive generations; the achievements and reputation of earlier generations influence the standing of their successors. This emphasis on merit and expertise coexists with intense capitalist competition rather than eliminating economic inequality.",
+        "The [international spread of gunpowder](/Galatonia/history/#event-135) in 1180–1220 A.Di. illustrates the consequences of this decentralised order. After Gnomish inventors developed gunpowder in 1127 A.Di., independent enterprises investigated its applications. Associations disagreed over the export of weapons technology, and universal restrictions proved difficult to enforce. International technological exchange could proceed despite disagreements within the Cradle.",
+        "The later Second Loretician–Archon War of 1612–1620 A.Di. provides a different example of distributed authority. The War Munition Bloc entered into a provisional alliance with the Archon Sphere and supplied military constructs. Its involvement did not make the entire Cradle a principal belligerent. See [Gnomish Military Institutions](/Galatonia/articles/gnomish-military-institutions/) for the distinction between military coordination and central command.",
+        "## Society and economic relations\n\nGnomish professional autonomy exists alongside a long history of unequal labour arrangements. The [arrival of Paradisian refugees in the Cradle](/Galatonia/history/#event-012) between 5000 and 4600 B.A. initially involved protection and subsistence in exchange for labour. Their dependence upon employers created substantial inequalities, and the [institutionalisation of Human indentured servitude](/Galatonia/history/#event-016) between 4200 and 3800 B.A. established enduring systems of restricted freedom in numerous communities.\n\nEmployers justified these arrangements through reciprocal exchange, while dependent Human workers frequently lacked the practical freedom to refuse or terminate their obligations. The contrast between Gnomish individual liberty and Human subordination became a lasting political grievance. The [Paradisians](/Galatonia/articles/paradisians/) are an ethnocultural community, not a uniform labour class. Opposition to indenture and support for resistance movements within Gnomish territories form part of the political history of the [Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/).\n\nThese circumstances concern the economic and political practices of Gnomish communities rather than a universally compulsory policy imposed by the Parliament."
+      ],
+      "additionalProtectedDistinctions": [
+        "individual communities retain the ability to reject a proposal",
+        "not a conventional sovereign nation-state",
+        "1476 A.Di.",
+        "The Parliament does not exercise universal authority over all Gnomish communities."
+      ],
+      "phaseVRecord": "sources/editorial/phase-5-nations-cradle.json",
+      "originalHistoricalReferences": [
+        {
+          "date": "5000–4600 B.A.",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "id": "event-012"
+        },
+        {
+          "date": "4200–3800 B.A.",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "id": "event-016"
+        },
+        {
+          "date": "2600–2300 B.A.",
+          "title": "The Exploitation of Gnomes Abroad",
+          "id": "event-026"
+        },
+        {
+          "date": "2300–2000 B.A.",
+          "title": "The First Cradle Diplomatic Forum",
+          "id": "event-029"
+        },
+        {
+          "date": "2000–1600 B.A.",
+          "title": "The Rise of Gnomish Voluntary Unions",
+          "id": "event-033"
+        },
+        {
+          "date": "1600–1300 B.A.",
+          "title": "The Expansion of Messenger Networks",
+          "id": "event-037"
+        },
+        {
+          "date": "1300–1000 B.A.",
+          "title": "The Cradle's Diplomatic Recognition",
+          "id": "event-041"
+        },
+        {
+          "date": "30–20 B.A.",
+          "title": "The Gnomish Military Forum",
+          "id": "event-056"
+        },
+        {
+          "date": "180–260 A.Di.",
+          "title": "The Rise of Gnomish Ideological Unions",
+          "id": "event-071"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "340–400 A.Di.",
+          "title": "The Emergence of Gnomish Parties",
+          "id": "event-079"
+        },
+        {
+          "date": "400–480 A.Di.",
+          "title": "The Institutionalisation of the Cradle Parliament",
+          "id": "event-083"
+        },
+        {
+          "date": "480–560 A.Di.",
+          "title": "The Emergence of Specialist Blocs",
+          "id": "event-088"
+        },
+        {
+          "date": "580–680 A.Di.",
+          "title": "The Expansion of Specialist Diplomacy",
+          "id": "event-093"
+        },
+        {
+          "date": "680–760 A.Di.",
+          "title": "The Convention of Expert Deference",
+          "id": "event-099"
+        },
+        {
+          "date": "1461–1470 A.Di.",
+          "title": "The Approach of the Bushfire War",
+          "id": "event-150"
+        },
+        {
+          "date": "1471 A.Di.",
+          "title": "The Outbreak of the Bushfire War",
+          "id": "event-151"
+        },
+        {
+          "date": "1476 A.Di.",
+          "title": "The Conclusion of the Bushfire War",
+          "id": "event-154"
+        },
+        {
+          "date": "1756–1761 A.Di.",
+          "title": "The Intensification of Strategic Competition",
+          "id": "event-195"
+        }
+      ],
+      "withheld": [
+        "Illustrative bloc names retained as examples, not a permanent exhaustive list. No compulsory union hierarchy or universal diplomatic authority inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "phaseVPassagesPreserved": 12,
+        "phaseVStructurePreserved": true,
+        "immutableER03Pilot": false,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source, Phase V records and applicable check-site assertions reviewed before editing. Only grammatical refinements outside protected passages; all distinctions of jurisdiction, autonomy, succession, collective authority, political status, history and uncertainty retained.",
+      "acceptance": {
+        "validatedHead": "236cc59583a134740d2d66b96720823d9336e0cb",
+        "ci": 364,
+        "runId": 48804713113,
+        "visualArtifactId": 16533912322,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI passed. Four default views per article inspected across 1440/390 widths and both themes. No blocking defect in inspected views. Remaining introductory overlap and mobile infobox height reserved for ER11. Expanded screenshots preserved, not directly inspected."
+      }
+    },
+    {
+      "id": "dwarven-city-states",
+      "path": "src/content/articles/dwarven-city-states.md",
+      "baselineBlob": "bcba7ddb68ca48df22bae4e21584f2fbc9afdcda",
+      "passages": [
+        {
+          "before": "Dwarven society places considerable importance upon the contribution of individuals to their communities.",
+          "after": "Dwarven society places considerable importance upon individual contributions to their communities.",
+          "rationale": "Simplify nominal expression.",
+          "originalLine": 130,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The products of Dwarven industry constitute important commodities in their trading relationships with surface civilisations.",
+          "after": "The products of Dwarven industry are important commodities in their trading relationships with surface civilisations.",
+          "rationale": "Simplify verb.",
+          "originalLine": 170,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Dwarven railway technology progressed through several technological stages, including:",
+          "after": "Dwarven railway technology progressed through several stages, including:",
+          "rationale": "Remove repeated word; retain sequence.",
+          "originalLine": 180,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPassages": [
+        "The **Dwarven City-States** are independent, predominantly subterranean political communities whose origins lie in the Great Dwarven Diaspora following the Amalgamation. Their cities developed from isolated settlements whose survival depended upon collective effort, shared resources and the knowledge of their inhabitants. Local Councils of Elders govern individual communities, while the Council of City Elders addresses matters of common concern.\n\nIndividual city-states retain their independence while sharing communal values and the ancestral smithing traditions of the Ozimanthus, Forusins and Lekoa. In 1762 A.Di., their underground railways, specialised manufacture and commercial relationships with surface peoples sustain a civilisation that has never developed into a unified territorial nation.",
+        "During the [reconstruction of the first Dwarven cities](/Galatonia/history/#event-007) in 6300–6000 B.A., temporary shelters became permanent communities. Councils of accomplished Elders emerged to administer communal affairs and resolve disputes. The right of community members to speak, be heard and raise matters for consideration became an important part of their political culture.",
+        "Between 2900 and 2700 B.A., [trading outposts developed into permanent surface settlements](/Galatonia/history/#event-025). Some acquired political independence while retaining cultural and economic ties with the underground cities. Surface contact therefore broadened Dwarven commercial and diplomatic life without displacing the subterranean homeland.",
+        "Flag-bearers are exemplars rather than rulers. Candidates undergo a mysterious trial involving communion with stone, through which they are accepted or rejected. Local Councils interpret their actions as guidance for communal decisions. The number of Flag-bearers and duration of service vary between cities.",
+        "Eldership rests upon exceptional mastery and recognition of expertise rather than age alone. Elders may participate voluntarily in their local Council; when deliberation cannot produce a compromise, a matter is referred to communal consensus.",
+        "The Council of City Elders developed from assemblies addressing shared excavation corridors, resources and other concerns. Its [expansion into a recognised institution](/Galatonia/history/#event-015) occurred in 4500 B.A. Any city-state may convene a Council on a collective matter, and every city has an equal right to present its position regardless of size or influence.\n\nAttendance is voluntary, but affected city-states accept the resulting decision, including those that chose not to attend. The decision concerns the particular situation under deliberation rather than conferring general authority on a permanent national legislature. This distinguishes Dwarven communal obligations from the generally advisory recommendations of the [Cradle Parliament](/Galatonia/articles/cradle-parliament/).",
+        "These relationships reflect the distinct experiences of displacement described in the [Great Human Diaspora](/Galatonia/articles/great-human-diaspora/). Adoption into some communities does not establish a universal legal status for Humans across all Dwarven cities. The common obligation is participation in the life of the community, subject to its local arrangements.",
+        "The Silent Settlements originated when excavation parties discovered abandoned communities during the reconstruction of Dwarven cities. Preserved as communal tombs, these sites became enduring memorials to the victims of the Amalgamation. Their significance lies in the memory of communities lost during the Diaspora, rather than in a uniform funerary ceremony.",
+        "The exchange of metallurgical knowledge among reunited communities in 6500–6000 B.A. laid the foundations of a shared manufacturing culture. Ancestral identities remain associated with the three arts, but practice is not restricted exclusively to the originating people. Common measurements and manufacturing standards developed between 592 and 648 A.Di.; the [first mechanised production complexes](/Galatonia/history/#event-102) in 704 A.Di. integrated multiple processes without replacing the specialised abilities of qualified craftsmen.",
+        "Practical powered underground railways appeared in [817 A.Di.](/Galatonia/history/#event-111), initially serving mines, workshops and manufacturing districts. Between 864 and 913 A.Di., [passenger railways expanded](/Galatonia/history/#event-118) to connect residential districts and commercial centres. Neighbouring cities negotiated common specifications for inter-city travel, demonstrating how autonomous communities could cooperate over shared infrastructure.",
+        "The [first practical Dwarven automobile](/Galatonia/history/#event-146) appeared in 1368 A.Di. Early applications included commercial transport, engineering expeditions and travel between surface settlements. Its subsequent adoption abroad formed part of a wider history of technical exchange.",
+        "Commercial and diplomatic relations with Algonia deepened in 890–960 A.Di., and the [strengthening of Algonian–Dwarven friendship](/Galatonia/history/#event-188) in 1734 A.Di. reaffirmed their importance. Trade and technical cooperation contribute to the Kingdom's independence without making the city-states subordinate to Algonia or establishing a common military command.",
+        "The [expansion of Dwarven communities abroad](/Galatonia/history/#event-080) in 347 A.Di. saw artisans and merchants establish permanent communities in the territories of Misan and the former Daelilai political sphere. These migrations help explain the Dwarven population of the later Archon Sphere."
+      ],
+      "additionalProtectedDistinctions": [
+        "Individual city-states retain their independence",
+        "3000 B.A.",
+        "Attendance is voluntary, but affected city-states accept the resulting decision, including those that chose not to attend.",
+        "/Galatonia/articles/dwarven-defensive-equipment/"
+      ],
+      "phaseVRecord": "sources/editorial/phase-5-nations-dwarves.json",
+      "originalHistoricalReferences": [
+        {
+          "date": "6300–6000 B.A.",
+          "title": "The First Reconstructed Dwarven Cities",
+          "id": "event-007"
+        },
+        {
+          "date": "4500 B.A.",
+          "title": "The Expansion of the Council of City Elders",
+          "id": "event-015"
+        },
+        {
+          "date": "3000 B.A.",
+          "title": "The Great Dwarven Emergence",
+          "id": "event-023"
+        },
+        {
+          "date": "2900–2700 B.A.",
+          "title": "The First Dwarven Surface City-States",
+          "id": "event-025"
+        },
+        {
+          "date": "650–550 B.A.",
+          "title": "The First Great Displacements",
+          "id": "event-048"
+        },
+        {
+          "date": "25–5 B.A.",
+          "title": "The Construction of the Great Wall",
+          "id": "event-058"
+        },
+        {
+          "date": "47 A.Di.",
+          "title": "The First Great Human Refuge",
+          "id": "event-065"
+        },
+        {
+          "date": "126–174 A.Di.",
+          "title": "The Expansion of Inter-City Commerce",
+          "id": "event-068"
+        },
+        {
+          "date": "231–289 A.Di.",
+          "title": "The Revival of Dwarven Excavation and Manufacturing",
+          "id": "event-072"
+        },
+        {
+          "date": "426–481 A.Di.",
+          "title": "The Mechanical Workshop Movement",
+          "id": "event-085"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "704 A.Di.",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "id": "event-102"
+        },
+        {
+          "date": "817 A.Di.",
+          "title": "The First Powered Underground Railways",
+          "id": "event-111"
+        },
+        {
+          "date": "864–913 A.Di.",
+          "title": "The Expansion of Dwarven Passenger Railways",
+          "id": "event-118"
+        },
+        {
+          "date": "890–960 A.Di.",
+          "title": "The Deepening of Algonian–Dwarven Relations",
+          "id": "event-120"
+        },
+        {
+          "date": "1143–1176 A.Di.",
+          "title": "The Dwarven Gunpowder Mining Revolution",
+          "id": "event-133"
+        },
+        {
+          "date": "1249 A.Di.",
+          "title": "The Council on Explosive Safety",
+          "id": "event-137"
+        },
+        {
+          "date": "1368 A.Di.",
+          "title": "The First Practical Dwarven Automobile",
+          "id": "event-146"
+        },
+        {
+          "date": "1391–1435 A.Di.",
+          "title": "The Automobile Revolution",
+          "id": "event-147"
+        },
+        {
+          "date": "1644 A.Di.",
+          "title": "The Council of Commercial Neutrality",
+          "id": "event-178"
+        },
+        {
+          "date": "1742 A.Di.",
+          "title": "The Modernisation of the Underground Cities",
+          "id": "event-191"
+        },
+        {
+          "date": "1754 A.Di.",
+          "title": "The Council of Industrial Cooperation",
+          "id": "event-194"
+        },
+        {
+          "date": "1758 A.Di.",
+          "title": "The Continuing Search",
+          "id": "event-197"
+        }
+      ],
+      "withheld": [
+        "Specific funerary ceremonies, local variations, military establishments, defensive infrastructure and contemporary diplomacy with Loretician Empire unspecified. Local variations in Flag-bearer responsibilities and Human integration retained."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "phaseVPassagesPreserved": 13,
+        "phaseVStructurePreserved": true,
+        "immutableER03Pilot": false,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source, Phase V records and applicable check-site assertions reviewed before editing. Only grammatical refinements outside protected passages; all distinctions of jurisdiction, autonomy, succession, collective authority, political status, history and uncertainty retained.",
+      "acceptance": {
+        "validatedHead": "236cc59583a134740d2d66b96720823d9336e0cb",
+        "ci": 364,
+        "runId": 48804713113,
+        "visualArtifactId": 16533912322,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI passed. Four default views per article inspected across 1440/390 widths and both themes. No blocking defect in inspected views. Remaining introductory overlap and mobile infobox height reserved for ER11. Expanded screenshots preserved, not directly inspected."
+      }
+    },
+    {
+      "id": "mesomaic-matriarchy",
+      "path": "src/content/articles/mesomaic-matriarchy.md",
+      "baselineBlob": "8755f6c3bf7e3073f60c9efc2ea8b0698768a4d5",
+      "passages": [
+        {
+          "before": "The Quintessa constitutes the highest governing authority within the Mesomaic Matriarchy.",
+          "after": "The Quintessa is the highest governing authority within the Mesomaic Matriarchy.",
+          "rationale": "Direct definition.",
+          "originalLine": 95,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Traditional pack Matriarchs remain an important component of Mesomaic society.",
+          "after": "Traditional pack Matriarchs remain an important part of Mesomaic society.",
+          "rationale": "Prefer plain wording.",
+          "originalLine": 115,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Living transportation systems, aquatic weapons and biological equipment constitute important components of Mesomaic technological development.",
+          "after": "Living transportation systems, aquatic weapons and biological equipment are important components of Mesomaic technological development.",
+          "rationale": "Simplify verb; retain complete list.",
+          "originalLine": 223,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPassages": [
+        "The **Mesomaic Matriarchy** is the principal political entity of the [Oceanic Mermaids](/Galatonia/articles/oceanic-mermaids/), exercising authority over extensive maritime territories and conquered coastal regions of the Known World. Established in 318 A.Di. through the consolidation of formerly independent packs and maritime powers, it is governed by the Quintessa through a hierarchy of Hexadoras, Quadridoras and Matriarchs.\n\nIts institutions preserve martial superiority and the right to challenge as foundations of political legitimacy, while regulating succession through the Vote of Pursuance. In 1762 A.Di., the Matriarchy combines living biological infrastructure with industrial technology. Its maritime security policy prioritises established waters and coastal buffers, whose Human populations remain politically subordinate despite their importance to Mesomaic society.",
+        "The Mesomaic Matriarchy and [Thalassian Concord](/Galatonia/articles/thalassian-concord/) represent distinct traditions of Mermaid political organisation.",
+        "The [Wars of the Broken Reefs](/Galatonia/history/#event-004) in 6650 B.A. arose from competition over surviving underwater settlements, breeding territories and food sources. Powerful Matriarchs temporarily united subordinate packs, but succession disputes frequently broke their alliances apart. These conflicts established martial supremacy as a foundation of political authority.",
+        "The [First Great Oceanic Confederations](/Galatonia/history/#event-017) of 4000–3850 B.A. brought multiple packs under powerful rulers while retaining the authority of subordinate Matriarchs over their communities. The Wars of the Hundred Matriarchs (3700–3450 B.A.) reinforced this model. By 1500 B.A., the [Great Deepwater Houses](/Galatonia/history/#event-038) provided greater continuity to maritime political life, although their authority remained dependent upon martial legitimacy rather than unconditional hereditary succession.",
+        "Following the independent Oceanic resistance during the Age of Catastrophe, the [Pact of the Great Depths](/Galatonia/history/#event-073) in 238 A.Di. established a precedent for common supreme authority. The [War of the Seven Deepwater Thrones](/Galatonia/history/#event-075) in 271–305 A.Di. produced a more durable territorial hierarchy, preparing the foundation of the Matriarchy.",
+        "The [First Great Mesomaic Census](/Galatonia/history/#event-081) in 371 A.Di. assessed underwater territories, coastal possessions and Human populations, strengthening resource allocation and military administration. The hierarchy therefore combined traditional pack leadership with more permanent territorial administration. Its political titles do not by themselves establish corresponding modern military ranks.",
+        "The [Mesomaic Succession Settlement](/Galatonia/history/#event-192) of 1746 A.Di. demonstrates the survival of this custom. A high-ranking Matriarch announced her intended departure, allowing eligible successors to follow the established political and martial procedures. The succession was resolved without requiring her to remain in office indefinitely.",
+        "The [First Oceanic Coastal Occupations](/Galatonia/history/#event-063) in 18 A.Di. preceded the formal establishment of the Matriarchy. Oceanic rulers justified the occupations as protection against future continental threats, while Sofogos communities resisted the seizure of their territory. The competing interests of maritime and terrestrial societies thus predated the centralised Mesomaic state.",
+        "The [Doctrine of Established Waters](/Galatonia/history/#event-185), adopted in 1712 A.Di., formally prioritised defence and administration of existing territories. Growing costs of inland operations, the military development of terrestrial powers and the strategic sufficiency of established buffers contributed to the transition towards consolidation. The [Deepwater Security Assessment](/Galatonia/history/#event-198) of 1760 A.Di. reaffirmed these priorities while recognising the capabilities of industrialised surface powers. The [Mesomaic Coastal Territories](/Galatonia/articles/mesomaic-coastal-territories/) are only one part of this wider maritime domain.",
+        "The [Great Coastal Displacement](/Galatonia/history/#event-098) of 677–690 A.Di. followed the defeat. Many Sofogos fled inland, while others remained under Mermaid authority. The later formation of Algonia and the continued existence of Human communities in Mesomaic territory represent different consequences of the same historical rupture.",
+        "The [Mesomaic Administrative Reforms](/Galatonia/history/#event-119) of 886–921 A.Di. clarified responsibilities of Human commanders in coastal garrisons and terrestrial settlements. The [Coastal Settlement Reforms](/Galatonia/history/#event-166) of 1608 A.Di. responded to growing populations and industrial infrastructure. Human communities acquired increasing economic importance without a corresponding transformation of their political status.",
+        "The emergence of Mesomaic Human identity is recorded in 175–220 A.Di. Some Humans born under Mermaid rule adopted elements of its martial philosophy and social expectations. By the [growth of Mesomaic Human communities](/Galatonia/history/#event-187) in 1725 A.Di., these communities supplied soldiers, officers, administrators and industrial workers essential to terrestrial possessions. Cultural affiliation and resentment of Mermaid political supremacy could coexist.",
+        "Civilian biological husbandry includes cultivation for food, coral architecture and living transportation. The first great reef cities developed in 5800 B.A., and the [Great Coral Restoration](/Galatonia/history/#event-129) of 1042 A.Di. involved extensive underwater habitat cultivation in several Mesomaic settlements. Later industrial development did not erase these older traditions; the [modernisation of the Mesomaic fleet](/Galatonia/history/#event-179) in 1656 A.Di. expanded hybrid biological-mechanical systems while retaining traditional living equipment.",
+        "Within the [Tidal Pantheon](/Galatonia/articles/tidal-pantheon/), the religious significance of these activities depends upon personal conviction and intention rather than compulsory ritual. Coral cultivation also has practical significance independently of the beliefs of its practitioners.",
+        "The [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) illustrates the emergence of a shared religious tradition across political divisions. Its adherents do not necessarily possess a common political allegiance or equal social standing."
+      ],
+      "additionalProtectedDistinctions": [
+        "A two-thirds majority is required",
+        "342 A.Di.",
+        "Once authorised, the challenge retains its traditional character as a duel to the death.",
+        "Its acquisition of surface territory principally serves the establishment of defensive buffer zones rather than unrestricted expansion into continental interiors."
+      ],
+      "phaseVRecord": "sources/editorial/phase-5-nations-mesomaic.json",
+      "originalHistoricalReferences": [
+        {
+          "date": "4000–3850 B.A.",
+          "title": "The First Great Oceanic Confederations",
+          "id": "event-017"
+        },
+        {
+          "date": "3700–3450 B.A.",
+          "title": "The Wars of the Hundred Matriarchs",
+          "id": "event-018"
+        },
+        {
+          "date": "2150–1950 B.A.",
+          "title": "The Great Reef Consolidations",
+          "id": "event-031"
+        },
+        {
+          "date": "1500 B.A.",
+          "title": "The Rise of the Great Deepwater Houses",
+          "id": "event-038"
+        },
+        {
+          "date": "825–750 B.A.",
+          "title": "The Wars of the Southern Currents",
+          "id": "event-045"
+        },
+        {
+          "date": "550–400 B.A.",
+          "title": "The Disturbance of the Deep",
+          "id": "event-049"
+        },
+        {
+          "date": "145 B.A.",
+          "title": "The Battles of the Black Trenches",
+          "id": "event-052"
+        },
+        {
+          "date": "12–5 B.A.",
+          "title": "The Final Oceanic Campaigns",
+          "id": "event-059"
+        },
+        {
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations",
+          "id": "event-063"
+        },
+        {
+          "date": "37–62 A.Di.",
+          "title": "The First Coastal Wars",
+          "id": "event-064"
+        },
+        {
+          "date": "74 A.Di.",
+          "title": "The Establishment of the Coastal Labour Legions",
+          "id": "event-066"
+        },
+        {
+          "date": "148 A.Di.",
+          "title": "The Human Arena Commands",
+          "id": "event-069"
+        },
+        {
+          "date": "175–220 A.Di.",
+          "title": "The Emergence of Mesomaic Human Identity",
+          "id": "event-070"
+        },
+        {
+          "date": "238 A.Di.",
+          "title": "The Pact of the Great Depths",
+          "id": "event-073"
+        },
+        {
+          "date": "271–305 A.Di.",
+          "title": "The War of the Seven Deepwater Thrones",
+          "id": "event-075"
+        },
+        {
+          "date": "318 A.Di.",
+          "title": "The Foundation of the Mesomaic Matriarchy",
+          "id": "event-077"
+        },
+        {
+          "date": "342 A.Di.",
+          "title": "The Vote of Pursuance",
+          "id": "event-078"
+        },
+        {
+          "date": "371 A.Di.",
+          "title": "The First Great Mesomaic Census",
+          "id": "event-081"
+        },
+        {
+          "date": "472 A.Di.",
+          "title": "The Second Coastal Consolidation",
+          "id": "event-087"
+        },
+        {
+          "date": "603–669 A.Di.",
+          "title": "The Escalation of Maritime Restrictions",
+          "id": "event-095"
+        },
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "886–921 A.Di.",
+          "title": "The Mesomaic Administrative Reforms",
+          "id": "event-119"
+        },
+        {
+          "date": "947 A.Di.",
+          "title": "The Debate of the Worthy Challenger",
+          "id": "event-122"
+        },
+        {
+          "date": "1254 A.Di.",
+          "title": "The Mesomaic Coastal Defence Programme",
+          "id": "event-138"
+        },
+        {
+          "date": "1438–1460 A.Di.",
+          "title": "The Growth of Hybrid Transport",
+          "id": "event-149"
+        },
+        {
+          "date": "1482 A.Di.",
+          "title": "The Mesomaic Military Review",
+          "id": "event-156"
+        },
+        {
+          "date": "1501–1530 A.Di.",
+          "title": "The Development of Hybrid Coastal Defences",
+          "id": "event-157"
+        },
+        {
+          "date": "1608 A.Di.",
+          "title": "The Mesomaic Coastal Settlement Reforms",
+          "id": "event-166"
+        },
+        {
+          "date": "1631 A.Di.",
+          "title": "The Question of Human Command",
+          "id": "event-176"
+        },
+        {
+          "date": "1656 A.Di.",
+          "title": "The Modernisation of the Mesomaic Fleet",
+          "id": "event-179"
+        },
+        {
+          "date": "1712 A.Di.",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "id": "event-185"
+        },
+        {
+          "date": "1725 A.Di.",
+          "title": "The Growth of Mesomaic Human Communities",
+          "id": "event-187"
+        },
+        {
+          "date": "1746 A.Di.",
+          "title": "The Mesomaic Succession Settlement",
+          "id": "event-192"
+        },
+        {
+          "date": "1760 A.Di.",
+          "title": "The Deepwater Security Assessment",
+          "id": "event-198"
+        }
+      ],
+      "withheld": [
+        "Exact numbers of officeholders per rank and contemporary diplomatic relationship with Concord unspecified. Historical rivalry with Algonia does not establish current war. Two-thirds approval requirement and Human eligibility constraints preserved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "phaseVPassagesPreserved": 15,
+        "phaseVStructurePreserved": true,
+        "immutableER03Pilot": false,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source, Phase V records and applicable check-site assertions reviewed before editing. Only grammatical refinements outside protected passages; all distinctions of jurisdiction, autonomy, succession, collective authority, political status, history and uncertainty retained.",
+      "acceptance": {
+        "validatedHead": "236cc59583a134740d2d66b96720823d9336e0cb",
+        "ci": 364,
+        "runId": 48804713113,
+        "visualArtifactId": 16533912322,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI passed. Four default views per article inspected across 1440/390 widths and both themes. No blocking defect in inspected views. Remaining introductory overlap and mobile infobox height reserved for ER11. Expanded screenshots preserved, not directly inspected."
+      }
+    },
+    {
+      "id": "thalassian-concord",
+      "path": "src/content/articles/thalassian-concord.md",
+      "baselineBlob": "1523a8ade866b0bd7da78b4837eb3476b776fafe",
+      "passages": [
+        {
+          "before": "These arrangements formed the historical foundations of the Thalassian Concord.",
+          "after": "These arrangements laid the historical foundations of the Thalassian Concord.",
+          "rationale": "Improve cadence.",
+          "originalLine": 60,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The pursuit of martial accolades constituted an important motivation for participating Mermaids, consistent with their traditional emphasis upon strength and martial achievement.",
+          "after": "The pursuit of martial accolades was an important motivation for participating Mermaids, consistent with their traditional emphasis upon strength and martial achievement.",
+          "rationale": "Simplify verb, retain motivation and scope.",
+          "originalLine": 74,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its contemporary association with the Misan Republic represents the most prominent example of this geographical arrangement.",
+          "after": "Its contemporary association with the Misan Republic is the most prominent example of this geographical arrangement.",
+          "rationale": "Simplify verb.",
+          "originalLine": 143,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPassages": [
+        "The **Thalassian Concord** is a loose confederation of [River Mermaid](/Galatonia/articles/river-mermaids/) communities inhabiting the inland waterways of the Known World. Formally recognised during the Great Peace in 1 B.A., following the defeat of the Demons in the Age of Catastrophe, it provides a collective political identity while preserving the autonomy of individual packs and their Matriarchs. Unlike the centralised hierarchy of the [Mesomaic Matriarchy](/Galatonia/articles/mesomaic-matriarchy/), the Concord has no permanent supreme ruler.\n\nIn 1762 A.Di., its constituent communities inhabit waterways within the geographical boundaries of the Misan Republic but retain distinct political and cultural identities. Their commercial agreements, alliances and territorial disputes reflect the interests of individual Matriarchies. The Confluence Assembly facilitates negotiation without exercising sovereign authority over its members.",
+        "The [First Estuary Disputes](/Galatonia/history/#event-036) of 1750–1550 B.A. brought River and Oceanic Matriarchies into competition over waterways connecting freshwater systems with the sea. A customary distinction between oceanic and riverine spheres of influence developed, reducing some territorial disputes without eliminating local conflict. River Mermaid packs continued to maintain their own leadership and territories.",
+        "The [Misantha Crisis](/Galatonia/history/#event-054) of 45 B.A. demonstrated the importance of cooperation between terrestrial defenders and River Mermaid Matriarchies when the Demons threatened the river region. Numerous Matriarchies subsequently joined [Aurora's alliance](/Galatonia/history/#event-055) in 30 B.A., retaining many of their own martial traditions within the coalition.",
+        "During the [Riverine Alliance Period](/Galatonia/history/#event-084) of 405–450 A.Di., individual Matriarchies negotiated commercial and diplomatic agreements with neighbouring terrestrial powers. The Assembly facilitated consultation but did not acquire sovereign authority through this increased diplomatic activity.",
+        "Attempts to extend collective authority met resistance. During the [Wars of the Broken Confluence](/Galatonia/history/#event-090) in 503–529 A.Di., several Matriarchies sought greater authority over the Concord, while others opposed them. The conflicts reaffirmed the independence of individual riverine communities. In the [War of the Five Tributaries](/Galatonia/history/#event-145) of 1362 A.Di., the Assembly attempted mediation but could not impose a settlement; the conflict ended through local negotiations.\n\nThe [Northern Tributary Conflicts](/Galatonia/history/#event-183) of 1691–1703 A.Di. again demonstrated these limitations. Terrestrial powers intervened through some local alliances, while the Assembly remained a forum for negotiation. During the [Confluence Neutrality Disputes](/Galatonia/history/#event-189) of 1738 A.Di., its members failed to establish a common foreign policy and continued negotiating alliances independently. These events distinguish collective representation from central government. The [Thalassian military institutions](/Galatonia/articles/thalassian-military-institutions/) likewise do not constitute a unified military command.",
+        "The [Misantha River](/Galatonia/articles/misantha-river/) and its surrounding waterways provide an environment shared by aquatic communities and terrestrial settlements. Territorial disputes therefore concern access to river passages, navigation and fishing rights as well as competing political interests. The independence of particular Matriarchies does not imply a single territorial boundary for the whole Concord.",
+        "Territorial pack life is rooted in the wider [Mermaid](/Galatonia/articles/mermaids/) tradition of survival and independent leadership. Young Mermaids undergo a period of independent survival after expulsion from their packs; survivors may later rejoin their communities. These shared traditions coexist with variation in the internal arrangements of individual Matriarchies.",
+        "The [Tidal Pantheon](/Galatonia/articles/tidal-pantheon/) provides a shared ancestral religious foundation for River and Oceanic Mermaids. Individual conviction and intention, rather than a compulsory uniform ritual, determine the devotional significance of an activity.",
+        "Regular exchanges predate the Concord's formal recognition. The [Riverine Trading Passages](/Galatonia/history/#event-034) of 1900 B.A. facilitated trade in aquatic biological products and specialised craftsmanship for terrestrial manufactured goods. The [mixed river markets](/Galatonia/history/#event-044) of 900 B.A. developed at locations accessible to both aquatic and terrestrial traders. These arrangements depended on participating Matriarchs and local circumstances.",
+        "During the [mechanisation of riverine settlements](/Galatonia/history/#event-142) in 1290–1340 A.Di., prosperous communities acquired pumps, construction machinery and transport systems adapted to freshwater environments. Further [riverine mechanisation](/Galatonia/history/#event-162) in 1572–1596 A.Di. integrated industrial equipment with biological cultivation. The resulting hybrid infrastructure varied according to wealth, geography and political priorities.\n\nIndustrialisation also created new sources of competition. The [Confluence Industrial Disputes](/Galatonia/history/#event-160) of 1547 A.Di. concerned access to industrial goods and profitable trade routes. Some Matriarchies sought closer terrestrial cooperation, while others sought to restrict foreign commercial influence. The [Second Confluence Trade Expansion](/Galatonia/history/#event-181) of 1674 A.Di. increased local prosperity and access to modern technology without producing a unified commercial policy.",
+        "The passage conflicts of 1100–950 B.A. preceded the Republic itself. After its establishment, Misan increasingly negotiated with individual Matriarchs rather than treating the Concord as a unified state. The 829 A.Di. agreements bound participating Matriarchies alone. During the River Wars of Three Currents, Misan supported selected Mermaid allies while opposing others. As recently as 1757 A.Di., local skirmishes coexisted with peaceful trade and established alliances elsewhere."
+      ],
+      "additionalProtectedDistinctions": [
+        "not a sovereign authority and cannot impose a collective settlement",
+        "Formal diplomatic recognition occurred at the [Great Peace]",
+        "Confluence Assembly",
+        "This date represents formal recognition of the Concord rather than necessarily the first emergence of cooperation between River Mermaid communities.",
+        "The presence of the Concord within Misan's geographical boundaries does not, by itself, establish political subordination to the Republic."
+      ],
+      "phaseVRecord": "sources/editorial/phase-5-nations-thalassian.json",
+      "originalHistoricalReferences": [
+        {
+          "date": "4800–4200 B.A.",
+          "title": "The Expansion of Regional Communities",
+          "id": "event-013"
+        },
+        {
+          "date": "1900 B.A.",
+          "title": "The Riverine Trading Passages",
+          "id": "event-034"
+        },
+        {
+          "date": "1750–1550 B.A.",
+          "title": "The First Estuary Disputes",
+          "id": "event-036"
+        },
+        {
+          "date": "1100–950 B.A.",
+          "title": "The Misantha Passage Conflicts",
+          "id": "event-043"
+        },
+        {
+          "date": "900 B.A.",
+          "title": "The Establishment of Mixed River Markets",
+          "id": "event-044"
+        },
+        {
+          "date": "45 B.A.",
+          "title": "The Misantha Crisis",
+          "id": "event-054"
+        },
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "405–450 A.Di.",
+          "title": "The Riverine Alliance Period",
+          "id": "event-084"
+        },
+        {
+          "date": "503–529 A.Di.",
+          "title": "The Wars of the Broken Confluence",
+          "id": "event-090"
+        },
+        {
+          "date": "783–816 A.Di.",
+          "title": "The Republican River Skirmishes",
+          "id": "event-109"
+        },
+        {
+          "date": "829 A.Di.",
+          "title": "The Confluence Trade Agreements",
+          "id": "event-112"
+        },
+        {
+          "date": "981–1014 A.Di.",
+          "title": "The River Wars of Three Currents",
+          "id": "event-125"
+        },
+        {
+          "date": "1290–1340 A.Di.",
+          "title": "The Mechanisation of Riverine Settlements",
+          "id": "event-142"
+        },
+        {
+          "date": "1362 A.Di.",
+          "title": "The War of the Five Tributaries",
+          "id": "event-145"
+        },
+        {
+          "date": "1547 A.Di.",
+          "title": "The Confluence Industrial Disputes",
+          "id": "event-160"
+        },
+        {
+          "date": "1572–1596 A.Di.",
+          "title": "The Riverine Mechanisation Period",
+          "id": "event-162"
+        },
+        {
+          "date": "1674 A.Di.",
+          "title": "The Second Confluence Trade Expansion",
+          "id": "event-181"
+        },
+        {
+          "date": "1691–1703 A.Di.",
+          "title": "The Northern Tributary Conflicts",
+          "id": "event-183"
+        },
+        {
+          "date": "1738 A.Di.",
+          "title": "The Confluence Neutrality Disputes",
+          "id": "event-189"
+        },
+        {
+          "date": "1757 A.Di.",
+          "title": "The Misantha Border Incidents",
+          "id": "event-196"
+        }
+      ],
+      "withheld": [
+        "Exact founding date and individual temporary league membership, Assembly procedures, jurisdiction, religious institutions, industrial capabilities and commercial arrangements, navigation and defence agreements, and contemporary Mesomaic diplomacy unspecified. No specific Concord role in Second Demonic Incursion established. Recognition in 1 B.A. is not a founding date."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "phaseVPassagesPreserved": 11,
+        "phaseVStructurePreserved": true,
+        "immutableER03Pilot": false,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source, Phase V records and applicable check-site assertions reviewed before editing. Only grammatical refinements outside protected passages; all distinctions of jurisdiction, autonomy, succession, collective authority, political status, history and uncertainty retained.",
+      "acceptance": {
+        "validatedHead": "236cc59583a134740d2d66b96720823d9336e0cb",
+        "ci": 364,
+        "runId": 48804713113,
+        "visualArtifactId": 16533912322,
+        "canonPass": true,
+        "score": 94,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "judgement": "Exact-head CI passed. Four default views per article inspected across 1440/390 widths and both themes. No blocking defect in inspected views. Remaining introductory overlap and mobile infobox height reserved for ER11. Expanded screenshots preserved, not directly inspected."
+      }
+    }
+  ],
+  "limitations": "Four articles accepted; 51 Phase V protected passages unchanged. Expanded views not individually inspected. ER11 shared presentation polish outstanding.",
+  "acceptance": {
+    "head": "236cc59583a134740d2d66b96720823d9336e0cb",
+    "ci": 364,
+    "runId": 48804713113,
+    "visualArtifactId": 16533912322,
+    "screenshots": 32,
+    "directlyInspected": 16,
+    "articles": 4,
+    "automatedBrowserChecks": "passed",
+    "note": "16 default-view screenshots inspected via four contact sheets; 16 expanded screenshots retained in archive."
+  }
+}

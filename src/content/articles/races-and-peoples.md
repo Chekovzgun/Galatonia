@@ -31,9 +31,9 @@ related:
   - nations-and-civilisations
   - master-historical-chronology
 ---
-The Known World is inhabited by five principal peoples: **Elves, Humans, Gnomes, Dwarves and Mermaids**. Their populations descend from survivors of the Amalgamation, which brought formerly separate realities together.
+Five principal peoples inhabit the Known World: **Elves, Humans, Gnomes, Dwarves and Mermaids**. Their populations descend from survivors of the Amalgamation, which brought formerly separate realities together.
 
-The five peoples possess distinct biological characteristics, cultural traditions and historical experiences. Neither race nor ethnocultural identity necessarily corresponds to political allegiance or territorial boundaries.
+Their biological characteristics, cultural traditions and historical experiences differ. Neither race nor ethnocultural identity necessarily corresponds to political allegiance or territorial boundaries.
 
 ## Origins and historical development
 
@@ -45,7 +45,7 @@ During the Age of Catastrophe, Elves, Humans, Gnomes, Dwarves and participating 
 
 The Elven peoples descend from two original populations: century-lived Elves and long-lived Elves, subsequently known as High Elves.
 
-Both populations share similar physical appearances. Ordinary Elves possess lifespans of approximately one hundred years, while High Elves can live for up to approximately one thousand years through their connection to surviving branches of the World Tree. Without this connection, their longevity diminishes towards that of ordinary Elves.
+The two populations look alike. Ordinary Elves possess lifespans of approximately one hundred years, while High Elves can live for up to approximately one thousand years through their connection to surviving branches of the World Tree. Without this connection, their longevity diminishes towards that of ordinary Elves.
 
 High Elven magical traditions emphasise druidic rites, while ordinary Elven traditions emphasise Incantation Magic.
 
@@ -99,6 +99,6 @@ Mermaid societies emphasise strength and survival, with matriarchal leadership a
 
 ## Race, culture and political identity
 
-Political entities in the Known World should not be treated as synonymous with the peoples that founded them. The Archon Sphere contains multiple peoples; Human communities inhabit several civilisations; and Mermaid political geography includes overlapping riverine and territorial jurisdictions.
+Political entities in the Known World are not synonymous with the peoples that founded them. The Archon Sphere contains multiple peoples; Human communities inhabit several civilisations; and Mermaid political geography includes overlapping riverine and territorial jurisdictions.
 
 These broad patterns encompass considerable variation in the lives, beliefs and affiliations of individuals.

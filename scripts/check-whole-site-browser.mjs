@@ -2,6 +2,12 @@
 import assert from 'node:assert/strict';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { execFileSync } from 'node:child_process';
+
+// ER11 preservation: compare exact Git blobs, not merely matching article counts.
+const er11Baseline='9138887dce41a8b92d285e8c87891ddab3eb450b';
+const protectedTree=ref=>execFileSync('git',['ls-tree','-r',ref,'src/content/articles/','public/','src/data/','sources/'],{encoding:'utf8'}).trim().split('\n').filter(line=>!line.split('\t')[1].startsWith('sources/editorial/phase-7-'));
+
 export async function checkWholeSite(browser,origin,base) {
   const directory=resolve('qa-final');
   await mkdir(directory,{recursive:true});
@@ -11,7 +17,17 @@ export async function checkWholeSite(browser,origin,base) {
   const expansion = JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8')).articles;
   assert.equal(articles.length,145+Object.keys(expansion).length);
   assert.equal(routes.length,157+Object.keys(expansion).length);
+  assert.equal(articles.length,434,'complete ER11 article corpus');
+  const inventory=JSON.parse(await readFile(new URL('../sources/editorial/phase-7-inventory.json',import.meta.url),'utf8')).articles;
+  assert.deepEqual(inventory.map(a=>'articles/'+a.id+'/').sort(),articles,'inventory matches complete article roster');
+  assert.ok(inventory.every(a=>['accepted','validated'].includes(a.reviewStatus)),'all substantive reviews accepted');
+  const protectedBlobs=protectedTree('HEAD');
+  assert.deepEqual(protectedBlobs,protectedTree(er11Baseline),'ER11 protected source, data, asset and original provenance blobs unchanged');
   const known=new Set(routes.map(route=>base+route));
+  const expandedResults=[],visualRows=[];
+  const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/'));
+  const visualDir=resolve(directory,'er11-representative');
+  await mkdir(visualDir,{recursive:true});
   const anchors=new Map(),links=[],results=[],failures=[];
   for(const viewport of [{width:1440,height:1000},{width:390,height:844}]) {
     const context=await browser.newContext({viewport,colorScheme:'dark'});
@@ -71,6 +87,47 @@ export async function checkWholeSite(browser,origin,base) {
             assert.ok(state.article.panels.every(panel=>panel.open===(viewport.width>=900)),'default section state');
             assert.ok(state.article.references.every(open=>open===(viewport.width>=900)),'default reference state');
             if(state.article.hasContents) assert.equal(state.article.navigationReady,'true','article contents enhancement');
+            // Expand real reading content, then verify both themes without additional page loads.
+            await page.evaluate(()=>document.querySelectorAll('details.article-section,details.article-long-table,details.article-facts-more').forEach(n=>n.open=true));
+            for(const theme of ['light','dark']) {
+              await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
+              const expanded=await page.evaluate(()=>{
+                const article=document.querySelector('.article-layout');
+                const main=document.querySelector('main').getBoundingClientRect();
+                const controls=[...article.querySelectorAll('.article-contents-jump,.article-contents-return')];
+                const wrappers=[...article.querySelectorAll('.article-table-scroll')];
+                const figures=[...article.querySelectorAll('.prose figure,.article-side figure')];
+                const contained=n=>{const r=n.getBoundingClientRect();return r.width>0&&r.left>=main.left-1&&r.right<=main.right+1;};
+                return {theme:document.documentElement.dataset.theme,documentWidth:document.documentElement.scrollWidth,bodyWidth:document.body.scrollWidth,
+                  controls:controls.length,nonOverlay:controls.every(n=>getComputedStyle(n).position==='static'&&contained(n)),
+                  tables:wrappers.length,tablesContained:wrappers.every(contained),
+                  naturalTableWrapping:wrappers.every(w=>Array.from(w.querySelectorAll('th,td')).every(c=>getComputedStyle(c).overflowWrap==='normal'&&getComputedStyle(c).wordBreak==='normal')),
+                  figures:figures.length,figuresContained:figures.every(contained),
+                  sectionCount:article.querySelectorAll('details.article-section').length,
+                  allExpanded:[...article.querySelectorAll('details.article-section,details.article-long-table,details.article-facts-more')].every(n=>n.open)};
+              });
+              assert.equal(expanded.theme,theme);
+              assert.ok(expanded.allExpanded,'all original article sections and reference panels available');
+              assert.ok(expanded.documentWidth<=viewport.width+2&&expanded.bodyWidth<=viewport.width+2,'expanded article page overflow '+theme+' '+JSON.stringify(expanded));
+              assert.ok(expanded.nonOverlay&&expanded.tablesContained&&expanded.figuresContained,'expanded reference content or navigation containment '+theme+' '+JSON.stringify(expanded));
+              assert.ok(expanded.naturalTableWrapping,'natural reference table word wrapping at all tested widths '+theme);
+              if(state.article.hasContents) assert.equal(expanded.controls,expanded.sectionCount+1,'section and article-end return controls');
+              expandedResults.push({route,viewport:viewport.width,...expanded});
+              if(riskSamples.has(route)) {
+                await page.evaluate(()=>scrollTo(0,0));
+                const name=viewport.width+'-'+theme+'-'+route.split('/')[1];
+                await page.screenshot({path:resolve(visualDir,name+'-opening.png'),animations:'disabled'});
+                const target=page.locator('.article-body .prose .article-section-content').first();
+                if(await target.count()) {
+                  await target.evaluate(n=>n.scrollIntoView({block:'start'}));
+                  await page.screenshot({path:resolve(visualDir,name+'-reading.png'),animations:'disabled'});
+                } else {
+                  await page.locator('.article-body .prose').evaluate(n=>n.scrollIntoView({block:'start'}));
+                  await page.screenshot({path:resolve(visualDir,name+'-reading.png'),animations:'disabled'});
+                }
+                visualRows.push({route,viewport:viewport.width,theme,opening:name+'-opening.png',reading:name+'-reading.png'});
+              }
+            }
           }
           if(viewport.width===1440) {
             anchors.set(base+route,new Set(state.ids));
@@ -106,6 +163,10 @@ export async function checkWholeSite(browser,origin,base) {
     }
   }
   await writeFile(resolve(directory,'regression-report.json'),JSON.stringify({routeCount:routes.length,results,internalLinks:links.length,checkedFragments,failures},null,2)+'\n');
+  await writeFile(resolve(directory,'er11-expanded-corpus.json'),JSON.stringify({baseline:er11Baseline,protectedBlobCount:protectedBlobs.length,articles:articles.length,results:expandedResults,failures},null,2)+'\n');
+  assert.equal(expandedResults.length,434*2*2,'both themes, both widths, every expanded article');
+  assert.equal(visualRows.length,riskSamples.size*2*2,'representative rendered evidence');
+  await writeFile(resolve(visualDir,'manifest.json'),JSON.stringify({sampleArticles:riskSamples.size,configurations:visualRows.length,screenshots:visualRows.length*2,rows:visualRows},null,2)+'\n');
   assert.deepEqual(failures,[],'whole-site browser regression');
   assert.equal(results.length,routes.length*2);
   console.log('Verified all '+routes.length+' public routes at desktop and phone widths ('+results.length+' page visits), '+links.length+' internal links and '+checkedFragments+' rendered fragment targets.');

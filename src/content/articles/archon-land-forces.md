@@ -76,7 +76,7 @@ Following the war, Archon developed its own crewed armoured vehicle tradition, d
 
 ## Role and command
 
-The Land Forces are responsible for the land warfare duties of the Armed Forces. Their responsibilities are exercised within national defence policy established by the Matriarch Council. [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) oversees military administration, doctrine, mobilisation, procurement and coordination with the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) and [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/).
+The Land Forces are responsible for the land warfare duties of the Armed Forces. They exercise these responsibilities within national defence policy established by the Matriarch Council. [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) oversees military administration, doctrine, mobilisation, procurement and coordination with the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) and [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/).
 
 The land service authorities administer the branch's professional requirements and permanent formations. Corps and field headquarters exercise command over the formations assigned to them; their authority is distinct from the continuing national responsibilities of GHQ. The Archon's civil office does not itself constitute a military rank.
 

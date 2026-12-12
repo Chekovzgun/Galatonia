@@ -21,4 +21,4 @@ Feldrik served during the development of the indigenous Archon armoured vehicle 
 
 He became known for the documentation of mechanical faults and the education of maintenance personnel. His work is remembered within the Ironbound as an example of enlisted technical achievement without the need to seek a commissioned appointment. His exact service dates and any formal award are unspecified.
 
-See [12th Ironbound Battalion](/Galatonia/articles/12th-ironbound-battalion/) for the associated formation, equipment or honours tradition. The figure forms part of the selected collection of [Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/).
+See [12th Ironbound Battalion](/Galatonia/articles/12th-ironbound-battalion/) for the formation's history. The figure forms part of the selected collection of [Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/).

@@ -19,7 +19,7 @@ The Matriarch Council retains authority over national appropriations. Government
 
 ## Government borrowing
 
-Approved public expenditure may be financed through national bonds and other lawful borrowing arrangements. Borrowing allows major infrastructure projects to receive financing across extended periods rather than requiring their entire cost to be covered by one year's tax revenue.
+Approved public expenditure may be financed through national bonds and other lawful borrowing arrangements. Borrowing allows major infrastructure projects to be financed over extended periods rather than entirely from one year's tax revenue.
 
 The Reserve Bank does not possess independent authority to appropriate government funds. Fiscal accountability does not transfer military command or procurement authority from General Headquarters to the Treasury. Exact debt limits, bond terms, budget figures, appropriations procedures and historical borrowing arrangements remain unspecified.
 

@@ -35,7 +35,7 @@ Practitioners add or subtract numbers or apply equations through the interaction
 
 ## Mana expenditure
 
-Formulaic Magic employs both personal mana and surrounding mana. The practitioner expends personal mana in order to manipulate mana in the environment.
+Formulaic Magic employs both personal mana and surrounding mana. The practitioner expends personal mana to manipulate mana in the environment.
 
 This distinguishes the discipline from [Incantation Magic](/Galatonia/articles/incantation-magic/), in which the caster's internal mana serves as the fuel for the effect.
 
@@ -45,7 +45,7 @@ For the established properties of internal and ambient mana, see [Mana](/Galaton
 
 ## Mathematical complexity
 
-The discipline requires precise mana manipulation and control, together with what is effectively high-level mathematics.
+The discipline requires precise mana manipulation and control, together with advanced mathematics.
 
 The practitioner must be able to express an intended outcome through mathematical operations and interact with surrounding mana accordingly.
 

@@ -78,4 +78,4 @@ The [Second Loretician–Archon War](/Galatonia/history/#event-167) of 1612 A.Di
 
 ## Selected formation histories
 
-Selected formations and their associated traditions are described in [27th Assault Company](/Galatonia/articles/27th-assault-company/), [11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/), [8th Colour Company](/Galatonia/articles/8th-colour-company/).
+Selected formations and their associated traditions are described in [27th Assault Company](/Galatonia/articles/27th-assault-company/), [11th Rodrot Rifles](/Galatonia/articles/11th-rodrot-rifles/) and [8th Colour Company](/Galatonia/articles/8th-colour-company/).

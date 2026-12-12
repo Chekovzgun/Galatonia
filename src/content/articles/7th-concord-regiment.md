@@ -30,6 +30,6 @@ The regiment originated between the Loretician–Archon Wars. Its identity celeb
 
 In 1762 A.Di., the formation belongs to the [3rd Bastion Division](/Galatonia/articles/3rd-bastion-division/). This current assignment is distinct from historical lineage.
 
-Selected constituent formations include [19th Valour Battalion](/Galatonia/articles/19th-valour-battalion/), [12th Ironbound Battalion](/Galatonia/articles/12th-ironbound-battalion/), [41st Thunderbell Battalion](/Galatonia/articles/41st-thunderbell-battalion/). This list is not exhaustive.
+Selected constituent formations include [19th Valour Battalion](/Galatonia/articles/19th-valour-battalion/), [12th Ironbound Battalion](/Galatonia/articles/12th-ironbound-battalion/) and [41st Thunderbell Battalion](/Galatonia/articles/41st-thunderbell-battalion/). This list is not exhaustive.
 
 Its reference organisation follows the [established formation model](/Galatonia/articles/archon-regiment/): Three infantry and two specialised battalions; separate headquarters. The reference arrangement is not a verified headcount or equipment inventory. The motto does not itself constitute a formal formation honour.

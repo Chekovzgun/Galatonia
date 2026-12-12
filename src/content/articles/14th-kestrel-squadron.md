@@ -43,4 +43,4 @@ In 1762 A.Di., the formation belongs to the [5th Skylark Aviation Group](/Galato
 
 ## Historical accounts
 
-[Celene Arkwright](/Galatonia/articles/celene-arkwright/), [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) provides further historical context for the associated personnel, formations and military development.
+[Celene Arkwright](/Galatonia/articles/celene-arkwright/) and [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) provide further historical context for the associated personnel, formations and military development.

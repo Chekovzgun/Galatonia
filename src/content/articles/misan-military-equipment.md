@@ -42,4 +42,4 @@ The Republic relies substantially on mercenary organisations, including the hist
 
 ## Historical context
 
-The Republic was founded in 761 A.Di. and consolidated between 762 and 810 A.Di. The international spread of gunpowder, the mechanisation of riverine settlements and the [Riverine Mechanisation Period](/Galatonia/history/#event-162) of 1572–1596 A.Di. provide context for its equipment tradition. The Misantha Border Incidents of 1757 A.Di. reflect the continuing significance of its waterways. Individual equipment introduction dates remain unknown.
+The Republic was founded in 761 A.Di. and consolidated between 762 and 810 A.Di. The international spread of gunpowder, the mechanisation of riverine settlements and the [Riverine Mechanisation Period](/Galatonia/history/#event-162) of 1572–1596 A.Di. provide context for its equipment tradition. The Misantha Border Incidents of 1757 A.Di. illustrate the continuing significance of the Republic's waterways. Individual equipment introduction dates remain unknown.

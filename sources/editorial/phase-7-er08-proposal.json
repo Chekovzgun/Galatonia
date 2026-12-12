@@ -1,0 +1,333 @@
+{
+  "package": "ER08",
+  "status": "approved-in-progress",
+  "recommendedOption": "C",
+  "primaryArticles": 160,
+  "cohorts": [
+    {
+      "id": "ER08.1",
+      "title": "Comparative military reference articles",
+      "articles": [
+        "military-institutions",
+        "military-technology-and-equipment",
+        "military-transport-and-mechanisation",
+        "firearms-of-the-known-world",
+        "artillery-of-the-known-world"
+      ]
+    },
+    {
+      "id": "ER08.2",
+      "title": "Non-Archonian military institutions",
+      "articles": [
+        "algonian-military-institutions",
+        "dwarven-communal-militias",
+        "gnomish-military-institutions",
+        "loretician-military-institutions",
+        "mesomaic-military-institutions",
+        "misan-military-institutions",
+        "thalassian-military-institutions"
+      ]
+    },
+    {
+      "id": "ER08.3",
+      "title": "Non-Archonian equipment and specialist institutions",
+      "articles": [
+        "algonian-military-equipment",
+        "dwarven-defensive-equipment",
+        "gnomish-military-golems",
+        "loretician-artillery-and-military-magic",
+        "loretician-firearms",
+        "loretician-magical-ammunition",
+        "loretician-military-detection-systems",
+        "mermaid-aquatic-military-equipment",
+        "misan-military-equipment"
+      ]
+    },
+    {
+      "id": "ER08.4",
+      "title": "Archon Armed Forces flagship and service institutions",
+      "articles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-land-forces",
+        "archon-maritime-forces",
+        "archon-aerial-forces",
+        "archon-corps-and-field-army-headquarters"
+      ]
+    },
+    {
+      "id": "ER08.5",
+      "title": "Personnel, education and military justice",
+      "articles": [
+        "archon-military-personnel-and-recruitment",
+        "archon-military-ranks-and-uniforms",
+        "archon-enlisted-career-progression",
+        "archon-officer-career-development",
+        "archon-military-training-and-education",
+        "richvern-military-academy",
+        "archonian-military-justice"
+      ]
+    },
+    {
+      "id": "ER08.6",
+      "title": "Archon land formations and institutional organisation",
+      "articles": [
+        "archon-division",
+        "archon-regiment",
+        "archon-infantry-battalion",
+        "archon-infantry-company",
+        "archon-company-headquarters-element",
+        "archon-battalion-headquarters-company",
+        "archon-standard-infantry-platoon",
+        "archon-heavy-gun-teams",
+        "archon-specialist-platoon",
+        "archon-infantry-doctrine"
+      ]
+    },
+    {
+      "id": "ER08.7",
+      "title": "Support institutions and specialised formations",
+      "articles": [
+        "archon-combat-support-company",
+        "archon-logistics-company",
+        "archon-divisional-support-regiment",
+        "archon-corps-sustainment-regiment",
+        "archon-armoured-battalion",
+        "archon-artillery-battalion",
+        "archon-specialised-support-battalions",
+        "archon-military-support-institutions",
+        "archon-military-communications"
+      ]
+    },
+    {
+      "id": "ER08.8",
+      "title": "Maritime and aerial organisation",
+      "articles": [
+        "archon-waterway-commands",
+        "archon-maritime-flotillas-and-detachments",
+        "archon-river-stations",
+        "archon-aviation-groups",
+        "archon-aerial-squadrons-and-flights",
+        "archon-air-station-establishments"
+      ]
+    },
+    {
+      "id": "ER08.9",
+      "title": "Training and installations",
+      "articles": [
+        "archon-military-installations",
+        "archon-land-forces-training-establishments",
+        "archon-maritime-training-establishments",
+        "archon-aviation-training-establishments",
+        "harrowmere-training-grounds",
+        "stillbank-river-station",
+        "valour-barracks",
+        "westmere-air-station"
+      ]
+    },
+    {
+      "id": "ER08.10",
+      "title": "History, identity, honours and predecessor formations",
+      "articles": [
+        "archon-military-historical-figures",
+        "archon-military-identity-and-traditions",
+        "archon-military-honours-and-decorations",
+        "archon-campaign-and-service-medals",
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "arkosian-imperial-military-service",
+        "arkosian-imperial-formations",
+        "black-talvoss-guard",
+        "browncoats",
+        "garuda-rifles",
+        "hawthorn-spears"
+      ]
+    },
+    {
+      "id": "ER08.11",
+      "title": "Named formations",
+      "articles": [
+        "11th-rodrot-rifles",
+        "12th-ironbound-battalion",
+        "14th-kestrel-squadron",
+        "19th-valour-battalion",
+        "23rd-thornwood-regiment",
+        "27th-assault-company",
+        "34th-alder-battalion",
+        "3rd-bastion-division",
+        "3rd-stillwater-command",
+        "41st-thunderbell-battalion",
+        "5th-skylark-aviation-group",
+        "6th-lockkeepers-flotilla",
+        "7th-concord-regiment",
+        "8th-colour-company",
+        "9th-embercrest-division",
+        "ii-crownshield-corps"
+      ]
+    },
+    {
+      "id": "ER08.12",
+      "title": "Industrial and procurement institutions",
+      "articles": [
+        "archon-industrial-supply",
+        "archon-military-manufacturers",
+        "alderwick-energy-instruments",
+        "avren-aeronautical-works",
+        "brannock-textile-cooperative",
+        "drevik-commercial-motors",
+        "dunmere-riverworks",
+        "fornstein-defence-house",
+        "halden-and-rusk-electrical",
+        "keldran-central-stores",
+        "kesselmann-motor-works",
+        "miravell-inscription-laboratories",
+        "nessel-and-vale-aviation",
+        "orlenschau-optical-company",
+        "rothschild-arms-company",
+        "rudinsger-precision-industries",
+        "swindon-mechanical-works",
+        "tebetlin-engineering-company",
+        "varnholt-industrial-company",
+        "yukon-artillery-works"
+      ]
+    },
+    {
+      "id": "ER08.13",
+      "title": "Archon equipment and historical catalogues",
+      "articles": [
+        "archon-military-equipment",
+        "archon-standard-rifleman-equipment",
+        "ka10-carbine",
+        "ka12-rica",
+        "ka17-b-amr",
+        "ka279-raw",
+        "ka350-c-tmfg",
+        "ka36-t-pas",
+        "ka48-rudmig",
+        "ka7-rha",
+        "ra9-reap",
+        "ka116-swindon-long-range-artillery-platform",
+        "ka204-stonebell",
+        "ka63-yukon-field-artillery-pattern-1608",
+        "ka81-tebetlin-heavy-field-gun"
+      ]
+    },
+    {
+      "id": "ER08.14",
+      "title": "Armoured vehicle catalogue",
+      "articles": [
+        "archon-armoured-vehicles",
+        "fa-18-rampart",
+        "fa-33-iron-hull",
+        "fa-42-boars",
+        "fa-97-pattern-landship",
+        "fa-97a",
+        "fa-97b",
+        "fa-97c",
+        "fc-12-reed",
+        "fc-24-stoneback",
+        "fc-51-courier",
+        "fx-08-feather",
+        "fx-16-lantern",
+        "fx-21-atlas"
+      ]
+    },
+    {
+      "id": "ER08.15",
+      "title": "Aviation catalogue",
+      "articles": [
+        "archon-military-aircraft",
+        "a-06-larkspur",
+        "a-19-glasswing",
+        "a-31-vigil",
+        "a-38-morrow",
+        "a-44-stormglass",
+        "a-52-longwake",
+        "a-61-wayfarer"
+      ]
+    },
+    {
+      "id": "ER08.16",
+      "title": "Watercraft catalogue",
+      "articles": [
+        "archon-military-watercraft",
+        "v-04-waypost",
+        "v-17-lockward",
+        "v-26-watchreed",
+        "v-32-ferryhand",
+        "v-41-millback",
+        "v-45-loadmere",
+        "v-53-crosswell"
+      ]
+    }
+  ],
+  "provenance": {
+    "refinementLedger": 49,
+    "expansionLedger": 111
+  },
+  "immutableER03Pilots": [
+    {
+      "id": "archon-armed-forces",
+      "blob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+      "decision": "Review source and provenance; retain verbatim."
+    },
+    {
+      "id": "ka12-rica",
+      "blob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+      "decision": "Review source and provenance; retain verbatim."
+    }
+  ],
+  "protectedFlagship": {
+    "article": "archon-armed-forces",
+    "records": [
+      {
+        "record": "sources/editorial/phase-5-aaf-culture.json",
+        "recordedPassages": 4,
+        "verifiedPresent": 4,
+        "blob": "2b2ff23a69394c352835dab388e5c28c141d0cab"
+      },
+      {
+        "record": "sources/editorial/phase-5-aaf-documents.json",
+        "recordedPassages": 3,
+        "verifiedPresent": 3,
+        "blob": "0fe7a7008f383503fe5f5fac0053b85a619e44ea"
+      },
+      {
+        "record": "sources/editorial/phase-5-aaf-history.json",
+        "recordedPassages": 6,
+        "verifiedPresent": 6,
+        "blob": "cbd358d98ed256217d078ac4190a8ba056404755"
+      },
+      {
+        "record": "sources/editorial/phase-5-aaf-structure.json",
+        "recordedPassages": 11,
+        "verifiedPresent": 11,
+        "blob": "5297ff852a94b72e2bdae5a591ce96733ca4942b"
+      }
+    ],
+    "recordedPassagesVerified": 24,
+    "additionalHistoricalEdit": "Preserve entire immutable source, including separate history otherEdit and quote, works and biography records."
+  },
+  "mandatoryDistinctions": [
+    "Review existing fictional encyclopaedic prose, historical provenance, institutional roles, editorial consistency and classification only. No operational guidance, tactical optimization, weapon design, construction, performance enhancement or new technical detail.",
+    "Keep the Archon Armed Forces and Ka12 RICA immutable pilot sources verbatim; all Phase V flagship protected passages, documentary references and attributed quotations remain intact.",
+    "Preserve constitutional authority, service distinctions, historical succession, recruitment and career pathways, institutional and racial representation policies, training, justice and honours. Archon Sphere is landlocked; inland maritime service is not an ocean-going navy.",
+    "Respect distinct non-Archonian political and military institutions, Dwarven city-state autonomy, Gnomish independent enterprise, Mermaid political distinctions and Human ethnocultural versus political identities.",
+    "Preserve existing equipment names, classifications, historical dates, all specifications verbatim, and original procurement and industry distinctions. Do not expand or optimize weapons or equipment descriptions; review surrounding nontechnical prose only.",
+    "Preserve established mana constraints, communications media, technological era and withheld proposals; do not infer new capabilities or invent military doctrine, formations, deployments, equipment or historical events.",
+    "Keep approved chronology, provenance ledgers, Phase V protected sources, atlas, immutable presentation pilots, metadata, links, tables, numbers and all validation safeguards. No new codices or canon amendments; AS07–AS10 paused."
+  ],
+  "options": {
+    "A": "Conservative nontechnical copy-editing only, with mandatory preservation and validation.",
+    "B": "Review-only audit without reader-facing edits; record institutional and historical consistency findings and refer any proposed changes for author approval.",
+    "C": "Controlled comprehensive encyclopaedic and institutional review; passage-level nontechnical editorial refinements where justified, immutable sources retained, exact-head CI and rendered acceptance required for each cohort."
+  },
+  "limitations": "Approved ER08.1 only at this checkpoint. Subsequent cohorts require continued checkpoint authorisation. Existing technical descriptions and specifications, protected passages and immutable presentation sources preserved. No operational or technical expansion. Large cohorts may be subdivided with author approval. AS07–AS10 paused.",
+  "option": "C",
+  "approval": {
+    "scope": "ER08 Option C; ER08.1 implementation authorised; nontechnical encyclopaedic and institutional review only",
+    "validatedParent": "aded33b04f7bf6f20c3aad121a8908217b67c76d",
+    "ci": 381,
+    "runId": 48847802040
+  }
+}

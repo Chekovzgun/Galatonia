@@ -99,5 +99,4 @@ The subsequent [pre-recorded period](/Galatonia/articles/pre-recorded-history/) 
 
 The peoples of the Known World developed [divergent cultural interpretations](/Galatonia/articles/racial-interpretations-of-the-amalgamation/) of the Amalgamation, encompassing creation myths, religious beliefs and historical traditions. Gnomish accounts of former realities became increasingly subject to scepticism over successive generations.
 
-
 Elven accounts draw upon fragmented oral traditions and the World Tree; Human communities retain diverse religious and cultural accounts. Followers of [Seleminism](/Galatonia/articles/seleminism/) attribute creation and the Amalgamation to Selemina, a belief distinct from the cosmological account of the Book of All Things. Gnomish attitudes range from acceptance of surviving records to scepticism and interpretations of the new world as a promised land. Dwarven histories reflect the experiences of particular isolated communities, while Mermaid historical memory principally concerns later conflicts and survival. None of these traditions should be understood as a universal interpretation shared by every member of its respective people.

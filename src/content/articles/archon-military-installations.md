@@ -35,6 +35,6 @@ The register records selected premises rather than a comprehensive national inve
 
 ## Administration and geography
 
-Installations are distinct from the formations or offices using them. An air station may support several flying formations, while inland River Stations provide common shore services. Permanent military supply and instructional sites complement the organic support of formations. The capital of the [Archon Sphere](/Galatonia/articles/archon-sphere/) is Fornstein. Other sites in this register are not assigned precise geographical locations.
+Installations are distinct from the formations or offices using them. An air station may support several flying formations, while inland River Stations provide common shore services. Permanent military supply and instructional sites complement the organic support of formations. The capital of the [Archon Sphere](/Galatonia/articles/archon-sphere/) is Fornstein. The approved civilian-settlement associations of Westmere Air Station and Stillbank River Station do not establish precise facility coordinates or municipal boundaries. Other sites in this register are not assigned precise geographical locations.
 
 The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) maintain common professional standards through General Headquarters and the individual service authorities. The register does not establish facility capacities, personnel complements or a complete order of battle.

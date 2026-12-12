@@ -57,7 +57,7 @@ The Imperial House and the Twelve Great Clans operated in tandem. Kinship reinfo
 
 During the Second Civil War, [Queen Toura](/Galatonia/articles/queen-toura/) tightened her political circle and reinforced insulation within Fornstein and the Great Clans. The specific measures and consequences for the imperial constitution remain to be established.
 
-Successive Queens after the Second Civil War became increasingly distrustful of political dissidents. The [Inquisition](/Galatonia/articles/arkosian-inquisition/) was established to root out such dissidents as traitors; its formation backfired and contributed to the final civil war.
+Successive Queens after the Second Civil War became increasingly distrustful of political dissidents. The [Inquisition](/Galatonia/articles/arkosian-inquisition/) was established to root out such dissidents as traitors; its establishment instead contributed to the final civil war.
 
 The [Arkosian fiscal crisis](/Galatonia/articles/arkosian-fiscal-crisis/) arose from increasing imperial expenditure and reluctance to antagonise the Great Clans through greater fiscal obligations. The Imperial House imposed disproportionate tax increases across the racial strata after a vote characterised by unequal representative influence. The crisis became the principal catalyst of the final civil war.
 

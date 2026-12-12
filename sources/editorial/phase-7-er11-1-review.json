@@ -1,0 +1,43 @@
+{
+  "package": "ER11.1",
+  "option": "C",
+  "parent": "9138887dce41a8b92d285e8c87891ddab3eb450b",
+  "status": "validated",
+  "approvedScope": "Mobile article table presentation only",
+  "rootCause": "A single 28rem width floor for three or more columns and overflow-wrap:anywhere on body cells compressed wide catalogues and split words.",
+  "changes": [
+    "Mobile/tablet-only width floors scaled by column count (28, 42, 54, 72rem); normal word wrapping and word breaking in wrapped article tables; inset focus outline for scroll regions.",
+    "Additive browser checks run through existing check-search-browser entrypoint; 18 configurations at 320/390/768px, two themes, three representative articles; semantic table cell and link comparison with no-JavaScript rendering, local overflow, hints, keyboard scroll, screenshot evidence."
+  ],
+  "preservation": {
+    "articleSourceChanges": 0,
+    "canonAmendments": 0,
+    "phaseVRecordChanges": 0,
+    "immutablePilotSourceChanges": 0,
+    "originalProvenanceChanges": 0,
+    "existingValidationAssertionsRemoved": 0,
+    "productionChanges": 0
+  },
+  "evidence": "Existing mobile QA artifact, er11-tables/; exact-head CI and manual rendered inspection required.",
+  "limitations": "No browser execution or rendered acceptance claimed prior to exact-head CI. Width floors selected as responsive layout defaults; may require adjustment based on real browser results.",
+  "paused": [
+    "AS07",
+    "AS08",
+    "AS09",
+    "AS10"
+  ],
+  "acceptance": {
+    "head": "927804bca3007b02fb193ffec184c8ed6aabdaed",
+    "ci": 410,
+    "runId": 48963358364,
+    "mobileArtifactId": 16611939604,
+    "sha256": "d41bb371728a831884134d61e55daed93505631cc8ac7f3a0140e468d98a89d1",
+    "successfulSteps": 23,
+    "configurations": 18,
+    "semanticMatches": 18,
+    "screenshots": 22,
+    "contactSheetInspected": 22,
+    "conclusion": "accepted",
+    "findings": "All tested manufacturing tables retained natural wrapping and reachable rightmost columns; banking tables fit locally at every test width; ranks tables retain readable columns and local scrolling. No blocking table defects identified at contact-sheet scale. Floating Contents control overlaps some lower cells temporarily in phone screenshots: address navigation layering in ER11.4. Independent manual touch/keyboard interaction and full-size review of every table not performed."
+  }
+}

@@ -40,13 +40,15 @@ The Known World consists of irregular continental landmasses, inland seas, strai
 
 ## Historical chronology
 
-Approximately seven millennia separate the Amalgamation from the beginning of recorded history. During the [Age of Catastrophe](/Galatonia/articles/age-of-catastrophe/) (650–1 B.A.), the emergence of Demons threatened the established peoples. The Elven hero [Aurora](/Galatonia/articles/aurora/) united disparate civilisations in resistance. The Great Wall was built in 25–5 B.A., and the Great Peace followed in 1 B.A. Aurora's disappearance marks the beginning of recorded history in 1 A.Di. The Misan Republic was established in 761 A.Di. following the Second Demonic Incursion (751–760 A.Di.). The Gnomish invention of gunpowder inaugurated the Age of Gunpowder in 1127 A.Di. The [Age of Gunpowder](/Galatonia/articles/age-of-gunpowder/) ended in 1282 A.Di. The Modern Age spans 1701–1762 A.Di. in the historical chronology.
+Approximately seven millennia separate the Amalgamation from the beginning of recorded history. During the [Age of Catastrophe](/Galatonia/articles/age-of-catastrophe/) (650–1 B.A.), the emergence of Demons threatened the established peoples. The Elven hero [Aurora](/Galatonia/articles/aurora/) united disparate civilisations in resistance. The Great Wall was built in 25–5 B.A., and the Great Peace followed in 1 B.A. Aurora's disappearance marks the beginning of recorded history in 1 A.Di.
+
+The Misan Republic was established in 761 A.Di. following the Second Demonic Incursion (751–760 A.Di.). The Gnomish invention of gunpowder inaugurated the Age of Gunpowder in 1127 A.Di. The [Age of Gunpowder](/Galatonia/articles/age-of-gunpowder/) ended in 1282 A.Di. The Modern Age spans 1701–1762 A.Di. in the historical chronology.
 
 For the dedicated index of documented individuals, see [Characters and Historical Figures](/Galatonia/articles/characters-and-historical-figures/).
 
 ## Political landscape
 
-The principal contemporary political entities include the Loretician Empire, Archon Sphere, Misan Republic, Cradle Parliament, Algonian Tri-City Kingdom, Mesomaic Matriarchy, Thalassian Concord and Dwarven city-states. The League of Principalities is a former Human confederation that dissolved in 715–719 A.Di. following its defeat in the War of the Seas in 676 A.Di. Political boundaries do not necessarily correspond to racial or ethnocultural boundaries. See [Nations and Civilisations](/Galatonia/articles/nations-and-civilisations/) for an overview of the political landscape.
+The principal contemporary political entities include the Loretician Empire, Archon Sphere, Misan Republic, Cradle Parliament, Algonian Tri-City Kingdom, Mesomaic Matriarchy, Thalassian Concord and Dwarven city-states. The League of Principalities is a former Human confederation that dissolved in 715–719 A.Di. following its defeat in the War of the Seas in 676 A.Di. Political boundaries do not necessarily coincide with racial or ethnocultural boundaries. See [Nations and Civilisations](/Galatonia/articles/nations-and-civilisations/) for an overview of the political landscape.
 
 ## Conflicts of recorded history
 

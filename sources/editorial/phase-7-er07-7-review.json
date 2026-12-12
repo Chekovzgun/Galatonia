@@ -1,0 +1,300 @@
+{
+  "package": "ER07.7",
+  "option": "C",
+  "parent": "83a249ca321ef4dc2a71ab6f468a7c7a12b432ce",
+  "approvedScope": [
+    "anti-armour-technology",
+    "magical-artillery-ammunition",
+    "magical-firearm-engineering"
+  ],
+  "articleCount": 3,
+  "articlesEdited": 3,
+  "passageCount": 5,
+  "historicalMappingCount": 0,
+  "expansionProvenanceDecisions": 8,
+  "directExpansionHistoricalLinks": 2,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "anti-armour-technology",
+      "path": "src/content/articles/anti-armour-technology.md",
+      "baselineBlob": "3a6464436414f3cd60cd6cc96a321809f14bdbb9",
+      "passages": [
+        {
+          "before": "These equipment and magical traditions coexist within the Empire's military establishment.",
+          "after": "These traditions coexist within the Empire's military establishment.",
+          "rationale": "Remove repeated descriptors; preceding sentence retains existing fictional classification.",
+          "originalLine": 36,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "These developments provide the wider context for specialist equipment, without assigning introduction dates to particular models or magical practices.",
+          "after": "These developments provide historical context for specialist equipment without establishing introduction dates for particular models or magical practices.",
+          "rationale": "Clarify historical dating limitation.",
+          "originalLine": 46,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "expansionProvenance": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:01:25; 09:02:30",
+          "decision": "Archon anti-armour equipment had already been established; Loretician anti-armour magic and heavy two-person anti-materiel rifles."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:03:21; 09:03:46",
+          "decision": "Specialised Loretician magic bullets and monopoly, already documented in T05."
+        },
+        {
+          "conversation": "Archon Military Lore",
+          "decision": "Existing repository articles preserve the conventional Ra9 REAP, conventional Ka17-b AMR and Ka350-c field gun, with separate institutional associations."
+        }
+      ],
+      "directHistoricalLinks": [
+        {
+          "id": "event-163",
+          "title": "The Mechanisation of Military Transport",
+          "date": "1576–1600 A.Di."
+        }
+      ],
+      "withheld": [
+        "Detailed equipment engineering, performance characteristics, exact inventories, introduction dates, manufacturing processes and unconfirmed national equipment categories."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "expansionLedgerRelationshipsPreserved": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and expansion provenance reviewed. Changes confined to nontechnical phrasing and historical or institutional context. All existing equipment descriptions, classifications, technical limitations, manufacturing distinctions and withheld material remain unchanged outside the explicitly recorded expression-only passages.",
+      "reviewedBlob": "082f2c152293ecffefc707d9b4d306d9d7309bcb",
+      "acceptance": {
+        "validatedHead": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
+        "ci": 380,
+        "runId": 48846624301,
+        "visualArtifactId": 16555602860,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default views inspected in paired light/dark contact sheets at 1440 and 390 widths. Manifest: 3 headings, 1 prose table. No blocking layout defects. Repetitive summaries and mobile infobox footprint deferred to ER11; long desktop contents panel on Magical Firearm Engineering. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "magical-artillery-ammunition",
+      "path": "src/content/articles/magical-artillery-ammunition.md",
+      "baselineBlob": "47041fa45ee3b93fdf127d9b150b950656e4699a",
+      "passages": [
+        {
+          "before": "The adoption of magical engineering in artillery does not necessarily entail the use of magical ammunition.",
+          "after": "The adoption of magical engineering in artillery does not necessarily imply the use of magical ammunition.",
+          "rationale": "Simplify wording of existing categorical distinction.",
+          "originalLine": 22,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "expansionProvenance": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "06:32:11",
+          "decision": "Conventional shells are more common; practical magical shells require individual mana containers."
+        }
+      ],
+      "directHistoricalLinks": [],
+      "withheld": [
+        "Detailed equipment engineering, performance characteristics, exact inventories, introduction dates, manufacturing processes and unconfirmed national equipment categories."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "expansionLedgerRelationshipsPreserved": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and expansion provenance reviewed. Changes confined to nontechnical phrasing and historical or institutional context. All existing equipment descriptions, classifications, technical limitations, manufacturing distinctions and withheld material remain unchanged outside the explicitly recorded expression-only passages.",
+      "reviewedBlob": "f699925289037add7bb118c3eeb0f1bc00af1e9e",
+      "acceptance": {
+        "validatedHead": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
+        "ci": 380,
+        "runId": 48846624301,
+        "visualArtifactId": 16555602860,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default views inspected in paired light/dark contact sheets at 1440 and 390 widths. Manifest: 3 headings, 1 prose table. No blocking layout defects. Repetitive summaries and mobile infobox footprint deferred to ER11; long desktop contents panel on Magical Firearm Engineering. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "magical-firearm-engineering",
+      "path": "src/content/articles/magical-firearm-engineering.md",
+      "baselineBlob": "4f2a499320e04d0f2a35fcbc13ce5b628f3aa454",
+      "passages": [
+        {
+          "before": "Subsequent manufacturing traditions developed different applications of magical engineering.",
+          "after": "Different manufacturing traditions subsequently developed their own applications of magical engineering.",
+          "rationale": "Improve historical transition without altering any technical claim.",
+          "originalLine": 27,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Magical firearm engineering reflects the material resources, established industries and military institutions of its practitioners.",
+          "after": "Magical firearm engineering reflects the material resources, established industries and military institutions of the societies that practise it.",
+          "rationale": "Clarify institutional context without modifying any equipment description.",
+          "originalLine": 75,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "expansionProvenance": [
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:47:34",
+          "decision": "Loretician firearms usable by anyone; small cartridges draw ambient mana, higher calibres need separate power packs alongside ammunition."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-23",
+          "utc": "10:48:43",
+          "decision": "Loretician ammunition developed differently; advocates of conventional conversion exist, but industrial power dynamics and turnover problems impede change."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "09:03:21",
+          "decision": "Loretician magic bullets combine Inked and Formulaic Magic to enhance projectile velocity; Empire monopolises this technology."
+        },
+        {
+          "conversation": "Explore World Technology",
+          "date": "2026-11-24",
+          "utc": "01:41:09",
+          "decision": "Prior assistant codex synthesis distinguishes magical ignition, thermal management, Dwarven metallurgy, Algonian integration and conventional engineering; used only as context alongside T04 and direct author decisions."
+        }
+      ],
+      "directHistoricalLinks": [
+        {
+          "id": "event-136",
+          "title": "The Standardisation of Firearms and Artillery",
+          "date": "1208–1250 A.Di."
+        }
+      ],
+      "withheld": [
+        "Exact mana thresholds, cartridge specifications, performance figures, manufacturing procedures, invention dates, named companies and political factions, detailed conversion proposals."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false,
+        "expansionLedgerRelationshipsPreserved": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and expansion provenance reviewed. Changes confined to nontechnical phrasing and historical or institutional context. All existing equipment descriptions, classifications, technical limitations, manufacturing distinctions and withheld material remain unchanged outside the explicitly recorded expression-only passages.",
+      "reviewedBlob": "4f0c402e920d82e7eb0bbff37f27e02b5a9da189",
+      "acceptance": {
+        "validatedHead": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
+        "ci": 380,
+        "runId": 48846624301,
+        "visualArtifactId": 16555602860,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Four default views inspected in paired light/dark contact sheets at 1440 and 390 widths. Manifest: 11 headings, 1 prose table. No blocking layout defects. Repetitive summaries and mobile infobox footprint deferred to ER11; long desktop contents panel on Magical Firearm Engineering. Expanded views archived, not individually inspected."
+      }
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "immutableAuxComputerUnchanged": true,
+    "allPhaseVRecordsUntouched": true
+  },
+  "consistencyReview": [
+    {
+      "topic": "Historical and institutional context",
+      "assessment": "Retain established equipment categories and national and institutional distinctions; no model introduction dates inferred."
+    },
+    {
+      "topic": "Fictional magical equipment and resource limits",
+      "assessment": "Retain existing distinctions between magical equipment and ammunition, mana resource limitations and scope of established fictional monopolies. No technical descriptions amended."
+    },
+    {
+      "topic": "Manufacturing traditions",
+      "assessment": "Retain established national and Dwarven manufacturing distinctions. No new engineering details, procedures, performance or capabilities."
+    }
+  ],
+  "limitations": "Three fictional reference articles accepted after expression-only review. All technical descriptions unchanged; expanded views not individually inspected. Existing withheld material and ER11 presentation follow-up remain.",
+  "acceptance": {
+    "head": "0f6fa86b53fbf6d42352c4316bb3e60ec7105973",
+    "ci": 380,
+    "runId": 48846624301,
+    "visualArtifactId": 16555602860,
+    "screenshots": 24,
+    "directlyInspected": 12,
+    "articles": 3,
+    "automatedBrowserChecks": "passed",
+    "note": "12 default views directly inspected in six contact sheets; 12 expanded views archived but not individually inspected. Manifest: 17 headings and three prose tables. Archive contains 224 PNGs including 200 immutable comparative screenshots."
+  }
+}

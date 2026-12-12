@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "thresholds": {
+    "sentenceWords": 45,
+    "paragraphWords": 140,
+    "tableRows": 12,
+    "summaryOverlap": 0.65,
+    "summaryMinimumTokens": 5,
+    "repeatCount": 5
+  },
+  "rules": [
+    {
+      "id": "spelling",
+      "priority": "medium",
+      "pattern": "\\b(?:organizations?|organiz(?:e[ds]?|ing|ation(?:s|al)? )|organize[ds]?|organizing|organizational|civilizations?|armors?|armored|defenses?|centers?|labors?|honors?|colors?|behaviors?|maneuvers?|analyz(?:e[ds]?|ing)|recogniz(?:e[ds]?|ing)|standardiz(?:e[ds]?|ing|ation)|industrialization|mechanization|travel(?:ing|ed)|model(?:ing|ed)|catalog(?:s|ing|ed)?|licenses?)\\b"
+    },
+    {
+      "id": "development-language",
+      "priority": "high",
+      "pattern": "\\b(?:remain(?:s)? (?:unspecified|to be established|unassigned|to be developed)|not yet (?:established|specified|defined|developed)|author[- ]approved|canonisation|canonization|worldbuilding|development (?:ledger|process|notes)|source inventory|storyline|editorial (?:decision|approval)|future development|pending approval)\\b"
+    },
+    {
+      "id": "qualification",
+      "priority": "high",
+      "pattern": "\\b(?:does not (?:itself )?(?:establish|constitute|imply)|do not (?:themselves )?(?:establish|constitute|imply)|is not assumed|are not assumed|not (?:established|specified|documented)|remain(?:s)? distinct|rather than (?:fixed|separate|mandatory)|without (?:implying|establishing))\\b"
+    },
+    {
+      "id": "abstract-language",
+      "priority": "medium",
+      "pattern": "\\b(?:within the established framework|institutional arrangements|contemporary institutional character|maintains? a distinct role|reflects? the broader tradition|forms? part of the wider framework|in accordance with established requirements|characterised by)\\b"
+    },
+    {
+      "id": "date-notation",
+      "priority": "medium",
+      "pattern": "\\b\\d{1,4}\\s*(?:A\\.D\\.(?!i)|A\\.?Di\\b(?!\\.)|ADi\\b|BA\\b|B\\.A\\b(?!\\.))|\\b0\\s+(?:B\\.A\\.|A\\.Di\\.)|\\b\\d{1,4}\\s*-\\s*\\d{1,4}\\s+(?:B\\.A\\.|A\\.Di\\.)"
+    },
+    {
+      "id": "attribution",
+      "priority": "medium",
+      "pattern": "\\battributed to\\b|<figcaption>\\s*[—–-]\\s*[^<]+</figcaption>"
+    },
+    {
+      "id": "related-context",
+      "priority": "medium",
+      "pattern": "^#{2,6}\\s+Related context\\s*$"
+    }
+  ],
+  "repetitionWords": [
+    "institutional",
+    "framework",
+    "established",
+    "distinct",
+    "contemporary",
+    "arrangements",
+    "establishment",
+    "coordination"
+  ],
+  "notes": "All matches advisory; no automated edits. Thresholds are provisional screening heuristics. Source-line sentence and paragraph estimates are not grammatical parsing; date, quotation, proper-name and licence candidates need human judgement."
+}

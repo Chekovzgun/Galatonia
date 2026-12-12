@@ -40,7 +40,7 @@ The formalisation of military obligations formed one stage in the development of
 
 The Articles primarily addressed the competing interests of the aristocracy and territorial authorities. Human and other lower-stratum grievances remained inadequately addressed. The continued operation of the [Veyrath System](/Galatonia/articles/veyrath-system/) allowed political inequality to become increasingly entrenched in the subsequent centuries of urban, administrative and economic development.
 
-The settlement demonstrated the ability of organised interests with sufficient political and territorial influence to negotiate concessions. It provided greater constitutional stability, but did not establish equal access to political authority or economic opportunities.
+The settlement demonstrated the ability of organised interests with sufficient political and territorial influence to negotiate concessions. It provided greater constitutional stability but did not establish equal access to political authority or economic opportunities.
 
 The Articles of 430 A.Di. are distinct from the [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di., which abolished formal racial caste privileges and established the constitutional foundations of the Archon Sphere. See [Government of the Arkos Empire](/Galatonia/articles/government-of-arkos/) and [Arkos Empire](/Galatonia/articles/arkos-empire/).
 

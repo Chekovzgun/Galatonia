@@ -18,7 +18,7 @@ related:
   - archon-military-equipment
   - archon-land-forces
 ---
-The **Fx-16 Lantern** is a specialised armoured vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). An experimental armoured observation and communications vehicle distinguished by its raised compartment. It belongs to the Fx designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
+The **Fx-16 Lantern** is a specialised armoured vehicle of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). It is an experimental armoured observation and communications vehicle distinguished by its raised compartment. It belongs to the Fx designation in the [Archon armoured vehicle catalogue](/Galatonia/articles/archon-armoured-vehicles/).
 
 ## Development and service
 

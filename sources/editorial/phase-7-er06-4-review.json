@@ -1,0 +1,419 @@
+{
+  "package": "ER06.4",
+  "option": "C",
+  "parent": "a880c8dffb9e9021f1268f6dd307db442edde0c4",
+  "approvedScope": [
+    "algion",
+    "rukia",
+    "sodono",
+    "revitide"
+  ],
+  "articleCount": 4,
+  "articlesEdited": 4,
+  "passageCount": 8,
+  "historicalMappingCount": 22,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 24,
+  "records": [
+    {
+      "id": "algion",
+      "path": "src/content/articles/algion.md",
+      "baselineBlob": "d61c05ba9d8aec2fda490c3b3c81d81f0dc0ca22",
+      "passages": [
+        {
+          "before": "The surviving League institutions struggled to coordinate displaced communities.",
+          "after": "The surviving institutions of the League struggled to coordinate displaced communities.",
+          "rationale": "Clarify institutional antecedent without changing chronology.",
+          "originalLine": 31,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "His historical importance lies principally in the establishment of Sofogos sovereignty.",
+          "after": "His principal historical achievement was the establishment of Sofogos sovereignty.",
+          "rationale": "Use direct biographical expression; preserve political achievement.",
+          "originalLine": 47,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "was a Human military and political figure of the Sofogos people",
+        "Algion's personal involvement in these earlier events remains unknown.",
+        "Between 706 and 714 A.Di., Algion emerged as a prominent Sofogos military leader.",
+        "In 719 A.Di., Algion established the Algonian Tri-City Kingdom",
+        "Rukia became the capital and an important holy centre of Selemina.",
+        "Algion's personal religious affiliations, constitutional title and length of tenure remain unknown.",
+        "Algion's personal responsibility for later policies and his role during this period remain unconfirmed.",
+        "Algion's birth and death dates, family, appearance, private life and ultimate fate remain unknown."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        }
+      ],
+      "withheld": [
+        "Historical events preceding and following Algion's documented actions are contextual rather than personal biographical dates. Personal responsibility for subsequent policies, religious affiliation, title, succession and death remain unconfirmed."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 8,
+        "immutableER03Pilot": false,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Historical figure, not a settlement. Reviewed with the three cities because his documented campaigns and foundation of the kingdom connect their histories. Article section, biography limits, and review scheduling preserved.",
+      "acceptance": {
+        "validatedHead": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+        "ci": 370,
+        "runId": 48821717211,
+        "visualArtifactId": 16542472052,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 in both themes through contact sheets. Manifest: 5 headings, no prose tables. No blocking layout defect observed. Introductory repetition and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "rukia",
+      "path": "src/content/articles/rukia.md",
+      "baselineBlob": "659dc16fea551647cb0b7db5e94d8df63bbca8e3",
+      "passages": [
+        {
+          "before": "Selemina occupies an important position within Sofogos religious traditions.",
+          "after": "Selemina is an important deity in Sofogos religious traditions.",
+          "rationale": "Clarify religious subject without changing doctrine.",
+          "originalLine": 45,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "As the capital of the exclusively Human kingdom, Rukia forms an important part of Algonia's political identity.",
+          "after": "As the capital of the exclusively Human kingdom, Rukia is central to Algonia's political identity.",
+          "rationale": "Clarify political significance without adding municipal authority.",
+          "originalLine": 51,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "It is also an important holy city of Selemina.",
+        "It forms part of the Kingdom rather than an independent city-state.",
+        "This is the date of the Kingdom's establishment, rather than a known date for Rukia's original foundation.",
+        "Followers attribute the creation of the world and the Amalgamation to their deity, a religious interpretation of the world's origins.",
+        "[Faith Magic](/Galatonia/articles/faith-magic/) associated with Selemina strengthens the courage and will of affected individuals.",
+        "Algonian nationality and residence in Rukia do not necessarily determine ethnocultural identity or religious affiliation."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        },
+        {
+          "date": "1734 A.Di.",
+          "title": "The Strengthening of Algonian–Dwarven Friendship",
+          "id": "event-188"
+        }
+      ],
+      "withheld": [
+        "The middle-hill position and exact three-hill arrangement are working geography from G009 not independently recovered or master-chronology-confirmed; preserve without public assertion, consistent with the Algonia and League articles. No orientation, elevation, separation, coordinates, boundaries, original city founding date, royal residence, municipal or religious institutions, demographic or economic specifics established. Original frontmatter retained."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 6,
+        "immutableER03Pilot": false,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; preserve common sovereign kingdom, fortified hilltop status, geography, chronology and individual foundation uncertainty. No new city functions or religious claims.",
+      "acceptance": {
+        "validatedHead": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+        "ci": 370,
+        "runId": 48821717211,
+        "visualArtifactId": 16542472052,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 in both themes through contact sheets. Manifest: 4 headings, no prose tables. No blocking layout defect observed. Introductory repetition and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "sodono",
+      "path": "src/content/articles/sodono.md",
+      "baselineBlob": "3a95de495950bd4da31a719532c81081c900d9b1",
+      "passages": [
+        {
+          "before": "The political origins of Algonia are associated with the [League of Principalities](/Galatonia/articles/league-of-principalities/), a confederation of Human principalities formed principally to resist Mermaid aggression.",
+          "after": "Algonia traces its political origins to the [League of Principalities](/Galatonia/articles/league-of-principalities/), a confederation of Human principalities formed chiefly to resist Mermaid aggression.",
+          "rationale": "Direct historical narration; retain political origins and link.",
+          "originalLine": 34,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Sodono belongs to the exclusively Human kingdom rather than constituting an independent sovereign city-state.",
+          "after": "Sodono belongs to the exclusively Human kingdom and is not an independent sovereign city-state.",
+          "rationale": "Preserve the distinction between constituent settlement and sovereign state.",
+          "originalLine": 40,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "one of the three fortified hilltop cities",
+        "southeast of the Archon Sphere.",
+        "Sodono formed part of the new kingdom, which replaced the earlier confederation of competing principalities.",
+        "During the [consolidation of Algonia](/Galatonia/history/#event-105) in 720–750 A.Di., the Kingdom strengthened its fortifications and political institutions.",
+        "Algonia maintains diplomatic, technological and industrial relationships with the Archon Sphere and Dwarven city-states."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        }
+      ],
+      "withheld": [
+        "Exact hill order and relative positions including the proposed middle hill for Rukia are unverified working geography from G009. Individual founding date, orientation, elevation, separation, urban boundaries, pre-kingdom political circumstances, administrative responsibilities, religious institutions, cultural practices, population, economic role, industries, military installations and infrastructure unspecified. Kingdom-level relationships not attributed specifically to Sodono. Original frontmatter retained."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 5,
+        "immutableER03Pilot": false,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; preserve common sovereign kingdom, fortified hilltop status, geography, chronology and individual foundation uncertainty. No new city functions or religious claims.",
+      "acceptance": {
+        "validatedHead": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+        "ci": 370,
+        "runId": 48821717211,
+        "visualArtifactId": 16542472052,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 in both themes through contact sheets. Manifest: 3 headings, no prose tables. No blocking layout defect observed. Introductory repetition and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "revitide",
+      "path": "src/content/articles/revitide.md",
+      "baselineBlob": "a073406b9c221b6f308952172bebf6b7b6d53d36",
+      "passages": [
+        {
+          "before": "Revitide lies within Algonian territory, southeast of the Archon Sphere. It forms part of the Kingdom's comparatively small territorial extent.",
+          "after": "Revitide lies within the comparatively small territory of Algonia, southeast of the Archon Sphere.",
+          "rationale": "Combine adjacent statements without assigning a position within Algonia.",
+          "originalLine": 30,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Revitide forms part of the exclusively Human Algonian kingdom, rather than an independent sovereign city-state.",
+          "after": "Revitide belongs to the exclusively Human Algonian kingdom and is not an independent sovereign city-state.",
+          "rationale": "Preserve status within a single kingdom.",
+          "originalLine": 42,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "one of the three fortified hilltop cities",
+        "southeast of the Archon Sphere.",
+        "Algion established the Kingdom in [719 A.Di.](/Galatonia/history/#event-104), with Revitide as one of its three constituent cities.",
+        "The [consolidation of Algonia](/Galatonia/history/#event-105) in 720–750 A.Di. strengthened the Kingdom's fortifications and political institutions.",
+        "Algonia's close diplomatic and technological relationships with the Archon Sphere and Dwarven city-states contribute to its continued sovereignty and industrial development."
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "676 A.Di.",
+          "title": "The War of the Seas",
+          "id": "event-097"
+        },
+        {
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement",
+          "id": "event-098"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia",
+          "id": "event-105"
+        }
+      ],
+      "withheld": [
+        "Exact three-hill arrangement and relative positions are unverified working geography from G009. No coastal, tidal or maritime connection inferred from the name. Individual foundation date, boundaries, elevations, separation, municipal functions, pre-kingdom circumstances, religious institutions, demographics, economic role, industries, military establishments and infrastructure unspecified. Kingdom-level relationships not attributed specifically to Revitide. Original frontmatter retained."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 5,
+        "immutableER03Pilot": false,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; preserve common sovereign kingdom, fortified hilltop status, geography, chronology and individual foundation uncertainty. No new city functions or religious claims.",
+      "acceptance": {
+        "validatedHead": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+        "ci": 370,
+        "runId": 48821717211,
+        "visualArtifactId": 16542472052,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 in both themes through contact sheets. Manifest: 3 headings, no prose tables. No blocking layout defect observed. Introductory repetition and mobile infobox height remain ER11 candidates. Expanded views archived, not individually inspected."
+      }
+    }
+  ],
+  "atlasPreservation": {
+    "articleBlob": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "dataBlob": "f0c5b1e56bde5eab7bce5cf8673f0f1faba0f48f",
+    "implementationBlob": "e86543c69955a77816bf81da2b3f50c015a9fd3c",
+    "state": {
+      "map": null,
+      "markers": []
+    },
+    "worldGeographyProtectedPassagesPreserved": 12
+  },
+  "limitations": "Four articles accepted. Algion remains a historical figure, reviewed here for contextual consistency. Expanded views not individually inspected. Original master map artwork unverified; ER11 shared presentation polish remains outstanding.",
+  "acceptance": {
+    "head": "c8ed4fde61970908a8137100d9ca595051e03ee1",
+    "ci": 370,
+    "runId": 48821717211,
+    "visualArtifactId": 16542472052,
+    "screenshots": 32,
+    "directlyInspected": 16,
+    "articles": 4,
+    "automatedBrowserChecks": "passed",
+    "note": "All 16 default viewports inspected in four paired contact sheets. 16 expanded views archived, not individually inspected; manifest 15 headings, no prose tables."
+  }
+}

@@ -21,7 +21,7 @@ related:
 
 Commercial enterprises operate within common commercial law. Government contracts do not automatically transfer enterprise ownership or management to the state. Industrial suppliers may serve civilian customers as their principal business while also fulfilling military orders.
 
-Existing civilian producers include the Orlenschau Optical Company, Brannock Textile Cooperative, Drevik Commercial Motors, Halden & Rusk Electrical, Alderwick Energy Instruments and Miravell Inscription Laboratories. Their existing founding dates and specialisations are preserved in the industrial supply catalogue.
+Existing civilian producers include the Orlenschau Optical Company, Brannock Textile Cooperative, Drevik Commercial Motors, Halden & Rusk Electrical, Alderwick Energy Instruments and Miravell Inscription Laboratories. Their founding dates and specialisations are recorded in the industrial supply catalogue.
 
 Detailed incorporation requirements, competition rules, corporate taxation, ownership percentages and company accounts remain unspecified.
 

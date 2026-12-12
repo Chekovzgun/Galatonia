@@ -47,7 +47,7 @@ related:
 ---
 The **Gnomish Historical Chronology** traces the Cradle, its professional associations, the Cradle Parliament and specialist Blocs, Human indentured labour, gunpowder and the Bushfire War. The Cradle Parliament is not a centralised sovereign government.
 
-The entries are arranged by [historical era](/Galatonia/articles/historical-eras/), including events shared with other peoples. See the [historical timeline](/Galatonia/history/#timeline) for the broader chronology.
+The entries are arranged by [historical era](/Galatonia/articles/historical-eras/) and include events shared with other peoples. See the [historical timeline](/Galatonia/history/#timeline) for the broader chronology.
 
 ## I. The Age of Amalgamation
 

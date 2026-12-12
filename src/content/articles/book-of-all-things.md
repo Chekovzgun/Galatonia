@@ -27,7 +27,7 @@ For reasons unknown, the Book closed. Previously separate realities collided vio
 
 ## Cosmological legacy
 
-The resulting universe is an uneven amalgamation of surviving elements, including physical laws, magical phenomena, spiritual entities and life. The convergence formed new continents, biomes and ecosystems and resulted in extinctions. The five principal peoples trace their origins to this convergence.
+The resulting universe comprises an uneven amalgamation of surviving elements, including physical laws, magical phenomena, spiritual entities and life. The convergence formed new continents, biomes and ecosystems and resulted in extinctions. The five principal peoples trace their origins to this convergence.
 
 ## Religious and magical significance
 

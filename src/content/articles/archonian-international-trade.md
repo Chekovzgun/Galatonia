@@ -37,7 +37,7 @@ Gnomish commercial arrangements may involve individual enterprises, cooperative 
 
 ## Commodity categories
 
-Potential imports include specialised machinery, precision components, metallurgical products, industrial fuels, specialist inscriptions, foreign agricultural goods, maritime products. Potential exports include manufactured goods, commercial vehicles, electrical equipment, textiles and clothing, timber products, agricultural produce, engineering services. These categories do not establish actual quantities, trade balances, principal markets or dependencies.
+Potential imports include specialised machinery, precision components, metallurgical products, industrial fuels, specialist inscriptions, foreign agricultural goods and maritime products. Potential exports include manufactured goods, commercial vehicles, electrical equipment, textiles and clothing, timber products, agricultural produce and engineering services. These categories do not establish actual quantities, trade balances, principal markets or dependencies.
 
 ## Foreign maritime access
 

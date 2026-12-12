@@ -1,0 +1,619 @@
+{
+  "package": "ER09.4",
+  "option": "C",
+  "parent": "afa7a55792982aac8d20dfd56dc777468c4c889f",
+  "approvedScope": [
+    "battle-of-the-dare-cliffs",
+    "burning-of-house-chantelle",
+    "massacre-of-tavern-bosch",
+    "public-execution-of-yulia-merenault",
+    "siege-of-rosenfeld",
+    "imperial-house-civil-war",
+    "arkosian-revolutionary-council",
+    "great-settlement",
+    "postwar-fate-of-the-great-clans"
+  ],
+  "articleCount": 9,
+  "articlesEdited": 5,
+  "passageCount": 7,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 7,
+  "inlineHistoricalEventReferences": 1,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "battle-of-the-dare-cliffs",
+      "path": "src/content/articles/battle-of-the-dare-cliffs.md",
+      "baselineBlob": "936b391b6e67fe40028dd59510cb97ba24dd3e09",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "hawthorn-spears",
+          "arkosian-imperial-formations",
+          "loretician-empire"
+        ],
+        "workPackage": "AS02.13.14 — Hawthorn Spears and revolutionary infighting",
+        "sources": [
+          {
+            "source": "Author approval and additions, AS02.13.14",
+            "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+          },
+          {
+            "source": "Master chronology event-092 and author-established Human lifespan",
+            "decision": "Loretician Empire established 567 A.Di.; late imperial veteran battle identified as Loretician rather than Lorelei Conclaves on chronological grounds."
+          }
+        ],
+        "withheld": [
+          "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-092"
+      ],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Proposed date 824 A.Di., precise campaign, formations, commanders, discharge proceedings, welfare consequences, extremist leadership, destruction date and circumstances, responsibility for Tavern Bosch, Terio's personal condemnation and specific quotations remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; no justified non-substantive change."
+    },
+    {
+      "id": "burning-of-house-chantelle",
+      "path": "src/content/articles/burning-of-house-chantelle.md",
+      "baselineBlob": "55b60b1a512de28925e6eee260797256b61ab597",
+      "passages": [
+        {
+          "before": "responsibility by a particular revolutionary organisation",
+          "after": "the responsibility of a particular revolutionary organisation",
+          "originalLine": 18,
+          "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "third-arkos-civil-war",
+          "arkosian-peerage"
+        ],
+        "workPackage": "AS02.13.13 — notable wartime events",
+        "sources": [
+          {
+            "source": "Author additions, Phase VI AS02.13.13",
+            "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+          }
+        ],
+        "withheld": [
+          "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Wording only; all canonical events, responsibility, qualifications and quotations retained."
+    },
+    {
+      "id": "massacre-of-tavern-bosch",
+      "path": "src/content/articles/massacre-of-tavern-bosch.md",
+      "baselineBlob": "59fe3caa9629e64fe9ec8749d99f5ec124f32feb",
+      "passages": [
+        {
+          "before": "requires further institutional development.",
+          "after": "is not fully documented.",
+          "originalLine": 28,
+          "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Behind-the-scenes punishments or corrective measures may have taken place",
+          "after": "Private disciplinary or corrective measures may have taken place",
+          "originalLine": 34,
+          "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "third-arkos-civil-war",
+          "twelve-founding-clans",
+          "arkosian-imperial-formations",
+          "hawthorn-spears",
+          "black-talvoss-guard",
+          "browncoats"
+        ],
+        "workPackage": "AS02.13.13 — notable wartime events",
+        "sources": [
+          {
+            "source": "Author additions, Phase VI AS02.13.13",
+            "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+          },
+          {
+            "source": "Author approval and additions, AS02.13.14",
+            "decision": "Tavern Bosch ideological dividing point; politically fragmented opposition and hardliners; Browncoats exterminated incompatible extremist Human groups including Hawthorn Spears, dishonourably discharged surviving veterans of Battle of Dare Cliffs, defeated because of incompetent Elven leadership; Spears killed Elves indiscriminately."
+          },
+          {
+            "source": "Author clarification, Phase VI AS02.13.15",
+            "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+          },
+          {
+            "source": "Author clarification, AS02.13.16",
+            "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+          },
+          {
+            "source": "Author approval and addition, AS02.13.17",
+            "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+          }
+        ],
+        "withheld": [
+          "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact date, operation name, geographical location, named commanders, individual perpetrators, casualty figures, command responsibility, response and disciplinary consequences, Talvoss postwar fate and Guard institutional details remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Wording only; all canonical events, responsibility, qualifications and quotations retained."
+    },
+    {
+      "id": "public-execution-of-yulia-merenault",
+      "path": "src/content/articles/public-execution-of-yulia-merenault.md",
+      "baselineBlob": "320fa95d29072ce1dd9fb9b27f82b6cfcbaa0914",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "third-arkos-civil-war",
+          "yulia-merenault",
+          "touran-reforms"
+        ],
+        "workPackage": "AS02.13.13 — notable wartime events",
+        "sources": [
+          {
+            "source": "Author additions, Phase VI AS02.13.13",
+            "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+          }
+        ],
+        "withheld": [
+          "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; no justified non-substantive change."
+    },
+    {
+      "id": "siege-of-rosenfeld",
+      "path": "src/content/articles/siege-of-rosenfeld.md",
+      "baselineBlob": "7613604f9a350c647c72d9168a9946a658fd7a6f",
+      "passages": [
+        {
+          "before": "Its consequences became an inciting incident for the establishment of the",
+          "after": "Its consequences helped precipitate the establishment of the",
+          "originalLine": 21,
+          "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "taren-frontor",
+          "arkosian-revolutionary-council",
+          "third-arkos-civil-war",
+          "imperial-house-of-arkos",
+          "browncoats",
+          "rosenfeld"
+        ],
+        "workPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
+        "sources": [
+          {
+            "source": "Author clarification, AS02.13.16",
+            "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+          },
+          {
+            "source": "Author approval and addition, AS02.13.17",
+            "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+          },
+          {
+            "source": "Editorial implementation",
+            "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+          },
+          {
+            "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+            "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+          }
+        ],
+        "withheld": [
+          "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Wording only; all canonical events, responsibility, qualifications and quotations retained."
+    },
+    {
+      "id": "imperial-house-civil-war",
+      "path": "src/content/articles/imperial-house-civil-war.md",
+      "baselineBlob": "40a40537469c41deb51783c5e6eed1cc657efe43",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "tekan",
+          "great-settlement",
+          "third-arkos-civil-war",
+          "arkosian-revolutionary-council",
+          "imperial-house-of-arkos"
+        ],
+        "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
+        "sources": [
+          {
+            "source": "Author decision, AS02.13.18",
+            "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+          },
+          {
+            "source": "Master chronology events 114–116",
+            "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+          }
+        ],
+        "withheld": [
+          "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-114",
+        "event-115",
+        "event-116"
+      ],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; no justified non-substantive change."
+    },
+    {
+      "id": "arkosian-revolutionary-council",
+      "path": "src/content/articles/arkosian-revolutionary-council.md",
+      "baselineBlob": "4e73d9c6896ce0413e4c3697909824155c992294",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "siege-of-rosenfeld",
+          "third-arkos-civil-war",
+          "browncoats",
+          "arkosian-human-political-movements",
+          "imperial-house-civil-war",
+          "great-settlement",
+          "matriarch-council"
+        ],
+        "workPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
+        "sources": [
+          {
+            "source": "Author clarification, AS02.13.16",
+            "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+          },
+          {
+            "source": "Author approval and addition, AS02.13.17",
+            "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+          },
+          {
+            "source": "Editorial implementation",
+            "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+          },
+          {
+            "source": "Author decision, AS02.13.18",
+            "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+          }
+        ],
+        "withheld": [
+          "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; no justified non-substantive change."
+    },
+    {
+      "id": "great-settlement",
+      "path": "src/content/articles/great-settlement.md",
+      "baselineBlob": "9e66bb360f2898ab7d4d85df9e79e55371779e29",
+      "passages": [
+        {
+          "before": "The precise legal instruments and implementation sequence remain open.",
+          "after": "The precise legal instruments and implementation sequence remain unspecified.",
+          "originalLine": 46,
+          "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The individual historical stages of departmental development remain open.",
+          "after": "The individual historical stages of departmental development remain unspecified.",
+          "originalLine": 52,
+          "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "tekan",
+          "imperial-house-civil-war",
+          "third-arkos-civil-war",
+          "arkosian-revolutionary-council",
+          "arkos-empire",
+          "archon-sphere",
+          "government-of-arkos",
+          "veyrath-system",
+          "postwar-fate-of-the-great-clans",
+          "matriarch-council",
+          "archonian-electoral-system",
+          "archonian-civilian-government",
+          "archonian-judiciary",
+          "constitutional-rights-of-the-archon-sphere",
+          "archonian-national-identity",
+          "archonian-national-holidays"
+        ],
+        "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
+        "sources": [
+          {
+            "source": "Author decision, AS02.13.18",
+            "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+          },
+          {
+            "source": "Master chronology events 114–116",
+            "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+          },
+          {
+            "source": "Author delegation and approval, AS02.14.1",
+            "decision": "Imperial-aligned Clans faced censure and loss of power or individual positions; survival depended upon necessity and contribution to new order; author delegated individual outcomes and approved continuation."
+          },
+          {
+            "source": "Editorial decisions in prior session",
+            "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
+          },
+          {
+            "source": "Author approval, AS02.16.1",
+            "decision": "Option B: independent unified national judiciary, culminating in a Supreme Court with ordinary appellate and constitutional interpretation authority, supported by Territorial Courts of Appeal, District Courts and Municipal Courts; judicial review of government action and enforcement of constitutional protections. Adjudication remains distinct from executive legal administration, prosecution and corrections."
+          },
+          {
+            "source": "Author approval, consolidated AS02.18 constitutional rights package",
+            "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+          },
+          {
+            "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+            "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
+          },
+          {
+            "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
+            "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+          }
+        ],
+        "withheld": [
+          "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-114",
+        "event-115",
+        "event-116"
+      ],
+      "inlineHistoricalEventIds": [
+        "event-115"
+      ],
+      "withheld": [
+        "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Wording only; all canonical events, responsibility, qualifications and quotations retained."
+    },
+    {
+      "id": "postwar-fate-of-the-great-clans",
+      "path": "src/content/articles/postwar-fate-of-the-great-clans.md",
+      "baselineBlob": "edb14544651ca01517e73b9dc04f894859ab6cb5",
+      "passages": [
+        {
+          "before": "The precise postwar arrangements for custodianship, land ownership and regulation remain open.",
+          "after": "The precise postwar arrangements for custodianship, land ownership and regulation remain unspecified.",
+          "originalLine": 53,
+          "rationale": "Encyclopaedic phrasing or grammatical clarity; no substantive historical change.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "twelve-founding-clans",
+          "great-settlement",
+          "arkosian-peerage",
+          "imperial-house-of-arkos",
+          "black-talvoss-guard",
+          "garuda-abstention",
+          "archon-sphere",
+          "archonian-family-and-household-life",
+          "archonian-social-structure",
+          "archonian-wealth-and-class-relations"
+        ],
+        "workPackage": "AS02.14.1 — postwar Great Clan outcomes",
+        "sources": [
+          {
+            "source": "Author delegation and approval, AS02.14.1",
+            "decision": "Imperial-aligned Clans faced censure and loss of power or individual positions; survival depended upon necessity and contribution to new order; author delegated individual outcomes and approved continuation."
+          },
+          {
+            "source": "Editorial decisions in prior session",
+            "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
+          },
+          {
+            "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+            "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+          },
+          {
+            "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+            "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+          }
+        ],
+        "withheld": [
+          "Exact dates, individual censure and sanctions, confiscation inventories, lesser Houses, Branch custodianship arrangements, present-day family fortunes and detailed political or legal implementation remain open."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact dates, individual censure and sanctions, confiscation inventories, lesser Houses, Branch custodianship arrangements, present-day family fortunes and detailed political or legal implementation remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Wording only; all canonical events, responsibility, qualifications and quotations retained."
+    }
+  ],
+  "consistencyReview": [
+    {
+      "topic": "Arkosian historical causation, political affiliations and constitutional transition",
+      "assessment": "Historical dates, established responsibility, quoted material, institutional distinctions and uncertainties retained. No new historical facts or inferred responsibility."
+    }
+  ],
+  "limitations": "Original provenance ledgers retained; full historical discussion transcripts not independently recovered. No Phase V source record or immutable presentation pilot edited. Consolidated exact-head CI and risk-based rendered acceptance required.",
+  "acceptance": {
+    "head": "20eda2ece634013074275571207597ab9c64820a",
+    "ci": 405,
+    "runId": 48956491781,
+    "visualArtifactId": 16609188951,
+    "screenshots": 72,
+    "directlyInspected": 2,
+    "articles": 9,
+    "automatedBrowserChecks": "passed",
+    "sampledArticles": [
+      "great-settlement"
+    ],
+    "note": "Accepted under authorised consolidated risk-based sampling; all cohort articles automatically validated. Shared evidence and sampling limitations documented in consolidated batch record."
+  }
+}

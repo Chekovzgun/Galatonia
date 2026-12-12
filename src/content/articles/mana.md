@@ -34,7 +34,7 @@ An individual's internal mana is finite but renewable. It is required for bodily
 
 Incantation Magic draws upon the practitioner's internal reserves. A practitioner must possess sufficient mana and know the appropriate words to produce a magical effect. Formulaic Magic also employs the practitioner's own mana, but uses it to manipulate surrounding mana.
 
-The finite nature of internal mana places a limitation upon magical expenditure. Its renewable nature does not imply unlimited casting or immediate recovery.
+Finite internal reserves limit magical expenditure. Their renewal does not imply unlimited casting or immediate recovery.
 
 ### Depletion
 
@@ -60,7 +60,7 @@ Mana density differs between the air and ground. Inorganic materials, including 
 
 ## Concentrated natural deposits
 
-[Ley lines](/Galatonia/articles/ley-lines/) are natural deposits of mana accumulated over long periods through dense mana activity. These deposits accumulate over centuries.
+[Ley lines](/Galatonia/articles/ley-lines/) are natural deposits of mana accumulated over centuries through dense mana activity.
 
 Extracting mana from these deposits is the most popular method of charging mana containers. Extraction reduces the density of mana available for charging, even though ambient mana remains present in the air.
 

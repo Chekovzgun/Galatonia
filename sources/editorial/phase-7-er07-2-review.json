@@ -1,0 +1,512 @@
+{
+  "package": "ER07.2",
+  "option": "C",
+  "parent": "b78dfbbc8992e7aca3b9ff85b656e819bb51c2a6",
+  "approvedScope": [
+    "magic-and-mana",
+    "mana",
+    "ley-lines",
+    "mana-containers",
+    "world-tree"
+  ],
+  "articleCount": 5,
+  "articlesEdited": 5,
+  "passageCount": 9,
+  "historicalMappingCount": 16,
+  "protectedPhaseVPassages": 10,
+  "additionalProtectedPassageChecks": 41,
+  "records": [
+    {
+      "id": "magic-and-mana",
+      "path": "src/content/articles/magic-and-mana.md",
+      "baselineBlob": "19ebbed7b59133a9f5d372fcb943224dc6a9ed71",
+      "passages": [
+        {
+          "before": "Three methods are used to charge the containers:",
+          "after": "Containers are charged by three methods:",
+          "rationale": "Simplify the introduction to the unchanged charging-method table.",
+          "originalLine": 101,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Internal mana is finite but renewable and essential to bodily function. Excessive use can cause exhaustion, breathlessness, headaches and difficulty breathing; severe depletion can result in death.",
+        "Ambient mana exists naturally in the air. It can be manipulated through appropriate magical techniques, but its ordinary density is insufficient for rapid charging of mana containers.",
+        "A fireball cast through Formulaic Magic can be less taxing than one cast through Incantation Magic, but the formulaic method is considerably more complex.",
+        "Supplying mana to the prepared word immediately recreates the effect, with roughly equivalent mana expenditure to Incantation Magic.",
+        "Its potency depends upon the power of the deity concerned following the Amalgamation.",
+        "Selemina's practice requires continued prayer and concentration.",
+        "These ancestral practices are distinct cultural traditions; the four-discipline classification describes the mechanisms by which magical effects are produced.",
+        "Re-seeding a ley line requires releasing an equivalent quantity of mana all at once. This makes re-seeding financially impractical under the established conditions."
+      ],
+      "protectedPhaseVPassages": 10,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "260–340 A.Di.",
+          "title": "The Invention of the Aux Letter Sender",
+          "id": "event-074"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original full transcript and codex not independently recovered; Batch 07 attributed summaries preserved. No universal mana unit, reserves or recovery rates, complete equation, quantified efficiency, indefinite inscription reuse, zero-energy or arbitrary remote activation, precise origin dates or inferred divine powers. No classification of druidic rites as Faith Magic or fifth discipline, nor assumption Paradisian enhancement divine. Fossil-fuel analogy retained in provenance."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 8,
+        "phaseVPassagesPreserved": 10,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred.",
+      "reviewedBlob": "b5602621bb3e2170606250e47e7314dca3ca4824",
+      "acceptance": {
+        "validatedHead": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+        "ci": 375,
+        "runId": 48833222030,
+        "visualArtifactId": 16548557460,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 12,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 91,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 9 headings and 2 prose tables. No blocking visual defect observed. Large contents panels and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "mana",
+      "path": "src/content/articles/mana.md",
+      "baselineBlob": "96688f490441508a7317162f8361e00088aa646a",
+      "passages": [
+        {
+          "before": "The finite nature of internal mana places a limitation upon magical expenditure. Its renewable nature does not imply unlimited casting or immediate recovery.",
+          "after": "Finite internal reserves limit magical expenditure. Their renewal does not imply unlimited casting or immediate recovery.",
+          "rationale": "Use direct language while preserving both expenditure and recovery limits.",
+          "originalLine": 37,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "are natural deposits of mana accumulated over long periods through dense mana activity. These deposits accumulate over centuries.",
+          "after": "are natural deposits of mana accumulated over centuries through dense mana activity.",
+          "rationale": "Remove repeated accumulation statement; retain timescale and mechanism.",
+          "originalLine": 63,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "An individual's internal mana is finite but renewable. It is required for bodily function, independently of its use in magic.",
+        "Formulaic Magic also employs the practitioner's own mana, but uses it to manipulate surrounding mana.",
+        "- Exhaustion.\n- Breathlessness.\n- Headaches.\n- Difficulty breathing.\n- Death in cases of sufficiently severe depletion.",
+        "These symptoms do not necessarily occur in a fixed sequence.",
+        "The continued presence of ambient mana does not imply that every location contains a sufficiently concentrated supply for rapid technological charging.",
+        "Mana density differs between the air and ground.",
+        "Extracting mana from these deposits is the most popular method of charging mana containers. Extraction reduces the density of mana available for charging, even though ambient mana remains present in the air.",
+        "Re-seeding a depleted deposit requires the release of an equivalent quantity of mana all at once. The financial cost renders this impractical under the established conditions."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "No numerical depletion thresholds, fixed symptom progression, reserve capacities, race-specific quantities, recovery rates or methods, ambient density distribution, environmental link to replenishment, container engineering specifications or discovery dates established. Faith Magic's relationship to personal mana unknown. Original attributed summaries preserved; fossil fuel analogy retained internally."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 8,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred.",
+      "reviewedBlob": "cc86c6c43c7eb1bde5fc8b415965ff15738da63b",
+      "acceptance": {
+        "validatedHead": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+        "ci": 375,
+        "runId": 48833222030,
+        "visualArtifactId": 16548557460,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 8 headings and 2 prose tables. No blocking visual defect observed. Large contents panels and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "ley-lines",
+      "path": "src/content/articles/ley-lines.md",
+      "baselineBlob": "e2f8851d72e3c660d2e535986856e146e4204c19",
+      "passages": [
+        {
+          "before": "Ley lines originate from the accumulation of mana over time. Dense mana activity over centuries has produced concentrated natural deposits.",
+          "after": "Dense mana activity over centuries produces concentrated natural deposits known as ley lines.",
+          "rationale": "Combine overlapping formation statements; preserve timescale and concentration.",
+          "originalLine": 26,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "As mana is extracted from a ley line, the density of mana available for charging containers thins.",
+          "after": "Extraction from a ley line reduces the density of mana available for charging containers.",
+          "rationale": "Use consistent density terminology; preserve depletion mechanism.",
+          "originalLine": 48,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Although mana naturally remains present in the surrounding air, the concentration necessary for charging containers can be depleted.",
+        "Converting natural ambient mana for storage takes a long time.",
+        "Tapping ley lines is the most popular method of charging",
+        "| Direct mage charging | Fastest method, usually involving multiple mages. |",
+        "This depletion concerns the concentrated resource rather than the disappearance of all mana from the surrounding environment.",
+        "Re-seeding a ley line is theoretically possible. It requires releasing an equivalent quantity of mana all at once.",
+        "The financial burden of supplying that quantity of mana simultaneously makes re-seeding economically impractical under the established conditions."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Fossil-fuel analogy concerns accumulation/exploitation timescales, not chemical/geological identity. Physical shape, depth, dimensions, geographic distribution, continuous networks/intersections, extraction equipment and rate, deposit quantity/depletion threshold/recovery rate, charging efficiency, pricing, ownership, trade, disputes and discovery date unspecified. Re-seeding requires simultaneous equivalent release; no gradual substitute or economically sustainable programme inferred. Original complete transcript unavailable."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 7,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred.",
+      "reviewedBlob": "7c89fcaef36ca664331e9957654a1f2f19023187",
+      "acceptance": {
+        "validatedHead": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+        "ci": 375,
+        "runId": 48833222030,
+        "visualArtifactId": 16548557460,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 6 headings and 1 prose tables. No blocking visual defect observed. Large contents panels and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "mana-containers",
+      "path": "src/content/articles/mana-containers.md",
+      "baselineBlob": "07006261df3fc44cd44b991c75e736165596efe7",
+      "passages": [
+        {
+          "before": "Their artificial storage function is distinct from the naturally occurring internal reserves of individuals and the concentrated natural deposits known as ley lines.",
+          "after": "Artificial storage is distinct from the naturally occurring internal reserves of individuals and the concentrated natural deposits known as ley lines.",
+          "rationale": "Clarify distinction without changing resource categories.",
+          "originalLine": 39,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The existence of artificial mana containers allows more advanced magical technologies to be developed. Stored mana provides a resource for subsequent use.",
+          "after": "Artificial mana containers enable more advanced magical technologies by retaining mana for subsequent use.",
+          "rationale": "Combine repetitive statements without implying generation of mana.",
+          "originalLine": 81,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Their construction is complex",
+        "This is the fastest charging method and usually involves multiple mages.",
+        "Internal mana is finite but renewable and essential to bodily function.",
+        "The continued presence of ambient mana does not imply that its ordinary density is sufficient for rapid charging.",
+        "Tapping natural ley lines is the most popular method of charging mana containers.",
+        "Extraction reduces the density of mana available for charging even though ambient mana continues to exist in the surrounding air. Re-seeding a depleted deposit would require releasing an equivalent quantity of mana all at once, making the process financially impractical under the established conditions.",
+        "Mana flow from containers is controlled through Inked Magic and Dwarven-made mechanical systems.",
+        "require a continuous mana input, making the availability of stored mana relevant to their operation.",
+        "The established charging methods do not make artificial mana storage an inexhaustible supply.",
+        "Its industrial association does not establish exclusive supply.",
+        "This function is distinct from the reception of control signals"
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1041–1080 A.Di.",
+          "title": "The Expansion of Technical Exchange",
+          "id": "event-128"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "withheld": [
+        "Original attributed summary, not complete transcript/codex. Exact construction, materials, dimensions, capacity, storage/discharge mechanism, standard interface, portability, service life, leakage, efficiency, number of mages, charging procedure/rates, extraction equipment/locations/ownership, cost and invention date unspecified. Fastest distinct from most popular; no inferred economic ranking or new industrial application. Fossil-fuel analogy retained in provenance."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 11,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred.",
+      "reviewedBlob": "638d088233ca7e330268c3bd398a66c04f48c617",
+      "acceptance": {
+        "validatedHead": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+        "ci": 375,
+        "runId": 48833222030,
+        "visualArtifactId": 16548557460,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 8 headings and 1 prose tables. No blocking visual defect observed. Large contents panels and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "world-tree",
+      "path": "src/content/articles/world-tree.md",
+      "baselineBlob": "866deb8815e7c3b7eac21959311081bc4b4d9563",
+      "passages": [
+        {
+          "before": "The preservation of these branches allowed the population's extended longevity to persist in the Known World.",
+          "after": "Preserving these branches allowed the population to retain its extended longevity in the Known World.",
+          "rationale": "Simplify historical narration; retain causal relationship.",
+          "originalLine": 30,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "High Elven communities maintain the surviving branches because of their importance to the preservation of longevity. This dependence gives the branches enduring significance to the continuity of the High Elven population.",
+          "after": "High Elven communities maintain the surviving branches to preserve their longevity. This dependence gives the branches enduring significance for the continuity of the High Elven population.",
+          "rationale": "Reduce nominalisation while retaining biological dependency and communal continuity.",
+          "originalLine": 46,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Their longevity depended upon their connection to the World Tree, whereas the Century Elves possessed naturally century-long lifespans.",
+        "The World Tree survived [the Amalgamation](/Galatonia/history/#event-002), but its power was considerably diminished. It became divided into branches, which surviving Long-Lived Elven communities maintained.",
+        "High Elves can live for up to approximately one thousand years while maintaining their connection to the World Tree. Without that connection, their lifespan diminishes towards the approximately one hundred years characteristic of ordinary Elves.",
+        "The distinction between High Elves and ordinary Elves is not readily apparent in their physical appearance.",
+        "| High Elves with the connection | Up to 1,000 years |",
+        "| High Elves without the connection | Approaching 100 years |",
+        "High Elven ancestral traditions also include druidic rites associated with vegetation, growth and life energy."
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "Before 7000 B.A.",
+          "title": "The Age of Separate Worlds",
+          "id": "event-001"
+        },
+        {
+          "date": "c. 7000 B.A.",
+          "title": "The Amalgamation",
+          "id": "event-002"
+        },
+        {
+          "date": "6200–5800 B.A.",
+          "title": "The Emergence of Post-Amalgamation Identities",
+          "id": "event-008"
+        },
+        {
+          "date": "5400–5000 B.A.",
+          "title": "The Consolidation of Early Political Institutions",
+          "id": "event-011"
+        },
+        {
+          "date": "626–685 A.Di.",
+          "title": "The Loretician Expansion",
+          "id": "event-096"
+        }
+      ],
+      "withheld": [
+        "Original location, dimensions, origin, number and location of surviving branches, propagation, effective range, connection mechanics, timing and physiological consequences of loss or restoration, and exact relationship with druidic rites remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 7,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source and historical provenance reviewed; editorial expression only. Retain established physiological, magical, extraction, storage and technological limits; no quantified or new capabilities inferred.",
+      "reviewedBlob": "0e508dc79659e29653bac6965e77a03a62e5fff1",
+      "acceptance": {
+        "validatedHead": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+        "ci": 375,
+        "runId": 48833222030,
+        "visualArtifactId": 16548557460,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes, through paired contact sheets. Manifest: 4 headings and 1 prose tables. No blocking visual defect observed. Large contents panels and tall mobile infoboxes deferred to ER11. Expanded views archived, not individually inspected."
+      }
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "otherFoundationsUnchanged": true,
+    "immutableAuxComputerUnchanged": true,
+    "allPhaseVRecordsUntouched": true
+  },
+  "consistencyReview": [
+    {
+      "topic": "Personal and environmental mana",
+      "sources": [
+        "magic-and-mana",
+        "mana"
+      ],
+      "assessment": "Finite renewable personal reserves remain essential to physiology. No immediate recovery, fixed symptoms, quantified capacities or unrestricted casting. Ambient mana is not an inexhaustible practical charging supply."
+    },
+    {
+      "topic": "Storage, charging and concentrated deposits",
+      "sources": [
+        "mana",
+        "ley-lines",
+        "mana-containers",
+        "magic-and-mana"
+      ],
+      "assessment": "Three charging methods preserved; direct mage charging fastest, natural conversion slow, extraction most popular. Ley lines accumulate over centuries; extraction reduces concentration; equivalent simultaneous re-seeding is financially impractical. Storage and regulation do not create mana."
+    },
+    {
+      "topic": "High Elven physiological dependence",
+      "sources": [
+        "world-tree",
+        "world-tree-worship",
+        "high-elves"
+      ],
+      "assessment": "Retain separate ancestry, approximate longevity with and without connection, diminished surviving branches and distinction from piety or druidic rites. No new mechanism, location, propagation, range or dates."
+    },
+    {
+      "topic": "Magical discipline and engineering boundaries",
+      "sources": [
+        "magic-and-mana",
+        "mana-containers",
+        "aux-computer"
+      ],
+      "assessment": "Four established disciplines; formulaic manipulation still uses personal mana; inscription activation requires supply; divine power varies. Continuous effects require continuous mana; distinct Dwarven arts. No new capability or engineering specification."
+    }
+  ],
+  "limitations": "Five articles accepted. Expanded views not individually inspected. Original incomplete transcripts remain subject to existing provenance limits. ER11 shared presentation polish outstanding.",
+  "acceptance": {
+    "head": "0424d31316ec8133fead1f9c4b2b134bc65c10b7",
+    "ci": 375,
+    "runId": 48833222030,
+    "visualArtifactId": 16548557460,
+    "screenshots": 40,
+    "directlyInspected": 20,
+    "articles": 5,
+    "automatedBrowserChecks": "passed",
+    "note": "All 20 default viewport screenshots inspected in six contact sheets. 20 expanded views archived but not individually inspected. Manifest: 35 headings, seven prose tables. Archive contains 240 PNGs, including 200 immutable comparative screenshots."
+  }
+}

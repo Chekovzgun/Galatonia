@@ -14,7 +14,7 @@ related:
   - fornstein
   - archonian-music-and-performing-arts
 ---
-**Archonian artistic traditions** reflect a layered cultural civilisation, combining inherited forms with modern industrial popular culture. The traditions overlap and are not restricted to particular peoples.
+**Archonian artistic traditions** combine inherited artistic forms with modern industrial popular culture. The traditions overlap and are not restricted to particular peoples.
 
 ## Artistic traditions
 

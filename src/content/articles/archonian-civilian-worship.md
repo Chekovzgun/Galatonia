@@ -17,7 +17,7 @@ related:
 
 Worship and magical ability are distinct. Faith Magic channels divine power through prayer or ritual, and its effects depend on the deity concerned. Adherence to a religious tradition does not automatically confer magical ability.
 
-The relationship between High Elves and living Branches of the World Tree also has a physiological basis independent of personal piety. Druidic rites and World Tree reverence must not be treated as interchangeable with Faith Magic. The [World Tree Worship](/Galatonia/articles/world-tree-worship/) tradition retains its significance within High Elven communities.
+The relationship between High Elves and living Branches of the World Tree also has a physiological basis independent of personal piety. Druidic rites and World Tree reverence are distinct from Faith Magic. The [World Tree Worship](/Galatonia/articles/world-tree-worship/) tradition retains its significance within High Elven communities.
 
 ## Personal and communal observance
 

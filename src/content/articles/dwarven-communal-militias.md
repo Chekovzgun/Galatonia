@@ -21,7 +21,7 @@ related:
   - artillery-of-the-known-world
   - dwarven-defensive-equipment
 ---
-**Dwarven communal militias** constitute an important component of the defensive institutions maintained by the autonomous [Dwarven City-States](/Galatonia/articles/dwarven-city-states/). Their military tradition emphasises the protection of settlements and communities rather than extensive standing expeditionary armies.
+**Dwarven communal militias** form an important part of the defensive institutions maintained by the autonomous [Dwarven City-States](/Galatonia/articles/dwarven-city-states/). Their military tradition emphasises the protection of settlements and communities rather than extensive standing expeditionary armies.
 
 ## Communal defence
 
@@ -41,7 +41,7 @@ See [Dwarven Defensive Equipment](/Galatonia/articles/dwarven-defensive-equipmen
 
 During the Age of Catastrophe, including the [Great Coalition Campaigns](/Galatonia/history/#event-057), Dwarven communities contributed militia formations, metallurgical expertise and material resources to Aurora's alliance. Their contributions demonstrate that the defensive orientation of Dwarven institutions does not preclude participation in wider collective defence.
 
-The subsequent development of Dwarven industrial capacity and foreign commercial relationships created opportunities for military-industrial cooperation. Individual city-states negotiated according to their own interests.
+The subsequent growth of Dwarven industrial capacity and foreign commercial relationships created opportunities for military-industrial cooperation. Individual city-states negotiated according to their own interests.
 
 ## Commercial neutrality
 

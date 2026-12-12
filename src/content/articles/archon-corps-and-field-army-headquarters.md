@@ -31,7 +31,7 @@ The corps and Field Army Headquarters belong to the wider command structure of t
 
 ## Corps organisation
 
-A corps comprises multiple divisions. Each [Archon Division](/Galatonia/articles/archon-division/) contains four regiments, but the institutional arrangement does not establish a standard number of divisions per corps.
+A corps comprises multiple divisions. Each [Archon Division](/Galatonia/articles/archon-division/) contains four principal regiments and a separate Divisional Support Regiment, but the institutional arrangement does not establish a standard number of divisions per corps.
 
 The corps occupies the organisational level above the division. Its constituent divisions retain their own permanent organisation; the assignment of a division to a corps does not establish a universal corps composition or personnel strength. The permanent corps organisation includes a 1,000-person Corps Headquarters and separate 3,160-person [Corps Sustainment Regiment](/Galatonia/articles/archon-corps-sustainment-regiment/). The number of divisions varies.
 

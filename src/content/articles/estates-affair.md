@@ -27,7 +27,7 @@ In 685 A.Di., municipal officials presented accounts of working households unabl
 >
 > — Lady Caelistra Eludo, imperial agricultural adviser, 685 A.Di., *Record of the Municipal Petitions of 685 A.Di.*
 
-For inhabitants without agricultural estates, the proposed remedy was inaccessible. The remark became widely circulated and satirised in pamphlets, markets, public meetings and veteran associations. The expression “draw upon your estates” became a shorthand for solutions detached from ordinary material circumstances.
+For inhabitants without agricultural estates, the proposed remedy was inaccessible. The remark circulated widely and was satirised in pamphlets, markets, public meetings and veteran associations. The expression “draw upon your estates” became a shorthand for solutions detached from ordinary material circumstances.
 
 ## Historical significance
 

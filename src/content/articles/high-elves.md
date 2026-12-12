@@ -42,7 +42,7 @@ Physical appearance alone does not distinguish a High Elf from a century-lived E
 
 ## Dependence upon the World Tree
 
-The [World Tree](/Galatonia/articles/world-tree/) survived the Amalgamation in a weakened state. Its surviving branches became the basis upon which High Elven populations maintained their longevity.
+The [World Tree](/Galatonia/articles/world-tree/) survived the Amalgamation in a weakened state. High Elven populations maintained their longevity through its surviving branches.
 
 Communities cultivate and preserve these branches, making their maintenance essential to the continued existence of High Elves as a long-lived population.
 
@@ -50,7 +50,7 @@ Communities cultivate and preserve these branches, making their maintenance esse
 
 High Elven magical traditions emphasise ceremonial rites associated with nature and life. Their established capabilities include encouraging plant growth, manipulating vegetation and channelling life energy.
 
-These traditions contrast with the historical emphasis of Century Elves on spoken incantations. They describe ancestral magical traditions rather than exclusive abilities or universal aptitude among individuals.
+These traditions contrast with the historical emphasis of Century Elves on spoken incantations. These ancestral magical traditions imply neither exclusive abilities nor universal aptitude among individuals.
 
 ## Historical and political development
 

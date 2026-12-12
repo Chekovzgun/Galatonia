@@ -18,7 +18,7 @@ related:
   - mana
   - formulaic-computation
 ---
-**Mana density mapping** is a geographical surveying technique developed within the Loretician magical tradition. It employs [Formulaic Magic](/Galatonia/articles/formulaic-magic/) to examine differences in environmental mana density and map locations. The technique forms the technological foundation of Loretician military detection systems.
+**Mana density mapping** is a geographical surveying technique developed within the Loretician magical tradition. It employs [Formulaic Magic](/Galatonia/articles/formulaic-magic/) to examine differences in environmental mana density and map locations. The technique forms the foundation of Loretician military detection systems.
 
 ## Environmental mana
 
@@ -30,7 +30,7 @@ These variations form the basis of magical surveying. See [Mana](/Galatonia/arti
 
 Formulaic practitioners cast a magical field described as a net, detecting ambient mana signatures and consolidating information about mana density. Differences between the air, ground and other materials permit the mapping of locations and the detection of inorganic objects.
 
-The magical field is the means by which information is collected. Information processing is a separate function performed by the [Aux Computer](/Galatonia/articles/aux-computer/), which interprets and filters the data into readable information.
+The magical field collects the information. Information processing is a separate function performed by the [Aux Computer](/Galatonia/articles/aux-computer/), which interprets and filters the data into readable information.
 
 | Element | Function |
 | --- | --- |

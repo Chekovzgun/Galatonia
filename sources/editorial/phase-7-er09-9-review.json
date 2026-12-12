@@ -1,0 +1,242 @@
+{
+  "package": "ER09.9",
+  "option": "C",
+  "parent": "afa7a55792982aac8d20dfd56dc777468c4c889f",
+  "approvedScope": [
+    "first-loretician-archon-war",
+    "second-loretician-archon-war",
+    "characters-and-historical-figures"
+  ],
+  "articleCount": 3,
+  "articlesEdited": 2,
+  "passageCount": 2,
+  "historicalMappingCount": 9,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 9,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "first-loretician-archon-war",
+      "path": "src/content/articles/first-loretician-archon-war.md",
+      "baselineBlob": "9ac199f15bb55ee7d26a675fa6c29af022508279",
+      "passages": [
+        {
+          "before": "became remembered for his concern with discipline",
+          "after": "is remembered for his concern with discipline",
+          "originalLine": 27,
+          "rationale": "Replace generic cross-reference wording or awkward phrasing with precise encyclopaedic language.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "archon-armed-forces",
+          "garuda-rifles",
+          "edric-veyr",
+          "archon-campaign-and-service-medals",
+          "second-loretician-archon-war",
+          "directorate-of-state-intelligence"
+        ],
+        "workPackage": "AF12 — campaigns and distinguished personnel",
+        "sources": [
+          {
+            "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+            "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+          },
+          {
+            "source": "Delegated AF12 development",
+            "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+          }
+        ],
+        "withheld": [
+          "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [
+        "event-126",
+        "event-140",
+        "event-141"
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Editorial wording only; service, institutional legacy, chronology and titles retained."
+    },
+    {
+      "id": "second-loretician-archon-war",
+      "path": "src/content/articles/second-loretician-archon-war.md",
+      "baselineBlob": "a5b30d858db06554662c8d76e352b36a9191f4a5",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "placeholder",
+        "related": [
+          "archon-armed-forces",
+          "14th-kestrel-squadron",
+          "maereth-voss",
+          "celene-arkwright",
+          "levina-lorkurt",
+          "archon-campaign-and-service-medals",
+          "first-loretician-archon-war",
+          "samuel-tarson"
+        ],
+        "workPackage": "AF12 — campaigns and distinguished personnel",
+        "sources": [
+          {
+            "source": "Master chronology, Archon Armed Forces, AF09 honours, AF10 named formations and Fa-97 established author canon",
+            "decision": "Preserve war dates and recorded developments; distinguish Lorkurt's established design contribution from newly delegated biographies."
+          },
+          {
+            "source": "Delegated AF12 development",
+            "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+          }
+        ],
+        "withheld": [
+          "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [
+        "event-163",
+        "event-167",
+        "event-170",
+        "event-171",
+        "event-172"
+      ],
+      "withheld": [
+        "New personnel other than Dr. Levina Lorkurt, their biographies and lifetime dates, the transport accident and named campaign distinctions are delegated additions. No master chronology events changed, no new battles or battle outcomes, precise locations, casualty totals, formal award institution dates, full recipient registers or canonical portraits established. Lorkurt's existing identity, affiliation and design contribution preserved without inventing dates, Elven subtype or military rank."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing prose and biographical or historical distinctions appropriate."
+    },
+    {
+      "id": "characters-and-historical-figures",
+      "path": "src/content/articles/characters-and-historical-figures.md",
+      "baselineBlob": "04df9772a7be3aa1c8096eac38b45557106ed75a",
+      "passages": [
+        {
+          "before": "The following biographies form part of the encyclopaedia of",
+          "after": "These biographies form part of the encyclopaedia of",
+          "originalLine": 25,
+          "rationale": "Replace generic cross-reference wording or awkward phrasing with precise encyclopaedic language.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [
+        {
+          "date": "30 B.A.",
+          "title": "The Formation of Aurora's Alliance",
+          "id": "event-055"
+        },
+        {
+          "date": "25–10 B.A.",
+          "title": "The Great Coalition Campaigns",
+          "id": "event-057"
+        },
+        {
+          "date": "2 B.A.",
+          "title": "The Defeat of the Demonic Threat",
+          "id": "event-060"
+        },
+        {
+          "date": "1 B.A.",
+          "title": "The Great Peace",
+          "id": "event-061"
+        },
+        {
+          "date": "1 A.Di.",
+          "title": "Aurora's Disappearance",
+          "id": "event-062"
+        },
+        {
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars",
+          "id": "event-101"
+        },
+        {
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion",
+          "id": "event-103"
+        },
+        {
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia",
+          "id": "event-104"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [
+        "event-055"
+      ],
+      "withheld": [
+        "No sufficiently sourced contemporary character biographies have been recovered. The original roster and its limitations remain in the baseline and editorial record; no contemporary cast or personal details inferred. Galatonia denotes the encyclopaedia, not an established geographical name."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Editorial wording only; service, institutional legacy, chronology and titles retained."
+    }
+  ],
+  "consistencyReview": [
+    {
+      "topic": "Military biographies, historical wars and reference index",
+      "assessment": "Preserve all dates, ranks, honours, institutional distinctions, technical limitations, historical uncertainty and original writings. Voltrune quotation and entire biography retained unchanged; no inferred capabilities or service records."
+    }
+  ],
+  "limitations": "Original provenance ledgers retained; full original transcripts not independently recovered. No Phase V source record or immutable presentation pilot edited. Consolidated exact-head CI and risk-based rendered acceptance required.",
+  "acceptance": {
+    "head": "20eda2ece634013074275571207597ab9c64820a",
+    "ci": 405,
+    "runId": 48956491781,
+    "visualArtifactId": 16609188951,
+    "screenshots": 24,
+    "directlyInspected": 2,
+    "articles": 3,
+    "automatedBrowserChecks": "passed",
+    "sampledArticles": [
+      "characters-and-historical-figures"
+    ],
+    "note": "Accepted under authorised consolidated risk-based sampling; all cohort articles automatically validated. Shared evidence and sampling limitations documented in consolidated batch record."
+  }
+}

@@ -32,7 +32,7 @@ related:
 
 The Archon Sphere has no official state religion. World Tree Worship, the Paradisian Pantheon, Gorgonian Faith, Seleminism and other religious communities may maintain their own observances independently of the national civic calendar. Public religious celebrations do not require the participation of the entire population and do not automatically acquire nationwide public holiday status.
 
-Exact dates, named festivals and individual ceremonial traditions remain unspecified until developed through their respective histories and religious codices.
+Exact dates, named festivals and individual ceremonial traditions remain unspecified.
 
 ## Related context
 

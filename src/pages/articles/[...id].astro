@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Site from '../../layouts/Site.astro';
+import { planArticleLead, presentationPilots } from '../../lib/article-presentation.mjs';
 import visualCollections from '../../data/visual-collections.json';
 import { articlePath, sections, sitePath } from '../../lib/navigation.mjs';
 
@@ -25,6 +26,10 @@ const relevance = article => Number(linkedIds.has(article.id)) * 2 + Number(arti
 const orderedRelated = [...related].sort((a, b) => relevance(b) - relevance(a));
 const primaryRelated = orderedRelated.slice(0, 8);
 const moreRelated = orderedRelated.slice(8);
+// Keep the original eight prioritised links. Group only the expanded remainder by section.
+const groupedRelated = sections.map(section => ({ ...section, articles: moreRelated.filter(article => article.section === section.slug) })).filter(group => group.articles.length);
+if (groupedRelated.reduce((count, group) => count + group.articles.length, 0) !== moreRelated.length) throw new Error('Unclassified related article: ' + entry.id);
+const leadPlan = planArticleLead(data.summary, entry.body, presentationPilots.includes(entry.id));
 const visualReferences = visualCollections.filter(collection => collection.articles.includes(entry.id));
 const { Content, headings } = await render(entry);
 const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3 || (entry.id === 'archon-armed-forces' && heading.depth === 4));
@@ -37,8 +42,11 @@ const hasSide = Boolean(data.figure || facts.length);
   <header class="article-top">
     <h1 data-pagefind-meta="title" data-pagefind-filter="Type:Article" data-pagefind-weight="10">{data.title}</h1>
   </header>
-  <article class:list={['article-layout', { 'with-side': hasSide }]}>
-    <p class="article-lead" data-pagefind-weight="2">{data.summary}</p>
+  <article class:list={['article-layout', { 'with-side': hasSide }]} data-lead-mode={leadPlan.mode}>
+    <div class="article-lead" data-pagefind-weight="2">
+      {leadPlan.mode !== 'exact-repeat' && <p class="article-standfirst">{data.summary}</p>}
+      {leadPlan.mode !== 'summary' && <p class="article-opening">{leadPlan.parts.map(part => part.bold ? <strong>{part.raw}</strong> : part.raw)}</p>}
+    </div>
     {contents.length > 0 && <nav class="toc article-contents" aria-labelledby="contents-heading" data-pagefind-ignore>
       <details open={contents.length <= 12}>
         <summary id="contents-heading">Contents ({contents.length})</summary>
@@ -67,7 +75,7 @@ const hasSide = Boolean(data.figure || facts.length);
         <ul class="related-links" data-related-primary>{primaryRelated.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul>
         {moreRelated.length > 0 && <details class="related-more">
           <summary>More related articles ({moreRelated.length})</summary>
-          <ul class="related-links" data-related-more>{moreRelated.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul>
+          <div class="related-groups" data-related-more>{groupedRelated.map(group => <div class="related-group"><h3>{group.title}</h3><ul class="related-links">{group.articles.map(article => <li><a href={articlePath(article.id)}>{article.title}</a></li>)}</ul></div>)}</div>
         </details>}
       </section>}
     </div>
@@ -201,13 +209,14 @@ const hasSide = Boolean(data.figure || facts.length);
     jump.setAttribute('aria-label', 'Return to article contents');
     jump.setAttribute('aria-controls', 'contents-heading');
     jump.setAttribute('data-pagefind-ignore', 'all');
-    jump.hidden = true;
-    contentsNav.after(jump);
+    // ER11.4: a return control in document flow cannot obscure reading content.
+    const articleBody = document.querySelector<HTMLElement>('.article-body');
+    if (articleBody) articleBody.append(jump);
+    else contentsNav.after(jump);
     let queued = false;
     function updateContents() {
       queued = false;
       if (!contentsNav) return;
-      jump.hidden = contentsNav.getBoundingClientRect().bottom >= 0;
       let active = -1;
       for (let i = 0; i < destinations.length; i++) {
         const heading = destinations[i];
@@ -221,12 +230,27 @@ const hasSide = Boolean(data.figure || facts.length);
     function scheduleContents() {
       if (!queued) { queued = true; requestAnimationFrame(updateContents); }
     }
-    jump.addEventListener('click', () => {
+    function returnToContents() {
+      if (!contentsDetails || !contentsSummary || !contentsNav) return;
       contentsDetails.open = true;
       contentsSummary.focus({ preventScroll: true });
       contentsNav.scrollIntoView({ block: 'start' });
       scheduleContents();
-    });
+    }
+    jump.addEventListener('click', returnToContents);
+    // Place a shortcut after each expanded section, outside its source content.
+    // Native details hide it together with the section when collapsed.
+    for (const panel of document.querySelectorAll<HTMLDetailsElement>('.prose details.article-section')) {
+      const back = document.createElement('button');
+      back.type = 'button';
+      back.className = 'article-contents-return';
+      back.textContent = 'Contents ↑';
+      back.setAttribute('aria-label', 'Back to contents');
+      back.setAttribute('aria-controls', 'contents-heading');
+      back.setAttribute('data-pagefind-ignore', 'all');
+      back.addEventListener('click', returnToContents);
+      panel.append(back);
+    }
     contentsDetails.addEventListener('click', event => {
       const link = (event.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
       if (!link || event.defaultPrevented || (event instanceof MouseEvent && (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey))) return;

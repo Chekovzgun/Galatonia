@@ -16,7 +16,7 @@ related:
   - archon-military-aircraft
   - archon-aerial-forces
 ---
-The **A-52 Longwake** is a bomber aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Nessel & Vale Aviation](/Galatonia/articles/nessel-and-vale-aviation/). Its appearance is characterised by twin propellers, broad wings, glazed forward compartment.
+The **A-52 Longwake** is a bomber aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Nessel & Vale Aviation](/Galatonia/articles/nessel-and-vale-aviation/). Its appearance is characterised by twin propellers, broad wings and a glazed forward compartment.
 
 ## Development and service
 

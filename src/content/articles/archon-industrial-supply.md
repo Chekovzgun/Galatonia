@@ -51,9 +51,9 @@ Conventional maintenance and magical sustainment remain separate professional re
 
 ## Civilian and military demand
 
-The six established commercial suppliers also form part of the wider civilian manufacturing catalogue. Their original founding dates and product specialisations remain unchanged. See [Archonian Civilian Industry](/Galatonia/articles/archonian-civilian-industry/), [Archonian Manufacturing Enterprises](/Galatonia/articles/archonian-manufacturing-enterprises/), [Archonian Industrial Production and Research](/Galatonia/articles/archonian-industrial-production-and-research/).
+The six established commercial suppliers also form part of the wider civilian manufacturing catalogue. Their original founding dates and product specialisations remain unchanged. See [Archonian Civilian Industry](/Galatonia/articles/archonian-civilian-industry/), [Archonian Manufacturing Enterprises](/Galatonia/articles/archonian-manufacturing-enterprises/) and [Archonian Industrial Production and Research](/Galatonia/articles/archonian-industrial-production-and-research/).
 
-Commercial suppliers participate in the wider strategic mixed market economy. Government contracts do not automatically transfer enterprise ownership or management to the state; existing manufacturers and their founding dates and specialisations remain unchanged. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/).
+Commercial suppliers participate in the wider strategic mixed market economy. Government contracts do not automatically transfer enterprise ownership or management to the state; existing manufacturers and their founding dates and specialisations remain unchanged. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/) and [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/).
 
 Commercial production helps explain the continuity of industrial firms between periods of military expansion. The end of a contract does not necessarily end a manufacturer's civilian business. The supply network also encompasses international purchases and industrial expertise, without requiring every component to be produced domestically.
 

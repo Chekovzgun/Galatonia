@@ -1,0 +1,520 @@
+{
+  "package": "ER08.15",
+  "option": "C",
+  "parent": "e5e47f04eb126ac9c4c18489785898b3cda148ce",
+  "approvedScope": [
+    "archon-military-aircraft",
+    "a-06-larkspur",
+    "a-19-glasswing",
+    "a-31-vigil",
+    "a-38-morrow",
+    "a-44-stormglass",
+    "a-52-longwake",
+    "a-61-wayfarer"
+  ],
+  "articleCount": 8,
+  "articlesEdited": 7,
+  "passageCount": 8,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 0,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "archon-military-aircraft",
+      "path": "src/content/articles/archon-military-aircraft.md",
+      "baselineBlob": "62f3caf63eec42974adccd29d33a3cbb153f543f",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-aerial-forces",
+          "archon-military-equipment",
+          "powered-aviation",
+          "volume-engine",
+          "archon-military-manufacturers",
+          "a-06-larkspur",
+          "a-19-glasswing",
+          "a-38-morrow",
+          "a-44-stormglass",
+          "a-31-vigil",
+          "a-52-longwake",
+          "a-61-wayfarer",
+          "avren-aeronautical-works",
+          "nessel-and-vale-aviation",
+          "archon-aerial-squadrons-and-flights"
+        ],
+        "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+        "sources": [
+          {
+            "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+            "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+          },
+          {
+            "source": "Author's continuation of delegated AF development",
+            "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+          }
+        ],
+        "withheld": [
+          "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing historical and institutional qualifications preserved."
+    },
+    {
+      "id": "a-06-larkspur",
+      "path": "src/content/articles/a-06-larkspur.md",
+      "baselineBlob": "ed7855688c59b59963baabe8656fe43ee4f118a6",
+      "passages": [
+        {
+          "before": "was a early observation aircraft",
+          "after": "was an early observation aircraft",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering the established classification or visual description.",
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its appearance is characterised by single propeller, open tandem cockpits, fabric-covered wings.",
+          "after": "Its appearance is characterised by a single propeller, open tandem cockpits and fabric-covered wings.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering the established classification or visual description.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-aircraft",
+          "archon-aerial-forces"
+        ],
+        "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+        "sources": [
+          {
+            "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+            "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+          },
+          {
+            "source": "Author's continuation of delegated AF development",
+            "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+          }
+        ],
+        "withheld": [
+          "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and attributions retained."
+    },
+    {
+      "id": "a-19-glasswing",
+      "path": "src/content/articles/a-19-glasswing.md",
+      "baselineBlob": "9fe4df3fc19ed8e53d5a340f4a1881f74e9346aa",
+      "passages": [
+        {
+          "before": "Its appearance is characterised by single propeller, enclosed forward cockpit, high wing.",
+          "after": "Its appearance is characterised by a single propeller, an enclosed forward cockpit and a high wing.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering the established classification or visual description.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-aircraft",
+          "archon-aerial-forces"
+        ],
+        "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+        "sources": [
+          {
+            "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+            "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+          },
+          {
+            "source": "Author's continuation of delegated AF development",
+            "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+          }
+        ],
+        "withheld": [
+          "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and attributions retained."
+    },
+    {
+      "id": "a-31-vigil",
+      "path": "src/content/articles/a-31-vigil.md",
+      "baselineBlob": "469b7bc508d9352df45c8494941e834b80f712c8",
+      "passages": [
+        {
+          "before": "Its appearance is characterised by single propeller, enclosed two-person cabin, high wing.",
+          "after": "Its appearance is characterised by a single propeller, an enclosed two-person cabin and a high wing.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering the established classification or visual description.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-aircraft",
+          "archon-aerial-forces"
+        ],
+        "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+        "sources": [
+          {
+            "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+            "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+          },
+          {
+            "source": "Author's continuation of delegated AF development",
+            "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+          }
+        ],
+        "withheld": [
+          "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and attributions retained."
+    },
+    {
+      "id": "a-38-morrow",
+      "path": "src/content/articles/a-38-morrow.md",
+      "baselineBlob": "23c495e78e50fbcbf50e623dd39330933f33a220",
+      "passages": [
+        {
+          "before": "Its appearance is characterised by single propeller, tandem seating, conventional high wing.",
+          "after": "Its appearance is characterised by a single propeller, tandem seating and a conventional high wing.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering the established classification or visual description.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-aircraft",
+          "archon-aerial-forces"
+        ],
+        "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+        "sources": [
+          {
+            "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+            "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+          },
+          {
+            "source": "Author's continuation of delegated AF development",
+            "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+          }
+        ],
+        "withheld": [
+          "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and attributions retained."
+    },
+    {
+      "id": "a-44-stormglass",
+      "path": "src/content/articles/a-44-stormglass.md",
+      "baselineBlob": "2c0c86811b634cec0ba312afcccbce74d7ebae67",
+      "passages": [
+        {
+          "before": "Its appearance is characterised by single propeller, low-wing monoplane, enclosed cockpit.",
+          "after": "It is a low-wing monoplane with a single propeller and an enclosed cockpit.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering the established classification or visual description.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-aircraft",
+          "archon-aerial-forces"
+        ],
+        "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+        "sources": [
+          {
+            "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+            "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+          },
+          {
+            "source": "Author's continuation of delegated AF development",
+            "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+          }
+        ],
+        "withheld": [
+          "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and attributions retained."
+    },
+    {
+      "id": "a-52-longwake",
+      "path": "src/content/articles/a-52-longwake.md",
+      "baselineBlob": "50381699d2d5dbd23aaf7ec761c5d74cd3898d18",
+      "passages": [
+        {
+          "before": "Its appearance is characterised by twin propellers, broad wings, glazed forward compartment.",
+          "after": "Its appearance is characterised by twin propellers, broad wings and a glazed forward compartment.",
+          "originalLine": 19,
+          "rationale": "Correct introductory grammar without altering the established classification or visual description.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-aircraft",
+          "archon-aerial-forces"
+        ],
+        "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+        "sources": [
+          {
+            "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+            "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+          },
+          {
+            "source": "Author's continuation of delegated AF development",
+            "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+          }
+        ],
+        "withheld": [
+          "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and attributions retained."
+    },
+    {
+      "id": "a-61-wayfarer",
+      "path": "src/content/articles/a-61-wayfarer.md",
+      "baselineBlob": "95459f4da7fb7a0c99e5f84cd1f5d03a8640e45a",
+      "passages": [
+        {
+          "before": "Its appearance is characterised by twin propellers, enclosed passenger cabin, high wing.",
+          "after": "Its appearance is characterised by twin propellers, an enclosed passenger cabin and a high wing.",
+          "originalLine": 20,
+          "rationale": "Correct introductory grammar without altering the established classification or visual description.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-aircraft",
+          "archon-aerial-forces"
+        ],
+        "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+        "sources": [
+          {
+            "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+            "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+          },
+          {
+            "source": "Author's continuation of delegated AF development",
+            "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+          }
+        ],
+        "withheld": [
+          "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Introductory grammar only; established descriptions, dates and attributions retained."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "e5e47f04eb126ac9c4c18489785898b3cda148ce",
+    "ci": 398,
+    "runId": 48945274241,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Historical aviation and nomenclature",
+      "assessment": "A designation, historical production periods and service status retained; production periods distinguished from squadron introduction dates."
+    },
+    {
+      "topic": "Industrial and institutional provenance",
+      "assessment": "Avren and Nessel & Vale associations consistent with manufacturer articles. Existing qualifications on fleet size and squadron allocations remain unchanged."
+    },
+    {
+      "topic": "Technological limitations",
+      "assessment": "Hybrid propeller-driven Volume Engine context, all crew and passenger capacities and original aircraft descriptions retained; no specifications or capabilities added."
+    }
+  ],
+  "limitations": "All eight expansion-ledger entries retained; original complete transcripts not independently recovered. Seven individual articles received eight grammar-only refinements; flagship retained verbatim. Duplicate word in Wayfarer frontmatter summary deferred to preserve frontmatter identity. Source guards passed; exact-head CI and rendered acceptance required. No Phase V record or immutable pilot path modified.",
+  "acceptance": {
+    "head": "2fa478e02b27f23dfe5d7ff8f21e7523072ca5ce",
+    "ci": 399,
+    "runId": 48945896212,
+    "visualArtifactId": 16604454268,
+    "screenshots": 64,
+    "directlyInspected": 64,
+    "articles": 8,
+    "automatedBrowserChecks": "passed",
+    "note": "All 64 default and expanded views inspected in eight scaled contact sheets at 1440px and 390px, light and dark. Archive SHA-256 0f91a36ff7511698d163426944dbfb68cb5bdf04f2ef16020391ed4cde8aa380 matches GitHub digest; manifest covers eight articles. No blocking layout defects apparent at contact-sheet scale. Wide flagship tables require horizontal scrolling; manual scrolling interaction not independently tested. Wayfarer duplicate metadata word deferred under frontmatter safeguard."
+  }
+}

@@ -1,0 +1,796 @@
+{
+  "package": "ER09.5",
+  "option": "C",
+  "parent": "afa7a55792982aac8d20dfd56dc777468c4c889f",
+  "approvedScope": [
+    "archonian-citizenship-and-legal-identity",
+    "archonian-civilian-government",
+    "archonian-electoral-system",
+    "matriarch-council",
+    "constitutional-rights-of-the-archon-sphere",
+    "archonian-territorial-government",
+    "archonian-civil-service",
+    "council-of-city-elders"
+  ],
+  "articleCount": 8,
+  "articlesEdited": 5,
+  "passageCount": 10,
+  "historicalMappingCount": 10,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 1,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "archonian-citizenship-and-legal-identity",
+      "path": "src/content/articles/archonian-citizenship-and-legal-identity.md",
+      "baselineBlob": "293cc6815e50434be694ca8da12e287b2c556708",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "constitutional-rights-of-the-archon-sphere",
+          "archon-sphere",
+          "archonian-civilian-government",
+          "archonian-electoral-system",
+          "archonian-territorial-government",
+          "archonian-judiciary",
+          "archonian-peoples",
+          "archonian-national-identity",
+          "archonian-naming-conventions",
+          "archonian-marriage-and-adoption"
+        ],
+        "workPackage": "AS02.19 — integrated citizenship and legal identity",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS02.19 Option C",
+            "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+          },
+          {
+            "source": "Author approval, consolidated AS05.1 peoples and national identity package, Option C",
+            "decision": "Cultural convergence rather than compulsory assimilation; five recognised communities and five prevailing civic ideals; overlapping ancestral, regional, familial and professional identities; cultural tendencies not prescribed occupations; six regional cultural descriptions including separate Fornstein; prejudice, inherited disparities and contested historical memory persist. Constitutional representation unchanged."
+          },
+          {
+            "source": "Author approval, consolidated AS05.2 languages and naming conventions, Option C",
+            "decision": "Standard Archonian descended from imperial Arkosian, shaped by cultural convergence; five linguistic categories, national administration and education, ancestral languages retained, six regional speech influences including Fornstein, five naming conventions and freedom to retain ancestral names. English as reader-facing representation of Archonian, not an in-world language assertion."
+          },
+          {
+            "source": "Author approval, consolidated AS05.4 family, households and community life, Option C",
+            "decision": "Common civilian legal framework and six descriptive household arrangements; interracial marriage between consenting legally eligible adults, lawful interracial adoption with welfare considerations, no assumption of reproductive compatibility; five intergenerational social characteristics and six voluntary community institution categories; surviving Clan cultural identity without hereditary authority, dissolved Clan institutions not restored. Existing constitutional representation and citizenship retained."
+          }
+        ],
+        "withheld": [
+          "Dual nationality, mixed-ancestry classification, species-specific legal adulthood, statutory residence periods and detailed eligibility, historical adoption dates and procedural implementation remain unspecified.",
+          "Previously unresolved capital punishment and prison labour policy remain unchanged."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Dual nationality, mixed-ancestry classification, species-specific legal adulthood, statutory residence periods and detailed eligibility, historical adoption dates and procedural implementation remain unspecified.",
+        "Previously unresolved capital punishment and prison labour policy remain unchanged."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; institutional provisions and historical qualifications already clear."
+    },
+    {
+      "id": "archonian-civilian-government",
+      "path": "src/content/articles/archonian-civilian-government.md",
+      "baselineBlob": "e690d576ad86ef3fc806875932dd9028ecb102c8",
+      "passages": [
+        {
+          "before": "The Department of Justice is responsible for legal administration, prosecution and correctional institutions rather than adjudication. The [Archonian Correctional Service]",
+          "after": "The Department of Justice is responsible for legal administration, prosecution and correctional institutions rather than adjudication.\n\nThe [Archonian Correctional Service]",
+          "originalLine": 94,
+          "rationale": "Break dense institutional prose into readable paragraphs; unchanged sentence wording.",
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "individual case outcomes. The independent [Archonian judiciary]",
+          "after": "individual case outcomes.\n\nThe independent [Archonian judiciary]",
+          "originalLine": 94,
+          "rationale": "Break dense institutional prose into readable paragraphs; unchanged sentence wording.",
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "pursue balanced representation. Criminal trials employ",
+          "after": "pursue balanced representation.\n\nCriminal trials employ",
+          "originalLine": 94,
+          "rationale": "Break dense institutional prose into readable paragraphs; unchanged sentence wording.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-civil-service",
+          "archon-sphere",
+          "matriarch-council",
+          "archon-general-headquarters",
+          "great-settlement",
+          "archonian-constabulary",
+          "directorate-of-state-intelligence",
+          "archonian-territorial-government",
+          "archonian-judiciary",
+          "judicial-appointments-commission",
+          "archonian-public-prosecution-service",
+          "archonian-correctional-service",
+          "constitutional-rights-of-the-archon-sphere",
+          "archonian-citizenship-and-legal-identity",
+          "archonian-public-finance",
+          "archonian-diplomatic-service",
+          "archonian-commerce-and-labour",
+          "archonian-agriculture-and-resources",
+          "archonian-public-infrastructure",
+          "archonian-education-system",
+          "archonian-healthcare-and-welfare",
+          "archonian-research-institutions",
+          "archonian-economic-governance",
+          "archonian-reserve-bank",
+          "archonian-taxation-and-revenue",
+          "archonian-public-debt-and-expenditure",
+          "archonian-labour-and-employment",
+          "archonian-social-welfare",
+          "archonian-postal-and-courier-services",
+          "archonian-civilian-aux-infrastructure"
+        ],
+        "workPackage": "AS02.14.4 — civilian government and civil service",
+        "sources": [
+          {
+            "source": "Author approval, AS02.14.4",
+            "decision": "Proceed with proposed civilian government: Council policy, Archon executive coordination, Executive Secretariat under Chief Secretary, eleven departments, professional Departmental Secretaries distinct from serving councillors, senior appointments on Archon recommendation and Council approval, permanent merit-oriented Civil Service; no separate Defence Department; GHQ retains constitutional position."
+          },
+          {
+            "source": "Author approval, AS02.16.1",
+            "decision": "Option B: independent unified national judiciary, culminating in a Supreme Court with ordinary appellate and constitutional interpretation authority, supported by Territorial Courts of Appeal, District Courts and Municipal Courts; judicial review of government action and enforcement of constitutional protections. Adjudication remains distinct from executive legal administration, prosecution and corrections."
+          },
+          {
+            "source": "Author approval, AS02.16.2",
+            "decision": "Option C: independent Judicial Appointments Commission assesses candidates and maintains professional standards; directly appoints Municipal, District and Territorial Court of Appeal judges; nominates Supreme Court judges for Matriarch Council confirmation. Neither Archon nor Council may direct individual cases; judges cannot be dismissed solely for politically inconvenient rulings; formal judicial disciplinary proceedings for misconduct."
+          },
+          {
+            "source": "Author approval, AS02.16.4",
+            "decision": "Option C: Supreme Court comprises fifteen judges with three seats (20%) for each of the five recognised racial communities: Humans, Ordinary Elves, High Elves, Dwarves and Gnomes. All judges have equal judicial authority and are not racial or political delegates. Subordinate judicial appointments are merit-based without mandatory numerical quotas, with an institutional commitment towards balanced representation. Judicial Appointments Commission must include all five communities; exact membership remains open."
+          },
+          {
+            "source": "Author approval, AS02.16.5",
+            "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
+          },
+          {
+            "source": "Author approval, AS02.17.1",
+            "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
+          },
+          {
+            "source": "Author approval, AS02.17.2",
+            "decision": "Option C: Director of Public Prosecutions is a protected senior constitutional civilian appointment, not judiciary. Department of Justice professional assessment and recommendation, Archon nomination, Council confirmation 80/120; eight-year non-renewable term, all recognised communities eligible, qualifications and experience, no concurrent political office. Removal for established misconduct or permanent incapacity, not political disagreement; no unilateral dismissal by Archon or Secretary. Prosecutors assess incriminating and exculpatory evidence, no proceedings solely on political instructions, lawful judicial review. Director submits institutional performance and administrative reports to Department and Council, neither may dictate individual case outcomes."
+          },
+          {
+            "source": "Author approval, AS02.17.3",
+            "decision": "Option A: professional judicial adjudication for criminal trials; qualified judges determine guilt and impose lawful sentences, without citizen juries. General safeguards applicable regardless of trial model retained: presumption of innocence, prosecution burden of proof beyond reasonable doubt, legal representation, examination and challenge of evidence, silence not itself establishing guilt, protection against coerced confessions, lawful appellate proceedings. Proposed mixed and jury-based systems, jury composition and jury voting thresholds not adopted."
+          },
+          {
+            "source": "Author approval, AS02.17.4",
+            "decision": "Option C: uniform statutory sentencing framework for all races, with relevant individual circumstances and practical severity considered within statutory limits. Race alone cannot aggravate or mitigate; no separate race-based sentencing tables. Objectives: accountability, public protection, deterrence, rehabilitation, restitution. Categories: judicial reprimand, financial penalty, restitution order, compulsory community service, supervised release, fixed-term imprisonment, life imprisonment. Judges provide reasons; lawful appeal; neither prosecutors nor correctional authorities independently increase judicial sentences."
+          },
+          {
+            "source": "Author approval, AS02.17.5",
+            "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
+          },
+          {
+            "source": "Author approval, consolidated AS02.17 completion package; recoverable AS02.17.6 Option C proposal",
+            "decision": "Judicially authorised conditional release: professional Parole Review Board within ACS assesses and recommends; court retains final authority. Eligibility considerations: minimum custody, conduct, rehabilitation, public safety, reintegration prospects, victim representations; eligibility does not guarantee release. Conditional liberty under ACS supervision, lawful proportionate individual conditions, judicial determination of violations and possible revocation, no race-alone eligibility determination or administrative sentence extension. Preserve prior approved criminal justice framework."
+          },
+          {
+            "source": "Author approval, consolidated AS02.18 constitutional rights package",
+            "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+          },
+          {
+            "source": "Author approval, consolidated AS02.19 Option C",
+            "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+          },
+          {
+            "source": "Author approval, consolidated AS02.21 civilian institutions package",
+            "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+          },
+          {
+            "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+            "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+          },
+          {
+            "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+            "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+          },
+          {
+            "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+            "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+          },
+          {
+            "source": "Author approval of consolidated AS06.8 communications and civilian infrastructure, Option C",
+            "decision": "Nationally coordinated mixed-ownership infrastructure; six communications modes, eight civilian Aux applications and seven technological limits, national postal service under Home Affairs with six service categories, wired telephone networks, six civilian radio uses, eight civil engineering categories, eight municipal responsibilities, four settlement types, six regional priorities, six resilience principles and nine institutional responsibilities. No military Aux connection, new magical capabilities, monopoly, universal access, independent municipal police or additional principal department."
+          }
+        ],
+        "withheld": [
+          "Founding dates and historical evolution of departments, specific statutory appointments and dismissal rules, civil service grades and compensation, exact disciplinary and equality oversight mechanisms, municipal jurisdiction, judiciary and police organisation remain open."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Founding dates and historical evolution of departments, specific statutory appointments and dismissal rules, civil service grades and compensation, exact disciplinary and equality oversight mechanisms, municipal jurisdiction, judiciary and police organisation remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose and paragraph structure only; constitutional authority, quotas, thresholds, rights and institutional qualifications preserved."
+    },
+    {
+      "id": "archonian-electoral-system",
+      "path": "src/content/articles/archonian-electoral-system.md",
+      "baselineBlob": "933e1c84a570e50d5a7690d0c1f84c7f06fbc363",
+      "passages": [
+        {
+          "before": "with the indicated fixed allocations.",
+          "after": "according to the fixed allocations above.",
+          "originalLine": 40,
+          "rationale": "Encyclopaedic phrasing; preserve legal distinctions and qualifications.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "matriarch-council",
+          "archon-sphere",
+          "great-settlement",
+          "imperial-assembly-of-arkos",
+          "archonian-territorial-government",
+          "constitutional-rights-of-the-archon-sphere",
+          "archonian-citizenship-and-legal-identity"
+        ],
+        "workPackage": "AS02.14.3 — electoral and Council constitutional framework",
+        "sources": [
+          {
+            "source": "Author instruction, AS02.14.3",
+            "decision": "Fill in the remaining constitutional details and proceed. Delegated implementation of previously proposed exact ratios, distinct Elven constituencies and mixed representation."
+          },
+          {
+            "source": "Editorial constitutional design under delegated authority",
+            "decision": "120 ordinary seats; 80 territorial and 40 community; 30:25:15:15:15 with both category allocations exact; two votes, independent electoral commission, four-year renewable Council terms, equal vote, no hereditary or separate institutional seats, gender-neutral Matriarch title. Archon separately elected by 80 ordinary votes, twelve-year term renewable once consecutively, no ordinary/casting vote or unilateral veto, coordinates implementation. Quorum 80 with half each community; ordinary 61, war and amendments 80; representation amendments also majority of each community."
+          },
+          {
+            "source": "Author approval, consolidated AS02.18 constitutional rights package",
+            "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+          },
+          {
+            "source": "Author approval, consolidated AS02.19 Option C",
+            "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+          }
+        ],
+        "withheld": [
+          "Actual district boundaries, election age, ballot/counting procedures, mixed-ancestry registration adjudication, commission appointment, removal and acting succession, judicial review and detailed executive organisation, Tekan's accession procedure and tenure, and precise historical implementation dates remain open. No claim that every procedural detail operated unchanged since 852."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Actual district boundaries, election age, ballot/counting procedures, mixed-ancestry registration adjudication, commission appointment, removal and acting succession, judicial review and detailed executive organisation, Tekan's accession procedure and tenure, and precise historical implementation dates remain open. No claim that every procedural detail operated unchanged since 852."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose and paragraph structure only; constitutional authority, quotas, thresholds, rights and institutional qualifications preserved."
+    },
+    {
+      "id": "matriarch-council",
+      "path": "src/content/articles/matriarch-council.md",
+      "baselineBlob": "ea7fdceba11e4add85c6baac0dda9a89c14ddcb4",
+      "passages": [
+        {
+          "before": "authorisation of war. The [civilian government]",
+          "after": "authorisation of war.\n\nThe [civilian government]",
+          "originalLine": 57,
+          "rationale": "Break dense institutional prose into readable paragraphs; unchanged sentence wording.",
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "not the serving Council. The Council authorises temporary emergency powers",
+          "after": "not the serving Council.\n\nThe Council authorises temporary emergency powers",
+          "originalLine": 57,
+          "rationale": "Break dense institutional prose into readable paragraphs; unchanged sentence wording.",
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "from that of the Council, and judges do not act as community delegates. The [Judicial Appointments Commission]",
+          "after": "from that of the Council, and judges do not act as community delegates.\n\nThe [Judicial Appointments Commission]",
+          "originalLine": 67,
+          "rationale": "Break dense institutional prose into readable paragraphs; unchanged sentence wording.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "great-settlement",
+          "government-of-arkos",
+          "imperial-assembly-of-arkos",
+          "arkosian-revolutionary-council",
+          "archonian-electoral-system",
+          "archonian-civilian-government",
+          "archonian-civil-service",
+          "archonian-constabulary",
+          "directorate-of-state-intelligence",
+          "archonian-judiciary",
+          "judicial-appointments-commission",
+          "independent-judicial-disciplinary-tribunal",
+          "archonian-public-prosecution-service",
+          "constitutional-rights-of-the-archon-sphere",
+          "archonian-public-finance"
+        ],
+        "workPackage": "AS02.14.2 — mixed representation and mandatory ratios",
+        "sources": [
+          {
+            "source": "Author approval, AS02.14.2",
+            "decision": "Option C, mixed territorial and community representation, with strict racial ratios to be abided by."
+          },
+          {
+            "source": "Published Archon Sphere article and master chronology",
+            "decision": "Council established with Sphere in 852; represents Elves, Humans, Dwarves and Gnomes; female High Elven Archon presides; Council authorises war and resources."
+          },
+          {
+            "source": "Author instruction, AS02.14.3",
+            "decision": "Fill in the remaining constitutional details and proceed. Delegated implementation of previously proposed exact ratios, distinct Elven constituencies and mixed representation."
+          },
+          {
+            "source": "Editorial constitutional design under delegated authority",
+            "decision": "120 ordinary seats; 80 territorial and 40 community; 30:25:15:15:15 with both category allocations exact; two votes, independent electoral commission, four-year renewable Council terms, equal vote, no hereditary or separate institutional seats, gender-neutral Matriarch title. Archon separately elected by 80 ordinary votes, twelve-year term renewable once consecutively, no ordinary/casting vote or unilateral veto, coordinates implementation. Quorum 80 with half each community; ordinary 61, war and amendments 80; representation amendments also majority of each community."
+          },
+          {
+            "source": "Author approval, AS02.14.4",
+            "decision": "Proceed with proposed civilian government: Council policy, Archon executive coordination, Executive Secretariat under Chief Secretary, eleven departments, professional Departmental Secretaries distinct from serving councillors, senior appointments on Archon recommendation and Council approval, permanent merit-oriented Civil Service; no separate Defence Department; GHQ retains constitutional position."
+          },
+          {
+            "source": "Author approval, AS02.16.1",
+            "decision": "Option B: independent unified national judiciary, culminating in a Supreme Court with ordinary appellate and constitutional interpretation authority, supported by Territorial Courts of Appeal, District Courts and Municipal Courts; judicial review of government action and enforcement of constitutional protections. Adjudication remains distinct from executive legal administration, prosecution and corrections."
+          },
+          {
+            "source": "Author approval, AS02.16.2",
+            "decision": "Option C: independent Judicial Appointments Commission assesses candidates and maintains professional standards; directly appoints Municipal, District and Territorial Court of Appeal judges; nominates Supreme Court judges for Matriarch Council confirmation. Neither Archon nor Council may direct individual cases; judges cannot be dismissed solely for politically inconvenient rulings; formal judicial disciplinary proceedings for misconduct."
+          },
+          {
+            "source": "Author approval, AS02.16.3",
+            "decision": "Option C: mixed professional judicial tenure. Municipal, District and Territorial Court of Appeal judges hold continuing professional appointments, may advance and retire according to professional circumstances. Supreme Court judges serve a single twelve-year non-renewable term regardless of race or natural lifespan; former Supreme Court judges may return to subordinate judicial service, legal scholarship or retirement."
+          },
+          {
+            "source": "Author approval, AS02.16.4",
+            "decision": "Option C: Supreme Court comprises fifteen judges with three seats (20%) for each of the five recognised racial communities: Humans, Ordinary Elves, High Elves, Dwarves and Gnomes. All judges have equal judicial authority and are not racial or political delegates. Subordinate judicial appointments are merit-based without mandatory numerical quotas, with an institutional commitment towards balanced representation. Judicial Appointments Commission must include all five communities; exact membership remains open."
+          },
+          {
+            "source": "Author approval, AS02.16.5",
+            "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
+          },
+          {
+            "source": "Author approval, AS02.16.6",
+            "decision": "Option C: distributed nomination and constitutional confirmation of judicial commissioners. Judiciary nominates five, legal associations five, academic institutions three, civic organisations two. Eligibility review ensures simultaneous professional and racial allocations. Confirmation requires at least 80 affirmative votes from 120 authorised Council seats. Council cannot substitute candidates; rejected nominations return to nominating institutions. Commissioners serve in their individual professional capacity and cannot be recalled at discretion by Council or nominating institutions."
+          },
+          {
+            "source": "Author approval, AS02.16.7",
+            "decision": "Option C: Commission internally elects Chief and Deputy Chief Commissioners from existing fifteen members, three-year leadership terms within six-year non-renewable membership, different racial communities, one vote each and no casting vote. Ordinary administrative decisions require 8 of 15; subordinate judicial appointments/promotions, Supreme Court nominations, serious misconduct referrals and leadership elections require 10 of 15. Quorum ten eligible commissioners including at least one from each of five recognised communities; recusals and vacancies do not reduce thresholds. Permanent non-voting Secretariat handles records, examinations, applications and correspondence; Chief coordinates without unilateral appointment authority."
+          },
+          {
+            "source": "Author approval, AS02.16.8",
+            "decision": "Option C: unified Supreme Court uses rotating five-judge appellate panels, one judge from each recognised racial community, with at least three affirmative votes for judgment; constitutional interpretation in plenary with quorum ten eligible judges including all five communities, at least eight affirmative votes for plenary judgment and ten to invalidate unconstitutional legislation. Chief Justice and Deputy Chief Justice elected internally by at least ten of fifteen judges, four-year leadership terms within existing twelve-year judicial appointments, different communities, equal voting weight and no casting vote. Chief presides and coordinates administration; Deputy assists and presides when necessary. Majority, concurring and dissenting opinions permitted; no direction of other judges' rulings by Chief or Council."
+          },
+          {
+            "source": "Author approval, AS02.16.9",
+            "decision": "Option C: Independent Judicial Disciplinary Tribunal convened for serious judicial misconduct allegations; Commission investigates and refers by at least 10/15 votes; tribunal hears evidence and determines allegations independently. Binding disciplinary decisions for subordinate judges; Supreme Court removal requires prior tribunal determination and removal recommendation and at least 80/120 Council votes. Council cannot remove independently. Grounds: corruption, bribery or deliberate abuse of office; serious criminal misconduct; persistent and wilful violation of judicial obligations; permanent incapacity. Unpopular judgments, political disagreement or rulings against government are not grounds. Supreme Court nomination 10/15 Commission votes and confirmation 80/120 Council votes."
+          },
+          {
+            "source": "Author approval, AS02.16.10",
+            "decision": "Option C: permanent administrative Tribunal Registry maintaining independent roster of qualified former judges and legal professionals; convened five-member panels with one adjudicator from each recognised racial community, random selection from eligible roster members subject to conflicts. Ordinary determinations require 3/5 votes; removal or recommendation requires 4/5. Political officeholders, serving Judicial Commissioners and investigators involved in case ineligible. Accused judges have right to legal representation, examination of evidence and opportunity to respond. Registry cannot determine disciplinary outcomes. Prior Commission referral, binding subordinate discipline and Supreme Court removal safeguards retained."
+          },
+          {
+            "source": "Author approval, AS02.17.2",
+            "decision": "Option C: Director of Public Prosecutions is a protected senior constitutional civilian appointment, not judiciary. Department of Justice professional assessment and recommendation, Archon nomination, Council confirmation 80/120; eight-year non-renewable term, all recognised communities eligible, qualifications and experience, no concurrent political office. Removal for established misconduct or permanent incapacity, not political disagreement; no unilateral dismissal by Archon or Secretary. Prosecutors assess incriminating and exculpatory evidence, no proceedings solely on political instructions, lawful judicial review. Director submits institutional performance and administrative reports to Department and Council, neither may dictate individual case outcomes."
+          },
+          {
+            "source": "Author approval, consolidated AS02.18 constitutional rights package",
+            "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+          },
+          {
+            "source": "Author approval, consolidated AS02.21 civilian institutions package",
+            "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+          }
+        ],
+        "withheld": [
+          "Actual district boundaries, election age, ballot/counting procedures, mixed-ancestry registration adjudication, commission appointment, removal and acting succession, judicial review and detailed executive organisation, Tekan's accession procedure and tenure, and precise historical implementation dates remain open. No claim that every procedural detail operated unchanged since 852."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Actual district boundaries, election age, ballot/counting procedures, mixed-ancestry registration adjudication, commission appointment, removal and acting succession, judicial review and detailed executive organisation, Tekan's accession procedure and tenure, and precise historical implementation dates remain open. No claim that every procedural detail operated unchanged since 852."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose and paragraph structure only; constitutional authority, quotas, thresholds, rights and institutional qualifications preserved."
+    },
+    {
+      "id": "constitutional-rights-of-the-archon-sphere",
+      "path": "src/content/articles/constitutional-rights-of-the-archon-sphere.md",
+      "baselineBlob": "459b81730b9a97dc563bba5bd4b7c43c330739fd",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "matriarch-council",
+          "archonian-judiciary",
+          "archonian-civilian-government",
+          "archonian-constabulary",
+          "directorate-of-state-intelligence",
+          "great-settlement",
+          "archonian-electoral-system",
+          "judicial-appointments-commission",
+          "archonian-citizenship-and-legal-identity",
+          "archonian-military-justice",
+          "archonian-religion",
+          "archonian-mass-media-and-journalism",
+          "archonian-contemporary-social-tensions",
+          "archonian-civilian-associations",
+          "archonian-employment-standards",
+          "archonian-industrial-relations"
+        ],
+        "workPackage": "AS02.18 — constitutional rights and civil liberties",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS02.18 constitutional rights package",
+            "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+          },
+          {
+            "source": "Author approval, consolidated AS02.19 Option C",
+            "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+          },
+          {
+            "source": "Author approval, consolidated AS02.20 Option C",
+            "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
+          },
+          {
+            "source": "Author approval, consolidated AS05.3 religion, faith and civilian worship, Option C",
+            "decision": "Religiously plural constitutional state with no official religion; religious institutions independent of political authority, permitted to cooperate in healthcare, education and welfare. World Tree Worship, Paradisian Pantheon, Gorgonian Faith, Seleminism, minority Church of the One-Eyed Serpent and other beliefs including nonaffiliation; no national majority or demographic allocation; Archon not automatically religious leader. Dwarven and Gnomish traditions deferred; Mermaid traditions do not establish a sixth constitutional community. Existing Faith Magic and constitutional protections retained."
+          },
+          {
+            "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
+            "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+          },
+          {
+            "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
+            "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+          },
+          {
+            "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+            "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+          }
+        ],
+        "withheld": [
+          "Precise adoption dates, emergency declaration and renewal vote thresholds and duration, detailed statutory limits and procedures, individual remedy implementation, citizenship eligibility and legal identity, military justice, capital punishment and prison labour policy remain unresolved. Arbitrary execution prohibition does not determine the separate unresolved question of judicial capital punishment."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Precise adoption dates, emergency declaration and renewal vote thresholds and duration, detailed statutory limits and procedures, individual remedy implementation, citizenship eligibility and legal identity, military justice, capital punishment and prison labour policy remain unresolved. Arbitrary execution prohibition does not determine the separate unresolved question of judicial capital punishment."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; institutional provisions and historical qualifications already clear."
+    },
+    {
+      "id": "archonian-territorial-government",
+      "path": "src/content/articles/archonian-territorial-government.md",
+      "baselineBlob": "4c46c690d7d998830d4b9bc4d230f31a7d8309e8",
+      "passages": [
+        {
+          "before": "The precise dates and stages of territorial reforms remain open.",
+          "after": "The precise dates and stages of territorial reforms remain unspecified.",
+          "originalLine": 32,
+          "rationale": "Encyclopaedic phrasing; preserve legal distinctions and qualifications.",
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "their relationship has not yet been established.",
+          "after": "their relationship is not established.",
+          "originalLine": 46,
+          "rationale": "Encyclopaedic phrasing; preserve legal distinctions and qualifications.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archon-territories",
+          "archonian-civilian-government",
+          "arkosian-settlements-and-urban-society",
+          "fornstein",
+          "archonian-constabulary",
+          "archonian-electoral-system",
+          "archonian-judiciary",
+          "archonian-citizenship-and-legal-identity",
+          "archonian-public-infrastructure",
+          "archonian-municipal-services",
+          "archonian-urban-planning-and-development"
+        ],
+        "workPackage": "AS02.15.1 — mixed territorial government",
+        "sources": [
+          {
+            "source": "Author approval, AS02.15.1",
+            "decision": "Option C: mixed territorial government with elected assemblies and nationally appointed professional administrators overseeing implementation, legal compliance and coordination; general territorial, district and municipal framework without independent territorial sovereignty."
+          },
+          {
+            "source": "Author approval, AS02.15.2",
+            "decision": "Option C: regional demographic representation with guaranteed minimum representation for qualifying minority communities, rather than national uniform ratios."
+          },
+          {
+            "source": "Author approval, AS02.15.3",
+            "decision": "Fornstein constitutes a National Capital Territory, directly answerable to national government, with its own elected municipal council."
+          },
+          {
+            "source": "Author approval, AS02.16.1",
+            "decision": "Option B: independent unified national judiciary, culminating in a Supreme Court with ordinary appellate and constitutional interpretation authority, supported by Territorial Courts of Appeal, District Courts and Municipal Courts; judicial review of government action and enforcement of constitutional protections. Adjudication remains distinct from executive legal administration, prosecution and corrections."
+          },
+          {
+            "source": "Author approval, consolidated AS02.19 Option C",
+            "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+          },
+          {
+            "source": "Author approval, consolidated AS02.21 civilian institutions package",
+            "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+          },
+          {
+            "source": "Author approval, AS04.1 regional geography framework",
+            "decision": "Five descriptive geographical and socioeconomic regions: northern frontier, central heartland, western waterways, eastern highlands and southern territories, with approved characteristics. Fornstein treated separately as National Capital Territory. Settlement development covers the capital, former Castle cities, industrial settlements and rural communities; no fixed administrative territories, new borders, exact city positions or population figures inferred."
+          },
+          {
+            "source": "Author approval of consolidated AS06.8 communications and civilian infrastructure, Option C",
+            "decision": "Nationally coordinated mixed-ownership infrastructure; six communications modes, eight civilian Aux applications and seven technological limits, national postal service under Home Affairs with six service categories, wired telephone networks, six civilian radio uses, eight civil engineering categories, eight municipal responsibilities, four settlement types, six regional priorities, six resilience principles and nine institutional responsibilities. No military Aux connection, new magical capabilities, monopoly, universal access, independent municipal police or additional principal department."
+          }
+        ],
+        "withheld": [
+          "Exact qualifying thresholds and seat formula, regional census/review arrangements, specific territorial and municipal appointments, fiscal and legislative powers, capital boundaries, special-status establishment date, municipal electoral rules, police liaison and judicial framework remain open. No invented demographic statistics or atlas changes."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact qualifying thresholds and seat formula, regional census/review arrangements, specific territorial and municipal appointments, fiscal and legislative powers, capital boundaries, special-status establishment date, municipal electoral rules, police liaison and judicial framework remain open. No invented demographic statistics or atlas changes."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose and paragraph structure only; constitutional authority, quotas, thresholds, rights and institutional qualifications preserved."
+    },
+    {
+      "id": "archonian-civil-service",
+      "path": "src/content/articles/archonian-civil-service.md",
+      "baselineBlob": "02350b169dd9e405e6dccb4488554348ef2b4277",
+      "passages": [
+        {
+          "before": "oversight bodies and recruitment statistics remain open.",
+          "after": "oversight bodies and recruitment statistics remain unspecified.",
+          "originalLine": 38,
+          "rationale": "Encyclopaedic phrasing; preserve legal distinctions and qualifications.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-civilian-government",
+          "arkosian-imperial-civil-service",
+          "archon-sphere",
+          "matriarch-council",
+          "archonian-constabulary",
+          "archonian-diplomatic-service"
+        ],
+        "workPackage": "AS02.14.4 — civilian government and civil service",
+        "sources": [
+          {
+            "source": "Author approval, AS02.14.4",
+            "decision": "Proceed with proposed civilian government: Council policy, Archon executive coordination, Executive Secretariat under Chief Secretary, eleven departments, professional Departmental Secretaries distinct from serving councillors, senior appointments on Archon recommendation and Council approval, permanent merit-oriented Civil Service; no separate Defence Department; GHQ retains constitutional position."
+          },
+          {
+            "source": "Author approval, consolidated AS02.21 civilian institutions package",
+            "decision": "Eight approved civilian institutional codices: Treasury fiscal administration and auditing under Council budget authority; professional diplomatic service; mixed market economy and employment protections; civilian agriculture and resource conservation respecting mana constraints; public infrastructure coordinated nationally and territorially with private contractors; mixed education respecting racial maturation; mixed healthcare, complementary conventional and magical healing and social welfare; coordinated plural scientific and magical research. Existing eleven departments and GHQ authority preserved."
+          }
+        ],
+        "withheld": [
+          "Founding dates and historical evolution of departments, specific statutory appointments and dismissal rules, civil service grades and compensation, exact disciplinary and equality oversight mechanisms, municipal jurisdiction, judiciary and police organisation remain open."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Founding dates and historical evolution of departments, specific statutory appointments and dismissal rules, civil service grades and compensation, exact disciplinary and equality oversight mechanisms, municipal jurisdiction, judiciary and police organisation remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose and paragraph structure only; constitutional authority, quotas, thresholds, rights and institutional qualifications preserved."
+    },
+    {
+      "id": "council-of-city-elders",
+      "path": "src/content/articles/council-of-city-elders.md",
+      "baselineBlob": "7a22966dee637f9c0f95ad95bb680d179d2664c2",
+      "passages": [],
+      "originalHistoricalReferences": [
+        {
+          "date": "6300–6000 B.A.",
+          "title": "The First Reconstructed Dwarven Cities",
+          "id": "event-007"
+        },
+        {
+          "date": "5400–5000 B.A.",
+          "title": "The Consolidation of Early Political Institutions",
+          "id": "event-011"
+        },
+        {
+          "date": "4500 B.A.",
+          "title": "The Expansion of the Council of City Elders",
+          "id": "event-015"
+        },
+        {
+          "date": "126–174 A.Di.",
+          "title": "The Expansion of Inter-City Commerce",
+          "id": "event-068"
+        },
+        {
+          "date": "592–648 A.Di.",
+          "title": "The Standardisation of Dwarven Engineering",
+          "id": "event-094"
+        },
+        {
+          "date": "864–913 A.Di.",
+          "title": "The Expansion of Dwarven Passenger Railways",
+          "id": "event-118"
+        },
+        {
+          "date": "1249 A.Di.",
+          "title": "The Council on Explosive Safety",
+          "id": "event-137"
+        },
+        {
+          "date": "1593 A.Di.",
+          "title": "The Expansion of Military Industrial Contracts",
+          "id": "event-164"
+        },
+        {
+          "date": "1644 A.Di.",
+          "title": "The Council of Commercial Neutrality",
+          "id": "event-178"
+        },
+        {
+          "date": "1754 A.Di.",
+          "title": "The Council of Industrial Cooperation",
+          "id": "event-194"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [
+        "event-015"
+      ],
+      "withheld": [
+        "Exact date of earliest inter-city deliberations unspecified. No universal policy concerning foreign residents, trade or military neutrality inferred. Voluntary attendance and situational compliance remain distinct."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; institutional provisions and historical qualifications already clear."
+    }
+  ],
+  "consistencyReview": [
+    {
+      "topic": "Constitutional and administrative distinctions",
+      "assessment": "Council 120 seats, fixed ratios, separate Archon office, independent judiciary, JAC and tribunal, prosecution independence, differentiated civil service and policing representation, Dwarven city-state autonomy retained. No legal powers, thresholds, eligibility or historical dates altered."
+    }
+  ],
+  "limitations": "Original provenance ledgers retained; full original transcripts not independently recovered. No Phase V source record or immutable presentation pilot edited. Consolidated exact-head CI and risk-based rendered acceptance required.",
+  "acceptance": {
+    "head": "20eda2ece634013074275571207597ab9c64820a",
+    "ci": 405,
+    "runId": 48956491781,
+    "visualArtifactId": 16609188951,
+    "screenshots": 64,
+    "directlyInspected": 4,
+    "articles": 8,
+    "automatedBrowserChecks": "passed",
+    "sampledArticles": [
+      "matriarch-council",
+      "archonian-civilian-government"
+    ],
+    "note": "Accepted under authorised consolidated risk-based sampling; all cohort articles automatically validated. Shared evidence and sampling limitations documented in consolidated batch record."
+  }
+}

@@ -16,7 +16,7 @@ related:
   - archon-military-watercraft
   - archon-maritime-forces
 ---
-The **V-04 Waypost** was an inland vessel of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/), associated with [Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/). Its visual identity is characterised by open working deck, small sheltered helm.
+The **V-04 Waypost** was an inland vessel of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/), associated with [Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/). Its visual identity is characterised by an open working deck and a small sheltered helm.
 
 ## Development and service
 

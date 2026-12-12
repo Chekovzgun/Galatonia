@@ -22,4 +22,4 @@ Renn is a contemporary member of the Archon Armed Forces. In 1758 A.Di., she con
 
 Renn received the Silver Lantern for exceptional service in preserving life. Her distinction demonstrates that military recognition extends to professional service outside wartime combat and is not limited to commissioned officers. The award conferred no automatic promotion. The location and particulars of the accident are not specified.
 
-See [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/) for the associated formation, equipment or honours tradition. The figure forms part of the selected collection of [Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/).
+See [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/) for the wider honours system. The figure forms part of the selected collection of [Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/).

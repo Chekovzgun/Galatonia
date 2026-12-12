@@ -58,7 +58,7 @@ Mermaid religion is traditionally understood through personal belief and intenti
 
 The Church also attracted Human adherents, including members of the [Sofogos](/Galatonia/articles/sofogos/) population. It represents a religious connection between Human and Mermaid communities despite their historical conflicts and differing political circumstances.
 
-The Church is a syncretic religious tradition associated with both peoples.
+The Church is a syncretic tradition shared by both peoples.
 
 The shared religion did not necessarily establish political cooperation, social equality or a common allegiance among its followers. Religious affiliation is distinct from ethnicity, nationality and political status.
 
@@ -80,6 +80,6 @@ Roson, the Snake God of Fortune in the [Paradisian Pantheon](/Galatonia/articles
 
 ## Contemporary significance
 
-In 1762 A.Di., the Church of the One-Eyed Serpent remains part of the religious landscape of the Known World. Its historical association with both Human and Mermaid communities endures as a distinctive feature of the faith.
+In 1762 A.Di., the Church of the One-Eyed Serpent remains part of the religious landscape of the Known World. Its historical association with both Human and Mermaid communities remains a distinctive feature of the faith.
 
 Its mysterious emergence and cross-cultural following distinguish it from the older ancestral religious traditions.

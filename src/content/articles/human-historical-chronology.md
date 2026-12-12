@@ -55,7 +55,7 @@ related:
 ---
 The **Human Historical Chronology** traces the Great Human Diaspora, the Lumos, Paradisians and Sofogos ethnocultural communities, the League of Principalities, Algonia and Human communities within other political systems. The three ethnocultural communities are not sovereign nations.
 
-The entries are arranged by [historical era](/Galatonia/articles/historical-eras/), including events shared with other peoples. See the [historical timeline](/Galatonia/history/#timeline) for the broader chronology.
+The entries are arranged by [historical era](/Galatonia/articles/historical-eras/) and include events shared with other peoples. See the [historical timeline](/Galatonia/history/#timeline) for the broader chronology.
 
 ## I. The Age of Amalgamation
 

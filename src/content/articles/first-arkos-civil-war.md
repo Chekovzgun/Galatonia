@@ -27,7 +27,7 @@ The formation of a common [imperial government](/Galatonia/articles/government-o
 
 ## Character of the conflict
 
-The [First Arkos Civil War](/Galatonia/history/#event-082) arose from disputes over taxation, racial privilege and political authority. Competing aristocratic and territorial interests formed its principal political dimension, while the grievances of subordinate populations contributed to the conflict. It represented the unresolved struggle over the organisation of the newly unified Empire.
+The [First Arkos Civil War](/Galatonia/history/#event-082) arose from disputes over taxation, racial privilege and political authority. Competing aristocratic and territorial interests formed its principal political dimension, while the grievances of subordinate populations contributed to the conflict. The conflict reflected unresolved disputes over the organisation of the newly unified Empire.
 
 These interests did not necessarily constitute two coherent political camps. Opposition to particular imperial arrangements need not imply opposition to the existence of the Empire itself. The precise alignments of individual Great Clans, lesser Houses, civilian communities and military formations remain to be established.
 

@@ -74,7 +74,7 @@ Continuing officer education addresses leadership, administration, institutional
 
 The academy pathway carries a five-year service bond. Direct-entry officers completing military-sponsored further education incur an additional three years of bonded service. These contractual arrangements are described in [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/).
 
-Further accounts of the career system are provided in [Archon Enlisted Career Progression](/Galatonia/articles/archon-enlisted-career-progression/) and [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/). The [Archon Land Forces Training Establishments](/Galatonia/articles/archon-land-forces-training-establishments/) complement the existing maritime and aviation educational arrangements.
+Further accounts of the career system appear in [Archon Enlisted Career Progression](/Galatonia/articles/archon-enlisted-career-progression/) and [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/). The [Archon Land Forces Training Establishments](/Galatonia/articles/archon-land-forces-training-establishments/) complement the existing maritime and aviation educational arrangements.
 
 ## Continuing professional development
 

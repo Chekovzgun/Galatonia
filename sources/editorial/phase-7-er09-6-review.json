@@ -1,0 +1,622 @@
+{
+  "package": "ER09.6",
+  "option": "C",
+  "parent": "afa7a55792982aac8d20dfd56dc777468c4c889f",
+  "approvedScope": [
+    "archonian-constabulary",
+    "archonian-correctional-service",
+    "archonian-judiciary",
+    "archonian-public-prosecution-service",
+    "directorate-of-state-intelligence",
+    "independent-judicial-disciplinary-tribunal",
+    "judicial-appointments-commission"
+  ],
+  "articleCount": 7,
+  "articlesEdited": 6,
+  "passageCount": 9,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 0,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "archonian-constabulary",
+      "path": "src/content/articles/archonian-constabulary.md",
+      "baselineBlob": "189aab9d7c43800c902994e4d14b1768e7e6e7f4",
+      "passages": [
+        {
+          "before": "Its actual composition is constrained by the willingness of individuals of different peoples to enter police service.",
+          "after": "Its actual composition depends on the willingness of individuals of different peoples to enter police service.",
+          "originalLine": 28,
+          "rationale": "Encyclopaedic phrasing; preserve legal distinctions and qualifications.",
+          "classification": "editorial expression only"
+        },
+        {
+          "before": " The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) is institutionally distinct from policing and prosecution.",
+          "after": "\n\nThe [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) is institutionally distinct from policing and prosecution.",
+          "originalLine": 40,
+          "rationale": "Break dense institutional prose into readable paragraphs; unchanged sentence wording.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-civilian-government",
+          "archonian-civil-service",
+          "matriarch-council",
+          "directorate-of-state-intelligence",
+          "archonian-territorial-government",
+          "archonian-judiciary",
+          "archonian-public-prosecution-service",
+          "archonian-correctional-service",
+          "constitutional-rights-of-the-archon-sphere"
+        ],
+        "workPackage": "AS02.14.6 — Constabulary identity and representation",
+        "sources": [
+          {
+            "source": "Author statement, AS02.14.6",
+            "decision": "Archonian Constabulary is the police institution; from inception it seeks a racial ratio, but applicant willingness constrains actual composition; Humans are numerous; it attempts to spread racial representation as much as possible."
+          },
+          {
+            "source": "Editorial interpretation and previously approved Home Affairs portfolio",
+            "decision": "Normalise dictated name 'Archon Ian Constabulary' to Archonian Constabulary; interpret spreading the ratio as distributing personnel across establishments, without inventing numerical targets, restrictions or command structure."
+          },
+          {
+            "source": "Author approval, AS02.14.7",
+            "decision": "Unified national Constabulary with decentralised regional commands rather than independent municipal forces."
+          },
+          {
+            "source": "Author approval, AS02.14.8–9",
+            "decision": "Option B: separate civilian intelligence organisation. Accepted Directorate of State Intelligence framework and foundation in response to First Loretician–Archon War, not immediate Great Settlement."
+          },
+          {
+            "source": "Author approval, AS02.16.1",
+            "decision": "Option B: independent unified national judiciary, culminating in a Supreme Court with ordinary appellate and constitutional interpretation authority, supported by Territorial Courts of Appeal, District Courts and Municipal Courts; judicial review of government action and enforcement of constitutional protections. Adjudication remains distinct from executive legal administration, prosecution and corrections."
+          },
+          {
+            "source": "Author approval, AS02.17.1",
+            "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
+          },
+          {
+            "source": "Author approval, AS02.17.3",
+            "decision": "Option A: professional judicial adjudication for criminal trials; qualified judges determine guilt and impose lawful sentences, without citizen juries. General safeguards applicable regardless of trial model retained: presumption of innocence, prosecution burden of proof beyond reasonable doubt, legal representation, examination and challenge of evidence, silence not itself establishing guilt, protection against coerced confessions, lawful appellate proceedings. Proposed mixed and jury-based systems, jury composition and jury voting thresholds not adopted."
+          },
+          {
+            "source": "Author approval, AS02.17.5",
+            "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
+          },
+          {
+            "source": "Author approval, consolidated AS02.18 constitutional rights package",
+            "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+          }
+        ],
+        "withheld": [
+          "Exact foundation date, historical stages, achieved demographics and numerical targets, local command details, ranks, powers, recruitment requirements and oversight remain open. National model and separation of intelligence now established."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact foundation date, historical stages, achieved demographics and numerical targets, local command details, ranks, powers, recruitment requirements and oversight remain open. National model and separation of intelligence now established."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose and paragraph structure only; constitutional authority, quotas, thresholds, rights and institutional qualifications preserved."
+    },
+    {
+      "id": "archonian-correctional-service",
+      "path": "src/content/articles/archonian-correctional-service.md",
+      "baselineBlob": "d72814aa31d0e61431919a787a67c3d46da74a12",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-judiciary",
+          "archonian-public-prosecution-service",
+          "archon-sphere",
+          "archonian-civilian-government",
+          "archonian-constabulary"
+        ],
+        "workPackage": "AS02.17.5 — differentiated national correctional establishment",
+        "sources": [
+          {
+            "source": "Author approval, AS02.17.5",
+            "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
+          },
+          {
+            "source": "Author approval, consolidated AS02.17 completion package; recoverable AS02.17.6 Option C proposal",
+            "decision": "Judicially authorised conditional release: professional Parole Review Board within ACS assesses and recommends; court retains final authority. Eligibility considerations: minimum custody, conduct, rehabilitation, public safety, reintegration prospects, victim representations; eligibility does not guarantee release. Conditional liberty under ACS supervision, lawful proportionate individual conditions, judicial determination of violations and possible revocation, no race-alone eligibility determination or administrative sentence extension. Preserve prior approved criminal justice framework."
+          }
+        ],
+        "withheld": [
+          "Precise parole eligibility periods, life imprisonment review, Board membership and revocation procedures, prison labour regulations, capital punishment, detailed oversight, Commissioner appointment and tenure, detailed staffing and security procedures, facility locations, foundation date and historical stages remain open."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Precise parole eligibility periods, life imprisonment review, Board membership and revocation procedures, prison labour regulations, capital punishment, detailed oversight, Commissioner appointment and tenure, detailed staffing and security procedures, facility locations, foundation date and historical stages remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; institutional provisions and historical qualifications already clear."
+    },
+    {
+      "id": "archonian-judiciary",
+      "path": "src/content/articles/archonian-judiciary.md",
+      "baselineBlob": "8b01490a3652c49d01c4188bd2ecf0e11ca46eb9",
+      "passages": [
+        {
+          "before": "Its geographic organisation exists alongside",
+          "after": "Its geographical organisation exists alongside",
+          "originalLine": 42,
+          "rationale": "Encyclopaedic phrasing; preserve legal distinctions and qualifications.",
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "The Commission's specific eligible nominating institutions",
+          "after": "The specific institutions eligible to nominate commissioners",
+          "originalLine": 170,
+          "rationale": "Encyclopaedic phrasing; preserve legal distinctions and qualifications.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "matriarch-council",
+          "archonian-civilian-government",
+          "archonian-territorial-government",
+          "archonian-constabulary",
+          "great-settlement",
+          "judicial-appointments-commission",
+          "independent-judicial-disciplinary-tribunal",
+          "archonian-public-prosecution-service",
+          "archonian-correctional-service",
+          "constitutional-rights-of-the-archon-sphere",
+          "archonian-citizenship-and-legal-identity",
+          "archonian-military-justice"
+        ],
+        "workPackage": "AS02.16.1 — independent unified judiciary",
+        "sources": [
+          {
+            "source": "Author approval, AS02.16.1",
+            "decision": "Option B: independent unified national judiciary, culminating in a Supreme Court with ordinary appellate and constitutional interpretation authority, supported by Territorial Courts of Appeal, District Courts and Municipal Courts; judicial review of government action and enforcement of constitutional protections. Adjudication remains distinct from executive legal administration, prosecution and corrections."
+          },
+          {
+            "source": "Author approval, AS02.16.2",
+            "decision": "Option C: independent Judicial Appointments Commission assesses candidates and maintains professional standards; directly appoints Municipal, District and Territorial Court of Appeal judges; nominates Supreme Court judges for Matriarch Council confirmation. Neither Archon nor Council may direct individual cases; judges cannot be dismissed solely for politically inconvenient rulings; formal judicial disciplinary proceedings for misconduct."
+          },
+          {
+            "source": "Author approval, AS02.16.3",
+            "decision": "Option C: mixed professional judicial tenure. Municipal, District and Territorial Court of Appeal judges hold continuing professional appointments, may advance and retire according to professional circumstances. Supreme Court judges serve a single twelve-year non-renewable term regardless of race or natural lifespan; former Supreme Court judges may return to subordinate judicial service, legal scholarship or retirement."
+          },
+          {
+            "source": "Author approval, AS02.16.4",
+            "decision": "Option C: Supreme Court comprises fifteen judges with three seats (20%) for each of the five recognised racial communities: Humans, Ordinary Elves, High Elves, Dwarves and Gnomes. All judges have equal judicial authority and are not racial or political delegates. Subordinate judicial appointments are merit-based without mandatory numerical quotas, with an institutional commitment towards balanced representation. Judicial Appointments Commission must include all five communities; exact membership remains open."
+          },
+          {
+            "source": "Author approval, AS02.16.5",
+            "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
+          },
+          {
+            "source": "Author approval, AS02.16.6",
+            "decision": "Option C: distributed nomination and constitutional confirmation of judicial commissioners. Judiciary nominates five, legal associations five, academic institutions three, civic organisations two. Eligibility review ensures simultaneous professional and racial allocations. Confirmation requires at least 80 affirmative votes from 120 authorised Council seats. Council cannot substitute candidates; rejected nominations return to nominating institutions. Commissioners serve in their individual professional capacity and cannot be recalled at discretion by Council or nominating institutions."
+          },
+          {
+            "source": "Author approval, AS02.16.7",
+            "decision": "Option C: Commission internally elects Chief and Deputy Chief Commissioners from existing fifteen members, three-year leadership terms within six-year non-renewable membership, different racial communities, one vote each and no casting vote. Ordinary administrative decisions require 8 of 15; subordinate judicial appointments/promotions, Supreme Court nominations, serious misconduct referrals and leadership elections require 10 of 15. Quorum ten eligible commissioners including at least one from each of five recognised communities; recusals and vacancies do not reduce thresholds. Permanent non-voting Secretariat handles records, examinations, applications and correspondence; Chief coordinates without unilateral appointment authority."
+          },
+          {
+            "source": "Author approval, AS02.16.8",
+            "decision": "Option C: unified Supreme Court uses rotating five-judge appellate panels, one judge from each recognised racial community, with at least three affirmative votes for judgment; constitutional interpretation in plenary with quorum ten eligible judges including all five communities, at least eight affirmative votes for plenary judgment and ten to invalidate unconstitutional legislation. Chief Justice and Deputy Chief Justice elected internally by at least ten of fifteen judges, four-year leadership terms within existing twelve-year judicial appointments, different communities, equal voting weight and no casting vote. Chief presides and coordinates administration; Deputy assists and presides when necessary. Majority, concurring and dissenting opinions permitted; no direction of other judges' rulings by Chief or Council."
+          },
+          {
+            "source": "Author approval, AS02.16.9",
+            "decision": "Option C: Independent Judicial Disciplinary Tribunal convened for serious judicial misconduct allegations; Commission investigates and refers by at least 10/15 votes; tribunal hears evidence and determines allegations independently. Binding disciplinary decisions for subordinate judges; Supreme Court removal requires prior tribunal determination and removal recommendation and at least 80/120 Council votes. Council cannot remove independently. Grounds: corruption, bribery or deliberate abuse of office; serious criminal misconduct; persistent and wilful violation of judicial obligations; permanent incapacity. Unpopular judgments, political disagreement or rulings against government are not grounds. Supreme Court nomination 10/15 Commission votes and confirmation 80/120 Council votes."
+          },
+          {
+            "source": "Author approval, AS02.16.10",
+            "decision": "Option C: permanent administrative Tribunal Registry maintaining independent roster of qualified former judges and legal professionals; convened five-member panels with one adjudicator from each recognised racial community, random selection from eligible roster members subject to conflicts. Ordinary determinations require 3/5 votes; removal or recommendation requires 4/5. Political officeholders, serving Judicial Commissioners and investigators involved in case ineligible. Accused judges have right to legal representation, examination of evidence and opportunity to respond. Registry cannot determine disciplinary outcomes. Prior Commission referral, binding subordinate discipline and Supreme Court removal safeguards retained."
+          },
+          {
+            "source": "Author approval, AS02.17.1",
+            "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
+          },
+          {
+            "source": "Author approval, AS02.17.2",
+            "decision": "Option C: Director of Public Prosecutions is a protected senior constitutional civilian appointment, not judiciary. Department of Justice professional assessment and recommendation, Archon nomination, Council confirmation 80/120; eight-year non-renewable term, all recognised communities eligible, qualifications and experience, no concurrent political office. Removal for established misconduct or permanent incapacity, not political disagreement; no unilateral dismissal by Archon or Secretary. Prosecutors assess incriminating and exculpatory evidence, no proceedings solely on political instructions, lawful judicial review. Director submits institutional performance and administrative reports to Department and Council, neither may dictate individual case outcomes."
+          },
+          {
+            "source": "Author approval, AS02.17.3",
+            "decision": "Option A: professional judicial adjudication for criminal trials; qualified judges determine guilt and impose lawful sentences, without citizen juries. General safeguards applicable regardless of trial model retained: presumption of innocence, prosecution burden of proof beyond reasonable doubt, legal representation, examination and challenge of evidence, silence not itself establishing guilt, protection against coerced confessions, lawful appellate proceedings. Proposed mixed and jury-based systems, jury composition and jury voting thresholds not adopted."
+          },
+          {
+            "source": "Author approval, AS02.17.4",
+            "decision": "Option C: uniform statutory sentencing framework for all races, with relevant individual circumstances and practical severity considered within statutory limits. Race alone cannot aggravate or mitigate; no separate race-based sentencing tables. Objectives: accountability, public protection, deterrence, rehabilitation, restitution. Categories: judicial reprimand, financial penalty, restitution order, compulsory community service, supervised release, fixed-term imprisonment, life imprisonment. Judges provide reasons; lawful appeal; neither prosecutors nor correctional authorities independently increase judicial sentences."
+          },
+          {
+            "source": "Author approval, AS02.17.5",
+            "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
+          },
+          {
+            "source": "Author approval, consolidated AS02.17 completion package; recoverable AS02.17.6 Option C proposal",
+            "decision": "Judicially authorised conditional release: professional Parole Review Board within ACS assesses and recommends; court retains final authority. Eligibility considerations: minimum custody, conduct, rehabilitation, public safety, reintegration prospects, victim representations; eligibility does not guarantee release. Conditional liberty under ACS supervision, lawful proportionate individual conditions, judicial determination of violations and possible revocation, no race-alone eligibility determination or administrative sentence extension. Preserve prior approved criminal justice framework."
+          },
+          {
+            "source": "Author approval, consolidated AS02.18 constitutional rights package",
+            "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+          },
+          {
+            "source": "Author approval, consolidated AS02.19 Option C",
+            "decision": "Integrated citizenship acquired through parentage, qualifying birth, naturalisation or exceptional grant, with statelessness prevention for children; citizens, permanent residents, temporary residents and protected persons retain applicable fundamental rights. Nationality distinct from race and ethnocultural identity; communal representation preserved without grades of citizenship. Home Affairs unified civil registration, conventional documentation and appropriate administrative Aux systems. No arbitrary revocation on racial, religious or political grounds; marriage does not automatically confer or remove citizenship, criminal conviction alone does not extinguish citizenship; judicial review."
+          },
+          {
+            "source": "Author approval, consolidated AS02.20 Option C",
+            "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
+          }
+        ],
+        "withheld": [
+          "Tribunal roster appointments, appeal procedures, detailed sanctions and procedures, commissioner misconduct, remaining recusal and detailed judicial remedy procedures, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, detailed prosecutorial safeguards and remaining criminal procedures, including trial jurisdiction, bench composition, detailed sentencing ranges, treatment of lifespan disparities, minimum parole eligibility periods, life imprisonment review and capital punishment, detailed civil rights implementation, military justice and historical implementation remain open."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Tribunal roster appointments, appeal procedures, detailed sanctions and procedures, commissioner misconduct, remaining recusal and detailed judicial remedy procedures, leadership succession and re-election, vacancies and term staggering, exact jurisdiction and appeal routes, eligible commissioner nominating organisations and eligibility review administration, detailed prosecutorial safeguards and remaining criminal procedures, including trial jurisdiction, bench composition, detailed sentencing ranges, treatment of lifespan disparities, minimum parole eligibility periods, life imprisonment review and capital punishment, detailed civil rights implementation, military justice and historical implementation remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose and paragraph structure only; constitutional authority, quotas, thresholds, rights and institutional qualifications preserved."
+    },
+    {
+      "id": "archonian-public-prosecution-service",
+      "path": "src/content/articles/archonian-public-prosecution-service.md",
+      "baselineBlob": "3322f56020f3547ae5ab97c53db31534e8adf4d3",
+      "passages": [
+        {
+          "before": "The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) exercises adjudicative authority independently of the Service. Criminal trials employ",
+          "after": "The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) exercises adjudicative authority independently of the Service.\n\nCriminal trials employ",
+          "originalLine": 71,
+          "rationale": "Break dense institutional prose into readable paragraphs; unchanged sentence wording.",
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "subject to lawful appellate review. The [Directorate of State Intelligence]",
+          "after": "subject to lawful appellate review.\n\nThe [Directorate of State Intelligence]",
+          "originalLine": 71,
+          "rationale": "Break dense institutional prose into readable paragraphs; unchanged sentence wording.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-civilian-government",
+          "archonian-judiciary",
+          "archonian-constabulary",
+          "archon-sphere",
+          "directorate-of-state-intelligence",
+          "matriarch-council",
+          "archonian-correctional-service",
+          "archonian-military-justice"
+        ],
+        "workPackage": "AS02.17.1 — administratively situated, professionally independent public prosecution",
+        "sources": [
+          {
+            "source": "Author approval, AS02.17.1",
+            "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
+          },
+          {
+            "source": "Author approval, AS02.17.2",
+            "decision": "Option C: Director of Public Prosecutions is a protected senior constitutional civilian appointment, not judiciary. Department of Justice professional assessment and recommendation, Archon nomination, Council confirmation 80/120; eight-year non-renewable term, all recognised communities eligible, qualifications and experience, no concurrent political office. Removal for established misconduct or permanent incapacity, not political disagreement; no unilateral dismissal by Archon or Secretary. Prosecutors assess incriminating and exculpatory evidence, no proceedings solely on political instructions, lawful judicial review. Director submits institutional performance and administrative reports to Department and Council, neither may dictate individual case outcomes."
+          },
+          {
+            "source": "Author approval, AS02.17.3",
+            "decision": "Option A: professional judicial adjudication for criminal trials; qualified judges determine guilt and impose lawful sentences, without citizen juries. General safeguards applicable regardless of trial model retained: presumption of innocence, prosecution burden of proof beyond reasonable doubt, legal representation, examination and challenge of evidence, silence not itself establishing guilt, protection against coerced confessions, lawful appellate proceedings. Proposed mixed and jury-based systems, jury composition and jury voting thresholds not adopted."
+          },
+          {
+            "source": "Author approval, AS02.17.4",
+            "decision": "Option C: uniform statutory sentencing framework for all races, with relevant individual circumstances and practical severity considered within statutory limits. Race alone cannot aggravate or mitigate; no separate race-based sentencing tables. Objectives: accountability, public protection, deterrence, rehabilitation, restitution. Categories: judicial reprimand, financial penalty, restitution order, compulsory community service, supervised release, fixed-term imprisonment, life imprisonment. Judges provide reasons; lawful appeal; neither prosecutors nor correctional authorities independently increase judicial sentences."
+          },
+          {
+            "source": "Author approval, AS02.17.5",
+            "decision": "Option C: Archonian Correctional Service (ACS), unified national institution under ordinary Department of Justice administrative authority, headed by Commissioner of Corrections, subject to independent judicial oversight of detention and execution of sentences. Custodial, remand, community corrections and rehabilitation functions; Remand Centres, minimum-, standard-, maximum-security institutions and Rehabilitation Centres. Placement by security, behaviour, medical requirements and specific risks rather than race alone; accommodation of racial physiological needs. Remand presumed innocent and ordinarily separate; no independent sentence extension; torture and deliberate deprivation of essential medical care prohibited; education, vocational training and supervised work may form rehabilitation; access to judicial proceedings concerning detention; professional merit recruitment with racial balance objective."
+          },
+          {
+            "source": "Author approval, consolidated AS02.17 completion package; recoverable AS02.17.6 Option C proposal",
+            "decision": "Judicially authorised conditional release: professional Parole Review Board within ACS assesses and recommends; court retains final authority. Eligibility considerations: minimum custody, conduct, rehabilitation, public safety, reintegration prospects, victim representations; eligibility does not guarantee release. Conditional liberty under ACS supervision, lawful proportionate individual conditions, judicial determination of violations and possible revocation, no race-alone eligibility determination or administrative sentence extension. Preserve prior approved criminal justice framework."
+          },
+          {
+            "source": "Author approval, consolidated AS02.20 Option C",
+            "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
+          }
+        ],
+        "withheld": [
+          "Precise independent removal procedure, detailed prosecutorial review mechanisms, detailed criminal evidentiary rules, qualifications and case allocation details, remaining criminal trial and appeal procedures, detailed sentencing ranges, detailed correctional policies, locations, foundation date and historical stages remain open."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Precise independent removal procedure, detailed prosecutorial review mechanisms, detailed criminal evidentiary rules, qualifications and case allocation details, remaining criminal trial and appeal procedures, detailed sentencing ranges, detailed correctional policies, locations, foundation date and historical stages remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose and paragraph structure only; constitutional authority, quotas, thresholds, rights and institutional qualifications preserved."
+    },
+    {
+      "id": "directorate-of-state-intelligence",
+      "path": "src/content/articles/directorate-of-state-intelligence.md",
+      "baselineBlob": "53f762ca5af298282aae9520357a965ebdf946fd",
+      "passages": [
+        {
+          "before": "specific intelligence powers remain open.",
+          "after": "specific intelligence powers remain unspecified.",
+          "originalLine": 52,
+          "rationale": "Encyclopaedic phrasing; preserve legal distinctions and qualifications.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-constabulary",
+          "archon-sphere",
+          "archonian-civilian-government",
+          "matriarch-council",
+          "archon-general-headquarters",
+          "first-loretician-archon-war",
+          "arkosian-inquisition",
+          "archonian-public-prosecution-service",
+          "constitutional-rights-of-the-archon-sphere"
+        ],
+        "workPackage": "AS02.14.8–9 — separate civilian intelligence and wartime origins",
+        "sources": [
+          {
+            "source": "Author approval, AS02.14.7",
+            "decision": "Unified national Constabulary with decentralised regional commands rather than independent municipal forces."
+          },
+          {
+            "source": "Author approval, AS02.14.8–9",
+            "decision": "Option B: separate civilian intelligence organisation. Accepted Directorate of State Intelligence framework and foundation in response to First Loretician–Archon War, not immediate Great Settlement."
+          },
+          {
+            "source": "Previously proposed and accepted DSI framework",
+            "decision": "Direct reporting to Archon; Council oversight; Director-General; distinct from Constabulary and GHQ; no ordinary arrest powers; national and foreign intelligence, counterintelligence and information protection; no prescribed racial ratio."
+          },
+          {
+            "source": "Author approval, AS02.17.1",
+            "decision": "Option C: Archonian Public Prosecution Service (APPS), administratively situated within Department of Justice but professionally independent in individual proceedings; Director of Public Prosecutions; National, Territorial and District Prosecution Offices. Assesses Constabulary evidence, determines whether charges justified, conducts public prosecutions and represents state's position in criminal appeals. Merit and professional qualifications with racial balance objective but no mandatory quotas. Secretary establishes general administrative and legal policy but cannot order prosecution or discontinuation of individual criminal cases for political purposes. Distinct responsibilities of investigation, prosecution, adjudication and corrections."
+          },
+          {
+            "source": "Author approval, consolidated AS02.18 constitutional rights package",
+            "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+          }
+        ],
+        "withheld": [
+          "Exact DSI founding year, founding officials, statutes, oversight and appointment mechanisms, powers beyond absence of ordinary arrest powers, internal structure and operations; Constabulary rank ladder, functional divisions, precise municipal liaison powers and local command details; AS02.14.5 judiciary not yet explicitly approved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact DSI founding year, founding officials, statutes, oversight and appointment mechanisms, powers beyond absence of ordinary arrest powers, internal structure and operations; Constabulary rank ladder, functional divisions, precise municipal liaison powers and local command details; AS02.14.5 judiciary not yet explicitly approved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose and paragraph structure only; constitutional authority, quotas, thresholds, rights and institutional qualifications preserved."
+    },
+    {
+      "id": "independent-judicial-disciplinary-tribunal",
+      "path": "src/content/articles/independent-judicial-disciplinary-tribunal.md",
+      "baselineBlob": "d31cded813996f5bcaa811584c74d2f8e33d3982",
+      "passages": [
+        {
+          "before": "The institution's precise foundation date and historical stages of development have not yet been established.",
+          "after": "The institution's precise foundation date and historical stages of development are not established.",
+          "originalLine": 47,
+          "rationale": "Encyclopaedic phrasing; preserve legal distinctions and qualifications.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-judiciary",
+          "matriarch-council",
+          "archon-sphere",
+          "judicial-appointments-commission"
+        ],
+        "workPackage": "AS02.16.10 — permanent registry and convened disciplinary tribunals",
+        "sources": [
+          {
+            "source": "Author approval, AS02.16.10",
+            "decision": "Option C: permanent administrative Tribunal Registry maintaining independent roster of qualified former judges and legal professionals; convened five-member panels with one adjudicator from each recognised racial community, random selection from eligible roster members subject to conflicts. Ordinary determinations require 3/5 votes; removal or recommendation requires 4/5. Political officeholders, serving Judicial Commissioners and investigators involved in case ineligible. Accused judges have right to legal representation, examination of evidence and opportunity to respond. Registry cannot determine disciplinary outcomes. Prior Commission referral, binding subordinate discipline and Supreme Court removal safeguards retained."
+          }
+        ],
+        "withheld": [
+          "Roster appointment and detailed qualification procedures, eligibility duration, detailed conflicts and recusal procedures, sanctions, appeals and commissioner-specific misconduct procedures, foundation date and historical stages remain open."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Roster appointment and detailed qualification procedures, eligibility duration, detailed conflicts and recusal procedures, sanctions, appeals and commissioner-specific misconduct procedures, foundation date and historical stages remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose and paragraph structure only; constitutional authority, quotas, thresholds, rights and institutional qualifications preserved."
+    },
+    {
+      "id": "judicial-appointments-commission",
+      "path": "src/content/articles/judicial-appointments-commission.md",
+      "baselineBlob": "55683ee4697162393de20739f0f88ab2e36de083",
+      "passages": [
+        {
+          "before": "The foundation date and historical stages of institutional development have not yet been established.",
+          "after": "The foundation date and historical stages of institutional development are not established.",
+          "originalLine": 93,
+          "rationale": "Encyclopaedic phrasing; preserve legal distinctions and qualifications.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-judiciary",
+          "matriarch-council",
+          "archon-sphere",
+          "archonian-civilian-government",
+          "independent-judicial-disciplinary-tribunal",
+          "constitutional-rights-of-the-archon-sphere"
+        ],
+        "workPackage": "AS02.16.5 — mixed professional Judicial Appointments Commission",
+        "sources": [
+          {
+            "source": "Author approval, AS02.16.5",
+            "decision": "Option C: independent mixed professional Judicial Appointments Commission, fifteen members, five serving or former judges, five legal practitioners, three legal scholars and two independent civic representatives; three members from each of five recognised racial communities, with both allocations concurrent. Six-year non-renewable terms. Assesses candidates and administers qualifications, appoints and promotes subordinate judges, nominates Supreme Court candidates, maintains professional and ethical standards, investigates misconduct and refers serious cases to independent discipline, monitors representation without compromising competence. Archon, serving councillors and executive departmental officials barred from concurrent membership; recusal in own judicial appointments; no direction, reversal or determination of individual court rulings."
+          },
+          {
+            "source": "Author approval, AS02.16.6",
+            "decision": "Option C: distributed nomination and constitutional confirmation of judicial commissioners. Judiciary nominates five, legal associations five, academic institutions three, civic organisations two. Eligibility review ensures simultaneous professional and racial allocations. Confirmation requires at least 80 affirmative votes from 120 authorised Council seats. Council cannot substitute candidates; rejected nominations return to nominating institutions. Commissioners serve in their individual professional capacity and cannot be recalled at discretion by Council or nominating institutions."
+          },
+          {
+            "source": "Author approval, AS02.16.7",
+            "decision": "Option C: Commission internally elects Chief and Deputy Chief Commissioners from existing fifteen members, three-year leadership terms within six-year non-renewable membership, different racial communities, one vote each and no casting vote. Ordinary administrative decisions require 8 of 15; subordinate judicial appointments/promotions, Supreme Court nominations, serious misconduct referrals and leadership elections require 10 of 15. Quorum ten eligible commissioners including at least one from each of five recognised communities; recusals and vacancies do not reduce thresholds. Permanent non-voting Secretariat handles records, examinations, applications and correspondence; Chief coordinates without unilateral appointment authority."
+          },
+          {
+            "source": "Author approval, AS02.16.8",
+            "decision": "Option C: unified Supreme Court uses rotating five-judge appellate panels, one judge from each recognised racial community, with at least three affirmative votes for judgment; constitutional interpretation in plenary with quorum ten eligible judges including all five communities, at least eight affirmative votes for plenary judgment and ten to invalidate unconstitutional legislation. Chief Justice and Deputy Chief Justice elected internally by at least ten of fifteen judges, four-year leadership terms within existing twelve-year judicial appointments, different communities, equal voting weight and no casting vote. Chief presides and coordinates administration; Deputy assists and presides when necessary. Majority, concurring and dissenting opinions permitted; no direction of other judges' rulings by Chief or Council."
+          },
+          {
+            "source": "Author approval, AS02.16.9",
+            "decision": "Option C: Independent Judicial Disciplinary Tribunal convened for serious judicial misconduct allegations; Commission investigates and refers by at least 10/15 votes; tribunal hears evidence and determines allegations independently. Binding disciplinary decisions for subordinate judges; Supreme Court removal requires prior tribunal determination and removal recommendation and at least 80/120 Council votes. Council cannot remove independently. Grounds: corruption, bribery or deliberate abuse of office; serious criminal misconduct; persistent and wilful violation of judicial obligations; permanent incapacity. Unpopular judgments, political disagreement or rulings against government are not grounds. Supreme Court nomination 10/15 Commission votes and confirmation 80/120 Council votes."
+          },
+          {
+            "source": "Author approval, AS02.16.10",
+            "decision": "Option C: permanent administrative Tribunal Registry maintaining independent roster of qualified former judges and legal professionals; convened five-member panels with one adjudicator from each recognised racial community, random selection from eligible roster members subject to conflicts. Ordinary determinations require 3/5 votes; removal or recommendation requires 4/5. Political officeholders, serving Judicial Commissioners and investigators involved in case ineligible. Accused judges have right to legal representation, examination of evidence and opportunity to respond. Registry cannot determine disciplinary outcomes. Prior Commission referral, binding subordinate discipline and Supreme Court removal safeguards retained."
+          },
+          {
+            "source": "Author approval, consolidated AS02.18 constitutional rights package",
+            "decision": "Individual legal equality distinguished from collective constitutional representation; twelve rights covering equality, liberty, expression, religion, peaceful assembly, association, movement, property, privacy, occupation, judicial protection and established electoral participation. Restrictions require lawful basis, legitimate public purpose and judicial review; criticism alone not sedition; religious differences alone not grounds for persecution; public acquisition through lawful procedures and appropriate compensation. Existing racial representation safeguards unchanged. Council-authorised temporary emergencies with periodic renewal, implementation through Archon and established institutions, necessary restrictions, retained judicial oversight, no permanent constitutional change through emergency powers alone. Torture, arbitrary execution, slavery and restoration of hereditary racial caste privileges prohibited even in emergencies. Applicable rights enforceable by independent courts, including release from unlawful detention, lawful compensation and cessation of unlawful administrative action; existing Supreme Court thresholds retained. Multiracial constitutional republic with guaranteed communal representation, without claiming prejudice or institutional failure eliminated."
+          }
+        ],
+        "withheld": [
+          "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, leadership succession and re-election arrangements, vacancies, staggering, commissioner removal and misconduct, detailed tribunal powers, roster appointments and appeals, remaining court procedures, civil rights, military justice, foundation date and historical stages remain open."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Specific eligible nominating organisations, eligibility review administration, detailed qualifications, leadership succession and re-election arrangements, vacancies, staggering, commissioner removal and misconduct, detailed tribunal powers, roster appointments and appeals, remaining court procedures, civil rights, military justice, foundation date and historical stages remain open."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose and paragraph structure only; constitutional authority, quotas, thresholds, rights and institutional qualifications preserved."
+    }
+  ],
+  "consistencyReview": [
+    {
+      "topic": "Constitutional and administrative distinctions",
+      "assessment": "Council 120 seats, fixed ratios, separate Archon office, independent judiciary, JAC and tribunal, prosecution independence, differentiated civil service and policing representation, Dwarven city-state autonomy retained. No legal powers, thresholds, eligibility or historical dates altered."
+    }
+  ],
+  "limitations": "Original provenance ledgers retained; full original transcripts not independently recovered. No Phase V source record or immutable presentation pilot edited. Consolidated exact-head CI and risk-based rendered acceptance required.",
+  "acceptance": {
+    "head": "20eda2ece634013074275571207597ab9c64820a",
+    "ci": 405,
+    "runId": 48956491781,
+    "visualArtifactId": 16609188951,
+    "screenshots": 56,
+    "directlyInspected": 4,
+    "articles": 7,
+    "automatedBrowserChecks": "passed",
+    "sampledArticles": [
+      "archonian-judiciary",
+      "archonian-public-prosecution-service"
+    ],
+    "note": "Accepted under authorised consolidated risk-based sampling; all cohort articles automatically validated. Shared evidence and sampling limitations documented in consolidated batch record."
+  }
+}

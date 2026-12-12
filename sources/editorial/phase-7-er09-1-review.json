@@ -1,0 +1,705 @@
+{
+  "package": "ER09.1",
+  "option": "C",
+  "parent": "51c46f9c1cb4e5522699a0bf77ec1b4a7e8fe29e",
+  "approvedScope": [
+    "pre-imperial-arkos",
+    "arkosian-castle-clans",
+    "twelve-founding-clans",
+    "veyrath-system",
+    "arkosian-peerage",
+    "government-of-arkos",
+    "imperial-house-of-arkos"
+  ],
+  "articleCount": 7,
+  "articlesEdited": 7,
+  "passageCount": 7,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 56,
+  "inlineHistoricalEventReferences": 23,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "pre-imperial-arkos",
+      "path": "src/content/articles/pre-imperial-arkos.md",
+      "baselineBlob": "76a1a369ab9440902ae30d3ced9da57b9359267b",
+      "passages": [
+        {
+          "before": "Independent Castles pursued cooperation, rivalries, alliances and wars over territory, trade and allegiance.",
+          "after": "Independent Castles cooperated, formed alliances and engaged in rivalries and wars over territory, trade and allegiance.",
+          "originalLine": 36,
+          "rationale": "Refine encyclopaedic expression without altering the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "arkos-empire",
+          "archon-sphere",
+          "daelilai",
+          "age-of-catastrophe",
+          "great-human-diaspora",
+          "arkosian-castle-clans",
+          "twelve-founding-clans",
+          "veyrath-system",
+          "imperial-house-of-arkos",
+          "government-of-arkos",
+          "arkosian-settlements-and-urban-society",
+          "first-arkos-civil-war"
+        ],
+        "workPackage": "AS02.1 — pre-imperial Arkos",
+        "sources": [
+          {
+            "source": "Author discussion, Phase VI, 10 December 2026",
+            "decision": "Branch defences develop into Clan domains; twelve founding Houses; Veyrath victory and pragmatic origins of stratification; author approved consolidation and delegated deconfliction."
+          },
+          {
+            "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
+            "decision": "Existing chronology anchors retained; regional history expanded."
+          }
+        ],
+        "withheld": [
+          "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-002",
+        "event-003",
+        "event-008",
+        "event-011",
+        "event-039",
+        "event-042",
+        "event-051",
+        "event-053",
+        "event-055",
+        "event-061",
+        "event-076",
+        "event-080",
+        "event-082",
+        "event-115"
+      ],
+      "inlineHistoricalEventIds": [
+        "event-002",
+        "event-003",
+        "event-008",
+        "event-011",
+        "event-039",
+        "event-042",
+        "event-051",
+        "event-053",
+        "event-055",
+        "event-061",
+        "event-076",
+        "event-080",
+        "event-082"
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions, tables, attributions and historical qualifications retained."
+    },
+    {
+      "id": "arkosian-castle-clans",
+      "path": "src/content/articles/arkosian-castle-clans.md",
+      "baselineBlob": "6786c70fa795780104e2dc23d4ddc4576fad0b18",
+      "passages": [
+        {
+          "before": "Castle came to denote both the fortified sanctuary and its political domain.",
+          "after": "The term Castle came to denote both the fortified sanctuary and its political domain.",
+          "originalLine": 34,
+          "rationale": "Refine encyclopaedic expression without altering the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "high-elves",
+          "world-tree",
+          "daelilai",
+          "arkos-empire",
+          "archon-territories",
+          "pre-imperial-arkos",
+          "twelve-founding-clans",
+          "veyrath-system",
+          "government-of-arkos",
+          "arkosian-peerage",
+          "arkosian-settlements-and-urban-society",
+          "arkosian-imperial-formations"
+        ],
+        "workPackage": "AS02.1 — pre-imperial Arkos",
+        "sources": [
+          {
+            "source": "Author discussion, Phase VI, 10 December 2026",
+            "decision": "Branch defences develop into Clan domains; twelve founding Houses; Veyrath victory and pragmatic origins of stratification; author approved consolidation and delegated deconfliction."
+          },
+          {
+            "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
+            "decision": "Existing chronology anchors retained; regional history expanded."
+          }
+        ],
+        "withheld": [
+          "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-002",
+        "event-003",
+        "event-008",
+        "event-011",
+        "event-039",
+        "event-042",
+        "event-051",
+        "event-053",
+        "event-055",
+        "event-061",
+        "event-076",
+        "event-080",
+        "event-082",
+        "event-115"
+      ],
+      "inlineHistoricalEventIds": [
+        "event-002"
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions, tables, attributions and historical qualifications retained."
+    },
+    {
+      "id": "twelve-founding-clans",
+      "path": "src/content/articles/twelve-founding-clans.md",
+      "baselineBlob": "109de9c4be26735334f41e060d84b39614d852ff",
+      "passages": [
+        {
+          "before": "the representative flow of Clan ancestry",
+          "after": "the representation of Clan ancestry within the imperial family",
+          "originalLine": 61,
+          "rationale": "Refine encyclopaedic expression without altering the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "arkos-empire",
+          "archon-sphere",
+          "pre-imperial-arkos",
+          "arkosian-castle-clans",
+          "veyrath-system",
+          "imperial-house-of-arkos",
+          "government-of-arkos",
+          "arkosian-peerage",
+          "arkosian-settlements-and-urban-society",
+          "fornstein",
+          "first-arkos-civil-war",
+          "arkosian-articles-of-settlement",
+          "caelistra-eludo",
+          "queen-toura",
+          "garuda-abstention",
+          "aelandra-garuda",
+          "massacre-of-tavern-bosch",
+          "yulia-merenault",
+          "black-talvoss-guard",
+          "taren-frontor",
+          "postwar-fate-of-the-great-clans"
+        ],
+        "workPackage": "AS02.1 — pre-imperial Arkos",
+        "sources": [
+          {
+            "source": "Author discussion, Phase VI, 10 December 2026",
+            "decision": "Branch defences develop into Clan domains; twelve founding Houses; Veyrath victory and pragmatic origins of stratification; author approved consolidation and delegated deconfliction."
+          },
+          {
+            "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
+            "decision": "Existing chronology anchors retained; regional history expanded."
+          },
+          {
+            "source": "Author approval, AS02.4, current Phase VI discussion",
+            "decision": "Approved all twelve Great Clan reputations as historical spheres of influence rather than exclusive institutional portfolios; individual occupations may differ and Clan fortunes may change."
+          },
+          {
+            "source": "Author clarification, Phase VI AS02.13.15",
+            "decision": "Talvoss imperial aligned; Browncoats targeted Talvoss trading hub to cripple aristocratic interests; Black Talvoss Guard defended Talvoss; Browncoats lost; surviving Browncoats retaliated with the Tavern Bosch massacre. Supersedes prior unspecified attribution."
+          },
+          {
+            "source": "Author delegation and approval, AS02.14.1",
+            "decision": "Imperial-aligned Clans faced censure and loss of power or individual positions; survival depended upon necessity and contribution to new order; author delegated individual outcomes and approved continuation."
+          },
+          {
+            "source": "Editorial decisions in prior session",
+            "decision": "Six surviving: Garuda, Setia, Evrane, Caldris, Eludo, Talvoss; six dissolved: Veyrath, Frontor, Gaston, Merenault, Ordelain, Asterin; grounds recorded individually; dissolution distinct from extermination and Branch destruction."
+          }
+        ],
+        "withheld": [
+          "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-002",
+        "event-003",
+        "event-008",
+        "event-011",
+        "event-039",
+        "event-042",
+        "event-051",
+        "event-053",
+        "event-055",
+        "event-061",
+        "event-076",
+        "event-080",
+        "event-082",
+        "event-115"
+      ],
+      "inlineHistoricalEventIds": [
+        "event-076"
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions, tables, attributions and historical qualifications retained."
+    },
+    {
+      "id": "veyrath-system",
+      "path": "src/content/articles/veyrath-system.md",
+      "baselineBlob": "caba750087d47a2da3a1587e6225143094f063f6",
+      "passages": [
+        {
+          "before": "The development of the system may be understood through four overlapping tendencies.",
+          "after": "Four overlapping tendencies characterised the development of the system.",
+          "originalLine": 73,
+          "rationale": "Refine encyclopaedic expression without altering the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "arkos-empire",
+          "archon-sphere",
+          "great-human-diaspora",
+          "paradisians",
+          "gnomes",
+          "dwarves",
+          "pre-imperial-arkos",
+          "arkosian-castle-clans",
+          "twelve-founding-clans",
+          "government-of-arkos",
+          "arkosian-peerage",
+          "arkosian-settlements-and-urban-society",
+          "arkosian-imperial-civil-service",
+          "first-arkos-civil-war",
+          "arkosian-articles-of-settlement",
+          "arkosian-imperial-military-service",
+          "second-arkos-civil-war",
+          "third-arkos-civil-war",
+          "arkosian-fiscal-crisis",
+          "great-settlement"
+        ],
+        "workPackage": "AS02.1 — pre-imperial Arkos",
+        "sources": [
+          {
+            "source": "Author discussion, Phase VI, 10 December 2026",
+            "decision": "Branch defences develop into Clan domains; twelve founding Houses; Veyrath victory and pragmatic origins of stratification; author approved consolidation and delegated deconfliction."
+          },
+          {
+            "source": "Master chronology events 002, 003, 008, 011, 039, 042, 051, 053, 055, 061, 076, 080, 082, 115",
+            "decision": "Existing chronology anchors retained; regional history expanded."
+          },
+          {
+            "source": "Author clarification in Phase VI, AS02.3",
+            "decision": "Initially more flexible occupation and economic mobility coexist with unequal political standing. Increasing institutional hard stops, racial stigma and racism progressively produce wide income and social disparities that reinforce stratification."
+          }
+        ],
+        "withheld": [
+          "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-002",
+        "event-003",
+        "event-008",
+        "event-011",
+        "event-039",
+        "event-042",
+        "event-051",
+        "event-053",
+        "event-055",
+        "event-061",
+        "event-076",
+        "event-080",
+        "event-082",
+        "event-115"
+      ],
+      "inlineHistoricalEventIds": [
+        "event-076",
+        "event-023",
+        "event-082",
+        "event-115"
+      ],
+      "withheld": [
+        "Exact dates of the failed states, individual Castle domains, names of founding Matriarchs, heraldry, clan accession details and the Garuda Rifles connection remain unspecified. No change to canonical event dates or descriptions."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions, tables, attributions and historical qualifications retained."
+    },
+    {
+      "id": "arkosian-peerage",
+      "path": "src/content/articles/arkosian-peerage.md",
+      "baselineBlob": "854fb6a1c90214ba52a7e1d61c1531500ca15fb3",
+      "passages": [
+        {
+          "before": "The nobility combined inherited standing with conferred privileges, and supplied personnel to the Empire's civil, political and military institutions.",
+          "after": "The nobility combined inherited standing with conferred privileges and supplied personnel to the Empire's civil, political and military institutions.",
+          "originalLine": 25,
+          "rationale": "Refine encyclopaedic expression without altering the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "twelve-founding-clans",
+          "imperial-house-of-arkos",
+          "government-of-arkos",
+          "arkosian-castle-clans",
+          "arkos-empire",
+          "veyrath-system",
+          "arkosian-settlements-and-urban-society",
+          "arkosian-imperial-civil-service",
+          "arkosian-imperial-formations",
+          "arkosian-imperial-military-service",
+          "burning-of-house-chantelle",
+          "postwar-fate-of-the-great-clans"
+        ],
+        "workPackage": "AS02.4 — Arkosian peerage and Clan networks",
+        "sources": [
+          {
+            "source": "Author direction AS02.4, current Phase VI discussion",
+            "decision": "Great Clans originally territorially and strategically important; subordinate Houses serve the imperial establishment; familial and affiliated networks gravitate towards shared professional spheres naturally through reputation, skills and power."
+          },
+          {
+            "source": "Author direction and approval AS02.4",
+            "decision": "Ordinary Elves obtain recognition from Great Clans or Imperial House through titles, tithes or positions; imperial patronage generally has wider resources. Titles, estates and some tithe entitlements may be hereditary; governmental appointments are personal."
+          }
+        ],
+        "withheld": [
+          "Exact noble titles, precedence, individual House names, specific Clan spheres, amounts of tithes, inheritance conditions and post-imperial legal treatment remain unspecified. No conferral eligibility for other peoples inferred. No claim that every appointment creates a hereditary House."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [
+        "event-076"
+      ],
+      "withheld": [
+        "Exact noble titles, precedence, individual House names, specific Clan spheres, amounts of tithes, inheritance conditions and post-imperial legal treatment remain unspecified. No conferral eligibility for other peoples inferred. No claim that every appointment creates a hereditary House."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions, tables, attributions and historical qualifications retained."
+    },
+    {
+      "id": "government-of-arkos",
+      "path": "src/content/articles/government-of-arkos.md",
+      "baselineBlob": "f25a86b792fc559876f4d59ef7b66fddbdd757e4",
+      "passages": [
+        {
+          "before": "The specific institutional measures and postwar arrangements remain to be established.",
+          "after": "The specific institutional measures and postwar arrangements are not established in the historical record.",
+          "originalLine": 85,
+          "rationale": "Refine encyclopaedic expression without altering the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "arkos-empire",
+          "imperial-house-of-arkos",
+          "twelve-founding-clans",
+          "arkosian-castle-clans",
+          "veyrath-system",
+          "archon-sphere",
+          "pre-imperial-arkos",
+          "arkosian-peerage",
+          "arkosian-settlements-and-urban-society",
+          "fornstein",
+          "arkosian-imperial-civil-service",
+          "first-arkos-civil-war",
+          "arkosian-articles-of-settlement",
+          "arkosian-imperial-formations",
+          "queen-toura",
+          "arkosian-inquisition",
+          "arkosian-fiscal-crisis",
+          "imperial-assembly-of-arkos",
+          "great-settlement",
+          "matriarch-council"
+        ],
+        "workPackage": "AS02.2 — imperial constitution",
+        "sources": [
+          {
+            "source": "Author direction and approvals, Phase VI, 10 December 2026",
+            "decision": "Twelve Great Clans designation; elective dynastic matriarchy; permanent Imperial House with inter-Clan marriage convention; conditional executive authority with Great Clan agreement on fundamental decisions."
+          }
+        ],
+        "withheld": [
+          "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [
+        "event-076",
+        "event-115"
+      ],
+      "withheld": [
+        "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions, tables, attributions and historical qualifications retained."
+    },
+    {
+      "id": "imperial-house-of-arkos",
+      "path": "src/content/articles/imperial-house-of-arkos.md",
+      "baselineBlob": "faf4e10ccb99d86eddbc71a3520fa46d766c7c2a",
+      "passages": [
+        {
+          "before": "its formation backfired and contributed to the final civil war.",
+          "after": "its establishment instead contributed to the final civil war.",
+          "originalLine": 60,
+          "rationale": "Refine encyclopaedic expression without altering the historical claim or qualification.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "arkos-empire",
+          "twelve-founding-clans",
+          "government-of-arkos",
+          "pre-imperial-arkos",
+          "arkosian-peerage",
+          "fornstein",
+          "arkosian-imperial-civil-service",
+          "queen-toura",
+          "arkosian-inquisition",
+          "arkosian-fiscal-crisis",
+          "siege-of-rosenfeld",
+          "tekan",
+          "imperial-house-civil-war",
+          "postwar-fate-of-the-great-clans"
+        ],
+        "workPackage": "AS02.2 — imperial constitution",
+        "sources": [
+          {
+            "source": "Author direction and approvals, Phase VI, 10 December 2026",
+            "decision": "Twelve Great Clans designation; elective dynastic matriarchy; permanent Imperial House with inter-Clan marriage convention; conditional executive authority with Great Clan agreement on fundamental decisions."
+          },
+          {
+            "source": "Author decision, AS02.13.18",
+            "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+          }
+        ],
+        "withheld": [
+          "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [
+        "event-076"
+      ],
+      "withheld": [
+        "Exact electoral thresholds, succession procedures, removal mechanisms, imperial genealogy, individual reigns, clan holdings and the post-imperial fate of the Imperial House remain unspecified. No modern Archon succession rule inferred."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "blockquoteLinesIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Non-substantive prose refinement; chronology, institutional distinctions, tables, attributions and historical qualifications retained."
+    }
+  ],
+  "foundationPreservation": {
+    "immutableER03Pilots": [
+      {
+        "id": "archon-armed-forces",
+        "blob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+        "decision": "Review source and provenance; retain verbatim."
+      },
+      {
+        "id": "ka12-rica",
+        "blob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+        "decision": "Review source and provenance; retain verbatim."
+      }
+    ],
+    "protectedFlagship": {
+      "article": "archon-armed-forces",
+      "records": [
+        {
+          "record": "sources/editorial/phase-5-aaf-culture.json",
+          "recordedPassages": 4,
+          "verifiedPresent": 4,
+          "blob": "2b2ff23a69394c352835dab388e5c28c141d0cab"
+        },
+        {
+          "record": "sources/editorial/phase-5-aaf-documents.json",
+          "recordedPassages": 3,
+          "verifiedPresent": 3,
+          "blob": "0fe7a7008f383503fe5f5fac0053b85a619e44ea"
+        },
+        {
+          "record": "sources/editorial/phase-5-aaf-history.json",
+          "recordedPassages": 6,
+          "verifiedPresent": 6,
+          "blob": "cbd358d98ed256217d078ac4190a8ba056404755"
+        },
+        {
+          "record": "sources/editorial/phase-5-aaf-structure.json",
+          "recordedPassages": 11,
+          "verifiedPresent": 11,
+          "blob": "5297ff852a94b72e2bdae5a591ce96733ca4942b"
+        }
+      ],
+      "recordedPassagesVerified": 24,
+      "additionalHistoricalEdit": "Preserve entire immutable source, including separate history otherEdit and quote, works and biography records."
+    },
+    "phaseVRecordPathsModified": 0,
+    "immutablePilotPathsModified": 0
+  },
+  "priorAcceptanceValidation": {
+    "head": "51c46f9c1cb4e5522699a0bf77ec1b4a7e8fe29e",
+    "ci": 401,
+    "runId": 48947038289,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Castle origins and consolidation",
+      "assessment": "Preserve Branch dependency, Castle and domain distinction, failed unification projects, Veyrath consolidation 311–375 A.Di. and unresolved dates."
+    },
+    {
+      "topic": "Imperial constitution and nobility",
+      "assessment": "Permanent dynastic House distinct from Clan Veyrath; election of eligible female High Elven members, Great Clan agreement, unwritten marriage convention, personal offices distinct from hereditary grants; exact procedures not inferred."
+    },
+    {
+      "topic": "Social hierarchy and transition",
+      "assessment": "Early economic mobility distinguished from political inequality; increasing barriers, Clan outcomes and Great Settlement retained. No newly assigned motives, dates or rights."
+    }
+  ],
+  "limitations": "All seven original expansion-ledger entries preserved. Explicit expansion and inline event IDs checked against master chronology; no full source transcript independently recovered. Historical uncertainties retained; no new quotations or factual amendments. Phase V and immutable sources not edited; full exact-head CI and rendered review required.",
+  "acceptance": {
+    "head": "b1117fe0f702795b562b90069ed3981bcc3e9c55",
+    "ci": 402,
+    "runId": 48947443334,
+    "visualArtifactId": 16605057397,
+    "screenshots": 56,
+    "directlyInspected": 56,
+    "articles": 7,
+    "automatedBrowserChecks": "passed",
+    "note": "All 56 default and expanded views inspected in sixteen scaled contact sheets at 1440px and 390px, light and dark. Archive SHA-256 3423bacce977302d459e873c5d65ed71e0da12601b2ac258a1f6901dca55ea04 matches GitHub digest. Manifest contains 28 rows and 56 unique files. No blocking defects apparent at contact-sheet scale. Wide mobile reference tables require horizontal scrolling; interaction not independently tested; shared presentation concern deferred to ER11."
+  }
+}

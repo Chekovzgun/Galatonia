@@ -16,7 +16,7 @@ related:
   - archon-military-watercraft
   - archon-maritime-forces
 ---
-The **V-17 Lockward** was an inland vessel of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/), associated with [Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/). Its visual identity is characterised by low hull, enclosed wheelhouse.
+The **V-17 Lockward** was an inland vessel of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/), associated with [Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/). Its visual identity is characterised by a low hull and an enclosed wheelhouse.
 
 ## Development and service
 

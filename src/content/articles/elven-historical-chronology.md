@@ -46,7 +46,7 @@ related:
 ---
 The **Elven Historical Chronology** traces the history of the ancestral Elven populations, the World Tree and its custodians, Daelilai and its successors, the Lorelei Conclaves, the Loretician Empire, Misan and the Archon Sphere. The political institutions of Elven origin encompass other peoples as well as Elves.
 
-The entries are arranged by [historical era](/Galatonia/articles/historical-eras/), including events shared with other peoples. See the [historical timeline](/Galatonia/history/#timeline) for the broader chronology.
+The entries are arranged by [historical era](/Galatonia/articles/historical-eras/) and include events shared with other peoples. See the [historical timeline](/Galatonia/history/#timeline) for the broader chronology.
 
 ## I. The Age of Amalgamation
 

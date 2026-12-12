@@ -1,0 +1,383 @@
+{
+  "package": "ER04.3",
+  "option": "C",
+  "parent": "e3f986f7291e3be4c8754ff2a6c506e2c61f6374",
+  "approvedScope": [
+    "concordant-calendar",
+    "dating-conventions",
+    "months-of-the-year",
+    "days-of-the-week"
+  ],
+  "articleCount": 4,
+  "passageCount": 9,
+  "historicalMappingCount": 0,
+  "protectedPassages": 22,
+  "calendarBlob": "e5482b5dc183c5362ea36e39a838b9979535c848",
+  "calendarData": {
+    "configured": true,
+    "months": [
+      {
+        "name": "Aurelis",
+        "days": 31
+      },
+      {
+        "name": "Vaelis",
+        "days": 28
+      },
+      {
+        "name": "Thalen",
+        "days": 31
+      },
+      {
+        "name": "Elaris",
+        "days": 30
+      },
+      {
+        "name": "Sylven",
+        "days": 31
+      },
+      {
+        "name": "Lumeris",
+        "days": 30
+      },
+      {
+        "name": "Solanis",
+        "days": 31
+      },
+      {
+        "name": "Avaris",
+        "days": 31
+      },
+      {
+        "name": "Serath",
+        "days": 30
+      },
+      {
+        "name": "Velaris",
+        "days": 31
+      },
+      {
+        "name": "Morven",
+        "days": 30
+      },
+      {
+        "name": "Nivaris",
+        "days": 31
+      }
+    ],
+    "weekdays": [
+      "Dawneday",
+      "Earthday",
+      "Forgeday",
+      "Tideday",
+      "Starday",
+      "Hearthday",
+      "Restday"
+    ],
+    "epoch": {
+      "year": 1,
+      "month": 1,
+      "day": 1,
+      "weekday": null
+    },
+    "leapRule": {
+      "every": 4,
+      "offset": 0,
+      "month": 2,
+      "extraDays": 1,
+      "exceptEvery": 100,
+      "includeEvery": 400,
+      "basis": "adi"
+    },
+    "yearZero": false,
+    "hoursPerDay": 24
+  },
+  "timelineBlob": "76b205bb4cc583c5b051d2530cda2354e21fa428",
+  "timelineEvents": 200,
+  "timelineEras": 15,
+  "records": [
+    {
+      "id": "concordant-calendar",
+      "path": "src/content/articles/concordant-calendar.md",
+      "baselineBlob": "b650a1a3a57096687b969e420d1d469a84989bb2",
+      "passages": [
+        {
+          "before": "provides a common framework for timekeeping in the Known World.",
+          "after": "provides a common system of timekeeping in the Known World.",
+          "rationale": "Prefer concrete description.",
+          "originalLine": 29,
+          "classification": "editorial expression; calendar mechanics and precision unchanged"
+        },
+        {
+          "before": "Historical dates differ in precision. Where records identify only a year or an approximate period, they do not establish an exact month or day.",
+          "after": "Historical records vary in precision. A year-only date or approximate period does not establish an exact month or day.",
+          "rationale": "Clarify precision without inferring dates.",
+          "originalLine": 73,
+          "classification": "editorial expression; calendar mechanics and precision unchanged"
+        }
+      ],
+      "protectedPassages": [
+        "There is no year zero: 1 B.A. is followed by 1 A.Di.",
+        "Aurora's disappearance establishes the epoch of 1 Aurelis, 1 A.Di. The weekday of that date is unknown.",
+        "Every fourth A.Di. year is a leap year, except years divisible by one hundred unless also divisible by four hundred. The additional day is 29 Vaelis, bringing the year to 366 days. The corresponding leap-year convention for B.A. dates is unknown.",
+        "Dawneday, Earthday, Forgeday, Tideday, Starday, Hearthday and Restday.",
+        "Their annual observance dates do not establish the exact historical dates of the events commemorated.",
+        "It has ancient Elven origins and a Daelilaian precursor."
+      ],
+      "originalHistoricalReferences": [],
+      "withheld": [
+        "Epoch weekday and B.A. leap-year convention unspecified in the original proposal; no regional observances or seasonal assignments inferred. Prior proposal preserved verbatim."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 6,
+        "approvedCalendarConfigurationVerified": true,
+        "originalProposalAndApprovalLedgerRetained": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and approval provenance reviewed; existing calendar checks in check-site.mjs inspected, including exact notation and interval assertions. All approved mechanics and unknowns preserved; no invented historical precision. Mandatory full CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "validatedHead": "698ba1a1f893732a5b5d4d4130b5b42a79fa4b40",
+        "ci": 355,
+        "runId": 48772623809,
+        "visualArtifactId": 16517569739,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 95,
+        "canonPass": true,
+        "judgement": "Complete source preservation checks and exact-head CI passed. Direct desktop and mobile default reading views in both themes inspected; expanded desktop month table checked. No blocking visual defect. Minor shared introductory repetition and placement limitations retained for ER11."
+      }
+    },
+    {
+      "id": "dating-conventions",
+      "path": "src/content/articles/dating-conventions.md",
+      "baselineBlob": "bbf288b4e226eddc4a5405e8075b44ac45e083a7",
+      "passages": [
+        {
+          "before": "provide the common framework for dating historical events.",
+          "after": "provide the common system for dating historical events.",
+          "rationale": "Simplify abstract wording.",
+          "originalLine": 31,
+          "classification": "editorial expression; calendar mechanics and precision unchanged"
+        },
+        {
+          "before": "Neither is an exact elapsed duration because the original Amalgamation date is approximate and month/day dates are not specified.",
+          "after": "Neither gives an exact elapsed duration because the date of the Amalgamation is approximate and the month and day are not specified.",
+          "rationale": "Use natural prose; retain approximation and precision limits.",
+          "originalLine": 54,
+          "classification": "editorial expression; calendar mechanics and precision unchanged"
+        }
+      ],
+      "protectedPassages": [
+        "B.A. — Before Aurora's Disappearance",
+        "A.Di. — Anno Discessionis",
+        "add the two year numbers and subtract one",
+        "8,761 years",
+        "8,760 years",
+        "There is no year zero",
+        "Year numbers descend as events approach the chronological epoch.",
+        "Historical events may overlap, and year-only dates do not establish months, days or exact elapsed durations."
+      ],
+      "originalHistoricalReferences": [],
+      "withheld": [
+        "Preserve B.A./A.Di. expansions, absence of year zero, dating examples and interval arithmetic. No exact month/day inferred.",
+        "Remove source-administration discussion and calendar proposal from public prose; proposal retained in original source and other unchanged calendar articles.",
+        "Calendar approval supersedes earlier uncertainty about the epoch month and day. Original timeline labels and mappings remain intact."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 8,
+        "approvedCalendarConfigurationVerified": true,
+        "originalProposalAndApprovalLedgerRetained": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and approval provenance reviewed; existing calendar checks in check-site.mjs inspected, including exact notation and interval assertions. All approved mechanics and unknowns preserved; no invented historical precision. Mandatory full CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "validatedHead": "698ba1a1f893732a5b5d4d4130b5b42a79fa4b40",
+        "ci": 355,
+        "runId": 48772623809,
+        "visualArtifactId": 16517569739,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 15,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 97,
+        "canonPass": true,
+        "judgement": "Complete source preservation checks and exact-head CI passed. Direct desktop and mobile default reading views in both themes inspected; expanded desktop month table checked. No blocking visual defect. Minor shared introductory repetition and placement limitations retained for ER11."
+      }
+    },
+    {
+      "id": "months-of-the-year",
+      "path": "src/content/articles/months-of-the-year.md",
+      "baselineBlob": "3eb51fedfe72ff8af702818a04a18c83fb2c1181",
+      "passages": [
+        {
+          "before": "divides the ordinary year into twelve months, comprising 365 days, or 366 in a leap year.",
+          "after": "divides the year into twelve months, with 365 days in an ordinary year and 366 in a leap year.",
+          "rationale": "Clarify that both year types contain twelve months.",
+          "originalLine": 21,
+          "classification": "editorial expression; calendar mechanics and precision unchanged"
+        },
+        {
+          "before": "Aurelis is the first month of the calendar, while Nivaris is the final month.",
+          "after": "Aurelis is the first month of the calendar and Nivaris is the final month.",
+          "rationale": "Remove unnecessary contrast.",
+          "originalLine": 43,
+          "classification": "editorial expression; calendar mechanics and precision unchanged"
+        },
+        {
+          "before": "Events known only by year or approximate period retain that precision;",
+          "after": "Events known only by year or approximate period retain that level of precision;",
+          "rationale": "Clarify historical dating limitation.",
+          "originalLine": 51,
+          "classification": "editorial expression; calendar mechanics and precision unchanged"
+        }
+      ],
+      "protectedPassages": [
+        "Vaelis is the shortest month, with twenty-eight days in ordinary years and twenty-nine in leap years. In A.Di. years, the leap day occurs every fourth year, except centuries not divisible by four hundred.",
+        "The origins and linguistic meanings of individual month names are not established.",
+        "the epoch is 1 Aurelis, 1 A.Di."
+      ],
+      "originalHistoricalReferences": [],
+      "withheld": [
+        "Epoch weekday and B.A. leap-year convention unspecified in the original proposal; no regional observances or seasonal assignments inferred. Prior proposal preserved verbatim."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 3,
+        "approvedCalendarConfigurationVerified": true,
+        "originalProposalAndApprovalLedgerRetained": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and approval provenance reviewed; existing calendar checks in check-site.mjs inspected, including exact notation and interval assertions. All approved mechanics and unknowns preserved; no invented historical precision. Mandatory full CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "validatedHead": "698ba1a1f893732a5b5d4d4130b5b42a79fa4b40",
+        "ci": 355,
+        "runId": 48772623809,
+        "visualArtifactId": 16517569739,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 5,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 97,
+        "canonPass": true,
+        "judgement": "Complete source preservation checks and exact-head CI passed. Direct desktop and mobile default reading views in both themes inspected; expanded desktop month table checked. No blocking visual defect. Minor shared introductory repetition and placement limitations retained for ER11."
+      }
+    },
+    {
+      "id": "days-of-the-week",
+      "path": "src/content/articles/days-of-the-week.md",
+      "baselineBlob": "e0c3cbcfee14c9bd9e00b0f08606b482932dca0c",
+      "passages": [
+        {
+          "before": "divides the passage of time into recurring seven-day weeks.",
+          "after": "uses recurring seven-day weeks.",
+          "rationale": "Concise description.",
+          "originalLine": 20,
+          "classification": "editorial expression; calendar mechanics and precision unchanged"
+        },
+        {
+          "before": "following an ordinary year, and by two days following a leap year.",
+          "after": "following an ordinary year and by two days following a leap year.",
+          "rationale": "Remove unnecessary comma; preserve conditional arithmetic.",
+          "originalLine": 38,
+          "classification": "editorial expression; calendar mechanics and precision unchanged"
+        }
+      ],
+      "protectedPassages": [
+        "Each day comprises twenty-four hours, giving a week 168 hours.",
+        "Following Restday, the weekly cycle begins again with Dawneday.",
+        "An ordinary year of 365 days comprises fifty-two complete weeks and one additional day.",
+        "Their precise linguistic origins and religious associations are not established. The name Restday alone does not establish a universal day of rest or mandatory religious observance.",
+        "Aurora's disappearance establishes the epoch on 1 Aurelis, 1 A.Di., but its weekday is unknown. Year-only historical records do not establish the weekday of an event."
+      ],
+      "originalHistoricalReferences": [],
+      "withheld": [
+        "Epoch weekday and B.A. leap-year convention unspecified in the original proposal; no regional observances or seasonal assignments inferred. Prior proposal preserved verbatim."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "protectedPassagesPreserved": 5,
+        "approvedCalendarConfigurationVerified": true,
+        "originalProposalAndApprovalLedgerRetained": true
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Complete source and approval provenance reviewed; existing calendar checks in check-site.mjs inspected, including exact notation and interval assertions. All approved mechanics and unknowns preserved; no invented historical precision. Mandatory full CI and rendered acceptance outstanding.",
+      "acceptance": {
+        "validatedHead": "698ba1a1f893732a5b5d4d4130b5b42a79fa4b40",
+        "ci": 355,
+        "runId": 48772623809,
+        "visualArtifactId": 16517569739,
+        "criteria": {
+          "language": 10,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 14,
+          "concision": 9,
+          "immersion": 15,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 96,
+        "canonPass": true,
+        "judgement": "Complete source preservation checks and exact-head CI passed. Direct desktop and mobile default reading views in both themes inspected; expanded desktop month table checked. No blocking visual defect. Minor shared introductory repetition and placement limitations retained for ER11."
+      }
+    }
+  ],
+  "limitations": "Four articles accepted; 22 protected passages preserved; calendar configuration, calculator, original proposal and approval records, historical records and existing validation tests unchanged. B.A. leap-year rules and epoch weekday remain unknown; no etymologies or observances inferred. Shared presentation refinements remain within ER11.",
+  "acceptance": {
+    "head": "698ba1a1f893732a5b5d4d4130b5b42a79fa4b40",
+    "ci": 355,
+    "runId": 48772623809,
+    "visualArtifactId": 16517569739,
+    "screenshots": 32,
+    "directlyInspected": 17,
+    "articles": 4,
+    "automatedBrowserChecks": "passed",
+    "note": "16 default viewport screenshots across four articles at 1440 and 390 pixels in both themes, plus expanded desktop light Months of the Year table; other screenshots retained in archive."
+  }
+}

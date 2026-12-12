@@ -58,7 +58,7 @@ Three civil wars centred upon racial politics eventually brought about its colla
 
 ## Origins
 
-The destruction of the [Daelilai](/Galatonia/articles/daelilai/) fragmented its constituent communities into independent political societies. The subsequent development of these societies contributed to the emergence of the Arkos Empire.
+The destruction of the [Daelilai](/Galatonia/articles/daelilai/) fragmented its constituent communities into independent political societies. These societies subsequently contributed to the emergence of the Arkos Empire.
 
 The Empire developed around High Elven castles, establishing a political order distinct from the earlier loose association of Elven clans. The Empire [formed in 311–375 A.Di.](/Galatonia/history/#event-076) through the consolidation of several Daelilai successor territories.
 
@@ -107,7 +107,7 @@ The [terms of imperial military service](/Galatonia/articles/arkosian-imperial-m
 
 ## The Arkos Civil Wars
 
-The Empire experienced three civil wars concerning racial politics.
+The Empire experienced three civil wars involving racial politics.
 
 ### First Arkos Civil War
 

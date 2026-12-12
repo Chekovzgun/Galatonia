@@ -28,7 +28,7 @@ related:
   - lorraine-voltrune
   - archonian-military-justice
 ---
-**Archon military personnel and recruitment** encompasses the professional service arrangements of the land, maritime and aerial branches of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The regular establishment recruits volunteers through contractual service, offering remuneration, signing bonuses, educational opportunities and welfare benefits. Enlisted personnel and commissioned officers enter distinct professional career pathways within a common multiracial military institution.
+The **Archon military personnel and recruitment system** encompasses the professional service arrangements of the land, maritime and aerial branches of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The regular establishment recruits volunteers through contractual service, offering remuneration, signing bonuses, educational opportunities and welfare benefits. Enlisted personnel and commissioned officers enter distinct professional career pathways within a common multiracial military institution.
 
 The system is administered under the common personnel standards of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ), with individual service authorities responsible for their branch-specific requirements.
 

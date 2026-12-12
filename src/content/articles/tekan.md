@@ -24,7 +24,7 @@ The demands of the Arkosian Revolutionary Council reached the [Imperial House](/
 
 ## Negotiations and reform
 
-Tekan opened dialogue with the revolutionary opposition and helped facilitate the reforms that ended imperial government. The [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. abolished formal racial caste privileges and recognised broader political participation while retaining a female High Elf as the highest officeholder.
+Tekan opened dialogue with the revolutionary opposition and helped bring about the reforms that ended imperial government. The [Great Settlement](/Galatonia/articles/great-settlement/) of 851 A.Di. abolished formal racial caste privileges and recognised broader political participation while retaining a female High Elf as the highest officeholder.
 
 ## First Archon
 

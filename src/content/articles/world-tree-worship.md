@@ -19,7 +19,7 @@ related:
 ---
 **World Tree Worship** refers to the spiritual traditions associated with the [World Tree](/Galatonia/articles/world-tree/) and the [High Elves](/Galatonia/articles/high-elves/), descendants of the ancestral Long-Lived Elves.
 
-The Tree occupies an enduring place in High Elven life as a source of longevity and a focus of spiritual reverence. The surviving Branches became centres of settlement and, over time, religious and political authority. Reverence for the Tree is closely associated with nature, life and continuity, although its religious significance must be distinguished from its physiological effects.
+The Tree remains central to High Elven life as a source of longevity and a focus of spiritual reverence. The surviving Branches became centres of settlement and, over time, religious and political authority. Reverence for the Tree is closely associated with nature, life and continuity, although its religious significance must be distinguished from its physiological effects.
 
 ## Ancestral traditions
 
@@ -53,7 +53,7 @@ The maintenance of a Branch is therefore important independently of an individua
 
 Hereditary custodianship of the Branches became increasingly established in 6200–5800 B.A. In 5400–5000 B.A., High Elven custodians developed increasingly hereditary political authority.
 
-The Branches thus became significant not only to High Elven spiritual life but also to the organisation of their settlements and political institutions. During the [Loretician Expansion](/Galatonia/history/#event-096) of 626–685 A.Di., powerful noble houses consolidated control over important settlements and World Tree Branches.
+The Branches thus shaped High Elven spiritual life, settlement patterns and political institutions. During the [Loretician Expansion](/Galatonia/history/#event-096) of 626–685 A.Di., powerful noble houses consolidated control over important settlements and World Tree Branches.
 
 Custodianship concerns the maintenance and control of Branches and is distinct from the wider spiritual traditions associated with the Tree.
 

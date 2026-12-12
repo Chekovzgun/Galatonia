@@ -41,7 +41,7 @@ Before the Amalgamation, the peoples of the Known World inhabited separate reali
 
 The [reconstruction of civilisation](/Galatonia/history/#event-005) between 6500 and 6000 B.A. involved the recovery and adaptation of surviving knowledge. Gnomish engineers encountered difficulties reproducing technologies dependent upon unavailable materials and infrastructure. Reunited Dwarven communities began exchanging metallurgical knowledge across their ancestral traditions. Other peoples likewise adapted inherited knowledge to their new circumstances.
 
-The survival of technical knowledge did not necessarily entail the survival of the materials, infrastructure or institutions needed to apply it.
+Surviving technical knowledge did not guarantee access to the materials, infrastructure or institutions needed to apply it.
 
 ## Early multiracial engineering
 
@@ -125,7 +125,7 @@ The [Council of Commercial Neutrality](/Galatonia/history/#event-178) in 1644 A.
 
 The [Council of Industrial Cooperation](/Galatonia/history/#event-194) in 1754 A.Di. addressed industrial standards, transportation compatibility and commercial obligations. Its agreements facilitated cooperation without diminishing the autonomy of participating cities.
 
-These institutional arrangements distinguish industrial coordination from centralised political control.
+These arrangements distinguish industrial coordination from centralised political control.
 
 ## Modern civilian and military industrialisation
 

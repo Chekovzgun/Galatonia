@@ -27,7 +27,7 @@ Together with the [Direwolf Forests](/Galatonia/articles/direwolf-forests/), the
 
 ## Physical geography
 
-The Aglecian Mountain Range constitutes one of the named mountainous regions of the documented continent.
+The Aglecian Mountain Range is one of the continent's named mountain ranges.
 
 Its historical association with the Lorelei Conclaves places it within the broader geographical context of Loretician territorial development.
 
@@ -53,7 +53,7 @@ The [Lorelei Frontier Campaigns](/Galatonia/history/#event-089) occurred in 491â
 
 In [567 A.Di.](/Galatonia/history/#event-092), the Lorelei Conclaves developed into the [Loretician Empire](/Galatonia/articles/loretician-empire/) following their expansionist campaigns.
 
-This transition marked the emergence of an imperial political entity from the earlier matriarchal communities.
+This transition established an empire out of the earlier matriarchal communities.
 
 The Aglecian Mountain Range consequently occupies a significant position in the geographical history of Loretician imperial formation.
 
@@ -63,6 +63,6 @@ The Aglecian Mountain Range is historically associated with the northern regions
 
 ## Historical significance
 
-The Aglecian Mountain Range represents one of the named geographical regions associated with the territorial expansion preceding the establishment of the Loretician Empire.
+The Aglecian Mountain Range was one of the regions into which the Conclaves expanded before the establishment of the Loretician Empire.
 
 Its historical relationship with the Direwolf Forests provides context for understanding the development of the Lorelei Conclaves into a major political entity of the Known World.

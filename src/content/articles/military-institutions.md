@@ -57,7 +57,7 @@ related:
   - archon-military-identity-and-traditions
   - archon-land-forces
 ---
-**Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their forms reflect differing political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
+**Military institutions of the Known World** encompass the organisations through which civilisations provide for defence, coordinate military personnel and exercise armed authority. Their organisation reflects political arrangements, inherited martial traditions, geography and access to magical and industrial technologies.
 
 By 1762 A.Di., standing armed forces coexist with mercenary formations, specialist associations, communal militias and aquatic defence institutions. These arrangements do not constitute a single universal military system. Even societies with comparable industrial capabilities may organise their armed personnel differently.
 
@@ -116,7 +116,7 @@ Loretician military institutions integrate magical specialists with conventional
 
 ### Misan Republic
 
-Misanese military responsibilities are substantially undertaken by mercenary forces. Riverine geography shapes the Republic's defensive institutions.
+Mercenary forces undertake a substantial share of Misanese military responsibilities. Riverine geography shapes the Republic's defensive institutions.
 
 ### Gnomish civilisation
 
@@ -174,7 +174,7 @@ Their collective representation coexists with the autonomy of individual Matriar
 | [Archon Combat Support Company](/Galatonia/articles/archon-combat-support-company/) | 231-person establishment and six specialist platoons |
 | [Archon Logistics Company](/Galatonia/articles/archon-logistics-company/) | 194-person establishment and five logistics elements |
 | [Archon Regiment](/Galatonia/articles/archon-regiment/) | Permanent infantry-heavy formation and specialised battalions |
-| [Archon Division](/Galatonia/articles/archon-division/) | Four regiments and battlefront responsibility |
+| [Archon Division](/Galatonia/articles/archon-division/) | Four principal regiments, separate Divisional Support Regiment and battlefront responsibility |
 | [Archon Corps and Field Army Headquarters](/Galatonia/articles/archon-corps-and-field-army-headquarters/) | Corps and staff-based field army headquarters |
 | [Archon Military Communications](/Galatonia/articles/archon-military-communications/) | Institutional communications roles and complementary technologies |
 | [Loretician Military Institutions and Mage Corps](/Galatonia/articles/loretician-military-institutions/) | Mage integration and institutional traditions |

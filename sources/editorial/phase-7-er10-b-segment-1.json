@@ -1,0 +1,869 @@
+{
+  "package": "ER10.B",
+  "segment": 1,
+  "option": "C",
+  "parent": "a84af40a6511e25747d1bf10c6b15fdcb595f66f",
+  "approvedScope": [
+    "archonian-agricultural-mechanisation",
+    "archonian-agriculture",
+    "archonian-banking-and-financial-institutions",
+    "archonian-civil-engineering",
+    "archonian-civilian-aux-infrastructure",
+    "archonian-civilian-communications",
+    "archonian-civilian-industry",
+    "archonian-civilian-radio-services",
+    "archonian-commercial-enterprises",
+    "archonian-commercial-logistics",
+    "archonian-commercial-mana-industry",
+    "archonian-conventional-fuel-industry",
+    "archonian-cooperative-enterprises",
+    "archonian-crown",
+    "archonian-customs-administration",
+    "archonian-domestic-commerce"
+  ],
+  "articleCount": 16,
+  "articlesEdited": 2,
+  "passageCount": 2,
+  "records": [
+    {
+      "id": "archonian-agricultural-mechanisation",
+      "path": "src/content/articles/archonian-agricultural-mechanisation.md",
+      "baselineBlob": "b9e64c614c99e42e882605b4d232388f1af0b978",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-agriculture",
+          "archonian-civilian-industry",
+          "archonian-cooperative-enterprises",
+          "archonian-research-institutions",
+          "archonian-public-infrastructure",
+          "archonian-natural-resource-management"
+        ],
+        "workPackage": "AS06.4 — agriculture, forestry and natural resources",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+            "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+          }
+        ],
+        "withheld": [
+          "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-agriculture",
+      "path": "src/content/articles/archonian-agriculture.md",
+      "baselineBlob": "40a47c38f2ba8bb4c67adf0f22b6bcd086ec5710",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archon-territories",
+          "archonian-agriculture-and-resources",
+          "archonian-economy",
+          "archonian-cooperative-enterprises",
+          "calden",
+          "archonian-agricultural-mechanisation",
+          "archonian-food-production-and-distribution",
+          "archonian-natural-resource-management"
+        ],
+        "workPackage": "AS06.4 — agriculture, forestry and natural resources",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+            "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+          }
+        ],
+        "withheld": [
+          "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Crop varieties, livestock breeds, yields, racial dietary requirements, land ownership details, specific equipment models, manufacturer attributions, individual mines and deposits, forestry enterprises, extraction quotas, licensing, resource ownership, conservation thresholds, food prices, quantities and Branch custodianship remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-banking-and-financial-institutions",
+      "path": "src/content/articles/archonian-banking-and-financial-institutions.md",
+      "baselineBlob": "b429234df9be1d95c9d81866799d27e340614097",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-economy",
+          "archonian-commercial-enterprises",
+          "archonian-cooperative-enterprises",
+          "archonian-public-enterprises",
+          "archonian-commerce-and-labour",
+          "archonian-crown",
+          "archonian-reserve-bank",
+          "archonian-monetary-system",
+          "archonian-international-commercial-finance"
+        ],
+        "workPackage": "AS06.2 — currency, banking and public finance",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+            "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+          },
+          {
+            "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+            "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+          }
+        ],
+        "withheld": [
+          "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-civil-engineering",
+      "path": "src/content/articles/archonian-civil-engineering.md",
+      "baselineBlob": "6dccfb68182c08c49bc3b5d64148d5e293ed3c4f",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-civilian-communications",
+          "archonian-telephone-networks",
+          "archonian-public-infrastructure",
+          "archonian-public-utilities",
+          "archonian-transportation-networks",
+          "archonian-municipal-services",
+          "archonian-urban-planning-and-development"
+        ],
+        "workPackage": "AS06.8 — communications and civilian infrastructure",
+        "sources": [
+          {
+            "source": "Author approval of consolidated AS06.8 communications and civilian infrastructure, Option C",
+            "decision": "Nationally coordinated mixed-ownership infrastructure; six communications modes, eight civilian Aux applications and seven technological limits, national postal service under Home Affairs with six service categories, wired telephone networks, six civilian radio uses, eight civil engineering categories, eight municipal responsibilities, four settlement types, six regional priorities, six resilience principles and nine institutional responsibilities. No military Aux connection, new magical capabilities, monopoly, universal access, independent municipal police or additional principal department."
+          }
+        ],
+        "withheld": [
+          "Postal rates, telephone numbers, broadcasting frequencies, station names, construction dates, coverage statistics, named operators, specific local powers and exact infrastructure alignments remain unspecified.",
+          "Unrecovered additional details of the interrupted AS06.3 proposal remain open.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Postal rates, telephone numbers, broadcasting frequencies, station names, construction dates, coverage statistics, named operators, specific local powers and exact infrastructure alignments remain unspecified.",
+        "Unrecovered additional details of the interrupted AS06.3 proposal remain open.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-civilian-aux-infrastructure",
+      "path": "src/content/articles/archonian-civilian-aux-infrastructure.md",
+      "baselineBlob": "b54f31841c06addcc162e73dc29729b98727386a",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-civilian-communications",
+          "aux-communications-networks",
+          "miravell-inscription-laboratories",
+          "archonian-civilian-government"
+        ],
+        "workPackage": "AS06.8 — communications and civilian infrastructure",
+        "sources": [
+          {
+            "source": "Author approval of consolidated AS06.8 communications and civilian infrastructure, Option C",
+            "decision": "Nationally coordinated mixed-ownership infrastructure; six communications modes, eight civilian Aux applications and seven technological limits, national postal service under Home Affairs with six service categories, wired telephone networks, six civilian radio uses, eight civil engineering categories, eight municipal responsibilities, four settlement types, six regional priorities, six resilience principles and nine institutional responsibilities. No military Aux connection, new magical capabilities, monopoly, universal access, independent municipal police or additional principal department."
+          }
+        ],
+        "withheld": [
+          "Postal rates, telephone numbers, broadcasting frequencies, station names, construction dates, coverage statistics, named operators, specific local powers and exact infrastructure alignments remain unspecified.",
+          "Unrecovered additional details of the interrupted AS06.3 proposal remain open.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Postal rates, telephone numbers, broadcasting frequencies, station names, construction dates, coverage statistics, named operators, specific local powers and exact infrastructure alignments remain unspecified.",
+        "Unrecovered additional details of the interrupted AS06.3 proposal remain open.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-civilian-communications",
+      "path": "src/content/articles/archonian-civilian-communications.md",
+      "baselineBlob": "38a1e94b276097f7e69f5b7d072f5654d874738f",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-domestic-technology",
+          "archonian-mass-media-and-journalism",
+          "archonian-postal-and-courier-services",
+          "archonian-telephone-networks",
+          "archonian-civilian-radio-services",
+          "archonian-civilian-aux-infrastructure",
+          "archonian-civil-engineering"
+        ],
+        "workPackage": "AS06.8 — communications and civilian infrastructure",
+        "sources": [
+          {
+            "source": "Author approval of consolidated AS06.8 communications and civilian infrastructure, Option C",
+            "decision": "Nationally coordinated mixed-ownership infrastructure; six communications modes, eight civilian Aux applications and seven technological limits, national postal service under Home Affairs with six service categories, wired telephone networks, six civilian radio uses, eight civil engineering categories, eight municipal responsibilities, four settlement types, six regional priorities, six resilience principles and nine institutional responsibilities. No military Aux connection, new magical capabilities, monopoly, universal access, independent municipal police or additional principal department."
+          }
+        ],
+        "withheld": [
+          "Postal rates, telephone numbers, broadcasting frequencies, station names, construction dates, coverage statistics, named operators, specific local powers and exact infrastructure alignments remain unspecified.",
+          "Unrecovered additional details of the interrupted AS06.3 proposal remain open.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Postal rates, telephone numbers, broadcasting frequencies, station names, construction dates, coverage statistics, named operators, specific local powers and exact infrastructure alignments remain unspecified.",
+        "Unrecovered additional details of the interrupted AS06.3 proposal remain open.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-civilian-industry",
+      "path": "src/content/articles/archonian-civilian-industry.md",
+      "baselineBlob": "a3f21fd366249a7e139cd6cb366b033b78d025e8",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-economy",
+          "archonian-commerce-and-labour",
+          "archon-industrial-supply",
+          "eisenbruck",
+          "archonian-manufacturing-enterprises",
+          "archonian-industrial-production-and-research",
+          "archonian-agricultural-mechanisation",
+          "archonian-forestry",
+          "archonian-mining-and-mineral-resources",
+          "archonian-energy-economy",
+          "archonian-conventional-fuel-industry",
+          "archonian-labour-and-employment",
+          "archonian-occupational-safety"
+        ],
+        "workPackage": "AS06.3 — civilian industry and manufacturing",
+        "sources": [
+          {
+            "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+            "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+          },
+          {
+            "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+            "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+          },
+          {
+            "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+            "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+          },
+          {
+            "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
+            "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+          }
+        ],
+        "withheld": [
+          "Unrecovered details of the interrupted proposal; additional company names, founding dates, named product models, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Unrecovered details of the interrupted proposal; additional company names, founding dates, named product models, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-civilian-radio-services",
+      "path": "src/content/articles/archonian-civilian-radio-services.md",
+      "baselineBlob": "8f5839807b4c187116308ced2db9b80c2f73253f",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-civilian-communications",
+          "radio-communications",
+          "archonian-mass-media-and-journalism",
+          "halden-and-rusk-electrical"
+        ],
+        "workPackage": "AS06.8 — communications and civilian infrastructure",
+        "sources": [
+          {
+            "source": "Author approval of consolidated AS06.8 communications and civilian infrastructure, Option C",
+            "decision": "Nationally coordinated mixed-ownership infrastructure; six communications modes, eight civilian Aux applications and seven technological limits, national postal service under Home Affairs with six service categories, wired telephone networks, six civilian radio uses, eight civil engineering categories, eight municipal responsibilities, four settlement types, six regional priorities, six resilience principles and nine institutional responsibilities. No military Aux connection, new magical capabilities, monopoly, universal access, independent municipal police or additional principal department."
+          }
+        ],
+        "withheld": [
+          "Postal rates, telephone numbers, broadcasting frequencies, station names, construction dates, coverage statistics, named operators, specific local powers and exact infrastructure alignments remain unspecified.",
+          "Unrecovered additional details of the interrupted AS06.3 proposal remain open.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Postal rates, telephone numbers, broadcasting frequencies, station names, construction dates, coverage statistics, named operators, specific local powers and exact infrastructure alignments remain unspecified.",
+        "Unrecovered additional details of the interrupted AS06.3 proposal remain open.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-commercial-enterprises",
+      "path": "src/content/articles/archonian-commercial-enterprises.md",
+      "baselineBlob": "22bfd6ee49a2677e33cb0bfedbf902bf708b22e6",
+      "passages": [
+        {
+          "before": "Their existing founding dates and specialisations are preserved in the industrial supply catalogue.",
+          "after": "Their founding dates and specialisations are recorded in the industrial supply catalogue.",
+          "originalLine": 24,
+          "rationale": "Remove development-oriented phrasing; preserve established industrial and geographical facts.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-commerce-and-labour",
+          "archonian-wealth-and-class-relations",
+          "archon-industrial-supply",
+          "archonian-economy",
+          "archonian-economic-governance",
+          "archonian-banking-and-financial-institutions",
+          "archonian-taxation-and-revenue",
+          "archonian-merchant-enterprises"
+        ],
+        "workPackage": "AS06.1 — economic structure and enterprise",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+            "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+          },
+          {
+            "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+            "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+          },
+          {
+            "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+            "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+          }
+        ],
+        "withheld": [
+          "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Expression only; industrial provenance and settlement geography unchanged."
+    },
+    {
+      "id": "archonian-commercial-logistics",
+      "path": "src/content/articles/archonian-commercial-logistics.md",
+      "baselineBlob": "2bc960d46eeee18cc66358e4c01348ccf2f09975",
+      "passages": [
+        {
+          "before": "These roles preserve the established settlement catalogue.",
+          "after": "These commercial roles reflect the established settlement geography.",
+          "originalLine": 32,
+          "rationale": "Remove development-oriented phrasing; preserve established industrial and geographical facts.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-domestic-commerce",
+          "archonian-international-trade",
+          "archonian-merchant-enterprises",
+          "archonian-inland-commerce",
+          "archonian-transportation-networks",
+          "archonian-food-production-and-distribution",
+          "archon-territories"
+        ],
+        "workPackage": "AS06.7 — domestic and international commerce",
+        "sources": [
+          {
+            "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+            "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+          }
+        ],
+        "withheld": [
+          "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Expression only; industrial provenance and settlement geography unchanged."
+    },
+    {
+      "id": "archonian-commercial-mana-industry",
+      "path": "src/content/articles/archonian-commercial-mana-industry.md",
+      "baselineBlob": "44dfcdf301f23ff13b7833b45d139af935ae9985",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-energy-economy",
+          "archonian-mana-charging-and-distribution",
+          "archonian-natural-resource-management",
+          "archonian-agriculture-and-resources",
+          "alderwick-energy-instruments",
+          "archonian-research-institutions"
+        ],
+        "workPackage": "AS06.5 — energy, mana and public utilities",
+        "sources": [
+          {
+            "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+            "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+          }
+        ],
+        "withheld": [
+          "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-conventional-fuel-industry",
+      "path": "src/content/articles/archonian-conventional-fuel-industry.md",
+      "baselineBlob": "de1e2d8d102297bcd1b2dd0d250339d47fe0668c",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-energy-economy",
+          "archonian-electrical-generation-and-distribution",
+          "archonian-natural-resource-management",
+          "archonian-civilian-industry"
+        ],
+        "workPackage": "AS06.5 — energy, mana and public utilities",
+        "sources": [
+          {
+            "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+            "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+          }
+        ],
+        "withheld": [
+          "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Generating capacity, tariffs, fuel and mana prices, named stations and charging establishments, exact utility coverage, technical standards and ownership arrangements remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-cooperative-enterprises",
+      "path": "src/content/articles/archonian-cooperative-enterprises.md",
+      "baselineBlob": "3964605dbc38b7d70caf79caaf57eda3ad8d3ef9",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-commerce-and-labour",
+          "archonian-social-structure",
+          "archonian-economy",
+          "archonian-economic-governance",
+          "archonian-banking-and-financial-institutions",
+          "archonian-agriculture",
+          "archonian-agricultural-mechanisation",
+          "archonian-food-production-and-distribution"
+        ],
+        "workPackage": "AS06.1 — economic structure and enterprise",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+            "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+          },
+          {
+            "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+            "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+          },
+          {
+            "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+            "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+          }
+        ],
+        "withheld": [
+          "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact corporate taxation, ownership percentages, competition laws, incorporation requirements, individual public enterprises, cooperative governance details and national economic statistics remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-crown",
+      "path": "src/content/articles/archonian-crown.md",
+      "baselineBlob": "6f76f63eb8dff15af952d0423477b35a32493e74",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-economy",
+          "archonian-monetary-system",
+          "archonian-reserve-bank",
+          "archonian-banking-and-financial-institutions"
+        ],
+        "workPackage": "AS06.2 — currency, banking and public finance",
+        "sources": [
+          {
+            "source": "Author approval, consolidated AS06.2 currency, banking and public finance, Option C, including Crown and Mark denominations",
+            "decision": "Managed national currency with diversified precious-metal and foreign monetary reserves, no compulsory fixed-metal convertibility or mana standard; Crown AC, 100 Marks per Crown; exact seven coin and six banknote denominations; Reserve Bank with seven responsibilities and professional autonomy, no twelfth department or appropriations authority; seven financial establishment categories, six payment methods, eight revenue categories and lawful public borrowing. Existing Council, Treasury and GHQ authority and Aux restrictions retained."
+          }
+        ],
+        "withheld": [
+          "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Purchasing power, exchange rates, wages, currency artwork and security features, founding dates, named commercial banks, precise reserve composition, regulatory division, monetary instruments, interest rates, tax rates, thresholds, inheritance taxation, public debt limits, bond terms and detailed financial procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-customs-administration",
+      "path": "src/content/articles/archonian-customs-administration.md",
+      "baselineBlob": "7b6bd1655afb55c43e990b32e322ed4e2e87ab21",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archonian-international-trade",
+          "archonian-taxation-and-revenue",
+          "archonian-economic-governance",
+          "archonian-strategic-trade-regulation"
+        ],
+        "workPackage": "AS06.7 — domestic and international commerce",
+        "sources": [
+          {
+            "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+            "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+          }
+        ],
+        "withheld": [
+          "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    },
+    {
+      "id": "archonian-domestic-commerce",
+      "path": "src/content/articles/archonian-domestic-commerce.md",
+      "baselineBlob": "f5392edb284e340afa1fd42dee4ff2ce85a5d7d0",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "organisations",
+        "status": "canon",
+        "related": [
+          "archon-sphere",
+          "archonian-economy",
+          "archonian-commerce-and-labour",
+          "archonian-food-production-and-distribution",
+          "archonian-merchant-enterprises",
+          "archonian-commercial-logistics",
+          "archonian-strategic-trade-regulation"
+        ],
+        "workPackage": "AS06.7 — domestic and international commerce",
+        "sources": [
+          {
+            "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
+            "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+          }
+        ],
+        "withheld": [
+          "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+          "Capital punishment and prison labour remain unresolved."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Named companies, trade volumes, trade balances, tariff rates, institutional customs name and powers, treaties, foreign port rights, exact routes, embargoes, restricted commodity lists and detailed licensing procedures remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim after review; existing institutional, economic or technological distinctions preserved."
+    }
+  ],
+  "limitations": "Source and structural checks; exact-head CI and rendered acceptance required. Full original transcripts not independently recovered."
+}

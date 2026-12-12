@@ -26,10 +26,37 @@ jobs:
       - run: npm run build
       - run: npm run test:site
       - run: node scripts/check-baseline.mjs
+      - name: Run Phase VII read-only editorial corpus diagnostic
+        run: |
+          mkdir -p "$RUNNER_TEMP/editorial-audit"
+          node scripts/audit-editorial.mjs > "$RUNNER_TEMP/editorial-audit/phase-7-language-audit.json"
+      - name: Preserve Phase VII editorial audit evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-audit-${{ github.run_id }}
+          path: ${{ runner.temp }}/editorial-audit/phase-7-language-audit.json
+          if-no-files-found: error
+          retention-days: 90
       - name: Install browser QA dependency
         run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
       - run: npx playwright install --with-deps chromium
       - run: node scripts/check-search-browser.mjs
+      - name: Build immutable ER02 visual comparison baseline
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/er03-baseline" 5d983fdf436dc3d36106c81ef4d32cb7e15241ec
+          cd "$RUNNER_TEMP/er03-baseline"
+          npm ci
+          npm run build
+      - name: Run ER03 representative visual comparisons
+        run: node scripts/check-er03-browser.mjs "$RUNNER_TEMP/er03-baseline/dist"
+      - name: Preserve ER03 before-and-after visual evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: er03-visual-pilots-${{ github.run_id }}
+          path: qa-er03/
+          if-no-files-found: error
+          retention-days: 90
       - name: Preserve desktop QA evidence
         if: always()
         uses: actions/upload-artifact@v4

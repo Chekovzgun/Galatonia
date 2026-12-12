@@ -1,0 +1,491 @@
+{
+  "package": "ER08.9",
+  "option": "C",
+  "parent": "852a50b6e152cee5fc882060adfb4fd351483960",
+  "approvedScope": [
+    "archon-military-installations",
+    "archon-land-forces-training-establishments",
+    "archon-maritime-training-establishments",
+    "archon-aviation-training-establishments",
+    "harrowmere-training-grounds",
+    "stillbank-river-station",
+    "valour-barracks",
+    "westmere-air-station"
+  ],
+  "articleCount": 8,
+  "articlesEdited": 2,
+  "passageCount": 2,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 0,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "archon-military-installations",
+      "path": "src/content/articles/archon-military-installations.md",
+      "baselineBlob": "bb353a1c6ca15b9b81d0ed66618502b286bf54be",
+      "passages": [
+        {
+          "before": "Other sites in this register are not assigned precise geographical locations.",
+          "after": "The approved civilian-settlement associations of Westmere Air Station and Stillbank River Station do not establish precise facility coordinates or municipal boundaries. Other sites in this register are not assigned precise geographical locations.",
+          "rationale": "Clarify the existing AS04.2 settlement associations without establishing precise locations; retain original geographical limitation.",
+          "originalLine": 38,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-armed-forces",
+          "archon-sphere",
+          "fornstein-defence-house",
+          "valour-barracks",
+          "harrowmere-training-grounds",
+          "westmere-air-station",
+          "stillbank-river-station",
+          "keldran-central-stores"
+        ],
+        "workPackage": "AF11 — military installations",
+        "sources": [
+          {
+            "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+            "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+          },
+          {
+            "source": "Delegated AF11 development",
+            "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+          }
+        ],
+        "withheld": [
+          "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Existing geographical association or grammatical clarification only; no new canonical location, institutional establishment or technical detail."
+    },
+    {
+      "id": "archon-land-forces-training-establishments",
+      "path": "src/content/articles/archon-land-forces-training-establishments.md",
+      "baselineBlob": "62e8c848cf616a0d76b5637c39306a624fa18c84",
+      "passages": [
+        {
+          "before": "The instructional responsibilities of the Land Forces reflect its infantry-first tradition",
+          "after": "The instructional responsibilities of the Land Forces reflect their infantry-first tradition",
+          "rationale": "Correct grammatical agreement; retain professional and historical descriptions.",
+          "originalLine": 23,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-land-forces",
+          "archon-military-training-and-education",
+          "archon-military-personnel-and-recruitment",
+          "archon-general-headquarters",
+          "harrowmere-training-grounds"
+        ],
+        "workPackage": "AF08 — military education and career progression",
+        "sources": [
+          {
+            "source": "Published E01 personnel, rank, Richvern and training articles; AF05.2 and AF06.2 service education",
+            "decision": "Retain all contractual terms, rank distinctions, racial eligibility, service qualifications and GHQ oversight."
+          },
+          {
+            "source": "Delegated continuation of AF08",
+            "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+          }
+        ],
+        "withheld": [
+          "Exact course durations, promotion intervals, mandatory time-in-grade, named schools other than Richvern, founding dates, salaries, promotion quotas and new military grades remain unspecified. No alteration to established service bonds, ranks, formations or constitutional authority."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact course durations, promotion intervals, mandatory time-in-grade, named schools other than Richvern, founding dates, salaries, promotion quotas and new military grades remain unspecified. No alteration to established service bonds, ranks, formations or constitutional authority."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Existing geographical association or grammatical clarification only; no new canonical location, institutional establishment or technical detail."
+    },
+    {
+      "id": "archon-maritime-training-establishments",
+      "path": "src/content/articles/archon-maritime-training-establishments.md",
+      "baselineBlob": "00908cb53677fd71f6f730670489892868ea3169",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-maritime-forces",
+          "archon-military-training-and-education",
+          "archon-river-stations"
+        ],
+        "workPackage": "AF06.2 — Maritime Forces organisation",
+        "sources": [
+          {
+            "source": "Established inland maritime service, GHQ, military rank and support articles",
+            "decision": "Preserve landlocked geography, variable detachments and flotillas, common ranks, distinct shore and professional establishments."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+          }
+        ],
+        "withheld": [
+          "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing training responsibilities, dates and facility associations preserved."
+    },
+    {
+      "id": "archon-aviation-training-establishments",
+      "path": "src/content/articles/archon-aviation-training-establishments.md",
+      "baselineBlob": "ca015f48687a9116bc6b549fa7356c14d5a99c7d",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-aerial-forces",
+          "archon-military-training-and-education",
+          "archon-air-station-establishments"
+        ],
+        "workPackage": "AF05.2 — aviation organisation",
+        "sources": [
+          {
+            "source": "Existing Aerial Forces, GHQ, ranks, training and support articles",
+            "decision": "Preserve permanent squadron and group concept, independent ground support, shared rank and professional system and GHQ national oversight."
+          },
+          {
+            "source": "Delegated continuation of AF05",
+            "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+          }
+        ],
+        "withheld": [
+          "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing training responsibilities, dates and facility associations preserved."
+    },
+    {
+      "id": "harrowmere-training-grounds",
+      "path": "src/content/articles/harrowmere-training-grounds.md",
+      "baselineBlob": "a46f0378be2b2b41bb3151780f7484ebaced3a7f",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-installations",
+          "archon-land-forces-training-establishments"
+        ],
+        "workPackage": "AF11 — military installations",
+        "sources": [
+          {
+            "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+            "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+          },
+          {
+            "source": "Delegated AF11 development",
+            "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+          }
+        ],
+        "withheld": [
+          "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing training responsibilities, dates and facility associations preserved."
+    },
+    {
+      "id": "stillbank-river-station",
+      "path": "src/content/articles/stillbank-river-station.md",
+      "baselineBlob": "26eab0a0609a26fa39db39ce9af4a8e1abeb07f9",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-installations",
+          "6th-lockkeepers-flotilla",
+          "archon-river-stations",
+          "stillbank"
+        ],
+        "workPackage": "AF11 — military installations",
+        "sources": [
+          {
+            "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+            "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+          },
+          {
+            "source": "Delegated AF11 development",
+            "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+          },
+          {
+            "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+            "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+          }
+        ],
+        "withheld": [
+          "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing training responsibilities, dates and facility associations preserved."
+    },
+    {
+      "id": "valour-barracks",
+      "path": "src/content/articles/valour-barracks.md",
+      "baselineBlob": "8f3cb932c948e1963cb5001f1f26062d74a6c464",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-installations",
+          "19th-valour-battalion"
+        ],
+        "workPackage": "AF11 — military installations",
+        "sources": [
+          {
+            "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+            "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+          },
+          {
+            "source": "Delegated AF11 development",
+            "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+          }
+        ],
+        "withheld": [
+          "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing training responsibilities, dates and facility associations preserved."
+    },
+    {
+      "id": "westmere-air-station",
+      "path": "src/content/articles/westmere-air-station.md",
+      "baselineBlob": "75852b878d00faf8b23f08c159df7149c0c79b43",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-installations",
+          "14th-kestrel-squadron",
+          "archon-air-station-establishments",
+          "westmere"
+        ],
+        "workPackage": "AF11 — military installations",
+        "sources": [
+          {
+            "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+            "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+          },
+          {
+            "source": "Delegated AF11 development",
+            "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+          },
+          {
+            "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+            "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+          }
+        ],
+        "withheld": [
+          "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; existing training responsibilities, dates and facility associations preserved."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "852a50b6e152cee5fc882060adfb4fd351483960",
+    "ci": 392,
+    "runId": 48920414662,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Training and qualifications",
+      "assessment": "GHQ standards, service-specific occupational qualifications, Richvern distinction, unspecified course lengths and technical descriptions retained."
+    },
+    {
+      "topic": "Geographical associations",
+      "assessment": "AS04.2 civilian settlement associations independently checked against Westmere, Stillbank and Archon Territories articles. No precise coordinates, boundaries or new locations inferred."
+    },
+    {
+      "topic": "Installation chronology and authority",
+      "assessment": "All installation dates, existing formation associations and distinction between facility administration and formation command retained. No new capacities or technical details."
+    }
+  ],
+  "limitations": "All eight original expansion-ledger entries preserved; no original transcript recovery claimed. Six articles retained verbatim. 11 direct source assertions and register links checked; full exact-head CI and rendered acceptance required.",
+  "acceptance": {
+    "head": "3bf0c428c14917b488ab8629b88aeec6a1b978f9",
+    "ci": 393,
+    "runId": 48924366374,
+    "visualArtifactId": 16595520539,
+    "screenshots": 64,
+    "directlyInspected": 64,
+    "articles": 8,
+    "automatedBrowserChecks": "passed",
+    "note": "All 64 default and expanded views inspected in eight scaled contact sheets at 1440px and 390px, both themes. Archive SHA-256 509808876f082334d3faf7edfc1a7b0ca0f2ae962b0431f019475984029b9583 matches GitHub digest. No blocking layout defects apparent at contact-sheet scale. Wide installation-register table extends beyond visible mobile table area; horizontal scroll interaction not independently exercised. Full-resolution originals retained."
+  },
+  "followUp": [
+    {
+      "id": "ER08.9-F01",
+      "status": "deferred",
+      "scope": "ER11",
+      "issue": "Review mobile installation register wide table visibility and horizontal scrolling; no shared layout change in this cohort."
+    }
+  ]
+}

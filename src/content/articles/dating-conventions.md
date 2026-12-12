@@ -28,7 +28,7 @@ related:
   - mermaid-historical-chronology
   - master-historical-chronology
 ---
-The **B.A. and A.Di. dating conventions** provide the common framework for dating historical events. Aurora's disappearance marks 1 Aurelis, 1 A.Di.
+The **B.A. and A.Di. dating conventions** provide the common system for dating historical events. Aurora's disappearance marks 1 Aurelis, 1 A.Di.
 
 ## B.A. notation
 
@@ -51,7 +51,7 @@ The year 1 B.A. is followed directly by 1 A.Di. There is no year zero.
 
 ## Historical intervals
 
-For equivalent points in two years using the same notation, the interval is the absolute difference of the year numbers. Across the epoch, add the two year numbers and subtract one. For example, 30 B.A. to 1 A.Di. is 30 years. From c. 7000 B.A. to 1762 A.Di., the arithmetic difference is approximately 8,761 years; the historical span is commonly expressed as approximately 8,760 years. Neither is an exact elapsed duration because the original Amalgamation date is approximate and month/day dates are not specified.
+For equivalent points in two years using the same notation, the interval is the absolute difference of the year numbers. Across the epoch, add the two year numbers and subtract one. For example, 30 B.A. to 1 A.Di. is 30 years. From c. 7000 B.A. to 1762 A.Di., the arithmetic difference is approximately 8,761 years; the historical span is commonly expressed as approximately 8,760 years. Neither gives an exact elapsed duration because the date of the Amalgamation is approximate and the month and day are not specified.
 
 ## Historical date precision
 

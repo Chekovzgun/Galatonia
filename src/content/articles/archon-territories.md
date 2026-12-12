@@ -56,7 +56,7 @@ related:
 ---
 The **Archon Territories** encompass the central continental region administered by the Archon Sphere.
 
-Characterised by extensive forests, rolling hills and open plains, the region constitutes an important geographical centre of the Known World, situated between several major civilisations.
+With extensive forests, rolling hills and open plains, the region occupies an important central position between several major civilisations of the Known World.
 
 Its contemporary political identity developed following the collapse of the Arkos Empire and the establishment of the multiracial Archon Sphere after the Third Arkos Civil War.
 
@@ -66,7 +66,7 @@ The Archon Territories are landlocked. The Mesomaic buffer zone and mainland coa
 
 ### Forests
 
-Deep forests constitute a prominent feature of the Archon landscape.
+Deep forests are a prominent feature of the Archon landscape.
 
 These forested environments form part of the broader continental geography alongside mountainous regions, rolling hills and open plains.
 
@@ -78,7 +78,7 @@ Together with the forests and plains, they contribute to the varied geographical
 
 ### Open plains
 
-Open plains constitute another significant feature of the Archon Territories.
+Open plains are another prominent feature of the Archon Territories.
 
 ### Mountainous frontier
 
@@ -150,7 +150,7 @@ Some of these successor societies contributed to the subsequent emergence of the
 
 The [Arkos Empire](/Galatonia/articles/arkos-empire/) developed around a system of High Elven castles.
 
-These castles constituted the foundations of its political organisation, which was characterised by an established racial hierarchy.
+These castles formed the foundations of its political organisation, which was characterised by an established racial hierarchy.
 
 The [Castle Clans](/Galatonia/articles/arkosian-castle-clans/) originated in fortified Branch sanctuaries whose settlements became domains under Clan Matriarchs. These centres of authority endured through unsuccessful regional consolidation attempts.
 
@@ -186,7 +186,7 @@ The Thalassian Concord maintains River Mermaid communities within the waterways 
 
 The mountainous [Cradle](/Galatonia/articles/the-cradle/) lies east of the Archon Sphere.
 
-It constitutes the principal geographical homeland of Gnomish civilisation.
+It is the principal geographical homeland of Gnomish civilisation.
 
 Its autonomous communities and representative institutions possess a political identity distinct from the Archon Sphere.
 
@@ -222,7 +222,7 @@ Their presence reflects the historical development of the Daelilai successor soc
 
 ### Human communities
 
-Human settlements constitute an important component of the Archon Territories.
+Human settlements form an important part of the Archon Territories.
 
 Among these populations are communities belonging to the Paradisian ethnocultural group.
 

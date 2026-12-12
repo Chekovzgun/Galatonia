@@ -16,7 +16,7 @@ related:
   - archon-military-aircraft
   - archon-aerial-forces
 ---
-The **A-19 Glasswing** was a general-purpose aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Avren Aeronautical Works](/Galatonia/articles/avren-aeronautical-works/). Its appearance is characterised by single propeller, enclosed forward cockpit, high wing.
+The **A-19 Glasswing** was a general-purpose aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Avren Aeronautical Works](/Galatonia/articles/avren-aeronautical-works/). Its appearance is characterised by a single propeller, an enclosed forward cockpit and a high wing.
 
 ## Development and service
 

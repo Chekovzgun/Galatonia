@@ -1,0 +1,198 @@
+{
+  "package": "ER05",
+  "status": "validated",
+  "option": "C",
+  "validatedHead": "895ea5f9174323b78d89723d433cac29389b9637",
+  "ci": 365,
+  "runId": 48808472678,
+  "articlesAccepted": 25,
+  "articlesWithEdits": 22,
+  "articlesRetainedVerbatim": [
+    "mermaids",
+    "misan-republic",
+    "archon-sphere"
+  ],
+  "passageRefinements": 57,
+  "historicalMappings": 413,
+  "phaseVProtectedPassages": 95,
+  "additionalProtectedPassageChecks": 83,
+  "cohortScreenshots": 200,
+  "reviewRecords": [
+    "sources/editorial/phase-7-er05-1-review.json",
+    "sources/editorial/phase-7-er05-2-review.json",
+    "sources/editorial/phase-7-er05-3-review.json",
+    "sources/editorial/phase-7-er05-4-review.json",
+    "sources/editorial/phase-7-er05-5-review.json",
+    "sources/editorial/phase-7-er05-6-review.json"
+  ],
+  "scores": [
+    {
+      "id": "races-and-peoples",
+      "score": 93,
+      "ci": 360,
+      "canonPass": true
+    },
+    {
+      "id": "elves",
+      "score": 95,
+      "ci": 360,
+      "canonPass": true
+    },
+    {
+      "id": "humans",
+      "score": 95,
+      "ci": 360,
+      "canonPass": true
+    },
+    {
+      "id": "gnomes",
+      "score": 96,
+      "ci": 360,
+      "canonPass": true
+    },
+    {
+      "id": "dwarves",
+      "score": 95,
+      "ci": 360,
+      "canonPass": true
+    },
+    {
+      "id": "mermaids",
+      "score": 94,
+      "ci": 360,
+      "canonPass": true
+    },
+    {
+      "id": "high-elves",
+      "score": 94,
+      "ci": 361,
+      "canonPass": true
+    },
+    {
+      "id": "lumos",
+      "score": 94,
+      "ci": 361,
+      "canonPass": true
+    },
+    {
+      "id": "paradisians",
+      "score": 94,
+      "ci": 361,
+      "canonPass": true
+    },
+    {
+      "id": "sofogos",
+      "score": 94,
+      "ci": 361,
+      "canonPass": true
+    },
+    {
+      "id": "oceanic-mermaids",
+      "score": 94,
+      "ci": 361,
+      "canonPass": true
+    },
+    {
+      "id": "river-mermaids",
+      "score": 94,
+      "ci": 361,
+      "canonPass": true
+    },
+    {
+      "id": "nations-and-civilisations",
+      "score": 95,
+      "ci": 362,
+      "canonPass": true
+    },
+    {
+      "id": "daelilai",
+      "score": 96,
+      "ci": 362,
+      "canonPass": true
+    },
+    {
+      "id": "lorelei-conclaves",
+      "score": 95,
+      "ci": 362,
+      "canonPass": true
+    },
+    {
+      "id": "arkos-empire",
+      "score": 94,
+      "ci": 362,
+      "canonPass": true
+    },
+    {
+      "id": "league-of-principalities",
+      "score": 95,
+      "ci": 362,
+      "canonPass": true
+    },
+    {
+      "id": "loretician-empire",
+      "score": 94,
+      "ci": 363,
+      "canonPass": true
+    },
+    {
+      "id": "misan-republic",
+      "score": 93,
+      "ci": 363,
+      "canonPass": true
+    },
+    {
+      "id": "algonian-tri-city-kingdom",
+      "score": 96,
+      "ci": 363,
+      "canonPass": true
+    },
+    {
+      "id": "cradle-parliament",
+      "score": 94,
+      "ci": 364,
+      "canonPass": true
+    },
+    {
+      "id": "dwarven-city-states",
+      "score": 94,
+      "ci": 364,
+      "canonPass": true
+    },
+    {
+      "id": "mesomaic-matriarchy",
+      "score": 94,
+      "ci": 364,
+      "canonPass": true
+    },
+    {
+      "id": "thalassian-concord",
+      "score": 94,
+      "ci": 364,
+      "canonPass": true
+    },
+    {
+      "id": "archon-sphere",
+      "score": 91,
+      "ci": 365,
+      "canonPass": true
+    }
+  ],
+  "correctiveCI": [
+    359
+  ],
+  "preservation": "Immutable Mermaid pilot restored following CI 359; corrected CI 360 passed. Misan and Archon Sphere retained verbatim. All 95 Phase V national passage records retained; existing tests, chronology, article metadata, links, status, tables and canonical data unchanged.",
+  "limitations": [
+    "Representative visual review, not exhaustive inspection of all expanded screenshots.",
+    "Immutable prose cannot be freely rewritten; ER11 presentation improvements remain outstanding.",
+    "No production release authorised."
+  ],
+  "counters": {
+    "articlesFullyReviewed": 47,
+    "articlesSourceReviewed": 47,
+    "articlesEdited": 42,
+    "articlesRemaining": 387,
+    "packagesValidated": 5,
+    "newCodices": 0,
+    "canonAmendments": 0
+  }
+}

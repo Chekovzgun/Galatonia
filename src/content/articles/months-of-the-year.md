@@ -18,7 +18,7 @@ related:
   - days-of-the-week
   - dating-conventions
 ---
-The [Concordant Calendar](/Galatonia/articles/concordant-calendar/) divides the ordinary year into twelve months, comprising 365 days, or 366 in a leap year.
+The [Concordant Calendar](/Galatonia/articles/concordant-calendar/) divides the year into twelve months, with 365 days in an ordinary year and 366 in a leap year.
 
 ## Structure of the year
 
@@ -40,7 +40,7 @@ The [Concordant Calendar](/Galatonia/articles/concordant-calendar/) divides the 
 
 ## Beginning and end of the year
 
-Aurelis is the first month of the calendar, while Nivaris is the final month. Vaelis is the shortest month, with twenty-eight days in ordinary years and twenty-nine in leap years. In A.Di. years, the leap day occurs every fourth year, except centuries not divisible by four hundred.
+Aurelis is the first month of the calendar and Nivaris is the final month. Vaelis is the shortest month, with twenty-eight days in ordinary years and twenty-nine in leap years. In A.Di. years, the leap day occurs every fourth year, except centuries not divisible by four hundred.
 
 ## Seasonal associations
 
@@ -48,4 +48,4 @@ The Known World encompasses mountains, forests, plains and maritime territories.
 
 ## Historical dating
 
-Months provide greater chronological precision when surviving historical records identify them. Events known only by year or approximate period retain that precision; the epoch is 1 Aurelis, 1 A.Di.
+Months provide greater chronological precision when surviving historical records identify them. Events known only by year or approximate period retain that level of precision; the epoch is 1 Aurelis, 1 A.Di.

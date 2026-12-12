@@ -24,7 +24,7 @@ The Loretician Empire developed a distinctive tradition of magical ignition and 
 
 ## Historical development
 
-The Gnomish invention of gunpowder in 1127 A.Di. and the [standardisation of firearms and artillery](/Galatonia/history/#event-136) between 1208 and 1250 A.Di. established the industrial foundations of modern firearms. Subsequent manufacturing traditions developed different applications of magical engineering.
+The Gnomish invention of gunpowder in 1127 A.Di. and the [standardisation of firearms and artillery](/Galatonia/history/#event-136) between 1208 and 1250 A.Di. established the industrial foundations of modern firearms. Different manufacturing traditions subsequently developed their own applications of magical engineering.
 
 The [Loretician Empire](/Galatonia/articles/loretician-empire/) adopted Incantation Magic in early firearm ignition and later transitioned to Inked Magic rather than developing percussion caps. The Archon Sphere retained a predominantly conventional engineering tradition.
 
@@ -72,6 +72,6 @@ The [Archon military equipment](/Galatonia/articles/archon-military-equipment/) 
 
 ## Industrial and institutional significance
 
-Magical firearm engineering reflects the material resources, established industries and military institutions of its practitioners. The adoption of a magical system can introduce additional supply requirements and create industrial dependencies. Conventional equipment remains widespread, and different civilisations continue to employ distinct technological approaches.
+Magical firearm engineering reflects the material resources, established industries and military institutions of the societies that practise it. The adoption of a magical system can introduce additional supply requirements and create industrial dependencies. Conventional equipment remains widespread, and different civilisations continue to employ distinct technological approaches.
 
 For the historical and international comparison, see [Firearms of the Known World](/Galatonia/articles/firearms-of-the-known-world/) and [Military Technology and Equipment](/Galatonia/articles/military-technology-and-equipment/).

@@ -1,0 +1,547 @@
+{
+  "package": "ER06.6",
+  "option": "C",
+  "parent": "99b0bfbcc9271861ce77fe0b8ad5c222cc5a1f06",
+  "approvedScope": [
+    "richvern",
+    "valdren",
+    "westmere",
+    "velstara",
+    "calden"
+  ],
+  "articleCount": 5,
+  "articlesEdited": 5,
+  "passageCount": 10,
+  "historicalMappingCount": 0,
+  "expansionProvenanceDecisions": 17,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 29,
+  "records": [
+    {
+      "id": "richvern",
+      "path": "src/content/articles/richvern.md",
+      "baselineBlob": "20884bc322ba2accebec8ebcc01636c18c0efbb6",
+      "passages": [
+        {
+          "before": "Its contemporary identity is associated with academic and professional education.",
+          "after": "It is known for academic and professional education.",
+          "rationale": "Express approved specialised identity directly.",
+          "originalLine": 16,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/).",
+          "after": "See [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context.",
+          "rationale": "Use a concise encyclopaedic cross-reference; preserve the link.",
+          "originalLine": 24,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Richvern is a significant specialised settlement associated with academic and military education. The academy forms part of its professional identity; other educational establishments and their histories remain unspecified.",
+        "  \"Region\": \"Central heartland\"",
+        "  \"Principal identity\": \"Academic and professional education\"",
+        "Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.",
+        "The settlement is associated with [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/). The institution's history does not establish the date of foundation of the civilian settlement, its exact location or municipal boundaries.",
+        "The heartland network of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) provides regional connections for settlements associated with education and professional activity."
+      ],
+      "expansionProvenance": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
+          "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "approvedSettlementIdentity": {
+        "id": "richvern",
+        "name": "Richvern",
+        "region": "Central heartland",
+        "identity": "Academic and professional education",
+        "association": "richvern-military-academy"
+      },
+      "approvedUrbanIdentity": {
+        "id": "richvern",
+        "identity": "Academic and military education",
+        "check": "Richvern is a significant specialised settlement associated with academic and military education. The academy forms part of its professional identity; other educational establishments and their histories remain unspecified."
+      },
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 6,
+        "approvedUrbanParagraphExact": true,
+        "expansionLedgerRelationshipsPreserved": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date.",
+      "reviewedBlob": "1bbdb6317cd23886ba8086fde70064e5a6b79228",
+      "acceptance": {
+        "validatedHead": "180a1807373f93a80147f00149b65d5927417bd4",
+        "ci": 372,
+        "runId": 48829335559,
+        "visualArtifactId": 16546222566,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes through paired contact sheets. One section heading, no prose tables. No blocking layout defect observed; repeated summary, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "valdren",
+      "path": "src/content/articles/valdren.md",
+      "baselineBlob": "309df8fe4c2e27fe3e5471d573a551d5b8cf9f1d",
+      "passages": [
+        {
+          "before": "Its contemporary identity is associated with timber processing and woodland commerce.",
+          "after": "It is known for timber processing and woodland commerce.",
+          "rationale": "Express approved specialised identity directly.",
+          "originalLine": 15,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/).",
+          "after": "See [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context.",
+          "rationale": "Use a concise encyclopaedic cross-reference; preserve the link.",
+          "originalLine": 21,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Valdren is a significant specialised settlement associated with forestry and timber processing. Its woodland commerce reflects its northern regional identity. Individual enterprises and production figures remain unspecified.",
+        "  \"Region\": \"Northern frontier\"",
+        "  \"Principal identity\": \"Timber processing and woodland commerce\"",
+        "Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.",
+        "The northern corridor of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) supports timber and woodland commerce."
+      ],
+      "expansionProvenance": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
+          "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "approvedSettlementIdentity": {
+        "id": "valdren",
+        "name": "Valdren",
+        "region": "Northern frontier",
+        "identity": "Timber processing and woodland commerce",
+        "association": null
+      },
+      "approvedUrbanIdentity": {
+        "id": "valdren",
+        "identity": "Forestry and timber processing",
+        "check": "Valdren is a significant specialised settlement associated with forestry and timber processing. Its woodland commerce reflects its northern regional identity. Individual enterprises and production figures remain unspecified."
+      },
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 5,
+        "approvedUrbanParagraphExact": true,
+        "expansionLedgerRelationshipsPreserved": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date.",
+      "reviewedBlob": "ff94cb561ea127b086c1577f9be091f40bc708c8",
+      "acceptance": {
+        "validatedHead": "180a1807373f93a80147f00149b65d5927417bd4",
+        "ci": 372,
+        "runId": 48829335559,
+        "visualArtifactId": 16546222566,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes through paired contact sheets. One section heading, no prose tables. No blocking layout defect observed; repeated summary, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "westmere",
+      "path": "src/content/articles/westmere.md",
+      "baselineBlob": "f4ee1e2ae829bda0c7ac80cabf94ad947893aab1",
+      "passages": [
+        {
+          "before": "Its contemporary identity is associated with river commerce and regional aviation.",
+          "after": "It is known for river commerce and regional aviation.",
+          "rationale": "Express approved specialised identity directly.",
+          "originalLine": 18,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/).",
+          "after": "See [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context.",
+          "rationale": "Use a concise encyclopaedic cross-reference; preserve the link.",
+          "originalLine": 26,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Westmere is a significant specialised settlement associated with river commerce and aviation. Its regional identity does not imply that the established military air station is a civilian airport; the detailed arrangements for civilian aviation remain unspecified.",
+        "  \"Region\": \"Western waterways\"",
+        "  \"Principal identity\": \"River commerce and regional aviation\"",
+        "Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.",
+        "The settlement is associated with [Westmere Air Station](/Galatonia/articles/westmere-air-station/), established in 1618 A.Di. The institution's history does not establish the date of foundation of the civilian settlement, its exact location or municipal boundaries.",
+        "No civilian airport location or specific route is established."
+      ],
+      "expansionProvenance": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
+          "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "approvedSettlementIdentity": {
+        "id": "westmere",
+        "name": "Westmere",
+        "region": "Western waterways",
+        "identity": "River commerce and regional aviation",
+        "association": "westmere-air-station"
+      },
+      "approvedUrbanIdentity": {
+        "id": "westmere",
+        "identity": "River commerce and aviation",
+        "check": "Westmere is a significant specialised settlement associated with river commerce and aviation. Its regional identity does not imply that the established military air station is a civilian airport; the detailed arrangements for civilian aviation remain unspecified."
+      },
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 6,
+        "approvedUrbanParagraphExact": true,
+        "expansionLedgerRelationshipsPreserved": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date.",
+      "reviewedBlob": "b950cc343f605af2a3b527077d08c7d3c81486f1",
+      "acceptance": {
+        "validatedHead": "180a1807373f93a80147f00149b65d5927417bd4",
+        "ci": 372,
+        "runId": 48829335559,
+        "visualArtifactId": 16546222566,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes through paired contact sheets. One section heading, no prose tables. No blocking layout defect observed; repeated summary, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "velstara",
+      "path": "src/content/articles/velstara.md",
+      "baselineBlob": "16e614aa3a2db135286f1b2cf6242428bf27feea",
+      "passages": [
+        {
+          "before": "Its contemporary identity is associated with precision engineering and Gnomish trade.",
+          "after": "It is known for precision engineering and Gnomish trade.",
+          "rationale": "Express approved specialised identity directly.",
+          "originalLine": 15,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/).",
+          "after": "See [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context.",
+          "rationale": "Use a concise encyclopaedic cross-reference; preserve the link.",
+          "originalLine": 21,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Velstara is a significant specialised settlement associated with precision manufacturing and Gnomish trade. Its industrial character reflects the eastern highlands' commercial and technical exchanges. Individual manufacturers and trade arrangements remain unspecified.",
+        "  \"Region\": \"Eastern highlands\"",
+        "  \"Principal identity\": \"Precision engineering and Gnomish trade\"",
+        "Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.",
+        "The eastern corridor of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) supports industrial materials, precision manufacturing and Gnomish commerce."
+      ],
+      "expansionProvenance": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
+          "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "approvedSettlementIdentity": {
+        "id": "velstara",
+        "name": "Velstara",
+        "region": "Eastern highlands",
+        "identity": "Precision engineering and Gnomish trade",
+        "association": null
+      },
+      "approvedUrbanIdentity": {
+        "id": "velstara",
+        "identity": "Precision manufacturing and Gnomish trade",
+        "check": "Velstara is a significant specialised settlement associated with precision manufacturing and Gnomish trade. Its industrial character reflects the eastern highlands' commercial and technical exchanges. Individual manufacturers and trade arrangements remain unspecified."
+      },
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 5,
+        "approvedUrbanParagraphExact": true,
+        "expansionLedgerRelationshipsPreserved": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date.",
+      "reviewedBlob": "599e30638014013b1cf15ef178a130d10e0afaca",
+      "acceptance": {
+        "validatedHead": "180a1807373f93a80147f00149b65d5927417bd4",
+        "ci": 372,
+        "runId": 48829335559,
+        "visualArtifactId": 16546222566,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes through paired contact sheets. One section heading, no prose tables. No blocking layout defect observed; repeated summary, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
+    },
+    {
+      "id": "calden",
+      "path": "src/content/articles/calden.md",
+      "baselineBlob": "ad83cb0e42f15e89a1989881f5e30be461ca42ee",
+      "passages": [
+        {
+          "before": "Its contemporary identity is associated with overland trade with Algonia.",
+          "after": "It is known for overland trade with Algonia.",
+          "rationale": "Express approved specialised identity directly.",
+          "originalLine": 20,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "Its regional context is described in the [Archon Territories](/Galatonia/articles/archon-territories/).",
+          "after": "See [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context.",
+          "rationale": "Use a concise encyclopaedic cross-reference; preserve the link.",
+          "originalLine": 30,
+          "classification": "editorial expression only"
+        }
+      ],
+      "additionalProtectedDistinctions": [
+        "Calden is a significant specialised settlement associated with cross-border commerce and Algonian connections. Its role does not establish the location of a particular frontier crossing or a specified trade route.",
+        "  \"Region\": \"Southern territories\"",
+        "  \"Principal identity\": \"Overland trade with Algonia\"",
+        "Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.",
+        "Diversified agriculture, livestock and cross-border food commerce characterise the surrounding southern region without identifying individual farms, routes or yields.",
+        "Rural homesteads, local commerce and regional agricultural cuisine illustrate civilian life in the surrounding agricultural communities. Access to modern conveniences varies.",
+        "The southern corridor of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/) supports agricultural distribution and commercial connections with Algonia and the Mesomaic territories, without specifying an individual crossing or route."
+      ],
+      "expansionProvenance": [
+        {
+          "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
+          "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.3 Fornstein and major city development package",
+          "decision": "Fornstein seven descriptive district types and three architectural layers; Northgarde, Rosenfeld, Stillbank, Eisenbruck and Marenthal as major regional cities with approved individual identities; Richvern, Valdren, Westmere, Velstara and Calden as significant specialised settlements; mixed urban neighbourhoods, cultural traditions and communal institutions, no legally enforced racial residential segregation, socioeconomic and infrastructural variation. No exact population, founding date, boundary, rank order or named monument inferred."
+        },
+        {
+          "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
+          "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval, consolidated AS05.5 everyday life and material culture, Option C",
+          "decision": "Industrial civilisation with selective economically sustainable magical integration; five residential forms, eight domestic technology categories, four clothing categories, six regional culinary identities, civilian commerce and illustrative routines in Eisenbruck, Fornstein and Calden. Mana, Aux, aviation, technological and socioeconomic constraints retained; accommodations for biological differences; real-world visual references are not canonical images."
+        },
+        {
+          "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
+          "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        }
+      ],
+      "withheld": [
+        "Exact populations, foundation dates, precise locations, administrative boundaries, legal settlement classifications, detailed city histories and named institutions beyond approved canon remain unspecified.",
+        "Capital punishment and prison labour remain unresolved."
+      ],
+      "approvedSettlementIdentity": {
+        "id": "calden",
+        "name": "Calden",
+        "region": "Southern territories",
+        "identity": "Overland trade with Algonia",
+        "association": null
+      },
+      "approvedUrbanIdentity": {
+        "id": "calden",
+        "identity": "Cross-border commerce and Algonian connections",
+        "check": "Calden is a significant specialised settlement associated with cross-border commerce and Algonian connections. Its role does not establish the location of a particular frontier crossing or a specified trade route."
+      },
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "additionalProtectedDistinctionsPreserved": 7,
+        "approvedUrbanParagraphExact": true,
+        "expansionLedgerRelationshipsPreserved": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "accepted",
+      "editorialAssessment": "Full source reviewed; two expression-only refinements. Exact approved specialised settlement identity and urban-character paragraph retained. No new city rank, administrative unit, institution, route, boundary, population or foundation date.",
+      "reviewedBlob": "c58bfa0a3e64bee230814551aec59e309c6a1571",
+      "acceptance": {
+        "validatedHead": "180a1807373f93a80147f00149b65d5927417bd4",
+        "ci": 372,
+        "runId": 48829335559,
+        "visualArtifactId": 16546222566,
+        "criteria": {
+          "language": 9,
+          "encyclopaedicQuality": 14,
+          "hierarchy": 13,
+          "concision": 8,
+          "immersion": 14,
+          "terminology": 10,
+          "references": 5,
+          "visualReadability": 4,
+          "crossReferencing": 5,
+          "associatedConsistency": 10
+        },
+        "score": 92,
+        "canonPass": true,
+        "judgement": "Four default screenshots inspected at 1440 and 390 widths in both themes through paired contact sheets. One section heading, no prose tables. No blocking layout defect observed; repeated summary, single-item contents and mobile infobox footprint deferred to ER11. Expanded views archived, not individually inspected."
+      }
+    }
+  ],
+  "atlasPreservation": {
+    "articleBlob": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "dataBlob": "f0c5b1e56bde5eab7bce5cf8673f0f1faba0f48f",
+    "implementationBlob": "e86543c69955a77816bf81da2b3f50c015a9fd3c",
+    "state": {
+      "map": null,
+      "markers": []
+    },
+    "worldGeographyProtectedPassagesPreserved": 12
+  },
+  "consistencyReview": [
+    {
+      "topic": "Richvern education and civilian identity",
+      "sources": [
+        "richvern-military-academy",
+        "phase-6-settlement-catalogue.json"
+      ],
+      "assessment": "Academy association and professional education preserved. Neither foundation date nor military administration assigned to civilian settlement."
+    },
+    {
+      "topic": "Westmere civilian and military aviation",
+      "sources": [
+        "westmere-air-station",
+        "archonian-civilian-aviation"
+      ],
+      "assessment": "1618 A.Di. is military air station establishment; no civilian founding date, airport, route or facility coordinate inferred."
+    },
+    {
+      "topic": "Regional identity and exact AS04.3 descriptions",
+      "sources": [
+        "phase-6-urban-development.json",
+        "archon-territories",
+        "archonian-transportation-networks"
+      ],
+      "assessment": "All five specialised settlement identities preserved; distinct from major regional cities; no new administrative classifications, economic exclusivity, surveyed routes or border crossings."
+    }
+  ],
+  "limitations": "Five specialised settlements accepted; expanded views not individually inspected. Original master map artwork remains unverified and not installed. ER11 shared presentation polish outstanding.",
+  "acceptance": {
+    "head": "180a1807373f93a80147f00149b65d5927417bd4",
+    "ci": 372,
+    "runId": 48829335559,
+    "visualArtifactId": 16546222566,
+    "screenshots": 40,
+    "directlyInspected": 20,
+    "articles": 5,
+    "automatedBrowserChecks": "passed",
+    "note": "20 default screenshots inspected across six contact sheets; 20 expanded views archived but not individually inspected. Manifest confirms five articles, one heading per article and no prose tables. Total archive 240 PNGs including 200 immutable comparative screenshots."
+  }
+}

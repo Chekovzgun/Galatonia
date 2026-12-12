@@ -23,7 +23,7 @@ related:
 
 ## Historical origins
 
-Between 30 and 20 B.A., Gnomish participants in Aurora's army organised specialist unions and a [military forum](/Galatonia/history/#event-056). Engineers, combatants and logistical specialists debated military problems and supplied competing technical assessments. The forum provided a precedent for the later specialist Blocs of the Cradle Parliament.
+Between 30 and 20 B.A., Gnomish participants in Aurora's army organised specialist unions and a [military forum](/Galatonia/history/#event-056). Engineers, combatants and logistical specialists debated military problems and supplied competing technical assessments. The forum served as a precedent for the later specialist Blocs of the Cradle Parliament.
 
 ## Military coordination
 

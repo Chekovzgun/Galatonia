@@ -51,7 +51,7 @@ For the wider engineering context, see [Science and Technology of the Known Worl
 
 Military technologies existed long before the introduction of gunpowder. Mermaid biological husbandry produced living artillery, defensive creatures and transport organisms during the [development of living arsenals](/Galatonia/history/#event-021) between 3400 and 3250 B.A. Gnomish constructs and Dwarven manufacturing traditions likewise preceded the modern industrial period.
 
-The invention of gunpowder by Gnomish inventors in 1127 A.Di. inaugurated the [Age of Gunpowder](/Galatonia/articles/age-of-gunpowder/). Its applications extended beyond warfare to mining, construction and excavation. Dwarven workshops subsequently contributed metallurgical expertise to the development of industrial equipment.
+The invention of gunpowder by Gnomish inventors in 1127 A.Di. inaugurated the [Age of Gunpowder](/Galatonia/articles/age-of-gunpowder/). Its applications extended beyond warfare to include mining, construction and excavation. Dwarven workshops subsequently contributed metallurgical expertise to the development of industrial equipment.
 
 During the [standardisation of firearms and artillery](/Galatonia/history/#event-136) between 1208 and 1250 A.Di., Dwarven and Gnomish workshops developed increasingly reliable weapons and ammunition. This period of standardisation does not establish a universal calibre, common equipment inventory or identical industrial standards among all civilisations.
 
@@ -142,4 +142,4 @@ The freshwater communities of the Thalassian Concord retain their own technologi
 
 By 1762 A.Di., firearms, artillery, motor vehicles, aircraft, radio communications and magical and biological technologies coexist throughout the Known World. Their distribution reflects local resources, industrial relationships and the institutional traditions of their users.
 
-The related [Military Institutions of the Known World](/Galatonia/articles/military-institutions/) documents organisational structures separately.
+For organisational structures, see [Military Institutions of the Known World](/Galatonia/articles/military-institutions/).
