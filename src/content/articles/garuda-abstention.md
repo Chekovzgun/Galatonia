@@ -18,7 +18,7 @@ related:
   - aelandra-garuda
   - postwar-fate-of-the-great-clans
 ---
-The **Garuda abstention** describes the refusal of Garuda Elves to involve themselves on behalf of the imperial establishment during the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/). Many aided former soldiers with whom they had shared military service. Their famous declaration expressed the intention to abstain and allow the determination of will to decide the fate of the Empire.
+The **Garuda abstention** describes the refusal of Garuda Elves to intervene on behalf of the imperial establishment during the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/). Many aided former soldiers with whom they had shared military service. Their famous declaration expressed the intention to abstain and allow the determination of will to decide the fate of the Empire.
 
 ## Military ethos
 

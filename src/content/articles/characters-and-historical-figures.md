@@ -22,7 +22,7 @@ related:
   - taren-frontor
   - tekan
 ---
-**Historical figures** are the individually identified people whose actions have shaped the history of the Known World. The following biographies form part of the encyclopaedia of [Galatonia](/Galatonia/articles/galatonia/).
+**Historical figures** are the individually identified people whose actions have shaped the history of the Known World. These biographies form part of the encyclopaedia of [Galatonia](/Galatonia/articles/galatonia/).
 
 ## Named historical figures
 

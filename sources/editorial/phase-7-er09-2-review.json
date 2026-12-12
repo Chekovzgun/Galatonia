@@ -555,5 +555,16 @@
       "assessment": "Disproportionate taxation remains principal cause of Third Civil War, persecution contributing catalyst. Human political movements distinct from Browncoats; Inquisition distinct from later DSI. No new historical details added."
     }
   ],
-  "limitations": "Seven original expansion-ledger entries retained; explicit source and inline event identifiers checked against chronology. Complete original transcripts not independently recovered. One article retained verbatim. Phase V records and immutable pilots not edited. Exact-head CI and rendered acceptance required."
+  "limitations": "Seven original expansion-ledger entries retained; explicit source and inline event identifiers checked against chronology. Complete original transcripts not independently recovered. One article retained verbatim. Phase V records and immutable pilots not edited. Exact-head CI and rendered acceptance required.",
+  "acceptance": {
+    "head": "afa7a55792982aac8d20dfd56dc777468c4c889f",
+    "ci": 403,
+    "runId": 48948191762,
+    "visualArtifactId": 16605759015,
+    "screenshots": 56,
+    "directlyInspected": 14,
+    "articles": 7,
+    "automatedBrowserChecks": "passed",
+    "note": "Exact-head archive SHA-256 b9c2302a9a6a6e96690a5358c7b2f8f8ce545432ec7385b3321c59fc339cc7e2 verified; 28 manifest rows, 56 unique existing screenshot files, seven approved articles. Fourteen expanded views (desktop light and mobile dark) sampled in a combined contact sheet this session; no blocking layout defect apparent at contact-sheet scale. Prior interrupted session inspections not counted. Risk-based visual acceptance authorised by author following discussion of excessive review overhead. Manual scrolling not independently tested."
+  }
 }

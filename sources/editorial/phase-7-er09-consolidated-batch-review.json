@@ -1,0 +1,138 @@
+{
+  "package": "ER09.3–ER09.9",
+  "status": "edited-awaiting-rendered-review-and-ci",
+  "option": "C",
+  "parent": "afa7a55792982aac8d20dfd56dc777468c4c889f",
+  "approvedScope": [
+    "first-arkos-civil-war",
+    "second-arkos-civil-war",
+    "estates-affair",
+    "great-walkout",
+    "garuda-abstention",
+    "third-arkos-civil-war",
+    "battle-of-the-dare-cliffs",
+    "burning-of-house-chantelle",
+    "massacre-of-tavern-bosch",
+    "public-execution-of-yulia-merenault",
+    "siege-of-rosenfeld",
+    "imperial-house-civil-war",
+    "arkosian-revolutionary-council",
+    "great-settlement",
+    "postwar-fate-of-the-great-clans",
+    "archonian-citizenship-and-legal-identity",
+    "archonian-civilian-government",
+    "archonian-electoral-system",
+    "matriarch-council",
+    "constitutional-rights-of-the-archon-sphere",
+    "archonian-territorial-government",
+    "archonian-civil-service",
+    "council-of-city-elders",
+    "archonian-constabulary",
+    "archonian-correctional-service",
+    "archonian-judiciary",
+    "archonian-public-prosecution-service",
+    "directorate-of-state-intelligence",
+    "independent-judicial-disciplinary-tribunal",
+    "judicial-appointments-commission",
+    "aelandra-garuda",
+    "caelistra-eludo",
+    "isabelle-terio",
+    "queen-toura",
+    "taren-frontor",
+    "tekan",
+    "yulia-merenault",
+    "celene-arkwright",
+    "dorren-feldrik",
+    "edric-veyr",
+    "elara-renn",
+    "ferida-korilane",
+    "levina-lorkurt",
+    "lorraine-voltrune",
+    "maereth-voss",
+    "mira-dalen",
+    "samuel-tarson",
+    "first-loretician-archon-war",
+    "second-loretician-archon-war",
+    "characters-and-historical-figures"
+  ],
+  "articleCount": 50,
+  "articlesEdited": 33,
+  "articlesRetainedVerbatim": 17,
+  "passageCount": 43,
+  "cohorts": [
+    {
+      "id": "ER09.3",
+      "articles": 6,
+      "edited": 5,
+      "passages": 5,
+      "record": "sources/editorial/phase-7-er09-3-review.json"
+    },
+    {
+      "id": "ER09.4",
+      "articles": 9,
+      "edited": 5,
+      "passages": 7,
+      "record": "sources/editorial/phase-7-er09-4-review.json"
+    },
+    {
+      "id": "ER09.5",
+      "articles": 8,
+      "edited": 5,
+      "passages": 10,
+      "record": "sources/editorial/phase-7-er09-5-review.json"
+    },
+    {
+      "id": "ER09.6",
+      "articles": 7,
+      "edited": 6,
+      "passages": 9,
+      "record": "sources/editorial/phase-7-er09-6-review.json"
+    },
+    {
+      "id": "ER09.7",
+      "articles": 7,
+      "edited": 4,
+      "passages": 4,
+      "record": "sources/editorial/phase-7-er09-7-review.json"
+    },
+    {
+      "id": "ER09.8",
+      "articles": 10,
+      "edited": 6,
+      "passages": 6,
+      "record": "sources/editorial/phase-7-er09-8-review.json"
+    },
+    {
+      "id": "ER09.9",
+      "articles": 3,
+      "edited": 2,
+      "passages": 2,
+      "record": "sources/editorial/phase-7-er09-9-review.json"
+    }
+  ],
+  "workflowDecision": {
+    "authorApproval": "Author approved consolidation into 30–60 article batches and risk-based representative manual visual review after discussion of inefficient repeated cycles.",
+    "automatedSafeguards": "Unchanged. Existing browser tests and evidence capture for every pending article remain enabled.",
+    "manualVisualAcceptance": "Sample representative and higher-risk layouts, particularly long constitutional/judicial passages and quote-bearing articles, on desktop/mobile and light/dark themes. Inspect any flagged anomaly individually. Reserve exhaustive manual visual review for ER11.",
+    "deferred": "One proposed Matriarch Council paragraph break omitted because exact original text not unique or absent; no forced edit. Full original conversation transcripts not independently recovered."
+  },
+  "priorAcceptance": {
+    "head": "afa7a55792982aac8d20dfd56dc777468c4c889f",
+    "ci": 403,
+    "runId": 48948191762,
+    "visualArtifactId": 16605759015,
+    "screenshots": 56,
+    "directlyInspected": 14,
+    "articles": 7,
+    "automatedBrowserChecks": "passed",
+    "note": "Exact-head archive SHA-256 b9c2302a9a6a6e96690a5358c7b2f8f8ce545432ec7385b3321c59fc339cc7e2 verified; 28 manifest rows, 56 unique existing screenshot files, seven approved articles. Fourteen expanded views (desktop light and mobile dark) sampled in a combined contact sheet this session; no blocking layout defect apparent at contact-sheet scale. Prior interrupted session inspections not counted. Risk-based visual acceptance authorised by author following discussion of excessive review overhead. Manual scrolling not independently tested."
+  },
+  "canonAmendments": 0,
+  "newCodices": 0,
+  "paused": [
+    "AS07",
+    "AS08",
+    "AS09",
+    "AS10"
+  ]
+}

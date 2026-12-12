@@ -49,4 +49,4 @@ The Directorate recruits according to professional suitability, judgement, lingu
 
 The Directorate operates within the [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutional-rights-of-the-archon-sphere/), including protection against arbitrary searches and surveillance. Lawful dissent is distinct from threats to constitutional government; government criticism alone is not sedition. Restrictions on protected rights require a lawful basis and legitimate public purpose and remain subject to independent judicial review, including during emergencies.
 
-The precise founding year, founders, authorising statute, historical operational record, appointment procedure, internal divisions, staffing, legal oversight mechanisms and specific intelligence powers remain open.
+The precise founding year, founders, authorising statute, historical operational record, appointment procedure, internal divisions, staffing, legal oversight mechanisms and specific intelligence powers remain unspecified.

@@ -44,4 +44,4 @@ Grounds for removal include corruption, bribery or deliberate abuse of judicial 
 
 The institution separates investigation, disciplinary adjudication and constitutional removal. It does not exercise ordinary appellate jurisdiction or substitute for the Supreme Court's constitutional authority within the [Archon Sphere](/Galatonia/articles/archon-sphere/).
 
-Roster appointments, detailed disciplinary sanctions and procedures, appeals and commissioner-specific misconduct procedures remain unspecified. The institution's precise foundation date and historical stages of development have not yet been established.
+Roster appointments, detailed disciplinary sanctions and procedures, appeals and commissioner-specific misconduct procedures remain unspecified. The institution's precise foundation date and historical stages of development are not established.

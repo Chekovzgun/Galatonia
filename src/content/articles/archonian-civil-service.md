@@ -35,4 +35,4 @@ The [Archonian Diplomatic Service](/Galatonia/articles/archonian-diplomatic-serv
 
 The Chief Secretary coordinates civilian administration through the Executive Secretariat. Departmental Secretaries are professional civilian officials rather than serving councillors. Senior departmental appointments are recommended by the Archon and approved by the Council. Deputy Secretaries, Directors, Commissioners and Civil Officers perform functions appropriate to their appointments.
 
-Exact examination curricula, grades, salaries, pension provisions, disciplinary and appeal mechanisms, oversight bodies and recruitment statistics remain open. No uniform historical implementation date is assigned to the contemporary system.
+Exact examination curricula, grades, salaries, pension provisions, disciplinary and appeal mechanisms, oversight bodies and recruitment statistics remain unspecified. No uniform historical implementation date is assigned to the contemporary system.

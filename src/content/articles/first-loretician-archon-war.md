@@ -24,7 +24,7 @@ The war followed the longstanding frontier rivalry between the two states, inclu
 
 ## Military history
 
-The [war](/Galatonia/history/#event-140) demonstrated the importance of firearms, logistics, industrial production and fortifications. The [Garuda Rifles](/Galatonia/articles/garuda-rifles/) served with distinction during this period. Their commander [Edric Veyr](/Galatonia/articles/edric-veyr/) became remembered for his concern with discipline and the responsibilities of officers. The formation's heritage was subsequently inherited by the 27th Assault Company.
+The [war](/Galatonia/history/#event-140) demonstrated the importance of firearms, logistics, industrial production and fortifications. The [Garuda Rifles](/Galatonia/articles/garuda-rifles/) served with distinction during this period. Their commander [Edric Veyr](/Galatonia/articles/edric-veyr/) is remembered for his concern with discipline and the responsibilities of officers. The formation's heritage was subsequently inherited by the 27th Assault Company.
 
 ## Settlement and consequences
 

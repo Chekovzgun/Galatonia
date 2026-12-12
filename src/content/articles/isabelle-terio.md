@@ -36,4 +36,4 @@ Terio's former formation belonged to the Garuda military tradition. During the T
 
 Following the collapse of imperial rule, Terio became a notable officer in the transformation of the former Imperial Formations into the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). Her career illustrates the incorporation of former enlisted veterans and revolutionary personnel into a reconstructed professional military establishment.
 
-Her commissioned rank, precise responsibilities, lifetime, personal relationships and specific institutional contributions remain to be established. See [Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/) and [Characters and Historical Figures](/Galatonia/articles/characters-and-historical-figures/).
+Her commissioned rank, precise responsibilities, lifetime, personal relationships and specific institutional contributions remain unspecified. See [Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/) and [Characters and Historical Figures](/Galatonia/articles/characters-and-historical-figures/).

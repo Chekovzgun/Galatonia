@@ -15,4 +15,4 @@ The **Burning of House Chantelle** was a notable event of the [Third Arkos Civil
 
 The burning illustrates the vulnerability of established aristocratic and political interests during the revolutionary conflict. Political Houses formed part of the wider networks of standing and influence described in [Arkosian Peerage](/Galatonia/articles/arkosian-peerage/).
 
-The precise date, location, perpetrators, extent of the destruction, casualties, affiliations of House Chantelle and fate of its members remain unspecified. The event does not establish the extermination of the family or responsibility by a particular revolutionary organisation.
+The precise date, location, perpetrators, extent of the destruction, casualties, affiliations of House Chantelle and fate of its members remain unspecified. The event does not establish the extermination of the family or the responsibility of a particular revolutionary organisation.

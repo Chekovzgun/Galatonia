@@ -1,0 +1,416 @@
+{
+  "package": "ER09.7",
+  "option": "C",
+  "parent": "afa7a55792982aac8d20dfd56dc777468c4c889f",
+  "approvedScope": [
+    "aelandra-garuda",
+    "caelistra-eludo",
+    "isabelle-terio",
+    "queen-toura",
+    "taren-frontor",
+    "tekan",
+    "yulia-merenault"
+  ],
+  "articleCount": 7,
+  "articlesEdited": 4,
+  "passageCount": 4,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 3,
+  "inlineHistoricalEventReferences": 0,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "aelandra-garuda",
+      "path": "src/content/articles/aelandra-garuda.md",
+      "baselineBlob": "1eec4c9acef37286433fd0ea65868938d80d6858",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "garuda-abstention",
+          "twelve-founding-clans",
+          "arkosian-imperial-formations",
+          "characters-and-historical-figures"
+        ],
+        "workPackage": "AS02.13.12 — Garuda declaration attribution",
+        "sources": [
+          {
+            "source": "Author instruction, Phase VI AS02.13.12",
+            "decision": "Attribute the previously proposed Garuda declaration to a Garuda clanswoman."
+          },
+          {
+            "source": "Editorial implementation of delegated attribution",
+            "decision": "Name Lady Aelandra Garuda, High Elven clanswoman and senior officer of Garuda Imperial Formations; 843 A.Di.; in-world document title The Garuda Declaration of Abstention. Preserve proposed quotation verbatim."
+          }
+        ],
+        "withheld": [
+          "Precise rank, lifetime, day and venue, archival particulars, command authority, individual assistance and postwar career remain unspecified. No assumed relationship to Isabelle Terio or modern Garuda Rifles."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Precise rank, lifetime, day and venue, archival particulars, command authority, individual assistance and postwar career remain unspecified. No assumed relationship to Isabelle Terio or modern Garuda Rifles."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; biographical and quotation provenance preserved."
+    },
+    {
+      "id": "caelistra-eludo",
+      "path": "src/content/articles/caelistra-eludo.md",
+      "baselineBlob": "06d08c2d2921e209663bfefd833202a4a121de0f",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "estates-affair",
+          "second-arkos-civil-war",
+          "twelve-founding-clans",
+          "characters-and-historical-figures"
+        ],
+        "workPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
+        "sources": [
+          {
+            "source": "Author approval, Phase VI AS02.13.4",
+            "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+          },
+          {
+            "source": "Author clarification, Phase VI AS02.13.5",
+            "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+          }
+        ],
+        "withheld": [
+          "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; biographical and quotation provenance preserved."
+    },
+    {
+      "id": "isabelle-terio",
+      "path": "src/content/articles/isabelle-terio.md",
+      "baselineBlob": "1a7ca26c75330576947a4040faec23bb2f6dd4bb",
+      "passages": [
+        {
+          "before": "specific institutional contributions remain to be established.",
+          "after": "specific institutional contributions remain unspecified.",
+          "originalLine": 39,
+          "rationale": "Encyclopaedic expression; retain biographical uncertainty and established actions.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "browncoats",
+          "third-arkos-civil-war",
+          "arkosian-imperial-formations",
+          "characters-and-historical-figures",
+          "archon-military-historical-figures",
+          "archon-armed-forces",
+          "garuda-abstention"
+        ],
+        "workPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
+        "sources": [
+          {
+            "source": "Author approval, AS02.13.9",
+            "decision": "Imperial Assembly founded under Queen Toura as concession; unequal representation preserving aristocratic supremacy."
+          },
+          {
+            "source": "Author approval and addition, AS02.13.10",
+            "decision": "Great Walkout of 842 A.Di. and Inquisition persecution immediate political catalysts. Browncoats organised highly effective rebel militia. Isabelle Terio, Human Sergeant formerly of Garuda Imperial Formations, prominent Browncoat leader who led attacks on High Elven establishments and resources to demonstrate vulnerability, later notable officer in reconstruction of Archon Armed Forces."
+          }
+        ],
+        "withheld": [
+          "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact Assembly allocation, voting procedures, named walkout participants and persecution cases, Browncoat command structure, specific engagements, Terio's lifetime, commissioned rank and appointments, Garuda formation's relation to modern Garuda Rifles remain open. No new master chronology entries."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose only; all titles, identities, attributions, actions and uncertainties retained."
+    },
+    {
+      "id": "queen-toura",
+      "path": "src/content/articles/queen-toura.md",
+      "baselineBlob": "96c852d405bad8e32e371fd9726341207523eea4",
+      "passages": [
+        {
+          "before": "relations with individual Clans and final settlement remain to be developed.",
+          "after": "relations with individual Clans and final settlement remain unspecified.",
+          "originalLine": 32,
+          "rationale": "Encyclopaedic expression; retain biographical uncertainty and established actions.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "second-arkos-civil-war",
+          "imperial-house-of-arkos",
+          "fornstein",
+          "government-of-arkos",
+          "twelve-founding-clans",
+          "characters-and-historical-figures",
+          "touran-reforms"
+        ],
+        "workPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
+        "sources": [
+          {
+            "source": "Author approval, Phase VI AS02.13.4",
+            "decision": "Approve proposed Estates Affair, Lady Caelistra Eludo, quotation and named documentary source, economic chronology 680–686 A.Di.; Second Civil War heavily decentralised with factions ranging from civil disobedience and disruption to organised armed rebellion and terrorism."
+          },
+          {
+            "source": "Author clarification, Phase VI AS02.13.5",
+            "decision": "High Elven Matriarch Queen Toura controlled the Imperial House at the time of the Second Civil War; the war caused her to tighten her political circle and enforce greater insulation within Fornstein and the Great Clans. Partial acceptance of prior war-ending proposal; exact conclusion not established."
+          },
+          {
+            "source": "Author approval, AS02.13.6",
+            "decision": "Pragmatic Touran concessions retain hierarchy; first meaningful limited junior commissioned access for non-Elves, alongside continued purchased commissions and restricted senior command."
+          },
+          {
+            "source": "Author addition, AS02.13.7",
+            "decision": "Second Civil War's end generated Human political parties and dissidents; successive Queens grew distrustful; Inquisition to root out political dissidents as traitors backfired and contributed to Third Civil War; principal cause was disproportionate Imperial House tax increases by strata."
+          }
+        ],
+        "withheld": [
+          "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Queen Toura's accession, reign dates, lineage, personal motivations, specific insulation measures and policies, individual Clan responses, opposition factions, precise concessions and conclusion of the Second Civil War remain open. No new master chronology entries."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose only; all titles, identities, attributions, actions and uncertainties retained."
+    },
+    {
+      "id": "taren-frontor",
+      "path": "src/content/articles/taren-frontor.md",
+      "baselineBlob": "da03ff2cd36a1f19e6087897266854aecda2e4a1",
+      "passages": [],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "siege-of-rosenfeld",
+          "twelve-founding-clans",
+          "characters-and-historical-figures"
+        ],
+        "workPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
+        "sources": [
+          {
+            "source": "Author clarification, AS02.13.16",
+            "decision": "Tavern Bosch politically ignored while Humans fought for equality and sought gains against loyalists; private punishments and corrective measures possible but not confirmed."
+          },
+          {
+            "source": "Author approval and addition, AS02.13.17",
+            "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+          },
+          {
+            "source": "Editorial implementation",
+            "decision": "Taren Frontor selected from established Great Clans; Rosenfeld and Arkosian Revolutionary Council used as working titles. No exact year assigned."
+          }
+        ],
+        "withheld": [
+          "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Proposed year 847 A.Di., formal town/council names subject to author revision, exact duration, distinction between starvation deaths and other sufferers, casualty totals, siege orders, Taren's rank and fate, council membership, programme and legal powers, private disciplinary measures at Tavern Bosch remain unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; biographical and quotation provenance preserved."
+    },
+    {
+      "id": "tekan",
+      "path": "src/content/articles/tekan.md",
+      "baselineBlob": "08dcf7e9210e85e7dec9e2657791ce93fac78452",
+      "passages": [
+        {
+          "before": "opened dialogue with the revolutionary opposition and helped facilitate the reforms",
+          "after": "opened dialogue with the revolutionary opposition and helped bring about the reforms",
+          "originalLine": 27,
+          "rationale": "Encyclopaedic expression; retain biographical uncertainty and established actions.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "imperial-house-civil-war",
+          "great-settlement",
+          "imperial-house-of-arkos",
+          "archon-sphere",
+          "characters-and-historical-figures"
+        ],
+        "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
+        "sources": [
+          {
+            "source": "Author decision, AS02.13.18",
+            "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+          },
+          {
+            "source": "Master chronology events 114–116",
+            "decision": "Third Civil War 843–851, Great Settlement 851 abolishes formal racial caste privileges and recognises broader political participation, Archon Sphere founded 852 with female High Elven Archon and multiracial Matriarch Council."
+          }
+        ],
+        "withheld": [
+          "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+        ]
+      },
+      "expansionSourceEventIds": [
+        "event-114",
+        "event-115",
+        "event-116"
+      ],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact demands, dynastic participants and genealogy, conflict dates and details, Tekan's lifetime, transitional title and election mechanism, tenure, legal instruments, signatories, postwar accountability, individual Clan fates and detailed constitution remain unspecified. Imperial House Civil War is descriptive, not a fourth numbered civil war. No master chronology edits."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose only; all titles, identities, attributions, actions and uncertainties retained."
+    },
+    {
+      "id": "yulia-merenault",
+      "path": "src/content/articles/yulia-merenault.md",
+      "baselineBlob": "84354e37510b018a4366577a1d9de020a4f1796c",
+      "passages": [
+        {
+          "before": "The Committee's constitution and jurisdiction require further development.",
+          "after": "The Committee's constitution and jurisdiction are not established.",
+          "originalLine": 20,
+          "rationale": "Encyclopaedic expression; retain biographical uncertainty and established actions.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "history",
+        "status": "canon",
+        "related": [
+          "public-execution-of-yulia-merenault",
+          "characters-and-historical-figures",
+          "twelve-founding-clans"
+        ],
+        "workPackage": "AS02.13.13 — notable wartime events",
+        "sources": [
+          {
+            "source": "Author additions, Phase VI AS02.13.13",
+            "decision": "Burning of House Chantelle, a political House of High Society; Massacre of Tavern Bosch, an imperial barracks home to the predominantly Talvoss-raised Human Black Talvoss Guard, killed as race traitors; Public Execution of Yulia Merenault, Elven clanswoman in Civil Education Committee who made numerous false promises of greater Human educational opportunities."
+          }
+        ],
+        "withheld": [
+          "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+        ]
+      },
+      "expansionSourceEventIds": [],
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact dates, order, locations, perpetrators, casualties, House Chantelle lineage and fate, Black Talvoss Guard institutional details, Committee remit and Yulia's racial subtype and precise office, public reactions and consequences remain open. No attribution to specific rebel factions; proposed dates not canonised."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "quotationBlocksIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "ledgerMappingsMatchTimeline": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Prose only; all titles, identities, attributions, actions and uncertainties retained."
+    }
+  ],
+  "consistencyReview": [
+    {
+      "topic": "Arkosian and revolutionary biographies",
+      "assessment": "Garuda and Eludo quotations retained verbatim; titles, affiliations, established actions and uncertainties preserved. No invented biographical particulars."
+    }
+  ],
+  "limitations": "Original provenance ledgers retained; full original transcripts not independently recovered. No Phase V source record or immutable presentation pilot edited. Consolidated exact-head CI and risk-based rendered acceptance required."
+}

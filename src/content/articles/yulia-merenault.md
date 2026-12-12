@@ -17,4 +17,4 @@ related:
 
 She was publicly executed during the Third Arkos Civil War (843–851 A.Di.). See [Public Execution of Yulia Merenault](/Galatonia/articles/public-execution-of-yulia-merenault/). Her career and death illustrate the intersection of institutional inequality, disappointed reform expectations and political violence.
 
-Her exact racial subtype, birth and death dates, rank or office within the Committee, lineage within the [Merenault Clan](/Galatonia/articles/twelve-founding-clans/), the specific promises made and the circumstances of her execution remain unspecified. The Committee's constitution and jurisdiction require further development. See [Characters and Historical Figures](/Galatonia/articles/characters-and-historical-figures/).
+Her exact racial subtype, birth and death dates, rank or office within the Committee, lineage within the [Merenault Clan](/Galatonia/articles/twelve-founding-clans/), the specific promises made and the circumstances of her execution remain unspecified. The Committee's constitution and jurisdiction are not established. See [Characters and Historical Figures](/Galatonia/articles/characters-and-historical-figures/).

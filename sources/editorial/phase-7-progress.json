@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 281,
-  "articlesRemaining": 153,
+  "articlesFullyReviewed": 288,
+  "articlesRemaining": 146,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -819,57 +819,90 @@
           "id": "ER09.2",
           "title": "Imperial institutions and political reform",
           "articles": 7,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er09-2-review.json",
           "sourceReviewedArticles": 7,
           "sourceChanges": 6,
-          "retainedPassages": 6
+          "retainedPassages": 6,
+          "head": "afa7a55792982aac8d20dfd56dc777468c4c889f",
+          "ci": 403,
+          "runId": 48948191762,
+          "visualArtifactId": 16605759015,
+          "acceptedArticles": 7
         },
         {
           "id": "ER09.3",
           "title": "Civil wars and revolutionary origins",
           "articles": 6,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er09-3-review.json",
+          "sourceReviewedArticles": 6,
+          "sourceChanges": 5,
+          "retainedPassages": 5
         },
         {
           "id": "ER09.4",
           "title": "Revolutionary events and postwar settlement",
           "articles": 9,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er09-4-review.json",
+          "sourceReviewedArticles": 9,
+          "sourceChanges": 5,
+          "retainedPassages": 7
         },
         {
           "id": "ER09.5",
           "title": "Constitutional and civilian government",
           "articles": 8,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er09-5-review.json",
+          "sourceReviewedArticles": 8,
+          "sourceChanges": 5,
+          "retainedPassages": 10
         },
         {
           "id": "ER09.6",
           "title": "Judicial, policing and intelligence institutions",
           "articles": 7,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er09-6-review.json",
+          "sourceReviewedArticles": 7,
+          "sourceChanges": 6,
+          "retainedPassages": 9
         },
         {
           "id": "ER09.7",
           "title": "Arkosian and revolutionary historical figures",
           "articles": 7,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er09-7-review.json",
+          "sourceReviewedArticles": 7,
+          "sourceChanges": 4,
+          "retainedPassages": 4
         },
         {
           "id": "ER09.8",
           "title": "Military and industrial historical figures",
           "articles": 10,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er09-8-review.json",
+          "sourceReviewedArticles": 10,
+          "sourceChanges": 6,
+          "retainedPassages": 6
         },
         {
           "id": "ER09.9",
           "title": "Loretician–Archon wars and reference index",
           "articles": 3,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er09-9-review.json",
+          "sourceReviewedArticles": 3,
+          "sourceChanges": 2,
+          "retainedPassages": 2
         }
       ],
       "option": "C",
-      "acceptedArticles": 7
+      "acceptedArticles": 14
     },
     {
       "id": "ER10",
@@ -899,8 +932,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER09.2 exact-head CI and rendered evidence before formal acceptance; subsequent cohorts require checkpoint authorisation; explicit production release approval required",
-  "visualReview": "ER09.1 accepted; ER09.2 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 288,
-  "articlesEdited": 190
+  "approvalGate": "Verify consolidated ER09.3–ER09.9 exact-head CI and risk-based rendered acceptance; reconcile all ER09 records, then prepare ER10 consolidated batches. Explicit production release approval required.",
+  "visualReview": "ER09.2 accepted via risk-based sample; ER09.3–ER09.9 source reviewed, exact-head automated coverage and targeted rendered acceptance pending; exhaustive presentation review reserved for ER11.",
+  "articlesSourceReviewed": 338,
+  "articlesEdited": 223
 }

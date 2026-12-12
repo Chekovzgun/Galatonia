@@ -29,7 +29,7 @@ related:
 
 Under Arkos, Castle domains and the jurisdiction of the Great Clans supplied much of the foundation for local government. Towns and cities developed appointed administrations, commercial networks and public institutions within this unequal political order. See [Arkosian Settlements and Urban Society](/Galatonia/articles/arkosian-settlements-and-urban-society/).
 
-The abolition of hereditary governmental authority distinguished the successor state from imperial Arkos. Regional political representation does not restore the former Clans' jurisdiction or constitute independent territorial sovereignty. The precise dates and stages of territorial reforms remain open.
+The abolition of hereditary governmental authority distinguished the successor state from imperial Arkos. Regional political representation does not restore the former Clans' jurisdiction or constitute independent territorial sovereignty. The precise dates and stages of territorial reforms remain unspecified.
 
 ## Administrative levels
 
@@ -43,7 +43,7 @@ The territorial framework distinguishes territories, districts and municipalitie
 
 Elected territorial assemblies provide political representation, while nationally appointed professional administrators oversee implementation and compliance with national law. The arrangement reflects the broader distinction between political representation and professional administration within the [Archonian civilian government](/Galatonia/articles/archonian-civilian-government/).
 
-The number, names and boundaries of these subdivisions, the precise distribution of legislative and fiscal powers, appointment titles, detailed electoral rules and municipal executive arrangements remain unspecified. Electoral districts for the national Council need not coincide with administrative subdivisions; their relationship has not yet been established.
+The number, names and boundaries of these subdivisions, the precise distribution of legislative and fiscal powers, appointment titles, detailed electoral rules and municipal executive arrangements remain unspecified. Electoral districts for the national Council need not coincide with administrative subdivisions; their relationship is not established.
 
 ## Regional representation
 

@@ -302,8 +302,8 @@
       "originPackage": "AS02.13.12 — Garuda declaration attribution",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     },
     {
       "id": "age-of-catastrophe",
@@ -1154,8 +1154,8 @@
       "originPackage": "AS02.19 — integrated citizenship and legal identity",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
       "id": "archonian-civic-celebrations",
@@ -1190,8 +1190,8 @@
       "originPackage": "AS02.14.4 — civilian government and civil service",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
       "id": "archonian-civilian-associations",
@@ -1262,8 +1262,8 @@
       "originPackage": "AS02.14.4 — civilian government and civil service",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
       "id": "archonian-civilian-industry",
@@ -1370,8 +1370,8 @@
       "originPackage": "AS02.14.6 — Constabulary identity and representation",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
       "id": "archonian-contemporary-social-tensions",
@@ -1418,8 +1418,8 @@
       "originPackage": "AS02.17.5 — differentiated national correctional establishment",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
       "id": "archonian-crown",
@@ -1550,8 +1550,8 @@
       "originPackage": "AS02.14.3 — electoral and Council constitutional framework",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
       "id": "archonian-electrical-generation-and-distribution",
@@ -1742,8 +1742,8 @@
       "originPackage": "AS02.16.1 — independent unified judiciary",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
       "id": "archonian-labour-and-employment",
@@ -2066,8 +2066,8 @@
       "originPackage": "AS02.17.1 — administratively situated, professionally independent public prosecution",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
       "id": "archonian-public-utilities",
@@ -2294,8 +2294,8 @@
       "originPackage": "AS02.15.1 — mixed territorial government",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
       "id": "archonian-transportation-networks",
@@ -2354,7 +2354,7 @@
       "originPackage": "AS02.13.2 — settlement of 430 A.Di.",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
@@ -2378,7 +2378,7 @@
       "originPackage": "AS02.13.8 — fiscal crisis and unequal representation",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
@@ -2390,7 +2390,7 @@
       "originPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
@@ -2402,7 +2402,7 @@
       "originPackage": "AS02.8.1 — imperial civil service",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
@@ -2438,7 +2438,7 @@
       "originPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
@@ -2462,8 +2462,8 @@
       "originPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
       "id": "arkosian-settlements-and-urban-society",
@@ -2582,8 +2582,8 @@
       "originPackage": "AS02.13.14 — Hawthorn Spears and revolutionary infighting",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
       "id": "beginning-of-recorded-history",
@@ -2654,8 +2654,8 @@
       "originPackage": "AS02.13.13 — notable wartime events",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
       "id": "caelistra-eludo",
@@ -2666,8 +2666,8 @@
       "originPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     },
     {
       "id": "calden",
@@ -2690,8 +2690,8 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
       "id": "characters-and-historical-figures",
@@ -2702,8 +2702,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "reference",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-9-review.json"
     },
     {
       "id": "church-of-the-one-eyed-serpent",
@@ -2750,8 +2750,8 @@
       "originPackage": "AS02.18 — constitutional rights and civil liberties",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
       "id": "council-of-city-elders",
@@ -2762,8 +2762,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
       "id": "cradle-parliament",
@@ -2822,8 +2822,8 @@
       "originPackage": "AS02.14.8–9 — separate civilian intelligence and wartime origins",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
       "id": "direwolf-forests",
@@ -2846,8 +2846,8 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
       "id": "drevik-commercial-motors",
@@ -2966,8 +2966,8 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
       "id": "eisenbruck",
@@ -2990,8 +2990,8 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
       "id": "elven-historical-chronology",
@@ -3026,8 +3026,8 @@
       "originPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
       "id": "fa-18-rampart",
@@ -3170,8 +3170,8 @@
       "originPackage": "AF12.2 — author-directed military personalities",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
       "id": "firearms-of-the-known-world",
@@ -3194,8 +3194,8 @@
       "originPackage": "AS02.13.1 — First Civil War origins",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
       "id": "first-loretician-archon-war",
@@ -3206,8 +3206,8 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-9-review.json"
     },
     {
       "id": "formulaic-computation",
@@ -3338,8 +3338,8 @@
       "originPackage": "AS02.13.11 — Garuda abstention and military fracture",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
       "id": "garuda-rifles",
@@ -3482,8 +3482,8 @@
       "originPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
       "id": "great-walkout",
@@ -3494,8 +3494,8 @@
       "originPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
       "id": "halden-and-rusk-electrical",
@@ -3614,7 +3614,7 @@
       "originPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
@@ -3626,8 +3626,8 @@
       "originPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
       "id": "imperial-house-of-arkos",
@@ -3662,8 +3662,8 @@
       "originPackage": "AS02.16.10 — permanent registry and convened disciplinary tribunals",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
       "id": "industrial-development-and-technical-exchange",
@@ -3698,8 +3698,8 @@
       "originPackage": "AS02.13.9–10 — Assembly, Great Walkout and Isabelle Terio",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     },
     {
       "id": "judicial-appointments-commission",
@@ -3710,8 +3710,8 @@
       "originPackage": "AS02.16.5 — mixed professional Judicial Appointments Commission",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-6-review.json"
     },
     {
       "id": "ka10-carbine",
@@ -3914,8 +3914,8 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
       "id": "ley-lines",
@@ -4022,8 +4022,8 @@
       "originPackage": "AF12.2 — author-directed military personalities",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
       "id": "lumos",
@@ -4046,8 +4046,8 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
       "id": "magic-and-mana",
@@ -4154,8 +4154,8 @@
       "originPackage": "AS02.13.13 — notable wartime events",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
       "id": "master-historical-chronology",
@@ -4178,8 +4178,8 @@
       "originPackage": "AS02.14.2 — mixed representation and mandatory ratios",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-5-review.json"
     },
     {
       "id": "mermaid-aquatic-military-equipment",
@@ -4310,8 +4310,8 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
       "id": "miravell-inscription-laboratories",
@@ -4490,8 +4490,8 @@
       "originPackage": "AS02.14.1 — postwar Great Clan outcomes",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
       "id": "powered-aviation",
@@ -4538,8 +4538,8 @@
       "originPackage": "AS02.13.13 — notable wartime events",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
       "id": "queen-toura",
@@ -4550,8 +4550,8 @@
       "originPackage": "AS02.13.4–5 — Estates Affair and Toura's retrenchment",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     },
     {
       "id": "ra9-reap",
@@ -4730,8 +4730,8 @@
       "originPackage": "AF12.2 — author-directed military personalities",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-8-review.json"
     },
     {
       "id": "science-and-technology",
@@ -4754,8 +4754,8 @@
       "originPackage": "AS02.13.3 — Second Civil War economic catalyst",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
       "id": "second-loretician-archon-war",
@@ -4766,8 +4766,8 @@
       "originPackage": "AF12 — campaigns and distinguished personnel",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-9-review.json"
     },
     {
       "id": "seleminism",
@@ -4790,8 +4790,8 @@
       "originPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-4-review.json"
     },
     {
       "id": "sodono",
@@ -4862,8 +4862,8 @@
       "originPackage": "AS02.13.16–17 — Tavern Bosch accountability, siege and revolutionary coordination",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     },
     {
       "id": "tebetlin-engineering-company",
@@ -4886,8 +4886,8 @@
       "originPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     },
     {
       "id": "thalassian-concord",
@@ -4958,8 +4958,8 @@
       "originPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-3-review.json"
     },
     {
       "id": "tidal-pantheon",
@@ -4982,7 +4982,7 @@
       "originPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-event",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er09-2-review.json"
     },
     {
@@ -5234,8 +5234,8 @@
       "originPackage": "AS02.13.13 — notable wartime events",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "historical-figure",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-7-review.json"
     }
   ]
 }

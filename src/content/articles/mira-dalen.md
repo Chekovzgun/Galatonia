@@ -22,4 +22,4 @@ Dalen served in the inland Maritime Forces during the expansion of industrial ri
 
 Her reputation rested upon the preservation of navigation records, water-safety education and cooperation between crews and shore personnel. The Lockkeepers remember her as a representative of professional maritime service. Her career is distinct from civilian waterway policing and does not imply Archon authority over foreign waterways.
 
-See [6th Lockkeepers Flotilla](/Galatonia/articles/6th-lockkeepers-flotilla/) for the associated formation, equipment or honours tradition. The figure forms part of the selected collection of [Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/).
+See [6th Lockkeepers Flotilla](/Galatonia/articles/6th-lockkeepers-flotilla/) for the formation's history. The figure forms part of the selected collection of [Distinguished Personnel of the Archon Armed Forces](/Galatonia/articles/archon-military-historical-figures/).
