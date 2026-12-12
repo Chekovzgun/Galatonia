@@ -1,6 +1,6 @@
 {
   "package": "ER09",
-  "status": "awaiting-author-approval",
+  "status": "approved-in-progress",
   "recommendedOption": "C",
   "primaryArticles": 64,
   "provenance": {
@@ -139,5 +139,12 @@
       ]
     }
   ],
-  "limitations": "Proposal only; no ER09 article edits authorised or applied. Exact-head consolidation validation and explicit author approval required before implementation."
+  "limitations": "Proposal only; no ER09 article edits authorised or applied. Exact-head consolidation validation and explicit author approval required before implementation.",
+  "option": "C",
+  "approval": {
+    "scope": "ER09 Option C; ER09.1 all seven articles authorised",
+    "validatedParent": "51c46f9c1cb4e5522699a0bf77ec1b4a7e8fe29e",
+    "ci": 401,
+    "runId": 48947038289
+  }
 }

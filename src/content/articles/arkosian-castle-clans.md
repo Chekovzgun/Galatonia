@@ -31,7 +31,7 @@ As the population grew, the Matriarch assumed authority over the immediate vicin
 
 ## Castle and territorial identity
 
-Castle came to denote both the fortified sanctuary and its political domain. Clan membership was distinct from residence: ordinary Elves and other inhabitants could live under a Castle's authority without belonging to its High Elven clan. The extent and form of individual domains varied; no uniform architecture, area or number of Branches per Castle is established.
+The term Castle came to denote both the fortified sanctuary and its political domain. Clan membership was distinct from residence: ordinary Elves and other inhabitants could live under a Castle's authority without belonging to its High Elven clan. The extent and form of individual domains varied; no uniform architecture, area or number of Branches per Castle is established.
 
 ## Inter-Clan politics
 

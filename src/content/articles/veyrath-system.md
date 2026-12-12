@@ -70,7 +70,7 @@ The development of examinations and professional recruitment within the [imperia
 
 ## The reproduction of racial inequality
 
-The development of the system may be understood through four overlapping tendencies.
+Four overlapping tendencies characterised the development of the system.
 
 | Development | Social consequences |
 | --- | --- |

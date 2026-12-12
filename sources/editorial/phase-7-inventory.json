@@ -2366,8 +2366,8 @@
       "originPackage": "AS02.1 — pre-imperial Arkos",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
       "id": "arkosian-fiscal-crisis",
@@ -2450,8 +2450,8 @@
       "originPackage": "AS02.4 — Arkosian peerage and Clan networks",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
       "id": "arkosian-revolutionary-council",
@@ -3458,8 +3458,8 @@
       "originPackage": "AS02.2 — imperial constitution",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
       "id": "great-human-diaspora",
@@ -3638,8 +3638,8 @@
       "originPackage": "AS02.2 — imperial constitution",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
       "id": "incantation-magic",
@@ -4514,8 +4514,8 @@
       "originPackage": "AS02.1 — pre-imperial Arkos",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
       "id": "pre-recorded-history",
@@ -4994,8 +4994,8 @@
       "originPackage": "AS02.1 — pre-imperial Arkos",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
       "id": "v-04-waypost",
@@ -5138,8 +5138,8 @@
       "originPackage": "AS02.1 — pre-imperial Arkos",
       "primaryReviewPackage": "ER09",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er09-1-review.json"
     },
     {
       "id": "volume-engine",
