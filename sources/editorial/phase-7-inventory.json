@@ -218,8 +218,8 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
       "id": "a-19-glasswing",
@@ -230,8 +230,8 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
       "id": "a-31-vigil",
@@ -242,8 +242,8 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
       "id": "a-38-morrow",
@@ -254,8 +254,8 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
       "id": "a-44-stormglass",
@@ -266,8 +266,8 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
       "id": "a-52-longwake",
@@ -278,8 +278,8 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
       "id": "a-61-wayfarer",
@@ -290,8 +290,8 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
       "id": "aelandra-garuda",
@@ -482,7 +482,7 @@
       "originPackage": "E01 A09.2-armour",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -794,8 +794,8 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-15-review.json"
     },
     {
       "id": "archon-military-communications",
@@ -3038,7 +3038,7 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -3050,7 +3050,7 @@
       "originPackage": "AF03 — domestic vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -3062,7 +3062,7 @@
       "originPackage": "AF03 — domestic vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -3074,7 +3074,7 @@
       "originPackage": "AF03 — domestic vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -3086,7 +3086,7 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -3098,7 +3098,7 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -3110,7 +3110,7 @@
       "originPackage": "AF03 — domestic vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -3134,7 +3134,7 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -3146,7 +3146,7 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -3158,7 +3158,7 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -3278,7 +3278,7 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -3290,7 +3290,7 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {
@@ -3302,7 +3302,7 @@
       "originPackage": "AF03 — expanded vehicle catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-14-review.json"
     },
     {

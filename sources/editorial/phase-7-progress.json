@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 244,
-  "articlesRemaining": 190,
+  "articlesFullyReviewed": 258,
+  "articlesRemaining": 176,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -738,17 +738,26 @@
           "id": "ER08.14",
           "title": "Armoured vehicle catalogue",
           "articles": 14,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-14-review.json",
           "sourceReviewedArticles": 14,
           "sourceChanges": 9,
-          "retainedPassages": 9
+          "retainedPassages": 9,
+          "head": "e5e47f04eb126ac9c4c18489785898b3cda148ce",
+          "ci": 398,
+          "runId": 48945274241,
+          "visualArtifactId": 16604740709,
+          "acceptedArticles": 14
         },
         {
           "id": "ER08.15",
           "title": "Aviation catalogue",
           "articles": 8,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-15-review.json",
+          "sourceReviewedArticles": 8,
+          "sourceChanges": 7,
+          "retainedPassages": 8
         },
         {
           "id": "ER08.16",
@@ -792,8 +801,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.14 exact-head CI and rendered evidence before formal acceptance; explicit production release approval required",
-  "visualReview": "ER08.13 accepted; ER08.14 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 258,
-  "articlesEdited": 163
+  "approvalGate": "Verify ER08.15 exact-head CI and rendered evidence before formal acceptance; explicit production release approval required",
+  "visualReview": "ER08.14 accepted; ER08.15 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 266,
+  "articlesEdited": 170
 }

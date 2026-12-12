@@ -870,5 +870,16 @@
       "assessment": "All frontmatter, specification tables, numbers and descriptive claims retained. Continuous mana requirement, separate radio and written Aux, and limited-adoption qualifications unchanged."
     }
   ],
-  "limitations": "All fourteen original expansion-ledger entries retained; complete original transcripts not independently recovered. Nine introductory fragments corrected; five articles retained verbatim. Source guards checked locally in the connector workflow; full exact-head CI and rendered acceptance required. No Phase V record or immutable pilot path modified."
+  "limitations": "All fourteen original expansion-ledger entries retained; complete original transcripts not independently recovered. Nine introductory fragments corrected; five articles retained verbatim. Source guards checked locally in the connector workflow; full exact-head CI and rendered acceptance required. No Phase V record or immutable pilot path modified.",
+  "acceptance": {
+    "head": "e5e47f04eb126ac9c4c18489785898b3cda148ce",
+    "ci": 398,
+    "runId": 48945274241,
+    "visualArtifactId": 16604740709,
+    "screenshots": 112,
+    "directlyInspected": 112,
+    "articles": 14,
+    "automatedBrowserChecks": "passed",
+    "note": "All 112 default and expanded views inspected in sixteen scaled contact sheets at 1440px and 390px, light and dark. Archive SHA-256 87a8a0fd39dce7873551c45ffd52e553fceea3bb073a2138394e9196ea4a9f82 matches GitHub digest; manifest covers fourteen articles. No blocking layout defects apparent at contact-sheet scale. Flagship wide tables have horizontal scrolling instructions; awkward narrow-cell word wrapping deferred to ER11. Manual scrolling interaction not independently tested."
+  }
 }

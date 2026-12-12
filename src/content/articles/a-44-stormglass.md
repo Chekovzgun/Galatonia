@@ -16,7 +16,7 @@ related:
   - archon-military-aircraft
   - archon-aerial-forces
 ---
-The **A-44 Stormglass** is a fighter aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Nessel & Vale Aviation](/Galatonia/articles/nessel-and-vale-aviation/). Its appearance is characterised by single propeller, low-wing monoplane, enclosed cockpit.
+The **A-44 Stormglass** is a fighter aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Nessel & Vale Aviation](/Galatonia/articles/nessel-and-vale-aviation/). It is a low-wing monoplane with a single propeller and an enclosed cockpit.
 
 ## Development and service
 

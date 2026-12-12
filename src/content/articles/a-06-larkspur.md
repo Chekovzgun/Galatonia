@@ -16,7 +16,7 @@ related:
   - archon-military-aircraft
   - archon-aerial-forces
 ---
-The **A-06 Larkspur** was a early observation aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Avren Aeronautical Works](/Galatonia/articles/avren-aeronautical-works/). Its appearance is characterised by single propeller, open tandem cockpits, fabric-covered wings.
+The **A-06 Larkspur** was an early observation aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Avren Aeronautical Works](/Galatonia/articles/avren-aeronautical-works/). Its appearance is characterised by a single propeller, open tandem cockpits and fabric-covered wings.
 
 ## Development and service
 

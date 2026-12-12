@@ -16,7 +16,7 @@ related:
   - archon-military-aircraft
   - archon-aerial-forces
 ---
-The **A-38 Morrow** is a training aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Avren Aeronautical Works](/Galatonia/articles/avren-aeronautical-works/). Its appearance is characterised by single propeller, tandem seating, conventional high wing.
+The **A-38 Morrow** is a training aircraft of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), associated with [Avren Aeronautical Works](/Galatonia/articles/avren-aeronautical-works/). Its appearance is characterised by a single propeller, tandem seating and a conventional high wing.
 
 ## Development and service
 
