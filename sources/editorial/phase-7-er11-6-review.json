@@ -1,6 +1,6 @@
 {
   "package": "ER11.6",
-  "status": "implemented-awaiting-ci-and-rendered-review",
+  "status": "validated",
   "parent": "ff72104b99c12272cbd6b782c4758071408812a2",
   "option": "C",
   "scope": "Whole-site presentation regression",
@@ -114,5 +114,31 @@
     "originalResolutionInspected": 2,
     "conclusion": "accepted",
     "findings": "Verified archive digest, 24 passed configurations and 40 images. Inspected both theme sheets and original-resolution 390px dark search focus and 1440px light original illustration. Minimum tested body contrast 10.147:1, muted 5.258:1, accent 5.848:1, interactive boundary 3.236:1. Palette and artwork retained; targeted checks do not establish complete accessibility conformance."
+  },
+  "acceptance": {
+    "head": "bbe46b445ab67ed4f5fcb5b2d388ec003d2ea653",
+    "ci": 415,
+    "runId": 48967191334,
+    "successfulSteps": 23,
+    "artifactId": 16614315320,
+    "sha256": "5d79e54305e892c8bccedad8d7e1bb481f86f2cd63101d527d044336e871f82b",
+    "articleCount": 434,
+    "expandedConfigurations": 1736,
+    "routeCount": 446,
+    "routeVisits": 892,
+    "internalLinks": 20624,
+    "checkedFragments": 4686,
+    "failures": 0,
+    "protectedBlobs": 555,
+    "representativeArticles": 12,
+    "representativeConfigurations": 48,
+    "screenshots": 96,
+    "contactSheetInspected": 96,
+    "originalResolutionInspected": 2,
+    "readingArtifactId": 16614215744,
+    "readingArtifactSha256": "2989aa00e11884aa19f3e24a490aa44b9a13e8daf8dcf99279730497da95b327",
+    "narrowFactsOriginalResolutionInspected": 1,
+    "conclusion": "accepted-with-nonblocking-cosmetic-follow-up",
+    "findings": "Verified both artifact digests. Complete expanded-corpus report has 434 distinct articles and 1,736 unique width/theme/route configurations, all expanded, contained and non-overlay, with no failures. All 96 representative images inspected through four contact sheets; 390px light flagship and 1440px dark manufacturing reading captures inspected at original resolution. 320px dark Fa-97 fact panel inspected at original resolution; stacked labels and values corrected. Desktop manufacturing heading Founded breaks midword; nonblocking cosmetic defect corrected in ER12 candidate shared CSS, requiring fresh CI and rendered inspection. No exhaustive human review of every page, every scroll position, all devices or accessibility conformance claimed."
   }
 }

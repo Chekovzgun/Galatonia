@@ -101,6 +101,7 @@ export async function checkWholeSite(browser,origin,base) {
                 return {theme:document.documentElement.dataset.theme,documentWidth:document.documentElement.scrollWidth,bodyWidth:document.body.scrollWidth,
                   controls:controls.length,nonOverlay:controls.every(n=>getComputedStyle(n).position==='static'&&contained(n)),
                   tables:wrappers.length,tablesContained:wrappers.every(contained),
+                  naturalTableWrapping:wrappers.every(w=>Array.from(w.querySelectorAll('th,td')).every(c=>getComputedStyle(c).overflowWrap==='normal'&&getComputedStyle(c).wordBreak==='normal')),
                   figures:figures.length,figuresContained:figures.every(contained),
                   sectionCount:article.querySelectorAll('details.article-section').length,
                   allExpanded:[...article.querySelectorAll('details.article-section,details.article-long-table,details.article-facts-more')].every(n=>n.open)};
@@ -109,6 +110,7 @@ export async function checkWholeSite(browser,origin,base) {
               assert.ok(expanded.allExpanded,'all original article sections and reference panels available');
               assert.ok(expanded.documentWidth<=viewport.width+2&&expanded.bodyWidth<=viewport.width+2,'expanded article page overflow '+theme+' '+JSON.stringify(expanded));
               assert.ok(expanded.nonOverlay&&expanded.tablesContained&&expanded.figuresContained,'expanded reference content or navigation containment '+theme+' '+JSON.stringify(expanded));
+              assert.ok(expanded.naturalTableWrapping,'natural reference table word wrapping at all tested widths '+theme);
               if(state.article.hasContents) assert.equal(expanded.controls,expanded.sectionCount+1,'section and article-end return controls');
               expandedResults.push({route,viewport:viewport.width,...expanded});
               if(riskSamples.has(route)) {

@@ -571,3 +571,12 @@ footer > div { flex-wrap: wrap; }
   .article-side dl div { grid-template-columns: minmax(0,1fr); gap: .15rem; }
   .article-side dd { padding-inline-start: .5rem; }
 }
+
+/* ER12 final visual follow-up: preserve whole words in desktop reference tables,
+   allowing their existing scroll wrappers to accommodate intrinsic column widths. */
+@media screen and (min-width: 900px) {
+  .article-body .prose .article-table-scroll :is(th, td) {
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+}

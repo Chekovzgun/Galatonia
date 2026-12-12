@@ -1,0 +1,116 @@
+{
+  "package": "ER11",
+  "status": "validated",
+  "option": "C",
+  "head": "bbe46b445ab67ed4f5fcb5b2d388ec003d2ea653",
+  "ci": 415,
+  "runId": 48967191334,
+  "cohorts": [
+    {
+      "id": "ER11.1",
+      "title": "Mobile table readability and horizontal scrolling",
+      "status": "validated",
+      "record": "sources/editorial/phase-7-er11-1-review.json",
+      "head": "927804bca3007b02fb193ffec184c8ed6aabdaed",
+      "ci": 410,
+      "runId": 48963358364,
+      "visualArtifactId": 16611939604
+    },
+    {
+      "id": "ER11.2",
+      "title": "Typography, paragraph density and visual hierarchy",
+      "status": "validated",
+      "record": "sources/editorial/phase-7-er11-2-review.json",
+      "head": "3fbe3b12fec12cd113989bd4a589de5faf6a3456",
+      "ci": 411,
+      "runId": 48963899634,
+      "visualArtifactId": 16612611096
+    },
+    {
+      "id": "ER11.3",
+      "title": "Illustrations, captions and infoboxes",
+      "status": "validated",
+      "record": "sources/editorial/phase-7-er11-3-review.json",
+      "head": "d968a3c7e71a0d52b4db1b7d1961f2a3d1b19468",
+      "ci": 412,
+      "runId": 48964552734,
+      "visualArtifactId": 16612777507
+    },
+    {
+      "id": "ER11.4",
+      "title": "Navigation, article organisation and reading modes",
+      "status": "validated",
+      "record": "sources/editorial/phase-7-er11-4-review.json",
+      "head": "587a92a0c4c1b7479b79d40a08e6cab2f15735dd",
+      "ci": 413,
+      "runId": 48965528722,
+      "visualArtifactId": 16613228646
+    },
+    {
+      "id": "ER11.5",
+      "title": "Parchment styling and dark-mode consistency",
+      "status": "validated",
+      "record": "sources/editorial/phase-7-er11-5-review.json",
+      "head": "ff72104b99c12272cbd6b782c4758071408812a2",
+      "ci": 414,
+      "runId": 48966535381,
+      "visualArtifactId": 16613850496
+    },
+    {
+      "id": "ER11.6",
+      "title": "Whole-site presentation regression",
+      "status": "validated",
+      "record": "sources/editorial/phase-7-er11-6-review.json",
+      "head": "bbe46b445ab67ed4f5fcb5b2d388ec003d2ea653",
+      "ci": 415,
+      "runId": 48967191334,
+      "visualArtifactId": 16614315320
+    }
+  ],
+  "totals": {
+    "acceptedCohorts": 6,
+    "targetedConfigurations": 114,
+    "priorTargetedScreenshots": 206,
+    "expandedCorpusConfigurations": 1736,
+    "representativeScreenshots": 96,
+    "representativeScreenshotsInspected": 96
+  },
+  "residualFollowUp": {
+    "description": "Desktop catalogue natural word wrapping",
+    "status": "ER12 correction implemented awaiting exact-head CI and rendered inspection"
+  },
+  "preservation": {
+    "baseline": "9138887dce41a8b92d285e8c87891ddab3eb450b",
+    "articleBlobs": 434,
+    "publicAssetBlobs": 2,
+    "otherProtectedBlobs": 119,
+    "totalIdenticalBlobs": 555
+  },
+  "acceptance": {
+    "head": "bbe46b445ab67ed4f5fcb5b2d388ec003d2ea653",
+    "ci": 415,
+    "runId": 48967191334,
+    "successfulSteps": 23,
+    "artifactId": 16614315320,
+    "sha256": "5d79e54305e892c8bccedad8d7e1bb481f86f2cd63101d527d044336e871f82b",
+    "articleCount": 434,
+    "expandedConfigurations": 1736,
+    "routeCount": 446,
+    "routeVisits": 892,
+    "internalLinks": 20624,
+    "checkedFragments": 4686,
+    "failures": 0,
+    "protectedBlobs": 555,
+    "representativeArticles": 12,
+    "representativeConfigurations": 48,
+    "screenshots": 96,
+    "contactSheetInspected": 96,
+    "originalResolutionInspected": 2,
+    "readingArtifactId": 16614215744,
+    "readingArtifactSha256": "2989aa00e11884aa19f3e24a490aa44b9a13e8daf8dcf99279730497da95b327",
+    "narrowFactsOriginalResolutionInspected": 1,
+    "conclusion": "accepted-with-nonblocking-cosmetic-follow-up",
+    "findings": "Verified both artifact digests. Complete expanded-corpus report has 434 distinct articles and 1,736 unique width/theme/route configurations, all expanded, contained and non-overlay, with no failures. All 96 representative images inspected through four contact sheets; 390px light flagship and 1440px dark manufacturing reading captures inspected at original resolution. 320px dark Fa-97 fact panel inspected at original resolution; stacked labels and values corrected. Desktop manufacturing heading Founded breaks midword; nonblocking cosmetic defect corrected in ER12 candidate shared CSS, requiring fresh CI and rendered inspection. No exhaustive human review of every page, every scroll position, all devices or accessibility conformance claimed."
+  },
+  "limitations": "Automated all-article coverage and risk-selected representative manual visual inspection, not comprehensive manual or accessibility certification."
+}

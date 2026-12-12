@@ -989,7 +989,7 @@
     },
     {
       "id": "ER11",
-      "status": "in-progress",
+      "status": "validated",
       "proposal": "sources/editorial/phase-7-er11-proposal.json",
       "recommendedOption": "C",
       "option": "C",
@@ -1047,15 +1047,25 @@
         {
           "id": "ER11.6",
           "title": "Whole-site presentation regression",
-          "status": "implemented-awaiting-ci-and-rendered-review",
-          "record": "sources/editorial/phase-7-er11-6-review.json"
+          "status": "validated",
+          "record": "sources/editorial/phase-7-er11-6-review.json",
+          "head": "bbe46b445ab67ed4f5fcb5b2d388ec003d2ea653",
+          "ci": 415,
+          "runId": 48967191334,
+          "visualArtifactId": 16614315320
         }
-      ]
+      ],
+      "head": "bbe46b445ab67ed4f5fcb5b2d388ec003d2ea653",
+      "ci": 415,
+      "runId": 48967191334,
+      "consolidationRecord": "sources/editorial/phase-7-er11-consolidation.json",
+      "acceptedCohorts": 6
     },
     {
       "id": "ER12",
-      "status": "prepared-awaiting-er11-acceptance",
-      "proposal": "sources/editorial/phase-7-er12-proposal.json"
+      "status": "consolidated-awaiting-ci-and-rendered-review",
+      "proposal": "sources/editorial/phase-7-er12-proposal.json",
+      "dossier": "sources/editorial/phase-7-release-dossier.json"
     }
   ],
   "primaryPackageCounts": {
@@ -1073,8 +1083,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER11.6 exact-head CI and rendered acceptance required; ER12 consolidation and explicit production approval remain outstanding.",
-  "visualReview": "ER04–ER10 accepted; ER11 detailed shared presentation review outstanding.",
+  "approvalGate": "ER12 exact-head CI and desktop table follow-up rendered acceptance required, followed by explicit author production release approval. AS07–AS10 remain paused.",
+  "visualReview": "ER04–ER10 accepted; ER11 all six cohorts accepted at their validated heads; final ER12 cosmetic desktop table follow-up awaiting exact-head CI and rendered acceptance.",
   "articlesSourceReviewed": 434,
   "articlesEdited": 237
 }
