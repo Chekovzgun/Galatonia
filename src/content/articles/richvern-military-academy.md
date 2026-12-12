@@ -44,7 +44,7 @@ The academy pathway carries a five-year military service bond. Candidates comple
 
 Graduates enter the officer establishment and undertake the professional preparation appropriate to their service and assigned appointment. Branch-specific qualifications remain distinct from the academy's common educational role, particularly in technical occupations.
 
-The academy's graduates continue their professional education throughout commissioned service. See [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/) for the distinction between junior, field and general officer responsibilities.
+Graduates continue their professional education throughout commissioned service. See [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/) for the distinction between junior, field and general officer responsibilities.
 
 ## Relationship to direct-entry recruitment
 

@@ -23,7 +23,7 @@ related:
 
 Enlisted personnel sign an initial five-year service contract. Selection considers aptitude and suitability for the duties concerned, rather than race or ancestry. Common recruit education introduces discipline, regulations, personal administration, safety and the obligations of professional service. Branch instruction follows, preparing personnel for their assigned occupation.
 
-A recruit's completion of common education does not itself confer a specialist qualification. A qualified servicemember may subsequently acquire additional qualifications as equipment, responsibilities and service requirements change. The [military training and education system](/Galatonia/articles/archon-military-training-and-education/) governs the distinction between initial instruction and occupational preparation.
+Completion of common recruit education does not itself confer a specialist qualification. A qualified servicemember may subsequently acquire additional qualifications as equipment, responsibilities and service requirements change. The [military training and education system](/Galatonia/articles/archon-military-training-and-education/) governs the distinction between initial instruction and occupational preparation.
 
 ## Career development
 

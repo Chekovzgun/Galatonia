@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 135,
-  "articlesRemaining": 299,
+  "articlesFullyReviewed": 141,
+  "articlesRemaining": 293,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -567,17 +567,26 @@
           "id": "ER08.4",
           "title": "Archon Armed Forces flagship and service institutions",
           "articles": 6,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-4-review.json",
           "sourceReviewedArticles": 6,
           "sourceChanges": 4,
-          "retainedPassages": 4
+          "retainedPassages": 4,
+          "head": "ba533562f87d187a231a0410ecfe330993e35ca5",
+          "ci": 388,
+          "runId": 48916317087,
+          "visualArtifactId": 16591376496,
+          "acceptedArticles": 6
         },
         {
           "id": "ER08.5",
           "title": "Personnel, education and military justice",
           "articles": 7,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-5-review.json",
+          "sourceReviewedArticles": 7,
+          "sourceChanges": 5,
+          "retainedPassages": 5
         },
         {
           "id": "ER08.6",
@@ -647,7 +656,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 21
+      "acceptedArticles": 27
     },
     {
       "id": "ER09",
@@ -681,8 +690,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.4 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
-  "visualReview": "ER03–ER07 and ER08.1–ER08.3 accepted; ER08.4 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 141,
-  "articlesEdited": 126
+  "approvalGate": "Verify ER08.5 exact-head CI and rendered evidence before acceptance; explicit production release approval required",
+  "visualReview": "ER03–ER07 and ER08.1–ER08.4 accepted; ER08.5 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 148,
+  "articlesEdited": 131
 }

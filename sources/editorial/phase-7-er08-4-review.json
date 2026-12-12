@@ -599,7 +599,24 @@
       "status": "deferred",
       "scope": "ER08.6–ER08.7",
       "issue": "Corps article refers to four regiments; flagship and land forces distinguish four principal regiments plus separate DSR. Preserve present wording and reconcile terminology with detailed division and support articles under separate authorised review."
+    },
+    {
+      "id": "ER08.4-F02",
+      "status": "deferred",
+      "scope": "ER11",
+      "issue": "Inspect large spaces visible in expanded flagship illustration areas; distinguish screenshot capture/lazy-loading behavior from actual layout defect. Do not alter immutable pilot source."
     }
   ],
-  "limitations": "Original complete military discussion transcripts not independently recovered; provenance and withheld material unchanged. Immutable flagship and corps article retained verbatim. Exact-head CI and rendered acceptance pending. Direct source regex preflight passed 63 assertions; not full CI."
+  "limitations": "Original complete military discussion transcripts not independently recovered; provenance and withheld material unchanged. Immutable flagship and corps article retained verbatim. Exact-head CI and rendered acceptance pending. Direct source regex preflight passed 63 assertions; not full CI.",
+  "acceptance": {
+    "head": "ba533562f87d187a231a0410ecfe330993e35ca5",
+    "ci": 388,
+    "runId": 48916317087,
+    "visualArtifactId": 16591376496,
+    "screenshots": 48,
+    "directlyInspected": 48,
+    "articles": 6,
+    "automatedBrowserChecks": "passed",
+    "note": "24 default and 24 expanded views inspected in eight scaled contact sheets at 1440px and 390px in both themes. Archive SHA-256 fff2c95c21c66942e1197f9dfc00457f50c717db03e79dc022e4fbb7aa574342 verified against GitHub digest. No blocking layout defects observed at contact-sheet scale. Full-resolution archive retained. Flagship expanded views show large gaps in illustration areas; cause not independently determined, deferred to ER11 presentation review without changing immutable source."
+  }
 }
