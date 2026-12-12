@@ -1037,14 +1037,25 @@
         {
           "id": "ER11.5",
           "title": "Parchment styling and dark-mode consistency",
+          "status": "validated",
+          "record": "sources/editorial/phase-7-er11-5-review.json",
+          "head": "ff72104b99c12272cbd6b782c4758071408812a2",
+          "ci": 414,
+          "runId": 48966535381,
+          "visualArtifactId": 16613850496
+        },
+        {
+          "id": "ER11.6",
+          "title": "Whole-site presentation regression",
           "status": "implemented-awaiting-ci-and-rendered-review",
-          "record": "sources/editorial/phase-7-er11-5-review.json"
+          "record": "sources/editorial/phase-7-er11-6-review.json"
         }
       ]
     },
     {
       "id": "ER12",
-      "status": "pending"
+      "status": "prepared-awaiting-er11-acceptance",
+      "proposal": "sources/editorial/phase-7-er12-proposal.json"
     }
   ],
   "primaryPackageCounts": {
@@ -1062,7 +1073,7 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER11.5 exact-head CI and rendered acceptance required; ER11.6, ER12 and explicit production approval remain outstanding.",
+  "approvalGate": "ER11.6 exact-head CI and rendered acceptance required; ER12 consolidation and explicit production approval remain outstanding.",
   "visualReview": "ER04–ER10 accepted; ER11 detailed shared presentation review outstanding.",
   "articlesSourceReviewed": 434,
   "articlesEdited": 237

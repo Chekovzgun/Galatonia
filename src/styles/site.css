@@ -564,3 +564,10 @@ footer > div { flex-wrap: wrap; }
     outline-offset: -1px;
   }
 }
+
+/* ER11.6: avoid cramped fact-label columns on the narrowest reading sheets.
+   Keep the original definition-list order, with labels above values. */
+@media screen and (max-width: 360px) {
+  .article-side dl div { grid-template-columns: minmax(0,1fr); gap: .15rem; }
+  .article-side dd { padding-inline-start: .5rem; }
+}

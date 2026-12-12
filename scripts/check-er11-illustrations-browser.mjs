@@ -63,7 +63,9 @@ export async function checkER11Illustrations(browser,origin,base) {
         assert.ok(facts.box.left>=-1&&facts.box.right<=viewport.width+1,prefix+' fact panel contained');
         for(const row of facts.rows) {
           assert.ok(row.visible&&row.dt.width>0&&row.dd.width>0,prefix+' visible fact');
-          assert.ok(row.dt.right<=row.dd.left+1&&row.dd.right<=row.row.right+1,prefix+' columns contained');
+          assert.ok(row.dt.left>=row.row.left-1&&row.dt.right<=row.row.right+1&&row.dd.left>=row.row.left-1&&row.dd.right<=row.row.right+1,prefix+' both fact fields contained');
+          if(viewport.width<=360) assert.ok(row.dt.bottom<=row.dd.top+1,prefix+' stacked fact fields do not overlap');
+          else assert.ok(row.dt.right<=row.dd.left+1,prefix+' side-by-side fact fields do not overlap');
           assert.ok(row.labelSize>=14&&row.valueSize>=14&&row.labelLine>=1.45&&row.valueLine>=1.45,prefix+' readable facts');
         }
         await aside.screenshot({path:resolve(directory,prefix+'-facts.png'),animations:'disabled'});

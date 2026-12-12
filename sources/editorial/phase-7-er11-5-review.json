@@ -2,7 +2,7 @@
   "package": "ER11.5",
   "option": "C",
   "parent": "587a92a0c4c1b7479b79d40a08e6cab2f15735dd",
-  "status": "implemented-awaiting-ci-and-rendered-review",
+  "status": "validated",
   "approvedScope": "Shared screen theme contrast and consistency; retain existing palette and visual identity.",
   "changes": [
     "Preserve every existing core palette token. Introduce dedicated interactive boundary colours #8d7049 light and #a88d66 dark. Use for form controls, contents panels, long reference tables, sidebar and atlas boundaries, and table header rules; maintain separate binding colours for navigation controls.",
@@ -44,5 +44,19 @@
     "AS08",
     "AS09",
     "AS10"
-  ]
+  ],
+  "acceptance": {
+    "head": "ff72104b99c12272cbd6b782c4758071408812a2",
+    "ci": 414,
+    "runId": 48966535381,
+    "readingArtifactId": 16613850496,
+    "sha256": "f97ee0dc04c99a80186ab2b952f7ab1695fe478df14d71b1cb803c5a4baf51b4",
+    "successfulSteps": 23,
+    "configurations": 24,
+    "screenshots": 40,
+    "contactSheetInspected": 40,
+    "originalResolutionInspected": 2,
+    "conclusion": "accepted",
+    "findings": "Verified archive digest, 24 passed configurations and 40 images. Inspected both theme sheets and original-resolution 390px dark search focus and 1440px light original illustration. Minimum tested body contrast 10.147:1, muted 5.258:1, accent 5.848:1, interactive boundary 3.236:1. Palette and artwork retained; targeted checks do not establish complete accessibility conformance."
+  }
 }

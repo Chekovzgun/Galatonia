@@ -1,0 +1,27 @@
+{
+  "package": "ER12",
+  "status": "prepared-awaiting-er11-acceptance",
+  "scope": "Final Phase VII consolidation and release readiness; no new lore or source editing.",
+  "prerequisites": [
+    "ER11.6 exact-head successful CI, complete expanded corpus report, inspected representative rendered evidence, reconciliation of residual defects",
+    "All six ER11 records formally accepted and reconciled"
+  ],
+  "tasks": [
+    "Reconcile ER01–ER11 and the complete inventory, all passage-level review records and original provenance; retain 434 reviewed entries (433 codices plus guide).",
+    "Confirm source, asset, protected passage, pilot and navigation preservation against relevant baselines.",
+    "Consolidate evidence and residual limitations in release dossier; verify final exact-head CI.",
+    "Prepare release PR and request explicit author approval before any merge or production deployment."
+  ],
+  "paused": [
+    "AS07",
+    "AS08",
+    "AS09",
+    "AS10"
+  ],
+  "productionReleaseAuthorized": false,
+  "priorThemeAcceptance": {
+    "head": "ff72104b99c12272cbd6b782c4758071408812a2",
+    "ci": 414,
+    "status": "validated"
+  }
+}
