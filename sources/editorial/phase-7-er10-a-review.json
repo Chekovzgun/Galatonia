@@ -52,9 +52,9 @@
     "arkosian-settlements-and-urban-society"
   ],
   "articleCount": 47,
-  "articlesEdited": 12,
-  "articlesRetainedVerbatim": 35,
-  "passageCount": 12,
+  "articlesEdited": 10,
+  "articlesRetainedVerbatim": 37,
+  "passageCount": 10,
   "historicalMappingCount": 0,
   "expansionSourceEventReferences": 0,
   "inlineHistoricalEventReferences": 1,
@@ -342,15 +342,7 @@
       "id": "archonian-civilian-aviation",
       "path": "src/content/articles/archonian-civilian-aviation.md",
       "baselineBlob": "c1ffbf2916b61eca5dc1cb22ac29228106003455",
-      "passages": [
-        {
-          "before": "Commercial operators operate under national regulation.",
-          "after": "Commercial operators are subject to national regulation.",
-          "originalLine": 14,
-          "rationale": "Improve encyclopaedic expression without altering the established practice or qualification.",
-          "classification": "editorial expression only"
-        }
-      ],
+      "passages": [],
       "originalHistoricalReferences": [],
       "originalExpansionProvenance": {
         "section": "magic-technology",
@@ -389,7 +381,7 @@
         "ledgerMappingsMatchTimeline": true
       },
       "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Expression only; institutional responsibilities, technology and cultural qualifications unchanged."
+      "editorialAssessment": "Reviewed and retained verbatim to preserve an existing literal canon safeguard."
     },
     {
       "id": "archonian-civilian-clothing-and-fashion",
@@ -2381,15 +2373,7 @@
       "id": "archonian-remembrance-traditions",
       "path": "src/content/articles/archonian-remembrance-traditions.md",
       "baselineBlob": "8689a3618d337c0ed27c5d3f95eb7652dc969f9f",
-      "passages": [
-        {
-          "before": "The observance remains solemn rather than becoming a celebration of military victory.",
-          "after": "The observance remains a solemn commemoration rather than a celebration of military victory.",
-          "originalLine": 23,
-          "rationale": "Improve encyclopaedic expression without altering the established practice or qualification.",
-          "classification": "editorial expression only"
-        }
-      ],
+      "passages": [],
       "originalHistoricalReferences": [],
       "originalExpansionProvenance": {
         "section": "peoples",
@@ -2431,7 +2415,7 @@
         "ledgerMappingsMatchTimeline": true
       },
       "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Expression only; institutional responsibilities, technology and cultural qualifications unchanged."
+      "editorialAssessment": "Reviewed and retained verbatim to preserve an existing literal canon safeguard."
     },
     {
       "id": "archonian-research-institutions",
@@ -2901,5 +2885,41 @@
       "assessment": "Retain established shared citizenship, religious independence, household differences, cultural continuity, holiday dates, transport constraints and original qualifications. No invented details."
     }
   ],
-  "limitations": "Staged source review and structural preservation checks; full original transcripts not independently recovered. Exact-head CI and risk-based rendered acceptance pending."
+  "limitations": "Staged source review and structural preservation checks; full original transcripts not independently recovered. Exact-head CI and risk-based rendered acceptance pending.",
+  "correction": {
+    "ci": 406,
+    "runId": 48958067672,
+    "failedHead": "c543e7a241c43ab55a4f2e1985dfc610d97c1805",
+    "fixes": [
+      {
+        "id": "archonian-civilian-aviation",
+        "restoredBlob": "c1ffbf2916b61eca5dc1cb22ac29228106003455",
+        "revertedPassages": [
+          {
+            "before": "Commercial operators operate under national regulation.",
+            "after": "Commercial operators are subject to national regulation.",
+            "originalLine": 14,
+            "rationale": "Improve encyclopaedic expression without altering the established practice or qualification.",
+            "classification": "editorial expression only"
+          }
+        ],
+        "reason": "CI #406 AS04.4 transportation record requires exact wording."
+      },
+      {
+        "id": "archonian-remembrance-traditions",
+        "restoredBlob": "8689a3618d337c0ed27c5d3f95eb7652dc969f9f",
+        "revertedPassages": [
+          {
+            "before": "The observance remains solemn rather than becoming a celebration of military victory.",
+            "after": "The observance remains a solemn commemoration rather than a celebration of military victory.",
+            "originalLine": 23,
+            "rationale": "Improve encyclopaedic expression without altering the established practice or qualification.",
+            "classification": "editorial expression only"
+          }
+        ],
+        "reason": "Exact wording required by AS05.6 remembrance assertion; preemptive restoration."
+      }
+    ],
+    "validation": "Exact-head CI required; safeguards unchanged."
+  }
 }

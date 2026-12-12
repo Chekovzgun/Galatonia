@@ -958,8 +958,8 @@
           "status": "edited-awaiting-rendered-review-and-ci",
           "record": "sources/editorial/phase-7-er10-a-review.json",
           "sourceReviewedArticles": 47,
-          "sourceChanges": 12,
-          "retainedPassages": 12
+          "sourceChanges": 10,
+          "retainedPassages": 10
         },
         {
           "id": "ER10.B",
@@ -994,7 +994,7 @@
     "AS10"
   ],
   "approvalGate": "Verify consolidated ER10.A exact-head CI and risk-based rendered acceptance before committing ER10.B; explicit production release approval required",
-  "visualReview": "ER09 accepted and consolidated; ER10.A source-reviewed; ER11 shared presentation polish outstanding",
+  "visualReview": "ER10.A CI #406 failed literal canon assertion; two protected phrases restored; exact-head validation and rendered acceptance pending.",
   "articlesSourceReviewed": 385,
-  "articlesEdited": 234
+  "articlesEdited": 232
 }

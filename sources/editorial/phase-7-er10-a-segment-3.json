@@ -22,8 +22,8 @@
     "arkosian-settlements-and-urban-society"
   ],
   "articleCount": 16,
-  "articlesEdited": 4,
-  "passageCount": 4,
+  "articlesEdited": 3,
+  "passageCount": 3,
   "records": [
     {
       "id": "archonian-peoples",
@@ -523,15 +523,7 @@
       "id": "archonian-remembrance-traditions",
       "path": "src/content/articles/archonian-remembrance-traditions.md",
       "baselineBlob": "8689a3618d337c0ed27c5d3f95eb7652dc969f9f",
-      "passages": [
-        {
-          "before": "The observance remains solemn rather than becoming a celebration of military victory.",
-          "after": "The observance remains a solemn commemoration rather than a celebration of military victory.",
-          "originalLine": 23,
-          "rationale": "Improve encyclopaedic expression without altering the established practice or qualification.",
-          "classification": "editorial expression only"
-        }
-      ],
+      "passages": [],
       "originalHistoricalReferences": [],
       "originalExpansionProvenance": {
         "section": "peoples",
@@ -573,7 +565,7 @@
         "ledgerMappingsMatchTimeline": true
       },
       "reviewStatus": "edited-awaiting-rendered-review-and-ci",
-      "editorialAssessment": "Expression only; institutional responsibilities, technology and cultural qualifications unchanged."
+      "editorialAssessment": "Reviewed and retained verbatim to preserve an existing literal canon safeguard."
     },
     {
       "id": "archonian-research-institutions",
