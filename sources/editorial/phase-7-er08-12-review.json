@@ -1109,5 +1109,24 @@
       "assessment": "All existing links, model references, numerical values, tables and military premises dates and geographical associations preserved."
     }
   ],
-  "limitations": "All twenty original expansion-ledger entries preserved; no independent original transcript recovery claimed. Sixteen articles retained verbatim. Five grammar or established terminology refinements across four articles. 20 direct source checks passed; exact-head CI and rendered acceptance required."
+  "limitations": "All twenty original expansion-ledger entries preserved; no independent original transcript recovery claimed. Sixteen articles retained verbatim. Five grammar or established terminology refinements across four articles. 20 direct source checks passed; exact-head CI and rendered acceptance required.",
+  "acceptance": {
+    "head": "65c9d0fb4ac93104835628194f3384579099c839",
+    "ci": 396,
+    "runId": 48932574835,
+    "visualArtifactId": 16598861312,
+    "screenshots": 160,
+    "directlyInspected": 160,
+    "articles": 20,
+    "automatedBrowserChecks": "passed",
+    "note": "All 160 default and expanded views inspected across sixteen scaled contact sheets, desktop 1440px and mobile 390px, light and dark. Archive SHA-256 1d3fdda8e6db565a5309e85ca184cd1062b9214ded4b38f6d2600e51705afc3f matches GitHub digest. Manifest confirms all twenty approved articles across four viewport/theme combinations. No blocking layout defects apparent at contact-sheet scale. Wide supplier and manufacturer tables have horizontal scrolling instructions; interaction not independently exercised. Full-resolution originals retained."
+  },
+  "followUp": [
+    {
+      "id": "ER08.12-F01",
+      "status": "deferred",
+      "scope": "ER11",
+      "issue": "Include wide industrial supply and manufacturer reference tables in ER08.9-F01 mobile visibility and horizontal scrolling review. No shared layout modification in this cohort."
+    }
+  ]
 }

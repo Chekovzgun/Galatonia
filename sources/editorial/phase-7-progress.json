@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 209,
-  "articlesRemaining": 225,
+  "articlesFullyReviewed": 229,
+  "articlesRemaining": 205,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -708,17 +708,26 @@
           "id": "ER08.12",
           "title": "Industrial and procurement institutions",
           "articles": 20,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-12-review.json",
           "sourceReviewedArticles": 20,
           "sourceChanges": 4,
-          "retainedPassages": 5
+          "retainedPassages": 5,
+          "head": "65c9d0fb4ac93104835628194f3384579099c839",
+          "ci": 396,
+          "runId": 48932574835,
+          "visualArtifactId": 16598861312,
+          "acceptedArticles": 20
         },
         {
           "id": "ER08.13",
           "title": "Archon equipment and historical catalogues",
           "articles": 15,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-13-review.json",
+          "sourceReviewedArticles": 15,
+          "sourceChanges": 1,
+          "retainedPassages": 1
         },
         {
           "id": "ER08.14",
@@ -740,7 +749,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 95
+      "acceptedArticles": 115
     },
     {
       "id": "ER09",
@@ -774,8 +783,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.12 exact-head CI and rendered evidence before formal acceptance; explicit production release approval required",
-  "visualReview": "ER08.11 accepted; ER08.12 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 229,
-  "articlesEdited": 153
+  "approvalGate": "Verify ER08.13 exact-head CI and rendered evidence before formal acceptance; explicit production release approval required",
+  "visualReview": "ER08.12 accepted; ER08.13 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 244,
+  "articlesEdited": 154
 }

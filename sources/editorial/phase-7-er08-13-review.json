@@ -1,0 +1,926 @@
+{
+  "package": "ER08.13",
+  "option": "C",
+  "parent": "65c9d0fb4ac93104835628194f3384579099c839",
+  "approvedScope": [
+    "archon-military-equipment",
+    "archon-standard-rifleman-equipment",
+    "ka10-carbine",
+    "ka12-rica",
+    "ka17-b-amr",
+    "ka279-raw",
+    "ka350-c-tmfg",
+    "ka36-t-pas",
+    "ka48-rudmig",
+    "ka7-rha",
+    "ra9-reap",
+    "ka116-swindon-long-range-artillery-platform",
+    "ka204-stonebell",
+    "ka63-yukon-field-artillery-pattern-1608",
+    "ka81-tebetlin-heavy-field-gun"
+  ],
+  "articleCount": 15,
+  "articlesEdited": 1,
+  "passageCount": 1,
+  "historicalMappingCount": 64,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 17,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "archon-military-equipment",
+      "path": "src/content/articles/archon-military-equipment.md",
+      "baselineBlob": "19e7ea96eb932467b1cbb260d9d83cce76320ab6",
+      "passages": [
+        {
+          "before": "The [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) article distinguishes institutional administration from the responsibilities of individual formations.",
+          "after": "[Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) distinguishes institutional administration from the responsibilities of individual formations.",
+          "originalLine": 97,
+          "rationale": "Remove redundant article label in a nontechnical institutional cross-reference.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1180–1220 A.Di.",
+          "title": "The International Spread of Gunpowder",
+          "id": "event-135"
+        },
+        {
+          "date": "1274–1282 A.Di.",
+          "title": "The First Loretician–Archon War",
+          "id": "event-140"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1576–1600 A.Di.",
+          "title": "The Mechanisation of Military Transport",
+          "id": "event-163"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1612 A.Di.",
+          "title": "The Second Loretician–Archon War",
+          "id": "event-167"
+        },
+        {
+          "date": "1616 A.Di.",
+          "title": "The Air War",
+          "id": "event-170"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1620 A.Di.",
+          "title": "The Armistice",
+          "id": "event-174"
+        },
+        {
+          "date": "1686–1700 A.Di.",
+          "title": "The Debate over Modern Warfare",
+          "id": "event-182"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-135",
+        "event-140",
+        "event-163",
+        "event-170"
+      ],
+      "withheld": [
+        "Original overview summary, index table and editorial footer preserved internally. DSR remains deferred; acronym expansions and styling are not independently confirmed by the index. No new models, specifications, quantities or dates. Full original transcripts not recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Nontechnical reference wording only. All established descriptions and nomenclature retained."
+    },
+    {
+      "id": "archon-standard-rifleman-equipment",
+      "path": "src/content/articles/archon-standard-rifleman-equipment.md",
+      "baselineBlob": "716728cdf80c5f4b192bcf17e405f215c321e7ac",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-136"
+      ],
+      "withheld": [
+        "Original kit categories and protective equipment retained. The baseline editorial record explicitly distinguishes the later attributed equipment list from an earlier conflicting shorthand; no independent original transcript recovered. Exact quantities and prior discrepancy preserved internally, not expanded into a public equipment schedule. Original uniform colours remain provisional pending artwork verification; original table preserved. No new allocations or specifications."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    },
+    {
+      "id": "ka10-carbine",
+      "path": "src/content/articles/ka10-carbine.md",
+      "baselineBlob": "99e23ddeab033f40e6ced1b7bdc2417258e7164d",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-136"
+      ],
+      "withheld": [
+        "Direct author-attributed designation and chambering distinguished from supplementary Codex 22 appearance and reconnaissance attribution. Original compact appearance details and external visual reference retained in baseline and source record, not reproduced in full; no new specifications or dates. Complete original transcript not independently recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    },
+    {
+      "id": "ka12-rica",
+      "path": "src/content/articles/ka12-rica.md",
+      "baselineBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-136",
+        "event-141",
+        "event-165",
+        "event-186"
+      ],
+      "withheld": [
+        "Expanded name Ka12 Rudinsger Individual Combat Arms Rifle; Rudinsger as state-owned manufacturer: earlier summaries, not independently verified.",
+        "Introduction, design and adoption dates; manufacturer founding, locations and production quantities; unspecified performance characteristics and universal service allocation not asserted."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": true
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Immutable pilot retained byte-for-byte; provenance reviewed."
+    },
+    {
+      "id": "ka17-b-amr",
+      "path": "src/content/articles/ka17-b-amr.md",
+      "baselineBlob": "2e48140ecc853c44590c43f65182d27c5f7c5064",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-136"
+      ],
+      "withheld": [
+        "Original accepted descriptive material and fictional explanation retained in baseline, with source attribution in editorial record. Public body condensed to general classification, conventional character and institutional association. No new details or dates; original full transcript not independently recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    },
+    {
+      "id": "ka279-raw",
+      "path": "src/content/articles/ka279-raw.md",
+      "baselineBlob": "bea110d1801197e3dfeb9d356833a98de6dfbc09",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-136"
+      ],
+      "withheld": [
+        "Original accepted descriptive and magical characteristics retained in baseline and editorial record; public prose shortened to encyclopaedic appearance and magical identity, without elaborating engineering. No new specifications, allocations, manufacturers or dates."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    },
+    {
+      "id": "ka350-c-tmfg",
+      "path": "src/content/articles/ka350-c-tmfg.md",
+      "baselineBlob": "df2649b5223e262a25afb57fc2405695b151bda7",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-136"
+      ],
+      "withheld": [
+        "The fixed-barrel configuration was expressly specified by the author; original accepted description, appearance and magical carriage distinction preserved in baseline and source record. Public body condensed. Original source attribution retained; no new specifications or quantities."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    },
+    {
+      "id": "ka36-t-pas",
+      "path": "src/content/articles/ka36-t-pas.md",
+      "baselineBlob": "896d37ed6a6feea330a8dd853729e056650023be",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-136"
+      ],
+      "withheld": [
+        "Original supplementary descriptions remain at codex-summary provenance level, not independently confirmed direct author statements. Manufacturer retained as provisional attribution. Detailed original accepted establishment and other descriptive lore remain in baseline and source record, not reproduced or extrapolated. Full original transcript not recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    },
+    {
+      "id": "ka48-rudmig",
+      "path": "src/content/articles/ka48-rudmig.md",
+      "baselineBlob": "0848c0f7a82bb2777ee0ed5fe6362a0aed05c45b",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-136"
+      ],
+      "withheld": [
+        "Original supplementary descriptions remain at codex-summary provenance level, not independently confirmed direct author statements. Manufacturer retained as provisional attribution. Original descriptions and establishment references remain in baseline and source record, not reproduced or extrapolated. Full original transcript not recovered."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    },
+    {
+      "id": "ka7-rha",
+      "path": "src/content/articles/ka7-rha.md",
+      "baselineBlob": "c9764a32dbc52ccf2ccbcfd9fcb24cbae0dfd5be",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-136"
+      ],
+      "withheld": [
+        "Original descriptive characteristics and fictional magical details retained in baseline and internal editorial record; public prose limited to general equipment identity and magical tradition. No new specifications, allocations, manufacturers or dates."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    },
+    {
+      "id": "ra9-reap",
+      "path": "src/content/articles/ra9-reap.md",
+      "baselineBlob": "1f9ecd62583daba3b32a4f8282df5b4abeadb83a",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [
+        {
+          "date": "1208–1250 A.Di.",
+          "title": "The Standardisation of Firearms and Artillery",
+          "id": "event-136"
+        },
+        {
+          "date": "1283–1320 A.Di.",
+          "title": "The Expansion of Military Manufacturing",
+          "id": "event-141"
+        },
+        {
+          "date": "1601–1611 A.Di.",
+          "title": "The Loretician–Archon Arms Race",
+          "id": "event-165"
+        },
+        {
+          "date": "1618 A.Di.",
+          "title": "The Development of Combined-Arms Operations",
+          "id": "event-172"
+        },
+        {
+          "date": "1721–1740 A.Di.",
+          "title": "The Mechanised Arms Race",
+          "id": "event-186"
+        },
+        {
+          "date": "1762 A.Di.",
+          "title": "The Beginning of the Storyline",
+          "id": "event-200"
+        }
+      ],
+      "originalExpansionProvenance": null,
+      "inlineHistoricalEventIds": [
+        "event-136"
+      ],
+      "withheld": [
+        "Original accepted conventional non-magical classification and technological history retained in baseline and internal editorial record. Public prose kept descriptive at general equipment level. No new specifications, procedures, allocations or dates."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    },
+    {
+      "id": "ka116-swindon-long-range-artillery-platform",
+      "path": "src/content/articles/ka116-swindon-long-range-artillery-platform.md",
+      "baselineBlob": "1568c0517fbbeeb91af39e356723bd8ebfab79bf",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-equipment",
+          "artillery-of-the-known-world",
+          "archon-artillery-battalion"
+        ],
+        "workPackage": "AF04 — supplementary artillery",
+        "sources": [
+          {
+            "source": "Current author direction",
+            "decision": "Dedicated artillery is additive to established organic mortar and field gun teams, not a doctrinal necessity."
+          },
+          {
+            "source": "Delegated model creation",
+            "decision": "New fictional Ka116 Swindon Long Range Artillery Platform, Towed heavy field gun, 1734–1762 A.Di. (ongoing); Archon Sphere; Rudinsger. Broad historical and visual characteristics only."
+          },
+          {
+            "source": "Author's explicit AF04 naming corrections",
+            "decision": "Replaces provisional Ka116 Rudinsger Field Gun with Ka116 Swindon Long Range Artillery Platform. Swindon replaces Rudinsger for this model."
+          }
+        ],
+        "withheld": [
+          "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    },
+    {
+      "id": "ka204-stonebell",
+      "path": "src/content/articles/ka204-stonebell.md",
+      "baselineBlob": "bb71ed98d05623f3e0e193f0a1d6c4a8a56a20c4",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-equipment",
+          "artillery-of-the-known-world",
+          "archon-artillery-battalion"
+        ],
+        "workPackage": "AF04 — supplementary artillery",
+        "sources": [
+          {
+            "source": "Current author direction",
+            "decision": "Dedicated artillery is additive to established organic mortar and field gun teams, not a doctrinal necessity."
+          },
+          {
+            "source": "Delegated model creation",
+            "decision": "New fictional Ka204 Stonebell, Towed heavy howitzer, 1742–1751 A.Di.; Dwarven city-state workshops. Broad historical and visual characteristics only."
+          },
+          {
+            "source": "AF04 author terminology preference",
+            "decision": "Use heavy artillery piece instead of howitzer in Archon-specific equipment terminology; no change to name or foreign origin."
+          }
+        ],
+        "withheld": [
+          "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    },
+    {
+      "id": "ka63-yukon-field-artillery-pattern-1608",
+      "path": "src/content/articles/ka63-yukon-field-artillery-pattern-1608.md",
+      "baselineBlob": "a09998bcf1fb01a5e5c1757c204f314356799c3b",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-equipment",
+          "artillery-of-the-known-world",
+          "archon-artillery-battalion"
+        ],
+        "workPackage": "AF04 — supplementary artillery",
+        "sources": [
+          {
+            "source": "Current author direction",
+            "decision": "Dedicated artillery is additive to established organic mortar and field gun teams, not a doctrinal necessity."
+          },
+          {
+            "source": "Delegated model creation",
+            "decision": "New fictional Ka63 Yukon Field Artillery Pattern 1608, Towed field gun, 1608–1642 A.Di.; Archon Sphere. Broad historical and visual characteristics only."
+          },
+          {
+            "source": "Author's explicit AF04 naming corrections",
+            "decision": "Replaces provisional Ka63 Fornstein Pattern with Ka63 Yukon Field Artillery Pattern 1608. Yukon is defunct; founding and dissolution dates unspecified."
+          }
+        ],
+        "withheld": [
+          "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    },
+    {
+      "id": "ka81-tebetlin-heavy-field-gun",
+      "path": "src/content/articles/ka81-tebetlin-heavy-field-gun.md",
+      "baselineBlob": "d146936c8aa6ff08a66750b6ac0e39c52fcb6641",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-equipment",
+          "artillery-of-the-known-world",
+          "archon-artillery-battalion"
+        ],
+        "workPackage": "AF04 — supplementary artillery",
+        "sources": [
+          {
+            "source": "Current author direction",
+            "decision": "Dedicated artillery is additive to established organic mortar and field gun teams, not a doctrinal necessity."
+          },
+          {
+            "source": "Delegated model creation",
+            "decision": "New fictional Ka81 Tebetlin Heavy Field Gun, Towed field howitzer, 1698–1762 A.Di. (ongoing); Archon Sphere; Tebetlin. Broad historical and visual characteristics only."
+          },
+          {
+            "source": "Author's explicit AF04 naming corrections",
+            "decision": "Replaces provisional Ka81 Tebetlin Field Howitzer with Ka81 Tebetlin Heavy Field Gun. Use Heavy Field Gun, interpreting the user's 'Fun' as Gun."
+          }
+        ],
+        "withheld": [
+          "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Detailed performance figures, ammunition and internal mechanical specifications, equipment allocations, production quantities, named foreign workshops and canonical artwork. No change to existing mortar and field gun models or reference formation strengths."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; historical and institutional context reviewed, technical content unchanged."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "65c9d0fb4ac93104835628194f3384579099c839",
+    "ci": 396,
+    "runId": 48932574835,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Historical provenance",
+      "assessment": "All 64 refinement-ledger mappings and inline historical event references match the master chronology; unknown design, introduction, adoption and production dates remain unspecified."
+    },
+    {
+      "topic": "Equipment nomenclature and institutional associations",
+      "assessment": "Existing names, formal spellings, manufacturer design associations, procurement qualifications and institutional distinctions preserved. No technical descriptions changed."
+    },
+    {
+      "topic": "Immutable presentation pilots",
+      "assessment": "Direct parent-blob checks matched the three recorded immutable hashes, including Ka12 RICA. No pilot source or presentation component modified."
+    }
+  ],
+  "limitations": "Original complete discussion transcripts and original illustrations not independently recovered; retained existing provenance qualifications. Fourteen articles retained verbatim; one nontechnical cross-reference wording change in the general catalogue. 49 directly applicable literal and regular-expression assertions checked. Full exact-head CI and rendered acceptance required."
+}

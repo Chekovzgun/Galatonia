@@ -350,7 +350,7 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -674,7 +674,7 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -818,8 +818,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "archon-military-historical-figures",
@@ -878,7 +878,7 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -1046,8 +1046,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "archon-territories",
@@ -2570,7 +2570,7 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -2630,7 +2630,7 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -2858,7 +2858,7 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -2870,7 +2870,7 @@
       "originPackage": "AF06 — Maritime Forces watercraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -3242,7 +3242,7 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -3506,7 +3506,7 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -3722,8 +3722,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "ka116-swindon-long-range-artillery-platform",
@@ -3734,8 +3734,8 @@
       "originPackage": "AF04 — supplementary artillery",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "ka12-rica",
@@ -3746,8 +3746,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "ka17-b-amr",
@@ -3758,8 +3758,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "ka204-stonebell",
@@ -3770,8 +3770,8 @@
       "originPackage": "AF04 — supplementary artillery",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "ka279-raw",
@@ -3782,8 +3782,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "ka350-c-tmfg",
@@ -3794,8 +3794,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "ka36-t-pas",
@@ -3806,8 +3806,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "ka48-rudmig",
@@ -3818,8 +3818,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "ka63-yukon-field-artillery-pattern-1608",
@@ -3830,8 +3830,8 @@
       "originPackage": "AF04 — supplementary artillery",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "ka7-rha",
@@ -3842,8 +3842,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "ka81-tebetlin-heavy-field-gun",
@@ -3854,8 +3854,8 @@
       "originPackage": "AF04 — supplementary artillery",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "keldran-central-stores",
@@ -3866,7 +3866,7 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -3878,7 +3878,7 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -4322,7 +4322,7 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -4406,7 +4406,7 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -4442,7 +4442,7 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -4562,8 +4562,8 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "technology-and-equipment",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-13-review.json"
     },
     {
       "id": "races-and-peoples",
@@ -4694,7 +4694,7 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -4706,7 +4706,7 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -4850,7 +4850,7 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -4874,7 +4874,7 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -5114,7 +5114,7 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
@@ -5222,7 +5222,7 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
