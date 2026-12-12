@@ -653,17 +653,33 @@
   "followUp": [
     {
       "id": "ER08.1-F01",
-      "status": "corrected-awaiting-revalidation",
+      "status": "closed",
       "scope": "ER08.7",
       "issue": "Comparative Military Institutions table uses four regiments and battlefront responsibility while separately listing fifth DSR. Reconcile wording jointly with corps shorthand after support review.",
-      "reconciliationRecord": "sources/editorial/phase-7-er08-7-review.json"
+      "reconciliationRecord": "sources/editorial/phase-7-er08-7-review.json",
+      "closure": {
+        "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+        "ci": 391,
+        "runId": 48919349660,
+        "visualArtifactId": 16592163232,
+        "record": "sources/editorial/phase-7-er08-7-review.json",
+        "resolution": "Authorised terminology-only correction verified and rendered revalidated; no canon change."
+      }
     },
     {
       "id": "ER08.4-F01",
-      "status": "corrected-awaiting-revalidation",
+      "status": "closed",
       "scope": "ER08.7",
       "issue": "Corps article says each division contains four regiments; qualify as four principal regiments with separate DSR following support review. No numerical change and no out-of-cohort source edits in ER08.6.",
-      "reconciliationRecord": "sources/editorial/phase-7-er08-7-review.json"
+      "reconciliationRecord": "sources/editorial/phase-7-er08-7-review.json",
+      "closure": {
+        "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+        "ci": 391,
+        "runId": 48919349660,
+        "visualArtifactId": 16592163232,
+        "record": "sources/editorial/phase-7-er08-7-review.json",
+        "resolution": "Authorised terminology-only correction verified and rendered revalidated; no canon change."
+      }
     }
   ],
   "limitations": "Complete original military transcripts not independently recovered; all original provenance and provisional distinctions retained. Six articles retained verbatim. Exact-head CI and rendered acceptance pending. Static preflight: 39 direct literal/regex assertions checked; full CI required.",

@@ -434,8 +434,8 @@
       "originPackage": "AF05.2 — aviation organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-8-review.json"
     },
     {
       "id": "archon-air-station-establishments",
@@ -446,8 +446,8 @@
       "originPackage": "AF05.2 — aviation organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-8-review.json"
     },
     {
       "id": "archon-armed-forces",
@@ -470,7 +470,7 @@
       "originPackage": "E01 A09.2-battalion-framework",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-7-review.json"
     },
     {
@@ -494,7 +494,7 @@
       "originPackage": "E01 A09.2-battalion-framework",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-7-review.json"
     },
     {
@@ -506,8 +506,8 @@
       "originPackage": "AF05.2 — aviation organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-8-review.json"
     },
     {
       "id": "archon-aviation-training-establishments",
@@ -554,7 +554,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-7-review.json"
     },
     {
@@ -578,7 +578,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-7-review.json"
     },
     {
@@ -590,7 +590,7 @@
       "originPackage": "E01 A09.1",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-7-review.json"
     },
     {
@@ -614,7 +614,7 @@
       "originPackage": "E01 A09.1",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-7-review.json"
     },
     {
@@ -746,7 +746,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-7-review.json"
     },
     {
@@ -758,8 +758,8 @@
       "originPackage": "AF06.2 — Maritime Forces organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-8-review.json"
     },
     {
       "id": "archon-maritime-forces",
@@ -806,7 +806,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-7-review.json"
     },
     {
@@ -914,7 +914,7 @@
       "originPackage": "E01 A09",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-7-review.json"
     },
     {
@@ -986,8 +986,8 @@
       "originPackage": "AF06.2 — Maritime Forces organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-8-review.json"
     },
     {
       "id": "archon-specialised-support-battalions",
@@ -998,7 +998,7 @@
       "originPackage": "E01 A09.1",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-7-review.json"
     },
     {
@@ -1070,8 +1070,8 @@
       "originPackage": "AF06.2 — Maritime Forces organisation",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-8-review.json"
     },
     {
       "id": "archonian-agricultural-mechanisation",
@@ -4274,7 +4274,7 @@
       "originPackage": null,
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "reference",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-7-review.json"
     },
     {

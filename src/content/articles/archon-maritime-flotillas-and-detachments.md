@@ -40,4 +40,4 @@ Flotillas are administered by [Waterway Commands](/Galatonia/articles/archon-wat
 
 ## Selected formation histories
 
-Selected formations and their associated traditions are described in [6th Lockkeepers Flotilla](/Galatonia/articles/6th-lockkeepers-flotilla/).
+The history and traditions of a selected formation are described in [6th Lockkeepers Flotilla](/Galatonia/articles/6th-lockkeepers-flotilla/).

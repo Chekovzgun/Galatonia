@@ -596,10 +596,18 @@
   "followUp": [
     {
       "id": "ER08.4-F01",
-      "status": "corrected-awaiting-revalidation",
+      "status": "closed",
       "scope": "ER08.6–ER08.7",
       "issue": "Corps article refers to four regiments; flagship and land forces distinguish four principal regiments plus separate DSR. Preserve present wording and reconcile terminology with detailed division and support articles under separate authorised review.",
-      "reconciliationRecord": "sources/editorial/phase-7-er08-7-review.json"
+      "reconciliationRecord": "sources/editorial/phase-7-er08-7-review.json",
+      "closure": {
+        "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+        "ci": 391,
+        "runId": 48919349660,
+        "visualArtifactId": 16592163232,
+        "record": "sources/editorial/phase-7-er08-7-review.json",
+        "resolution": "Authorised terminology-only correction verified and rendered revalidated; no canon change."
+      }
     },
     {
       "id": "ER08.4-F02",

@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 156,
-  "articlesRemaining": 278,
+  "articlesFullyReviewed": 167,
+  "articlesRemaining": 267,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -517,16 +517,21 @@
           "ci": 382,
           "runId": 48848588607,
           "visualArtifactId": 16555719969,
-          "acceptedArticles": 4,
+          "acceptedArticles": 5,
           "acceptanceRecordValidation": {
             "head": "a34796042d702d3602f49ed9725a4f504fe6fa0a",
             "ci": 383,
             "runId": 48850766184,
             "conclusion": "success"
           },
-          "revalidationPending": [
-            "military-institutions"
-          ]
+          "revalidation": {
+            "article": "military-institutions",
+            "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+            "ci": 391,
+            "runId": 48919349660,
+            "visualArtifactId": 16592163232,
+            "status": "validated"
+          }
         },
         {
           "id": "ER08.2",
@@ -579,10 +584,15 @@
           "ci": 388,
           "runId": 48916317087,
           "visualArtifactId": 16591376496,
-          "acceptedArticles": 5,
-          "revalidationPending": [
-            "archon-corps-and-field-army-headquarters"
-          ]
+          "acceptedArticles": 6,
+          "revalidation": {
+            "article": "archon-corps-and-field-army-headquarters",
+            "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+            "ci": 391,
+            "runId": 48919349660,
+            "visualArtifactId": 16592163232,
+            "status": "validated"
+          }
         },
         {
           "id": "ER08.5",
@@ -618,7 +628,7 @@
           "id": "ER08.7",
           "title": "Support institutions and specialised formations",
           "articles": 9,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-7-review.json",
           "sourceReviewedArticles": 9,
           "sourceChanges": 2,
@@ -626,13 +636,23 @@
           "crossCohortRevalidationArticles": [
             "military-institutions",
             "archon-corps-and-field-army-headquarters"
-          ]
+          ],
+          "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+          "ci": 391,
+          "runId": 48919349660,
+          "visualArtifactId": 16592163232,
+          "acceptedArticles": 9,
+          "crossCohortRevalidationAccepted": 2
         },
         {
           "id": "ER08.8",
           "title": "Maritime and aerial organisation",
           "articles": 6,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-8-review.json",
+          "sourceReviewedArticles": 6,
+          "sourceChanges": 2,
+          "retainedPassages": 2
         },
         {
           "id": "ER08.9",
@@ -684,7 +704,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 42
+      "acceptedArticles": 53
     },
     {
       "id": "ER09",
@@ -718,8 +738,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.7 exact-head CI and rendered evidence for nine cohort articles and two reopened cross-cohort terminology corrections; explicit production release approval required",
-  "visualReview": "ER08.6 accepted; ER08.7 nine new articles and two prior accepted articles require rendered revalidation. Prior acceptance evidence retained; ER11 presentation polish outstanding.",
-  "articlesSourceReviewed": 167,
-  "articlesEdited": 138
+  "approvalGate": "Verify ER08.8 exact-head CI and rendered evidence before formal acceptance; explicit production release approval required",
+  "visualReview": "ER08.7 and both cross-cohort corrections accepted; ER08.8 source-reviewed, rendered acceptance pending; ER11 presentation polish outstanding",
+  "articlesSourceReviewed": 173,
+  "articlesEdited": 140
 }

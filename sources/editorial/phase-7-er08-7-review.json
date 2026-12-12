@@ -694,7 +694,7 @@
           "ledgerMappingsMatchTimeline": true,
           "immutableER03Pilot": false
         },
-        "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+        "reviewStatus": "validated",
         "editorialAssessment": "Terminological or reference wording only; technical and establishment descriptions unchanged.",
         "previousReviewRecord": "sources/editorial/phase-7-er08-1-review.json",
         "followUp": "ER08.1-F01"
@@ -765,7 +765,7 @@
           "ledgerMappingsMatchTimeline": true,
           "immutableER03Pilot": false
         },
-        "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+        "reviewStatus": "validated",
         "editorialAssessment": "Terminological or reference wording only; technical and establishment descriptions unchanged.",
         "previousReviewRecord": "sources/editorial/phase-7-er08-4-review.json",
         "followUp": "ER08.4-F01"
@@ -773,8 +773,19 @@
     ],
     "articleCount": 2,
     "historicalMappingCount": 24,
-    "status": "corrected-awaiting-revalidation",
-    "note": "Previous acceptance records remain historical evidence. Two revised articles reopened for exact-head CI and rendered review; counters temporarily exclude them. Only authorised comparative table cell changes; all other table rows and numeric tokens preserved."
+    "status": "validated",
+    "note": "Previous acceptance records remain historical evidence. Two revised articles reopened for exact-head CI and rendered review; counters temporarily exclude them. Only authorised comparative table cell changes; all other table rows and numeric tokens preserved.",
+    "acceptance": {
+      "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+      "ci": 391,
+      "runId": 48919349660,
+      "visualArtifactId": 16592163232,
+      "screenshots": 16,
+      "directlyInspected": 16,
+      "articles": 2,
+      "automatedBrowserChecks": "passed",
+      "note": "Both cross-cohort sources confirmed revised wording; their 16 views included in the 88 above, not additive."
+    }
   },
   "foundationPreservation": {
     "religionAndPantheons": 9,
@@ -803,5 +814,16 @@
       "assessment": "Existing planning/implementation boundaries, independent religious secondment, professional functions, provisional figures and technical distinctions retained."
     }
   ],
-  "limitations": "Original complete transcripts not independently recovered. Seven cohort articles retained verbatim. 35 directly applicable source assertions checked. Full exact-head CI and rendered acceptance of all eleven pending articles required."
+  "limitations": "Original complete transcripts not independently recovered. Seven cohort articles retained verbatim. 35 directly applicable source assertions checked. Full exact-head CI and rendered acceptance of all eleven pending articles required.",
+  "acceptance": {
+    "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+    "ci": 391,
+    "runId": 48919349660,
+    "visualArtifactId": 16592163232,
+    "screenshots": 88,
+    "directlyInspected": 88,
+    "articles": 11,
+    "automatedBrowserChecks": "passed",
+    "note": "All eleven articles in manifest, including both cross-cohort corrections. 44 default and 44 expanded views inspected in sixteen scaled contact sheets at 1440px and 390px in both themes. SHA-256 1f50dcfb83737390e19882b3729bf9cce094e89367bcdc2c8bf531f396813ff8 verified. No blocking layout defects apparent at contact-sheet scale; full-resolution original archive retained."
+  }
 }

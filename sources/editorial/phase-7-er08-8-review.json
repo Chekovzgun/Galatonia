@@ -1,0 +1,371 @@
+{
+  "package": "ER08.8",
+  "option": "C",
+  "parent": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+  "approvedScope": [
+    "archon-waterway-commands",
+    "archon-maritime-flotillas-and-detachments",
+    "archon-river-stations",
+    "archon-aviation-groups",
+    "archon-aerial-squadrons-and-flights",
+    "archon-air-station-establishments"
+  ],
+  "articleCount": 6,
+  "articlesEdited": 2,
+  "passageCount": 2,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 0,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "archon-waterway-commands",
+      "path": "src/content/articles/archon-waterway-commands.md",
+      "baselineBlob": "2eab11dd994f80c44c06756a505dbb9a7fa393f3",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-maritime-forces",
+          "archon-general-headquarters",
+          "archon-maritime-flotillas-and-detachments",
+          "archon-river-stations"
+        ],
+        "workPackage": "AF06.2 — Maritime Forces organisation",
+        "sources": [
+          {
+            "source": "Established inland maritime service, GHQ, military rank and support articles",
+            "decision": "Preserve landlocked geography, variable detachments and flotillas, common ranks, distinct shore and professional establishments."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+          }
+        ],
+        "withheld": [
+          "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    },
+    {
+      "id": "archon-maritime-flotillas-and-detachments",
+      "path": "src/content/articles/archon-maritime-flotillas-and-detachments.md",
+      "baselineBlob": "9c1abdd990c4a1b4c6b7a0cc91ee92810d902dd5",
+      "passages": [
+        {
+          "before": "Selected formations and their associated traditions are described in",
+          "after": "The history and traditions of a selected formation are described in",
+          "originalLine": 43,
+          "rationale": "Use singular phrasing for the single linked formation history.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-maritime-forces",
+          "archon-military-watercraft",
+          "archon-military-ranks-and-uniforms",
+          "archon-waterway-commands",
+          "6th-lockkeepers-flotilla"
+        ],
+        "workPackage": "AF06.2 — Maritime Forces organisation",
+        "sources": [
+          {
+            "source": "Established inland maritime service, GHQ, military rank and support articles",
+            "decision": "Preserve landlocked geography, variable detachments and flotillas, common ranks, distinct shore and professional establishments."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+          }
+        ],
+        "withheld": [
+          "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Reference phrasing only; all institutional and technical descriptions unchanged."
+    },
+    {
+      "id": "archon-river-stations",
+      "path": "src/content/articles/archon-river-stations.md",
+      "baselineBlob": "01c93b88e2cd202552b2e5f25cb96a11c8a024cc",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-maritime-forces",
+          "archon-military-support-institutions",
+          "archon-waterway-commands",
+          "archon-maritime-training-establishments",
+          "stillbank-river-station"
+        ],
+        "workPackage": "AF06.2 — Maritime Forces organisation",
+        "sources": [
+          {
+            "source": "Established inland maritime service, GHQ, military rank and support articles",
+            "decision": "Preserve landlocked geography, variable detachments and flotillas, common ranks, distinct shore and professional establishments."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+          }
+        ],
+        "withheld": [
+          "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet and personnel strengths, vessel allocations, named waterways and stations, territorial command boundaries, service-head grade, course durations, named schools and operational procedures."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    },
+    {
+      "id": "archon-aviation-groups",
+      "path": "src/content/articles/archon-aviation-groups.md",
+      "baselineBlob": "36e3245ae3bd8e96c9b56670034c2ea8f741e846",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-aerial-forces",
+          "archon-general-headquarters",
+          "archon-aerial-squadrons-and-flights",
+          "archon-air-station-establishments"
+        ],
+        "workPackage": "AF05.2 — aviation organisation",
+        "sources": [
+          {
+            "source": "Existing Aerial Forces, GHQ, ranks, training and support articles",
+            "decision": "Preserve permanent squadron and group concept, independent ground support, shared rank and professional system and GHQ national oversight."
+          },
+          {
+            "source": "Delegated continuation of AF05",
+            "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+          }
+        ],
+        "withheld": [
+          "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    },
+    {
+      "id": "archon-aerial-squadrons-and-flights",
+      "path": "src/content/articles/archon-aerial-squadrons-and-flights.md",
+      "baselineBlob": "163d052c3f5fbeeeba6868949e21de97621bfb4b",
+      "passages": [
+        {
+          "before": "Selected formations and their associated traditions are described in",
+          "after": "The history and traditions of a selected formation are described in",
+          "originalLine": 52,
+          "rationale": "Use singular phrasing for the single linked formation history.",
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-aerial-forces",
+          "archon-military-aircraft",
+          "archon-military-ranks-and-uniforms",
+          "archon-aviation-groups",
+          "14th-kestrel-squadron"
+        ],
+        "workPackage": "AF05.2 — aviation organisation",
+        "sources": [
+          {
+            "source": "Existing Aerial Forces, GHQ, ranks, training and support articles",
+            "decision": "Preserve permanent squadron and group concept, independent ground support, shared rank and professional system and GHQ national oversight."
+          },
+          {
+            "source": "Delegated continuation of AF05",
+            "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+          }
+        ],
+        "withheld": [
+          "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Reference phrasing only; all institutional and technical descriptions unchanged."
+    },
+    {
+      "id": "archon-air-station-establishments",
+      "path": "src/content/articles/archon-air-station-establishments.md",
+      "baselineBlob": "70624850e171815212eaee09d8f59cb3ebb22311",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-aerial-forces",
+          "archon-military-support-institutions",
+          "archon-aviation-groups",
+          "archon-aviation-training-establishments",
+          "westmere-air-station"
+        ],
+        "workPackage": "AF05.2 — aviation organisation",
+        "sources": [
+          {
+            "source": "Existing Aerial Forces, GHQ, ranks, training and support articles",
+            "decision": "Preserve permanent squadron and group concept, independent ground support, shared rank and professional system and GHQ national oversight."
+          },
+          {
+            "source": "Delegated continuation of AF05",
+            "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+          }
+        ],
+        "withheld": [
+          "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact service-wide personnel and fleet counts, individual group or station inventory, named airfields, fixed ground establishment sizes, course lengths, specific senior service-head grade and appointment title, named schools, aircraft allocation and operational procedures."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; no substantive changes warranted."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+    "ci": 391,
+    "runId": 48919349660,
+    "conclusion": "success",
+    "newAcceptedArticles": 9,
+    "revalidatedArticles": 2
+  },
+  "consistencyReview": [
+    {
+      "topic": "Inland maritime administration",
+      "assessment": "Landlocked geography, variable vessel complements, distinct waterway commands, flotillas and shore stations, no default foreign jurisdiction or sovereign ocean ports preserved."
+    },
+    {
+      "topic": "Aerial administration",
+      "assessment": "Reference flying establishments, variable group and ground staffing, independent station administration, common ranks and professional qualifications preserved without new technical or personnel specifications."
+    },
+    {
+      "topic": "Support and national coordination",
+      "assessment": "Common GHQ standards, distinct service responsibilities, separate conventional maintenance and mana sustainment, and seconded Faith Healers retained."
+    }
+  ],
+  "limitations": "All six original expansion-ledger entries preserved; no direct original transcript recovery claimed. Four articles retained verbatim. 6 directly applicable literal and regex assertions checked; full exact-head CI and rendered acceptance required."
+}

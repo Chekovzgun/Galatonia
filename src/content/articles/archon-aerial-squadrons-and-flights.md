@@ -49,4 +49,4 @@ Training squadrons and transport squadrons may have different authorised aircraf
 
 ## Selected formation histories
 
-Selected formations and their associated traditions are described in [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/).
+The history and traditions of a selected formation are described in [14th Kestrel Squadron](/Galatonia/articles/14th-kestrel-squadron/).

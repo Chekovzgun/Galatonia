@@ -678,8 +678,16 @@
       "article": "military-institutions",
       "finding": "Existing overview index describes the division as four regiments, while a separate row records the fifth Divisional Support Regiment and the detailed Division article distinguishes four principal regiments plus the support regiment.",
       "disposition": "Preserve the index table verbatim at this checkpoint; clarify the institutional distinction during ER08.6–ER08.7 or ER11 under the relevant approved scope without changing canon.",
-      "status": "corrected-awaiting-revalidation",
-      "reconciliationRecord": "sources/editorial/phase-7-er08-7-review.json"
+      "status": "closed",
+      "reconciliationRecord": "sources/editorial/phase-7-er08-7-review.json",
+      "closure": {
+        "head": "20e9451ded14da7b5fc5a620af4856c931c8fec1",
+        "ci": 391,
+        "runId": 48919349660,
+        "visualArtifactId": 16592163232,
+        "record": "sources/editorial/phase-7-er08-7-review.json",
+        "resolution": "Authorised terminology-only correction verified and rendered revalidated; no canon change."
+      }
     }
   ],
   "limitations": "Five fictional reference articles accepted after nontechnical expression-only source review, successful exact-head CI and inspection of all 20 default views. Expanded views archived, not individually inspected. Original complete military transcripts not independently recovered; withheld proposals remain withheld. All text outside ten nontechnical recorded passages preserved verbatim. All original provenance ledgers, chronology, atlas, immutable presentation pilots and validation scripts untouched.",
