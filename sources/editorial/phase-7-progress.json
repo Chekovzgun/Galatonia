@@ -1027,8 +1027,18 @@
         {
           "id": "ER11.4",
           "title": "Navigation, article organisation and reading modes",
+          "status": "validated",
+          "record": "sources/editorial/phase-7-er11-4-review.json",
+          "head": "587a92a0c4c1b7479b79d40a08e6cab2f15735dd",
+          "ci": 413,
+          "runId": 48965528722,
+          "visualArtifactId": 16613228646
+        },
+        {
+          "id": "ER11.5",
+          "title": "Parchment styling and dark-mode consistency",
           "status": "implemented-awaiting-ci-and-rendered-review",
-          "record": "sources/editorial/phase-7-er11-4-review.json"
+          "record": "sources/editorial/phase-7-er11-5-review.json"
         }
       ]
     },
@@ -1052,7 +1062,7 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER11.4 exact-head CI and rendered acceptance required; ER11.5–ER11.6, ER12 and explicit production approval remain outstanding.",
+  "approvalGate": "ER11.5 exact-head CI and rendered acceptance required; ER11.6, ER12 and explicit production approval remain outstanding.",
   "visualReview": "ER04–ER10 accepted; ER11 detailed shared presentation review outstanding.",
   "articlesSourceReviewed": 434,
   "articlesEdited": 237

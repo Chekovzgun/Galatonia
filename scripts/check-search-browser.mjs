@@ -12,6 +12,7 @@ import { checkER11Tables } from './check-er11-tables-browser.mjs';
 import { checkER11Typography } from './check-er11-typography-browser.mjs';
 import { checkER11Illustrations } from './check-er11-illustrations-browser.mjs';
 import { checkER11Navigation } from './check-er11-navigation-browser.mjs';
+import { checkER11Themes } from './check-er11-themes-browser.mjs';
 import { checkReadingModes } from './check-reading-browser.mjs';
 import { checkWholeSite } from './check-whole-site-browser.mjs';
 const root = fileURLToPath(new URL('../dist/', import.meta.url));
@@ -119,6 +120,7 @@ try {
   await checkER11Typography(browser, origin, base);
   await checkER11Illustrations(browser, origin, base);
   await checkER11Navigation(browser, origin, base);
+  await checkER11Themes(browser, origin, base);
   await checkReadingModes(browser, origin, base);
   await checkWholeSite(browser, origin, base);
 } finally {

@@ -533,3 +533,34 @@ footer > div { flex-wrap: wrap; }
   .article-contents a { scroll-margin-block: .35rem; }
 }
 @media print { .article-contents-return { display: none !important; } }
+
+/* Phase VII ER11.5: preserve the parchment/binding palette while separating
+   interactive boundaries from low-contrast decorative rules. */
+@media screen {
+  :root { --control-line: #8d7049; }
+  :root[data-theme=dark] { --control-line: #a88d66; }
+  main :is(button, input, select):not(.article-section-controls button),
+  .article-contents,
+  .article-long-table,
+  .sidebar details,
+  main .atlas-viewport {
+    border-color: var(--control-line);
+  }
+  /* Retain the leather binding and its own contrast pairing. */
+  .article-body .article-contents-jump,
+  .article-body .article-contents-return { border-color: var(--binding-line); }
+  #search { --pagefind-ui-border: var(--control-line); }
+  #search .pagefind-ui__search-input,
+  #search .pagefind-ui__search-clear { border-color: var(--control-line); }
+  #search .pagefind-ui__search-input::placeholder { color: var(--muted); opacity: 1; }
+  #search :is(input, button, a):focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  .article-body .prose table th { border-bottom-color: var(--control-line); }
+  .article-body .prose figure.article-illustration img {
+    /* Original artwork is not recoloured or inverted in either theme. */
+    outline: 1px solid var(--control-line);
+    outline-offset: -1px;
+  }
+}
