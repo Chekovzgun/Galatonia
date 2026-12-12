@@ -436,3 +436,27 @@ footer > div { flex-wrap: wrap; }
   .article-table-scroll table:has(tr > :nth-child(7)) { min-width: 72rem; }
   .article-table-scroll[tabindex="0"]:focus-visible { outline-offset: -2px; }
 }
+
+/* Phase VII ER11.2: typography and paragraph rhythm, without changing content.
+   Limit prose measure rather than the container, preserving wide reference tables. */
+@media screen {
+  .article-body .prose { line-height: 1.72; }
+  .article-lead { max-width: 70ch; line-height: 1.68; }
+  .article-body .prose > p:not(.article-hatnote, .article-table-hint),
+  .article-body .prose .article-section-content > p:not(.article-hatnote, .article-table-hint) {
+    max-inline-size: 70ch;
+    margin-block: .95em;
+  }
+  .article-body .prose > p:first-child:not(.article-table-hint) { margin-block-start: 0; }
+  .article-body .prose .article-section-content > p:first-child:not(.article-table-hint) { margin-block-start: .25rem; }
+  .article-body .prose .article-section-content > p:last-child:not(.article-table-hint) { margin-block-end: .4em; }
+  .article-body .prose :is(h2,h3,h4) { font-weight: 600; line-height: 1.28; }
+  .article-body .prose h3 { margin-block: 1.55rem .55rem; }
+  .article-body .prose h4 { margin-block: 1.15rem .45rem; }
+}
+@media screen and (max-width: 899px) {
+  .article-body .prose { line-height: 1.7; }
+  .article-lead { line-height: 1.65; }
+  .article-body .prose h3 { margin-block-start: 1.3rem; }
+  .article-body .prose h4 { margin-block-start: 1rem; }
+}

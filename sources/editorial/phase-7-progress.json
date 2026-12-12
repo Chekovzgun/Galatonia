@@ -997,8 +997,18 @@
         {
           "id": "ER11.1",
           "title": "Mobile table readability and horizontal scrolling",
+          "status": "validated",
+          "record": "sources/editorial/phase-7-er11-1-review.json",
+          "head": "927804bca3007b02fb193ffec184c8ed6aabdaed",
+          "ci": 410,
+          "runId": 48963358364,
+          "visualArtifactId": 16611939604
+        },
+        {
+          "id": "ER11.2",
+          "title": "Typography, paragraph density and visual hierarchy",
           "status": "implemented-awaiting-ci-and-rendered-review",
-          "record": "sources/editorial/phase-7-er11-1-review.json"
+          "record": "sources/editorial/phase-7-er11-2-review.json"
         }
       ]
     },
@@ -1022,7 +1032,7 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "ER11.1 exact-head CI and rendered acceptance required; ER11.2–ER11.6, ER12 and explicit production release approval remain outstanding.",
+  "approvalGate": "ER11.2 exact-head CI and rendered acceptance required; ER11.3–ER11.6, ER12 and explicit production approval remain outstanding.",
   "visualReview": "ER04–ER10 accepted; ER11 detailed shared presentation review outstanding.",
   "articlesSourceReviewed": 434,
   "articlesEdited": 237

@@ -1,0 +1,43 @@
+{
+  "package": "ER11.2",
+  "option": "C",
+  "parent": "927804bca3007b02fb193ffec184c8ed6aabdaed",
+  "status": "implemented-awaiting-ci-and-rendered-review",
+  "approvedScope": "Screen-only shared typography and paragraph rhythm",
+  "changes": [
+    "Body line-height 1.72 desktop, 1.70 mobile; lead line-height 1.68 desktop and 1.65 mobile.",
+    "Limit ordinary prose paragraphs and article lead to 70ch rather than narrowing the overall prose/table container. Increase ordinary paragraph margins to .95em with restrained section edges; preserve hatnotes, table hints, quotation styles and existing print rules.",
+    "Strengthen H2–H4 hierarchy with weight 600, line-height 1.28 and measured subsection spacing. Keep existing heading sizes, source order and anchors.",
+    "Add 24 browser configurations across 320/390/768/1440px and both themes, three representative articles, no-JavaScript semantic equivalence checks and reading QA screenshots."
+  ],
+  "priorAcceptance": {
+    "head": "927804bca3007b02fb193ffec184c8ed6aabdaed",
+    "ci": 410,
+    "runId": 48963358364,
+    "mobileArtifactId": 16611939604,
+    "sha256": "d41bb371728a831884134d61e55daed93505631cc8ac7f3a0140e468d98a89d1",
+    "successfulSteps": 23,
+    "configurations": 18,
+    "semanticMatches": 18,
+    "screenshots": 22,
+    "contactSheetInspected": 22,
+    "conclusion": "accepted",
+    "findings": "All tested manufacturing tables retained natural wrapping and reachable rightmost columns; banking tables fit locally at every test width; ranks tables retain readable columns and local scrolling. No blocking table defects identified at contact-sheet scale. Floating Contents control overlaps some lower cells temporarily in phone screenshots: address navigation layering in ER11.4. Independent manual touch/keyboard interaction and full-size review of every table not performed."
+  },
+  "preservation": {
+    "articleSourceChanges": 0,
+    "canonAmendments": 0,
+    "phaseVRecordChanges": 0,
+    "immutablePilotSourceChanges": 0,
+    "originalProvenanceChanges": 0,
+    "existingValidationAssertionsRemoved": 0,
+    "productionChanges": 0
+  },
+  "limitations": "Typography defaults selected under approved Option C. Candidate not yet browser-validated; inspect exact-head screenshots and resolve regressions before acceptance. No editorial paragraph splitting or source changes.",
+  "paused": [
+    "AS07",
+    "AS08",
+    "AS09",
+    "AS10"
+  ]
+}
