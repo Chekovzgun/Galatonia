@@ -24,7 +24,7 @@ Alderwick began as a workshop for industrial measurement and mana-handling equip
 
 ## Industrial character
 
-The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Commercial Mana Industry](/Galatonia/articles/archonian-commercial-mana-industry/); [Archonian Mana Charging and Distribution](/Galatonia/articles/archonian-mana-charging-and-distribution/).
+The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Commercial Mana Industry](/Galatonia/articles/archonian-commercial-mana-industry/) and [Archonian Mana Charging and Distribution](/Galatonia/articles/archonian-mana-charging-and-distribution/).
 
 Its established civilian product categories encompass artificial mana containers, industrial measurement and flow-regulation equipment. The enterprise is part of the broader civilian manufacturing establishment; its product categories do not establish exclusive contracts or specific model attributions. See [Archonian Manufacturing Enterprises](/Galatonia/articles/archonian-manufacturing-enterprises/).
 

@@ -7,8 +7,8 @@
   "articleDenominator": 434,
   "substantiveCodices": 433,
   "articlesInventoried": 434,
-  "articlesFullyReviewed": 193,
-  "articlesRemaining": 241,
+  "articlesFullyReviewed": 209,
+  "articlesRemaining": 225,
   "newCodices": 0,
   "canonAmendments": 0,
   "packages": [
@@ -693,17 +693,26 @@
           "id": "ER08.11",
           "title": "Named formations",
           "articles": 16,
-          "status": "edited-awaiting-rendered-review-and-ci",
+          "status": "validated",
           "record": "sources/editorial/phase-7-er08-11-review.json",
           "sourceReviewedArticles": 16,
           "sourceChanges": 4,
-          "retainedPassages": 4
+          "retainedPassages": 4,
+          "head": "b49d41b0dc8361d88de07854ef25fd53c0059a8b",
+          "ci": 395,
+          "runId": 48931521457,
+          "visualArtifactId": 16598003045,
+          "acceptedArticles": 16
         },
         {
           "id": "ER08.12",
           "title": "Industrial and procurement institutions",
           "articles": 20,
-          "status": "pending"
+          "status": "edited-awaiting-rendered-review-and-ci",
+          "record": "sources/editorial/phase-7-er08-12-review.json",
+          "sourceReviewedArticles": 20,
+          "sourceChanges": 4,
+          "retainedPassages": 5
         },
         {
           "id": "ER08.13",
@@ -731,7 +740,7 @@
         }
       ],
       "option": "C",
-      "acceptedArticles": 79
+      "acceptedArticles": 95
     },
     {
       "id": "ER09",
@@ -765,8 +774,8 @@
     "AS09",
     "AS10"
   ],
-  "approvalGate": "Verify ER08.11 exact-head CI and rendered evidence before formal acceptance; explicit production release approval required",
-  "visualReview": "ER08.10 accepted; ER08.11 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
-  "articlesSourceReviewed": 209,
-  "articlesEdited": 149
+  "approvalGate": "Verify ER08.12 exact-head CI and rendered evidence before formal acceptance; explicit production release approval required",
+  "visualReview": "ER08.11 accepted; ER08.12 source-reviewed, rendered acceptance pending; ER11 shared presentation polish outstanding",
+  "articlesSourceReviewed": 229,
+  "articlesEdited": 153
 }

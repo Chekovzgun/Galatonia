@@ -38,7 +38,7 @@
       "originPackage": "AF10 — named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -50,7 +50,7 @@
       "originPackage": "AF10.2 — higher named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -62,7 +62,7 @@
       "originPackage": "AF10 — named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -74,7 +74,7 @@
       "originPackage": "AF10.2 — higher named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -86,7 +86,7 @@
       "originPackage": "AF10.2 — higher named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -98,7 +98,7 @@
       "originPackage": "AF10 — named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -110,7 +110,7 @@
       "originPackage": "AF10.2 — higher named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -122,7 +122,7 @@
       "originPackage": "AF10.2 — higher named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -134,7 +134,7 @@
       "originPackage": "AF10.2 — higher named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -146,7 +146,7 @@
       "originPackage": "AF10.2 — higher named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -158,7 +158,7 @@
       "originPackage": "AF10.2 — higher named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -170,7 +170,7 @@
       "originPackage": "AF10 — named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -182,7 +182,7 @@
       "originPackage": "AF10.2 — higher named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -194,7 +194,7 @@
       "originPackage": "AF10 — named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -206,7 +206,7 @@
       "originPackage": "AF10.2 — higher named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -350,8 +350,8 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "algion",
@@ -674,8 +674,8 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "archon-infantry-battalion",
@@ -878,8 +878,8 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "archon-military-personnel-and-recruitment",
@@ -2570,8 +2570,8 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "battle-of-the-dare-cliffs",
@@ -2630,8 +2630,8 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "browncoats",
@@ -2858,8 +2858,8 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "dunmere-riverworks",
@@ -2870,8 +2870,8 @@
       "originPackage": "AF06 — Maritime Forces watercraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "dwarven-city-states",
@@ -3242,8 +3242,8 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "fornstein",
@@ -3506,8 +3506,8 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "harrowmere-training-grounds",
@@ -3602,7 +3602,7 @@
       "originPackage": "AF10.2 — higher named formations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewStatus": "validated",
       "reviewRecord": "sources/editorial/phase-7-er08-11-review.json"
     },
     {
@@ -3866,8 +3866,8 @@
       "originPackage": "AF11 — military installations",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "kesselmann-motor-works",
@@ -3878,8 +3878,8 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "league-of-principalities",
@@ -4322,8 +4322,8 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "misan-military-equipment",
@@ -4406,8 +4406,8 @@
       "originPackage": "AF05 — Aerial Forces aircraft catalogue",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "northgarde",
@@ -4442,8 +4442,8 @@
       "originPackage": "AF07 — wider industrial supply",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "ozimanthus",
@@ -4694,8 +4694,8 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "rudinsger-precision-industries",
@@ -4706,8 +4706,8 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "rukia",
@@ -4850,8 +4850,8 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "taren-frontor",
@@ -4874,8 +4874,8 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "tekan",
@@ -5114,8 +5114,8 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "velstara",
@@ -5222,8 +5222,8 @@
       "originPackage": "AF04.2 — military manufacturers",
       "primaryReviewPackage": "ER08",
       "proposedArchetype": "military-and-governmental-institution",
-      "reviewStatus": "pending",
-      "reviewRecord": null
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "reviewRecord": "sources/editorial/phase-7-er08-12-review.json"
     },
     {
       "id": "yulia-merenault",

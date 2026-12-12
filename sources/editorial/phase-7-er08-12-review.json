@@ -1,0 +1,1113 @@
+{
+  "package": "ER08.12",
+  "option": "C",
+  "parent": "b49d41b0dc8361d88de07854ef25fd53c0059a8b",
+  "approvedScope": [
+    "archon-industrial-supply",
+    "archon-military-manufacturers",
+    "alderwick-energy-instruments",
+    "avren-aeronautical-works",
+    "brannock-textile-cooperative",
+    "drevik-commercial-motors",
+    "dunmere-riverworks",
+    "fornstein-defence-house",
+    "halden-and-rusk-electrical",
+    "keldran-central-stores",
+    "kesselmann-motor-works",
+    "miravell-inscription-laboratories",
+    "nessel-and-vale-aviation",
+    "orlenschau-optical-company",
+    "rothschild-arms-company",
+    "rudinsger-precision-industries",
+    "swindon-mechanical-works",
+    "tebetlin-engineering-company",
+    "varnholt-industrial-company",
+    "yukon-artillery-works"
+  ],
+  "articleCount": 20,
+  "articlesEdited": 4,
+  "passageCount": 5,
+  "historicalMappingCount": 0,
+  "expansionSourceEventReferences": 0,
+  "inlineHistoricalEventReferences": 0,
+  "protectedPhaseVPassages": 0,
+  "additionalProtectedPassageChecks": 0,
+  "records": [
+    {
+      "id": "archon-industrial-supply",
+      "path": "src/content/articles/archon-industrial-supply.md",
+      "baselineBlob": "1552f5164b4f530f21ca4a4a1d9e170ed672c690",
+      "passages": [
+        {
+          "before": "[Archonian Manufacturing Enterprises](/Galatonia/articles/archonian-manufacturing-enterprises/), [Archonian Industrial Production and Research]",
+          "after": "[Archonian Manufacturing Enterprises](/Galatonia/articles/archonian-manufacturing-enterprises/) and [Archonian Industrial Production and Research]",
+          "rationale": "Complete the three-item reference grammatically.",
+          "originalLine": 54,
+          "classification": "editorial expression only"
+        },
+        {
+          "before": "[Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Commercial Enterprises]",
+          "after": "[Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/) and [Archonian Commercial Enterprises]",
+          "rationale": "Correct the two-item reference conjunction.",
+          "originalLine": 56,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-manufacturers",
+          "archon-military-equipment",
+          "archon-military-support-institutions",
+          "industrial-development-and-technical-exchange",
+          "archon-sphere",
+          "drevik-commercial-motors",
+          "orlenschau-optical-company",
+          "halden-and-rusk-electrical",
+          "miravell-inscription-laboratories",
+          "alderwick-energy-instruments",
+          "brannock-textile-cooperative",
+          "archonian-economy",
+          "archonian-commercial-enterprises",
+          "archonian-civilian-industry",
+          "archonian-manufacturing-enterprises",
+          "archonian-industrial-production-and-research"
+        ],
+        "workPackage": "AF07 — wider industrial supply",
+        "sources": [
+          {
+            "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+            "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+          },
+          {
+            "source": "Delegated continuation of AF07",
+            "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+          },
+          {
+            "source": "Author approval, consolidated AS06.1 economic structure and enterprise, Option C",
+            "decision": "Strategic mixed market economy; seven enterprise types and five forms of government economic participation; common commercial law, independent civilian production, existing manufacturers and founding dates preserved, no comprehensive state control or automatic ownership transfer through procurement; eleven civilian departments, Council budget authority and GHQ procurement oversight retained."
+          },
+          {
+            "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+            "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+          }
+        ],
+        "withheld": [
+          "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Grammar or reference expression only; all dates, technical limitations and associations unchanged."
+    },
+    {
+      "id": "archon-military-manufacturers",
+      "path": "src/content/articles/archon-military-manufacturers.md",
+      "baselineBlob": "c23a162dd9a4a0a74fc8875ff2c9a599b33ccf57",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-equipment",
+          "archon-sphere",
+          "industrial-development-and-technical-exchange",
+          "archon-armoured-vehicles",
+          "archon-general-headquarters",
+          "yukon-artillery-works",
+          "rothschild-arms-company",
+          "tebetlin-engineering-company",
+          "rudinsger-precision-industries",
+          "swindon-mechanical-works",
+          "kesselmann-motor-works",
+          "varnholt-industrial-company",
+          "archon-military-aircraft",
+          "avren-aeronautical-works",
+          "nessel-and-vale-aviation",
+          "archon-military-watercraft",
+          "dunmere-riverworks",
+          "archon-industrial-supply",
+          "drevik-commercial-motors",
+          "orlenschau-optical-company",
+          "halden-and-rusk-electrical",
+          "miravell-inscription-laboratories",
+          "alderwick-energy-instruments",
+          "brannock-textile-cooperative"
+        ],
+        "workPackage": "AF04.2 — military manufacturers",
+        "sources": [
+          {
+            "source": "Author's established company names and current delegation",
+            "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+          }
+        ],
+        "withheld": [
+          "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial and institutional content preserved."
+    },
+    {
+      "id": "alderwick-energy-instruments",
+      "path": "src/content/articles/alderwick-energy-instruments.md",
+      "baselineBlob": "cdb22dad8022ff26989876796c27bac259d21e09",
+      "passages": [
+        {
+          "before": "[Archonian Commercial Mana Industry](/Galatonia/articles/archonian-commercial-mana-industry/); [Archonian Mana Charging and Distribution]",
+          "after": "[Archonian Commercial Mana Industry](/Galatonia/articles/archonian-commercial-mana-industry/) and [Archonian Mana Charging and Distribution]",
+          "rationale": "Use a conjunction between two references; no alteration to mana limitations.",
+          "originalLine": 27,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "canon",
+        "related": [
+          "archon-industrial-supply",
+          "archon-military-manufacturers",
+          "mana-containers",
+          "archonian-manufacturing-enterprises",
+          "archonian-commercial-mana-industry",
+          "archonian-mana-charging-and-distribution"
+        ],
+        "workPackage": "AF07 — wider industrial supply",
+        "sources": [
+          {
+            "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+            "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+          },
+          {
+            "source": "Delegated continuation of AF07",
+            "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+          },
+          {
+            "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+            "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+          },
+          {
+            "source": "Author approval of consolidated AS06.5 energy, mana and public utilities, Option C",
+            "decision": "Dual conventional and magical energy economy; four conventional energy categories, regional electricity networks, seven mana industry activities, container distribution, eight applications, seven utilities, six operator types and seven existing institutional responsibilities. No integrated national electrical grid or nationwide mana grid established; existing resource constraints and GHQ authority retained."
+          }
+        ],
+        "withheld": [
+          "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Grammar or reference expression only; all dates, technical limitations and associations unchanged."
+    },
+    {
+      "id": "avren-aeronautical-works",
+      "path": "src/content/articles/avren-aeronautical-works.md",
+      "baselineBlob": "2a0a13f9da506244dd374853ab2cdf1ffb682245",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-aircraft",
+          "archon-military-manufacturers"
+        ],
+        "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+        "sources": [
+          {
+            "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+            "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+          },
+          {
+            "source": "Author's continuation of delegated AF development",
+            "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+          }
+        ],
+        "withheld": [
+          "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial and institutional content preserved."
+    },
+    {
+      "id": "brannock-textile-cooperative",
+      "path": "src/content/articles/brannock-textile-cooperative.md",
+      "baselineBlob": "30c6c87c552011b8ddb22f1e89ffe18f8259f14a",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "canon",
+        "related": [
+          "archon-industrial-supply",
+          "archon-military-manufacturers",
+          "archon-standard-rifleman-equipment",
+          "archonian-manufacturing-enterprises"
+        ],
+        "workPackage": "AF07 — wider industrial supply",
+        "sources": [
+          {
+            "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+            "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+          },
+          {
+            "source": "Delegated continuation of AF07",
+            "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+          },
+          {
+            "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+            "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+          }
+        ],
+        "withheld": [
+          "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial and institutional content preserved."
+    },
+    {
+      "id": "drevik-commercial-motors",
+      "path": "src/content/articles/drevik-commercial-motors.md",
+      "baselineBlob": "5f81c1bb31d59b6d3b8a81a649de66bc36f8ad01",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "canon",
+        "related": [
+          "archon-industrial-supply",
+          "archon-military-manufacturers",
+          "automobiles",
+          "archonian-manufacturing-enterprises"
+        ],
+        "workPackage": "AF07 — wider industrial supply",
+        "sources": [
+          {
+            "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+            "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+          },
+          {
+            "source": "Delegated continuation of AF07",
+            "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+          },
+          {
+            "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+            "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+          }
+        ],
+        "withheld": [
+          "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial and institutional content preserved."
+    },
+    {
+      "id": "dunmere-riverworks",
+      "path": "src/content/articles/dunmere-riverworks.md",
+      "baselineBlob": "92c1e86000bb8d9255154e1055ec6a3984f1f658",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-watercraft",
+          "archon-military-manufacturers"
+        ],
+        "workPackage": "AF06 — Maritime Forces watercraft catalogue",
+        "sources": [
+          {
+            "source": "Existing Archon Maritime Forces and territory articles; master chronology",
+            "decision": "Landlocked service, inland security, transport, engineering and shore support. Preserve separate foreign territorial authority and no sovereign ocean coastline."
+          },
+          {
+            "source": "Delegated continuation of AF06",
+            "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+          }
+        ],
+        "withheld": [
+          "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact vessel dimensions, propulsion specifications, armament, performance, production quantities, fleet allocations, named waterways or bases, exact independent service founding date, and canonical artwork."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial and institutional content preserved."
+    },
+    {
+      "id": "fornstein-defence-house",
+      "path": "src/content/articles/fornstein-defence-house.md",
+      "baselineBlob": "46dfc39d91505736385205f49da9fd0b46f5beb7",
+      "passages": [
+        {
+          "before": "is a permanent general headquarters premises of the Archon Sphere located in Fornstein.",
+          "after": "is a permanent building housing general headquarters functions of the Archon Sphere, located in Fornstein.",
+          "rationale": "Correct grammatical treatment of premises, preserving established administrative function and location.",
+          "originalLine": 18,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-installations",
+          "archon-general-headquarters",
+          "fornstein"
+        ],
+        "workPackage": "AF11 — military installations",
+        "sources": [
+          {
+            "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+            "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+          },
+          {
+            "source": "Delegated AF11 development",
+            "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+          }
+        ],
+        "withheld": [
+          "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Grammar or reference expression only; all dates, technical limitations and associations unchanged."
+    },
+    {
+      "id": "halden-and-rusk-electrical",
+      "path": "src/content/articles/halden-and-rusk-electrical.md",
+      "baselineBlob": "26001621b9ca6e227061338cc64399abad5768e5",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "canon",
+        "related": [
+          "archon-industrial-supply",
+          "archon-military-manufacturers",
+          "radio-communications",
+          "archonian-manufacturing-enterprises",
+          "archonian-civilian-radio-services"
+        ],
+        "workPackage": "AF07 — wider industrial supply",
+        "sources": [
+          {
+            "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+            "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+          },
+          {
+            "source": "Delegated continuation of AF07",
+            "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+          },
+          {
+            "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+            "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+          },
+          {
+            "source": "Author approval of consolidated AS06.8 communications and civilian infrastructure, Option C",
+            "decision": "Nationally coordinated mixed-ownership infrastructure; six communications modes, eight civilian Aux applications and seven technological limits, national postal service under Home Affairs with six service categories, wired telephone networks, six civilian radio uses, eight civil engineering categories, eight municipal responsibilities, four settlement types, six regional priorities, six resilience principles and nine institutional responsibilities. No military Aux connection, new magical capabilities, monopoly, universal access, independent municipal police or additional principal department."
+          }
+        ],
+        "withheld": [
+          "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial and institutional content preserved."
+    },
+    {
+      "id": "keldran-central-stores",
+      "path": "src/content/articles/keldran-central-stores.md",
+      "baselineBlob": "837344ea80ce0d5f25b67e55e5c432e158d1db3c",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-installations",
+          "archon-military-support-institutions"
+        ],
+        "workPackage": "AF11 — military installations",
+        "sources": [
+          {
+            "source": "Existing Archon geography, GHQ, military support, AF10 named formations and service educational arrangements",
+            "decision": "Retain Fornstein as capital, inland Maritime Forces, distinct facility administration and formation command."
+          },
+          {
+            "source": "Delegated AF11 development",
+            "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+          }
+        ],
+        "withheld": [
+          "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Names, dates, broad functions and associations are newly delegated lore. No exact map coordinates, site layouts, security arrangements, stock inventories, unit headcounts, runway specifications, ownership histories or canonical artwork. No changes to established military establishments or master chronology."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial and institutional content preserved."
+    },
+    {
+      "id": "kesselmann-motor-works",
+      "path": "src/content/articles/kesselmann-motor-works.md",
+      "baselineBlob": "d44458badb0df932ca9e4a5adc17c10e7fd16648",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-manufacturers",
+          "archon-military-equipment"
+        ],
+        "workPackage": "AF04.2 — military manufacturers",
+        "sources": [
+          {
+            "source": "Author's established company names and current delegation",
+            "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+          }
+        ],
+        "withheld": [
+          "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial histories, procurement associations and limitations preserved."
+    },
+    {
+      "id": "miravell-inscription-laboratories",
+      "path": "src/content/articles/miravell-inscription-laboratories.md",
+      "baselineBlob": "f4386d125d69a4820b0d4ba6507b96993786ddf9",
+      "passages": [
+        {
+          "before": "associated with inked components and aux equipment.",
+          "after": "associated with inked components and Aux equipment.",
+          "rationale": "Standardise the established proper technical term Aux in prose; frontmatter remains unchanged.",
+          "originalLine": 18,
+          "classification": "editorial expression only"
+        }
+      ],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "canon",
+        "related": [
+          "archon-industrial-supply",
+          "archon-military-manufacturers",
+          "aux-communications-networks",
+          "archonian-manufacturing-enterprises",
+          "archonian-civilian-aux-infrastructure"
+        ],
+        "workPackage": "AF07 — wider industrial supply",
+        "sources": [
+          {
+            "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+            "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+          },
+          {
+            "source": "Delegated continuation of AF07",
+            "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+          },
+          {
+            "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+            "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+          },
+          {
+            "source": "Author approval of consolidated AS06.8 communications and civilian infrastructure, Option C",
+            "decision": "Nationally coordinated mixed-ownership infrastructure; six communications modes, eight civilian Aux applications and seven technological limits, national postal service under Home Affairs with six service categories, wired telephone networks, six civilian radio uses, eight civil engineering categories, eight municipal responsibilities, four settlement types, six regional priorities, six resilience principles and nine institutional responsibilities. No military Aux connection, new magical capabilities, monopoly, universal access, independent municipal police or additional principal department."
+          }
+        ],
+        "withheld": [
+          "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Established terminology capitalisation only; founding dates, industrial specialisations and technical limitations unchanged."
+    },
+    {
+      "id": "nessel-and-vale-aviation",
+      "path": "src/content/articles/nessel-and-vale-aviation.md",
+      "baselineBlob": "229d3d9fb4fa0fd817fd041a3f42c76c051a5977",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-aircraft",
+          "archon-military-manufacturers"
+        ],
+        "workPackage": "AF05 — Aerial Forces aircraft catalogue",
+        "sources": [
+          {
+            "source": "Established aviation, Volume Engine and Aerial Forces articles; master chronology",
+            "decision": "Preserve powered aviation 1551–1575, prewar arms race 1601–1611, Air War 1616, postwar service consolidation, aviation expansion 1666–1685, mechanised arms race 1721–1740."
+          },
+          {
+            "source": "Author's continuation of delegated AF development",
+            "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+          }
+        ],
+        "withheld": [
+          "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact fleet sizes, combat records, unit allocations, engine performance, detailed armament and aircraft systems, manufacturer ownership and canonical artwork. Exact service founding date remains unspecified."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial histories, procurement associations and limitations preserved."
+    },
+    {
+      "id": "orlenschau-optical-company",
+      "path": "src/content/articles/orlenschau-optical-company.md",
+      "baselineBlob": "6b0309101ef67f1f0df1c50788dd6de5dbcd6b77",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "canon",
+        "related": [
+          "archon-industrial-supply",
+          "archon-military-manufacturers",
+          "archon-military-equipment",
+          "archonian-manufacturing-enterprises"
+        ],
+        "workPackage": "AF07 — wider industrial supply",
+        "sources": [
+          {
+            "source": "Established industrial history, Archon manufacturers, support, radio, Aux and mana technology articles",
+            "decision": "Preserve independent civilian industry, conventional radio, isolated military Aux inscriptions, finite mana charging and distinct maintenance responsibilities."
+          },
+          {
+            "source": "Delegated continuation of AF07",
+            "decision": "Six new commercial companies, founding dates and histories; broad supply associations only, without assigning individual equipment manufacture or exclusive contracts."
+          },
+          {
+            "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
+            "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+          }
+        ],
+        "withheld": [
+          "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Specific product model designations, factory locations, founder biographies, exclusive contracts, ownership shares, production quantities and detailed technical specifications. No changes to established equipment manufacturer attributions or military establishments."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial histories, procurement associations and limitations preserved."
+    },
+    {
+      "id": "rothschild-arms-company",
+      "path": "src/content/articles/rothschild-arms-company.md",
+      "baselineBlob": "f44fac46a604492bcc2c9b9ab74bf32dab20d69e",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-manufacturers",
+          "archon-military-equipment"
+        ],
+        "workPackage": "AF04.2 — military manufacturers",
+        "sources": [
+          {
+            "source": "Author's established company names and current delegation",
+            "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+          }
+        ],
+        "withheld": [
+          "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial histories, procurement associations and limitations preserved."
+    },
+    {
+      "id": "rudinsger-precision-industries",
+      "path": "src/content/articles/rudinsger-precision-industries.md",
+      "baselineBlob": "1b531c66b1d11ebafa9ca6781c605f212f41a5fd",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-manufacturers",
+          "archon-military-equipment"
+        ],
+        "workPackage": "AF04.2 — military manufacturers",
+        "sources": [
+          {
+            "source": "Author's established company names and current delegation",
+            "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+          }
+        ],
+        "withheld": [
+          "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial histories, procurement associations and limitations preserved."
+    },
+    {
+      "id": "swindon-mechanical-works",
+      "path": "src/content/articles/swindon-mechanical-works.md",
+      "baselineBlob": "40bb39b7d49b9f77869d0eb4062fa28f74da8b4b",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-manufacturers",
+          "archon-military-equipment"
+        ],
+        "workPackage": "AF04.2 — military manufacturers",
+        "sources": [
+          {
+            "source": "Author's established company names and current delegation",
+            "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+          }
+        ],
+        "withheld": [
+          "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial histories, procurement associations and limitations preserved."
+    },
+    {
+      "id": "tebetlin-engineering-company",
+      "path": "src/content/articles/tebetlin-engineering-company.md",
+      "baselineBlob": "7fccfdf5a5f85f427f087a6fb64e9f3c03216e9f",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-manufacturers",
+          "archon-military-equipment"
+        ],
+        "workPackage": "AF04.2 — military manufacturers",
+        "sources": [
+          {
+            "source": "Author's established company names and current delegation",
+            "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+          }
+        ],
+        "withheld": [
+          "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial histories, procurement associations and limitations preserved."
+    },
+    {
+      "id": "varnholt-industrial-company",
+      "path": "src/content/articles/varnholt-industrial-company.md",
+      "baselineBlob": "e99a5be20516eabc9cf2acdea56419e26ee8d8b7",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-manufacturers",
+          "archon-military-equipment"
+        ],
+        "workPackage": "AF04.2 — military manufacturers",
+        "sources": [
+          {
+            "source": "Author's established company names and current delegation",
+            "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+          }
+        ],
+        "withheld": [
+          "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial histories, procurement associations and limitations preserved."
+    },
+    {
+      "id": "yukon-artillery-works",
+      "path": "src/content/articles/yukon-artillery-works.md",
+      "baselineBlob": "481f09d1d04e7cea0dea1e66771c9c30d1a6a9d3",
+      "passages": [],
+      "protectedPhaseVPassages": 0,
+      "originalHistoricalReferences": [],
+      "originalExpansionProvenance": {
+        "section": "military",
+        "status": "placeholder",
+        "related": [
+          "archon-military-manufacturers",
+          "archon-military-equipment"
+        ],
+        "workPackage": "AF04.2 — military manufacturers",
+        "sources": [
+          {
+            "source": "Author's established company names and current delegation",
+            "decision": "New full corporate names, founding dates, industrial histories and identities. Yukon defunct status author-established; closure date and circumstances delegated. Design house association distinguished from exclusive factory attribution; Kesselmann and Varnholt new domestic principal contractors."
+          }
+        ],
+        "withheld": [
+          "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+        ]
+      },
+      "inlineHistoricalEventIds": [],
+      "withheld": [
+        "Exact ownership, founder names, workforce, plant addresses, quantities, contractual terms, market shares, licensed manufacture and artwork. Individual equipment articles retain original factory attribution qualifications."
+      ],
+      "checks": {
+        "frontmatterIdentical": true,
+        "linksIdentical": true,
+        "headingsIdentical": true,
+        "tableRowsIdentical": true,
+        "numericTokensIdentical": true,
+        "allUneditedSourceVerbatim": true,
+        "phaseVPassagesPreserved": 0,
+        "ledgerMappingsMatchTimeline": true,
+        "immutableER03Pilot": false
+      },
+      "reviewStatus": "edited-awaiting-rendered-review-and-ci",
+      "editorialAssessment": "Retained verbatim; industrial histories, procurement associations and limitations preserved."
+    }
+  ],
+  "foundationPreservation": {
+    "religionAndPantheons": 9,
+    "magicAndMana": 10,
+    "scienceAndTechnology": 11,
+    "allFoundationsUnchanged": true,
+    "allPhaseVRecordsUntouched": true,
+    "immutablePilotsUnchanged": true,
+    "archonArmedForcesBlob": "122a9c58a53bae57df27eea84ce99af4520a8973",
+    "ka12RicaBlob": "ed97d336c8ebe9e85a3d1dccaf3cdb13c9380296",
+    "auxComputerBlob": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35"
+  },
+  "priorAcceptanceValidation": {
+    "head": "b49d41b0dc8361d88de07854ef25fd53c0059a8b",
+    "ci": 395,
+    "runId": 48931521457,
+    "conclusion": "success"
+  },
+  "consistencyReview": [
+    {
+      "topic": "Industrial history and procurement",
+      "assessment": "Preserve all founding dates, firm status, industrial specialisations, distinction between designer and manufacturer, GHQ procurement oversight and non-exclusive supply relationships."
+    },
+    {
+      "topic": "Technical and institutional limitations",
+      "assessment": "Preserve finite mana and charging limits, conventional radio versus written Aux distinction, isolated military Aux, inland watercraft industry, civilian ownership and independent military facility administration."
+    },
+    {
+      "topic": "Equipment and premises associations",
+      "assessment": "All existing links, model references, numerical values, tables and military premises dates and geographical associations preserved."
+    }
+  ],
+  "limitations": "All twenty original expansion-ledger entries preserved; no independent original transcript recovery claimed. Sixteen articles retained verbatim. Five grammar or established terminology refinements across four articles. 20 direct source checks passed; exact-head CI and rendered acceptance required."
+}

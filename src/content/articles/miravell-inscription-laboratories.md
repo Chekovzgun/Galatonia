@@ -15,7 +15,7 @@ related:
   - archonian-manufacturing-enterprises
   - archonian-civilian-aux-infrastructure
 ---
-The **Miravell Inscription Laboratories** is a commercial enterprise of the Archon Sphere, founded in 1674 A.Di. and associated with inked components and aux equipment. The company serves civilian customers as well as undertaking military supply contracts.
+The **Miravell Inscription Laboratories** is a commercial enterprise of the Archon Sphere, founded in 1674 A.Di. and associated with inked components and Aux equipment. The company serves civilian customers as well as undertaking military supply contracts.
 
 ## History
 
