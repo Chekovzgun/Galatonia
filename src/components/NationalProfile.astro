@@ -14,16 +14,19 @@ const { profile } = Astro.props;
   <details class="national-profile-details" open>
     <summary>Extended national profile</summary>
     {profile.groups.map(group => <section class="national-fact-group" aria-label={group.title}>
-      <h3>{group.title}</h3>
-      <dl class="national-fact-list">
-        {group.rows.map(row => <><dt>{row.label}</dt><dd><a href={articlePath(row.source)}>{row.value}</a></dd></>)}
-      </dl>
+      <h3 id={'national-group-' + group.title.toLowerCase().replace(/[^a-z]+/g, '-')}>{group.title}</h3>
+      <table class="national-fact-list" aria-labelledby={'national-group-' + group.title.toLowerCase().replace(/[^a-z]+/g, '-')}><tbody>
+        {group.rows.map(row => <tr><th scope="row">{row.label}</th><td><a href={articlePath(row.source)}>{row.value}</a></td></tr>)}
+      </tbody></table>
     </section>)}
   </details>
 </section>
 <script>
   const extended = document.querySelector<HTMLDetailsElement>('.national-profile-details');
-  if (extended && matchMedia('(max-width: 899px)').matches) extended.open = false;
+  if (extended) {
+    if (matchMedia('(max-width: 899px)').matches) extended.open = false;
+    extended.dataset.profileReady = 'true';
+  }
   let printState = true;
   window.addEventListener('beforeprint', () => { if (extended) { printState=extended.open; extended.open=true; } });
   window.addEventListener('afterprint', () => { if (extended) extended.open=printState; });

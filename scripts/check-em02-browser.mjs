@@ -23,7 +23,10 @@ try{
  const nojs=await browser.newContext({javaScriptEnabled:false});
  const page=await nojs.newPage();await page.goto(origin+base+'articles/archon-sphere/');
  assert.equal(await page.locator('.article-side > dl > div').count(),6);
- assert.equal(await page.locator('.national-fact-list > dt').count(),16);
+ assert.equal(await page.locator('.article-side dt').count(),6);
+ assert.equal(await page.locator('.national-fact-list th[scope="row"]').count(),16);
+ assert.equal(await page.locator('.national-fact-list td').count(),16);
+ assert.equal(await page.locator('.national-fact-list[aria-labelledby]').count(),4);
  assert.equal(await page.locator('.national-profile-details').evaluate(n=>n.open),true);
  assert.equal(await page.locator('.national-media').count(),0);
  for(const link of await page.locator('.national-profile a').evaluateAll(ns=>ns.map(n=>n.href))) assert.equal((await nojs.request.get(link)).status(),200,link);
@@ -38,13 +41,16 @@ try{
   await p.evaluate(()=>document.fonts.ready);
   assert.equal(await p.locator('html').getAttribute('data-theme'),theme);
   const profile=p.locator('.national-profile-details');
+  await p.locator('.national-profile-details[data-profile-ready="true"]').waitFor();
+  assert.equal(await p.locator('.article-side dt').count(),6);
+  assert.equal(await p.locator('.national-fact-list th[scope="row"]').count(),16);
   assert.equal(await profile.evaluate(n=>n.open),width>=900);
   const prefix=width+'-'+theme;
   await p.screenshot({path:resolve(output,prefix+'-initial.png'),animations:'disabled'});
   await profile.evaluate(n=>n.open=true);
   const metrics=await p.locator('.national-profile').evaluate(n=>({
     width:document.documentElement.scrollWidth,viewport:innerWidth,
-    rows:[...n.querySelectorAll('.national-fact-list > dt,.national-fact-list > dd')].map(x=>{const a=x.getBoundingClientRect();const s=getComputedStyle(x);return {left:a.left,right:a.right,width:a.width,font:parseFloat(s.fontSize)};}),
+    rows:[...n.querySelectorAll('.national-fact-list th,.national-fact-list td')].map(x=>{const a=x.getBoundingClientRect();const s=getComputedStyle(x);return {left:a.left,right:a.right,width:a.width,font:parseFloat(s.fontSize)};}),
     panel:n.getBoundingClientRect().toJSON()
   }));
   assert.ok(metrics.width<=width+2);assert.equal(metrics.rows.length,32);
