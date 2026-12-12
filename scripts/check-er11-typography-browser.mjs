@@ -5,12 +5,16 @@ import { resolve } from 'node:path';
 
 const routes = ['archon-sphere','age-of-catastrophe','aux-computer'];
 const viewports = [{width:320,height:720},{width:390,height:844},{width:768,height:1024},{width:1440,height:1000}];
-const semantic = page => page.locator('.article-body .prose').evaluate(prose => ({
+const semantic = page => page.locator('.article-body .prose').evaluate(original => {
+  // EM05 preserves source semantics independently of its supplemental references.
+  const prose=original.cloneNode(true);
+  if(original.closest('[data-national-profile="archon-sphere"]'))prose.querySelectorAll('.national-exhibit[data-exhibit-id]').forEach(n=>n.remove());
+  return ({
   paragraphs: Array.from(prose.querySelectorAll('p:not(.article-table-hint)'), n=>n.textContent),
   headings: Array.from(prose.querySelectorAll('h2,h3,h4,h5,h6'), n=>[n.tagName,n.id,n.textContent]),
   tables: Array.from(prose.querySelectorAll('table'), n=>n.textContent),
   links: Array.from(prose.querySelectorAll('a'), n=>[n.textContent,n.getAttribute('href')]),
-}));
+});});
 export async function checkER11Typography(browser,origin,base) {
   const dir = resolve('qa-reading','er11-typography');
   await mkdir(dir,{recursive:true});

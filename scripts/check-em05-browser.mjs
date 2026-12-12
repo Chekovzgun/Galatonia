@@ -1,0 +1,46 @@
+// EM05 adds independent rendered checks and screenshots, without replacing ER03.
+import assert from 'node:assert/strict';
+import {createServer} from 'node:http';
+import {readFile,stat,mkdir,writeFile} from 'node:fs/promises';
+import {resolve,extname,sep} from 'node:path';
+import {chromium} from 'playwright';
+const root=resolve('dist'),output=resolve('qa-em05'),base='/Galatonia/';
+await mkdir(output,{recursive:true});
+const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.mjs':'text/javascript','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.svg':'image/svg+xml'};
+const server=createServer(async(req,res)=>{
+ try{
+  const url=new URL(req.url,'http://localhost');if(!url.pathname.startsWith(base))return res.writeHead(404).end();
+  let file=resolve(root,decodeURIComponent(url.pathname.slice(base.length)));
+  if(file!==root&&!file.startsWith(root+sep))return res.writeHead(403).end();
+  if((await stat(file)).isDirectory())file=resolve(file,'index.html');
+  res.writeHead(200,{'Content-Type':mime[extname(file)]||'application/octet-stream'}).end(await readFile(file));
+ }catch{res.writeHead(404).end();}
+});
+await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
+const origin='http://127.0.0.1:'+server.address().port;
+const browser=await chromium.launch({headless:true});
+const rows=[];const widths=[{width:320,height:720},{width:390,height:844},{width:768,height:1024},{width:1024,height:768},{width:1440,height:1000}];
+const expected=['AS-IV01','AS-IV02','AS-IV03','AS-IV04','AS-IV05','AS-IV06','AS-IV07'];
+const semantic=page=>page.locator('.prose').evaluate(original=>{const clone=original.cloneNode(true);clone.querySelectorAll('.national-exhibit,.article-section-controls,.article-table-hint,.article-contents-return').forEach(n=>n.remove());return [...clone.querySelectorAll('p,h2,h3,table')].map(n=>[n.tagName,n.id,n.textContent]);});
+try{
+ const plain=await browser.newContext({javaScriptEnabled:false,viewport:widths[0]});const page=await plain.newPage();
+ assert.equal((await page.goto(origin+base+'articles/archon-sphere/')).status(),200);
+ assert.equal(await page.locator('.national-exhibits-collection .national-exhibit').count(),7);
+ const baseline=await semantic(page);assert.equal(baseline.filter(x=>x[0]==='P').length,119);
+ const exhibits=await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>({id:n.dataset.exhibitId,text:n.textContent,links:[...n.querySelectorAll('a')].map(a=>a.getAttribute('href')),tables:[...n.querySelectorAll('table')].map(t=>t.textContent)})));
+ for(const id of expected)assert.ok(exhibits.some(e=>e.id===id));
+ for(const link of [...new Set(exhibits.flatMap(x=>x.links))].filter(x=>x.startsWith('/Galatonia/'))){const response=await plain.request.get(origin+link.split('#')[0]);assert.equal(response.status(),200,link);}
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+ await page.locator('.national-exhibits-collection').screenshot({path:resolve(output,'no-js-320.png'),animations:'disabled'});
+ await page.goto(origin+base+'articles/misan-republic/');assert.equal(await page.locator('.national-exhibit').count(),0);await plain.close();
+ for(const viewport of widths)for(const theme of ['light','dark']){
+  const context=await browser.newContext({viewport,colorScheme:theme,deviceScaleFactor:1});await context.addInitScript(t=>localStorage.setItem('galatonia-theme',t),theme);const p=await context.newPage();const errors=[];p.on('pageerror',e=>errors.push(e.message));
+  await p.goto(origin+base+'articles/archon-sphere/');await p.locator('[data-exhibits-ready="true"][data-references-ready="true"]').waitFor();await p.evaluate(()=>document.fonts.ready);await p.locator('details.article-section,details.article-long-table').evaluateAll(ns=>ns.forEach(n=>n.open=true));
+  assert.deepEqual(await semantic(p),baseline,'accepted article DOM retained');assert.equal(await p.locator('html').getAttribute('data-theme'),theme);assert.equal(await p.locator('.prose .national-exhibit').count(),7);
+  for(const e of exhibits){const el=p.locator('[data-exhibit-id="'+e.id+'"]');assert.equal(await el.count(),1);assert.equal(await el.textContent(),e.text);assert.deepEqual(await el.locator('a').evaluateAll(ns=>ns.map(n=>n.getAttribute('href'))),e.links);assert.deepEqual(await el.locator('table').evaluateAll(ns=>ns.map(n=>n.textContent)),e.tables);const metrics=await el.evaluate(n=>{const r=n.getBoundingClientRect(),target=document.getElementById(n.dataset.exhibitTarget);return {left:r.left,right:r.right,width:r.width,documentWidth:document.documentElement.scrollWidth,viewport:innerWidth,inside:target.closest('details.article-section')===n.closest('details.article-section'),tables:[...n.querySelectorAll('.exhibit-table-wrap')].map(t=>({width:t.clientWidth,scroll:t.scrollWidth,tab:t.tabIndex}))};});assert.ok(metrics.left>=-1&&metrics.right<=viewport.width+1&&metrics.documentWidth<=viewport.width+2&&metrics.inside,e.id+' containment');assert.ok(metrics.tables.every(t=>t.width>0&&t.tab===0));
+   if([320,390,1440].includes(viewport.width)){const file=viewport.width+'-'+theme+'-'+e.id+'.png';await el.screenshot({path:resolve(output,file),animations:'disabled'});rows.push({id:e.id,viewport:viewport.width,theme,file,metrics});}
+  }
+  assert.deepEqual(errors,[]);await p.emulateMedia({media:'print'});assert.equal(await p.locator('.national-exhibit:visible').count(),7);await context.close();
+ }
+ assert.equal(rows.length,42);await writeFile(resolve(output,'manifest.json'),JSON.stringify({article:'archon-sphere',exhibits:7,configurations:10,screenshotCount:43,noJavaScript:'passed',semanticChecks:'passed',rows},null,2));
+}finally{await browser.close();await new Promise(ok=>server.close(ok));}

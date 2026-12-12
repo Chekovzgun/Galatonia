@@ -51,6 +51,16 @@ jobs:
         run: node scripts/check-er03-browser.mjs "$RUNNER_TEMP/er03-baseline/dist"
       - name: Run EM02 national profile visual checks
         run: node scripts/check-em02-browser.mjs
+      - name: Run EM05 national exhibit visual checks
+        run: node scripts/check-em05-browser.mjs
+      - name: Preserve EM05 national exhibit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em05-national-exhibits-${{ github.run_id }}
+          path: qa-em05/
+          if-no-files-found: error
+          retention-days: 90
       - name: Preserve EM02 national profile evidence
         if: always()
         uses: actions/upload-artifact@v4

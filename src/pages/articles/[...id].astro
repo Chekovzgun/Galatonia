@@ -2,6 +2,8 @@
 import { getCollection, render } from 'astro:content';
 import Site from '../../layouts/Site.astro';
 import NationalProfile from '../../components/NationalProfile.astro';
+import NationalExhibits from '../../components/NationalExhibits.astro';
+import { nationalExhibits } from '../../lib/national-exhibits.mjs';
 import { nationalProfiles } from '../../lib/national-profiles.mjs';
 import { planArticleLead, presentationPilots } from '../../lib/article-presentation.mjs';
 import visualCollections from '../../data/visual-collections.json';
@@ -69,6 +71,7 @@ const hasSide = Boolean(data.figure || facts.length);
     </aside>}
     <div class="article-body">
       <div class="prose"><Content /></div>
+      {nationalExhibits[entry.id] && <NationalExhibits exhibits={nationalExhibits[entry.id]} />}
       {visualReferences.length > 0 && <section class="article-reference-section" aria-labelledby="visual-references-heading" data-pagefind-ignore="all">
         <h2 id="visual-references-heading">Visual archives</h2>
         <p>Related collections in the visual archives.</p>
@@ -344,6 +347,26 @@ const hasSide = Boolean(data.figure || facts.length);
     }
     window.addEventListener('hashchange', revealReferenceFragment);
     revealReferenceFragment();
+  }
+  // EM05: place the SSR reference collection in context, preserving the no-JS fallback.
+  const exhibitCollection=document.querySelector<HTMLElement>('.national-exhibits-collection');
+  if(exhibitCollection){
+    for(const exhibit of Array.from(exhibitCollection.querySelectorAll<HTMLElement>('[data-exhibit-id]'))){
+      const heading=document.getElementById(exhibit.dataset.exhibitTarget||'');
+      const panel=heading?.closest<HTMLDetailsElement>('details.article-section');
+      const body=panel?.querySelector<HTMLElement>(':scope > .article-section-content');
+      if(!heading||!body)continue;
+      if(heading.tagName==='H2'){
+        const firstSubheading=Array.from(body.children).find(n=>n.tagName==='H3');
+        if(firstSubheading)firstSubheading.before(exhibit);else body.append(exhibit);
+      }else{
+        let next=heading.nextElementSibling;
+        while(next&&!/^H[1-3]$/.test(next.tagName))next=next.nextElementSibling;
+        if(next)next.before(exhibit);else body.append(exhibit);
+      }
+    }
+    if(!exhibitCollection.querySelector('[data-exhibit-id]'))exhibitCollection.remove();
+    document.querySelector('.article-layout')?.setAttribute('data-exhibits-ready','true');
   }
   document.querySelector<HTMLElement>('.article-layout')?.setAttribute('data-references-ready', 'true');
 
