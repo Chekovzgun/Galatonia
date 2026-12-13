@@ -38,6 +38,35 @@ async function checkGuide(page,id){
  assert.ok(await box.evaluate(n=>{const r=n.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&n.scrollWidth<=n.clientWidth+2&&[...n.querySelectorAll('a')].every(a=>{const q=a.getBoundingClientRect();return q.width>0&&q.left>=r.left-1&&q.right<=r.right+1;});}),'guide containment and visible destinations');
  return box;
 }
+// Settle the real page before capturing the guide. Lazy artwork above the
+// guide can change document offsets when Playwright scrolls it into view.
+async function captureGuide(page,box,file){
+ await page.evaluate(async()=>{
+  const images=[...document.querySelectorAll('img')];
+  for(const image of images)image.loading='eager';
+  await Promise.all(images.map(image=>image.decode()));
+  await document.fonts.ready;
+ });
+ await box.scrollIntoViewIfNeeded();
+ const geometry=()=>box.evaluate(async n=>{
+  const position=()=>{const r=n.getBoundingClientRect();return [r.x+scrollX,r.y+scrollY,r.width,r.height];};
+  let previous=position(),stable=0;
+  for(let i=0;i<120;i++){
+   await new Promise(resolve=>requestAnimationFrame(resolve));
+   const current=position();
+   if(current.every((x,j)=>Math.abs(x-previous[j])<0.25)){stable++;if(stable>=5)return current;}
+   else stable=0;
+   previous=current;
+  }
+  throw new Error('historical reference guide layout did not settle');
+ });
+ const before=await geometry();
+ assert.ok(before[2]>0&&before[3]>0,'guide capture dimensions');
+ await box.screenshot({path:resolve(output,file),animations:'disabled'});
+ const after=await geometry();
+ assert.ok(after.every((x,i)=>Math.abs(x-before[i])<0.25),'guide document geometry changed during capture');
+ return {documentBox:before};
+}
 const widths=[{width:1440,height:1000},{width:1024,height:768},{width:768,height:1024},{width:390,height:844},{width:320,height:720}];
 const state=page=>page.evaluate(()=>{
  const norm=s=>(s||'').replace(/\s+/g,' ').trim();
@@ -91,7 +120,7 @@ try{
   if(y.mode!=='summary'){assert.equal(y.opening,x.firstParagraph,id+' opening changed');assert.ok(y.originalOpeningHidden,id+' duplicate opening visible');}
   else assert.equal(y.originalOpeningHidden,false,id+' original paragraph hidden');
   const guideBox=await checkGuide(b,id);
-  if(id==='archon-sphere'){const file='em08-nojs-1440.png';await guideBox.screenshot({path:resolve(output,file),animations:'disabled'});em08Rows.push({viewport:1440,theme:'default',javascript:false,file});}
+  if(id==='archon-sphere'){const file='em08-nojs-1440.png';const capture=await captureGuide(b,guideBox,file);em08Rows.push({viewport:1440,theme:'default',javascript:false,file,...capture});}
   await a.close();await b.close();
  }
  await nojs.close();
@@ -114,7 +143,7 @@ try{
    rows.push({id,version,viewport:viewport.width,theme,mode:s.mode,file});
    if(version==='after'){
     const guideBox=await checkGuide(page,id);
-    if(id==='archon-sphere'){const file='em08-'+viewport.width+'-'+theme+'.png';await guideBox.screenshot({path:resolve(output,file),animations:'disabled'});em08Rows.push({viewport:viewport.width,theme,javascript:true,file});}
+    if(id==='archon-sphere'){const file='em08-'+viewport.width+'-'+theme+'.png';await page.locator('.article-layout[data-artwork-ready="true"][data-exhibits-ready="true"]').waitFor();const capture=await captureGuide(page,guideBox,file);em08Rows.push({viewport:viewport.width,theme,javascript:true,file,...capture});}
    }
   }
   await context.close();
