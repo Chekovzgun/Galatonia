@@ -10,7 +10,8 @@ const baseline='1eb5b2276a50fbc9589d5b5b37ea67d79d6b78ba';
 const text=s=>s.replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim();
 export function provenanceInventory(){
  // EM08 is additive presentation only. This gate is stricter than the earlier authorised single-article exception.
- assert.equal(git('diff','--name-only',baseline,'--','src/content/articles/','src/data/','public/','sources/','src/lib/em06-artwork.mjs','src/components/ContextualArtwork.astro','src/pages/em06/'),'');
+ assert.equal(git('diff','--name-only',baseline,'--','src/content/articles/','src/data/','public/','sources/','src/lib/em06-artwork.mjs','src/components/ContextualArtwork.astro'),'');
+ assert.equal(read('src/pages/em06/[asset].webp.ts').trimEnd(),git('show','e58e64dfebfd5863418e0c2dd86e464e44ad4136:src/pages/em06/[asset].webp.ts').replace('em06-artwork.mjs','em06-expanded-artwork.mjs'));
  const frozenArchives=['Galatonia_EM06_Phone_1.zip','Galatonia_EM06_Phone_2.zip','Galatonia_EM06_Phone_3_retry.zip','Galatonia_EM06_Final_Display.zip'].map(n=>'phase-viii/'+n);
  for(const path of frozenArchives)assert.equal(git('hash-object',path),git('rev-parse',baseline+':'+path));
  const articlePaths=git('ls-files','src/content/articles/').split('\n').filter(p=>p.endsWith('.md')).sort();

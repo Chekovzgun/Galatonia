@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { artworkAssets, artworkBytes } from '../../lib/em06-artwork.mjs';
+import { artworkAssets, artworkBytes } from '../../lib/em06-expanded-artwork.mjs';
 export const prerender = true;
 export function getStaticPaths(){
  return Object.keys(artworkAssets).map(name=>({params:{asset:name.slice(0,-5)}}));
