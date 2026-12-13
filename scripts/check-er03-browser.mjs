@@ -54,18 +54,20 @@ try{
    // EM03 replaces only order-sensitive equality for the specifically authorised flagship.
    // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
-   assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,55);
-   assert.equal(y.paragraphs.length,119);
+   assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
+   assert.equal(y.paragraphs.length,120);
    const remaining=y.paragraphs.map(p=>JSON.stringify(p));
    for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
    assert.equal(remaining.length,y.paragraphs.length-x.paragraphs.length);
-   const expected=(await readFile(resolve('phase-viii/em04-approved-article.md'),'utf8')).split('\n').filter(l=>/^#{2,4} /.test(l)).map(l=>l.replace(/^#+ /,''));
+   const expected=(await readFile(resolve('phase-viii/em07-approved-article.md'),'utf8')).split('\n').filter(l=>/^#{2,4} /.test(l)).map(l=>l.replace(/^#+ /,''));
    assert.deepEqual(y.headings.map(h=>h[1]),expected);
    for(const h of m.newHeadings)assert.ok(expected.includes(h),'EM03 heading retained '+h);
    for(const h of x.headings)assert.ok(y.headings.some(j=>j[0]===h[0]&&j[1]===h[1]),'original heading and anchor '+h[0]);
-   assert.equal(new Set(y.headings.map(h=>h[0])).size,55);
+   assert.equal(new Set(y.headings.map(h=>h[0])).size,58);
    for(const href of x.toc)assert.ok(y.toc.includes(href),'original TOC anchor '+href);
-   assert.equal(y.toc.length,55);assert.equal(new Set(y.toc).size,55);
+   assert.equal(y.toc.length,58);assert.equal(new Set(y.toc).size,58);
+   assert.equal(y.paragraphs.filter(p=>p.text==='Further information: Archonian Cultural Traditions').length,1,'single cultural reference');
+   for(const id of ['education-and-professional-life','intergenerational-relationships','regional-cultural-identities'])assert.ok(y.headings.some(h=>h[0]===id),'EM07 anchor '+id);
    for(const key of ['facts','tables','related'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
   }else{
    for(const key of ['prose','headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
@@ -171,6 +173,8 @@ try{
  assert.equal(historyRows.length,48);
  await writeFile(resolve(output,'em04-manifest.json'),JSON.stringify({article:'archon-sphere',subsectionCount:12,screenshotCount:historyRows.length,rows:historyRows},null,2));
  assert.equal(flagshipRows.length,52);
+ const em07Rows=flagshipRows.filter(r=>['society','religion','culture'].includes(r.heading));assert.equal(em07Rows.length,12);
+ await writeFile(resolve(output,'em07-manifest.json'),JSON.stringify({article:'archon-sphere',screenshotCount:12,rows:em07Rows},null,2));
  await writeFile(resolve(output,'em03-manifest.json'),JSON.stringify({article:'archon-sphere',sectionCount:13,screenshotCount:flagshipRows.length,rows:flagshipRows},null,2));
  assert.equal(cohortRows.length,pending.length*4);
  await writeFile(resolve(output,'cohort-manifest.json'),JSON.stringify({articleCount:pending.length,screenshotCount:cohortRows.length*2,rows:cohortRows,phase:progress.phase},null,2));

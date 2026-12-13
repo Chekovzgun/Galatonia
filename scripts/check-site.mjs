@@ -2000,10 +2000,14 @@ const em03Draft=await readFile(new URL('../phase-viii/archon-sphere-reconstructi
 const em03Map=JSON.parse(await readFile(new URL('../phase-viii/archon-sphere-passage-map.json',import.meta.url),'utf8'));
 assert.deepEqual(em03Archive.split(/^---$/m)[2].split('\n').filter(l=>/^#{2,4} /.test(l)),le081.currentHeadings);
 const em04Approved=await readFile(new URL('../phase-viii/em04-approved-article.md',import.meta.url),'utf8');
-assert.equal(le081Source,em04Approved);
+const em07Approved=await readFile(new URL('../phase-viii/em07-approved-article.md',import.meta.url),'utf8');
+assert.equal(le081Source,em07Approved);
 const em03Headings=em03Draft.split(/^---$/m)[2].split('\n').filter(l=>/^#{2,4} /.test(l));
-const em04Headings=le081Body.split('\n').filter(l=>/^#{2,4} /.test(l));
+const em04Headings=em04Approved.split(/^---$/m)[2].split('\n').filter(l=>/^#{2,4} /.test(l));
 assert.equal(em04Headings.length,55);
+const em07Headings=le081Body.split('\n').filter(l=>/^#{2,4} /.test(l));
+assert.equal(em07Headings.length,58);
+assert.deepEqual(em07Headings.filter(h=>em04Headings.includes(h)),em04Headings);
 for(const h of em03Headings)assert.ok(em04Headings.includes(h),'EM03 heading retained '+h);
 assert.deepEqual(em03Headings.map(l=>l.replace(/^#+ /,'')),em03Map.newHeadings);
 assert.equal(em03Headings.length,45);

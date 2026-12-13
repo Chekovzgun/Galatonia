@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "package": "EM07 Option C",
+  "baselineCommit": "780f38e3e1a5404c5c717457965394de8b60b17a",
+  "baselineBlob": "9be86adc2051b09f4cf4d4219be645361832c1d0",
+  "approvedBlob": "1975bac6e4607192782ed5b48e20666131fd29d0",
+  "edits": [
+    {
+      "id": "EM07-A-C",
+      "before": "*Further information: [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/).*\n\n## Religion",
+      "after": "*Further information: [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/).*\n\n### Education and professional life\n\nEducation provides an important avenue of professional and socioeconomic advancement within the Sphere. Apprenticeships, vocational institutions, universities and professional examinations provide routes to qualification, while educational progression accommodates differences in racial maturation. [Fornstein](/Galatonia/articles/fornstein/) and [Richvern](/Galatonia/articles/richvern/) are established centres of academic and professional education. See [Archonian Professional Qualifications](/Galatonia/articles/archonian-professional-qualifications/).\n\n### Intergenerational relationships\n\nDifferences in longevity influence professional mentorship, family continuity and intergenerational relationships. Long-lived individuals may maintain friendships across successive generations of another family, while differences in maturation and lifespan influence education, professional development and retirement.\n\n## Religion"
+    },
+    {
+      "id": "EM07-D-religion",
+      "before": "The Archon Sphere is a religiously plural constitutional republic with no official state religion. The existence of surviving divine entities and the practice of Faith Magic are established features of the Known World, but neither determines an individual's religious allegiance. The office of the Archon does not automatically confer religious leadership.",
+      "after": "The existence of surviving divine entities and the practice of Faith Magic are established features of the Known World, but neither determines an individual's religious allegiance."
+    },
+    {
+      "id": "EM07-B-D-culture",
+      "before": "Classical, civic, industrial and regional artistic traditions coexist with diverse musical, literary and cinematic practices. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/).\n\n*Further information: [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/).*\n\nNational civic celebrations include shared cultural exhibitions, communal dining, neighbourhood festivities and family observances while retaining local and ancestral variation. See [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/).\n\n*Further information: [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/).*\n\nIndustrial clothing, regional cuisine and shared civilian commercial life coexist with ancestral material traditions. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Civilian Clothing and Fashion](/Galatonia/articles/archonian-civilian-clothing-and-fashion/), [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/).\n\n*Further information: [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/).*\n\n## National identity and heritage",
+      "after": "Civic, industrial and regional artistic traditions coexist with diverse musical, literary and cinematic practices. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/).\n\nNational civic celebrations include shared cultural exhibitions, communal dining, neighbourhood festivities and family observances while retaining local and ancestral variation. See [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/).\n\nIndustrial clothing, regional cuisine and shared civilian commercial life coexist with ancestral material traditions. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Civilian Clothing and Fashion](/Galatonia/articles/archonian-civilian-clothing-and-fashion/), [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/).\n\n*Further information: [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/).*\n\n### Regional cultural identities\n\nThe northern frontier is associated with forestry, frontier solidarity and military remembrance; the central heartland with agricultural customs and Arkosian architectural inheritance. Merchant traditions, river communities and Misan cultural exchange characterise the western waterways, while engineering, industrial communities and craftsmanship distinguish the eastern highlands. The southern territories combine agricultural traditions with cultural exchange through Algonian and Mesomaic connections. Fornstein is a metropolitan centre of scholarship, administration and cosmopolitan culture. These regional identities are descriptive rather than exclusive racial or administrative divisions. See [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).\n\n## National identity and heritage"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EM07-A-C",
+      "sources": [
+        {
+          "path": "src/content/articles/archonian-education-system.md",
+          "blob": "09e20e78d15363a4ac46debf1ba328e672b728af",
+          "passage": "Academic and vocational qualifications and scientific achievement provide routes to socioeconomic advancement."
+        },
+        {
+          "path": "src/content/articles/archonian-education-system.md",
+          "blob": "09e20e78d15363a4ac46debf1ba328e672b728af",
+          "passage": "Educational progression accommodates different racial maturation rates and lifespans"
+        },
+        {
+          "path": "src/content/articles/archonian-professional-qualifications.md",
+          "blob": "7595b1afae3d452bb4b5d3247001d84cf772e286",
+          "passage": "| Professional examinations | Assessment of occupational competence. |"
+        },
+        {
+          "path": "src/content/articles/archonian-professional-qualifications.md",
+          "blob": "7595b1afae3d452bb4b5d3247001d84cf772e286",
+          "passage": "| Apprenticeships | Supervised practical training in skilled trades. |"
+        },
+        {
+          "path": "src/content/articles/archonian-professional-qualifications.md",
+          "blob": "7595b1afae3d452bb4b5d3247001d84cf772e286",
+          "passage": "| Vocational institutions | Technical and occupational education. |"
+        },
+        {
+          "path": "src/content/articles/archonian-professional-qualifications.md",
+          "blob": "7595b1afae3d452bb4b5d3247001d84cf772e286",
+          "passage": "| University education | Academic and professional qualifications. |"
+        },
+        {
+          "path": "src/content/articles/archon-territories.md",
+          "blob": "8366e078beafafc6762edbb3edcfd7fae2164b5b",
+          "passage": "| [Fornstein](/Galatonia/articles/fornstein/) | National Capital Territory | Government, scholarship and national commerce |"
+        },
+        {
+          "path": "src/content/articles/archon-territories.md",
+          "blob": "8366e078beafafc6762edbb3edcfd7fae2164b5b",
+          "passage": "| [Richvern](/Galatonia/articles/richvern/) | Central heartland | Academic and professional education |"
+        },
+        {
+          "path": "src/content/articles/archonian-intergenerational-relations.md",
+          "blob": "81c0f93a7ea751984845ce6b57c6d780a399732b",
+          "passage": "A long-lived family friend may become a personal connection to earlier generations. Professional mentorship may span the entire career of a shorter-lived colleague."
+        },
+        {
+          "path": "src/content/articles/archonian-intergenerational-relations.md",
+          "blob": "81c0f93a7ea751984845ce6b57c6d780a399732b",
+          "passage": "Maturity, education, retirement and family obligations differ according to biological circumstances."
+        }
+      ]
+    },
+    {
+      "id": "EM07-D-religion",
+      "sources": [
+        {
+          "path": "src/content/articles/archonian-religion.md",
+          "blob": "48b02d5eab06bb429ba40fc4392b4d8b629281ed",
+          "passage": "The existence of surviving divine entities and the practice of Faith Magic are established features of the Known World, but neither determines an individual's religious allegiance."
+        }
+      ]
+    },
+    {
+      "id": "EM07-B-D-culture",
+      "sources": [
+        {
+          "path": "src/content/articles/archonian-cultural-traditions.md",
+          "blob": "126efe0732c5e960b0893361934de880ba0faa13",
+          "passage": "Classical, civic, industrial and regional artistic traditions coexist with diverse musical, literary and cinematic practices. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/)."
+        },
+        {
+          "path": "src/content/articles/archonian-cultural-traditions.md",
+          "blob": "126efe0732c5e960b0893361934de880ba0faa13",
+          "passage": "National civic celebrations include shared cultural exhibitions, communal dining, neighbourhood festivities and family observances while retaining local and ancestral variation. See [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/)."
+        },
+        {
+          "path": "src/content/articles/archonian-cultural-traditions.md",
+          "blob": "126efe0732c5e960b0893361934de880ba0faa13",
+          "passage": "Industrial clothing, regional cuisine and shared civilian commercial life coexist with ancestral material traditions. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Civilian Clothing and Fashion](/Galatonia/articles/archonian-civilian-clothing-and-fashion/), [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/)."
+        },
+        {
+          "path": "src/content/articles/archonian-regional-cultures.md",
+          "blob": "ef8d2d848453778217b19f9e2051718532c036aa",
+          "passage": "| Northern frontier | Forestry, frontier solidarity, military remembrance and rural traditions. |"
+        },
+        {
+          "path": "src/content/articles/archonian-regional-cultures.md",
+          "blob": "ef8d2d848453778217b19f9e2051718532c036aa",
+          "passage": "| Central heartland | Agricultural customs, historic settlements and Arkosian architectural inheritance. |"
+        },
+        {
+          "path": "src/content/articles/archonian-regional-cultures.md",
+          "blob": "ef8d2d848453778217b19f9e2051718532c036aa",
+          "passage": "| Western waterways | Merchant traditions, river communities and Misan cultural exchange. |"
+        },
+        {
+          "path": "src/content/articles/archonian-regional-cultures.md",
+          "blob": "ef8d2d848453778217b19f9e2051718532c036aa",
+          "passage": "| Eastern highlands | Industrial communities, craftsmanship and Gnomish commercial influences. |"
+        },
+        {
+          "path": "src/content/articles/archonian-regional-cultures.md",
+          "blob": "ef8d2d848453778217b19f9e2051718532c036aa",
+          "passage": "| Southern territories | Agricultural traditions and cultural exchange with Algonia and Mesomaic territories. |"
+        },
+        {
+          "path": "src/content/articles/archonian-regional-cultures.md",
+          "blob": "ef8d2d848453778217b19f9e2051718532c036aa",
+          "passage": "| Fornstein | Metropolitan culture, scholarship, administration and cosmopolitanism. |"
+        },
+        {
+          "path": "src/content/articles/archonian-regional-cultures.md",
+          "blob": "ef8d2d848453778217b19f9e2051718532c036aa",
+          "passage": "The five descriptive regions are not exclusive racial enclaves or fixed administrative subdivisions."
+        }
+      ]
+    }
+  ],
+  "paragraphCount": 120,
+  "headingCount": 58,
+  "priorParagraphCount": 119,
+  "priorHeadingCount": 55,
+  "protectedPassages": 87,
+  "artworkTargets": "unchanged",
+  "newCanon": false
+}

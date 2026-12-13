@@ -26,7 +26,7 @@ try{
  const plain=await browser.newContext({javaScriptEnabled:false,viewport:widths[0]});const page=await plain.newPage();
  assert.equal((await page.goto(origin+base+'articles/archon-sphere/')).status(),200);
  assert.equal(await page.locator('.national-exhibits-collection .national-exhibit').count(),7);
- const baseline=await semantic(page);assert.equal(baseline.filter(x=>x[0]==='P').length,119);
+ const baseline=await semantic(page);assert.equal(baseline.filter(x=>x[0]==='P').length,120);
  assert.equal(await page.locator('.national-exhibit .article-table-scroll > table').count(),6);
  const exhibits=await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>({id:n.dataset.exhibitId,text:n.textContent,links:[...n.querySelectorAll('a')].map(a=>a.getAttribute('href')),tables:[...n.querySelectorAll('table')].map(t=>t.textContent)})));
  for(const id of expected)assert.ok(exhibits.some(e=>e.id===id));

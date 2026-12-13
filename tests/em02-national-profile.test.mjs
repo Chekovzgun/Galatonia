@@ -9,7 +9,7 @@ test('EM02 pilot facts are sourced; only authorised Archon reconstruction differ
  const changes=execFileSync('git',['diff','--name-only',baseline,'--','src/content/articles/'],{encoding:'utf8'}).trim();
  assert.equal(changes,'src/content/articles/archon-sphere.md');
  assert.equal(readFileSync(new URL('../phase-viii/archon-sphere-baseline.md',import.meta.url),'utf8'),execFileSync('git',['show',baseline+':src/content/articles/archon-sphere.md'],{encoding:'utf8'}));
- assert.equal(readFileSync(new URL('../src/content/articles/archon-sphere.md',import.meta.url),'utf8'),readFileSync(new URL('../phase-viii/em04-approved-article.md',import.meta.url),'utf8'));
+ assert.equal(readFileSync(new URL('../src/content/articles/archon-sphere.md',import.meta.url),'utf8'),readFileSync(new URL('../phase-viii/em07-approved-article.md',import.meta.url),'utf8'));
  assert.deepEqual(Object.keys(nationalProfiles),['archon-sphere']);
  const profile=nationalProfiles['archon-sphere'];
  assert.equal(profile.media.length,0);

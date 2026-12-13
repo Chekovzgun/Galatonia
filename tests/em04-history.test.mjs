@@ -6,12 +6,12 @@ const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8'}).trim();
 test('EM04 exact approved history, chronology and every EM03 passage retained',()=>{
  const path='src/content/articles/archon-sphere.md',proposal='phase-viii/em04-archon-history-proposal.md',ledger='phase-viii/em04-archon-history-evidence.json',approved='phase-viii/em04-approved-article.md';
- const base=read('phase-viii/archon-sphere-reconstruction-draft.md'),current=read(path),next=read(proposal),m=JSON.parse(read(ledger));
+ const base=read('phase-viii/archon-sphere-reconstruction-draft.md'),current=read(approved),next=read(proposal),m=JSON.parse(read(ledger));
  assert.equal(git('hash-object','phase-viii/archon-sphere-reconstruction-draft.md'),'73e6f0a116972ced3354b308f963811a6e7c2e2d');
  assert.equal(git('hash-object',proposal),'cada6bcec8f415949ee53750ed6d2e5690f7f836');
  assert.equal(git('hash-object',ledger),'1d79db9111a4519b9208badf918babf435447c5e');
  assert.equal(git('hash-object',approved),'9be86adc2051b09f4cf4d4219be645361832c1d0');
- assert.equal(current,read(approved));
+ assert.equal(read(path),read('phase-viii/em07-approved-article.md'));
  const start=base.indexOf('## History\n\n'),end=base.indexOf('\n## Geography\n',start);
  assert.ok(start>=0&&end>start);
  assert.equal(base.slice(start+12,end).trim(),m.originalHistory.trim());

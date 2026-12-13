@@ -462,11 +462,19 @@ Markets, commercial streets, cafés, restaurants, department stores, public park
 
 *Further information: [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/).*
 
+### Education and professional life
+
+Education provides an important avenue of professional and socioeconomic advancement within the Sphere. Apprenticeships, vocational institutions, universities and professional examinations provide routes to qualification, while educational progression accommodates differences in racial maturation. [Fornstein](/Galatonia/articles/fornstein/) and [Richvern](/Galatonia/articles/richvern/) are established centres of academic and professional education. See [Archonian Professional Qualifications](/Galatonia/articles/archonian-professional-qualifications/).
+
+### Intergenerational relationships
+
+Differences in longevity influence professional mentorship, family continuity and intergenerational relationships. Long-lived individuals may maintain friendships across successive generations of another family, while differences in maturation and lifespan influence education, professional development and retirement.
+
 ## Religion
 
 The Sphere has no official state religion. Ancestral traditions and personal convictions coexist within its religiously plural constitutional order. Independent religious institutions may cooperate with public services; the office of Archon does not automatically confer religious leadership. See [Religion in the Archon Sphere](/Galatonia/articles/archonian-religion/), [Archonian Civilian Worship](/Galatonia/articles/archonian-civilian-worship/), [Archonian Religious Institutions](/Galatonia/articles/archonian-religious-institutions/).
 
-The Archon Sphere is a religiously plural constitutional republic with no official state religion. The existence of surviving divine entities and the practice of Faith Magic are established features of the Known World, but neither determines an individual's religious allegiance. The office of the Archon does not automatically confer religious leadership.
+The existence of surviving divine entities and the practice of Faith Magic are established features of the Known World, but neither determines an individual's religious allegiance.
 
 *Further information: [Religion in the Archon Sphere](/Galatonia/articles/archonian-religion/).*
 
@@ -486,17 +494,17 @@ Archon industry combines conventional engineering with magical applications. Its
 
 Ancestral and classical arts coexist with industrial popular culture, literature, independent journalism and organised sports. Cultural institutions include museums, libraries, performance venues and sporting associations. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Mass Media and Journalism](/Galatonia/articles/archonian-mass-media-and-journalism/), [Archonian Sports and Recreation](/Galatonia/articles/archonian-sports-and-recreation/).
 
-Classical, civic, industrial and regional artistic traditions coexist with diverse musical, literary and cinematic practices. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/).
-
-*Further information: [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/).*
+Civic, industrial and regional artistic traditions coexist with diverse musical, literary and cinematic practices. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/).
 
 National civic celebrations include shared cultural exhibitions, communal dining, neighbourhood festivities and family observances while retaining local and ancestral variation. See [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/).
-
-*Further information: [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/).*
 
 Industrial clothing, regional cuisine and shared civilian commercial life coexist with ancestral material traditions. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Civilian Clothing and Fashion](/Galatonia/articles/archonian-civilian-clothing-and-fashion/), [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/).
 
 *Further information: [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/).*
+
+### Regional cultural identities
+
+The northern frontier is associated with forestry, frontier solidarity and military remembrance; the central heartland with agricultural customs and Arkosian architectural inheritance. Merchant traditions, river communities and Misan cultural exchange characterise the western waterways, while engineering, industrial communities and craftsmanship distinguish the eastern highlands. The southern territories combine agricultural traditions with cultural exchange through Algonian and Mesomaic connections. Fornstein is a metropolitan centre of scholarship, administration and cosmopolitan culture. These regional identities are descriptive rather than exclusive racial or administrative divisions. See [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).
 
 ## National identity and heritage
 
