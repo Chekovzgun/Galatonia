@@ -41,31 +41,40 @@ async function checkGuide(page,id){
 // Settle the real page before capturing the guide. Lazy artwork above the
 // guide can change document offsets when Playwright scrolls it into view.
 async function captureGuide(page,box,file){
+ await page.bringToFront();
  await page.evaluate(async()=>{
   const images=[...document.querySelectorAll('img')];
   for(const image of images)image.loading='eager';
   await Promise.all(images.map(image=>image.decode()));
   await document.fonts.ready;
  });
- await box.scrollIntoViewIfNeeded();
- const geometry=()=>box.evaluate(async n=>{
-  const position=()=>{const r=n.getBoundingClientRect();return [r.x+scrollX,r.y+scrollY,r.width,r.height];};
-  let previous=position(),stable=0;
+ // Host-side sampling works even when a comparison page disables JavaScript
+ // and Chromium does not dispatch requestAnimationFrame callbacks in that tab.
+ const position=()=>box.evaluate(n=>{const r=n.getBoundingClientRect();return [r.x+scrollX,r.y+scrollY,r.width,r.height];});
+ async function geometry(){
+  let previous=await position(),stable=0;
   for(let i=0;i<120;i++){
-   await new Promise(resolve=>requestAnimationFrame(resolve));
-   const current=position();
+   await new Promise(resolve=>setTimeout(resolve,50));
+   const current=await position();
    if(current.every((x,j)=>Math.abs(x-previous[j])<0.25)){stable++;if(stable>=5)return current;}
    else stable=0;
    previous=current;
   }
   throw new Error('historical reference guide layout did not settle');
- });
+ }
+ await box.scrollIntoViewIfNeeded();
  const before=await geometry();
  assert.ok(before[2]>0&&before[3]>0,'guide capture dimensions');
- await box.screenshot({path:resolve(output,file),animations:'disabled'});
+ // Capture the exact settled document rectangle rather than a locator
+ // screenshot which can compute an obsolete scroll-relative offset.
+ const [x,y,w,h]=before;
+ const clip={x:Math.floor(x),y:Math.floor(y),width:Math.ceil(x+w)-Math.floor(x),height:Math.ceil(y+h)-Math.floor(y)};
+ const png=await page.screenshot({path:resolve(output,file),clip,fullPage:true,animations:'disabled'});
+ assert.equal(png.readUInt32BE(16),clip.width,'guide screenshot width');
+ assert.equal(png.readUInt32BE(20),clip.height,'guide screenshot height');
  const after=await geometry();
  assert.ok(after.every((x,i)=>Math.abs(x-before[i])<0.25),'guide document geometry changed during capture');
- return {documentBox:before};
+ return {documentBox:before,clip};
 }
 const widths=[{width:1440,height:1000},{width:1024,height:768},{width:768,height:1024},{width:390,height:844},{width:320,height:720}];
 const state=page=>page.evaluate(()=>{
