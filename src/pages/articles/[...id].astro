@@ -3,6 +3,8 @@ import { getCollection, render } from 'astro:content';
 import Site from '../../layouts/Site.astro';
 import NationalProfile from '../../components/NationalProfile.astro';
 import NationalExhibits from '../../components/NationalExhibits.astro';
+import ContextualArtwork from '../../components/ContextualArtwork.astro';
+import { artworkByArticle } from '../../lib/em06-artwork.mjs';
 import { nationalExhibits } from '../../lib/national-exhibits.mjs';
 import { nationalProfiles } from '../../lib/national-profiles.mjs';
 import { planArticleLead, presentationPilots } from '../../lib/article-presentation.mjs';
@@ -36,6 +38,8 @@ if (groupedRelated.reduce((count, group) => count + group.articles.length, 0) !=
 const leadPlan = planArticleLead(data.summary, entry.body, presentationPilots.includes(entry.id));
 const visualReferences = visualCollections.filter(collection => collection.articles.includes(entry.id));
 const { Content, headings } = await render(entry);
+const artwork = artworkByArticle[entry.id];
+if (artwork) for (const item of artwork) if (!headings.some(h=>h.slug===item.target)) throw new Error('Unresolved artwork section: '+entry.id+' '+item.target);
 const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3 || (entry.id === 'archon-armed-forces' && heading.depth === 4));
 const section = sections.find(section => section.slug === data.section)!;
 const facts = Object.entries(data.infobox ?? {});
@@ -72,6 +76,7 @@ const hasSide = Boolean(data.figure || facts.length);
     <div class="article-body">
       <div class="prose"><Content /></div>
       {nationalExhibits[entry.id] && <NationalExhibits exhibits={nationalExhibits[entry.id]} />}
+      {artwork && <ContextualArtwork artwork={artwork} />}
       {visualReferences.length > 0 && <section class="article-reference-section" aria-labelledby="visual-references-heading" data-pagefind-ignore="all">
         <h2 id="visual-references-heading">Visual archives</h2>
         <p>Related collections in the visual archives.</p>
@@ -307,6 +312,29 @@ const hasSide = Boolean(data.figure || facts.length);
     }
     if(!exhibitCollection.querySelector('[data-exhibit-id]'))exhibitCollection.remove();
     document.querySelector('.article-layout')?.setAttribute('data-exhibits-ready','true');
+  }
+
+  // EM06: distribute verified figures without editing original Markdown or removing the no-JS fallback.
+  const artworkCollection=document.querySelector<HTMLElement>('.contextual-artwork-collection');
+  if(artworkCollection){
+    for(const figure of Array.from(artworkCollection.querySelectorAll<HTMLElement>('[data-artwork-id]'))){
+      const heading=document.getElementById(figure.dataset.artworkTarget||'');
+      const panel=heading?.closest<HTMLDetailsElement>('details.article-section');
+      const body=panel?.querySelector<HTMLElement>(':scope > .article-section-content');
+      if(!heading||!body)continue;
+      if(heading.tagName==='H2'){
+        const sub=Array.from(body.children).find(n=>/^H[3-6]$/.test(n.tagName));
+        if(sub)sub.before(figure);else body.append(figure);
+      }else{
+        let next=heading.nextElementSibling;
+        while(next&&!/^H[1-3]$/.test(next.tagName))next=next.nextElementSibling;
+        if(next)next.before(figure);else body.append(figure);
+      }
+    }
+    if(!artworkCollection.querySelector('[data-artwork-id]')){
+      artworkCollection.remove();
+      document.querySelector('.article-layout')?.setAttribute('data-artwork-ready','true');
+    }
   }
 
   // UX04: preserve every fact and table row, progressively disclose only lengthy panels.

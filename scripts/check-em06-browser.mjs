@@ -1,0 +1,72 @@
+// EM06 exact rendered image coverage, including no-script fallback.
+import assert from 'node:assert/strict';
+import { createServer } from 'node:http';
+import { readFile, stat, mkdir, writeFile } from 'node:fs/promises';
+import { resolve, extname, sep } from 'node:path';
+import { chromium } from 'playwright';
+import { artworkByArticle, artworkAssets } from '../src/lib/em06-artwork.mjs';
+const root=resolve('dist'),out=resolve('qa-em06'),base='/Galatonia/';
+await mkdir(out,{recursive:true});
+const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.mjs':'text/javascript','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.svg':'image/svg+xml','.woff2':'font/woff2','.json':'application/json'};
+const server=createServer(async(req,res)=>{
+ try{
+  const u=new URL(req.url,'http://localhost');if(!u.pathname.startsWith(base))return res.writeHead(404).end();
+  let file=resolve(root,decodeURIComponent(u.pathname.slice(base.length)));
+  if(file!==root&&!file.startsWith(root+sep))return res.writeHead(403).end();
+  if((await stat(file)).isDirectory())file=resolve(file,'index.html');
+  res.writeHead(200,{'Content-Type':mime[extname(file)]||'application/octet-stream'}).end(await readFile(file));
+ }catch{res.writeHead(404).end();}
+});
+await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
+const origin='http://127.0.0.1:'+server.address().port+base;
+const browser=await chromium.launch({headless:true});
+const rows=[];
+try{
+ for(const name of Object.keys(artworkAssets)){
+  const response=await fetch(origin+'em06/'+name);assert.equal(response.status,200);
+  assert.equal((await response.arrayBuffer()).byteLength,artworkAssets[name].bytes);
+ }
+ for(const width of [1440,390])for(const theme of ['light','dark']){
+  const context=await browser.newContext({viewport:{width,height:900},colorScheme:theme,deviceScaleFactor:1});
+  await context.addInitScript(t=>localStorage.setItem('galatonia-theme',t),theme);
+  const page=await context.newPage();
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  for(const [id,figures] of Object.entries(artworkByArticle)){
+   errors.length=0;await page.goto(origin+'articles/'+id+'/');
+   await page.locator('.article-layout[data-artwork-ready="true"]').waitFor();
+   assert.equal(await page.locator('[data-artwork-id]').count(),figures.length);
+   for(const item of figures){
+    const figure=page.locator('[data-artwork-id="'+item.id+'"]');
+    await figure.evaluate(f=>{const panel=f.closest('details.article-section');if(panel)panel.open=true;});
+    await figure.scrollIntoViewIfNeeded();
+    await figure.locator('img').evaluate(async img=>{await img.decode();});
+    const info=await figure.evaluate(f=>{
+     const heading=document.getElementById(f.dataset.artworkTarget),panel=f.closest('details.article-section'),img=f.querySelector('img'),r=f.getBoundingClientRect();
+     return {target:!!heading&&heading.closest('details.article-section')===panel&&!!panel,caption:f.querySelector('figcaption').textContent.trim(),alt:img.alt,width:img.naturalWidth,left:r.left,right:r.right,doc:document.documentElement.scrollWidth};
+    });
+    assert(info.target&&info.caption.includes(item.caption)&&info.alt===item.alt&&info.width>0,id+' '+item.id);
+    assert(info.left>=-1&&info.right<=width+1&&info.doc<=width+2,'Artwork containment '+id+' '+width);
+    const file=id+'-'+item.id+'-'+width+'-'+theme+'.png';
+    await figure.screenshot({path:resolve(out,file),animations:'disabled'});
+    rows.push({id,asset:item.id,width,theme,file,target:item.target});
+   }
+   assert.deepEqual(errors,[]);
+  }
+  await page.goto(origin+'articles/galatonia/');assert.equal(await page.locator('[data-artwork-id]').count(),0);
+  await context.close();
+ }
+ const nojs=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
+ const p=await nojs.newPage();
+ for(const [id,figures] of Object.entries(artworkByArticle)){
+  await p.goto(origin+'articles/'+id+'/');
+  assert.equal(await p.locator('.contextual-artwork-collection [data-artwork-id]').count(),figures.length);
+  for(const item of figures){
+   const f=p.locator('[data-artwork-id="'+item.id+'"]');
+   await f.scrollIntoViewIfNeeded();await f.locator('img').evaluate(img=>img.decode());
+   assert.equal(await f.locator('.contextual-artwork-context a').getAttribute('href'),'#'+item.target);
+  }
+ }
+ await nojs.close();
+ assert.equal(rows.length,84);
+ await writeFile(resolve(out,'manifest.json'),JSON.stringify({placements:21,articles:14,derivatives:30,screenshots:rows.length,noJavaScript:'passed',rows},null,2)+'\n');
+}finally{await browser.close();await new Promise(ok=>server.close(ok));}
