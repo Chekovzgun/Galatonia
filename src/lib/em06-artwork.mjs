@@ -127,7 +127,8 @@ for(const r of finalRegister.records){
  assert(/^[a-z0-9-]+$/.test(r.article)&&/^[a-z0-9-]+$/.test(r.target));
  assert(r.caption?.trim()&&r.alt?.trim());
  assert.equal(r.derivatives.length,2);
- assert.deepEqual(r.derivatives.map(d=>d.width).sort((a,b)=>a-b),[720,1440]);
+ assert(Number.isSafeInteger(r.width)&&r.width>720&&Number.isSafeInteger(r.height)&&r.height>0,'Valid master dimensions');
+ assert.deepEqual(r.derivatives.map(d=>d.width).sort((a,b)=>a-b),[720,Math.min(1440,r.width)],'Responsive widths, without upscaling '+r.id);
  for(const d of r.derivatives){
   assert.equal(d.path,'derivatives/'+r.id.toLowerCase()+'-'+d.width+'w.webp');
   assert(!usedFinal.has(d.path)&&!files.has(d.path));

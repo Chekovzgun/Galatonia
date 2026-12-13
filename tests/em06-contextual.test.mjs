@@ -8,6 +8,11 @@ test('EM06 contextual roster, frozen source, no archive-only derivatives',()=>{
  assert.equal(artworkByArticle['archon-sphere'].length,7);
  assert.equal(Object.values(artworkByArticle).flat().length,39);
  assert.equal(Object.keys(artworkAssets).length,66);
+ for(const id of ['EM06-M054','EM06-M056','EM06-M057','EM06-M058']){
+  const figure=Object.values(artworkByArticle).flat().find(f=>f.id===id);
+  assert(figure,id+' portrait retained');
+  assert.deepEqual(figure.derivatives.map(d=>[d.width,d.height]),[[720,960],[1086,1448]],id+' original-resolution portrait retained');
+ }
  assert.equal(new Set(Object.values(artworkByArticle).flat().map(f=>f.id)).size,33);
  assert.equal(artworkByArticle['archon-sphere'].find(f=>f.id==='EM06-M082').title,'Municipal waterworks');
  assert.equal(artworkByArticle['archon-military-training-and-education'].find(f=>f.id==='EM06-M097').title,'Recruit familiarisation');
