@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "package": "EM08.1",
+  "baselineCommit": "1eb5b2276a50fbc9589d5b5b37ea67d79d6b78ba",
+  "source": {
+    "path": "src/content/articles/archon-sphere.md",
+    "blob": "1975bac6e4607192782ed5b48e20666131fd29d0"
+  },
+  "groups": [
+    {
+      "title": "Arkosian origins and imperial government",
+      "links": [
+        {
+          "id": "pre-imperial-arkos",
+          "label": "Pre-imperial Arkos",
+          "href": "/Galatonia/articles/pre-imperial-arkos/",
+          "path": "src/content/articles/pre-imperial-arkos.md",
+          "blob": "1d1701febc14b1f5cf5ac590fa1012801656157e",
+          "passage": "[pre-imperial history](/Galatonia/articles/pre-imperial-arkos/)"
+        },
+        {
+          "id": "twelve-founding-clans",
+          "label": "Twelve Great Clans",
+          "href": "/Galatonia/articles/twelve-founding-clans/",
+          "path": "src/content/articles/twelve-founding-clans.md",
+          "blob": "0fad854a689b1b44ff8f6d4c624ca4d0c331ce34",
+          "passage": "[Twelve Great Clans](/Galatonia/articles/twelve-founding-clans/)"
+        },
+        {
+          "id": "veyrath-system",
+          "label": "Veyrath System",
+          "href": "/Galatonia/articles/veyrath-system/",
+          "path": "src/content/articles/veyrath-system.md",
+          "blob": "096e9c687cb634ba0c6f45263ef86b00943ef1ad",
+          "passage": "[Veyrath System](/Galatonia/articles/veyrath-system/)"
+        },
+        {
+          "id": "government-of-arkos",
+          "label": "Government of Arkos",
+          "href": "/Galatonia/articles/government-of-arkos/",
+          "path": "src/content/articles/government-of-arkos.md",
+          "blob": "487703beb6d92f4e8608f8d68c7d5656fd5bdadd",
+          "passage": "[government of the Arkos Empire](/Galatonia/articles/government-of-arkos/)"
+        },
+        {
+          "id": "arkosian-settlements-and-urban-society",
+          "label": "Arkosian Settlements and Urban Society",
+          "href": "/Galatonia/articles/arkosian-settlements-and-urban-society/",
+          "path": "src/content/articles/arkosian-settlements-and-urban-society.md",
+          "blob": "b755f0b46f4544b0ef001138c10447af0db67886",
+          "passage": "[Arkosian urbanisation](/Galatonia/articles/arkosian-settlements-and-urban-society/)"
+        }
+      ]
+    },
+    {
+      "title": "Civil wars and constitutional transformation",
+      "links": [
+        {
+          "id": "first-arkos-civil-war",
+          "label": "First Arkos Civil War",
+          "href": "/Galatonia/articles/first-arkos-civil-war/",
+          "path": "src/content/articles/first-arkos-civil-war.md",
+          "blob": "ec5625231a2f4baedfb001840727a6ec055a3e2a",
+          "passage": "[First Arkos Civil War](/Galatonia/articles/first-arkos-civil-war/)"
+        },
+        {
+          "id": "second-arkos-civil-war",
+          "label": "Second Arkos Civil War",
+          "href": "/Galatonia/articles/second-arkos-civil-war/",
+          "path": "src/content/articles/second-arkos-civil-war.md",
+          "blob": "b519f9106e35507b0f1bdaefee1e6441a3920802",
+          "passage": "[Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/)"
+        },
+        {
+          "id": "third-arkos-civil-war",
+          "label": "Third Arkos Civil War",
+          "href": "/Galatonia/articles/third-arkos-civil-war/",
+          "path": "src/content/articles/third-arkos-civil-war.md",
+          "blob": "11bfa51e21c986876e79bfcd8ffc3825977ff169",
+          "passage": "[Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/)"
+        },
+        {
+          "id": "great-settlement",
+          "label": "Great Settlement",
+          "href": "/Galatonia/articles/great-settlement/",
+          "path": "src/content/articles/great-settlement.md",
+          "blob": "45fc93a59c3105aeabe7ca3f436b38dc529686ae",
+          "passage": "[Great Settlement](/Galatonia/articles/great-settlement/)"
+        },
+        {
+          "id": "tekan",
+          "label": "Tekan",
+          "href": "/Galatonia/articles/tekan/",
+          "path": "src/content/articles/tekan.md",
+          "blob": "6ee661c77a28620bfd5d1ef79128bdaaf41a0ea5",
+          "passage": "[Tekan](/Galatonia/articles/tekan/)"
+        },
+        {
+          "id": "postwar-fate-of-the-great-clans",
+          "label": "Postwar Fate of the Great Clans",
+          "href": "/Galatonia/articles/postwar-fate-of-the-great-clans/",
+          "path": "src/content/articles/postwar-fate-of-the-great-clans.md",
+          "blob": "26ae2facf92fa152b014a54ee561afd7ecb87682",
+          "passage": "[postwar fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/)"
+        },
+        {
+          "id": "algonian-tri-city-kingdom",
+          "label": "Algonian Tri-City Kingdom",
+          "href": "/Galatonia/articles/algonian-tri-city-kingdom/",
+          "path": "src/content/articles/algonian-tri-city-kingdom.md",
+          "blob": "9d3e77684d97fbebbc31a1d65d1d7f7f2663bedb",
+          "passage": "[Algonian Tri-City Kingdom](/Galatonia/articles/algonian-tri-city-kingdom/)"
+        }
+      ]
+    },
+    {
+      "title": "Industrialisation and continental rivalry",
+      "links": [
+        {
+          "id": "chronology",
+          "label": "Master chronology",
+          "href": "/Galatonia/history/",
+          "path": "src/data/timeline.json",
+          "blob": "76b205bb4cc583c5b051d2530cda2354e21fa428",
+          "eventIds": [
+            "event-082",
+            "event-100",
+            "event-110",
+            "event-113",
+            "event-114",
+            "event-115",
+            "event-116",
+            "event-117",
+            "event-126",
+            "event-131",
+            "event-135",
+            "event-140",
+            "event-141",
+            "event-163",
+            "event-165",
+            "event-167",
+            "event-170",
+            "event-174",
+            "event-175",
+            "event-177",
+            "event-180",
+            "event-184",
+            "event-190",
+            "event-195"
+          ]
+        },
+        {
+          "id": "first-loretician-archon-war",
+          "label": "First Loretician–Archon War",
+          "href": "/Galatonia/articles/first-loretician-archon-war/",
+          "path": "src/content/articles/first-loretician-archon-war.md",
+          "blob": "71f409475933d537a411cb2fff20fc68e2cd692a",
+          "passage": "[First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/)"
+        },
+        {
+          "id": "second-loretician-archon-war",
+          "label": "Second Loretician–Archon War",
+          "href": "/Galatonia/articles/second-loretician-archon-war/",
+          "path": "src/content/articles/second-loretician-archon-war.md",
+          "blob": "a5b30d858db06554662c8d76e352b36a9191f4a5",
+          "passage": "[Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/)"
+        }
+      ]
+    },
+    {
+      "title": "Institutions and historical biographies",
+      "links": [
+        {
+          "id": "fornstein",
+          "label": "Fornstein",
+          "href": "/Galatonia/articles/fornstein/",
+          "path": "src/content/articles/fornstein.md",
+          "blob": "5855bf4b0c85bb0bb23e632e3758ba06ddb1ae2a",
+          "passage": "[capital of Fornstein](/Galatonia/articles/fornstein/)"
+        },
+        {
+          "id": "arkosian-imperial-civil-service",
+          "label": "Arkosian Imperial Civil Service",
+          "href": "/Galatonia/articles/arkosian-imperial-civil-service/",
+          "path": "src/content/articles/arkosian-imperial-civil-service.md",
+          "blob": "b6b3fa4db5419883e899c06a911df43bb7b0d47a",
+          "passage": "[Arkosian imperial civil service](/Galatonia/articles/arkosian-imperial-civil-service/)"
+        },
+        {
+          "id": "lorraine-voltrune",
+          "label": "Lorraine Voltrune",
+          "href": "/Galatonia/articles/lorraine-voltrune/",
+          "path": "src/content/articles/lorraine-voltrune.md",
+          "blob": "3acc95bff40979bc7868b017adb223976a63eeaf",
+          "passage": "[Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/)"
+        }
+      ]
+    }
+  ],
+  "scope": "Existing historical accounts and chronology, not primary archival documents. All seventeen existing supporting article destinations plus the master chronology. No new historical facts."
+}

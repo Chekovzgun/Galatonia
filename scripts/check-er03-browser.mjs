@@ -4,6 +4,7 @@ import { createServer } from 'node:http';
 import { readFile, stat, mkdir, writeFile } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
 import { chromium } from 'playwright';
+import { guide, provenanceInventory } from './em08-provenance-inventory.mjs';
 import { presentationPilots } from '../src/lib/article-presentation.mjs';
 const output=resolve('qa-er03'); await mkdir(output,{recursive:true});
 const base='/Galatonia/';
@@ -24,6 +25,19 @@ async function serve(dir){
 const baseline=await serve(process.argv[2]);const candidate=await serve('dist');
 const browser=await chromium.launch({headless:true});
 const rows=[];
+const em08Rows=[];
+const em08Inventory=provenanceInventory();
+const guideExpected=guide.groups.map(g=>({title:g.title,links:g.links.map(l=>[l.label,l.href])}));
+async function checkGuide(page,id){
+ const box=page.locator('.article-body > #historical-reference-guide');
+ assert.equal(await box.count(),id==='archon-sphere'?1:0,id+' guide scope');
+ if(id!=='archon-sphere')return box;
+ assert.equal(await page.locator('.prose #historical-reference-guide').count(),0,'supplemental guide outside original prose');
+ assert.ok(await box.isVisible());
+ assert.deepEqual(await box.locator('.historical-reference-group').evaluateAll(nodes=>nodes.map(n=>({title:n.querySelector('h3').textContent.trim(),links:[...n.querySelectorAll('a')].map(a=>[a.textContent.trim(),a.getAttribute('href')])}))),guideExpected);
+ assert.ok(await box.evaluate(n=>{const r=n.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&n.scrollWidth<=n.clientWidth+2&&[...n.querySelectorAll('a')].every(a=>{const q=a.getBoundingClientRect();return q.width>0&&q.left>=r.left-1&&q.right<=r.right+1;});}),'guide containment and visible destinations');
+ return box;
+}
 const widths=[{width:1440,height:1000},{width:1024,height:768},{width:768,height:1024},{width:390,height:844},{width:320,height:720}];
 const state=page=>page.evaluate(()=>{
  const norm=s=>(s||'').replace(/\s+/g,' ').trim();
@@ -76,6 +90,8 @@ try{
   assert.ok(y.leadVisible&&y.lead.includes(x.lead),id+' summary lost');
   if(y.mode!=='summary'){assert.equal(y.opening,x.firstParagraph,id+' opening changed');assert.ok(y.originalOpeningHidden,id+' duplicate opening visible');}
   else assert.equal(y.originalOpeningHidden,false,id+' original paragraph hidden');
+  const guideBox=await checkGuide(b,id);
+  if(id==='archon-sphere'){const file='em08-nojs-1440.png';await guideBox.screenshot({path:resolve(output,file),animations:'disabled'});em08Rows.push({viewport:1440,theme:'default',javascript:false,file});}
   await a.close();await b.close();
  }
  await nojs.close();
@@ -96,10 +112,19 @@ try{
    const file=version+'-'+viewport.width+'-'+theme+'-'+id+'.png';
    await page.screenshot({path:resolve(output,file),animations:'disabled'});
    rows.push({id,version,viewport:viewport.width,theme,mode:s.mode,file});
+   if(version==='after'){
+    const guideBox=await checkGuide(page,id);
+    if(id==='archon-sphere'){const file='em08-'+viewport.width+'-'+theme+'.png';await guideBox.screenshot({path:resolve(output,file),animations:'disabled'});em08Rows.push({viewport:viewport.width,theme,javascript:true,file});}
+   }
   }
   await context.close();
  }
  await writeFile(resolve(output,'manifest.json'),JSON.stringify({pilotCount:presentationPilots.length,viewportCount:5,themeCount:2,screenshotCount:rows.length,semanticChecks:'passed',rows},null,2));
+ // Verify scope throughout the generated corpus, not only the ten presentation pilots.
+ for(const id of em08Inventory.articleIds){const html=await readFile(resolve('dist','articles',id,'index.html'),'utf8');assert.equal(html.split('id="historical-reference-guide"').length-1,id==='archon-sphere'?1:0,id+' static guide scope');}
+ assert.equal(em08Rows.length,11);
+ await writeFile(resolve(output,'em08-manifest.json'),JSON.stringify({article:'archon-sphere',groups:4,links:18,screenshotCount:11,noJavaScript:'passed',rows:em08Rows},null,2));
+ await writeFile(resolve(output,'em08-provenance-inventory.json'),JSON.stringify(em08Inventory,null,2));
  console.log('ER03 visual pilots: '+JSON.stringify({articles:presentationPilots.length,screenshots:rows.length,viewports:5,themes:2,noJavaScriptSemanticComparison:'passed'}));
 
  // Phase VII: capture individually edited cohort pages in both reading themes

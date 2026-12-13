@@ -4,6 +4,7 @@ import Site from '../../layouts/Site.astro';
 import NationalProfile from '../../components/NationalProfile.astro';
 import NationalExhibits from '../../components/NationalExhibits.astro';
 import ContextualArtwork from '../../components/ContextualArtwork.astro';
+import HistoricalReferenceGuide from '../../components/HistoricalReferenceGuide.astro';
 import { artworkByArticle } from '../../lib/em06-artwork.mjs';
 import { nationalExhibits } from '../../lib/national-exhibits.mjs';
 import { nationalProfiles } from '../../lib/national-profiles.mjs';
@@ -77,6 +78,7 @@ const hasSide = Boolean(data.figure || facts.length);
       <div class="prose"><Content /></div>
       {nationalExhibits[entry.id] && <NationalExhibits exhibits={nationalExhibits[entry.id]} />}
       {artwork && <ContextualArtwork artwork={artwork} />}
+      {entry.id === 'archon-sphere' && <HistoricalReferenceGuide />}
       {visualReferences.length > 0 && <section class="article-reference-section" aria-labelledby="visual-references-heading" data-pagefind-ignore="all">
         <h2 id="visual-references-heading">Visual archives</h2>
         <p>Related collections in the visual archives.</p>
