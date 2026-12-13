@@ -5,16 +5,33 @@ import { resolve } from 'node:path';
 
 const routes = ['archon-sphere','age-of-catastrophe','aux-computer'];
 const viewports = [{width:320,height:720},{width:390,height:844},{width:768,height:1024},{width:1440,height:1000}];
-const semantic = page => page.locator('.article-body .prose').evaluate(original => {
+import { artworkByArticle } from '../src/lib/em06-artwork.mjs';
+const semantic = async (page,id) => {
+ const expected=(artworkByArticle[id]??[]).map(f=>({id:f.id,target:f.target,caption:f.caption,alt:f.alt,large:'/Galatonia/em06/'+f.derivatives[1].path.split('/').at(-1)}));
+ const actual=await page.locator('.article-body .prose figure.contextual-artwork[data-artwork-id]').evaluateAll(nodes=>nodes.map(f=>({
+  id:f.dataset.artworkId,target:f.dataset.artworkTarget,caption:f.querySelector('figcaption')?.childNodes[0]?.textContent?.trim(),alt:f.querySelector('img')?.alt,large:f.querySelector(':scope > a')?.getAttribute('href'),
+  nestedOriginalContent:!!f.querySelector('p,h1,h2,h3,h4,h5,h6,table'),links:[...f.querySelectorAll('a')].map(a=>a.getAttribute('href'))
+ })));
+ if(await page.locator('.article-layout[data-artwork-ready="true"]').count()){
+  assert.deepEqual(actual.map(({nestedOriginalContent,links,...f})=>f).sort((x,y)=>x.id.localeCompare(y.id)),expected.sort((x,y)=>x.id.localeCompare(y.id)),id+' exact supplemental figure roster');
+  for(const f of actual){
+   assert.equal(f.nestedOriginalContent,false,id+' no original content inside supplement');
+   assert.deepEqual(f.links,[f.large,'#'+f.target],id+' exact additional figure links');
+  }
+ }else assert.deepEqual(actual,[],id+' no supplemental figures in original prose without enhancement');
+ return page.locator('.article-body .prose').evaluate((original,approvedIds) => {
   // EM05 preserves source semantics independently of its supplemental references.
   const prose=original.cloneNode(true);
   if(original.closest('[data-national-profile="archon-sphere"]'))prose.querySelectorAll('.national-exhibit[data-exhibit-id]').forEach(n=>n.remove());
+  // Only independently verified EM06 figures are outside the original semantic comparison.
+  for(const f of prose.querySelectorAll('figure.contextual-artwork[data-artwork-id]'))if(approvedIds.includes(f.dataset.artworkId))f.remove();
   return ({
   paragraphs: Array.from(prose.querySelectorAll('p:not(.article-table-hint)'), n=>n.textContent),
   headings: Array.from(prose.querySelectorAll('h2,h3,h4,h5,h6'), n=>[n.tagName,n.id,n.textContent]),
   tables: Array.from(prose.querySelectorAll('table'), n=>n.textContent),
   links: Array.from(prose.querySelectorAll('a'), n=>[n.textContent,n.getAttribute('href')]),
-});});
+});},expected.map(f=>f.id));
+};
 export async function checkER11Typography(browser,origin,base) {
   const dir = resolve('qa-reading','er11-typography');
   await mkdir(dir,{recursive:true});
@@ -24,7 +41,7 @@ export async function checkER11Typography(browser,origin,base) {
     const page=await nojs.newPage();
     for(const id of routes) {
       assert.equal((await page.goto(origin+base+'articles/'+id+'/')).status(),200);
-      const original=await semantic(page);
+      const original=await semantic(page,id);
       assert.ok(original.paragraphs.length>0&&original.headings.length>0,id+' no-JS content');
       baseline.set(id,original);
     }
@@ -44,7 +61,7 @@ export async function checkER11Typography(browser,origin,base) {
         await page.locator('.article-layout[data-references-ready="true"]').waitFor();
         await page.evaluate(()=>document.fonts.ready);
         await page.locator('details.article-section,details.article-long-table').evaluateAll(nodes=>nodes.forEach(n=>n.open=true));
-        assert.deepEqual(await semantic(page),baseline.get(id),prefix+' original paragraphs, headings, links and tables retained');
+        assert.deepEqual(await semantic(page,id),baseline.get(id),prefix+' original paragraphs, headings, links and tables retained');
         const metrics=await page.evaluate(()=>{
           const prose=document.querySelector('.article-body .prose'),ps=getComputedStyle(prose);
           const paragraphs=Array.from(prose.querySelectorAll(':scope > p:not(.article-hatnote):not(.article-table-hint), .article-section-content > p:not(.article-hatnote):not(.article-table-hint)')).filter(n=>n.getClientRects().length);

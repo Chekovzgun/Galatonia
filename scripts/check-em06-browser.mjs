@@ -4,6 +4,7 @@ import { createServer } from 'node:http';
 import { readFile, stat, mkdir, writeFile } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
 import { chromium } from 'playwright';
+import { createHash } from 'node:crypto';
 import { artworkByArticle, artworkAssets } from '../src/lib/em06-artwork.mjs';
 const root=resolve('dist'),out=resolve('qa-em06'),base='/Galatonia/';
 await mkdir(out,{recursive:true});
@@ -24,7 +25,9 @@ const rows=[];
 try{
  for(const name of Object.keys(artworkAssets)){
   const response=await fetch(origin+'em06/'+name);assert.equal(response.status,200);
-  assert.equal((await response.arrayBuffer()).byteLength,artworkAssets[name].bytes);
+  const bytes=Buffer.from(await response.arrayBuffer());
+  assert.equal(bytes.length,artworkAssets[name].bytes);
+  assert.equal(createHash('sha256').update(bytes).digest('hex'),artworkAssets[name].sha256);
  }
  for(const width of [1440,390])for(const theme of ['light','dark']){
   const context=await browser.newContext({viewport:{width,height:900},colorScheme:theme,deviceScaleFactor:1});
@@ -42,7 +45,10 @@ try{
     await figure.locator('img').evaluate(async img=>{await img.decode();});
     const info=await figure.evaluate(f=>{
      const heading=document.getElementById(f.dataset.artworkTarget),panel=f.closest('details.article-section'),img=f.querySelector('img'),r=f.getBoundingClientRect();
-     return {target:!!heading&&heading.closest('details.article-section')===panel&&!!panel,caption:f.querySelector('figcaption').textContent.trim(),alt:img.alt,width:img.naturalWidth,left:r.left,right:r.right,doc:document.documentElement.scrollWidth};
+     const body=panel?.querySelector(':scope > .article-section-content');
+     const previous=[...body?.children??[]].slice(0,[...body?.children??[]].indexOf(f)).filter(n=>/^H[3-6]$/.test(n.tagName)).at(-1);
+     const correctSubsection=heading?.tagName==='H2'?!previous:previous===heading;
+     return {target:!!heading&&heading.closest('details.article-section')===panel&&!!panel&&correctSubsection,caption:f.querySelector('figcaption').textContent.trim(),alt:img.alt,width:img.naturalWidth,left:r.left,right:r.right,doc:document.documentElement.scrollWidth};
     });
     assert(info.target&&info.caption.includes(item.caption)&&info.alt===item.alt&&info.width>0,id+' '+item.id);
     assert(info.left>=-1&&info.right<=width+1&&info.doc<=width+2,'Artwork containment '+id+' '+width);
