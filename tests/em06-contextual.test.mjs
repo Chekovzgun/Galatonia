@@ -4,10 +4,14 @@ import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { artworkByArticle, artworkAssets, artworkBytes } from '../src/lib/em06-artwork.mjs';
 test('EM06 contextual roster, frozen source, no archive-only derivatives',()=>{
- assert.equal(Object.keys(artworkByArticle).length,14);
- assert.equal(artworkByArticle['archon-sphere'].length,6);
- assert.equal(Object.values(artworkByArticle).flat().length,21);
- assert.equal(Object.keys(artworkAssets).length,30);
+ assert.equal(Object.keys(artworkByArticle).length,30);
+ assert.equal(artworkByArticle['archon-sphere'].length,7);
+ assert.equal(Object.values(artworkByArticle).flat().length,39);
+ assert.equal(Object.keys(artworkAssets).length,66);
+ assert.equal(new Set(Object.values(artworkByArticle).flat().map(f=>f.id)).size,33);
+ assert.equal(artworkByArticle['archon-sphere'].find(f=>f.id==='EM06-M082').title,'Municipal waterworks');
+ assert.equal(artworkByArticle['archon-military-training-and-education'].find(f=>f.id==='EM06-M097').title,'Recruit familiarisation');
+ assert.deepEqual(artworkByArticle['archonian-everyday-life'].map(f=>f.id).sort(),['EM06-M021','EM06-M084']);
  assert.equal(execFileSync('git',['diff','--name-only','0b448037aeee91d5e294a98e1c04dd38bdbfbc89','--','src/content/articles/','src/data/','public/','sources/'],{encoding:'utf8'}).trim(),'');
  for(const [id,figures] of Object.entries(artworkByArticle)){
   const text=readFileSync('src/content/articles/'+id+'.md','utf8');

@@ -13,7 +13,7 @@ const manifest='6dd14c5f537c4b758f942e56cb10e992dcef588741e36aefae54950c93d6272b
 const evidence='5b2c8a5e7d4a6b41e8b73625ca79510ab9f24b1226bb372938e6e5239b655080';
 const baseline='1a15e938b3ef5abb8ed18bb6a2d40dc17bee4d89';
 // The three frozen transport ZIPs use stored entries only; fail closed on any other format.
-function collect(bytes,files){
+function collect(bytes,files,prefix='artwork-staging'){
  let p=0; const names=[];
  while(p+30<=bytes.length&&bytes.readUInt32LE(p)===0x04034b50){
   assert.equal(bytes.readUInt16LE(p+6),0,'ZIP flags');
@@ -22,7 +22,7 @@ function collect(bytes,files){
   const n=bytes.readUInt16LE(p+26),x=bytes.readUInt16LE(p+28),start=p+30+n+x;
   assert.ok(start+size<=bytes.length,'Entry bounds');
   const name=bytes.toString('utf8',p+30,p+30+n),parts=name.split('/');
-  assert.equal(parts.shift(),'artwork-staging');
+  assert.equal(parts.shift(),prefix);
   assert.ok(parts.length&&parts.every(s=>s&&s!=='.'&&s!=='..'&&!s.includes('\\')&&!s.includes(':')),'Safe path');
   const rel=parts.join('/'); assert.ok(!files.has(rel),'Duplicate '+rel);
   files.set(rel,bytes.subarray(start,start+size)); names.push(name); p=start+size;
@@ -80,6 +80,7 @@ function place(article,section,item){
  for(const d of derivatives){
   const name=d.path.split('/').at(-1);
   assert(/^[a-z0-9-]+\.webp$/.test(name));
+  assert(!Object.hasOwn(assets,name)||assets[name].sha256===d.sha256,'Conflicting asset '+name);
   assets[name]=d;
  }
  const caveat=item.id==='EM06-M002'?' Regional cartographic reference; scale and distances are not established.':item.id==='EM06-M003'?' Grid reference only; exact coordinates and scale are not established.':'';
@@ -95,6 +96,60 @@ for(const item of placements){
 assert.equal(Object.keys(byArticle).length,14);
 assert.equal(Object.values(byArticle).flat().length,21);
 assert.equal(Object.keys(assets).length,30);
+
+const initialRoster=Object.values(byArticle).flat().map(f=>f.id);
+assert.equal(new Set(initialRoster).size,15);
+const finalBytes=readFileSync(resolve(process.cwd(),'phase-viii','Galatonia_EM06_Final_Display.zip'));
+assert.equal(hash(finalBytes),'283e1976d2f370e8fb79a4dc1f4c449a69d1cf63c28a8dbe5baaa2869be67ab4','Final display transport SHA-256');
+assert.equal(finalBytes.length,5257129);
+const finalFiles=new Map();
+collect(finalBytes,finalFiles,'em06-final');
+assert.equal(finalFiles.size,37);
+const finalRegisterBytes=finalFiles.get('release-register.json');
+assert.equal(hash(finalRegisterBytes),'83cf47d478a9b07e9be06cfc0a43fd4b1451c674cac9b3e5804f8ad4dd0ab227','Frozen final release register');
+const finalRegister=JSON.parse(finalRegisterBytes);
+assert.equal(finalRegister.schema,1);
+assert.equal(finalRegister.baseline,'761b179a32d2f1883dc17c90c9865765a3cf4cad');
+assert.equal(finalRegister.status,'staged; no publication');
+const selectedIds='021 034 040 044 054 056 057 058 070 082 083 084 086 087 088 090 091 097'.split(' ').map(n=>'EM06-M'+n);
+const heldIds='004 005 008 009 010 011 013 023 024 042 043 045 046 048 052 064 065 071 072 074 075 076 077 078 080 092 093 094 095 096 098'.split(' ').map(n=>'EM06-M'+n);
+assert.deepEqual(finalRegister.records.map(r=>r.id).sort(),selectedIds);
+assert.deepEqual(finalRegister.deferred.map(r=>r.id).sort(),heldIds);
+const captionOnly=new Set(['EM06-M040','EM06-M054','EM06-M056','EM06-M057','EM06-M058','EM06-M070']);
+const usedFinal=new Set(['release-register.json']);
+for(const r of finalRegister.records){
+ assert(!initialRoster.includes(r.id));
+ assert.equal(r.publicationReady,false);
+ assert.equal(r.approval,captionOnly.has(r.id)?'author approved exact image; caption-only placement proposed':'author approved selected revision');
+ assert(/^[a-f0-9]{64}$/.test(r.originalSha256)&&/^[a-f0-9]{64}$/.test(r.masterSha256));
+ assert(Number.isSafeInteger(r.masterBytes)&&r.masterBytes>0);
+ if(captionOnly.has(r.id))assert.equal(r.masterSha256,r.originalSha256);
+ assert(/^[a-z0-9-]+$/.test(r.article)&&/^[a-z0-9-]+$/.test(r.target));
+ assert(r.caption?.trim()&&r.alt?.trim());
+ assert.equal(r.derivatives.length,2);
+ assert.deepEqual(r.derivatives.map(d=>d.width).sort((a,b)=>a-b),[720,1440]);
+ for(const d of r.derivatives){
+  assert.equal(d.path,'derivatives/'+r.id.toLowerCase()+'-'+d.width+'w.webp');
+  assert(!usedFinal.has(d.path)&&!files.has(d.path));
+  const b=finalFiles.get(d.path);assert(b,'Missing final derivative '+d.path);
+  assert.equal(b.length,d.bytes);assert.equal(hash(b),d.sha256);
+  assert.equal(b.toString('ascii',0,4),'RIFF');assert.equal(b.toString('ascii',8,12),'WEBP');
+  assert(Number.isSafeInteger(d.height)&&d.height>0);
+  assert(Math.abs(d.height-Math.round(r.height*d.width/r.width))<=1);
+  usedFinal.add(d.path);files.set(d.path,b);
+ }
+ // The frozen register retains historical working titles; public accessibility
+ // labels must describe the approved revision, not a superseded concept.
+ const title=r.id==='EM06-M082'?'Municipal waterworks':r.id==='EM06-M097'?'Recruit familiarisation':r.title;
+ place(r.article,r.target,{...r,title});
+}
+assert.deepEqual([...usedFinal].sort(),[...finalFiles.keys()].sort());
+assert.equal(Object.keys(byArticle).length,30);
+assert.equal(Object.values(byArticle).flat().length,39);
+assert.equal(new Set(Object.values(byArticle).flat().map(f=>f.id)).size,33);
+assert.equal(Object.keys(assets).length,66);
+assert(Object.values(byArticle).flat().every(f=>!heldIds.includes(f.id)));
+
 export const artworkByArticle=Object.freeze(byArticle);
 export const artworkAssets=Object.freeze(assets);
 export function artworkBytes(name){
