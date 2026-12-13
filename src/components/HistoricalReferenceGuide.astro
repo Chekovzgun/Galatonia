@@ -1,0 +1,26 @@
+---
+import guide from '../../phase-viii/em08-historical-reference-guide.json';
+import { articlePath, sitePath } from '../lib/navigation.mjs';
+---
+<section class="article-reference-section historical-reference-guide" id="historical-reference-guide" aria-labelledby="historical-reference-guide-heading" data-pagefind-ignore="all">
+  <h2 id="historical-reference-guide-heading">Historical references</h2>
+  <p class="historical-reference-note">Selected historical accounts and chronology, arranged by subject.</p>
+  <div class="historical-reference-grid">
+    {guide.groups.map(group=><div class="historical-reference-group">
+      <h3>{group.title}</h3>
+      <ul>{group.links.map(link=><li><a href={link.id==='chronology'?sitePath('history/'):articlePath(link.id)}>{link.label}</a></li>)}</ul>
+    </div>)}
+  </div>
+</section>
+<style>
+ .historical-reference-guide {min-width:0;max-width:100%;break-inside:auto;}
+ .historical-reference-note {margin:.3rem 0 .85rem;line-height:1.55;}
+ .historical-reference-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;}
+ .historical-reference-group {min-width:0;padding:.8rem .9rem;border:1px solid var(--rule);background:var(--tint);break-inside:avoid;}
+ .historical-reference-group h3 {margin:0 0 .55rem;font:600 .95rem/1.4 var(--sans);overflow-wrap:anywhere;}
+ .historical-reference-group ul {margin:0;padding-inline-start:1.15rem;}
+ .historical-reference-group li {margin:.3rem 0;line-height:1.5;overflow-wrap:anywhere;}
+ .historical-reference-group a {overflow-wrap:anywhere;}
+ @media(max-width:700px){.historical-reference-grid{grid-template-columns:minmax(0,1fr);}}
+ @media print{.historical-reference-group{background:transparent;}}
+</style>

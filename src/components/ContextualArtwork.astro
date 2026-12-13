@@ -1,0 +1,26 @@
+---
+import { sitePath } from '../lib/navigation.mjs';
+const { artwork } = Astro.props;
+const url=d=>sitePath('em06/'+d.path.split('/').at(-1));
+---
+<div class="contextual-artwork-collection" aria-label="Supplementary illustrations" data-pagefind-ignore="all">
+ {artwork.map(item=>{
+  const [small,large]=item.derivatives;
+  return <figure class="contextual-artwork" data-artwork-id={item.id} data-artwork-target={item.target}>
+   <a href={url(large)} aria-label={'View larger illustration: '+item.title}>
+    <img src={url(small)} srcset={url(small)+' '+small.width+'w, '+url(large)+' '+large.width+'w'} sizes="(max-width: 899px) 90vw, 700px" width={large.width} height={large.height} alt={item.alt} loading="lazy" decoding="async"/>
+   </a>
+   <figcaption>{item.caption} <span class="contextual-artwork-context">· <a href={'#'+item.target}>Related section</a></span></figcaption>
+  </figure>;
+ })}
+</div>
+<style is:global>
+ .contextual-artwork-collection {min-width:0;margin-block:1rem;}
+ .contextual-artwork {box-sizing:border-box;max-width:100%;min-width:0;width:fit-content;margin:1.2rem auto;padding:.45rem;border:1px solid var(--rule);background:var(--tint);break-inside:avoid;}
+ .contextual-artwork>a {display:block;max-width:100%;}
+ .contextual-artwork img {display:block;max-width:100%;width:auto;height:auto;max-height:36rem;margin-inline:auto;object-fit:contain;}
+ .contextual-artwork figcaption {max-width:44rem;font:.86rem/1.5 var(--sans);padding:.5rem .2rem .1rem;overflow-wrap:anywhere;}
+ .article-layout[data-artwork-ready] .contextual-artwork-context {display:none;}
+ @media(max-width:600px){.contextual-artwork{width:100%;padding:.3rem;}.contextual-artwork img{max-height:25rem;}}
+ @media print{.contextual-artwork{background:transparent;}.contextual-artwork img{max-height:18rem;}}
+</style>

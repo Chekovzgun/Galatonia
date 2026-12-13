@@ -580,3 +580,72 @@ footer > div { flex-wrap: wrap; }
     word-break: normal;
   }
 }
+
+/* Phase VIII EM02 — opt-in national reading profile. Existing article DOM and facts retained. */
+.article-layout[data-national-profile] .article-contents { width:100%; max-width:100%; }
+.article-layout[data-national-profile] .article-side { min-width:0; }
+.national-profile { border-top: 2px solid var(--rule); min-width:0; }
+.national-reference-year { margin:0; padding:.65rem .7rem; font:600 .9rem/1.5 var(--serif); background:var(--tint); }
+.national-atlas { margin:0; padding:.65rem .7rem; font:.875rem/1.5 var(--sans); }
+.national-profile-details > summary { padding:.65rem .7rem; min-height:44px; color:var(--accent); border-top:1px solid var(--rule); font:600 .875rem/1.5 var(--sans); }
+.national-fact-group h3 { margin:0; padding:.5rem .7rem; color:var(--binding-ink); background:var(--binding); font:600 .95rem/1.4 var(--serif); }
+.national-fact-list { width:100%; table-layout:fixed; border-collapse:collapse; margin:0; font:.9rem/1.5 var(--sans); }
+.national-fact-list th,.national-fact-list td { padding:.45rem .55rem; border-top:1px solid var(--line); text-align:start; vertical-align:top; overflow-wrap:anywhere; }
+.national-fact-list th { width:42%; font-weight:600; }
+.national-fact-list tr:nth-child(odd) { background:var(--tint); }
+.national-media { display:grid; gap:.65rem; padding:.65rem; }
+.national-media figure { margin:0; padding:0; min-width:0; }
+.national-media img { max-width:100%; height:auto; }
+@media screen and (min-width:1100px) {
+ .article-layout[data-national-profile].with-side { grid-template-columns:minmax(0,1fr) minmax(15rem,34%); column-gap:1.35rem; }
+}
+@media screen and (max-width:360px) {
+ .national-fact-list th,.national-fact-list td { padding:.4rem .35rem; }
+ .national-fact-list th { width:44%; }
+}
+@media print { .national-profile-details > summary { display:none; } }
+
+/* EM05: opt-in supplemental national exhibits. */
+.national-exhibits-collection {min-width:0;margin-block:1.5rem;}
+.national-exhibit {box-sizing:border-box;min-width:0;max-width:100%;margin:1.3rem 0;border:1px solid var(--rule);padding:.8rem;background:var(--tint);font:.9rem/1.5 var(--sans);overflow-wrap:anywhere;}
+.exhibit-title {font:600 1.15rem/1.35 var(--serif);color:var(--accent);margin-bottom:.35rem;}
+.exhibit-context,.exhibit-sources {font:.8rem/1.45 var(--sans);margin:.5rem 0;}
+.article-layout[data-exhibits-ready] .exhibit-context {display:none;}
+.exhibit-note {margin:.5rem 0 .75rem;}
+.exhibit-table-wrap {max-width:100%;overflow-x:auto;margin:.65rem 0;border:1px solid var(--rule);}
+.exhibit-table-wrap:focus-visible {outline:2px solid var(--accent);outline-offset:2px;}
+.national-exhibit .exhibit-table {width:100%;min-width:16rem;table-layout:auto;border-collapse:collapse;font:.85rem/1.45 var(--sans);margin:0;}
+.national-exhibit .exhibit-table caption {text-align:left;font-weight:600;padding:.5rem;}
+.national-exhibit .exhibit-table :is(th,td) {text-align:left;vertical-align:top;border:1px solid var(--line);padding:.4rem;overflow-wrap:normal;word-break:normal;}
+.national-exhibit .exhibit-table thead th {background:var(--binding);color:var(--binding-ink);}
+.exhibit-legend {display:flex;flex-wrap:wrap;gap:.5rem 1rem;font-size:.8rem;}
+.exhibit-legend span {display:flex;align-items:center;gap:.3rem;}
+.exhibit-key {display:inline-block;width:.9rem;height:.9rem;border:1px solid currentColor;}
+.exhibit-chart .territorial {background:#75603d;color:#fff;}
+.exhibit-chart .community {background:#d2bd92;color:#282015;}
+.exhibit-bar-row {margin:.65rem 0;}
+.exhibit-bar-label {display:flex;flex-wrap:wrap;justify-content:space-between;gap:.15rem .5rem;}
+.exhibit-track {display:flex;min-height:1.6rem;}
+.exhibit-track>div {display:flex;align-items:center;justify-content:center;font-weight:600;min-width:0;}
+.exhibit-total {font-weight:600;margin-top:.5rem;}
+.exhibit-government {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:.6rem;align-items:start;}
+.exhibit-chain {min-width:0;}
+.exhibit-node {display:grid;gap:.3rem;padding:.6rem;border:1px solid var(--control-line,var(--rule));min-width:0;}
+.exhibit-node strong {font-family:var(--serif);}
+.exhibit-edge {text-align:center;font-size:.8rem;padding:.25rem;}
+.exhibit-judiciary {border-style:dashed;}
+.exhibit-atlas {padding:.7rem;border:1px solid var(--rule);}
+@media(max-width:600px){.national-exhibit{padding:.55rem;}.exhibit-government{grid-template-columns:minmax(0,1fr);}.national-exhibit .exhibit-table :is(th,td){padding:.3rem;font-size:.8rem;}.national-exhibit[data-exhibit-id="AS-IV01"] .exhibit-table{min-width:24rem;}.national-exhibit[data-exhibit-id="AS-IV05"] .exhibit-table{min-width:28rem;}}
+@media print{.national-exhibit{break-inside:auto;background:transparent;}.exhibit-table-wrap{overflow:visible;}.national-exhibit .exhibit-table{min-width:0;}.exhibit-context{display:none;}.exhibit-track{print-color-adjust:exact;-webkit-print-color-adjust:exact;}}
+
+/* EM05 CI #427 follow-up: honour the existing natural-word table contract.
+   Native scroll regions contain intrinsic width without forcing narrow columns. */
+.national-exhibit .article-table-scroll .exhibit-table:has(tr > :nth-child(3)) {min-width:26rem;}
+.national-exhibit .article-table-scroll .exhibit-table:has(tr > :nth-child(4)) {min-width:36rem;}
+.national-exhibit .article-table-scroll .exhibit-table:has(tr > :nth-child(5)) {min-width:30rem;}
+.national-exhibit .article-table-scroll :is(th,td) {overflow-wrap:normal;word-break:normal;}
+@media print {
+ .national-exhibit .article-table-scroll .exhibit-table {min-width:0 !important;width:100%;table-layout:fixed;}
+ .national-exhibit .article-table-scroll :is(th,td){overflow-wrap:break-word;}
+ .national-exhibit .article-table-hint {display:none !important;}
+}

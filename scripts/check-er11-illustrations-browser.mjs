@@ -2,18 +2,35 @@
 import assert from 'node:assert/strict';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { artworkByArticle } from '../src/lib/em06-artwork.mjs';
 
 const routes=['archon-armed-forces','lorraine-voltrune','fa-97-pattern-landship'];
 const viewports=[{width:320,height:720},{width:390,height:844},{width:768,height:1024},{width:1440,height:1000}];
-const semantic=page=>page.locator('.article-layout').evaluate(article=>({
+const semantic=async(page,id,enhanced)=>{
+  // CI #452: validate approved EM06 supplements independently, then preserve the exact original-figure comparison.
+  const expected=(artworkByArticle[id]??[]).map(f=>({id:f.id,target:f.target,caption:f.caption,alt:f.alt,small:'/Galatonia/em06/'+f.derivatives[0].path.split('/').at(-1),large:'/Galatonia/em06/'+f.derivatives[1].path.split('/').at(-1),width:String(f.derivatives[1].width),height:String(f.derivatives[1].height)}));
+  const actual=await page.locator('.article-layout figure.contextual-artwork').evaluateAll(nodes=>nodes.map(f=>({id:f.dataset.artworkId,target:f.dataset.artworkTarget,caption:f.querySelector('figcaption')?.childNodes[0]?.textContent?.trim(),alt:f.querySelector('img')?.getAttribute('alt'),small:f.querySelector('img')?.getAttribute('src'),large:f.querySelector(':scope > a')?.getAttribute('href'),width:f.querySelector('img')?.getAttribute('width'),height:f.querySelector('img')?.getAttribute('height'),links:[...f.querySelectorAll('a')].map(a=>a.getAttribute('href')),nestedOriginalContent:!!f.querySelector('p,h1,h2,h3,h4,h5,h6,table,blockquote,figure'),imageCount:f.querySelectorAll('img').length,captionCount:f.querySelectorAll('figcaption').length,inFallback:!!f.closest('.contextual-artwork-collection'),inProse:!!f.closest('.article-body .prose')})));
+  if(enhanced&&expected.length)await page.locator('.article-layout[data-artwork-ready="true"]').waitFor();
+  {
+    assert.deepEqual(actual.map(({links,nestedOriginalContent,imageCount,captionCount,inFallback,inProse,...f})=>f).sort((x,y)=>x.id.localeCompare(y.id)),expected.sort((x,y)=>x.id.localeCompare(y.id)),id+' exact supplementary illustration roster and semantics');
+    for(const f of actual){
+      assert.deepEqual(f.links,[f.large,'#'+f.target],id+' exact supplementary links');
+      assert.equal(f.nestedOriginalContent,false,id+' no original content inside supplementary figure');
+      assert.equal(f.imageCount,1);assert.equal(f.captionCount,1);
+      assert.equal(f.inFallback,!enhanced,id+' exact supplemental fallback location');
+      assert.equal(f.inProse,enhanced,id+' exact supplemental prose placement');
+    }
+  }
+  return page.locator('.article-layout').evaluate((article,approvedIds)=>({
   facts:Array.from(article.querySelectorAll('.article-side dl > div'),row=>[row.querySelector('dt').textContent,row.querySelector('dd').textContent]),
-  figures:Array.from(article.querySelectorAll('.article-side figure,.prose figure'),figure=>({
+  figures:Array.from([...article.querySelectorAll('.article-side figure,.prose figure')].filter(f=>!(f.matches('figure.contextual-artwork[data-artwork-id]')&&approvedIds.includes(f.dataset.artworkId))),figure=>({
     id:figure.id,kind:figure.className,
     images:Array.from(figure.querySelectorAll('img'),img=>[img.getAttribute('src'),img.getAttribute('alt'),img.getAttribute('width'),img.getAttribute('height')]),
     captions:Array.from(figure.querySelectorAll('figcaption'),caption=>[caption.textContent,Array.from(caption.querySelectorAll('a'),a=>[a.textContent,a.getAttribute('href')])]),
     quotation:figure.querySelector('blockquote')?.textContent??null
   }))
-}));
+}),expected.map(f=>f.id));
+};
 export async function checkER11Illustrations(browser,origin,base) {
   const directory=resolve('qa-reading','er11-illustrations');
   await mkdir(directory,{recursive:true});
@@ -23,7 +40,7 @@ export async function checkER11Illustrations(browser,origin,base) {
     const page=await plain.newPage();
     for(const id of routes) {
       assert.equal((await page.goto(origin+base+'articles/'+id+'/')).status(),200);
-      const data=await semantic(page);
+      const data=await semantic(page,id,false);
       assert.ok(data.facts.length>6,id+' original fact panel');
       baseline.set(id,data);
     }
@@ -43,7 +60,7 @@ export async function checkER11Illustrations(browser,origin,base) {
         assert.equal((await page.goto(origin+base+'articles/'+id+'/')).status(),200);
         await page.locator('.article-layout[data-references-ready="true"]').waitFor();
         await page.evaluate(()=>document.fonts.ready);
-        assert.deepEqual(await semantic(page),baseline.get(id),prefix+' exact fact order, image sources, alt text, captions and attribution');
+        assert.deepEqual(await semantic(page,id,true),baseline.get(id),prefix+' exact fact order, image sources, alt text, captions and attribution');
         const disclosure=page.locator('.article-facts-more');
         assert.equal(await disclosure.count(),1);
         assert.equal(await disclosure.evaluate(n=>n.open),viewport.width>=900,prefix+' default fact disclosure');

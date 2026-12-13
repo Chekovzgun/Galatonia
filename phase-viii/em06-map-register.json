@@ -1,0 +1,97 @@
+{
+  "package": "EM06.1",
+  "date": "2026-12-12",
+  "baselineCommit": "a7ad0791ad4cd7df30be5bd1857cdeed7d771c06",
+  "assets": [
+    {
+      "id": "AS-AV01-001",
+      "originalFilename": "141129.png",
+      "proposedArchivePath": "phase-viii/map-masters/continental-atlas-parchment.png",
+      "width": 1536,
+      "height": 1152,
+      "sha256": "3efb1cb32912d8df547b03a2ff47fab90e499e6ea59d9bd01b954eb2e39d7d2a",
+      "approval": "Explicit author approval of supplied continental maps",
+      "status": "approved visual master; binary import pending",
+      "generationId": null,
+      "integrated": false
+    },
+    {
+      "id": "AS-AV01-002",
+      "originalFilename": "141125.png",
+      "proposedArchivePath": "phase-viii/map-masters/continental-atlas-plain.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "15b2c5a1cff986b08a0e2707291aa2b4bb66878aa34c726aebdfb6c06c7b14ac",
+      "approval": "Explicit author approval of supplied continental maps",
+      "status": "approved visual master; binary import pending",
+      "generationId": null,
+      "integrated": false
+    },
+    {
+      "id": "AS-AV01-003",
+      "originalFilename": "141139.png",
+      "proposedArchivePath": "phase-viii/map-masters/continental-atlas-grid.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "ae9cc97e9f3557b0a6eb3f4c397dd102a885d6d8f31222a96957b920223c2fce",
+      "approval": "Explicit author approval of supplied continental maps",
+      "status": "approved visual master; binary import pending",
+      "generationId": null,
+      "integrated": false
+    },
+    {
+      "id": "AS-AV04-002",
+      "originalFilename": "archon_sphere_and_adjoining_regions.png",
+      "proposedArchivePath": "phase-viii/map-masters/archon-and-adjoining-regions.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "79e400314e398b4abed8dcb1061b5d87cd75ebc986f3930a92ab96a2bd3dd0a2",
+      "approval": "Author endorsed newly generated illustration in chat; additional spatial details not silently canonised",
+      "status": "endorsed concept; publication held for geographic reconciliation",
+      "generationId": "822a2c28-b31a-42e0-910c-da19bdbede59",
+      "integrated": false
+    },
+    {
+      "id": "AS-AV04-003",
+      "originalFilename": "archon_sphere_atlas_regions_and_settlements.png",
+      "proposedArchivePath": "phase-viii/map-masters/archon-regions-and-settlements.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "2fbef2aad0fcc8c95aa5aca818379bcd8dfa8debda569ec8af65f7595007f173",
+      "approval": "Author endorsed newly generated illustration in chat; additional spatial details not silently canonised",
+      "status": "endorsed concept; publication held for geographic reconciliation",
+      "generationId": "49798f95-6509-4c43-9d53-6fbcd52def59",
+      "integrated": false
+    }
+  ],
+  "reconciliation": [
+    {
+      "issue": "Legend and scale",
+      "detail": "Approved continental maps show green Misan, blue hatched Thalassian waterways, grey Demonic Wastes and illustrative 0–2000 km scale; existing atlas prose records original annotation colours and scale not established. Preserve the original annotation record; explicitly distinguish the new approved visual legend, and do not calculate distances without separate confirmation."
+    },
+    {
+      "issue": "Generated regional extent",
+      "detail": "AS-AV04-002 shows a 1500 km scale and altered linework; AS-AV04-003 has no clearly demarcated Algonian state despite the approved continental maps. Do not replace approved master border geometry."
+    },
+    {
+      "issue": "Settlement geography",
+      "detail": "AS-AV04-003 supplies exact city markers, capital location and region tints; existing archon-territories source explicitly leaves exact coordinates, Fornstein location and legal boundaries unspecified. Retain as concept, not established coordinate data."
+    }
+  ],
+  "sourceBaselines": [
+    {
+      "path": "src/content/articles/archon-territories.md",
+      "blob": "8366e078beafafc6762edbb3edcfd7fae2164b5b"
+    },
+    {
+      "path": "src/content/articles/atlas-of-the-known-world.md",
+      "blob": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36"
+    },
+    {
+      "path": "src/data/atlas.json",
+      "blob": "f0c5b1e56bde5eab7bce5cf8673f0f1faba0f48f"
+    }
+  ],
+  "binaryImport": "Pending. The five verified masters and three publication derivatives were packaged locally; available GitHub actions require inline base64 for binary blobs and the file reader returned opaque image pointers, not exact byte payloads. No binary image was added to the repository.",
+  "placementPlan": "Use the plain approved continental map as primary figure in Archon Geography/AS-IV06, parchment edition in visual archives, and grid edition as atlas reference plate. The existing atlas map is null; preserve protected data pending explicitly scoped additive integration. No new map markers. Review performance, captions, accessibility, no-JS, print and full-size access."
+}

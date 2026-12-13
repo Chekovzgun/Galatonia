@@ -22,7 +22,21 @@ export async function checkWholeSite(browser,origin,base) {
   assert.deepEqual(inventory.map(a=>'articles/'+a.id+'/').sort(),articles,'inventory matches complete article roster');
   assert.ok(inventory.every(a=>['accepted','validated'].includes(a.reviewStatus)),'all substantive reviews accepted');
   const protectedBlobs=protectedTree('HEAD');
-  assert.deepEqual(protectedBlobs,protectedTree(er11Baseline),'ER11 protected source, data, asset and original provenance blobs unchanged');
+  // Narrow EM03 exception: compare the archived byte-identical Archon source in its original slot.
+  // All other protected paths and blobs must still match the ER11 baseline exactly.
+  const em03Path='src/content/articles/archon-sphere.md';
+  const em03OldBlob='69ac1653c78d21f6391c65212169817b7f7063c4';
+  const em03NewBlob='73e6f0a116972ced3354b308f963811a6e7c2e2d';
+  assert.equal(execFileSync('git',['rev-parse','HEAD:phase-viii/archon-sphere-reconstruction-draft.md'],{encoding:'utf8'}).trim(),em03NewBlob,'EM03 accepted source archived');
+  const em04NewBlob='9be86adc2051b09f4cf4d4219be645361832c1d0';
+  assert.equal(execFileSync('git',['rev-parse','HEAD:phase-viii/em04-approved-article.md'],{encoding:'utf8'}).trim(),em04NewBlob,'EM04 approved article archive');
+  const em03ArchiveBlob=execFileSync('git',['rev-parse','HEAD:phase-viii/archon-sphere-baseline.md'],{encoding:'utf8'}).trim();
+  assert.equal(em03ArchiveBlob,em03OldBlob,'EM03 original archived blob');
+  const em03Entry=protectedBlobs.filter(l=>l.endsWith('\t'+em03Path));
+  const em07NewBlob='1975bac6e4607192782ed5b48e20666131fd29d0';
+  assert.equal(execFileSync('git',['rev-parse','HEAD:phase-viii/em07-approved-article.md'],{encoding:'utf8'}).trim(),em07NewBlob,'EM07 approved article archive');
+  assert.deepEqual(em03Entry,['100644 blob '+em07NewBlob+'\t'+em03Path],'only the approved reconstruction blob');
+  assert.deepEqual(protectedBlobs.map(l=>l.endsWith('\t'+em03Path)?'100644 blob '+em03ArchiveBlob+'\t'+em03Path:l),protectedTree(er11Baseline),'ER11 protected source, data, asset and original provenance blobs unchanged (Archon archival baseline substituted)');
   const known=new Set(routes.map(route=>base+route));
   const expandedResults=[],visualRows=[];
   const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/'));

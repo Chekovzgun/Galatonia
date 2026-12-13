@@ -1,0 +1,32 @@
+---
+import { cellParts } from '../lib/national-exhibits.mjs';
+const { exhibits } = Astro.props;
+const notes={
+ 'AS-IV01':'Constitutional seat allocations, not population shares or election results. The Archon sits outside the 120 voting seats.',
+ 'AS-IV02':'Selected constitutional relationships. The judiciary is independent of executive administration.',
+ 'AS-IV03':'Descriptive regional identities, not administrative boundaries. The settlement catalogue is selective and not population-ranked.',
+ 'AS-IV04':'Selected events from the master chronology. Dates and event titles retain the established record.',
+ 'AS-IV05':'Recorded founding dates and commercial specialisations, not production or revenue rankings.',
+ 'AS-IV06':'The regional atlas records the established geographical context. The Sphere is landlocked; no additional boundaries or settlement coordinates are assigned.',
+ 'AS-IV07':'Contemporary departmental responsibilities. Judicial adjudication is independent of executive legal administration.'
+};
+const labels={'AS-IV01':['Voting seat allocation'],'AS-IV03':['Regional identities','Selected settlements'],'AS-IV04':['Selected historical events'],'AS-IV05':['Civilian manufacturers'],'AS-IV07':['Principal departments']};
+---
+<section class="national-exhibits-collection" aria-label="Supplementary national references" data-pagefind-ignore="all">
+ {exhibits.map(exhibit=><section class="national-exhibit" id={'exhibit-'+exhibit.id.toLowerCase()} data-exhibit-id={exhibit.id} data-exhibit-target={exhibit.target} aria-labelledby={'label-'+exhibit.id.toLowerCase()} data-pagefind-ignore="all">
+  <div class="exhibit-title" id={'label-'+exhibit.id.toLowerCase()}>{exhibit.title}</div>
+  <div class="exhibit-context"><a href={'#'+exhibit.target}>Article section</a></div>
+  <div class="exhibit-note">{notes[exhibit.id]}</div>
+  {exhibit.id==='AS-IV01' && <div class="exhibit-chart" aria-label="Constitutional allocation, exact values in the table below">
+   <div class="exhibit-legend"><span><i class="exhibit-key territorial"></i>Territorial · 80</span><span><i class="exhibit-key community"></i>Community · 40</span></div>
+   {exhibit.values.map(row=><div class="exhibit-bar-row"><div class="exhibit-bar-label"><span>{row.people}</span><strong>{row.total} · {row.share}%</strong></div><div class="exhibit-track" aria-hidden="true"><div class="territorial" style={'width:'+row.territorial/36*100+'%'}>{row.territorial}</div><div class="community" style={'width:'+row.community/36*100+'%'}>{row.community}</div></div></div>)}
+   <div class="exhibit-total">120 ordinary voting seats</div>
+  </div>}
+  {exhibit.id==='AS-IV02' && <div class="exhibit-government"><div class="exhibit-chain">
+    {exhibit.nodes.slice(0,4).map((node,i)=><><div class="exhibit-node"><strong>{node[0]}</strong><span>{node[1]}</span></div>{i<3&&<div class="exhibit-edge"><span aria-hidden="true">↓</span> {exhibit.edges[i][2]}</div>}</>)}
+   </div><div class="exhibit-node exhibit-judiciary"><strong>{exhibit.nodes[4][0]}</strong><span>{exhibit.nodes[4][1]}</span></div></div>}
+  {exhibit.id==='AS-IV06' && <div class="exhibit-atlas"><a href="/Galatonia/articles/atlas-of-the-known-world/">Consult the Atlas of the Known World</a></div>}
+  {exhibit.tables.map((table,i)=><div class="exhibit-table-wrap article-table-scroll" role="region" tabindex="0" aria-label={labels[exhibit.id][i]}><table class="exhibit-table"><caption>{labels[exhibit.id][i]}</caption><thead><tr>{table.headers.map(header=><th scope="col">{header}</th>)}</tr></thead><tbody>{table.rows.map(row=><tr>{row.map((cell,j)=>{const item=cellParts(cell);return j===0?<th scope="row">{item.href?<a href={item.href}>{item.text}</a>:item.text}</th>:<td>{item.href?<a href={item.href}>{item.text}</a>:item.text}</td>})}</tr>)}</tbody></table></div>)}
+  <div class="exhibit-sources">Reference: {exhibit.sourceLinks.map((href,i)=><>{i>0?' · ':''}<a href={href}>{href.endsWith('/history/')?'Master chronology':href.split('/').filter(Boolean).at(-1).replace(/-/g,' ').replace(/^./,s=>s.toUpperCase())}</a></>)}</div>
+ </section>)}
+</section>

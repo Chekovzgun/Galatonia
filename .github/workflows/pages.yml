@@ -40,6 +40,16 @@ jobs:
       - name: Install browser QA dependency
         run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
       - run: npx playwright install --with-deps chromium
+      - name: Run EM06 contextual artwork visual checks
+        run: node scripts/check-em06-browser.mjs
+      - name: Preserve EM06 contextual artwork evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em06-contextual-artwork-${{ github.run_id }}
+          path: qa-em06/
+          if-no-files-found: error
+          retention-days: 90
       - run: node scripts/check-search-browser.mjs
       - name: Build immutable ER02 visual comparison baseline
         run: |
@@ -49,6 +59,26 @@ jobs:
           npm run build
       - name: Run ER03 representative visual comparisons
         run: node scripts/check-er03-browser.mjs "$RUNNER_TEMP/er03-baseline/dist"
+      - name: Run EM02 national profile visual checks
+        run: node scripts/check-em02-browser.mjs
+      - name: Run EM05 national exhibit visual checks
+        run: node scripts/check-em05-browser.mjs
+      - name: Preserve EM05 national exhibit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em05-national-exhibits-${{ github.run_id }}
+          path: qa-em05/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Preserve EM02 national profile evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em02-national-profile-${{ github.run_id }}
+          path: qa-em02/
+          if-no-files-found: error
+          retention-days: 90
       - name: Preserve ER03 before-and-after visual evidence
         if: always()
         uses: actions/upload-artifact@v4

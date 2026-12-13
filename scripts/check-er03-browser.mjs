@@ -4,6 +4,7 @@ import { createServer } from 'node:http';
 import { readFile, stat, mkdir, writeFile } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
 import { chromium } from 'playwright';
+import { guide, provenanceInventory } from './em08-provenance-inventory.mjs';
 import { presentationPilots } from '../src/lib/article-presentation.mjs';
 const output=resolve('qa-er03'); await mkdir(output,{recursive:true});
 const base='/Galatonia/';
@@ -24,6 +25,57 @@ async function serve(dir){
 const baseline=await serve(process.argv[2]);const candidate=await serve('dist');
 const browser=await chromium.launch({headless:true});
 const rows=[];
+const em08Rows=[];
+const em08Inventory=provenanceInventory();
+const guideExpected=guide.groups.map(g=>({title:g.title,links:g.links.map(l=>[l.label,l.href])}));
+async function checkGuide(page,id){
+ const box=page.locator('.article-body > #historical-reference-guide');
+ assert.equal(await box.count(),id==='archon-sphere'?1:0,id+' guide scope');
+ if(id!=='archon-sphere')return box;
+ assert.equal(await page.locator('.prose #historical-reference-guide').count(),0,'supplemental guide outside original prose');
+ assert.ok(await box.isVisible());
+ assert.deepEqual(await box.locator('.historical-reference-group').evaluateAll(nodes=>nodes.map(n=>({title:n.querySelector('h3').textContent.trim(),links:[...n.querySelectorAll('a')].map(a=>[a.textContent.trim(),a.getAttribute('href')])}))),guideExpected);
+ assert.ok(await box.evaluate(n=>{const r=n.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&n.scrollWidth<=n.clientWidth+2&&[...n.querySelectorAll('a')].every(a=>{const q=a.getBoundingClientRect();return q.width>0&&q.left>=r.left-1&&q.right<=r.right+1;});}),'guide containment and visible destinations');
+ return box;
+}
+// Settle the real page before capturing the guide. Lazy artwork above the
+// guide can change document offsets when Playwright scrolls it into view.
+async function captureGuide(page,box,file){
+ await page.bringToFront();
+ await page.evaluate(async()=>{
+  const images=[...document.querySelectorAll('img')];
+  for(const image of images)image.loading='eager';
+  await Promise.all(images.map(image=>image.decode()));
+  await document.fonts.ready;
+ });
+ // Host-side sampling works even when a comparison page disables JavaScript
+ // and Chromium does not dispatch requestAnimationFrame callbacks in that tab.
+ const position=()=>box.evaluate(n=>{const r=n.getBoundingClientRect();return [r.x+scrollX,r.y+scrollY,r.width,r.height];});
+ async function geometry(){
+  let previous=await position(),stable=0;
+  for(let i=0;i<120;i++){
+   await new Promise(resolve=>setTimeout(resolve,50));
+   const current=await position();
+   if(current.every((x,j)=>Math.abs(x-previous[j])<0.25)){stable++;if(stable>=5)return current;}
+   else stable=0;
+   previous=current;
+  }
+  throw new Error('historical reference guide layout did not settle');
+ }
+ await box.scrollIntoViewIfNeeded();
+ const before=await geometry();
+ assert.ok(before[2]>0&&before[3]>0,'guide capture dimensions');
+ // Capture the exact settled document rectangle rather than a locator
+ // screenshot which can compute an obsolete scroll-relative offset.
+ const [x,y,w,h]=before;
+ const clip={x:Math.floor(x),y:Math.floor(y),width:Math.ceil(x+w)-Math.floor(x),height:Math.ceil(y+h)-Math.floor(y)};
+ const png=await page.screenshot({path:resolve(output,file),clip,fullPage:true,animations:'disabled'});
+ assert.equal(png.readUInt32BE(16),clip.width,'guide screenshot width');
+ assert.equal(png.readUInt32BE(20),clip.height,'guide screenshot height');
+ const after=await geometry();
+ assert.ok(after.every((x,i)=>Math.abs(x-before[i])<0.25),'guide document geometry changed during capture');
+ return {documentBox:before,clip};
+}
 const widths=[{width:1440,height:1000},{width:1024,height:768},{width:768,height:1024},{width:390,height:844},{width:320,height:720}];
 const state=page=>page.evaluate(()=>{
  const norm=s=>(s||'').replace(/\s+/g,' ').trim();
@@ -33,7 +85,7 @@ const state=page=>page.evaluate(()=>{
  const box=n=>n?.getBoundingClientRect();
  return {mode:q('.article-layout')?.dataset.leadMode||'baseline',lead:norm(lead.textContent),
   opening:norm(q('.article-opening')?.textContent),firstParagraph:norm(prose.querySelector(':scope > p:first-child')?.textContent),
-  prose:norm(prose.textContent),headings:[...prose.querySelectorAll('h2,h3,h4,h5,h6')].map(n=>[n.id,n.textContent]),
+  prose:norm(prose.textContent),paragraphs:[...prose.querySelectorAll('p')].map(n=>({text:norm(n.textContent),links:[...n.querySelectorAll('a')].map(a=>[norm(a.textContent),a.getAttribute('href')])})),headings:[...prose.querySelectorAll('h2,h3,h4,h5,h6')].map(n=>[n.id,n.textContent]),
   facts:[...document.querySelectorAll('.article-side dl div')].map(n=>norm(n.textContent)),
   tables:[...prose.querySelectorAll('table')].map(n=>norm(n.textContent)),
   related:hrefs('[aria-labelledby="related-heading"] a'),toc:hrefs('.article-contents a'),
@@ -50,10 +102,34 @@ try{
   const a=await nojs.newPage(),b=await nojs.newPage();
   await a.goto(baseline.origin+base+'articles/'+id+'/');await b.goto(candidate.origin+base+'articles/'+id+'/');
   const x=await state(a),y=await state(b);
-  for(const key of ['prose','headings','facts','tables','related','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+  if(id==='archon-sphere'){
+   // EM03 replaces only order-sensitive equality for the specifically authorised flagship.
+   // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
+   const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
+   assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
+   assert.equal(y.paragraphs.length,120);
+   const remaining=y.paragraphs.map(p=>JSON.stringify(p));
+   for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
+   assert.equal(remaining.length,y.paragraphs.length-x.paragraphs.length);
+   const expected=(await readFile(resolve('phase-viii/em07-approved-article.md'),'utf8')).split('\n').filter(l=>/^#{2,4} /.test(l)).map(l=>l.replace(/^#+ /,''));
+   assert.deepEqual(y.headings.map(h=>h[1]),expected);
+   for(const h of m.newHeadings)assert.ok(expected.includes(h),'EM03 heading retained '+h);
+   for(const h of x.headings)assert.ok(y.headings.some(j=>j[0]===h[0]&&j[1]===h[1]),'original heading and anchor '+h[0]);
+   assert.equal(new Set(y.headings.map(h=>h[0])).size,58);
+   for(const href of x.toc)assert.ok(y.toc.includes(href),'original TOC anchor '+href);
+   assert.equal(y.toc.length,58);assert.equal(new Set(y.toc).size,58);
+   const cultureRefs=y.paragraphs.filter(p=>p.text.startsWith('Further information:')&&p.links.some(l=>l[1]==='/Galatonia/articles/archonian-cultural-traditions/'));
+   assert.deepEqual(cultureRefs,[{text:'Further information: Archonian Cultural Traditions.',links:[['Archonian Cultural Traditions','/Galatonia/articles/archonian-cultural-traditions/']]}],'single cultural reference with exact punctuation and destination');
+   for(const id of ['education-and-professional-life','intergenerational-relationships','regional-cultural-identities'])assert.ok(y.headings.some(h=>h[0]===id),'EM07 anchor '+id);
+   for(const key of ['facts','tables','related'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+  }else{
+   for(const key of ['prose','headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+  }
   assert.ok(y.leadVisible&&y.lead.includes(x.lead),id+' summary lost');
   if(y.mode!=='summary'){assert.equal(y.opening,x.firstParagraph,id+' opening changed');assert.ok(y.originalOpeningHidden,id+' duplicate opening visible');}
   else assert.equal(y.originalOpeningHidden,false,id+' original paragraph hidden');
+  const guideBox=await checkGuide(b,id);
+  if(id==='archon-sphere'){const file='em08-nojs-1440.png';const capture=await captureGuide(b,guideBox,file);em08Rows.push({viewport:1440,theme:'default',javascript:false,file,...capture});}
   await a.close();await b.close();
  }
  await nojs.close();
@@ -74,10 +150,19 @@ try{
    const file=version+'-'+viewport.width+'-'+theme+'-'+id+'.png';
    await page.screenshot({path:resolve(output,file),animations:'disabled'});
    rows.push({id,version,viewport:viewport.width,theme,mode:s.mode,file});
+   if(version==='after'){
+    const guideBox=await checkGuide(page,id);
+    if(id==='archon-sphere'){const file='em08-'+viewport.width+'-'+theme+'.png';await page.locator('.article-layout[data-artwork-ready="true"][data-exhibits-ready="true"]').waitFor();const capture=await captureGuide(page,guideBox,file);em08Rows.push({viewport:viewport.width,theme,javascript:true,file,...capture});}
+   }
   }
   await context.close();
  }
  await writeFile(resolve(output,'manifest.json'),JSON.stringify({pilotCount:presentationPilots.length,viewportCount:5,themeCount:2,screenshotCount:rows.length,semanticChecks:'passed',rows},null,2));
+ // Verify scope throughout the generated corpus, not only the ten presentation pilots.
+ for(const id of em08Inventory.articleIds){const html=await readFile(resolve('dist','articles',id,'index.html'),'utf8');assert.equal(html.split('id="historical-reference-guide"').length-1,id==='archon-sphere'?1:0,id+' static guide scope');}
+ assert.equal(em08Rows.length,11);
+ await writeFile(resolve(output,'em08-manifest.json'),JSON.stringify({article:'archon-sphere',groups:4,links:18,screenshotCount:11,noJavaScript:'passed',rows:em08Rows},null,2));
+ await writeFile(resolve(output,'em08-provenance-inventory.json'),JSON.stringify(em08Inventory,null,2));
  console.log('ER03 visual pilots: '+JSON.stringify({articles:presentationPilots.length,screenshots:rows.length,viewports:5,themes:2,noJavaScriptSemanticComparison:'passed'}));
 
  // Phase VII: capture individually edited cohort pages in both reading themes
@@ -87,11 +172,47 @@ try{
  const inventory=JSON.parse(await readFile(resolve('sources/editorial/phase-7-inventory.json'),'utf8'));
  const pending=inventory.articles.filter(a=>a.reviewStatus==='edited-awaiting-rendered-review-and-ci');
  const cohortRows=[];
+ const flagshipRows=[];
+ const historyRows=[];
  for(const viewport of [widths[0],widths[3]])for(const theme of ['light','dark']){
    const context=await browser.newContext({viewport,colorScheme:theme,deviceScaleFactor:1});
    await context.addInitScript(t=>localStorage.setItem('galatonia-theme',t),theme);
    const page=await context.newPage();
    const errors=[];page.on('pageerror',e=>errors.push(e.message));
+   // Dedicated EM03 expanded-section captures, in both themes and desktop/mobile.
+   await page.goto(candidate.origin+base+'articles/archon-sphere/');
+   await page.locator('.article-layout[data-references-ready="true"]').waitFor();
+   await page.evaluate(()=>document.fonts.ready);
+   await page.locator('details.article-section,details.article-long-table,details.article-facts-more,details.national-profile-details').evaluateAll(nodes=>nodes.forEach(n=>n.open=true));
+   const flagshipPanels=page.locator('.prose details.article-section');
+   const panelCount=await flagshipPanels.count();
+   assert.equal(panelCount,13,'EM03 major sections');
+   for(let i=0;i<panelCount;i++){
+     const panel=flagshipPanels.nth(i),heading=await panel.locator(':scope > summary > h2').getAttribute('id');
+     assert.ok(heading);
+     const file='em03-'+viewport.width+'-'+theme+'-'+heading+'.png';
+     await panel.screenshot({path:resolve(output,file),animations:'disabled'});
+     flagshipRows.push({viewport:viewport.width,theme,heading,file});
+   }
+   const historyPanel=flagshipPanels.filter({has:page.locator('h2#history')});
+   assert.equal(await historyPanel.count(),1);
+   const subheads=historyPanel.locator('h3');
+   assert.equal(await subheads.count(),12);
+   for(let i=0;i<12;i++){
+     const item=subheads.nth(i),id=await item.getAttribute('id');
+     assert.ok(id);
+     const file='em04-'+viewport.width+'-'+theme+'-'+id+'.png';
+     await item.scrollIntoViewIfNeeded();
+     const clip=await item.evaluate(n=>{
+       const first=n.getBoundingClientRect();let last=first;
+       for(let next=n.nextElementSibling;next&&!/^H[1-3]$/.test(next.tagName);next=next.nextElementSibling){const r=next.getBoundingClientRect();if(r.height)last=r;}
+       const parent=n.parentElement.getBoundingClientRect();
+       return {x:Math.max(0,parent.left+scrollX),y:first.top+scrollY,width:Math.min(parent.width,innerWidth),height:Math.max(first.height,last.bottom-first.top)};
+     });
+     assert.ok(clip.height>0&&clip.width>0);
+     await page.screenshot({path:resolve(output,file),clip,animations:'disabled',fullPage:true});
+     historyRows.push({viewport:viewport.width,theme,heading:id,file});
+   }
    for(const article of pending){
      errors.length=0;
      const id=article.id,response=await page.goto(candidate.origin+base+'articles/'+id+'/');
@@ -113,6 +234,12 @@ try{
    }
    await context.close();
  }
+ assert.equal(historyRows.length,48);
+ await writeFile(resolve(output,'em04-manifest.json'),JSON.stringify({article:'archon-sphere',subsectionCount:12,screenshotCount:historyRows.length,rows:historyRows},null,2));
+ assert.equal(flagshipRows.length,52);
+ const em07Rows=flagshipRows.filter(r=>['society','religion','culture'].includes(r.heading));assert.equal(em07Rows.length,12);
+ await writeFile(resolve(output,'em07-manifest.json'),JSON.stringify({article:'archon-sphere',screenshotCount:12,rows:em07Rows},null,2));
+ await writeFile(resolve(output,'em03-manifest.json'),JSON.stringify({article:'archon-sphere',sectionCount:13,screenshotCount:flagshipRows.length,rows:flagshipRows},null,2));
  assert.equal(cohortRows.length,pending.length*4);
  await writeFile(resolve(output,'cohort-manifest.json'),JSON.stringify({articleCount:pending.length,screenshotCount:cohortRows.length*2,rows:cohortRows,phase:progress.phase},null,2));
  console.log('Phase VII cohort visual evidence: '+JSON.stringify({articleCount:pending.length,screenshotCount:cohortRows.length*2}));

@@ -1,0 +1,33 @@
+---
+import { articlePath, sitePath } from '../lib/navigation.mjs';
+const { profile } = Astro.props;
+---
+<section class="national-profile" aria-label="National profile" data-pagefind-ignore="all">
+  <p class="national-reference-year">National profile · {profile.referenceYear}</p>
+  {profile.media.length > 0 && <div class="national-media">
+    {profile.media.map(item => <figure>
+      <img src={sitePath(item.src)} alt={item.alt} width={item.width} height={item.height} loading="lazy" />
+      <figcaption>{item.caption}</figcaption>
+    </figure>)}
+  </div>}
+  <p class="national-atlas"><a href={articlePath(profile.atlas)}>Regional atlas and geographical context</a></p>
+  <details class="national-profile-details" open>
+    <summary>Extended national profile</summary>
+    {profile.groups.map(group => <section class="national-fact-group" aria-label={group.title}>
+      <h3 id={'national-group-' + group.title.toLowerCase().replace(/[^a-z]+/g, '-')}>{group.title}</h3>
+      <table class="national-fact-list" aria-labelledby={'national-group-' + group.title.toLowerCase().replace(/[^a-z]+/g, '-')}><tbody>
+        {group.rows.map(row => <tr><th scope="row">{row.label}</th><td><a href={articlePath(row.source)}>{row.value}</a></td></tr>)}
+      </tbody></table>
+    </section>)}
+  </details>
+</section>
+<script>
+  const extended = document.querySelector<HTMLDetailsElement>('.national-profile-details');
+  if (extended) {
+    if (matchMedia('(max-width: 899px)').matches) extended.open = false;
+    extended.dataset.profileReady = 'true';
+  }
+  let printState = true;
+  window.addEventListener('beforeprint', () => { if (extended) { printState=extended.open; extended.open=true; } });
+  window.addEventListener('afterprint', () => { if (extended) extended.open=printState; });
+</script>
