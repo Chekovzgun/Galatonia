@@ -66,7 +66,8 @@ try{
    assert.equal(new Set(y.headings.map(h=>h[0])).size,58);
    for(const href of x.toc)assert.ok(y.toc.includes(href),'original TOC anchor '+href);
    assert.equal(y.toc.length,58);assert.equal(new Set(y.toc).size,58);
-   assert.equal(y.paragraphs.filter(p=>p.text==='Further information: Archonian Cultural Traditions').length,1,'single cultural reference');
+   const cultureRefs=y.paragraphs.filter(p=>p.text.startsWith('Further information:')&&p.links.some(l=>l[1]==='/Galatonia/articles/archonian-cultural-traditions/'));
+   assert.deepEqual(cultureRefs,[{text:'Further information: Archonian Cultural Traditions.',links:[['Archonian Cultural Traditions','/Galatonia/articles/archonian-cultural-traditions/']]}],'single cultural reference with exact punctuation and destination');
    for(const id of ['education-and-professional-life','intergenerational-relationships','regional-cultural-identities'])assert.ok(y.headings.some(h=>h[0]===id),'EM07 anchor '+id);
    for(const key of ['facts','tables','related'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
   }else{
