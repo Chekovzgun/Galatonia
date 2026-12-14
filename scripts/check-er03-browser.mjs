@@ -223,7 +223,6 @@ try{
   }else if(id==='archon-armed-forces'){
    // Retain the original ordered paragraphs and full prose, admitting only both approved historical insertions.
    const inserts=[];
-   let expectedProse=x.prose;
    for(const [record,expectedHeading] of [[fourthRecord,'### The Age of Gunpowder and the First Loretician–Archon War\n'],[fifthRecord,'### The Second Loretician–Archon War\n']]){
      const edit=record.edits.find(e=>e.id===id);
      assert.equal(edit.changes.length,1);
@@ -237,12 +236,30 @@ try{
      const text=insertion.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
      assert.deepEqual(y.paragraphs.filter(p=>p.text===text),[{text,links}]);
      const heading=before.trim().replace(/^#+ /,'');
-     assert.equal(expectedProse.split(heading).length,2);
-     expectedProse=expectedProse.replace(heading,heading+' '+text);
-     inserts.push({text,links});
+     inserts.push({text,links,heading,level:before.match(/^#+/)[0].length});
    }
    assert.deepEqual(y.paragraphs.filter(p=>!inserts.some(i=>i.text===p.text)),x.paragraphs,'all original ordered paragraphs and links');
-   assert.equal(y.prose,expectedProse,'exact full rendered prose and insertion placements');
+   // A heading's words can also occur in running prose. Locate actual heading
+   // elements, confirm the approved paragraph immediately follows its heading,
+   // and remove only those verified nodes from a detached clone before checking
+   // the entire remaining rendered prose against the immutable ER02 baseline.
+   const restored=await b.evaluate(inserts=>{
+     const norm=s=>(s||'').replace(/\s+/g,' ').trim();
+     const clone=document.querySelector('.prose').cloneNode(true);
+     const failures=[];
+     for(const item of inserts){
+       const nodes=[...clone.querySelectorAll('h'+item.level)].filter(n=>norm(n.textContent)===item.heading);
+       if(nodes.length!==1){failures.push('heading '+item.heading+' count '+nodes.length);continue;}
+       const p=nodes[0].nextElementSibling;
+       if(!p||p.tagName!=='P'||norm(p.textContent)!==item.text){failures.push('incorrect insertion placement at '+item.heading);continue;}
+       const links=[...p.querySelectorAll('a')].map(n=>[norm(n.textContent),n.getAttribute('href')]);
+       if(JSON.stringify(links)!==JSON.stringify(item.links)){failures.push('incorrect links at '+item.heading);continue;}
+       p.remove();
+     }
+     return {prose:norm(clone.textContent),failures};
+   },inserts);
+   assert.deepEqual(restored.failures,[],'exact authorised insertion placement and links');
+   assert.equal(restored.prose,x.prose,'complete original rendered prose retained');
    for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
    assert.deepEqual(y.related,[...x.related,...inserts.flatMap(i=>i.links.map(l=>l[1]))].sort(),'original and authorised reciprocal destinations');
   }else{
