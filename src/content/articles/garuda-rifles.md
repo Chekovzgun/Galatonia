@@ -18,10 +18,13 @@ related:
   - archon-military-identity-and-traditions
   - edric-veyr
   - first-loretician-archon-war
+  - military-institutions-of-the-first-loretician-archon-war
 ---
 The **Garuda Rifles** were a historical infantry formation of the Archon Sphere whose lineage is continued by the [27th Assault Company](/Galatonia/articles/27th-assault-company/). Established in 1258 A.Di., the Rifles belonged to the period in which firearms became increasingly important to the Sphere's land military.
 
 ## Gunpowder-era service
+
+The Rifles served during the transformation of the Sphere's land military under General Isolde Landgaard. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/).
 
 The Rifles emerged after the introduction of the Cradle-developed Pattern 1178 musket and the development of the Rekia Pattern Rifle in 1236 A.Di. They served with distinction against the Loreticians during the [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di.
 

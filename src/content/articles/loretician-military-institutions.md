@@ -22,6 +22,7 @@ related:
   - loretician-magical-ammunition
   - loretician-artillery-and-military-magic
   - loretician-military-detection-systems
+  - military-institutions-of-the-first-loretician-archon-war
 ---
 **Loretician military institutions** comprise the armed organisations of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Their distinctive character arises from the integration of magical specialists and magically enhanced equipment into conventional military formations. The Mage Corps occupies a prominent position within this tradition.
 
@@ -66,6 +67,8 @@ The Loretician armoured vehicle tradition arose during the Second Loretician–A
 Loretician armoured fighting vehicles became known as *Vaelthirs*, approximately translated as Iron Beasts. The [introduction of tanks](/Galatonia/history/#event-171) in 1617 A.Di. marks the emergence of the wider armoured fighting vehicle category. See [Military Transport and Mechanisation](/Galatonia/articles/military-transport-and-mechanisation/) for its technological history.
 
 ## Historical development
+
+High Commander Soren Trask, a female High Elf, led the Loretician forces during the First Loretician–Archon War and embraced the integration of gunpowder weaponry with Incantation Magic among her troops. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/).
 
 The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 A.Di.) demonstrated the importance of industrial production, military supply and fortifications. The conflict concluded through a negotiated settlement.
 

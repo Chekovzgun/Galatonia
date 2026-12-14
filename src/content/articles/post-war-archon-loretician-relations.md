@@ -14,10 +14,13 @@ related:
   - archonian-international-trade
   - galatonia-in-1762
   - archon-loretician-relations
+  - settlement-of-1282
 ---
 **Post-war Archon–Loretician relations** describe the development of relations between the [Archon Sphere](/Galatonia/articles/archon-sphere/) and the [Loretician Empire](/Galatonia/articles/loretician-empire/) after their two major wars. Both conflicts ended without decisive victory, and their settlements left the two powers as independent states.
 
 ## Settlements and reconstruction
+
+The [Settlement of 1282 A.Di.](/Galatonia/articles/settlement-of-1282/) ended the first war without decisive victory or resolution of the underlying rivalry.
 
 The [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/) ended through a negotiated settlement in 1282 A.Di. Subsequent industrial development and military reform continued on both sides. The [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) ended in the [Armistice of 1620 A.Di.](/Galatonia/history/#event-174). Reconstruction, civilian mechanisation and professional military development followed within the wider continental industrial transformation.
 

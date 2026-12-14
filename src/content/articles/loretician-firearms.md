@@ -23,10 +23,13 @@ related:
   - master-historical-chronology
   - loretician-magical-ammunition
   - loretician-artillery-and-military-magic
+  - military-institutions-of-the-first-loretician-archon-war
 ---
 **Loretician firearms** constitute a distinctive magical-industrial equipment tradition of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Their development reflects the incorporation of magic into manufactured equipment and the contribution of Dwarven metallurgy to firearms and cartridges.
 
 ## Historical development
+
+The wartime leadership of High Commander Soren Trask reflects the early Loretician combination of gunpowder weaponry and Incantation Magic. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/).
 
 The [invention of gunpowder](/Galatonia/history/#event-131) in 1127 A.Di. and its subsequent international adoption established the wider technological context for Loretician firearms. The Empire's early use of [Incantation Magic](/Galatonia/articles/incantation-magic/) preceded the adoption of [Inked Magic](/Galatonia/articles/inked-magic/).
 

@@ -22,10 +22,13 @@ related:
   - archonian-public-prosecution-service
   - constitutional-rights-of-the-archon-sphere
   - archonian-foreign-policy
+  - industrial-and-administrative-legacy-of-the-first-loretician-archon-war
 ---
 The **Directorate of State Intelligence (DSI)** is the civilian national security intelligence institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It was established in response to the [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/) (1274–1282 A.Di.), rather than during the immediate post-imperial reconstruction. The exact establishment date remains unspecified.
 
 ## Historical origins
+
+The wartime experience formed part of the wider [Industrial and Administrative Legacy of the First Loretician–Archon War](/Galatonia/articles/industrial-and-administrative-legacy-of-the-first-loretician-archon-war/), which connected the demands of sustained conflict with the development of permanent national institutions.
 
 The first war with the Loretician Empire demonstrated the need for a permanent civilian intelligence capability distinct from ordinary policing and military command. The historical experience of the [Arkosian Inquisition](/Galatonia/articles/arkosian-inquisition/), whose persecution of political dissidents had contributed to the final imperial crisis, provides an important contrast to the Directorate's national security mandate. No direct institutional or personnel succession from the Inquisition is established.
 

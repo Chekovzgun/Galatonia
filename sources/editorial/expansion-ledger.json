@@ -2158,7 +2158,8 @@
         "archonian-commercial-enterprises",
         "archonian-civilian-industry",
         "archonian-manufacturing-enterprises",
-        "archonian-industrial-production-and-research"
+        "archonian-industrial-production-and-research",
+        "industrial-and-administrative-legacy-of-the-first-loretician-archon-war"
       ],
       "workPackage": "AF07 — wider industrial supply",
       "sources": [
@@ -2177,6 +2178,14 @@
         {
           "source": "Author approval, AS06.3 civilian industry and manufacturing, Option C; established AF07 commercial supplier catalogue and individual company records",
           "decision": "Civilian industry serves households, commerce, agriculture, transport and civilian institutions; six established manufacturers and their original founding dates and documented product categories preserved. Consolidation limited to recoverable established company records and the approved industrial direction; interrupted proposal not available in full. No additional firms, new product models, factory locations or exclusive contracts established. Existing technical, mana, Aux and procurement constraints retained."
+        },
+        {
+          "source": "Author approval of consolidated AS07.4 Option C",
+          "decision": "First great gunpowder conflict, four new codices and thirteen reciprocal revisions; preserve established chronology, institutions and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.4",
+          "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
         }
       ],
       "withheld": [
@@ -2606,7 +2615,8 @@
         "archon-formation-honours",
         "archon-military-identity-and-traditions",
         "edric-veyr",
-        "first-loretician-archon-war"
+        "first-loretician-archon-war",
+        "military-institutions-of-the-first-loretician-archon-war"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2617,6 +2627,14 @@
         {
           "source": "Delegated AF10 development; master chronology and reference organisation",
           "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        },
+        {
+          "source": "Author approval of consolidated AS07.4 Option C",
+          "decision": "First great gunpowder conflict, four new codices and thirteen reciprocal revisions; preserve established chronology, institutions and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.4",
+          "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
         }
       ],
       "withheld": [
@@ -3119,7 +3137,8 @@
       "related": [
         "archon-military-historical-figures",
         "garuda-rifles",
-        "first-loretician-archon-war"
+        "first-loretician-archon-war",
+        "military-institutions-of-the-first-loretician-archon-war"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3130,6 +3149,14 @@
         {
           "source": "Delegated AF12 development",
           "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        },
+        {
+          "source": "Author approval of consolidated AS07.4 Option C",
+          "decision": "First great gunpowder conflict, four new codices and thirteen reciprocal revisions; preserve established chronology, institutions and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.4",
+          "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
         }
       ],
       "withheld": [
@@ -3314,7 +3341,11 @@
         "second-loretician-archon-war",
         "directorate-of-state-intelligence",
         "archon-loretician-frontier-disputes",
-        "post-war-archon-loretician-relations"
+        "post-war-archon-loretician-relations",
+        "the-armed-peace",
+        "military-institutions-of-the-first-loretician-archon-war",
+        "industrial-and-administrative-legacy-of-the-first-loretician-archon-war",
+        "settlement-of-1282"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3329,6 +3360,14 @@
         {
           "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
           "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.4 Option C",
+          "decision": "First great gunpowder conflict, four new codices and thirteen reciprocal revisions; preserve established chronology, institutions and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.4",
+          "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
         }
       ],
       "withheld": [
@@ -5276,7 +5315,8 @@
         "arkosian-inquisition",
         "archonian-public-prosecution-service",
         "constitutional-rights-of-the-archon-sphere",
-        "archonian-foreign-policy"
+        "archonian-foreign-policy",
+        "industrial-and-administrative-legacy-of-the-first-loretician-archon-war"
       ],
       "workPackage": "AS02.14.8–9 — separate civilian intelligence and wartime origins",
       "sources": [
@@ -5303,6 +5343,14 @@
         {
           "source": "Author approval of consolidated AS07.1 foreign policy and diplomatic framework, Option C",
           "decision": "Pragmatic strategic engagement, eight principles, six strategic interests, seven relationship classifications, professional diplomacy with seven functions and three mission forms, six agreement categories; preserve constitutional thresholds, historical dates, autonomy of foreign entities, landlocked geography and military/intelligence distinctions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.4 Option C",
+          "decision": "First great gunpowder conflict, four new codices and thirteen reciprocal revisions; preserve established chronology, institutions and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.4",
+          "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
         }
       ],
       "withheld": [
@@ -9057,13 +9105,22 @@
         "archon-sphere",
         "loretician-empire",
         "first-loretician-archon-war",
-        "archon-loretician-relations"
+        "archon-loretician-relations",
+        "the-armed-peace"
       ],
       "workPackage": "AS07.3 — Archon–Loretician rivalry",
       "sources": [
         {
           "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
           "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.4 Option C",
+          "decision": "First great gunpowder conflict, four new codices and thirteen reciprocal revisions; preserve established chronology, institutions and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.4",
+          "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
         }
       ],
       "withheld": [
@@ -9102,18 +9159,138 @@
         "second-loretician-archon-war",
         "archonian-international-trade",
         "galatonia-in-1762",
-        "archon-loretician-relations"
+        "archon-loretician-relations",
+        "settlement-of-1282"
       ],
       "workPackage": "AS07.3 — Archon–Loretician rivalry",
       "sources": [
         {
           "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
           "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.4 Option C",
+          "decision": "First great gunpowder conflict, four new codices and thirteen reciprocal revisions; preserve established chronology, institutions and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.4",
+          "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
         }
       ],
       "withheld": [
         "Named territorial settlements, treaty obligations, precise frontier locations, casualties, trade statistics, named engagements and new dates or events withheld.",
         "No changes to chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "the-armed-peace": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "first-loretician-archon-war",
+        "archon-sphere",
+        "loretician-empire",
+        "archon-loretician-frontier-disputes",
+        "military-institutions-of-the-first-loretician-archon-war"
+      ],
+      "workPackage": "AS07.4 — First Loretician–Archon War",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.4 Option C",
+          "decision": "First great gunpowder conflict, four new codices and thirteen reciprocal revisions; preserve established chronology, institutions and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.4",
+          "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
+        }
+      ],
+      "withheld": [
+        "No invented battle names, campaigns, exact settlement terms, territorial transfers, casualty figures, personal dates, quotations or awards.",
+        "Master chronology, atlas, approved artwork and historical preservation records unchanged."
+      ]
+    },
+    "military-institutions-of-the-first-loretician-archon-war": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "first-loretician-archon-war",
+        "archon-sphere",
+        "loretician-empire",
+        "archon-armed-forces",
+        "loretician-military-institutions",
+        "archon-military-equipment",
+        "loretician-firearms",
+        "garuda-rifles",
+        "edric-veyr",
+        "the-armed-peace",
+        "industrial-and-administrative-legacy-of-the-first-loretician-archon-war"
+      ],
+      "workPackage": "AS07.4 — First Loretician–Archon War",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.4 Option C",
+          "decision": "First great gunpowder conflict, four new codices and thirteen reciprocal revisions; preserve established chronology, institutions and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.4",
+          "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
+        }
+      ],
+      "withheld": [
+        "No invented battle names, campaigns, exact settlement terms, territorial transfers, casualty figures, personal dates, quotations or awards.",
+        "Master chronology, atlas, approved artwork and historical preservation records unchanged."
+      ]
+    },
+    "industrial-and-administrative-legacy-of-the-first-loretician-archon-war": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "first-loretician-archon-war",
+        "archon-sphere",
+        "archon-armed-forces",
+        "archon-industrial-supply",
+        "directorate-of-state-intelligence",
+        "military-institutions-of-the-first-loretician-archon-war",
+        "settlement-of-1282"
+      ],
+      "workPackage": "AS07.4 — First Loretician–Archon War",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.4 Option C",
+          "decision": "First great gunpowder conflict, four new codices and thirteen reciprocal revisions; preserve established chronology, institutions and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.4",
+          "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
+        }
+      ],
+      "withheld": [
+        "No invented battle names, campaigns, exact settlement terms, territorial transfers, casualty figures, personal dates, quotations or awards.",
+        "Master chronology, atlas, approved artwork and historical preservation records unchanged."
+      ]
+    },
+    "settlement-of-1282": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "first-loretician-archon-war",
+        "loretician-empire",
+        "post-war-archon-loretician-relations",
+        "industrial-and-administrative-legacy-of-the-first-loretician-archon-war"
+      ],
+      "workPackage": "AS07.4 — First Loretician–Archon War",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.4 Option C",
+          "decision": "First great gunpowder conflict, four new codices and thirteen reciprocal revisions; preserve established chronology, institutions and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.4",
+          "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
+        }
+      ],
+      "withheld": [
+        "No invented battle names, campaigns, exact settlement terms, territorial transfers, casualty figures, personal dates, quotations or awards.",
+        "Master chronology, atlas, approved artwork and historical preservation records unchanged."
       ]
     }
   },
@@ -11496,6 +11673,43 @@
       "withheld": [
         "Named territorial settlements, treaty obligations, precise frontier locations, casualties, trade statistics, named engagements and new dates or events withheld.",
         "No changes to chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "AS07.4": {
+      "newArticles": [
+        "the-armed-peace",
+        "military-institutions-of-the-first-loretician-archon-war",
+        "industrial-and-administrative-legacy-of-the-first-loretician-archon-war",
+        "settlement-of-1282"
+      ],
+      "revisedArticles": [
+        "first-loretician-archon-war",
+        "archon-sphere",
+        "loretician-empire",
+        "archon-armed-forces",
+        "loretician-military-institutions",
+        "archon-military-equipment",
+        "loretician-firearms",
+        "archon-industrial-supply",
+        "garuda-rifles",
+        "edric-veyr",
+        "directorate-of-state-intelligence",
+        "archon-loretician-frontier-disputes",
+        "post-war-archon-loretician-relations"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.4 Option C",
+          "decision": "First great gunpowder conflict, four new codices and thirteen reciprocal revisions; preserve established chronology, institutions and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.4",
+          "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
+        }
+      ],
+      "withheld": [
+        "No invented battle names, campaigns, exact settlement terms, territorial transfers, casualty figures, personal dates, quotations or awards.",
+        "Master chronology, atlas, approved artwork and historical preservation records unchanged."
       ]
     }
   }

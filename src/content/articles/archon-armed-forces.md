@@ -61,6 +61,8 @@ related:
   - lorraine-voltrune
   - isabelle-terio
   - archonian-military-justice
+  - military-institutions-of-the-first-loretician-archon-war
+  - industrial-and-administrative-legacy-of-the-first-loretician-archon-war
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
@@ -109,6 +111,8 @@ Before the introduction of gunpowder, Archon military organisation centred upon 
 The [Loretician–Archon frontier disputes](/Galatonia/history/#event-126) of 1001–1040 A.Di. established the foundations of a prolonged rivalry. This competition unfolded against an evolving industrial and technological environment.
 
 ### The Age of Gunpowder and the First Loretician–Archon War
+
+General Isolde Landgaard, a female High Elf, led the Armed Forces during the first war. She regarded gunpowder rifles as an important resource but retained her belief in the decisiveness of martial valour. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/) and [Industrial and Administrative Legacy of the First Loretician–Archon War](/Galatonia/articles/industrial-and-administrative-legacy-of-the-first-loretician-archon-war/).
 
 Following the [invention of gunpowder](/Galatonia/history/#event-131) in 1127 A.Di., the earliest Archon gunpowder equipment consisted principally of cannons and hand cannons. The Pattern 1178, a musket developed in the Cradle in 1178 A.Di., was subsequently acquired for ranged formations during the [international spread of gunpowder](/Galatonia/history/#event-135). The increasing prevalence of firearms encouraged domestic development. In 1236 A.Di., Archon introduced the Rekia Pattern Rifle, also known as the Rapier, its first indigenous rifle. The designation Ka1 was assigned retrospectively under modern military nomenclature.
 

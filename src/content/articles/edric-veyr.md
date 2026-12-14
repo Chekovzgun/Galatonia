@@ -12,10 +12,13 @@ related:
   - archon-military-historical-figures
   - garuda-rifles
   - first-loretician-archon-war
+  - military-institutions-of-the-first-loretician-archon-war
 ---
 **Edric Veyr** was a Human officer of the historical Garuda Rifles of the Archon Sphere.
 
 ## Service and historical context
+
+Veyr's wartime service belonged to the period of Archon military leadership under General Isolde Landgaard, in which firearm-equipped formations coexisted with inherited martial ideals. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/).
 
 Veyr served with the Garuda Rifles during the First Loretician–Archon War of 1274–1282 A.Di. His career belonged to the generation of Archon officers who witnessed the transition from older infantry traditions towards firearm-equipped formations. The title Colonel is the customary rendering of his military grade in later formation records; it does not establish the contemporary rank insignia or organisation of his era.
 

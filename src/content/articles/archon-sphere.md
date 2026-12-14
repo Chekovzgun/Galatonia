@@ -168,6 +168,9 @@ related:
   - archon-loretician-frontier-disputes
   - loretician-archon-arms-race
   - post-war-archon-loretician-relations
+  - the-armed-peace
+  - military-institutions-of-the-first-loretician-archon-war
+  - industrial-and-administrative-legacy-of-the-first-loretician-archon-war
 ---
 
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
@@ -231,6 +234,8 @@ The [First Archonal Reforms](/Galatonia/history/#event-117) of 853–900 A.Di. r
 Territorial disputes between the Sphere and the Loretician Empire in [1001–1040 A.Di.](/Galatonia/history/#event-126) established a prolonged rivalry. The Gnomish invention of [gunpowder](/Galatonia/history/#event-131) in 1127 A.Di. and its [international diffusion](/Galatonia/history/#event-135) in 1180–1220 A.Di. changed the technological setting of that rivalry. The Sphere was among the powers that gradually adopted the new technology.
 
 ### First Loretician–Archon War
+
+The conflict followed [The Armed Peace](/Galatonia/articles/the-armed-peace/). General Isolde Landgaard led the Archon Armed Forces, recognising the importance of gunpowder rifles while retaining her belief in martial valour. The war accelerated changes in military administration and industrial supply. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/) and [Industrial and Administrative Legacy of the First Loretician–Archon War](/Galatonia/articles/industrial-and-administrative-legacy-of-the-first-loretician-archon-war/).
 
 The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 A.Di.) demonstrated the importance of industrial production, logistics and fortifications. Neither power secured a decisive victory, and a negotiated settlement ended the fighting in 1282 A.Di. The conflict prompted the establishment of the Directorate of State Intelligence as a separate civilian national security institution; its exact foundation date is not established. See [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/).
 

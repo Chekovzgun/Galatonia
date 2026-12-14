@@ -49,6 +49,9 @@ related:
   - archon-loretician-frontier-disputes
   - loretician-archon-arms-race
   - post-war-archon-loretician-relations
+  - the-armed-peace
+  - military-institutions-of-the-first-loretician-archon-war
+  - settlement-of-1282
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -151,6 +154,8 @@ A significant non-military example is [Mana Density Mapping](/Galatonia/articles
 ## International relations
 
 ### Archon Sphere
+
+The first war followed [The Armed Peace](/Galatonia/articles/the-armed-peace/). High Commander Soren Trask led the Loretician forces and embraced gunpowder weaponry combined with Incantation Magic. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/) and [Settlement of 1282 A.Di.](/Galatonia/articles/settlement-of-1282/).
 
 The rivalry remains an important element of the Empire’s continental relations. Industrial competition and military preparedness coexist with diplomatic engagement and selective trade between the two independent states. See [Archon–Loretician Relations](/Galatonia/articles/archon-loretician-relations/); [Archon–Loretician Frontier Disputes](/Galatonia/articles/archon-loretician-frontier-disputes/); [Loretician–Archon Arms Race](/Galatonia/articles/loretician-archon-arms-race/); [Post-war Archon–Loretician Relations](/Galatonia/articles/post-war-archon-loretician-relations/).
 
