@@ -175,6 +175,7 @@
     "PHASE-6-WORK-PLAN.md",
     "scripts/audit-editorial.mjs",
     "scripts/check-site.mjs",
+    "scripts/check-whole-site-browser.mjs",
     "scripts/em08-provenance-inventory.mjs",
     "scripts/phase-viii-approved-snapshot.mjs",
     "sources/editorial/expansion-ledger.json",

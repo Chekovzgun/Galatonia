@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { phaseVIIIProduction } from './phase-viii-approved-snapshot.mjs';
 
 // ER11 preservation: compare exact Git blobs, not merely matching article counts.
 const er11Baseline='9138887dce41a8b92d285e8c87891ddab3eb450b';
@@ -17,11 +18,21 @@ export async function checkWholeSite(browser,origin,base) {
   const expansion = JSON.parse(await readFile(new URL('../sources/editorial/expansion-ledger.json',import.meta.url),'utf8')).articles;
   assert.equal(articles.length,145+Object.keys(expansion).length);
   assert.equal(routes.length,157+Object.keys(expansion).length);
-  assert.equal(articles.length,434,'complete ER11 article corpus');
   const inventory=JSON.parse(await readFile(new URL('../sources/editorial/phase-7-inventory.json',import.meta.url),'utf8')).articles;
-  assert.deepEqual(inventory.map(a=>'articles/'+a.id+'/').sort(),articles,'inventory matches complete article roster');
+  const authorised=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-1-foreign-policy.json',import.meta.url),'utf8'));
+  const frozenRoutes=inventory.map(a=>'articles/'+a.id+'/').sort();
+  const additions=authorised.newArticles.map(id=>'articles/'+id+'/');
+  const fullRoster=[...frozenRoutes,...additions].sort();
+  assert.equal(frozenRoutes.length,434,'complete frozen ER11 article corpus');
+  assert.equal(new Set(fullRoster).size,fullRoster.length,'no duplicate authorised routes');
+  assert.deepEqual(articles,fullRoster,'complete frozen and explicitly authorised article roster');
   assert.ok(inventory.every(a=>['accepted','validated'].includes(a.reviewStatus)),'all substantive reviews accepted');
-  const protectedBlobs=protectedTree('HEAD');
+  // Preserve the complete ER11 historical comparison at the immutable Phase VIII release.
+  // Live changes must independently pass the exact AS07 source/allowlist test.
+  assert.equal(authorised.baseline,phaseVIIIProduction);
+  const liveChanges=execFileSync('git',['diff','--name-only',phaseVIIIProduction,'HEAD','--'],{encoding:'utf8'}).trim().split('\n').sort();
+  assert.deepEqual(liveChanges,authorised.allowedPaths.slice().sort(),'only explicitly authorised live changes');
+  const protectedBlobs=protectedTree(phaseVIIIProduction);
   // Narrow EM03 exception: compare the archived byte-identical Archon source in its original slot.
   // All other protected paths and blobs must still match the ER11 baseline exactly.
   const em03Path='src/content/articles/archon-sphere.md';
@@ -39,7 +50,7 @@ export async function checkWholeSite(browser,origin,base) {
   assert.deepEqual(protectedBlobs.map(l=>l.endsWith('\t'+em03Path)?'100644 blob '+em03ArchiveBlob+'\t'+em03Path:l),protectedTree(er11Baseline),'ER11 protected source, data, asset and original provenance blobs unchanged (Archon archival baseline substituted)');
   const known=new Set(routes.map(route=>base+route));
   const expandedResults=[],visualRows=[];
-  const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/'));
+  const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/').concat(additions));
   const visualDir=resolve(directory,'er11-representative');
   await mkdir(visualDir,{recursive:true});
   const anchors=new Map(),links=[],results=[],failures=[];
@@ -177,8 +188,8 @@ export async function checkWholeSite(browser,origin,base) {
     }
   }
   await writeFile(resolve(directory,'regression-report.json'),JSON.stringify({routeCount:routes.length,results,internalLinks:links.length,checkedFragments,failures},null,2)+'\n');
-  await writeFile(resolve(directory,'er11-expanded-corpus.json'),JSON.stringify({baseline:er11Baseline,protectedBlobCount:protectedBlobs.length,articles:articles.length,results:expandedResults,failures},null,2)+'\n');
-  assert.equal(expandedResults.length,434*2*2,'both themes, both widths, every expanded article');
+  await writeFile(resolve(directory,'er11-expanded-corpus.json'),JSON.stringify({baseline:er11Baseline,protectedBlobCount:protectedBlobs.length,protectedSnapshot:phaseVIIIProduction,frozenArticles:frozenRoutes.length,authorisedAdditions:additions.length,articles:articles.length,results:expandedResults,failures},null,2)+'\n');
+  assert.equal(expandedResults.length,fullRoster.length*2*2,'both themes, both widths, every frozen and authorised expanded article');
   assert.equal(visualRows.length,riskSamples.size*2*2,'representative rendered evidence');
   await writeFile(resolve(visualDir,'manifest.json'),JSON.stringify({sampleArticles:riskSamples.size,configurations:visualRows.length,screenshots:visualRows.length*2,rows:visualRows},null,2)+'\n');
   assert.deepEqual(failures,[],'whole-site browser regression');
