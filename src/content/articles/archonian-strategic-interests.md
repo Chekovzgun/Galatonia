@@ -13,6 +13,7 @@ related:
   - galatonia-in-1762
   - foreign-relations-of-the-archon-sphere
   - archonian-foreign-policy
+  - archon-algonian-relations
 ---
 The Archon Sphere's strategic interests arise from its central continental position, its industrial economy and its historical relationships. Its government seeks to preserve political autonomy without withdrawing from international commerce.
 
@@ -28,6 +29,8 @@ The Archon Sphere's strategic interests arise from its central continental posit
 The Sphere's support for Algonian independence reflects historical friendship and regional interests. Such support is distinct from unconditional military obligations. The central continental geography leaves the Sphere landlocked; its interest in maritime commerce does not constitute a territorial claim against Mesomaic coastal possessions. Foreign commercial transit remains subject to the applicable authorities.
 
 Strategic independence rests upon a combination of domestic industry, diversified international commercial relationships, professional diplomacy and national preparedness.
+
+The relationship with Algonia combines historical solidarity, regional stability and mutual respect for national sovereignty. See [Archon–Algonian Relations](/Galatonia/articles/archon-algonian-relations/).
 
 ## Related context
 

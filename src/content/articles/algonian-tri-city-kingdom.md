@@ -49,6 +49,9 @@ related:
   - algonian-military-equipment
   - characters-and-historical-figures
   - algion
+  - archon-algonian-relations
+  - algonian-assistance-during-the-arkosian-revolution
+  - archon-algonian-commercial-and-industrial-relations
 ---
 The **Algonian Tri-City Kingdom**, commonly referred to as Algonia, is the sole exclusively Human kingdom of the contemporary Known World. Founded by the Hero [Algion](/Galatonia/articles/algion/) in 719 A.Di., it arose from the displacement of Sofogos communities and the dissolution of the League of Principalities. Its territory lies southeast of the Archon Sphere and centres upon the fortified hilltop cities of Rukia, Sodono and Revitide, with Rukia as its capital and an important holy city of Selemina.
 
@@ -123,6 +126,8 @@ The [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-
 ## International relations
 
 ### Archon Sphere
+
+Algonian policy towards the Sphere combines support for its historical friendship with the preservation of Algonian independence. The two governments retain distinct political institutions and commercial responsibilities. See [Archon–Algonian Relations](/Galatonia/articles/archon-algonian-relations/); [Algonian Assistance during the Arkosian Revolution](/Galatonia/articles/algonian-assistance-during-the-arkosian-revolution/); [Archon–Algonian Commercial and Industrial Relations](/Galatonia/articles/archon-algonian-commercial-and-industrial-relations/).
 
 Algonia supported Human resistance movements within the Arkos Empire. Algonian advisers subsequently assisted Human enclaves in advocating for improved political standing within the emerging Archon Sphere.
 

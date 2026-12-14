@@ -4191,7 +4191,8 @@
         "arkos-empire",
         "arkosian-fiscal-crisis",
         "great-walkout",
-        "arkosian-revolutionary-council"
+        "arkosian-revolutionary-council",
+        "algonian-assistance-during-the-arkosian-revolution"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4206,6 +4207,10 @@
         {
           "source": "Master historical chronology events 100, 110, 113–116",
           "decision": "Preserve established dates and outcomes."
+        },
+        {
+          "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
+          "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
         }
       ],
       "withheld": [
@@ -4264,7 +4269,8 @@
         "siege-of-rosenfeld",
         "arkosian-revolutionary-council",
         "imperial-house-civil-war",
-        "great-settlement"
+        "great-settlement",
+        "algonian-assistance-during-the-arkosian-revolution"
       ],
       "workPackage": "AS02.13.6–7 — Touran concessions and late imperial crisis",
       "sources": [
@@ -4315,6 +4321,10 @@
         {
           "source": "Author decision, AS02.13.18",
           "decision": "Revolutionary Council demands trigger internal civil war within Imperial House; surviving youngest daughter High Elf Tekan assumes control, opens dialogue, assists reforms and becomes first Archon."
+        },
+        {
+          "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
+          "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
         }
       ],
       "withheld": [
@@ -5755,7 +5765,8 @@
         "archonian-international-trade",
         "archonian-strategic-trade-regulation",
         "foreign-relations-of-the-archon-sphere",
-        "archonian-international-agreements"
+        "archonian-international-agreements",
+        "archon-algonian-relations"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5770,6 +5781,10 @@
         {
           "source": "Author approval of consolidated AS07.1 foreign policy and diplomatic framework, Option C",
           "decision": "Pragmatic strategic engagement, eight principles, six strategic interests, seven relationship classifications, professional diplomacy with seven functions and three mission forms, six agreement categories; preserve constitutional thresholds, historical dates, autonomy of foreign entities, landlocked geography and military/intelligence distinctions."
+        },
+        {
+          "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
+          "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
         }
       ],
       "withheld": [
@@ -6381,7 +6396,8 @@
         "archonian-housing-and-domestic-life",
         "archonian-cuisine-and-dining-culture",
         "archonian-agriculture",
-        "archonian-food-production-and-distribution"
+        "archonian-food-production-and-distribution",
+        "archon-algonian-commercial-and-industrial-relations"
       ],
       "workPackage": "AS04.2 — regional identities and named settlements",
       "sources": [
@@ -6404,6 +6420,10 @@
         {
           "source": "Author approval, consolidated AS06.4 agriculture, forestry and natural resources, Option C",
           "decision": "Diversified mechanised agriculture and managed resources; six agricultural sectors, six regional emphases, four equipment categories, six conditional magical applications, commercial forestry and regeneration, six resource categories, food production and distribution, surveyed mana extraction rights, monitoring and conservation. No new magical powers, unrestricted mana, commercial-scale druidic production, exact deposits, routes or boundaries. World Tree Branches distinct from ordinary timber; established departments and technical limitations retained."
+        },
+        {
+          "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
+          "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
         }
       ],
       "withheld": [
@@ -8482,7 +8502,8 @@
         "archonian-international-commercial-finance",
         "archonian-strategic-trade-regulation",
         "archonian-international-agreements",
-        "archonian-strategic-interests"
+        "archonian-strategic-interests",
+        "archon-algonian-commercial-and-industrial-relations"
       ],
       "workPackage": "AS06.7 — domestic and international commerce",
       "sources": [
@@ -8493,6 +8514,10 @@
         {
           "source": "Author approval of consolidated AS07.1 foreign policy and diplomatic framework, Option C",
           "decision": "Pragmatic strategic engagement, eight principles, six strategic interests, seven relationship classifications, professional diplomacy with seven functions and three mission forms, six agreement categories; preserve constitutional thresholds, historical dates, autonomy of foreign entities, landlocked geography and military/intelligence distinctions."
+        },
+        {
+          "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
+          "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
         }
       ],
       "withheld": [
@@ -8800,13 +8825,18 @@
         "galatonia-in-1762",
         "archonian-foreign-policy",
         "archonian-strategic-interests",
-        "archonian-international-agreements"
+        "archonian-international-agreements",
+        "archon-algonian-relations"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
         {
           "source": "Author approval of consolidated AS07.1 foreign policy and diplomatic framework, Option C",
           "decision": "Pragmatic strategic engagement, eight principles, six strategic interests, seven relationship classifications, professional diplomacy with seven functions and three mission forms, six agreement categories; preserve constitutional thresholds, historical dates, autonomy of foreign entities, landlocked geography and military/intelligence distinctions."
+        },
+        {
+          "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
+          "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
         }
       ],
       "withheld": [
@@ -8870,18 +8900,91 @@
         "archonian-international-trade",
         "galatonia-in-1762",
         "foreign-relations-of-the-archon-sphere",
-        "archonian-foreign-policy"
+        "archonian-foreign-policy",
+        "archon-algonian-relations"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
         {
           "source": "Author approval of consolidated AS07.1 foreign policy and diplomatic framework, Option C",
           "decision": "Pragmatic strategic engagement, eight principles, six strategic interests, seven relationship classifications, professional diplomacy with seven functions and three mission forms, six agreement categories; preserve constitutional thresholds, historical dates, autonomy of foreign entities, landlocked geography and military/intelligence distinctions."
+        },
+        {
+          "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
+          "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
         }
       ],
       "withheld": [
         "Exact treaty ratification threshold, named treaties, alliance obligations, diplomatic ranks, embassies, appointments, founding dates, specific transit rights and new historical events remain reserved for subsequent author decisions.",
         "No changes to Phase V protected passages, Phase VII records, immutable pilots, Phase VIII artworks, master chronology or atlas."
+      ]
+    },
+    "archon-algonian-relations": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "algonian-tri-city-kingdom",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-strategic-interests",
+        "archonian-diplomatic-service",
+        "algonian-assistance-during-the-arkosian-revolution",
+        "archon-algonian-commercial-and-industrial-relations"
+      ],
+      "workPackage": "AS07.2 — Archon–Algonian relations",
+      "sources": [
+        {
+          "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
+          "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "Named treaties, precise military obligations, assistance quantities, named advisers, exact trade routes, trade statistics, new events and dates withheld.",
+        "No changes to the master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "algonian-assistance-during-the-arkosian-revolution": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "algonian-tri-city-kingdom",
+        "third-arkos-civil-war",
+        "arkosian-human-political-movements",
+        "archon-algonian-relations"
+      ],
+      "workPackage": "AS07.2 — Archon–Algonian relations",
+      "sources": [
+        {
+          "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
+          "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "Named treaties, precise military obligations, assistance quantities, named advisers, exact trade routes, trade statistics, new events and dates withheld.",
+        "No changes to the master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-algonian-commercial-and-industrial-relations": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "algonian-tri-city-kingdom",
+        "archonian-international-trade",
+        "calden",
+        "archon-algonian-relations"
+      ],
+      "workPackage": "AS07.2 — Archon–Algonian relations",
+      "sources": [
+        {
+          "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
+          "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "Named treaties, precise military obligations, assistance quantities, named advisers, exact trade routes, trade statistics, new events and dates withheld.",
+        "No changes to the master chronology, atlas, approved artwork or historical preservation records."
       ]
     }
   },
@@ -11206,6 +11309,34 @@
       "withheld": [
         "Exact treaty ratification threshold, named treaties, alliance obligations, diplomatic ranks, embassies, appointments, founding dates, specific transit rights and new historical events remain reserved for subsequent author decisions.",
         "No changes to Phase V protected passages, Phase VII records, immutable pilots, Phase VIII artworks, master chronology or atlas."
+      ]
+    },
+    "AS07.2": {
+      "newArticles": [
+        "archon-algonian-relations",
+        "algonian-assistance-during-the-arkosian-revolution",
+        "archon-algonian-commercial-and-industrial-relations"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "algonian-tri-city-kingdom",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-strategic-interests",
+        "archonian-diplomatic-service",
+        "third-arkos-civil-war",
+        "arkosian-human-political-movements",
+        "archonian-international-trade",
+        "calden"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
+          "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "Named treaties, precise military obligations, assistance quantities, named advisers, exact trade routes, trade statistics, new events and dates withheld.",
+        "No changes to the master chronology, atlas, approved artwork or historical preservation records."
       ]
     }
   }

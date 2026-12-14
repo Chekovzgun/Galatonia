@@ -5,15 +5,16 @@ import {readFileSync,readdirSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {phaseVIIIProduction,historicalSource} from '../scripts/phase-viii-approved-snapshot.mjs';
 import {artworkByArticle} from '../src/lib/em06-public-artwork.mjs';
-const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const acceptedAS071='a2fa4f81d2095eb2ff4097bb3200c47e3d28de19';
+const read=p=>execFileSync('git',['show',acceptedAS071+':'+p],{encoding:'utf8',maxBuffer:20*1024*1024});
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:20*1024*1024}).trim();
 const pathFor=id=>'src/content/articles/'+id+'.md';
 const record=JSON.parse(read('sources/editorial/phase-6-as07-1-foreign-policy.json'));
 test('AS07.1 author-approved exact expansion, immutable corpus and artwork',()=>{
  assert.equal(record.baseline,phaseVIIIProduction);assert.equal(record.baselineCI,469);
  assert.deepEqual(record.newArticles,["foreign-relations-of-the-archon-sphere","archonian-foreign-policy","archonian-international-agreements","archonian-strategic-interests"]);assert.deepEqual(record.revisedArticles,["archon-sphere","archonian-diplomatic-service","archonian-civilian-government","matriarch-council","directorate-of-state-intelligence","archon-general-headquarters","archonian-international-trade","galatonia-in-1762"]);
- assert.deepEqual(git('diff','--name-only',phaseVIIIProduction,'--').split('\n').sort(),record.allowedPaths.slice().sort());
- assert.equal(readdirSync(new URL('../src/content/articles/',import.meta.url)).filter(p=>p.endsWith('.md')).length,438);
+ assert.deepEqual(git('diff','--name-only',phaseVIIIProduction,acceptedAS071,'--').split('\n').sort(),record.allowedPaths.slice().sort());
+ assert.equal(git('ls-tree','-r','--name-only',acceptedAS071,'src/content/articles/').split('\n').filter(p=>p.endsWith('.md')).length,438);
  const ledger=JSON.parse(historicalSource('sources/editorial/expansion-ledger.json'));
  for(const id of record.newArticles){const actual=read(pathFor(id));assert.equal(actual,record.newSources[id]);assert.match(actual,/^status: canon$/m);assert.doesNotMatch(actual,/remains? unspecified|not yet established|future development|author approval|requires separate historical treatment/i);const related=actual.match(/\nrelated:\n((?:  - [^\n]+\n)+)/)[1].trimEnd().split('\n').map(l=>l.slice(4));ledger.articles[id]={section:'organisations',status:'canon',related,workPackage:'AS07.1 — foreign policy and diplomatic framework',sources:record.authorDecisions,withheld:record.withheld};for(const r of related)assert.ok(read(pathFor(r)).includes('/Galatonia/articles/'+id+'/'));}
  for(const edit of record.edits){const path=pathFor(edit.id),original=historicalSource(path);const i=original.indexOf('\n---\n',4);let expected=original.slice(0,i)+'\n'+edit.links.map(id=>'  - '+id).join('\n')+original.slice(i);for(const change of edit.changes){assert.equal(expected.split(change.before).length,2);expected=expected.replace(change.before,change.after);}assert.equal(read(path),expected,path+' exact authorised edits');if(ledger.articles[edit.id]){ledger.articles[edit.id].related.push(...edit.links);ledger.articles[edit.id].sources.push(...record.authorDecisions);}}

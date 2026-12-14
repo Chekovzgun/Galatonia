@@ -161,6 +161,9 @@ related:
   - foreign-relations-of-the-archon-sphere
   - archonian-foreign-policy
   - archonian-strategic-interests
+  - archon-algonian-relations
+  - algonian-assistance-during-the-arkosian-revolution
+  - archon-algonian-commercial-and-industrial-relations
 ---
 
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
@@ -308,6 +311,8 @@ The Sphere's foreign policy is shaped by the protection of national sovereignty,
 Regulated open commerce supports independent domestic and foreign trade, subject to strategic safeguards and lawful foreign access. The Sphere remains landlocked. See [Archonian Domestic Commerce](/Galatonia/articles/archonian-domestic-commerce/); [Archonian International Trade](/Galatonia/articles/archonian-international-trade/).
 
 ### Algonian Tri-City Kingdom
+
+The bilateral relationship encompasses professional diplomacy and overland commerce alongside historical political solidarity. Each state retains independent sovereignty, and their differing policies towards Gnomish civilisation do not negate their friendship. See [Archon–Algonian Relations](/Galatonia/articles/archon-algonian-relations/); [Algonian Assistance during the Arkosian Revolution](/Galatonia/articles/algonian-assistance-during-the-arkosian-revolution/); [Archon–Algonian Commercial and Industrial Relations](/Galatonia/articles/archon-algonian-commercial-and-industrial-relations/).
 
 Algonia maintains close diplomatic relations with the Sphere. Their relationship is rooted partly in Algonian support for Human resistance movements during the Arkos period and assistance in securing improved political representation. It remains important to Algonian sovereignty.
 
