@@ -31,6 +31,13 @@ assert.ok(as07Paragraph&&!as07Paragraph.includes('\n'),'one authorised paragraph
 const as07Links=[...as07Paragraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
 assert.deepEqual(as07Links.map(l=>l[1]).sort(),as07Flagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
 const as07Text=as07Paragraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+// Astro's Markdown smart punctuation can render the single source apostrophe as U+2019.
+// Accept only that exact typographic substitution at the start of the approved paragraph;
+// do not normalise historical paragraphs or any other character, wording or link.
+assert.ok(as07Text.startsWith("The Sphere's foreign policy "));
+const approvedRenderedText=as07Text.replace("The Sphere's foreign policy ","The Sphere’s foreign policy ");
+const isAs07Text=text=>text===as07Text||text===approvedRenderedText;
+
 const rows=[];const widths=[{width:320,height:720},{width:390,height:844},{width:768,height:1024},{width:1024,height:768},{width:1440,height:1000}];
 const expected=['AS-IV01','AS-IV02','AS-IV03','AS-IV04','AS-IV05','AS-IV06','AS-IV07'];
 const semantic=page=>page.locator('.prose').evaluate(original=>{const clone=original.cloneNode(true);clone.querySelectorAll('.national-exhibit,.article-section-controls,.article-table-hint,.article-contents-return').forEach(n=>n.remove());return [...clone.querySelectorAll('p,h2,h3,table')].map(n=>[n.tagName,n.id,n.textContent]);});
@@ -41,8 +48,8 @@ try{
  const baseline=await semantic(page);
  const paragraphs=baseline.filter(x=>x[0]==='P');
  assert.equal(paragraphs.length,120+1,'frozen EM07 paragraphs plus exact authorised AS07.1 insertion');
- assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===as07Text).length,1,'exact authorised insertion present once');
- assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()!==as07Text).length,120,'frozen paragraph count');
+ assert.equal(paragraphs.filter(x=>isAs07Text(x[2].replace(/\s+/g,' ').trim())).length,1,'exact authorised insertion present once');
+ assert.equal(paragraphs.filter(x=>!isAs07Text(x[2].replace(/\s+/g,' ').trim())).length,120,'frozen paragraph count');
  assert.equal(await page.locator('.national-exhibit .article-table-scroll > table').count(),6);
  const exhibits=await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>({id:n.dataset.exhibitId,text:n.textContent,links:[...n.querySelectorAll('a')].map(a=>a.getAttribute('href')),tables:[...n.querySelectorAll('table')].map(t=>t.textContent)})));
  for(const id of expected)assert.ok(exhibits.some(e=>e.id===id));

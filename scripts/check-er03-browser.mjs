@@ -36,6 +36,13 @@ assert.ok(as07Paragraph&&!as07Paragraph.includes('\n'),'one authorised paragraph
 const as07Links=[...as07Paragraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
 assert.deepEqual(as07Links.map(l=>l[1]).sort(),as07Flagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
 const as07Text=as07Paragraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+// Astro's Markdown smart punctuation can render the single source apostrophe as U+2019.
+// Accept only that exact typographic substitution at the start of the approved paragraph;
+// do not normalise historical paragraphs or any other character, wording or link.
+assert.ok(as07Text.startsWith("The Sphere's foreign policy "));
+const approvedRenderedText=as07Text.replace("The Sphere's foreign policy ","The Sphere’s foreign policy ");
+const isAs07Text=text=>text===as07Text||text===approvedRenderedText;
+
 const rows=[];
 const em08Rows=[];
 const em08Inventory=provenanceInventory();
@@ -120,9 +127,10 @@ try{
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
    assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
    assert.equal(y.paragraphs.length,120+1,'frozen EM07 paragraphs plus exact authorised AS07.1 insertion');
-   const approvedParagraph={text:as07Text,links:as07Links};
-   assert.deepEqual(y.paragraphs.filter(p=>p.text===as07Text),[approvedParagraph],'exact authorised rendered insertion and links');
-   const frozenParagraphs=y.paragraphs.filter(p=>p.text!==as07Text);
+   const candidates=y.paragraphs.filter(p=>isAs07Text(p.text));
+   assert.equal(candidates.length,1,'exact authorised rendered insertion; observed linked paragraphs: '+JSON.stringify(y.paragraphs.filter(p=>p.links.some(l=>as07Links.some(a=>a[1]===l[1])))));
+   assert.deepEqual(candidates[0].links,as07Links,'exact authorised inline link text, destinations and order');
+   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text));
    assert.equal(frozenParagraphs.length,120);
    const remaining=frozenParagraphs.map(p=>JSON.stringify(p));
    for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
