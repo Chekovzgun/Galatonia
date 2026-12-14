@@ -5,10 +5,12 @@ import { resolve } from 'node:path';
 
 const routes=['archon-armed-forces','archonian-manufacturing-enterprises','fa-97-pattern-landship'];
 const viewports=[{width:320,height:720},{width:390,height:844},{width:768,height:1024},{width:1440,height:1000}];
+// Supplementary artwork links are validated separately against the exact frozen and restored roster.
+// Compare every original link in order regardless of the artwork's progressive relocation.
 const semantic=page=>page.locator('.article-layout').evaluate(article=>({
   headings:Array.from(article.querySelectorAll('.prose h2,.prose h3,.prose h4,.prose h5,.prose h6'),n=>[n.tagName,n.id,n.textContent]),
   contents:Array.from(article.querySelectorAll('.article-contents a'),n=>[n.textContent,n.getAttribute('href')]),
-  bodyLinks:Array.from(article.querySelectorAll('.article-body a'),n=>[n.textContent,n.getAttribute('href')])
+  bodyLinks:Array.from([...article.querySelectorAll('.article-body a')].filter(n=>!n.closest('figure.contextual-artwork[data-artwork-id]')),n=>[n.textContent,n.getAttribute('href')])
 }));
 export async function checkER11Navigation(browser,origin,base) {
   const directory=resolve('qa-reading','er11-navigation');

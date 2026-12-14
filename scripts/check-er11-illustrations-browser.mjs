@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
-import { artworkByArticle } from '../src/lib/em06-artwork.mjs';
+import { artworkByArticle } from '../src/lib/em06-public-artwork.mjs';
 
 const routes=['archon-armed-forces','lorraine-voltrune','fa-97-pattern-landship'];
 const viewports=[{width:320,height:720},{width:390,height:844},{width:768,height:1024},{width:1440,height:1000}];

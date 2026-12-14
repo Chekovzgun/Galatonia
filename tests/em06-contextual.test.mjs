@@ -29,7 +29,9 @@ test('EM06 contextual roster, frozen source, no archive-only derivatives',()=>{
  assert.equal(git('hash-object',archon).trim(),'1975bac6e4607192782ed5b48e20666131fd29d0');
  assert.equal(readFileSync(archon,'utf8'),readFileSync('phase-viii/em07-approved-article.md','utf8'));
  // Artwork implementation, register and transport archives remain exactly as accepted at CI #454.
- assert.equal(git('diff','--name-only','cab9a3726b6e74df458d79a0dfbc5c8daa3bd907','--','src/lib/em06-artwork.mjs','src/components/ContextualArtwork.astro','src/pages/em06/','phase-viii/Galatonia_EM06_Final_Display.zip','phase-viii/Galatonia_EM06_Phone_1.zip','phase-viii/Galatonia_EM06_Phone_2.zip','phase-viii/Galatonia_EM06_Phone_3_retry.zip').trim(),'');
+ assert.equal(git('diff','--name-only','cab9a3726b6e74df458d79a0dfbc5c8daa3bd907','--','src/lib/em06-artwork.mjs','src/components/ContextualArtwork.astro','phase-viii/Galatonia_EM06_Final_Display.zip','phase-viii/Galatonia_EM06_Phone_1.zip','phase-viii/Galatonia_EM06_Phone_2.zip','phase-viii/Galatonia_EM06_Phone_3_retry.zip').trim(),'');
+ const assetRoute='src/pages/em06/[asset].webp.ts';
+ assert.equal(readFileSync(assetRoute,'utf8'),git('show','cab9a3726b6e74df458d79a0dfbc5c8daa3bd907:'+assetRoute).replace('em06-artwork.mjs','em06-public-artwork.mjs'));
  for(const [id,figures] of Object.entries(artworkByArticle)){
   const text=readFileSync('src/content/articles/'+id+'.md','utf8');
   const headings=text.split('\n').filter(s=>/^#{2,4} /.test(s)).map(s=>s.replace(/^#+ /,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''));

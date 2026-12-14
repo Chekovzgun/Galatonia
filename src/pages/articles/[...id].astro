@@ -5,7 +5,7 @@ import NationalProfile from '../../components/NationalProfile.astro';
 import NationalExhibits from '../../components/NationalExhibits.astro';
 import ContextualArtwork from '../../components/ContextualArtwork.astro';
 import HistoricalReferenceGuide from '../../components/HistoricalReferenceGuide.astro';
-import { artworkByArticle } from '../../lib/em06-artwork.mjs';
+import { artworkByArticle } from '../../lib/em06-public-artwork.mjs';
 import { nationalExhibits } from '../../lib/national-exhibits.mjs';
 import { nationalProfiles } from '../../lib/national-profiles.mjs';
 import { planArticleLead, presentationPilots } from '../../lib/article-presentation.mjs';
@@ -329,7 +329,7 @@ const hasSide = Boolean(data.figure || facts.length);
         if(sub)sub.before(figure);else body.append(figure);
       }else{
         let next=heading.nextElementSibling;
-        while(next&&!/^H[1-3]$/.test(next.tagName))next=next.nextElementSibling;
+        while(next&&!/^H[1-6]$/.test(next.tagName))next=next.nextElementSibling;
         if(next)next.before(figure);else body.append(figure);
       }
     }
