@@ -73,6 +73,6 @@ try{
   }
  }
  await nojs.close();
- assert.equal(rows.length,272);
- await writeFile(resolve(out,'manifest.json'),JSON.stringify({placements:68,articles:31,derivatives:66,screenshots:rows.length,noJavaScript:'passed',rows},null,2)+'\n');
+ assert.equal(rows.length,504);
+ await writeFile(resolve(out,'manifest.json'),JSON.stringify({placements:126,articles:52,derivatives:124,screenshots:rows.length,noJavaScript:'passed',rows},null,2)+'\n');
 }finally{await browser.close();await new Promise(ok=>server.close(ok));}

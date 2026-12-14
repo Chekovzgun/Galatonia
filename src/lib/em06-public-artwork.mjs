@@ -1,7 +1,9 @@
 // Additive flagship placement roster. The accepted Phase VIII reader and asset hashes remain frozen.
 import assert from 'node:assert/strict';
-import {artworkByArticle as frozen, artworkAssets} from './em06-artwork.mjs';
-export {artworkAssets,artworkBytes} from './em06-artwork.mjs';
+import {artworkByArticle as frozen, artworkAssets as frozenAssets, artworkBytes as frozenBytes} from './em06-artwork.mjs';
+import {restoredByArticle,restoredAssets,restoredBytes} from './em06-restoration.mjs';
+export const artworkAssets=Object.freeze({...frozenAssets,...restoredAssets});
+export function artworkBytes(name){return Object.hasOwn(frozenAssets,name)?frozenBytes(name):restoredBytes(name);}
 export const additionalPlacements=Object.freeze({
   "archon-sphere": {
     "EM06-M039": "third-arkos-civil-war-and-foundation",
@@ -48,10 +50,13 @@ for(const [article,placements] of Object.entries(additionalPlacements)){
  }
 }
 for(const [article,items] of Object.entries(frozen))assert.deepEqual(current[article].slice(0,items.length),items);
-assert.equal(Object.keys(current).length,31);
-assert.equal(Object.values(current).flat().length,68);
-assert.equal(current['archon-sphere'].length,30);
-assert.equal(current['archon-armed-forces'].length,6);
-assert.equal(new Set(Object.values(current).flat().map(f=>f.id)).size,33);
-assert.equal(Object.keys(artworkAssets).length,66);
+assert.equal(Object.values(current).flat().length,68,'Retain all draft redistribution placements');
+for(const [article,figures] of Object.entries(restoredByArticle)){const items=current[article]??=[];for(const f of figures){assert(!items.some(i=>i.id===f.id));items.push(f);}}
+assert.equal(Object.keys(current).length,52);
+assert.equal(Object.values(current).flat().length,126);
+assert.equal(current['archon-sphere'].length,49);
+assert.equal(current['archon-armed-forces'].length,17);
+assert.equal(new Set(Object.values(current).flat().map(f=>f.id)).size,62);
+assert.equal(Object.keys(artworkAssets).length,124);
+for(const [name,d] of Object.entries(frozenAssets))assert.deepEqual(artworkAssets[name],d);
 export const artworkByArticle=Object.freeze(current);
