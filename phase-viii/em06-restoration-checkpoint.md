@@ -1,0 +1,5 @@
+# EM06 artwork restoration — draft checkpoint
+
+The production Phase VIII release contained 33 unique artworks across 39 placements. This draft adds 29 contextual placements of those already-published approved derivatives, retaining all 39 original placements. The Archon Sphere moves from seven to 30 illustrations; the Armed Forces receives 6 supplementary illustrations including the approved recruit familiarisation scene. No Markdown, historical attribution, original asset or frozen Phase VIII archive is changed.
+
+This is a partial correction, not the complete artwork restoration. The 29 recovered publication candidates (58 responsive derivatives) remain outside the repository pending supported binary transfer and visual/placement validation; the woodland, rifle-range, academy, pilots, armour and remembrance artwork must not be marked integrated until that occurs. Existing approvals stand. No regeneration or new author decisions are required for already-approved art. EM09 and AS07–AS10 remain paused. Do not merge or deploy before the consolidated release decision.

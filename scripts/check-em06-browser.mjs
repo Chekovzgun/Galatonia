@@ -5,7 +5,7 @@ import { readFile, stat, mkdir, writeFile } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
 import { chromium } from 'playwright';
 import { createHash } from 'node:crypto';
-import { artworkByArticle, artworkAssets } from '../src/lib/em06-artwork.mjs';
+import { artworkByArticle, artworkAssets } from '../src/lib/em06-public-artwork.mjs';
 const root=resolve('dist'),out=resolve('qa-em06'),base='/Galatonia/';
 await mkdir(out,{recursive:true});
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.mjs':'text/javascript','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.svg':'image/svg+xml','.woff2':'font/woff2','.json':'application/json'};
@@ -73,6 +73,6 @@ try{
   }
  }
  await nojs.close();
- assert.equal(rows.length,156);
- await writeFile(resolve(out,'manifest.json'),JSON.stringify({placements:39,articles:30,derivatives:66,screenshots:rows.length,noJavaScript:'passed',rows},null,2)+'\n');
+ assert.equal(rows.length,272);
+ await writeFile(resolve(out,'manifest.json'),JSON.stringify({placements:68,articles:31,derivatives:66,screenshots:rows.length,noJavaScript:'passed',rows},null,2)+'\n');
 }finally{await browser.close();await new Promise(ok=>server.close(ok));}
