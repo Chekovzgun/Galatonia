@@ -218,7 +218,8 @@
     "src/content/articles/foreign-relations-of-the-archon-sphere.md",
     "src/content/articles/third-arkos-civil-war.md",
     "tests/as07-2-authorised-expansion.test.mjs",
-    "tests/as07-authorised-expansion.test.mjs"
+    "tests/as07-authorised-expansion.test.mjs",
+    "tests/em04-history.test.mjs"
   ],
   "masterTimelineChanges": 0,
   "atlasChanges": 0,

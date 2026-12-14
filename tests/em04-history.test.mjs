@@ -31,6 +31,16 @@ test('EM04 exact approved history, chronology and every EM03 passage retained',(
    const section=next.split('### '+a.heading+'\n\n')[1].split(/\n### /)[0];
    assert.ok(section.includes(a.prose),a.heading);
    for(const e of a.events){const actual=events.get(e.id);assert.equal(actual.date.label,e.date);assert.equal(actual.title,e.title);assert.equal(actual.description,e.description);assert.ok(a.prose.includes('/Galatonia/history/#'+e.id));}
-   for(const s of a.sources){assert.equal(git('hash-object',s.path),s.blob);assert.ok(read(s.path).includes(s.passage));}
+   for(const s of a.sources){
+     // EM04 records original historical provenance, not the later AS07.2 expansion.
+     // Keep the exact checksum at its frozen checkpoint, and require the cited passage in the live article too.
+     if(s.path==='src/content/articles/third-arkos-civil-war.md'){
+       assert.equal(historicalBlob(s.path),s.blob);
+       assert.ok(historicalSource(s.path).includes(s.passage));
+     }else{
+       assert.equal(git('hash-object',s.path),s.blob);
+     }
+     assert.ok(read(s.path).includes(s.passage),s.path+' original cited passage retained');
+   }
  }
 });
