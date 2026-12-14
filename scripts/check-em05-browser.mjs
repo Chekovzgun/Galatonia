@@ -114,6 +114,13 @@ assert.ok(eighthParagraph&&!eighthParagraph.includes('\n'));
 const eighthLinks=[...eighthParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
 assert.deepEqual(eighthLinks.map(l=>l[1]).sort(),eighthFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
 const eighthText=eighthParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+// AS07.8 has exactly one source apostrophe, which Astro may render as U+2019.
+// Admit only this specific typographic substitution, never a general normalisation.
+assert.equal((eighthText.match(/'/g)||[]).length,1);
+assert.ok(eighthText.includes("The Sphere's military preparedness,"));
+const eighthRenderedText=eighthText.replace("The Sphere's military preparedness,","The Sphere’s military preparedness,");
+const isEighthText=text=>text===eighthText||text===eighthRenderedText;
+
 
 
 
@@ -139,8 +146,8 @@ try{
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===fifthText).length,1,'exact AS07.5 insertion present once');
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===sixthText).length,1,'exact AS07.6 insertion present once');
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===seventhText).length,1,'exact AS07.7 insertion present once');
- assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===eighthText).length,1,'exact AS07.8 insertion present once');
- assert.equal(paragraphs.filter(x=>!isAs07Text(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==secondText&&x[2].replace(/\s+/g,' ').trim()!==thirdText&&x[2].replace(/\s+/g,' ').trim()!==fourthText&&x[2].replace(/\s+/g,' ').trim()!==fifthText&&x[2].replace(/\s+/g,' ').trim()!==sixthText&&x[2].replace(/\s+/g,' ').trim()!==seventhText&&x[2].replace(/\s+/g,' ').trim()!==eighthText).length,120,'frozen paragraph count');
+ assert.equal(paragraphs.filter(x=>isEighthText(x[2].replace(/\s+/g,' ').trim())).length,1,'exact AS07.8 insertion present once');
+ assert.equal(paragraphs.filter(x=>!isAs07Text(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==secondText&&x[2].replace(/\s+/g,' ').trim()!==thirdText&&x[2].replace(/\s+/g,' ').trim()!==fourthText&&x[2].replace(/\s+/g,' ').trim()!==fifthText&&x[2].replace(/\s+/g,' ').trim()!==sixthText&&x[2].replace(/\s+/g,' ').trim()!==seventhText&&!isEighthText(x[2].replace(/\s+/g,' ').trim())).length,120,'frozen paragraph count');
  assert.equal(await page.locator('.national-exhibit .article-table-scroll > table').count(),6);
  const exhibits=await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>({id:n.dataset.exhibitId,text:n.textContent,links:[...n.querySelectorAll('a')].map(a=>a.getAttribute('href')),tables:[...n.querySelectorAll('table')].map(t=>t.textContent)})));
  for(const id of expected)assert.ok(exhibits.some(e=>e.id===id));

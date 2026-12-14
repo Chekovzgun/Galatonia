@@ -119,6 +119,13 @@ assert.ok(eighthParagraph&&!eighthParagraph.includes('\n'));
 const eighthLinks=[...eighthParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
 assert.deepEqual(eighthLinks.map(l=>l[1]).sort(),eighthFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
 const eighthText=eighthParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+// AS07.8 has exactly one source apostrophe, which Astro may render as U+2019.
+// Admit only this specific typographic substitution, never a general normalisation.
+assert.equal((eighthText.match(/'/g)||[]).length,1);
+assert.ok(eighthText.includes("The Sphere's military preparedness,"));
+const eighthRenderedText=eighthText.replace("The Sphere's military preparedness,","The Sphere’s military preparedness,");
+const isEighthText=text=>text===eighthText||text===eighthRenderedText;
+
 
 
 
@@ -220,8 +227,19 @@ try{
    assert.deepEqual(y.paragraphs.filter(p=>p.text===fifthText),[{text:fifthText,links:fifthLinks}],'exact AS07.5 rendered paragraph and links');
    assert.deepEqual(y.paragraphs.filter(p=>p.text===sixthText),[{text:sixthText,links:sixthLinks}],'exact AS07.6 rendered paragraph and links');
    assert.deepEqual(y.paragraphs.filter(p=>p.text===seventhText),[{text:seventhText,links:seventhLinks}],'exact AS07.7 rendered paragraph and links');
-   assert.deepEqual(y.paragraphs.filter(p=>p.text===eighthText),[{text:eighthText,links:eighthLinks}],'exact AS07.8 rendered paragraph and links');
-   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText&&p.text!==thirdText&&p.text!==fourthText&&p.text!==fifthText&&p.text!==sixthText&&p.text!==seventhText&&p.text!==eighthText);
+   const eighthCandidates=y.paragraphs.filter(p=>isEighthText(p.text));
+   assert.equal(eighthCandidates.length,1,'exact AS07.8 rendered paragraph');
+   assert.deepEqual(eighthCandidates[0].links,eighthLinks,'exact AS07.8 inline link text, destinations and order');
+   const eighthPlacement=await b.evaluate(()=>{
+     const norm=s=>(s||'').replace(/\s+/g,' ').trim();
+     const headings=[...document.querySelectorAll('.prose h3')].filter(h=>norm(h.textContent)==='Modern Age');
+     if(headings.length!==1)return {error:'Modern Age heading count '+headings.length};
+     const p=headings[0].nextElementSibling;
+     if(!p||p.tagName!=='P')return {error:'expected paragraph immediately after Modern Age heading'};
+     return {text:norm(p.textContent),links:[...p.querySelectorAll('a')].map(n=>[norm(n.textContent),n.getAttribute('href')])};
+   });
+   assert.deepEqual(eighthPlacement,eighthCandidates[0],'exact AS07.8 insertion placement');
+   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText&&p.text!==thirdText&&p.text!==fourthText&&p.text!==fifthText&&p.text!==sixthText&&p.text!==seventhText&&!isEighthText(p.text));
    assert.equal(frozenParagraphs.length,120);
    const remaining=frozenParagraphs.map(p=>JSON.stringify(p));
    for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
