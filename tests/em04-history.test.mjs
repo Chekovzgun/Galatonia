@@ -32,9 +32,9 @@ test('EM04 exact approved history, chronology and every EM03 passage retained',(
    assert.ok(section.includes(a.prose),a.heading);
    for(const e of a.events){const actual=events.get(e.id);assert.equal(actual.date.label,e.date);assert.equal(actual.title,e.title);assert.equal(actual.description,e.description);assert.ok(a.prose.includes('/Galatonia/history/#'+e.id));}
    for(const s of a.sources){
-     // EM04 records original historical provenance, not the later AS07.2 expansion.
+     // EM04 records original historical provenance, not the later AS07.2–3 expansions.
      // Keep the exact checksum at its frozen checkpoint, and require the cited passage in the live article too.
-     if(s.path==='src/content/articles/third-arkos-civil-war.md'){
+     if(['src/content/articles/third-arkos-civil-war.md','src/content/articles/first-loretician-archon-war.md','src/content/articles/second-loretician-archon-war.md'].includes(s.path)){
        assert.equal(historicalBlob(s.path),s.blob);
        assert.ok(historicalSource(s.path).includes(s.passage));
      }else{

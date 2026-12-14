@@ -20,6 +20,7 @@ related:
   - archonian-international-agreements
   - archonian-strategic-interests
   - archon-algonian-commercial-and-industrial-relations
+  - post-war-archon-loretician-relations
 ---
 The landlocked Archon Sphere participates in international commerce through inland waterways, overland connections and lawful access to foreign commercial infrastructure. International technical exchange and imports remain economically important without establishing national self-sufficiency.
 
@@ -49,6 +50,8 @@ Potential imports include specialised machinery, precision components, metallurg
 Archonian merchants may potentially contract foreign shipping companies, use foreign warehouses or arrange transit through neighbouring territories under applicable agreements. Mesomaic-controlled coastal territories separate the Sphere from the ocean. No sovereign Archonian ocean ports, guaranteed access to Mesomaic waters, extraterritorial concessions, Archonian-controlled maritime corridors or ocean-going Archonian military fleet are established. Exact access arrangements remain unspecified.
 
 Commercial ties with Algonia encompass overland trade, manufactured goods, specialist equipment and services within the applicable national commercial and strategic trade frameworks. See [Archon–Algonian Commercial and Industrial Relations](/Galatonia/articles/archon-algonian-commercial-and-industrial-relations/).
+
+Selective trade with the Loretician Empire coexists with strategic competition and remains subject to applicable commercial and security regulation. See [Post-war Archon–Loretician Relations](/Galatonia/articles/post-war-archon-loretician-relations/).
 
 ## Related context
 

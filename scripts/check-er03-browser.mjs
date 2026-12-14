@@ -53,6 +53,18 @@ assert.ok(secondParagraph&&!secondParagraph.includes('\n'));
 const secondLinks=[...secondParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
 assert.deepEqual(secondLinks.map(l=>l[1]).sort(),secondFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
 const secondText=secondParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+const thirdRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-3-loretician-rivalry.json'),'utf8'));
+const thirdFlagship=thirdRecord.edits.find(e=>e.id==='archon-sphere');
+assert.equal(thirdFlagship.changes.length,1);
+const thirdEdit=thirdFlagship.changes[0];
+assert.equal(thirdEdit.before,'### Loretician Empire\n');
+assert.ok(thirdEdit.after.startsWith(thirdEdit.before));
+const thirdParagraph=thirdEdit.after.slice(thirdEdit.before.length).trim();
+assert.ok(thirdParagraph&&!thirdParagraph.includes('\n'));
+const thirdLinks=[...thirdParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(thirdLinks.map(l=>l[1]).sort(),thirdFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const thirdText=thirdParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+
 
 
 const rows=[];
@@ -138,12 +150,13 @@ try{
    // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
    assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
-   assert.equal(y.paragraphs.length,120+2,'frozen EM07 paragraphs plus exact authorised AS07.1 and AS07.2 insertions');
+   assert.equal(y.paragraphs.length,120+3,'frozen EM07 paragraphs plus exact authorised AS07.1–3 insertions');
    const candidates=y.paragraphs.filter(p=>isAs07Text(p.text));
    assert.equal(candidates.length,1,'exact authorised rendered insertion; observed linked paragraphs: '+JSON.stringify(y.paragraphs.filter(p=>p.links.some(l=>as07Links.some(a=>a[1]===l[1])))));
    assert.deepEqual(candidates[0].links,as07Links,'exact authorised inline link text, destinations and order');
    assert.deepEqual(y.paragraphs.filter(p=>p.text===secondText),[{text:secondText,links:secondLinks}],'exact AS07.2 rendered paragraph and links');
-   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText);
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===thirdText),[{text:thirdText,links:thirdLinks}],'exact AS07.3 rendered paragraph and links');
+   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText&&p.text!==thirdText);
    assert.equal(frozenParagraphs.length,120);
    const remaining=frozenParagraphs.map(p=>JSON.stringify(p));
    for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
@@ -159,7 +172,7 @@ try{
    assert.deepEqual(cultureRefs,[{text:'Further information: Archonian Cultural Traditions.',links:[['Archonian Cultural Traditions','/Galatonia/articles/archonian-cultural-traditions/']]}],'single cultural reference with exact punctuation and destination');
    for(const id of ['education-and-professional-life','intergenerational-relationships','regional-cultural-identities'])assert.ok(y.headings.some(h=>h[0]===id),'EM07 anchor '+id);
    for(const key of ['facts','tables'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
-   assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1]),...secondLinks.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
+   assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1]),...secondLinks.map(l=>l[1]),...thirdLinks.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
   }else if(id==='third-arkos-civil-war'){
    // AS07.2 explicitly authorises a single paragraph and reciprocal link in this pilot.
    // Compare the entire original rendered body, original ordered paragraphs and all

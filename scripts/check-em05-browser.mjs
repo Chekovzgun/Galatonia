@@ -48,6 +48,18 @@ assert.ok(secondParagraph&&!secondParagraph.includes('\n'));
 const secondLinks=[...secondParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
 assert.deepEqual(secondLinks.map(l=>l[1]).sort(),secondFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
 const secondText=secondParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+const thirdRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-3-loretician-rivalry.json'),'utf8'));
+const thirdFlagship=thirdRecord.edits.find(e=>e.id==='archon-sphere');
+assert.equal(thirdFlagship.changes.length,1);
+const thirdEdit=thirdFlagship.changes[0];
+assert.equal(thirdEdit.before,'### Loretician Empire\n');
+assert.ok(thirdEdit.after.startsWith(thirdEdit.before));
+const thirdParagraph=thirdEdit.after.slice(thirdEdit.before.length).trim();
+assert.ok(thirdParagraph&&!thirdParagraph.includes('\n'));
+const thirdLinks=[...thirdParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(thirdLinks.map(l=>l[1]).sort(),thirdFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const thirdText=thirdParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+
 
 
 const rows=[];const widths=[{width:320,height:720},{width:390,height:844},{width:768,height:1024},{width:1024,height:768},{width:1440,height:1000}];
@@ -59,10 +71,11 @@ try{
  assert.equal(await page.locator('.national-exhibits-collection .national-exhibit').count(),7);
  const baseline=await semantic(page);
  const paragraphs=baseline.filter(x=>x[0]==='P');
- assert.equal(paragraphs.length,120+2,'frozen EM07 paragraphs plus exact authorised AS07.1 and AS07.2 insertions');
+ assert.equal(paragraphs.length,120+3,'frozen EM07 paragraphs plus exact authorised AS07.1–3 insertions');
  assert.equal(paragraphs.filter(x=>isAs07Text(x[2].replace(/\s+/g,' ').trim())).length,1,'exact authorised insertion present once');
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===secondText).length,1,'exact AS07.2 insertion present once');
- assert.equal(paragraphs.filter(x=>!isAs07Text(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==secondText).length,120,'frozen paragraph count');
+ assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===thirdText).length,1,'exact AS07.3 insertion present once');
+ assert.equal(paragraphs.filter(x=>!isAs07Text(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==secondText&&x[2].replace(/\s+/g,' ').trim()!==thirdText).length,120,'frozen paragraph count');
  assert.equal(await page.locator('.national-exhibit .article-table-scroll > table').count(),6);
  const exhibits=await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>({id:n.dataset.exhibitId,text:n.textContent,links:[...n.querySelectorAll('a')].map(a=>a.getAttribute('href')),tables:[...n.querySelectorAll('table')].map(t=>t.textContent)})));
  for(const id of expected)assert.ok(exhibits.some(e=>e.id===id));

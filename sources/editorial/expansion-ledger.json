@@ -3312,7 +3312,9 @@
         "edric-veyr",
         "archon-campaign-and-service-medals",
         "second-loretician-archon-war",
-        "directorate-of-state-intelligence"
+        "directorate-of-state-intelligence",
+        "archon-loretician-frontier-disputes",
+        "post-war-archon-loretician-relations"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3323,6 +3325,10 @@
         {
           "source": "Delegated AF12 development",
           "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        },
+        {
+          "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
+          "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
         }
       ],
       "withheld": [
@@ -3340,7 +3346,9 @@
         "levina-lorkurt",
         "archon-campaign-and-service-medals",
         "first-loretician-archon-war",
-        "samuel-tarson"
+        "samuel-tarson",
+        "loretician-archon-arms-race",
+        "post-war-archon-loretician-relations"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3351,6 +3359,10 @@
         {
           "source": "Delegated AF12 development",
           "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        },
+        {
+          "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
+          "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
         }
       ],
       "withheld": [
@@ -5766,7 +5778,8 @@
         "archonian-strategic-trade-regulation",
         "foreign-relations-of-the-archon-sphere",
         "archonian-international-agreements",
-        "archon-algonian-relations"
+        "archon-algonian-relations",
+        "archon-loretician-relations"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5785,6 +5798,10 @@
         {
           "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
           "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
+        },
+        {
+          "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
+          "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
         }
       ],
       "withheld": [
@@ -8503,7 +8520,8 @@
         "archonian-strategic-trade-regulation",
         "archonian-international-agreements",
         "archonian-strategic-interests",
-        "archon-algonian-commercial-and-industrial-relations"
+        "archon-algonian-commercial-and-industrial-relations",
+        "post-war-archon-loretician-relations"
       ],
       "workPackage": "AS06.7 — domestic and international commerce",
       "sources": [
@@ -8518,6 +8536,10 @@
         {
           "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
           "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
+        },
+        {
+          "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
+          "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
         }
       ],
       "withheld": [
@@ -8826,7 +8848,8 @@
         "archonian-foreign-policy",
         "archonian-strategic-interests",
         "archonian-international-agreements",
-        "archon-algonian-relations"
+        "archon-algonian-relations",
+        "archon-loretician-relations"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
@@ -8837,6 +8860,10 @@
         {
           "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
           "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
+        },
+        {
+          "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
+          "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
         }
       ],
       "withheld": [
@@ -8855,13 +8882,18 @@
         "archon-general-headquarters",
         "foreign-relations-of-the-archon-sphere",
         "archonian-strategic-interests",
-        "archonian-international-agreements"
+        "archonian-international-agreements",
+        "archon-loretician-relations"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
         {
           "source": "Author approval of consolidated AS07.1 foreign policy and diplomatic framework, Option C",
           "decision": "Pragmatic strategic engagement, eight principles, six strategic interests, seven relationship classifications, professional diplomacy with seven functions and three mission forms, six agreement categories; preserve constitutional thresholds, historical dates, autonomy of foreign entities, landlocked geography and military/intelligence distinctions."
+        },
+        {
+          "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
+          "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
         }
       ],
       "withheld": [
@@ -8901,7 +8933,8 @@
         "galatonia-in-1762",
         "foreign-relations-of-the-archon-sphere",
         "archonian-foreign-policy",
-        "archon-algonian-relations"
+        "archon-algonian-relations",
+        "archon-loretician-relations"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
@@ -8912,6 +8945,10 @@
         {
           "source": "Author approval of AS07.2 Option C and instruction to implement after CI #475",
           "decision": "Enduring strategic friendship, historical Algonian assistance, independent sovereignty, commercial cooperation and credible ideological differences; three new codices and nine reciprocal revisions."
+        },
+        {
+          "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
+          "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
         }
       ],
       "withheld": [
@@ -8985,6 +9022,98 @@
       "withheld": [
         "Named treaties, precise military obligations, assistance quantities, named advisers, exact trade routes, trade statistics, new events and dates withheld.",
         "No changes to the master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-loretician-relations": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "loretician-empire",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-strategic-interests",
+        "archonian-diplomatic-service",
+        "archon-loretician-frontier-disputes",
+        "loretician-archon-arms-race",
+        "post-war-archon-loretician-relations"
+      ],
+      "workPackage": "AS07.3 — Archon–Loretician rivalry",
+      "sources": [
+        {
+          "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
+          "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "Named territorial settlements, treaty obligations, precise frontier locations, casualties, trade statistics, named engagements and new dates or events withheld.",
+        "No changes to chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-loretician-frontier-disputes": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "loretician-empire",
+        "first-loretician-archon-war",
+        "archon-loretician-relations"
+      ],
+      "workPackage": "AS07.3 — Archon–Loretician rivalry",
+      "sources": [
+        {
+          "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
+          "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "Named territorial settlements, treaty obligations, precise frontier locations, casualties, trade statistics, named engagements and new dates or events withheld.",
+        "No changes to chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "loretician-archon-arms-race": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "loretician-empire",
+        "second-loretician-archon-war",
+        "archon-loretician-relations"
+      ],
+      "workPackage": "AS07.3 — Archon–Loretician rivalry",
+      "sources": [
+        {
+          "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
+          "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "Named territorial settlements, treaty obligations, precise frontier locations, casualties, trade statistics, named engagements and new dates or events withheld.",
+        "No changes to chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "post-war-archon-loretician-relations": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "loretician-empire",
+        "first-loretician-archon-war",
+        "second-loretician-archon-war",
+        "archonian-international-trade",
+        "galatonia-in-1762",
+        "archon-loretician-relations"
+      ],
+      "workPackage": "AS07.3 — Archon–Loretician rivalry",
+      "sources": [
+        {
+          "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
+          "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "Named territorial settlements, treaty obligations, precise frontier locations, casualties, trade statistics, named engagements and new dates or events withheld.",
+        "No changes to chronology, atlas, approved artwork or historical preservation records."
       ]
     }
   },
@@ -11337,6 +11466,36 @@
       "withheld": [
         "Named treaties, precise military obligations, assistance quantities, named advisers, exact trade routes, trade statistics, new events and dates withheld.",
         "No changes to the master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "AS07.3": {
+      "newArticles": [
+        "archon-loretician-relations",
+        "archon-loretician-frontier-disputes",
+        "loretician-archon-arms-race",
+        "post-war-archon-loretician-relations"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "loretician-empire",
+        "first-loretician-archon-war",
+        "second-loretician-archon-war",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-strategic-interests",
+        "archonian-diplomatic-service",
+        "archonian-international-trade",
+        "galatonia-in-1762"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
+          "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "Named territorial settlements, treaty obligations, precise frontier locations, casualties, trade statistics, named engagements and new dates or events withheld.",
+        "No changes to chronology, atlas, approved artwork or historical preservation records."
       ]
     }
   }

@@ -164,6 +164,10 @@ related:
   - archon-algonian-relations
   - algonian-assistance-during-the-arkosian-revolution
   - archon-algonian-commercial-and-industrial-relations
+  - archon-loretician-relations
+  - archon-loretician-frontier-disputes
+  - loretician-archon-arms-race
+  - post-war-archon-loretician-relations
 ---
 
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
@@ -317,6 +321,8 @@ The bilateral relationship encompasses professional diplomacy and overland comme
 Algonia maintains close diplomatic relations with the Sphere. Their relationship is rooted partly in Algonian support for Human resistance movements during the Arkos period and assistance in securing improved political representation. It remains important to Algonian sovereignty.
 
 ### Loretician Empire
+
+The relationship combines enduring strategic rivalry with professional diplomacy and selective commercial engagement. Both states retain independent political institutions, and continued military preparedness does not make renewed war inevitable. See [Archon–Loretician Relations](/Galatonia/articles/archon-loretician-relations/); [Archon–Loretician Frontier Disputes](/Galatonia/articles/archon-loretician-frontier-disputes/); [Loretician–Archon Arms Race](/Galatonia/articles/loretician-archon-arms-race/); [Post-war Archon–Loretician Relations](/Galatonia/articles/post-war-archon-loretician-relations/).
 
 The Sphere and the [Loretician Empire](/Galatonia/articles/loretician-empire/) represent distinct traditions of Elven political development. Their rivalry involved [frontier disputes](/Galatonia/history/#event-126) and military competition, culminating in two wars.
 

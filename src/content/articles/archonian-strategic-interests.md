@@ -14,6 +14,7 @@ related:
   - foreign-relations-of-the-archon-sphere
   - archonian-foreign-policy
   - archon-algonian-relations
+  - archon-loretician-relations
 ---
 The Archon Sphere's strategic interests arise from its central continental position, its industrial economy and its historical relationships. Its government seeks to preserve political autonomy without withdrawing from international commerce.
 
@@ -31,6 +32,8 @@ The Sphere's support for Algonian independence reflects historical friendship an
 Strategic independence rests upon a combination of domestic industry, diversified international commercial relationships, professional diplomacy and national preparedness.
 
 The relationship with Algonia combines historical solidarity, regional stability and mutual respect for national sovereignty. See [Archon–Algonian Relations](/Galatonia/articles/archon-algonian-relations/).
+
+Northern frontier security and industrial competition remain significant elements of the relationship with the Empire. See [Archon–Loretician Relations](/Galatonia/articles/archon-loretician-relations/).
 
 ## Related context
 

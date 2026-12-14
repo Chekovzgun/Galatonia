@@ -15,6 +15,7 @@ related:
   - foreign-relations-of-the-archon-sphere
   - archonian-international-agreements
   - archon-algonian-relations
+  - archon-loretician-relations
 ---
 The **Archonian Diplomatic Service** is the professional diplomatic establishment of the [Archon Sphere](/Galatonia/articles/archon-sphere/), administered through the Department of Foreign Affairs within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/). It maintains diplomatic missions, conducts negotiations, administers consular assistance and advises the government on international affairs.
 
@@ -27,6 +28,8 @@ The Service conducts political and commercial diplomacy, consular assistance, cu
 Diplomatic recruitment follows professional qualifications, linguistic competence and knowledge of foreign civilisations. Its recruitment forms part of the wider professional approach of the [Archonian Civil Service](/Galatonia/articles/archonian-civil-service/).
 
 ## Constitutional responsibilities
+
+Diplomatic engagement with the Loretician Empire provides a means of managing differences between independent governments without substituting diplomatic authority for military command. See [Archon–Loretician Relations](/Galatonia/articles/archon-loretician-relations/).
 
 Foreign Affairs participates in international commercial negotiations; potential commercial relationships do not establish new treaties or guaranteed port rights. See [Archonian International Trade](/Galatonia/articles/archonian-international-trade/); [Archonian Strategic Trade Regulation](/Galatonia/articles/archonian-strategic-trade-regulation/).
 

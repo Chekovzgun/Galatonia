@@ -16,6 +16,8 @@ related:
   - archon-campaign-and-service-medals
   - first-loretician-archon-war
   - samuel-tarson
+  - loretician-archon-arms-race
+  - post-war-archon-loretician-relations
 ---
 The **Second Loretician–Archon War** was an industrial military conflict between the Loretician Empire and the Archon Sphere from 1612 to 1620 A.Di. It exposed both powers to the demands of industrial warfare and accelerated the development of military aviation, tracked armoured vehicles and professional administration.
 
@@ -30,6 +32,8 @@ The [war began in 1612 A.Di.](/Galatonia/history/#event-167). Trench warfare dev
 Archon's provisional alliance with the War Munition Bloc within the Cradle provided rudimentary anti-personnel Golems. This arrangement did not make the entire Cradle a belligerent. Loretician experiments with construct-inspired vehicles preceded the [introduction of tracked armoured vehicles](/Galatonia/history/#event-171) in 1617 A.Di., known in the Empire as Vaelthirs. The [development of combined-arms operations](/Galatonia/history/#event-172) followed in 1618 A.Di.
 
 ## Legacy
+
+The conflict followed the [Loretician–Archon Arms Race](/Galatonia/articles/loretician-archon-arms-race/); its armistice established the setting for [Post-war Archon–Loretician Relations](/Galatonia/articles/post-war-archon-loretician-relations/) without ending the rivalry.
 
 The war ended in 1620 A.Di. Subsequent reforms continued to shape military administration, industrial supply and professional education. [Maereth Voss](/Galatonia/articles/maereth-voss/) is remembered for her administrative thought, while the work of [Dr. Levina Lorkurt](/Galatonia/articles/levina-lorkurt/) contributed to the first indigenous Archon tank, which entered production in 1623 A.Di.
 

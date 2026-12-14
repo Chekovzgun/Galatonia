@@ -15,6 +15,8 @@ related:
   - archon-campaign-and-service-medals
   - second-loretician-archon-war
   - directorate-of-state-intelligence
+  - archon-loretician-frontier-disputes
+  - post-war-archon-loretician-relations
 ---
 The **First Loretician–Archon War** was a conflict between the Loretician Empire and the Archon Sphere from 1274 to 1282 A.Di. It marked a decisive period in the transition towards firearm-dominated infantry and accelerated the development of permanent military supply and common equipment standards.
 
@@ -27,6 +29,8 @@ The war followed the longstanding frontier rivalry between the two states, inclu
 The [war](/Galatonia/history/#event-140) demonstrated the importance of firearms, logistics, industrial production and fortifications. The [Garuda Rifles](/Galatonia/articles/garuda-rifles/) served with distinction during this period. Their commander [Edric Veyr](/Galatonia/articles/edric-veyr/) is remembered for his concern with discipline and the responsibilities of officers. The formation's heritage was subsequently inherited by the 27th Assault Company.
 
 ## Settlement and consequences
+
+The war belongs to the longer history of the [Archon–Loretician Frontier Disputes](/Galatonia/articles/archon-loretician-frontier-disputes/) and the subsequent development of [Post-war Archon–Loretician Relations](/Galatonia/articles/post-war-archon-loretician-relations/).
 
 Neither belligerent secured a decisive victory. The negotiated settlement of 1282 A.Di. ended the fighting. The subsequent [expansion of military manufacturing](/Galatonia/history/#event-141) from 1283 to 1320 A.Di. provided an industrial foundation for continued military reform.
 

@@ -3237,9 +3237,13 @@ assert.equal(as0608Record.atlasChanges,0);
 const as0701=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-1-foreign-policy.json',import.meta.url),'utf8'));
 assert.equal(as0701.newArticles.length,4);assert.equal(as0701.revisedArticles.length,8);
 const as0702=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-2-algonian-relations.json',import.meta.url),'utf8'));
-for(const id of as0701.newArticles){assert.equal(await sourceArticle(id),as0702.expectedSources[id]??as0701.newSources[id]);}
+const as0703=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-3-loretician-rivalry.json',import.meta.url),'utf8'));
+for(const id of as0701.newArticles){assert.equal(await sourceArticle(id),as0703.expectedSources[id]??as0702.expectedSources[id]??as0701.newSources[id]);}
 for(const id of as0702.newArticles){assert.equal(await sourceArticle(id),as0702.newSources[id]);}
-for(const [id,source] of Object.entries(as0702.expectedSources)){assert.equal(await sourceArticle(id),source);}
+for(const [id,source] of Object.entries(as0702.expectedSources)){assert.equal(await sourceArticle(id),as0703.expectedSources[id]??source);}
+for(const id of as0703.newArticles){assert.equal(await sourceArticle(id),as0703.newSources[id]);}
+for(const [id,source] of Object.entries(as0703.expectedSources)){assert.equal(await sourceArticle(id),source);}
+assert.equal(as0703.newArticles.length,4);assert.equal(as0703.revisedArticles.length,10);
 assert.equal(as0702.newArticles.length,3);assert.equal(as0702.revisedArticles.length,9);
 for(const item of as0701.edits){const article=await sourceArticle(item.id);for(const id of item.links){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0701.masterTimelineChanges,0);assert.equal(as0701.atlasChanges,0);assert.equal(as0701.artworkChanges,0);

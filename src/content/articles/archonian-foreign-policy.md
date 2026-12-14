@@ -15,6 +15,7 @@ related:
   - foreign-relations-of-the-archon-sphere
   - archonian-strategic-interests
   - archonian-international-agreements
+  - archon-loretician-relations
 ---
 The Archon Sphere pursues pragmatic strategic engagement. Its government protects national sovereignty and the constitutional order while maintaining military preparedness and cultivating selective partnerships. Diplomatic relations are conducted with societies of differing political systems according to national interests rather than a policy of compulsory political reform.
 
@@ -38,6 +39,8 @@ The Sphere's revolutionary origins inform its political identity. Public sympath
 The Matriarch Council determines national policy and retains legislative, expenditure and war authorisation powers. The Archon represents the state and coordinates execution. Foreign Affairs conducts professional diplomatic administration through the Diplomatic Service. General Headquarters supplies military assessments; the Directorate of State Intelligence provides separate civilian security assessments. Neither institution replaces Foreign Affairs.
 
 Ordinary legislation and expenditure require at least 61 affirmative votes of the 120 authorised voting seats. War authorisation and constitutional amendments require at least 80 affirmative votes, with additional communal requirements for changes to the guaranteed representation framework. The Archon has no unilateral authority to declare war or appropriate public funds.
+
+Engagement with the Loretician Empire combines protection of national sovereignty with diplomatic management of strategic competition. See [Archon–Loretician Relations](/Galatonia/articles/archon-loretician-relations/).
 
 ## Related context
 
