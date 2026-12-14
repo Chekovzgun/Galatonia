@@ -52,6 +52,9 @@ related:
   - the-armed-peace
   - military-institutions-of-the-first-loretician-archon-war
   - settlement-of-1282
+  - origins-of-continental-armoured-warfare
+  - armistice-of-1620
+  - post-war-military-reform-and-continental-reconstruction
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -154,6 +157,8 @@ A significant non-military example is [Mana Density Mapping](/Galatonia/articles
 ## International relations
 
 ### Archon Sphere
+
+Serenity Valley had changed hands between the two powers over generations. The unexplained disappearance of a Loretician outpost precipitated the crisis leading to the second war in 1612 A.Di. See [Origins of Continental Armoured Warfare](/Galatonia/articles/origins-of-continental-armoured-warfare/); [The Armistice of 1620 A.Di.](/Galatonia/articles/armistice-of-1620/); [Post-war Military Reform and Continental Reconstruction](/Galatonia/articles/post-war-military-reform-and-continental-reconstruction/).
 
 The first war followed [The Armed Peace](/Galatonia/articles/the-armed-peace/). High Commander Soren Trask led the Loretician forces and embraced gunpowder weaponry combined with Incantation Magic. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/) and [Settlement of 1282 A.Di.](/Galatonia/articles/settlement-of-1282/).
 

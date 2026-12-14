@@ -68,10 +68,14 @@ related:
   - archon-industrial-supply
   - orlenschau-optical-company
   - military-institutions-of-the-first-loretician-archon-war
+  - war-munition-bloc-intervention
+  - origins-of-continental-armoured-warfare
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
 ## Historical development
+
+Wartime experience with Gnomish constructs and Loretician tracked vehicles contributed to the subsequent evolution of domestic Archon armoured equipment. See [The War Munition Bloc Intervention](/Galatonia/articles/war-munition-bloc-intervention/); [Origins of Continental Armoured Warfare](/Galatonia/articles/origins-of-continental-armoured-warfare/).
 
 The Pattern 1178 and Rekia Pattern Rifle belong to the technological background of the first war and the transition towards firearm-equipped infantry. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/).
 

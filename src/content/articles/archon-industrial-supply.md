@@ -26,10 +26,13 @@ related:
   - archonian-manufacturing-enterprises
   - archonian-industrial-production-and-research
   - industrial-and-administrative-legacy-of-the-first-loretician-archon-war
+  - post-war-military-reform-and-continental-reconstruction
 ---
 The **industrial supply network of the Archon Sphere** connects the Armed Forces with commercial manufacturers of transport, optical instruments, conventional electrical equipment, inscribed components, mana storage equipment and personal supplies. Many of these enterprises serve civilian customers as their principal business and undertake military orders alongside commercial production.
 
 ## Industrial development
+
+The Second War placed severe pressure on industrial production and military supply. Subsequent reconstruction encouraged the civilian application of wartime innovations. See [Post-war Military Reform and Continental Reconstruction](/Galatonia/articles/post-war-military-reform-and-continental-reconstruction/).
 
 The expansion of military manufacturing in 1283–1320 A.Di. followed the first war and stimulated investment in metallurgy, machinery and weapons production. See [Industrial and Administrative Legacy of the First Loretician–Archon War](/Galatonia/articles/industrial-and-administrative-legacy-of-the-first-loretician-archon-war/).
 

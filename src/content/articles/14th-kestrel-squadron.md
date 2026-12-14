@@ -20,10 +20,13 @@ related:
   - westmere-air-station
   - celene-arkwright
   - second-loretician-archon-war
+  - the-air-war-of-1616
 ---
 The **14th Kestrel Squadron** is a reconnaissance flying formation of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/). Its name recalls the watchful character of its professional duties. Its traditional motto is *Above the Horizon.*
 
 ## History
+
+The squadron's origins belong to the historical expansion of specialised military aviation during [The Air War of 1616 A.Di.](/Galatonia/articles/the-air-war-of-1616/).
 
 The squadron traces its origins to 1616 A.Di., during the [Air War](/Galatonia/history/#event-170). Its heritage reflects the early development of specialist military aviation and the growing importance of aerial observation. Its modern designation is retained as part of that lineage; the historical aircraft and organisation need not correspond to those of the contemporary formation.
 

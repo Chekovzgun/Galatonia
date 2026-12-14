@@ -12,10 +12,13 @@ related:
   - archon-military-historical-figures
   - 14th-kestrel-squadron
   - second-loretician-archon-war
+  - the-air-war-of-1616
 ---
 **Celene Arkwright** was a Human military aviator of the Archon Sphere.
 
 ## Service and historical context
+
+Her professional heritage is associated with [The Air War of 1616 A.Di.](/Galatonia/articles/the-air-war-of-1616/).
 
 Arkwright was an early Archon aviator associated with the origins of the 14th Kestrel Squadron during the Air War of 1616 A.Di. Her professional career developed alongside the growing importance of military aviation in the Second Loretician–Archon War.
 

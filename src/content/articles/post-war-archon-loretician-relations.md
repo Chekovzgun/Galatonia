@@ -15,10 +15,14 @@ related:
   - galatonia-in-1762
   - archon-loretician-relations
   - settlement-of-1282
+  - armistice-of-1620
+  - post-war-military-reform-and-continental-reconstruction
 ---
 **Post-war Archon–Loretician relations** describe the development of relations between the [Archon Sphere](/Galatonia/articles/archon-sphere/) and the [Loretician Empire](/Galatonia/articles/loretician-empire/) after their two major wars. Both conflicts ended without decisive victory, and their settlements left the two powers as independent states.
 
 ## Settlements and reconstruction
+
+The second war concluded through [The Armistice of 1620 A.Di.](/Galatonia/articles/armistice-of-1620/), followed by [Post-war Military Reform and Continental Reconstruction](/Galatonia/articles/post-war-military-reform-and-continental-reconstruction/).
 
 The [Settlement of 1282 A.Di.](/Galatonia/articles/settlement-of-1282/) ended the first war without decisive victory or resolution of the underlying rivalry.
 

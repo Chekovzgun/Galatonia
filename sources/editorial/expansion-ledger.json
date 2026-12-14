@@ -362,7 +362,8 @@
         "archon-aviation-training-establishments",
         "archon-formation-honours",
         "archon-named-military-formations",
-        "14th-kestrel-squadron"
+        "14th-kestrel-squadron",
+        "the-air-war-of-1616"
       ],
       "workPackage": "E01 A05",
       "sources": [
@@ -387,6 +388,14 @@
         {
           "source": "Author's delegated creative discretion in A02 and continuation instruction",
           "decision": "Distinct service history, broad flying and ground establishment organisation, professional personnel and support functions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
         }
       ],
       "withheld": [
@@ -912,7 +921,8 @@
         "archon-land-forces",
         "fa-97c",
         "fa-97a",
-        "levina-lorkurt"
+        "levina-lorkurt",
+        "origins-of-continental-armoured-warfare"
       ],
       "workPackage": "AF03 — domestic vehicle catalogue",
       "sources": [
@@ -927,6 +937,14 @@
         {
           "source": "Author's current delegation to assign production dates and specifications",
           "decision": "New proposed production period 1623–1646, nominal crew, mass, dimensions, road speed and general armament classification; preserve author's established appearance and role."
+        },
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
         }
       ],
       "withheld": [
@@ -2159,7 +2177,8 @@
         "archonian-civilian-industry",
         "archonian-manufacturing-enterprises",
         "archonian-industrial-production-and-research",
-        "industrial-and-administrative-legacy-of-the-first-loretician-archon-war"
+        "industrial-and-administrative-legacy-of-the-first-loretician-archon-war",
+        "post-war-military-reform-and-continental-reconstruction"
       ],
       "workPackage": "AF07 — wider industrial supply",
       "sources": [
@@ -2186,6 +2205,14 @@
         {
           "source": "Author additional decisions, AS07.4",
           "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
+        },
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
         }
       ],
       "withheld": [
@@ -2704,7 +2731,8 @@
         "5th-skylark-aviation-group",
         "westmere-air-station",
         "celene-arkwright",
-        "second-loretician-archon-war"
+        "second-loretician-archon-war",
+        "the-air-war-of-1616"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2715,6 +2743,14 @@
         {
           "source": "Delegated AF10 development; master chronology and reference organisation",
           "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        },
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
         }
       ],
       "withheld": [
@@ -3168,7 +3204,8 @@
       "status": "placeholder",
       "related": [
         "archon-military-historical-figures",
-        "second-loretician-archon-war"
+        "second-loretician-archon-war",
+        "post-war-military-reform-and-continental-reconstruction"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3179,6 +3216,14 @@
         {
           "source": "Delegated AF12 development",
           "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        },
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
         }
       ],
       "withheld": [
@@ -3191,7 +3236,8 @@
       "related": [
         "archon-military-historical-figures",
         "fa-97-pattern-landship",
-        "second-loretician-archon-war"
+        "second-loretician-archon-war",
+        "origins-of-continental-armoured-warfare"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3202,6 +3248,14 @@
         {
           "source": "Delegated AF12 development",
           "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        },
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
         }
       ],
       "withheld": [
@@ -3214,7 +3268,8 @@
       "related": [
         "archon-military-historical-figures",
         "14th-kestrel-squadron",
-        "second-loretician-archon-war"
+        "second-loretician-archon-war",
+        "the-air-war-of-1616"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3225,6 +3280,14 @@
         {
           "source": "Delegated AF12 development",
           "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        },
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
         }
       ],
       "withheld": [
@@ -3387,7 +3450,13 @@
         "first-loretician-archon-war",
         "samuel-tarson",
         "loretician-archon-arms-race",
-        "post-war-archon-loretician-relations"
+        "post-war-archon-loretician-relations",
+        "trench-warfare-of-the-second-loretician-archon-war",
+        "the-air-war-of-1616",
+        "war-munition-bloc-intervention",
+        "origins-of-continental-armoured-warfare",
+        "armistice-of-1620",
+        "post-war-military-reform-and-continental-reconstruction"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3402,6 +3471,14 @@
         {
           "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
           "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
         }
       ],
       "withheld": [
@@ -3440,7 +3517,8 @@
         "archon-military-historical-figures",
         "second-loretician-archon-war",
         "archon-infantry-doctrine",
-        "archon-military-training-and-education"
+        "archon-military-training-and-education",
+        "post-war-military-reform-and-continental-reconstruction"
       ],
       "workPackage": "AF12.2 — author-directed military personalities",
       "sources": [
@@ -3451,6 +3529,14 @@
         {
           "source": "Delegated development",
           "decision": "Expanded biography, proposed written works, Voltrune maxim and doctrine name, institutional reception; historical title and prior company service interpreted conservatively."
+        },
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
         }
       ],
       "withheld": [
@@ -9135,13 +9221,23 @@
         "archon-sphere",
         "loretician-empire",
         "second-loretician-archon-war",
-        "archon-loretician-relations"
+        "archon-loretician-relations",
+        "trench-warfare-of-the-second-loretician-archon-war",
+        "armistice-of-1620"
       ],
       "workPackage": "AS07.3 — Archon–Loretician rivalry",
       "sources": [
         {
           "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
           "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
         }
       ],
       "withheld": [
@@ -9160,7 +9256,9 @@
         "archonian-international-trade",
         "galatonia-in-1762",
         "archon-loretician-relations",
-        "settlement-of-1282"
+        "settlement-of-1282",
+        "armistice-of-1620",
+        "post-war-military-reform-and-continental-reconstruction"
       ],
       "workPackage": "AS07.3 — Archon–Loretician rivalry",
       "sources": [
@@ -9175,6 +9273,14 @@
         {
           "source": "Author additional decisions, AS07.4",
           "decision": "General Isolde Landgaard, female High Elf, led the Archon Armed Forces; valued gunpowder rifles but believed in decisiveness of martial valour. High Commander Soren Trask, female High Elf, led Loretician forces; embraced gunpowder weaponry with Incantation Magic among her troops."
+        },
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
         }
       ],
       "withheld": [
@@ -9291,6 +9397,180 @@
       "withheld": [
         "No invented battle names, campaigns, exact settlement terms, territorial transfers, casualty figures, personal dates, quotations or awards.",
         "Master chronology, atlas, approved artwork and historical preservation records unchanged."
+      ]
+    },
+    "trench-warfare-of-the-second-loretician-archon-war": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "second-loretician-archon-war",
+        "archon-sphere",
+        "archon-armed-forces",
+        "loretician-military-institutions",
+        "loretician-archon-arms-race",
+        "origins-of-continental-armoured-warfare"
+      ],
+      "workPackage": "AS07.5 — Second Loretician–Archon War",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        }
+      ],
+      "withheld": [
+        "No invented culprit, fate of personnel, exact disappearance date, precise location, named commander, battle, casualty totals, territorial transfers or armistice terms.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "the-air-war-of-1616": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "second-loretician-archon-war",
+        "archon-sphere",
+        "archon-armed-forces",
+        "archon-aerial-forces",
+        "14th-kestrel-squadron",
+        "celene-arkwright",
+        "post-war-military-reform-and-continental-reconstruction"
+      ],
+      "workPackage": "AS07.5 — Second Loretician–Archon War",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        }
+      ],
+      "withheld": [
+        "No invented culprit, fate of personnel, exact disappearance date, precise location, named commander, battle, casualty totals, territorial transfers or armistice terms.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "war-munition-bloc-intervention": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "second-loretician-archon-war",
+        "archon-sphere",
+        "archon-armed-forces",
+        "loretician-military-institutions",
+        "military-transport-and-mechanisation",
+        "archon-military-equipment",
+        "origins-of-continental-armoured-warfare"
+      ],
+      "workPackage": "AS07.5 — Second Loretician–Archon War",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        }
+      ],
+      "withheld": [
+        "No invented culprit, fate of personnel, exact disappearance date, precise location, named commander, battle, casualty totals, territorial transfers or armistice terms.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "origins-of-continental-armoured-warfare": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "second-loretician-archon-war",
+        "loretician-empire",
+        "archon-armed-forces",
+        "loretician-military-institutions",
+        "military-transport-and-mechanisation",
+        "archon-military-equipment",
+        "fa-97-pattern-landship",
+        "levina-lorkurt",
+        "trench-warfare-of-the-second-loretician-archon-war",
+        "war-munition-bloc-intervention",
+        "post-war-military-reform-and-continental-reconstruction"
+      ],
+      "workPackage": "AS07.5 — Second Loretician–Archon War",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        }
+      ],
+      "withheld": [
+        "No invented culprit, fate of personnel, exact disappearance date, precise location, named commander, battle, casualty totals, territorial transfers or armistice terms.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "armistice-of-1620": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "second-loretician-archon-war",
+        "archon-sphere",
+        "loretician-empire",
+        "loretician-archon-arms-race",
+        "post-war-archon-loretician-relations",
+        "post-war-military-reform-and-continental-reconstruction"
+      ],
+      "workPackage": "AS07.5 — Second Loretician–Archon War",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        }
+      ],
+      "withheld": [
+        "No invented culprit, fate of personnel, exact disappearance date, precise location, named commander, battle, casualty totals, territorial transfers or armistice terms.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "post-war-military-reform-and-continental-reconstruction": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "second-loretician-archon-war",
+        "archon-sphere",
+        "loretician-empire",
+        "archon-armed-forces",
+        "archon-industrial-supply",
+        "maereth-voss",
+        "samuel-tarson",
+        "post-war-archon-loretician-relations",
+        "the-air-war-of-1616",
+        "origins-of-continental-armoured-warfare",
+        "armistice-of-1620"
+      ],
+      "workPackage": "AS07.5 — Second Loretician–Archon War",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        }
+      ],
+      "withheld": [
+        "No invented culprit, fate of personnel, exact disappearance date, precise location, named commander, battle, casualty totals, territorial transfers or armistice terms.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
       ]
     }
   },
@@ -11710,6 +11990,49 @@
       "withheld": [
         "No invented battle names, campaigns, exact settlement terms, territorial transfers, casualty figures, personal dates, quotations or awards.",
         "Master chronology, atlas, approved artwork and historical preservation records unchanged."
+      ]
+    },
+    "AS07.5": {
+      "newArticles": [
+        "trench-warfare-of-the-second-loretician-archon-war",
+        "the-air-war-of-1616",
+        "war-munition-bloc-intervention",
+        "origins-of-continental-armoured-warfare",
+        "armistice-of-1620",
+        "post-war-military-reform-and-continental-reconstruction"
+      ],
+      "revisedArticles": [
+        "second-loretician-archon-war",
+        "archon-sphere",
+        "loretician-empire",
+        "archon-armed-forces",
+        "loretician-military-institutions",
+        "military-transport-and-mechanisation",
+        "archon-military-equipment",
+        "archon-aerial-forces",
+        "archon-industrial-supply",
+        "fa-97-pattern-landship",
+        "14th-kestrel-squadron",
+        "maereth-voss",
+        "celene-arkwright",
+        "levina-lorkurt",
+        "samuel-tarson",
+        "loretician-archon-arms-race",
+        "post-war-archon-loretician-relations"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.5 Option C",
+          "decision": "Great Industrial War; six new codices and seventeen reciprocal revisions; preserve existing chronology, military institutions, technological origins and recorded personalities."
+        },
+        {
+          "source": "Author additional decisions, AS07.5",
+          "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        }
+      ],
+      "withheld": [
+        "No invented culprit, fate of personnel, exact disappearance date, precise location, named commander, battle, casualty totals, territorial transfers or armistice terms.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
       ]
     }
   }

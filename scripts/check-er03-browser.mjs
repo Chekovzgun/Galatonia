@@ -75,6 +75,18 @@ assert.ok(fourthParagraph&&!fourthParagraph.includes('\n'));
 const fourthLinks=[...fourthParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
 assert.deepEqual(fourthLinks.map(l=>l[1]).sort(),fourthFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
 const fourthText=fourthParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+const fifthRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-5-second-loretician-archon-war.json'),'utf8'));
+const fifthFlagship=fifthRecord.edits.find(e=>e.id==='archon-sphere');
+assert.equal(fifthFlagship.changes.length,1);
+const fifthEdit=fifthFlagship.changes[0];
+assert.equal(fifthEdit.before,'### Second Loretician–Archon War\n');
+assert.ok(fifthEdit.after.startsWith(fifthEdit.before));
+const fifthParagraph=fifthEdit.after.slice(fifthEdit.before.length).trim();
+assert.ok(fifthParagraph&&!fifthParagraph.includes('\n'));
+const fifthLinks=[...fifthParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(fifthLinks.map(l=>l[1]).sort(),fifthFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const fifthText=fifthParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+
 
 
 
@@ -162,14 +174,15 @@ try{
    // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
    assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
-   assert.equal(y.paragraphs.length,120+4,'frozen EM07 paragraphs plus exact authorised AS07.1–4 insertions');
+   assert.equal(y.paragraphs.length,120+5,'frozen EM07 paragraphs plus exact authorised AS07.1–5 insertions');
    const candidates=y.paragraphs.filter(p=>isAs07Text(p.text));
    assert.equal(candidates.length,1,'exact authorised rendered insertion; observed linked paragraphs: '+JSON.stringify(y.paragraphs.filter(p=>p.links.some(l=>as07Links.some(a=>a[1]===l[1])))));
    assert.deepEqual(candidates[0].links,as07Links,'exact authorised inline link text, destinations and order');
    assert.deepEqual(y.paragraphs.filter(p=>p.text===secondText),[{text:secondText,links:secondLinks}],'exact AS07.2 rendered paragraph and links');
    assert.deepEqual(y.paragraphs.filter(p=>p.text===thirdText),[{text:thirdText,links:thirdLinks}],'exact AS07.3 rendered paragraph and links');
    assert.deepEqual(y.paragraphs.filter(p=>p.text===fourthText),[{text:fourthText,links:fourthLinks}],'exact AS07.4 rendered paragraph and links');
-   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText&&p.text!==thirdText&&p.text!==fourthText);
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===fifthText),[{text:fifthText,links:fifthLinks}],'exact AS07.5 rendered paragraph and links');
+   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText&&p.text!==thirdText&&p.text!==fourthText&&p.text!==fifthText);
    assert.equal(frozenParagraphs.length,120);
    const remaining=frozenParagraphs.map(p=>JSON.stringify(p));
    for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
@@ -185,7 +198,7 @@ try{
    assert.deepEqual(cultureRefs,[{text:'Further information: Archonian Cultural Traditions.',links:[['Archonian Cultural Traditions','/Galatonia/articles/archonian-cultural-traditions/']]}],'single cultural reference with exact punctuation and destination');
    for(const id of ['education-and-professional-life','intergenerational-relationships','regional-cultural-identities'])assert.ok(y.headings.some(h=>h[0]===id),'EM07 anchor '+id);
    for(const key of ['facts','tables'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
-   assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1]),...secondLinks.map(l=>l[1]),...thirdLinks.map(l=>l[1]),...fourthLinks.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
+   assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1]),...secondLinks.map(l=>l[1]),...thirdLinks.map(l=>l[1]),...fourthLinks.map(l=>l[1]),...fifthLinks.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
   }else if(id==='third-arkos-civil-war'){
    // AS07.2 explicitly authorises a single paragraph and reciprocal link in this pilot.
    // Compare the entire original rendered body, original ordered paragraphs and all
@@ -208,24 +221,30 @@ try{
    for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
    assert.deepEqual(y.related,[...x.related,...links.map(l=>l[1])].sort(),'original and authorised reciprocal destinations');
   }else if(id==='archon-armed-forces'){
-   // AS07.4 authorises one exact insertion into the historical section of this pilot.
-   const edit=fourthRecord.edits.find(e=>e.id===id);
-   assert.equal(edit.changes.length,1);
-   const {before,after}=edit.changes[0];
-   assert.equal(before,'### The Age of Gunpowder and the First Loretician–Archon War\n');
-   assert.ok(after.startsWith(before));
-   const insertion=after.slice(before.length).trim();
-   assert.ok(insertion&&!insertion.includes('\n'));
-   const links=[...insertion.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
-   assert.deepEqual(links.map(l=>l[1]).sort(),edit.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
-   const text=insertion.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
-   assert.deepEqual(y.paragraphs.filter(p=>p.text===text),[{text,links}]);
-   assert.deepEqual(y.paragraphs.filter(p=>p.text!==text),x.paragraphs,'all original ordered paragraphs and links');
-   const heading=before.trim().replace(/^#+ /,'');
-   assert.equal(x.prose.split(heading).length,2);
-   assert.equal(y.prose,x.prose.replace(heading,heading+' '+text),'exact full rendered prose and insertion placement');
+   // Retain the original ordered paragraphs and full prose, admitting only both approved historical insertions.
+   const inserts=[];
+   let expectedProse=x.prose;
+   for(const [record,expectedHeading] of [[fourthRecord,'### The Age of Gunpowder and the First Loretician–Archon War\n'],[fifthRecord,'### The Second Loretician–Archon War\n']]){
+     const edit=record.edits.find(e=>e.id===id);
+     assert.equal(edit.changes.length,1);
+     const {before,after}=edit.changes[0];
+     assert.equal(before,expectedHeading);
+     assert.ok(after.startsWith(before));
+     const insertion=after.slice(before.length).trim();
+     assert.ok(insertion&&!insertion.includes('\n'));
+     const links=[...insertion.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+     assert.deepEqual(links.map(l=>l[1]).sort(),edit.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+     const text=insertion.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+     assert.deepEqual(y.paragraphs.filter(p=>p.text===text),[{text,links}]);
+     const heading=before.trim().replace(/^#+ /,'');
+     assert.equal(expectedProse.split(heading).length,2);
+     expectedProse=expectedProse.replace(heading,heading+' '+text);
+     inserts.push({text,links});
+   }
+   assert.deepEqual(y.paragraphs.filter(p=>!inserts.some(i=>i.text===p.text)),x.paragraphs,'all original ordered paragraphs and links');
+   assert.equal(y.prose,expectedProse,'exact full rendered prose and insertion placements');
    for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
-   assert.deepEqual(y.related,[...x.related,...links.map(l=>l[1])].sort(),'original and authorised reciprocal destinations');
+   assert.deepEqual(y.related,[...x.related,...inserts.flatMap(i=>i.links.map(l=>l[1]))].sort(),'original and authorised reciprocal destinations');
   }else{
    for(const key of ['prose','headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
   }

@@ -171,6 +171,11 @@ related:
   - the-armed-peace
   - military-institutions-of-the-first-loretician-archon-war
   - industrial-and-administrative-legacy-of-the-first-loretician-archon-war
+  - trench-warfare-of-the-second-loretician-archon-war
+  - the-air-war-of-1616
+  - war-munition-bloc-intervention
+  - armistice-of-1620
+  - post-war-military-reform-and-continental-reconstruction
 ---
 
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
@@ -244,6 +249,8 @@ The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 
 The [expansion of military manufacturing](/Galatonia/history/#event-141) in 1283–1320 A.Di. followed the first war, with industrial innovations also finding civilian applications. By the later industrial period, the development of [mechanised military transport](/Galatonia/history/#event-163) in 1576–1600 A.Di. had altered continental transportation and supply. Deteriorating relations between the two powers produced the [Loretician–Archon arms race](/Galatonia/history/#event-165) of 1601–1611 A.Di.
 
 ### Second Loretician–Archon War
+
+The immediate crisis concerned Serenity Valley, a disputed territory that had changed hands over generations. A Loretician outpost mysteriously disappeared, setting in motion the events that culminated in war. See [Trench Warfare of the Second Loretician–Archon War](/Galatonia/articles/trench-warfare-of-the-second-loretician-archon-war/); [The Air War of 1616 A.Di.](/Galatonia/articles/the-air-war-of-1616/); [The War Munition Bloc Intervention](/Galatonia/articles/war-munition-bloc-intervention/); [The Armistice of 1620 A.Di.](/Galatonia/articles/armistice-of-1620/); [Post-war Military Reform and Continental Reconstruction](/Galatonia/articles/post-war-military-reform-and-continental-reconstruction/).
 
 The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 1612 A.Di. Industrial capacity and transport became central to sustaining the conflict; the [Air War](/Galatonia/history/#event-170) of 1616 A.Di. accelerated aviation development. Archon's provisional arrangement with the War Munition Bloc did not make the entire Cradle a belligerent. The [armistice](/Galatonia/history/#event-174) of 1620 A.Di. ended the fighting without resolving the underlying rivalry. See [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/).
 
