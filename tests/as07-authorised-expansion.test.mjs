@@ -1,3 +1,4 @@
+import GithubSlugger from 'github-slugger';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,readdirSync} from 'node:fs';
@@ -18,6 +19,6 @@ test('AS07.1 author-approved exact expansion, immutable corpus and artwork',()=>
  for(const edit of record.edits){const path=pathFor(edit.id),original=historicalSource(path);const i=original.indexOf('\n---\n',4);let expected=original.slice(0,i)+'\n'+edit.links.map(id=>'  - '+id).join('\n')+original.slice(i);for(const change of edit.changes){assert.equal(expected.split(change.before).length,2);expected=expected.replace(change.before,change.after);}assert.equal(read(path),expected,path+' exact authorised edits');if(ledger.articles[edit.id]){ledger.articles[edit.id].related.push(...edit.links);ledger.articles[edit.id].sources.push(...record.authorDecisions);}}
  ledger.workPackages['AS07.1']=record.workPackage;assert.deepEqual(JSON.parse(read('sources/editorial/expansion-ledger.json')),ledger);
  const live=read(pathFor('archon-sphere')),old=historicalSource(pathFor('archon-sphere'));const headings=s=>s.split('\n').filter(l=>/^#{2,4} /.test(l));assert.deepEqual(headings(live),headings(old));for(const b of old.split('\n---\n')[1].trim().split(/\n\s*\n/))assert.ok(live.includes(b),'preserved flagship passage');
- assert.equal(Object.values(artworkByArticle).flat().length,126);for(const [id,figures] of Object.entries(artworkByArticle)){const h=headings(read(pathFor(id))).map(x=>x.replace(/^#+ /,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''));for(const f of figures)assert.ok(h.includes(f.target),id+' '+f.target);}
+ assert.equal(Object.values(artworkByArticle).flat().length,126);for(const [id,figures] of Object.entries(artworkByArticle)){const liveHeadings=headings(read(pathFor(id))),baselineHeadings=headings(historicalSource(pathFor(id)));assert.deepEqual(liveHeadings,baselineHeadings,id+' unchanged illustrated heading sequence');const slugger=new GithubSlugger();const h=liveHeadings.map(x=>slugger.slug(x.replace(/^#+ /,'')));for(const f of figures)assert.ok(h.includes(f.target),id+' '+f.target);}
  assert.equal(record.masterTimelineChanges,0);assert.equal(record.atlasChanges,0);assert.equal(record.artworkChanges,0);
 });
