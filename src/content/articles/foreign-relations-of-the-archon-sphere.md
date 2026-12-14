@@ -20,6 +20,10 @@ related:
   - archon-dwarven-relations
   - archon-mesomaic-relations
   - archon-mesomaic-ideological-and-diplomatic-relations
+  - the-uneasy-peace
+  - contemporary-geopolitics-of-the-known-world
+  - intensification-of-strategic-competition
+  - regional-security-and-diplomatic-independence
 ---
 The foreign relations of the Archon Sphere reflect its position in the central continental region, its constitutional origins and the international interdependence of industrial civilisation. The Sphere maintains distinct relationships with neighbouring states and communities, combining national defence with professional diplomacy and commerce.
 
@@ -52,6 +56,8 @@ The relationship with the Empire is an enduring strategic rivalry managed throug
 Relations with Misan, Gnomish civilisation and Dwarven cities differ in political character, commercial interests and the scope of diplomatic representation. See [Archon–Misan Relations](/Galatonia/articles/archon-misan-relations/); [Archon–Gnomish Relations](/Galatonia/articles/archon-gnomish-relations/); [Archon–Dwarven Relations](/Galatonia/articles/archon-dwarven-relations/).
 
 The Mesomaic relationship combines cautious diplomatic engagement, ideological differences and regulated commercial access to foreign maritime infrastructure. See [Archon–Mesomaic Relations](/Galatonia/articles/archon-mesomaic-relations/); [Archon–Mesomaic Ideological and Diplomatic Relations](/Galatonia/articles/archon-mesomaic-ideological-and-diplomatic-relations/).
+
+The Sphere's differentiated foreign relationships reflect the continuing coexistence of strategic rivalry, historical friendship and industrial interdependence within the Uneasy Peace. See [The Uneasy Peace](/Galatonia/articles/the-uneasy-peace/); [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [The Intensification of Strategic Competition](/Galatonia/articles/intensification-of-strategic-competition/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 ## Related context
 

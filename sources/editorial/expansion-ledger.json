@@ -9026,7 +9026,11 @@
         "archon-gnomish-relations",
         "archon-dwarven-relations",
         "archon-mesomaic-relations",
-        "archon-mesomaic-ideological-and-diplomatic-relations"
+        "archon-mesomaic-ideological-and-diplomatic-relations",
+        "the-uneasy-peace",
+        "contemporary-geopolitics-of-the-known-world",
+        "intensification-of-strategic-competition",
+        "regional-security-and-diplomatic-independence"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
@@ -9049,6 +9053,10 @@
         {
           "source": "Author approval of consolidated AS07.7 Option C",
           "decision": "Pragmatic coexistence and maritime interdependence: regulated commercial access subject to Mesomaic authority, cautious diplomacy and ideological differences over Human subordination; preserve landlocked geography, inland Maritime Forces and independent Algonian friendship. Five new codices and thirteen reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.8 Option C",
+          "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
         }
       ],
       "withheld": [
@@ -9073,7 +9081,8 @@
         "archon-gnomish-relations",
         "archon-dwarven-relations",
         "archon-mesomaic-relations",
-        "archon-mesomaic-ideological-and-diplomatic-relations"
+        "archon-mesomaic-ideological-and-diplomatic-relations",
+        "regional-security-and-diplomatic-independence"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
@@ -9092,6 +9101,10 @@
         {
           "source": "Author approval of consolidated AS07.7 Option C",
           "decision": "Pragmatic coexistence and maritime interdependence: regulated commercial access subject to Mesomaic authority, cautious diplomacy and ideological differences over Human subordination; preserve landlocked geography, inland Maritime Forces and independent Algonian friendship. Five new codices and thirteen reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.8 Option C",
+          "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
         }
       ],
       "withheld": [
@@ -9142,7 +9155,9 @@
         "archon-gnomish-relations",
         "archon-dwarven-relations",
         "archonian-maritime-commercial-access",
-        "southern-continental-strategic-relations"
+        "southern-continental-strategic-relations",
+        "intensification-of-strategic-competition",
+        "regional-security-and-diplomatic-independence"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
@@ -9165,6 +9180,10 @@
         {
           "source": "Author approval of consolidated AS07.7 Option C",
           "decision": "Pragmatic coexistence and maritime interdependence: regulated commercial access subject to Mesomaic authority, cautious diplomacy and ideological differences over Human subordination; preserve landlocked geography, inland Maritime Forces and independent Algonian friendship. Five new codices and thirteen reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.8 Option C",
+          "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
         }
       ],
       "withheld": [
@@ -9927,6 +9946,178 @@
       ],
       "withheld": [
         "No named ports, specific treaty terms, tariffs, commercial quantities, territorial concessions, unrestricted transit, military basing rights or invented historical diplomatic incidents.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "the-uneasy-peace": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "galatonia-in-1762",
+        "foreign-relations-of-the-archon-sphere",
+        "the-mechanised-arms-race",
+        "contemporary-geopolitics-of-the-known-world",
+        "continental-industrial-interdependence",
+        "intensification-of-strategic-competition",
+        "regional-security-and-diplomatic-independence"
+      ],
+      "workPackage": "AS07.8 — Contemporary geopolitics and the Uneasy Peace",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.8 Option C",
+          "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
+        }
+      ],
+      "withheld": [
+        "No new treaty, international organisation, formal alliance system, territorial settlement, peace conference or future historical event.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "the-mechanised-arms-race": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "galatonia-in-1762",
+        "loretician-empire",
+        "algonian-tri-city-kingdom",
+        "industrial-development-and-technical-exchange",
+        "the-uneasy-peace",
+        "continental-industrial-interdependence",
+        "intensification-of-strategic-competition"
+      ],
+      "workPackage": "AS07.8 — Contemporary geopolitics and the Uneasy Peace",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.8 Option C",
+          "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
+        }
+      ],
+      "withheld": [
+        "No new treaty, international organisation, formal alliance system, territorial settlement, peace conference or future historical event.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "contemporary-geopolitics-of-the-known-world": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "galatonia-in-1762",
+        "nations-and-civilisations",
+        "loretician-empire",
+        "misan-republic",
+        "algonian-tri-city-kingdom",
+        "cradle-parliament",
+        "dwarven-city-states",
+        "council-of-city-elders",
+        "mesomaic-matriarchy",
+        "thalassian-concord",
+        "foreign-relations-of-the-archon-sphere",
+        "the-uneasy-peace",
+        "intensification-of-strategic-competition",
+        "regional-security-and-diplomatic-independence"
+      ],
+      "workPackage": "AS07.8 — Contemporary geopolitics and the Uneasy Peace",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.8 Option C",
+          "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
+        }
+      ],
+      "withheld": [
+        "No new treaty, international organisation, formal alliance system, territorial settlement, peace conference or future historical event.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "continental-industrial-interdependence": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "galatonia-in-1762",
+        "misan-republic",
+        "cradle-parliament",
+        "dwarven-city-states",
+        "council-of-city-elders",
+        "mesomaic-matriarchy",
+        "industrial-development-and-technical-exchange",
+        "the-uneasy-peace",
+        "the-mechanised-arms-race",
+        "intensification-of-strategic-competition"
+      ],
+      "workPackage": "AS07.8 — Contemporary geopolitics and the Uneasy Peace",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.8 Option C",
+          "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
+        }
+      ],
+      "withheld": [
+        "No new treaty, international organisation, formal alliance system, territorial settlement, peace conference or future historical event.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "intensification-of-strategic-competition": {
+      "section": "history",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "galatonia-in-1762",
+        "loretician-empire",
+        "algonian-tri-city-kingdom",
+        "cradle-parliament",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-strategic-interests",
+        "the-uneasy-peace",
+        "the-mechanised-arms-race",
+        "contemporary-geopolitics-of-the-known-world",
+        "continental-industrial-interdependence",
+        "regional-security-and-diplomatic-independence"
+      ],
+      "workPackage": "AS07.8 — Contemporary geopolitics and the Uneasy Peace",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.8 Option C",
+          "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
+        }
+      ],
+      "withheld": [
+        "No new treaty, international organisation, formal alliance system, territorial settlement, peace conference or future historical event.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "regional-security-and-diplomatic-independence": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "galatonia-in-1762",
+        "nations-and-civilisations",
+        "misan-republic",
+        "algonian-tri-city-kingdom",
+        "cradle-parliament",
+        "dwarven-city-states",
+        "council-of-city-elders",
+        "mesomaic-matriarchy",
+        "thalassian-concord",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-strategic-interests",
+        "the-uneasy-peace",
+        "contemporary-geopolitics-of-the-known-world",
+        "intensification-of-strategic-competition"
+      ],
+      "workPackage": "AS07.8 — Contemporary geopolitics and the Uneasy Peace",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.8 Option C",
+          "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
+        }
+      ],
+      "withheld": [
+        "No new treaty, international organisation, formal alliance system, territorial settlement, peace conference or future historical event.",
         "No changes to master chronology, atlas, approved artwork or historical preservation records."
       ]
     }
@@ -12457,6 +12648,43 @@
       ],
       "withheld": [
         "No named ports, specific treaty terms, tariffs, commercial quantities, territorial concessions, unrestricted transit, military basing rights or invented historical diplomatic incidents.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "AS07.8": {
+      "newArticles": [
+        "the-uneasy-peace",
+        "the-mechanised-arms-race",
+        "contemporary-geopolitics-of-the-known-world",
+        "continental-industrial-interdependence",
+        "intensification-of-strategic-competition",
+        "regional-security-and-diplomatic-independence"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "galatonia-in-1762",
+        "nations-and-civilisations",
+        "loretician-empire",
+        "misan-republic",
+        "algonian-tri-city-kingdom",
+        "cradle-parliament",
+        "dwarven-city-states",
+        "council-of-city-elders",
+        "mesomaic-matriarchy",
+        "thalassian-concord",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-strategic-interests",
+        "industrial-development-and-technical-exchange"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.8 Option C",
+          "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
+        }
+      ],
+      "withheld": [
+        "No new treaty, international organisation, formal alliance system, territorial settlement, peace conference or future historical event.",
         "No changes to master chronology, atlas, approved artwork or historical preservation records."
       ]
     }

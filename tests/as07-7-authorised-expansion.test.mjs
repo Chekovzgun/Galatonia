@@ -4,7 +4,8 @@ import {readFileSync,readdirSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import GithubSlugger from 'github-slugger';
 import {artworkByArticle} from '../src/lib/em06-public-artwork.mjs';
-const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const acceptedAS077='1ca31049fcbf87ee1383855233e43e6e9adafb54';
+const read=p=>execFileSync('git',['show',acceptedAS077+':'+p],{encoding:'utf8',maxBuffer:20*1024*1024});
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:20*1024*1024});
 const record=JSON.parse(read('sources/editorial/phase-6-as07-7-mesomaic-relations.json'));
 const baseline='d28076d3ae29e33f5ddcb2c5d351ed8d24e33d86';
@@ -15,8 +16,8 @@ test('AS07.7 exact approved additive edits, immutable AS07.6 checkpoint and artw
  assert.deepEqual(record.newArticles,["archon-mesomaic-relations","archonian-maritime-commercial-access","mesomaic-coastal-commerce","archon-mesomaic-ideological-and-diplomatic-relations","southern-continental-strategic-relations"]);
  assert.deepEqual(record.revisedArticles,["archon-sphere","mesomaic-matriarchy","mesomaic-coastal-territories","foreign-relations-of-the-archon-sphere","archonian-foreign-policy","archonian-strategic-interests","archonian-diplomatic-service","archonian-international-trade","archonian-international-agreements","archonian-commercial-logistics","archon-maritime-forces","algonian-tri-city-kingdom","galatonia-in-1762"]);
  assert.equal(read('sources/editorial/phase-6-as07-6-misan-gnomish-dwarven-relations.json'),historical('sources/editorial/phase-6-as07-6-misan-gnomish-dwarven-relations.json'),'AS07.6 approval record immutable');
- assert.deepEqual(git('diff','--name-only',baseline,'--').trim().split('\n').sort(),record.allowedPaths.slice().sort());
- assert.equal(readdirSync(new URL('../src/content/articles/',import.meta.url)).filter(p=>p.endsWith('.md')).length,466);
+ assert.deepEqual(git('diff','--name-only',baseline,acceptedAS077,'--').trim().split('\n').sort(),record.allowedPaths.slice().sort());
+ assert.equal(git('ls-tree','-r','--name-only',acceptedAS077,'src/content/articles/').split('\n').filter(p=>p.endsWith('.md')).length,466);
  const ledger=JSON.parse(historical('sources/editorial/expansion-ledger.json'));
  const headings=s=>s.split('\n').filter(l=>/^#{2,4} /.test(l));
  for(const id of record.newArticles){const source=read(path(id));assert.equal(source,record.newSources[id]);assert.match(source,/^status: canon$/m);assert.doesNotMatch(source,/remains? unspecified|not yet established|future development|author approval|requires separate historical treatment/i);const related=source.match(/\nrelated:\n((?:  - [^\n]+\n)+)/)[1].trimEnd().split('\n').map(l=>l.slice(4));const section=source.match(/^section: (.+)$/m)[1];ledger.articles[id]={section,status:'canon',related,workPackage:'AS07.7 — Mesomaic relations and maritime access',sources:record.authorDecisions,withheld:record.withheld};for(const r of related)assert.ok(read(path(r)).includes('/Galatonia/articles/'+id+'/'));}

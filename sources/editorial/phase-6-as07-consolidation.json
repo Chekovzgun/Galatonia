@@ -1,0 +1,236 @@
+{
+  "phase": "AS07",
+  "productionBaseline": "69702f42ae22ac86af0f74a74a90f83a14efd98e",
+  "productionArticles": 434,
+  "targetArticles": 472,
+  "packages": [
+    {
+      "id": "AS07.1",
+      "newArticles": [
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-international-agreements",
+        "archonian-strategic-interests"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-diplomatic-service",
+        "archonian-civilian-government",
+        "matriarch-council",
+        "directorate-of-state-intelligence",
+        "archon-general-headquarters",
+        "archonian-international-trade",
+        "galatonia-in-1762"
+      ]
+    },
+    {
+      "id": "AS07.2",
+      "newArticles": [
+        "archon-algonian-relations",
+        "algonian-assistance-during-the-arkosian-revolution",
+        "archon-algonian-commercial-and-industrial-relations"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "algonian-tri-city-kingdom",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-strategic-interests",
+        "archonian-diplomatic-service",
+        "third-arkos-civil-war",
+        "arkosian-human-political-movements",
+        "archonian-international-trade",
+        "calden"
+      ]
+    },
+    {
+      "id": "AS07.3",
+      "newArticles": [
+        "archon-loretician-relations",
+        "archon-loretician-frontier-disputes",
+        "loretician-archon-arms-race",
+        "post-war-archon-loretician-relations"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "loretician-empire",
+        "first-loretician-archon-war",
+        "second-loretician-archon-war",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-strategic-interests",
+        "archonian-diplomatic-service",
+        "archonian-international-trade",
+        "galatonia-in-1762"
+      ]
+    },
+    {
+      "id": "AS07.4",
+      "newArticles": [
+        "the-armed-peace",
+        "military-institutions-of-the-first-loretician-archon-war",
+        "industrial-and-administrative-legacy-of-the-first-loretician-archon-war",
+        "settlement-of-1282"
+      ],
+      "revisedArticles": [
+        "first-loretician-archon-war",
+        "archon-sphere",
+        "loretician-empire",
+        "archon-armed-forces",
+        "loretician-military-institutions",
+        "archon-military-equipment",
+        "loretician-firearms",
+        "archon-industrial-supply",
+        "garuda-rifles",
+        "edric-veyr",
+        "directorate-of-state-intelligence",
+        "archon-loretician-frontier-disputes",
+        "post-war-archon-loretician-relations"
+      ]
+    },
+    {
+      "id": "AS07.5",
+      "newArticles": [
+        "trench-warfare-of-the-second-loretician-archon-war",
+        "the-air-war-of-1616",
+        "war-munition-bloc-intervention",
+        "origins-of-continental-armoured-warfare",
+        "armistice-of-1620",
+        "post-war-military-reform-and-continental-reconstruction"
+      ],
+      "revisedArticles": [
+        "second-loretician-archon-war",
+        "archon-sphere",
+        "loretician-empire",
+        "archon-armed-forces",
+        "loretician-military-institutions",
+        "military-transport-and-mechanisation",
+        "archon-military-equipment",
+        "archon-aerial-forces",
+        "archon-industrial-supply",
+        "fa-97-pattern-landship",
+        "14th-kestrel-squadron",
+        "maereth-voss",
+        "celene-arkwright",
+        "levina-lorkurt",
+        "samuel-tarson",
+        "loretician-archon-arms-race",
+        "post-war-archon-loretician-relations"
+      ]
+    },
+    {
+      "id": "AS07.6",
+      "newArticles": [
+        "archon-misan-relations",
+        "archon-misan-commercial-and-riverine-relations",
+        "archon-gnomish-relations",
+        "archon-gnomish-technological-and-industrial-relations",
+        "archon-dwarven-relations",
+        "archon-dwarven-commercial-and-industrial-relations"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "misan-republic",
+        "cradle-parliament",
+        "dwarven-city-states",
+        "council-of-city-elders",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-strategic-interests",
+        "archonian-diplomatic-service",
+        "archonian-international-trade",
+        "galatonia-in-1762",
+        "war-munition-bloc-intervention"
+      ]
+    },
+    {
+      "id": "AS07.7",
+      "newArticles": [
+        "archon-mesomaic-relations",
+        "archonian-maritime-commercial-access",
+        "mesomaic-coastal-commerce",
+        "archon-mesomaic-ideological-and-diplomatic-relations",
+        "southern-continental-strategic-relations"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "mesomaic-matriarchy",
+        "mesomaic-coastal-territories",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-strategic-interests",
+        "archonian-diplomatic-service",
+        "archonian-international-trade",
+        "archonian-international-agreements",
+        "archonian-commercial-logistics",
+        "archon-maritime-forces",
+        "algonian-tri-city-kingdom",
+        "galatonia-in-1762"
+      ]
+    },
+    {
+      "id": "AS07.8",
+      "newArticles": [
+        "the-uneasy-peace",
+        "the-mechanised-arms-race",
+        "contemporary-geopolitics-of-the-known-world",
+        "continental-industrial-interdependence",
+        "intensification-of-strategic-competition",
+        "regional-security-and-diplomatic-independence"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "galatonia-in-1762",
+        "nations-and-civilisations",
+        "loretician-empire",
+        "misan-republic",
+        "algonian-tri-city-kingdom",
+        "cradle-parliament",
+        "dwarven-city-states",
+        "council-of-city-elders",
+        "mesomaic-matriarchy",
+        "thalassian-concord",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-strategic-interests",
+        "industrial-development-and-technical-exchange"
+      ]
+    }
+  ],
+  "newCodices": 38,
+  "revisionOccurrences": 97,
+  "uniqueRevisedArticles": 49,
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0,
+  "artworkChanges": 0,
+  "acceptedCheckpoints": [
+    {
+      "package": "AS07.1",
+      "ci": 475
+    },
+    {
+      "package": "AS07.2",
+      "ci": 478
+    },
+    {
+      "package": "AS07.3",
+      "ci": 479
+    },
+    {
+      "package": "AS07.4",
+      "ci": 480
+    },
+    {
+      "package": "AS07.5",
+      "ci": 482
+    },
+    {
+      "package": "AS07.6",
+      "ci": 483
+    },
+    {
+      "package": "AS07.7",
+      "ci": 484
+    }
+  ],
+  "releaseGate": "AS07.8 exact-head CI, all mandatory evidence inspected, formal acceptance, complete consolidation and explicit author release approval; no merge or deployment before approval."
+}

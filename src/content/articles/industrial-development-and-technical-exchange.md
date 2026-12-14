@@ -28,6 +28,8 @@ related:
   - archon-military-manufacturers
   - archon-industrial-supply
   - archonian-industrial-production-and-research
+  - the-mechanised-arms-race
+  - continental-industrial-interdependence
 ---
 **Industrial development and technical exchange** describe the historical transformation of production and engineering in the Known World through the recovery of ancestral knowledge, mechanisation, professional cooperation and the exchange of technologies between civilisations.
 
@@ -140,6 +142,8 @@ The mechanised arms race of 1721–1740 A.Di. further increased demand for moder
 Related technological developments are described in [Powered Aviation](/Galatonia/articles/powered-aviation/) and [Radio Communications](/Galatonia/articles/radio-communications/).
 
 ## Contemporary industrial landscape
+
+The Mechanised Arms Race and later strategic competition increased industrial demand, while specialised manufacturing and technical exchange remained important to civilian economies and independent political communities. See [The Mechanised Arms Race](/Galatonia/articles/the-mechanised-arms-race/); [Continental Industrial Interdependence](/Galatonia/articles/continental-industrial-interdependence/).
 
 Civilian production, technical exchange and selective magical integration underpin the Archon Sphere's established commercial manufacturing sectors. See [Archonian Industrial Production and Research](/Galatonia/articles/archonian-industrial-production-and-research/).
 

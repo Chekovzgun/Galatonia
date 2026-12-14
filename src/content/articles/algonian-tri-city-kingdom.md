@@ -54,6 +54,10 @@ related:
   - archon-algonian-commercial-and-industrial-relations
   - archon-mesomaic-ideological-and-diplomatic-relations
   - southern-continental-strategic-relations
+  - the-mechanised-arms-race
+  - contemporary-geopolitics-of-the-known-world
+  - intensification-of-strategic-competition
+  - regional-security-and-diplomatic-independence
 ---
 The **Algonian Tri-City Kingdom**, commonly referred to as Algonia, is the sole exclusively Human kingdom of the contemporary Known World. Founded by the Hero [Algion](/Galatonia/articles/algion/) in 719 A.Di., it arose from the displacement of Sofogos communities and the dissolution of the League of Principalities. Its territory lies southeast of the Archon Sphere and centres upon the fortified hilltop cities of Rukia, Sodono and Revitide, with Rukia as its capital and an important holy city of Selemina.
 
@@ -168,5 +172,7 @@ Its technological repertoire encompasses carbines, rifles, shotguns, larger-cali
 The Kingdom's military-industrial relationships with its allies complement its own specialised technological development. The [Algonian military equipment](/Galatonia/articles/algonian-military-equipment/) repertoire reflects these relationships.
 
 ## Contemporary significance
+
+The Kingdom's specialised military institutions and historical friendships contribute to its continued sovereignty within the contemporary regional order. See [The Mechanised Arms Race](/Galatonia/articles/the-mechanised-arms-race/); [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [The Intensification of Strategic Competition](/Galatonia/articles/intensification-of-strategic-competition/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 By 1762 A.Di., Algonia remains the sole exclusively Human kingdom. Its three-city political structure, diplomatic relationships, resistance to Gnomish cultural practices and specialised military traditions distinguish it from the other political entities of the Known World.

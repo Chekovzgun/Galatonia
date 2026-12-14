@@ -187,6 +187,12 @@ related:
   - mesomaic-coastal-commerce
   - archon-mesomaic-ideological-and-diplomatic-relations
   - southern-continental-strategic-relations
+  - the-uneasy-peace
+  - the-mechanised-arms-race
+  - contemporary-geopolitics-of-the-known-world
+  - continental-industrial-interdependence
+  - intensification-of-strategic-competition
+  - regional-security-and-diplomatic-independence
 ---
 
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
@@ -270,6 +276,8 @@ The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 161
 During the [reconstruction of continental industry](/Galatonia/history/#event-175) (1621–1640 A.Di.), the former belligerents rebuilt infrastructure and reorganised their military establishments. Wartime innovations increasingly entered civilian production. The subsequent [expansion of civilian mechanisation](/Galatonia/history/#event-177) (1641–1665 A.Di.) and [expansion of aviation](/Galatonia/history/#event-180) (1666–1685 A.Di.) broadened the industrial and commercial applications of these technologies.
 
 ### Modern Age
+
+The Uneasy Peace of 1761 A.Di. reflects relative political continuity within a multipolar industrial order. The Sphere's military preparedness, commercial relationships and differentiated diplomacy coexist with unresolved historical rivalries. See [The Uneasy Peace](/Galatonia/articles/the-uneasy-peace/); [The Mechanised Arms Race](/Galatonia/articles/the-mechanised-arms-race/); [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [Continental Industrial Interdependence](/Galatonia/articles/continental-industrial-interdependence/); [The Intensification of Strategic Competition](/Galatonia/articles/intensification-of-strategic-competition/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 The [expansion of modern industry](/Galatonia/history/#event-184) in 1701–1720 A.Di. brought more widespread mass production, transport and communications across the known world. During the [uneasy continental peace](/Galatonia/history/#event-190) (1741–1750 A.Di.), the Sphere and its neighbours continued modernisation amid persistent industrial competition. [Strategic competition](/Galatonia/history/#event-195) intensified in 1756–1761 A.Di., with Archon and the Loretician Empire remaining wary of one another and Algonia retaining close relationships with the Sphere and Dwarven city-states.
 

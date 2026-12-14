@@ -48,6 +48,9 @@ related:
   - algonian-military-equipment
   - archon-dwarven-relations
   - archon-dwarven-commercial-and-industrial-relations
+  - contemporary-geopolitics-of-the-known-world
+  - continental-industrial-interdependence
+  - regional-security-and-diplomatic-independence
 ---
 The **Dwarven City-States** are independent, predominantly subterranean political communities whose origins lie in the Great Dwarven Diaspora following the Amalgamation. Their cities developed from isolated settlements whose survival depended upon collective effort, shared resources and the knowledge of their inhabitants. Local Councils of Elders govern individual communities, while the Council of City Elders addresses matters of common concern.
 
@@ -278,6 +281,8 @@ Their political independence does not necessarily result in persistent military 
 The [communal militias](/Galatonia/articles/dwarven-communal-militias/) and their [defensive equipment](/Galatonia/articles/dwarven-defensive-equipment/) reflect the importance of protecting individual settlements.
 
 ## Contemporary significance
+
+Independent Dwarven cities maintain commercial and industrial relationships without surrendering communal autonomy. See [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [Continental Industrial Interdependence](/Galatonia/articles/continental-industrial-interdependence/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 By 1762 A.Di., the Dwarven city-states remain politically independent and predominantly subterranean.
 

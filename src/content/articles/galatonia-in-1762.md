@@ -71,6 +71,12 @@ related:
   - archon-dwarven-relations
   - archon-mesomaic-relations
   - southern-continental-strategic-relations
+  - the-uneasy-peace
+  - the-mechanised-arms-race
+  - contemporary-geopolitics-of-the-known-world
+  - continental-industrial-interdependence
+  - intensification-of-strategic-competition
+  - regional-security-and-diplomatic-independence
 ---
 In **1762 A.Di.**, approximately 8,760 years after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.
 
@@ -133,6 +139,8 @@ Unlike the Oceanic Matriarchy, the [Thalassian Concord](/Galatonia/articles/thal
 The Daelilai, Lorelei Conclaves, Arkos Empire and League of Principalities no longer exist as contemporary independent political entities. Their historical legacies persist. In particular, the League dissolved following its defeat, territorial losses, inland encroachment and internal dysfunction. The League lost the War of the Seas in 676 A.Di.; its dissolution in 715–719 A.Di. preceded Algonia's foundation in 719 A.Di.
 
 ## International relations
+
+The contemporary order combines political independence, industrial interdependence, geographical specialisation and unresolved strategic competition. The Uneasy Peace describes this condition rather than an international treaty. See [The Uneasy Peace](/Galatonia/articles/the-uneasy-peace/); [The Mechanised Arms Race](/Galatonia/articles/the-mechanised-arms-race/); [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [Continental Industrial Interdependence](/Galatonia/articles/continental-industrial-interdependence/); [The Intensification of Strategic Competition](/Galatonia/articles/intensification-of-strategic-competition/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 Southern continental relations reflect the distinction between the Sphere's landlocked commercial interests and Mesomaic authority over its established waters and coastal buffers. See [Archon–Mesomaic Relations](/Galatonia/articles/archon-mesomaic-relations/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).
 

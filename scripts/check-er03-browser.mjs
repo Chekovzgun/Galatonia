@@ -108,6 +108,18 @@ assert.ok(seventhParagraph&&!seventhParagraph.includes('\n'));
 const seventhLinks=[...seventhParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
 assert.deepEqual(seventhLinks.map(l=>l[1]).sort(),seventhFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
 const seventhText=seventhParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+const eighthRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-8-contemporary-geopolitics.json'),'utf8'));
+const eighthFlagship=eighthRecord.edits.find(e=>e.id==='archon-sphere');
+assert.equal(eighthFlagship.changes.length,1);
+const eighthEdit=eighthFlagship.changes[0];
+assert.equal(eighthEdit.before,'### Modern Age\n');
+assert.ok(eighthEdit.after.startsWith(eighthEdit.before));
+const eighthParagraph=eighthEdit.after.slice(eighthEdit.before.length).trim();
+assert.ok(eighthParagraph&&!eighthParagraph.includes('\n'));
+const eighthLinks=[...eighthParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(eighthLinks.map(l=>l[1]).sort(),eighthFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const eighthText=eighthParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+
 
 
 
@@ -198,7 +210,7 @@ try{
    // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
    assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
-   assert.equal(y.paragraphs.length,120+7,'frozen EM07 paragraphs plus exact authorised AS07.1–7 insertions');
+   assert.equal(y.paragraphs.length,120+8,'frozen EM07 paragraphs plus exact authorised AS07.1–8 insertions');
    const candidates=y.paragraphs.filter(p=>isAs07Text(p.text));
    assert.equal(candidates.length,1,'exact authorised rendered insertion; observed linked paragraphs: '+JSON.stringify(y.paragraphs.filter(p=>p.links.some(l=>as07Links.some(a=>a[1]===l[1])))));
    assert.deepEqual(candidates[0].links,as07Links,'exact authorised inline link text, destinations and order');
@@ -208,7 +220,8 @@ try{
    assert.deepEqual(y.paragraphs.filter(p=>p.text===fifthText),[{text:fifthText,links:fifthLinks}],'exact AS07.5 rendered paragraph and links');
    assert.deepEqual(y.paragraphs.filter(p=>p.text===sixthText),[{text:sixthText,links:sixthLinks}],'exact AS07.6 rendered paragraph and links');
    assert.deepEqual(y.paragraphs.filter(p=>p.text===seventhText),[{text:seventhText,links:seventhLinks}],'exact AS07.7 rendered paragraph and links');
-   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText&&p.text!==thirdText&&p.text!==fourthText&&p.text!==fifthText&&p.text!==sixthText&&p.text!==seventhText);
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===eighthText),[{text:eighthText,links:eighthLinks}],'exact AS07.8 rendered paragraph and links');
+   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText&&p.text!==thirdText&&p.text!==fourthText&&p.text!==fifthText&&p.text!==sixthText&&p.text!==seventhText&&p.text!==eighthText);
    assert.equal(frozenParagraphs.length,120);
    const remaining=frozenParagraphs.map(p=>JSON.stringify(p));
    for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
@@ -224,7 +237,7 @@ try{
    assert.deepEqual(cultureRefs,[{text:'Further information: Archonian Cultural Traditions.',links:[['Archonian Cultural Traditions','/Galatonia/articles/archonian-cultural-traditions/']]}],'single cultural reference with exact punctuation and destination');
    for(const id of ['education-and-professional-life','intergenerational-relationships','regional-cultural-identities'])assert.ok(y.headings.some(h=>h[0]===id),'EM07 anchor '+id);
    for(const key of ['facts','tables'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
-   assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1]),...secondLinks.map(l=>l[1]),...thirdLinks.map(l=>l[1]),...fourthLinks.map(l=>l[1]),...fifthLinks.map(l=>l[1]),...sixthLinks.map(l=>l[1]),...seventhLinks.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
+   assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1]),...secondLinks.map(l=>l[1]),...thirdLinks.map(l=>l[1]),...fourthLinks.map(l=>l[1]),...fifthLinks.map(l=>l[1]),...sixthLinks.map(l=>l[1]),...seventhLinks.map(l=>l[1]),...eighthLinks.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
   }else if(id==='third-arkos-civil-war'){
    // AS07.2 explicitly authorises a single paragraph and reciprocal link in this pilot.
    // Compare the entire original rendered body, original ordered paragraphs and all
@@ -289,32 +302,41 @@ try{
    for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
    assert.deepEqual(y.related,[...x.related,...inserts.flatMap(i=>i.links.map(l=>l[1]))].sort(),'original and authorised reciprocal destinations');
   }else if(id==='misan-republic'){
-   // Only the approved AS07.6 insertion may differ from the immutable presentation pilot.
-   const edit=sixthRecord.edits.find(e=>e.id===id);
-   assert.equal(edit.changes.length,1);
-   const {before,after}=edit.changes[0];
-   assert.equal(before,'### Archon Sphere\n');assert.ok(after.startsWith(before));
-   const insertion=after.slice(before.length).trim();
-   assert.ok(insertion&&!insertion.includes('\n'));
-   const links=[...insertion.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
-   assert.deepEqual(links.map(l=>l[1]).sort(),edit.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
-   const text=insertion.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
-   assert.deepEqual(y.paragraphs.filter(p=>p.text===text),[{text,links}]);
-   assert.deepEqual(y.paragraphs.filter(p=>p.text!==text),x.paragraphs,'all original ordered paragraphs and links');
-   const restored=await b.evaluate(({text,links})=>{
+   // Preserve both exact authorised insertions and the entire original pilot.
+   const inserts=[];
+   for(const [record,expectedHeading,level] of [[sixthRecord,'### Archon Sphere\n',3],[eighthRecord,'## Contemporary civilisation\n',2]]){
+     const edit=record.edits.find(e=>e.id===id);
+     assert.equal(edit.changes.length,1);
+     const {before,after}=edit.changes[0];
+     assert.equal(before,expectedHeading);assert.ok(after.startsWith(before));
+     const insertion=after.slice(before.length).trim();
+     assert.ok(insertion&&!insertion.includes('\n'));
+     const links=[...insertion.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+     assert.deepEqual(links.map(l=>l[1]).sort(),edit.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+     const text=insertion.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+     assert.deepEqual(y.paragraphs.filter(p=>p.text===text),[{text,links}]);
+     inserts.push({text,links,heading:before.trim().replace(/^#+ /,''),level});
+   }
+   assert.deepEqual(y.paragraphs.filter(p=>!inserts.some(i=>i.text===p.text)),x.paragraphs,'all original ordered paragraphs and links');
+   const restored=await b.evaluate(inserts=>{
      const norm=s=>(s||'').replace(/\s+/g,' ').trim();
      const clone=document.querySelector('.prose').cloneNode(true);
-     const nodes=[...clone.querySelectorAll('h3')].filter(n=>norm(n.textContent)==='Archon Sphere');
-     if(nodes.length!==1)return {error:'heading count '+nodes.length};
-     const p=nodes[0].nextElementSibling;
-     if(!p||p.tagName!=='P'||norm(p.textContent)!==text)return {error:'incorrect insertion placement'};
-     const actual=[...p.querySelectorAll('a')].map(n=>[norm(n.textContent),n.getAttribute('href')]);
-     if(JSON.stringify(actual)!==JSON.stringify(links))return {error:'incorrect links'};
-     p.remove();return {prose:norm(clone.textContent)};
-   },{text,links});
-   assert.deepEqual(restored,{prose:x.prose},'complete original rendered prose and exact insertion placement');
+     const failures=[];
+     for(const item of inserts){
+       const nodes=[...clone.querySelectorAll('h'+item.level)].filter(n=>norm(n.textContent)===item.heading);
+       if(nodes.length!==1){failures.push('heading '+item.heading+' count '+nodes.length);continue;}
+       const p=nodes[0].nextElementSibling;
+       if(!p||p.tagName!=='P'||norm(p.textContent)!==item.text){failures.push('incorrect insertion placement at '+item.heading);continue;}
+       const actual=[...p.querySelectorAll('a')].map(n=>[norm(n.textContent),n.getAttribute('href')]);
+       if(JSON.stringify(actual)!==JSON.stringify(item.links)){failures.push('incorrect links');continue;}
+       p.remove();
+     }
+     return {prose:norm(clone.textContent),failures};
+   },inserts);
+   assert.deepEqual(restored.failures,[],'exact authorised insertion placement and links');
+   assert.equal(restored.prose,x.prose,'complete original rendered prose retained');
    for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
-   assert.deepEqual(y.related,[...x.related,...links.map(l=>l[1])].sort(),'original and authorised reciprocal destinations');
+   assert.deepEqual(y.related,[...x.related,...inserts.flatMap(i=>i.links.map(l=>l[1]))].sort(),'original and authorised reciprocal destinations');
   }else{
    for(const key of ['prose','headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
   }

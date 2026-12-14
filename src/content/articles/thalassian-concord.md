@@ -36,6 +36,8 @@ related:
   - misan-military-institutions
   - thalassian-military-institutions
   - mermaid-aquatic-military-equipment
+  - contemporary-geopolitics-of-the-known-world
+  - regional-security-and-diplomatic-independence
 ---
 The **Thalassian Concord** is a loose confederation of [River Mermaid](/Galatonia/articles/river-mermaids/) communities inhabiting the inland waterways of the Known World. Formally recognised during the Great Peace in 1 B.A., following the defeat of the Demons in the Age of Catastrophe, it provides a collective political identity while preserving the autonomy of individual packs and their Matriarchs. Unlike the centralised hierarchy of the [Mesomaic Matriarchy](/Galatonia/articles/mesomaic-matriarchy/), the Concord has no permanent supreme ruler.
 
@@ -233,6 +235,8 @@ Individual River Mermaid communities may maintain different relationships with s
 | Succession | Traditional pack arrangements | Regulated martial succession |
 
 ## Contemporary significance
+
+The Confluence Neutrality Disputes of 1738 A.Di. and the Misantha Border Incidents of 1757 A.Di. illustrate the independent political interests of individual Matriarchies. See [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 By 1762 A.Di., the Thalassian Concord remains the principal collective political institution associated with River Mermaid civilisation.
 

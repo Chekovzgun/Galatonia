@@ -55,6 +55,9 @@ related:
   - origins-of-continental-armoured-warfare
   - armistice-of-1620
   - post-war-military-reform-and-continental-reconstruction
+  - the-mechanised-arms-race
+  - contemporary-geopolitics-of-the-known-world
+  - intensification-of-strategic-competition
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -235,6 +238,8 @@ Their development illustrates the integration of different technological traditi
 | 1762 A.Di. | Contemporary Loretician civilisation |
 
 ## Contemporary civilisation
+
+The Empire's military competitiveness and strategic rivalry with the Archon Sphere remain significant within the contemporary continental order. See [The Mechanised Arms Race](/Galatonia/articles/the-mechanised-arms-race/); [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [The Intensification of Strategic Competition](/Galatonia/articles/intensification-of-strategic-competition/).
 
 By 1762 A.Di., the Loretician Empire remains a major political and military power of the Known World.
 

@@ -41,6 +41,10 @@ related:
   - gnomish-military-golems
   - archon-gnomish-relations
   - archon-gnomish-technological-and-industrial-relations
+  - contemporary-geopolitics-of-the-known-world
+  - continental-industrial-interdependence
+  - intensification-of-strategic-competition
+  - regional-security-and-diplomatic-independence
 ---
 The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation, centred upon the mountainous [Cradle](/Galatonia/articles/the-cradle/) east of the Archon Sphere. It developed from voluntary consultations between individual Gnomes, professional unions and political parties, becoming institutionalised between 400 and 480 A.Di. Its specialist blocs bring together parties possessing complementary expertise.
 
@@ -207,6 +211,8 @@ The existence of political parties within the Cradle Parliament does not make it
 Gnomish parties principally represent professional and ideological interests, while Misan political parties compete to determine the governing administration.
 
 ## Contemporary significance
+
+Gnomish technological exchange and professional autonomy remain important to international commerce. The specialist Blocs coordinate common interests without constituting a centralised sovereign government. See [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [Continental Industrial Interdependence](/Galatonia/articles/continental-industrial-interdependence/); [The Intensification of Strategic Competition](/Galatonia/articles/intensification-of-strategic-competition/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 By 1762 A.Di., the Cradle Parliament remains the principal framework through which Gnomish civilisation coordinates professional interests, addresses collective concerns and conducts foreign diplomacy.
 
