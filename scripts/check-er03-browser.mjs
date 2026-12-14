@@ -160,6 +160,27 @@ try{
    for(const id of ['education-and-professional-life','intergenerational-relationships','regional-cultural-identities'])assert.ok(y.headings.some(h=>h[0]===id),'EM07 anchor '+id);
    for(const key of ['facts','tables'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
    assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1]),...secondLinks.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
+  }else if(id==='third-arkos-civil-war'){
+   // AS07.2 explicitly authorises a single paragraph and reciprocal link in this pilot.
+   // Compare the entire original rendered body, original ordered paragraphs and all
+   // original structural properties; admit only the exact approved insertion.
+   const edit=secondRecord.edits.find(e=>e.id===id);
+   assert.equal(edit.changes.length,1);
+   const {before,after}=edit.changes[0];
+   assert.equal(before,'## Political background\n');
+   assert.ok(after.startsWith(before));
+   const insertion=after.slice(before.length).trim();
+   assert.ok(insertion&&!insertion.includes('\n'));
+   const links=[...insertion.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+   assert.deepEqual(links.map(l=>l[1]).sort(),edit.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+   const text=insertion.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===text),[{text,links}]);
+   assert.deepEqual(y.paragraphs.filter(p=>p.text!==text),x.paragraphs,'original ordered paragraphs and inline links');
+   const heading='Political background';
+   assert.equal(x.prose.split(heading).length,2);
+   assert.equal(y.prose,x.prose.replace(heading,heading+' '+text),'exact authorised insertion in complete rendered prose');
+   for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+   assert.deepEqual(y.related,[...x.related,...links.map(l=>l[1])].sort(),'original and authorised reciprocal destinations');
   }else{
    for(const key of ['prose','headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
   }
