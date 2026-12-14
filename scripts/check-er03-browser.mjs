@@ -24,6 +24,18 @@ async function serve(dir){
 }
 const baseline=await serve(process.argv[2]);const candidate=await serve('dist');
 const browser=await chromium.launch({headless:true});
+// Validate the one author-approved AS07.1 flagship insertion independently of the frozen EM07 corpus.
+const as07Record=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-1-foreign-policy.json'),'utf8'));
+const as07Flagship=as07Record.edits.find(e=>e.id==='archon-sphere');
+assert.equal(as07Flagship.changes.length,1);
+const as07Edit=as07Flagship.changes[0];
+assert.equal(as07Edit.before,'## International relations\n');
+assert.ok(as07Edit.after.startsWith(as07Edit.before));
+const as07Paragraph=as07Edit.after.slice(as07Edit.before.length).trim();
+assert.ok(as07Paragraph&&!as07Paragraph.includes('\n'),'one authorised paragraph');
+const as07Links=[...as07Paragraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(as07Links.map(l=>l[1]).sort(),as07Flagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const as07Text=as07Paragraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
 const rows=[];
 const em08Rows=[];
 const em08Inventory=provenanceInventory();
@@ -107,10 +119,14 @@ try{
    // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
    assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
-   assert.equal(y.paragraphs.length,120);
-   const remaining=y.paragraphs.map(p=>JSON.stringify(p));
+   assert.equal(y.paragraphs.length,120+1,'frozen EM07 paragraphs plus exact authorised AS07.1 insertion');
+   const approvedParagraph={text:as07Text,links:as07Links};
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===as07Text),[approvedParagraph],'exact authorised rendered insertion and links');
+   const frozenParagraphs=y.paragraphs.filter(p=>p.text!==as07Text);
+   assert.equal(frozenParagraphs.length,120);
+   const remaining=frozenParagraphs.map(p=>JSON.stringify(p));
    for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
-   assert.equal(remaining.length,y.paragraphs.length-x.paragraphs.length);
+   assert.equal(remaining.length,120-x.paragraphs.length);
    const expected=(await readFile(resolve('phase-viii/em07-approved-article.md'),'utf8')).split('\n').filter(l=>/^#{2,4} /.test(l)).map(l=>l.replace(/^#+ /,''));
    assert.deepEqual(y.headings.map(h=>h[1]),expected);
    for(const h of m.newHeadings)assert.ok(expected.includes(h),'EM03 heading retained '+h);
@@ -121,7 +137,8 @@ try{
    const cultureRefs=y.paragraphs.filter(p=>p.text.startsWith('Further information:')&&p.links.some(l=>l[1]==='/Galatonia/articles/archonian-cultural-traditions/'));
    assert.deepEqual(cultureRefs,[{text:'Further information: Archonian Cultural Traditions.',links:[['Archonian Cultural Traditions','/Galatonia/articles/archonian-cultural-traditions/']]}],'single cultural reference with exact punctuation and destination');
    for(const id of ['education-and-professional-life','intergenerational-relationships','regional-cultural-identities'])assert.ok(y.headings.some(h=>h[0]===id),'EM07 anchor '+id);
-   for(const key of ['facts','tables','related'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+   for(const key of ['facts','tables'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+   assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
   }else{
    for(const key of ['prose','headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
   }

@@ -19,6 +19,18 @@ const server=createServer(async(req,res)=>{
 await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
 const origin='http://127.0.0.1:'+server.address().port;
 const browser=await chromium.launch({headless:true});
+// Validate the one author-approved AS07.1 flagship insertion independently of the frozen EM07 corpus.
+const as07Record=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-1-foreign-policy.json'),'utf8'));
+const as07Flagship=as07Record.edits.find(e=>e.id==='archon-sphere');
+assert.equal(as07Flagship.changes.length,1);
+const as07Edit=as07Flagship.changes[0];
+assert.equal(as07Edit.before,'## International relations\n');
+assert.ok(as07Edit.after.startsWith(as07Edit.before));
+const as07Paragraph=as07Edit.after.slice(as07Edit.before.length).trim();
+assert.ok(as07Paragraph&&!as07Paragraph.includes('\n'),'one authorised paragraph');
+const as07Links=[...as07Paragraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(as07Links.map(l=>l[1]).sort(),as07Flagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const as07Text=as07Paragraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
 const rows=[];const widths=[{width:320,height:720},{width:390,height:844},{width:768,height:1024},{width:1024,height:768},{width:1440,height:1000}];
 const expected=['AS-IV01','AS-IV02','AS-IV03','AS-IV04','AS-IV05','AS-IV06','AS-IV07'];
 const semantic=page=>page.locator('.prose').evaluate(original=>{const clone=original.cloneNode(true);clone.querySelectorAll('.national-exhibit,.article-section-controls,.article-table-hint,.article-contents-return').forEach(n=>n.remove());return [...clone.querySelectorAll('p,h2,h3,table')].map(n=>[n.tagName,n.id,n.textContent]);});
@@ -26,7 +38,11 @@ try{
  const plain=await browser.newContext({javaScriptEnabled:false,viewport:widths[0]});const page=await plain.newPage();
  assert.equal((await page.goto(origin+base+'articles/archon-sphere/')).status(),200);
  assert.equal(await page.locator('.national-exhibits-collection .national-exhibit').count(),7);
- const baseline=await semantic(page);assert.equal(baseline.filter(x=>x[0]==='P').length,120);
+ const baseline=await semantic(page);
+ const paragraphs=baseline.filter(x=>x[0]==='P');
+ assert.equal(paragraphs.length,120+1,'frozen EM07 paragraphs plus exact authorised AS07.1 insertion');
+ assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===as07Text).length,1,'exact authorised insertion present once');
+ assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()!==as07Text).length,120,'frozen paragraph count');
  assert.equal(await page.locator('.national-exhibit .article-table-scroll > table').count(),6);
  const exhibits=await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>({id:n.dataset.exhibitId,text:n.textContent,links:[...n.querySelectorAll('a')].map(a=>a.getAttribute('href')),tables:[...n.querySelectorAll('table')].map(t=>t.textContent)})));
  for(const id of expected)assert.ok(exhibits.some(e=>e.id===id));
