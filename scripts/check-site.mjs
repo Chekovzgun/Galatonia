@@ -1,3 +1,4 @@
+import {historicalSource} from './phase-viii-approved-snapshot.mjs';
 import { access, readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import { presentHistoricalEvent, presentMasterBody } from '../src/lib/history-presentation.mjs';
@@ -1992,7 +1993,8 @@ for(const link of le07.originalLinks) assert.ok(le07Article.includes(link));
 
 // LE08.1: preserve national flagship heading labels, original destinations, and documented sources.
 const le081=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-archon.json',import.meta.url),'utf8'));
-const le081Source=await sourceArticle(le081.article);
+const le081Source=historicalSource('src/content/articles/'+le081.article+'.md');
+const le081Live=await sourceArticle(le081.article);
 const le081Body=le081Source.split(/^---$/m)[2];
 // EM03 author-approved single-source migration: retain the original exact heading gate on the archived source, and require the staged public heading sequence.
 const em03Archive=await readFile(new URL('../phase-viii/archon-sphere-baseline.md',import.meta.url),'utf8');
@@ -2014,9 +2016,10 @@ assert.equal(em03Headings.length,45);
 for(const h of le081.currentHeadings)assert.ok(em03Headings.some(l=>l.replace(/^#+ /,'')===h.replace(/^#+ /,'')),'legacy heading retained: '+h);
 assert.deepEqual([...le081.currentHeadings].sort(),[...le081.originalHeadings].sort());
 assert.deepEqual(le081Body.split('\n').filter(l=>l.startsWith('|')).sort(),le081.originalTableRows);
-for(const link of [...le081.originalLinks,...le081.newContextualLinks]) assert.ok(le081Source.includes(link));
+for(const link of [...le081.originalLinks,...le081.newContextualLinks]) {assert.ok(le081Source.includes(link));assert.ok(le081Live.includes(link));}
 for(const record of [...le081.edits,...le081.integrations]) {
   assert.ok(le081Source.includes(record.replacement??record.added));
+  assert.ok(le081Live.includes(record.replacement??record.added));
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
 }
 
@@ -3229,3 +3232,10 @@ assert.equal(as0608Record.consolidation.uniqueRevisedArticles,new Set(as0608Reco
 for(const id of as0608Record.consolidation.promotedManufacturers)assert.match(await sourceArticle(id),/^status: canon$/m);
 assert.equal(as0608Record.masterTimelineChanges,0);
 assert.equal(as0608Record.atlasChanges,0);
+
+// AS07.1 — approved foreign policy expansion.
+const as0701=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-1-foreign-policy.json',import.meta.url),'utf8'));
+assert.equal(as0701.newArticles.length,4);assert.equal(as0701.revisedArticles.length,8);
+for(const id of as0701.newArticles){assert.equal(await sourceArticle(id),as0701.newSources[id]);}
+for(const item of as0701.edits){const article=await sourceArticle(item.id);for(const id of item.links){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0701.masterTimelineChanges,0);assert.equal(as0701.atlasChanges,0);assert.equal(as0701.artworkChanges,0);

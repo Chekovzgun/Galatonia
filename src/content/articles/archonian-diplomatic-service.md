@@ -12,10 +12,14 @@ related:
   - archonian-civil-service
   - archonian-international-trade
   - archonian-strategic-trade-regulation
+  - foreign-relations-of-the-archon-sphere
+  - archonian-international-agreements
 ---
 The **Archonian Diplomatic Service** is the professional diplomatic establishment of the [Archon Sphere](/Galatonia/articles/archon-sphere/), administered through the Department of Foreign Affairs within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/). It maintains diplomatic missions, conducts negotiations, administers consular assistance and advises the government on international affairs.
 
 ## Professional service
+
+The Service conducts political and commercial diplomacy, consular assistance, cultural and scholarly exchange, treaty administration, diplomatic analysis and special delegations. Permanent missions operate by agreement with host authorities; consular establishments assist citizens and commercial interests within their recognised jurisdictions, while temporary delegations undertake particular negotiations. Professional appointments take account of linguistic competence, qualifications, diplomatic judgement and knowledge of foreign societies. Long-lived personnel may contribute continuity without hereditary occupational privilege. See [Foreign Relations of the Archon Sphere](/Galatonia/articles/foreign-relations-of-the-archon-sphere/); [Archonian International Agreements](/Galatonia/articles/archonian-international-agreements/).
 
 Diplomatic recruitment follows professional qualifications, linguistic competence and knowledge of foreign civilisations. Its recruitment forms part of the wider professional approach of the [Archonian Civil Service](/Galatonia/articles/archonian-civil-service/).
 
@@ -25,4 +29,3 @@ Foreign Affairs participates in international commercial negotiations; potential
 
 The Archon represents the Sphere. Diplomatic negotiations and treaty-making remain subject to lawful constitutional authority; the Service's professional functions do not independently confer authority to bind the state.
 
-Individual missions, diplomatic ranks, exact treaty procedures and the historical establishment of the Service remain unspecified.

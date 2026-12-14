@@ -1,0 +1,34 @@
+---
+title: "Archonian Strategic Interests"
+summary: "The geographical, industrial and diplomatic interests shaping the Archon Sphere's international policy."
+section: organisations
+status: canon
+infobox:
+  "Civilisation": "Archon Sphere"
+  "Reference year": "1762 A.Di."
+related:
+  - archon-sphere
+  - archon-general-headquarters
+  - archonian-international-trade
+  - galatonia-in-1762
+  - foreign-relations-of-the-archon-sphere
+  - archonian-foreign-policy
+---
+The Archon Sphere's strategic interests arise from its central continental position, its industrial economy and its historical relationships. Its government seeks to preserve political autonomy without withdrawing from international commerce.
+
+| Strategic interest | National significance |
+| --- | --- |
+| Northern frontier security | Management of the longstanding Loretician rivalry. |
+| Industrial supply | Access to specialised machinery, materials and foreign expertise. |
+| Western waterways | Commercial navigation and economic connections with Misan. |
+| Algonian independence | Preservation of an established friendly regional relationship. |
+| Foreign maritime commerce | Commercial access through lawful arrangements with neighbouring territories. |
+| Technological competitiveness | Continued scientific, magical and industrial advancement. |
+
+The Sphere's support for Algonian independence reflects historical friendship and regional interests. Such support is distinct from unconditional military obligations. The central continental geography leaves the Sphere landlocked; its interest in maritime commerce does not constitute a territorial claim against Mesomaic coastal possessions. Foreign commercial transit remains subject to the applicable authorities.
+
+Strategic independence rests upon a combination of domestic industry, diversified international commercial relationships, professional diplomacy and national preparedness.
+
+## Related context
+
+[Archon Sphere](/Galatonia/articles/archon-sphere/); [Archon General Headquarters](/Galatonia/articles/archon-general-headquarters/); [Archonian International Trade](/Galatonia/articles/archonian-international-trade/); [The Known World in 1762 A.Di.](/Galatonia/articles/galatonia-in-1762/); [Foreign Relations of the Archon Sphere](/Galatonia/articles/foreign-relations-of-the-archon-sphere/); [Archonian Foreign Policy](/Galatonia/articles/archonian-foreign-policy/).

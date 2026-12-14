@@ -1,0 +1,44 @@
+---
+title: "Archonian Foreign Policy"
+summary: "The strategic orientation, principles and constitutional administration of Archonian foreign policy."
+section: organisations
+status: canon
+infobox:
+  "Civilisation": "Archon Sphere"
+  "Reference year": "1762 A.Di."
+related:
+  - archon-sphere
+  - archonian-civilian-government
+  - matriarch-council
+  - directorate-of-state-intelligence
+  - archon-general-headquarters
+  - foreign-relations-of-the-archon-sphere
+  - archonian-strategic-interests
+  - archonian-international-agreements
+---
+The Archon Sphere pursues pragmatic strategic engagement. Its government protects national sovereignty and the constitutional order while maintaining military preparedness and cultivating selective partnerships. Diplomatic relations are conducted with societies of differing political systems according to national interests rather than a policy of compulsory political reform.
+
+## Principles
+
+| Principle | Application |
+| --- | --- |
+| Sovereignty | Protection of national independence and territorial integrity. |
+| Constitutional preservation | Defence of the political settlement upon which the Sphere was founded. |
+| Strategic independence | Avoidance of excessive reliance upon any single foreign power. |
+| Military preparedness | Maintenance of national defensive capabilities. |
+| Diplomatic engagement | Negotiation and professional representation abroad. |
+| Commercial cooperation | Access to foreign markets, resources and technical expertise. |
+| Selective partnerships | Cooperation according to shared interests and circumstances. |
+| Regional stability | Conditions conducive to security and international commerce. |
+
+The Sphere's revolutionary origins inform its political identity. Public sympathy for communities facing racial subordination may differ from the priorities of diplomacy, which remains directed towards the interests and security of the Sphere's citizens.
+
+## Constitutional administration
+
+The Matriarch Council determines national policy and retains legislative, expenditure and war authorisation powers. The Archon represents the state and coordinates execution. Foreign Affairs conducts professional diplomatic administration through the Diplomatic Service. General Headquarters supplies military assessments; the Directorate of State Intelligence provides separate civilian security assessments. Neither institution replaces Foreign Affairs.
+
+Ordinary legislation and expenditure require at least 61 affirmative votes of the 120 authorised voting seats. War authorisation and constitutional amendments require at least 80 affirmative votes, with additional communal requirements for changes to the guaranteed representation framework. The Archon has no unilateral authority to declare war or appropriate public funds.
+
+## Related context
+
+[Archon Sphere](/Galatonia/articles/archon-sphere/); [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/); [Matriarch Council](/Galatonia/articles/matriarch-council/); [Directorate of State Intelligence](/Galatonia/articles/directorate-of-state-intelligence/); [Archon General Headquarters](/Galatonia/articles/archon-general-headquarters/); [Foreign Relations of the Archon Sphere](/Galatonia/articles/foreign-relations-of-the-archon-sphere/); [Archonian Strategic Interests](/Galatonia/articles/archonian-strategic-interests/); [Archonian International Agreements](/Galatonia/articles/archonian-international-agreements/).

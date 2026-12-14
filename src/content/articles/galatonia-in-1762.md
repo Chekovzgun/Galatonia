@@ -63,6 +63,8 @@ related:
   - archon-armed-forces
   - archon-general-headquarters
   - military-technology-and-equipment
+  - foreign-relations-of-the-archon-sphere
+  - archonian-strategic-interests
 ---
 In **1762 A.Di.**, approximately 8,760 years after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.
 
@@ -125,6 +127,8 @@ Unlike the Oceanic Matriarchy, the [Thalassian Concord](/Galatonia/articles/thal
 The Daelilai, Lorelei Conclaves, Arkos Empire and League of Principalities no longer exist as contemporary independent political entities. Their historical legacies persist. In particular, the League dissolved following its defeat, territorial losses, inland encroachment and internal dysfunction. The League lost the War of the Seas in 676 A.Di.; its dissolution in 715–719 A.Di. preceded Algonia's foundation in 719 A.Di.
 
 ## International relations
+
+The Archon Sphere pursues pragmatic strategic engagement, balancing its close relationship with Algonia against continuing industrial exchange with the Cradle and Dwarven city-states, and the security concerns arising from its rivalry with the Loretician Empire. Its landlocked geography gives particular importance to regional trade and foreign transit arrangements. See [Foreign Relations of the Archon Sphere](/Galatonia/articles/foreign-relations-of-the-archon-sphere/); [Archonian Strategic Interests](/Galatonia/articles/archonian-strategic-interests/).
 
 Historical rivalries include the First Loretician–Archon War (1274–1282 A.Di.), Second Loretician–Archon War (1612–1620 A.Di.) and Bushfire War (1471–1476 A.Di.), Algonian ideological opposition to Gnomish civilisation, and maritime and territorial competition involving the Mesomaic Matriarchy. Algonia retains close ties with the Archon Sphere and Dwarves. Misan and the Thalassian Concord have complex overlapping territorial interests. The [Mechanised Arms Race](/Galatonia/history/#event-186) of 1721–1740 A.Di. and [intensification of strategic competition](/Galatonia/history/#event-195) in 1756–1761 A.Di. preceded the [Uneasy Peace](/Galatonia/history/#event-199) of 1761 A.Di. Mesomaic maritime policy included the [Doctrine of Established Waters](/Galatonia/history/#event-185) of 1712 A.Di.
 

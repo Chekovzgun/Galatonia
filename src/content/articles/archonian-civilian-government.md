@@ -40,10 +40,13 @@ related:
   - archonian-social-welfare
   - archonian-postal-and-courier-services
   - archonian-civilian-aux-infrastructure
+  - archonian-foreign-policy
 ---
 The **civilian government of the Archon Sphere** implements national policy through a permanent professional administrative establishment. The [Matriarch Council](/Galatonia/articles/matriarch-council/) determines legislation, national policy and expenditure; the Archon coordinates execution and represents the state. Neither departmental officials nor the Secretariat exercise independent sovereign authority.
 
 ## Executive Secretariat
+
+Foreign Affairs administers political and commercial diplomacy, consular services, cultural exchange, treaty administration and diplomatic analysis. It coordinates with the Treasury and relevant civilian departments, and consults General Headquarters and the Directorate of State Intelligence within their separate mandates. See [Archonian Foreign Policy](/Galatonia/articles/archonian-foreign-policy/).
 
 The Executive Secretariat operates under the Office of the Archon. It coordinates departments, assists policy preparation, monitors implementation, maintains executive records, manages government communications and reports to the Council. The Chief Secretary is the Archon's principal civilian administrative adviser and coordinates the professional administration without superseding departmental statutory responsibilities.
 

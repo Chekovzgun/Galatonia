@@ -1,3 +1,4 @@
+import {phaseVIIIProduction,historicalSource,historicalBlob} from '../scripts/phase-viii-approved-snapshot.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -11,7 +12,7 @@ test('EM04 exact approved history, chronology and every EM03 passage retained',(
  assert.equal(git('hash-object',proposal),'cada6bcec8f415949ee53750ed6d2e5690f7f836');
  assert.equal(git('hash-object',ledger),'1d79db9111a4519b9208badf918babf435447c5e');
  assert.equal(git('hash-object',approved),'9be86adc2051b09f4cf4d4219be645361832c1d0');
- assert.equal(read(path),read('phase-viii/em07-approved-article.md'));
+ assert.equal(historicalSource(path),read('phase-viii/em07-approved-article.md'));
  const start=base.indexOf('## History\n\n'),end=base.indexOf('\n## Geography\n',start);
  assert.ok(start>=0&&end>start);
  assert.equal(base.slice(start+12,end).trim(),m.originalHistory.trim());

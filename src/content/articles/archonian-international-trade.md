@@ -17,10 +17,14 @@ related:
   - archonian-customs-administration
   - archonian-international-commercial-finance
   - archonian-strategic-trade-regulation
+  - archonian-international-agreements
+  - archonian-strategic-interests
 ---
 The landlocked Archon Sphere participates in international commerce through inland waterways, overland connections and lawful access to foreign commercial infrastructure. International technical exchange and imports remain economically important without establishing national self-sufficiency.
 
 ## Commercial relationships
+
+Commercial diplomacy supports access to markets, industrial materials and specialist expertise while limiting excessive dependence on individual suppliers. Commercial and technical arrangements are distinct from defence commitments and remain subject to applicable national law and foreign jurisdiction. See [Archonian International Agreements](/Galatonia/articles/archonian-international-agreements/); [Archonian Strategic Interests](/Galatonia/articles/archonian-strategic-interests/).
 
 The following are potential areas of exchange consistent with established geographical and technological relationships; they do not establish specific agreements or measured trade flows.
 

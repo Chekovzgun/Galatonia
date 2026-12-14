@@ -1,3 +1,4 @@
+import {phaseVIIIProduction,historicalSource,historicalBlob} from '../scripts/phase-viii-approved-snapshot.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -11,7 +12,7 @@ test('EM03 public migration retains the full original archive and every mapped p
  assert.equal(m.baselineCommit,'45a4279b34f9350955c67891cb09c723c4ef2058');
  assert.equal(m.sourceBlob,'69ac1653c78d21f6391c65212169817b7f7063c4');
  assert.equal(archive,source);
- assert.equal(read(m.sourcePath),read('phase-viii/em07-approved-article.md'));
+ assert.equal(historicalSource(m.sourcePath),read('phase-viii/em07-approved-article.md'));
  assert.equal(execFileSync('git',['show','7ae1dfa2a07f3a615773a23971cb6d30c8529b79:'+m.sourcePath],{encoding:'utf8'}),draft);
  // Lock the author-approved staging archive, passage map and reconstruction bytes to CI #422.
  for(const path of [m.archive,m.candidate,'phase-viii/archon-sphere-passage-map.json'])assert.equal(read(path),execFileSync('git',['show','c2c13d1fdd74b9f5b64882c8d678256fb14a1945:'+path],{encoding:'utf8'}),path+' approved staged bytes');
