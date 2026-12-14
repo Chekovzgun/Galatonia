@@ -80,11 +80,15 @@ async function main(){
   const [inventory,config,terminology]=await Promise.all([json('sources/editorial/phase-7-inventory.json'),json('sources/editorial/phase-7-editorial-rules.json'),json('sources/editorial/phase-7-terminology.json')]);
   const files=(await readdir(resolve(root,'src/content/articles'))).filter(x=>x.endsWith('.md')).sort();
   const expected=inventory.articles.map(x=>basename(x.path)).sort();
-  if(JSON.stringify(files)!==JSON.stringify(expected)||files.length!==434)throw new Error('Phase VII article roster mismatch');
+  // Retain the frozen Phase VII roster; separately admit only explicitly authorised AS07 additions.
+  const expansion=await json('sources/editorial/phase-6-as07-1-foreign-policy.json');
+  const additions=expansion.newArticles.map(id=>id+'.md').sort();
+  const fullRoster=[...expected,...additions].sort();
+  if(expected.length!==434||new Set(fullRoster).size!==fullRoster.length||JSON.stringify(files)!==JSON.stringify(fullRoster))throw new Error('Phase VII roster or AS07 authorised expansion mismatch');
   const byId=new Map(inventory.articles.map(x=>[x.id,x]));
   const results=[];let baselineMatches=0;
   const categoryCounts={},categoryArticles={};let totalFindings=0;
-  for(const name of files){
+  for(const name of expected){
     const id=name.slice(0,-3),entry=byId.get(id),bytes=await readFile(resolve(root,entry.path));
     const blob=createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
     const baselineMatch=blob===entry.baselineBlob;if(baselineMatch)baselineMatches++;
@@ -94,7 +98,13 @@ async function main(){
     for(const c of cats)categoryArticles[c]=(categoryArticles[c]||0)+1;
     results.push({...result,blob,baselineMatch,primaryReviewPackage:entry.primaryReviewPackage});
   }
-  const report={schemaVersion:1,head:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),baselineCommit:inventory.baselineCommit,articleCount:results.length,baselineMatches,articlesWithFindings:results.filter(r=>r.findings.length).length,totalFindings,categoryCounts,categoryArticles,interpretation:'Advisory screening candidates; not errors, scores, or completed individual reviews. No article edits.',articles:results};
+  const expansionArticles=[];
+  for(const name of additions){
+    const id=name.slice(0,-3),source=await readFile(resolve(root,'src/content/articles',name),'utf8');
+    if(source!==expansion.newSources[id])throw new Error(id+': unauthorised AS07 source');
+    expansionArticles.push(scanArticle(id,source,config,terminology));
+  }
+  const report={schemaVersion:1,authorisedExpansionCount:expansionArticles.length,authorisedExpansionArticles:expansionArticles,head:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),baselineCommit:inventory.baselineCommit,articleCount:results.length,baselineMatches,articlesWithFindings:results.filter(r=>r.findings.length).length,totalFindings,categoryCounts,categoryArticles,interpretation:'Advisory screening candidates; not errors, scores, or completed individual reviews. No article edits.',articles:results};
   console.log(JSON.stringify(report,null,2));
   console.error('ER02 editorial audit: '+JSON.stringify({head:report.head,articleCount:report.articleCount,baselineMatches,articlesWithFindings:report.articlesWithFindings,totalFindings,categoryCounts,categoryArticles}));
 }
