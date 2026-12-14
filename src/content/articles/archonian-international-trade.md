@@ -21,6 +21,9 @@ related:
   - archonian-strategic-interests
   - archon-algonian-commercial-and-industrial-relations
   - post-war-archon-loretician-relations
+  - archon-misan-commercial-and-riverine-relations
+  - archon-gnomish-technological-and-industrial-relations
+  - archon-dwarven-commercial-and-industrial-relations
 ---
 The landlocked Archon Sphere participates in international commerce through inland waterways, overland connections and lawful access to foreign commercial infrastructure. International technical exchange and imports remain economically important without establishing national self-sufficiency.
 
@@ -52,6 +55,8 @@ Archonian merchants may potentially contract foreign shipping companies, use for
 Commercial ties with Algonia encompass overland trade, manufactured goods, specialist equipment and services within the applicable national commercial and strategic trade frameworks. See [Archon–Algonian Commercial and Industrial Relations](/Galatonia/articles/archon-algonian-commercial-and-industrial-relations/).
 
 Selective trade with the Loretician Empire coexists with strategic competition and remains subject to applicable commercial and security regulation. See [Post-war Archon–Loretician Relations](/Galatonia/articles/post-war-archon-loretician-relations/).
+
+Western inland commerce, Gnomish technical services and Dwarven specialist manufacture constitute distinct fields of international commercial cooperation. See [Archon–Misan Commercial and Riverine Relations](/Galatonia/articles/archon-misan-commercial-and-riverine-relations/); [Archon–Gnomish Technological and Industrial Relations](/Galatonia/articles/archon-gnomish-technological-and-industrial-relations/); [Archon–Dwarven Commercial and Industrial Relations](/Galatonia/articles/archon-dwarven-commercial-and-industrial-relations/).
 
 ## Related context
 

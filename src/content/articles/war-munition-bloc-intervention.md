@@ -13,10 +13,14 @@ related:
   - military-transport-and-mechanisation
   - archon-military-equipment
   - origins-of-continental-armoured-warfare
+  - archon-gnomish-relations
+  - archon-gnomish-technological-and-industrial-relations
 ---
 The **War Munition Bloc intervention** was the provisional arrangement through which a Gnomish specialist Bloc within the Cradle supplied rudimentary anti-personnel Golems to the [Archon Sphere](/Galatonia/articles/archon-sphere/) during the [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/).
 
 ## Political character
+
+The provisional wartime arrangement exemplifies the distinction between cooperation with an individual Gnomish organisation and relations with the wider Cradle. See [Archon–Gnomish Relations](/Galatonia/articles/archon-gnomish-relations/); [Archon–Gnomish Technological and Industrial Relations](/Galatonia/articles/archon-gnomish-technological-and-industrial-relations/).
 
 The arrangement involved the War Munition Bloc rather than the entire Cradle. Its participation did not make all Gnomish communities, enterprises or other Blocs belligerents. The distinction between independent Gnomish organisations and the collective political institutions of the Cradle is essential to the historical interpretation of the war.
 

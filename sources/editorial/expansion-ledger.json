@@ -5913,7 +5913,10 @@
         "foreign-relations-of-the-archon-sphere",
         "archonian-international-agreements",
         "archon-algonian-relations",
-        "archon-loretician-relations"
+        "archon-loretician-relations",
+        "archon-misan-relations",
+        "archon-gnomish-relations",
+        "archon-dwarven-relations"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -5936,6 +5939,10 @@
         {
           "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
           "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
         }
       ],
       "withheld": [
@@ -8655,7 +8662,10 @@
         "archonian-international-agreements",
         "archonian-strategic-interests",
         "archon-algonian-commercial-and-industrial-relations",
-        "post-war-archon-loretician-relations"
+        "post-war-archon-loretician-relations",
+        "archon-misan-commercial-and-riverine-relations",
+        "archon-gnomish-technological-and-industrial-relations",
+        "archon-dwarven-commercial-and-industrial-relations"
       ],
       "workPackage": "AS06.7 — domestic and international commerce",
       "sources": [
@@ -8674,6 +8684,10 @@
         {
           "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
           "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
         }
       ],
       "withheld": [
@@ -8983,7 +8997,10 @@
         "archonian-strategic-interests",
         "archonian-international-agreements",
         "archon-algonian-relations",
-        "archon-loretician-relations"
+        "archon-loretician-relations",
+        "archon-misan-relations",
+        "archon-gnomish-relations",
+        "archon-dwarven-relations"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
@@ -8998,6 +9015,10 @@
         {
           "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
           "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
         }
       ],
       "withheld": [
@@ -9017,7 +9038,10 @@
         "foreign-relations-of-the-archon-sphere",
         "archonian-strategic-interests",
         "archonian-international-agreements",
-        "archon-loretician-relations"
+        "archon-loretician-relations",
+        "archon-misan-relations",
+        "archon-gnomish-relations",
+        "archon-dwarven-relations"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
@@ -9028,6 +9052,10 @@
         {
           "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
           "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
         }
       ],
       "withheld": [
@@ -9068,7 +9096,10 @@
         "foreign-relations-of-the-archon-sphere",
         "archonian-foreign-policy",
         "archon-algonian-relations",
-        "archon-loretician-relations"
+        "archon-loretician-relations",
+        "archon-misan-relations",
+        "archon-gnomish-relations",
+        "archon-dwarven-relations"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
@@ -9083,6 +9114,10 @@
         {
           "source": "Author approval of AS07.3 Option C and instruction to implement after AS07.2 acceptance",
           "decision": "Enduring strategic rivalry, independent sovereignty, professional diplomacy, selective commercial engagement, ideological differences and industrial competition; four new codices and ten reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
         }
       ],
       "withheld": [
@@ -9464,7 +9499,9 @@
         "loretician-military-institutions",
         "military-transport-and-mechanisation",
         "archon-military-equipment",
-        "origins-of-continental-armoured-warfare"
+        "origins-of-continental-armoured-warfare",
+        "archon-gnomish-relations",
+        "archon-gnomish-technological-and-industrial-relations"
       ],
       "workPackage": "AS07.5 — Second Loretician–Archon War",
       "sources": [
@@ -9475,6 +9512,10 @@
         {
           "source": "Author additional decisions, AS07.5",
           "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        },
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
         }
       ],
       "withheld": [
@@ -9570,6 +9611,148 @@
       ],
       "withheld": [
         "No invented culprit, fate of personnel, exact disappearance date, precise location, named commander, battle, casualty totals, territorial transfers or armistice terms.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-misan-relations": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "misan-republic",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-strategic-interests",
+        "archonian-diplomatic-service",
+        "galatonia-in-1762",
+        "archon-misan-commercial-and-riverine-relations"
+      ],
+      "workPackage": "AS07.6 — Misan, Gnomish and Dwarven relations",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "No new treaties, formal alliances, guaranteed transit rights, exclusive commercial privileges or quantitative trade statistics.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-misan-commercial-and-riverine-relations": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "misan-republic",
+        "archonian-international-trade",
+        "archon-misan-relations"
+      ],
+      "workPackage": "AS07.6 — Misan, Gnomish and Dwarven relations",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "No new treaties, formal alliances, guaranteed transit rights, exclusive commercial privileges or quantitative trade statistics.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-gnomish-relations": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "cradle-parliament",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-strategic-interests",
+        "archonian-diplomatic-service",
+        "galatonia-in-1762",
+        "war-munition-bloc-intervention",
+        "archon-gnomish-technological-and-industrial-relations"
+      ],
+      "workPackage": "AS07.6 — Misan, Gnomish and Dwarven relations",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "No new treaties, formal alliances, guaranteed transit rights, exclusive commercial privileges or quantitative trade statistics.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-gnomish-technological-and-industrial-relations": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "cradle-parliament",
+        "archonian-international-trade",
+        "war-munition-bloc-intervention",
+        "archon-gnomish-relations"
+      ],
+      "workPackage": "AS07.6 — Misan, Gnomish and Dwarven relations",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "No new treaties, formal alliances, guaranteed transit rights, exclusive commercial privileges or quantitative trade statistics.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-dwarven-relations": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "dwarven-city-states",
+        "council-of-city-elders",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-strategic-interests",
+        "archonian-diplomatic-service",
+        "galatonia-in-1762",
+        "archon-dwarven-commercial-and-industrial-relations"
+      ],
+      "workPackage": "AS07.6 — Misan, Gnomish and Dwarven relations",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "No new treaties, formal alliances, guaranteed transit rights, exclusive commercial privileges or quantitative trade statistics.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-dwarven-commercial-and-industrial-relations": {
+      "section": "organisations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "dwarven-city-states",
+        "council-of-city-elders",
+        "archonian-international-trade",
+        "archon-dwarven-relations"
+      ],
+      "workPackage": "AS07.6 — Misan, Gnomish and Dwarven relations",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "No new treaties, formal alliances, guaranteed transit rights, exclusive commercial privileges or quantitative trade statistics.",
         "No changes to master chronology, atlas, approved artwork or historical preservation records."
       ]
     }
@@ -12032,6 +12215,40 @@
       ],
       "withheld": [
         "No invented culprit, fate of personnel, exact disappearance date, precise location, named commander, battle, casualty totals, territorial transfers or armistice terms.",
+        "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "AS07.6": {
+      "newArticles": [
+        "archon-misan-relations",
+        "archon-misan-commercial-and-riverine-relations",
+        "archon-gnomish-relations",
+        "archon-gnomish-technological-and-industrial-relations",
+        "archon-dwarven-relations",
+        "archon-dwarven-commercial-and-industrial-relations"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "misan-republic",
+        "cradle-parliament",
+        "dwarven-city-states",
+        "council-of-city-elders",
+        "foreign-relations-of-the-archon-sphere",
+        "archonian-foreign-policy",
+        "archonian-strategic-interests",
+        "archonian-diplomatic-service",
+        "archonian-international-trade",
+        "galatonia-in-1762",
+        "war-munition-bloc-intervention"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS07.6 Option C",
+          "decision": "Differentiated diplomatic and economic relationships: pragmatic regional partnership with Misan; technological cooperation and ideological differences with Gnomish civilisation; historical and industrial friendship with independent Dwarven city-states. Six new codices and twelve reciprocal revisions."
+        }
+      ],
+      "withheld": [
+        "No new treaties, formal alliances, guaranteed transit rights, exclusive commercial privileges or quantitative trade statistics.",
         "No changes to master chronology, atlas, approved artwork or historical preservation records."
       ]
     }

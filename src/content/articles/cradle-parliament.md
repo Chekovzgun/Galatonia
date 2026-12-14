@@ -39,6 +39,8 @@ related:
   - military-institutions
   - gnomish-military-institutions
   - gnomish-military-golems
+  - archon-gnomish-relations
+  - archon-gnomish-technological-and-industrial-relations
 ---
 The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation, centred upon the mountainous [Cradle](/Galatonia/articles/the-cradle/) east of the Archon Sphere. It developed from voluntary consultations between individual Gnomes, professional unions and political parties, becoming institutionalised between 400 and 480 A.Di. Its specialist blocs bring together parties possessing complementary expertise.
 
@@ -163,6 +165,8 @@ Employers justified these arrangements through reciprocal exchange, while depend
 These circumstances concern the economic and political practices of Gnomish communities rather than a universally compulsory policy imposed by the Parliament.
 
 ## Foreign diplomacy
+
+Relations with the Sphere combine technological exchange with differences in political organisation and labour traditions. Negotiations involve relevant Blocs, enterprises and communities according to the subject of the arrangement. See [Archon–Gnomish Relations](/Galatonia/articles/archon-gnomish-relations/); [Archon–Gnomish Technological and Industrial Relations](/Galatonia/articles/archon-gnomish-technological-and-industrial-relations/).
 
 The development of specialist blocs allowed the Cradle Parliament to establish representative bodies responsible for interactions with foreign civilisations.
 

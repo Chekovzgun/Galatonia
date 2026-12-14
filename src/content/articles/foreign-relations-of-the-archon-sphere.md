@@ -15,6 +15,9 @@ related:
   - archonian-international-agreements
   - archon-algonian-relations
   - archon-loretician-relations
+  - archon-misan-relations
+  - archon-gnomish-relations
+  - archon-dwarven-relations
 ---
 The foreign relations of the Archon Sphere reflect its position in the central continental region, its constitutional origins and the international interdependence of industrial civilisation. The Sphere maintains distinct relationships with neighbouring states and communities, combining national defence with professional diplomacy and commerce.
 
@@ -43,6 +46,8 @@ Commercial cooperation and close diplomatic relations do not in themselves creat
 The bilateral friendship is treated as a relationship between sovereign states, rather than as an extension of Archonian jurisdiction or an unconditional defence commitment. See [Archon–Algonian Relations](/Galatonia/articles/archon-algonian-relations/).
 
 The relationship with the Empire is an enduring strategic rivalry managed through diplomacy, selective commercial engagement and national preparedness. See [Archon–Loretician Relations](/Galatonia/articles/archon-loretician-relations/).
+
+Relations with Misan, Gnomish civilisation and Dwarven cities differ in political character, commercial interests and the scope of diplomatic representation. See [Archon–Misan Relations](/Galatonia/articles/archon-misan-relations/); [Archon–Gnomish Relations](/Galatonia/articles/archon-gnomish-relations/); [Archon–Dwarven Relations](/Galatonia/articles/archon-dwarven-relations/).
 
 ## Related context
 

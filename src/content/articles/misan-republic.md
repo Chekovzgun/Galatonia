@@ -46,6 +46,8 @@ related:
   - artillery-of-the-known-world
   - military-transport-and-mechanisation
   - misan-military-equipment
+  - archon-misan-relations
+  - archon-misan-commercial-and-riverine-relations
 ---
 The **Misan Republic** is a riverine trading democracy in the western region of the Known World. [Established in 761 A.Di.](/Galatonia/history/#event-107) after the successful defence of the [Misantha River](/Galatonia/articles/misantha-river/) during the [Second Demonic Incursion](/Galatonia/history/#event-106) (751–760 A.Di.), it grew from Elven fishing settlements into a major commercial power. Its electorate chooses a governing political party, which selects council presiders and the Presider.
 
@@ -180,6 +182,8 @@ The earlier passage conflicts concerned navigation, fishing rights and control o
 The Confluence Assembly provides a forum for negotiation among autonomous Matriarchies but cannot impose a collective settlement. Misanese relations with individual communities therefore cannot be treated as a single permanent alliance or conflict with the entire Concord.
 
 ### Archon Sphere
+
+The Republic maintains a pragmatic regional partnership with the Sphere, combining commercial cooperation and independent political priorities. Riverine commerce remains subject to the jurisdiction of the respective authorities. See [Archon–Misan Relations](/Galatonia/articles/archon-misan-relations/); [Archon–Misan Commercial and Riverine Relations](/Galatonia/articles/archon-misan-commercial-and-riverine-relations/).
 
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) lies east of the Misan Republic.
 

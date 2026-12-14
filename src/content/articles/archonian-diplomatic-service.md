@@ -16,10 +16,15 @@ related:
   - archonian-international-agreements
   - archon-algonian-relations
   - archon-loretician-relations
+  - archon-misan-relations
+  - archon-gnomish-relations
+  - archon-dwarven-relations
 ---
 The **Archonian Diplomatic Service** is the professional diplomatic establishment of the [Archon Sphere](/Galatonia/articles/archon-sphere/), administered through the Department of Foreign Affairs within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/). It maintains diplomatic missions, conducts negotiations, administers consular assistance and advises the government on international affairs.
 
 ## Professional service
+
+The service engages Misanese authorities, relevant Gnomish organisations and independent Dwarven cities according to their respective political institutions and authority. See [Archon–Misan Relations](/Galatonia/articles/archon-misan-relations/); [Archon–Gnomish Relations](/Galatonia/articles/archon-gnomish-relations/); [Archon–Dwarven Relations](/Galatonia/articles/archon-dwarven-relations/).
 
 The service conducts engagement with Algonia within the established responsibilities of Foreign Affairs, preserving the independence of both governments and the distinction between diplomacy and military command. See [Archon–Algonian Relations](/Galatonia/articles/archon-algonian-relations/).
 

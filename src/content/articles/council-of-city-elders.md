@@ -24,6 +24,8 @@ related:
   - dwarven-railways
   - industrial-development-and-technical-exchange
   - dwarven-communal-militias
+  - archon-dwarven-relations
+  - archon-dwarven-commercial-and-industrial-relations
 ---
 The **Council of City Elders** is an inter-city deliberative institution of Dwarven civilisation. Any Dwarven city-state may convene a Council when a matter concerns the Dwarven peoples collectively.
 
@@ -78,6 +80,8 @@ The Council may address matters including shared excavation corridors and resour
 These responsibilities reflect the practical requirements of cooperation between independent communities.
 
 ## Foreign relations
+
+Relations with the Sphere illustrate the distinction between independent commercial arrangements and collective deliberation on shared concerns. See [Archon–Dwarven Relations](/Galatonia/articles/archon-dwarven-relations/); [Archon–Dwarven Commercial and Industrial Relations](/Galatonia/articles/archon-dwarven-commercial-and-industrial-relations/).
 
 Dwarven city-states generally avoid involvement in foreign wars. Individual cities may nevertheless enter contracts, establish diplomatic relationships and participate in foreign affairs independently.
 

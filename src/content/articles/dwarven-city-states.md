@@ -46,6 +46,8 @@ related:
   - algonian-military-institutions
   - dwarven-defensive-equipment
   - algonian-military-equipment
+  - archon-dwarven-relations
+  - archon-dwarven-commercial-and-industrial-relations
 ---
 The **Dwarven City-States** are independent, predominantly subterranean political communities whose origins lie in the Great Dwarven Diaspora following the Amalgamation. Their cities developed from isolated settlements whose survival depended upon collective effort, shared resources and the knowledge of their inhabitants. Local Councils of Elders govern individual communities, while the Council of City Elders addresses matters of common concern.
 
@@ -220,6 +222,8 @@ These relationships constitute an important element of Algonia's continued sover
 Commercial and diplomatic relations with Algonia deepened in 890–960 A.Di., and the [strengthening of Algonian–Dwarven friendship](/Galatonia/history/#event-188) in 1734 A.Di. reaffirmed their importance. Trade and technical cooperation contribute to the Kingdom's independence without making the city-states subordinate to Algonia or establishing a common military command.
 
 ### Archon Sphere
+
+The Sphere maintains longstanding industrial and commercial relationships with independent Dwarven cities. Historical cultural connections coexist with the political independence of the city-states. See [Archon–Dwarven Relations](/Galatonia/articles/archon-dwarven-relations/); [Archon–Dwarven Commercial and Industrial Relations](/Galatonia/articles/archon-dwarven-commercial-and-industrial-relations/).
 
 Historical Dwarven interaction with the successor societies of the Daelilai contributed to the establishment of Dwarven communities within the Arkos Empire.
 

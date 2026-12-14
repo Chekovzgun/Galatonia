@@ -176,6 +176,12 @@ related:
   - war-munition-bloc-intervention
   - armistice-of-1620
   - post-war-military-reform-and-continental-reconstruction
+  - archon-misan-relations
+  - archon-misan-commercial-and-riverine-relations
+  - archon-gnomish-relations
+  - archon-gnomish-technological-and-industrial-relations
+  - archon-dwarven-relations
+  - archon-dwarven-commercial-and-industrial-relations
 ---
 
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
@@ -321,6 +327,8 @@ The [constitutional rights of the Archon Sphere](/Galatonia/articles/constitutio
 The integrated system of [Archonian citizenship and legal identity](/Galatonia/articles/archonian-citizenship-and-legal-identity/) recognises citizenship through parentage, qualifying birth within the Sphere, naturalisation or exceptional grant. Nationality, race and ethnocultural identity are distinct; racial classification relevant to communal representation does not create different grades of citizenship.
 
 ## International relations
+
+Relations with Misan, Gnomish civilisation and the Dwarven city-states reflect distinct regional, technological and industrial interests. Misan is a pragmatic regional partner; technological cooperation with the Cradle coexists with ideological differences, while independent Dwarven cities maintain longstanding commercial and cultural ties. See [Archon–Misan Relations](/Galatonia/articles/archon-misan-relations/); [Archon–Misan Commercial and Riverine Relations](/Galatonia/articles/archon-misan-commercial-and-riverine-relations/); [Archon–Gnomish Relations](/Galatonia/articles/archon-gnomish-relations/); [Archon–Gnomish Technological and Industrial Relations](/Galatonia/articles/archon-gnomish-technological-and-industrial-relations/); [Archon–Dwarven Relations](/Galatonia/articles/archon-dwarven-relations/); [Archon–Dwarven Commercial and Industrial Relations](/Galatonia/articles/archon-dwarven-commercial-and-industrial-relations/).
 
 The Sphere's foreign policy is shaped by the protection of national sovereignty, continental stability and international commerce. Its diplomatic traditions reflect the political transformation of Arkos and the experience of prolonged rivalry with the Loretician Empire. The Matriarch Council determines national policy; the Archon represents the state, and Foreign Affairs conducts its professional diplomacy. See [Foreign Relations of the Archon Sphere](/Galatonia/articles/foreign-relations-of-the-archon-sphere/); [Archonian Foreign Policy](/Galatonia/articles/archonian-foreign-policy/); [Archonian Strategic Interests](/Galatonia/articles/archonian-strategic-interests/).
 

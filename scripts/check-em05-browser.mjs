@@ -81,6 +81,18 @@ assert.ok(fifthParagraph&&!fifthParagraph.includes('\n'));
 const fifthLinks=[...fifthParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
 assert.deepEqual(fifthLinks.map(l=>l[1]).sort(),fifthFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
 const fifthText=fifthParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+const sixthRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-6-misan-gnomish-dwarven-relations.json'),'utf8'));
+const sixthFlagship=sixthRecord.edits.find(e=>e.id==='archon-sphere');
+assert.equal(sixthFlagship.changes.length,1);
+const sixthEdit=sixthFlagship.changes[0];
+assert.equal(sixthEdit.before,'## International relations\n');
+assert.ok(sixthEdit.after.startsWith(sixthEdit.before));
+const sixthParagraph=sixthEdit.after.slice(sixthEdit.before.length).trim();
+assert.ok(sixthParagraph&&!sixthParagraph.includes('\n'));
+const sixthLinks=[...sixthParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(sixthLinks.map(l=>l[1]).sort(),sixthFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const sixthText=sixthParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+
 
 
 
@@ -95,13 +107,14 @@ try{
  assert.equal(await page.locator('.national-exhibits-collection .national-exhibit').count(),7);
  const baseline=await semantic(page);
  const paragraphs=baseline.filter(x=>x[0]==='P');
- assert.equal(paragraphs.length,120+5,'frozen EM07 paragraphs plus exact authorised AS07.1–5 insertions');
+ assert.equal(paragraphs.length,120+6,'frozen EM07 paragraphs plus exact authorised AS07.1–6 insertions');
  assert.equal(paragraphs.filter(x=>isAs07Text(x[2].replace(/\s+/g,' ').trim())).length,1,'exact authorised insertion present once');
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===secondText).length,1,'exact AS07.2 insertion present once');
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===thirdText).length,1,'exact AS07.3 insertion present once');
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===fourthText).length,1,'exact AS07.4 insertion present once');
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===fifthText).length,1,'exact AS07.5 insertion present once');
- assert.equal(paragraphs.filter(x=>!isAs07Text(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==secondText&&x[2].replace(/\s+/g,' ').trim()!==thirdText&&x[2].replace(/\s+/g,' ').trim()!==fourthText&&x[2].replace(/\s+/g,' ').trim()!==fifthText).length,120,'frozen paragraph count');
+ assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===sixthText).length,1,'exact AS07.6 insertion present once');
+ assert.equal(paragraphs.filter(x=>!isAs07Text(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==secondText&&x[2].replace(/\s+/g,' ').trim()!==thirdText&&x[2].replace(/\s+/g,' ').trim()!==fourthText&&x[2].replace(/\s+/g,' ').trim()!==fifthText&&x[2].replace(/\s+/g,' ').trim()!==sixthText).length,120,'frozen paragraph count');
  assert.equal(await page.locator('.national-exhibit .article-table-scroll > table').count(),6);
  const exhibits=await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>({id:n.dataset.exhibitId,text:n.textContent,links:[...n.querySelectorAll('a')].map(a=>a.getAttribute('href')),tables:[...n.querySelectorAll('table')].map(t=>t.textContent)})));
  for(const id of expected)assert.ok(exhibits.some(e=>e.id===id));

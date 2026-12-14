@@ -16,6 +16,9 @@ related:
   - archonian-strategic-interests
   - archonian-international-agreements
   - archon-loretician-relations
+  - archon-misan-relations
+  - archon-gnomish-relations
+  - archon-dwarven-relations
 ---
 The Archon Sphere pursues pragmatic strategic engagement. Its government protects national sovereignty and the constitutional order while maintaining military preparedness and cultivating selective partnerships. Diplomatic relations are conducted with societies of differing political systems according to national interests rather than a policy of compulsory political reform.
 
@@ -41,6 +44,8 @@ The Matriarch Council determines national policy and retains legislative, expend
 Ordinary legislation and expenditure require at least 61 affirmative votes of the 120 authorised voting seats. War authorisation and constitutional amendments require at least 80 affirmative votes, with additional communal requirements for changes to the guaranteed representation framework. The Archon has no unilateral authority to declare war or appropriate public funds.
 
 Engagement with the Loretician Empire combines protection of national sovereignty with diplomatic management of strategic competition. See [Archon–Loretician Relations](/Galatonia/articles/archon-loretician-relations/).
+
+The Sphere maintains pragmatic regional cooperation with Misan, technical exchange with Gnomish organisations and industrial friendship with independent Dwarven cities while preserving constitutional principles and political autonomy. See [Archon–Misan Relations](/Galatonia/articles/archon-misan-relations/); [Archon–Gnomish Relations](/Galatonia/articles/archon-gnomish-relations/); [Archon–Dwarven Relations](/Galatonia/articles/archon-dwarven-relations/).
 
 ## Related context
 
