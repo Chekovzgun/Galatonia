@@ -52,6 +52,8 @@ related:
   - archon-algonian-relations
   - algonian-assistance-during-the-arkosian-revolution
   - archon-algonian-commercial-and-industrial-relations
+  - archon-mesomaic-ideological-and-diplomatic-relations
+  - southern-continental-strategic-relations
 ---
 The **Algonian Tri-City Kingdom**, commonly referred to as Algonia, is the sole exclusively Human kingdom of the contemporary Known World. Founded by the Hero [Algion](/Galatonia/articles/algion/) in 719 A.Di., it arose from the displacement of Sofogos communities and the dissolution of the League of Principalities. Its territory lies southeast of the Archon Sphere and centres upon the fortified hilltop cities of Rukia, Sodono and Revitide, with Rukia as its capital and an important holy city of Selemina.
 
@@ -150,6 +152,8 @@ Algonia remains ideologically opposed to Gnomish culture, particularly in the co
 It frequently funds resistance movements in Gnomish civilisation. Such opposition does not imply hostility towards every individual Gnome.
 
 ### Mesomaic Matriarchy
+
+The Sphere maintains its friendship with Algonia independently of its commercial and diplomatic dealings with the Matriarchy. These relationships do not establish an unconditional territorial reclamation obligation. See [Archon–Mesomaic Ideological and Diplomatic Relations](/Galatonia/articles/archon-mesomaic-ideological-and-diplomatic-relations/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).
 
 The historical relationship between Algonia and the Mesomaic Matriarchy is shaped by the League's defeat and loss of coastal territories.
 

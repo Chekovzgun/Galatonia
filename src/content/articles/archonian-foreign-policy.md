@@ -19,6 +19,8 @@ related:
   - archon-misan-relations
   - archon-gnomish-relations
   - archon-dwarven-relations
+  - archon-mesomaic-relations
+  - archon-mesomaic-ideological-and-diplomatic-relations
 ---
 The Archon Sphere pursues pragmatic strategic engagement. Its government protects national sovereignty and the constitutional order while maintaining military preparedness and cultivating selective partnerships. Diplomatic relations are conducted with societies of differing political systems according to national interests rather than a policy of compulsory political reform.
 
@@ -46,6 +48,8 @@ Ordinary legislation and expenditure require at least 61 affirmative votes of th
 Engagement with the Loretician Empire combines protection of national sovereignty with diplomatic management of strategic competition. See [Archon–Loretician Relations](/Galatonia/articles/archon-loretician-relations/).
 
 The Sphere maintains pragmatic regional cooperation with Misan, technical exchange with Gnomish organisations and industrial friendship with independent Dwarven cities while preserving constitutional principles and political autonomy. See [Archon–Misan Relations](/Galatonia/articles/archon-misan-relations/); [Archon–Gnomish Relations](/Galatonia/articles/archon-gnomish-relations/); [Archon–Dwarven Relations](/Galatonia/articles/archon-dwarven-relations/).
+
+Recognition of Mesomaic territorial authority remains distinct from endorsement of Human political subordination. The Sphere maintains its Algonian friendship independently of its relations with the Matriarchy. See [Archon–Mesomaic Relations](/Galatonia/articles/archon-mesomaic-relations/); [Archon–Mesomaic Ideological and Diplomatic Relations](/Galatonia/articles/archon-mesomaic-ideological-and-diplomatic-relations/).
 
 ## Related context
 

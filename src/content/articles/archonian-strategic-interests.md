@@ -18,6 +18,8 @@ related:
   - archon-misan-relations
   - archon-gnomish-relations
   - archon-dwarven-relations
+  - archonian-maritime-commercial-access
+  - southern-continental-strategic-relations
 ---
 The Archon Sphere's strategic interests arise from its central continental position, its industrial economy and its historical relationships. Its government seeks to preserve political autonomy without withdrawing from international commerce.
 
@@ -39,6 +41,8 @@ The relationship with Algonia combines historical solidarity, regional stability
 Northern frontier security and industrial competition remain significant elements of the relationship with the Empire. See [Archon–Loretician Relations](/Galatonia/articles/archon-loretician-relations/).
 
 Western commerce and diversified industrial relationships with Gnomish enterprises and Dwarven cities contribute to the Sphere's strategic independence. See [Archon–Misan Relations](/Galatonia/articles/archon-misan-relations/); [Archon–Gnomish Relations](/Galatonia/articles/archon-gnomish-relations/); [Archon–Dwarven Relations](/Galatonia/articles/archon-dwarven-relations/).
+
+Predictable southern relations and regulated maritime commerce complement national sovereignty without establishing a claim to coastal territory. See [Archonian Maritime Commercial Access](/Galatonia/articles/archonian-maritime-commercial-access/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).
 
 ## Related context
 

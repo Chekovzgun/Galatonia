@@ -182,6 +182,11 @@ related:
   - archon-gnomish-technological-and-industrial-relations
   - archon-dwarven-relations
   - archon-dwarven-commercial-and-industrial-relations
+  - archon-mesomaic-relations
+  - archonian-maritime-commercial-access
+  - mesomaic-coastal-commerce
+  - archon-mesomaic-ideological-and-diplomatic-relations
+  - southern-continental-strategic-relations
 ---
 
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
@@ -353,6 +358,8 @@ The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 
 Historical relations with Dwarven communities contributed to the Sphere's sizeable Dwarven population. The [Dwarven city-states](/Galatonia/articles/dwarven-city-states/) retain a distinct and independent political identity.
 
 ### Misan Republic and Gnomish civilisation
+
+Pragmatic coexistence with the Mesomaic Matriarchy combines regulated maritime commerce with political differences and respect for territorial authority. Commercial access remains distinct from military access and sovereign ownership of coastal infrastructure. See [Archon–Mesomaic Relations](/Galatonia/articles/archon-mesomaic-relations/); [Archonian Maritime Commercial Access](/Galatonia/articles/archonian-maritime-commercial-access/); [Mesomaic Coastal Commerce](/Galatonia/articles/mesomaic-coastal-commerce/); [Archon–Mesomaic Ideological and Diplomatic Relations](/Galatonia/articles/archon-mesomaic-ideological-and-diplomatic-relations/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).
 
 The Sphere shares the central continental region with Misan and Gnomish civilisation. Their geographical proximity and differing political and technological traditions shape the regional political landscape.
 

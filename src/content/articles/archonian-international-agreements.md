@@ -12,6 +12,7 @@ related:
   - archonian-international-trade
   - foreign-relations-of-the-archon-sphere
   - archonian-foreign-policy
+  - archonian-maritime-commercial-access
 ---
 The Archon Sphere conducts international negotiations through the Department of Foreign Affairs and its Diplomatic Service. The Archon represents the state, and the authority to conclude and implement agreements derives from the constitutional institutions of the Sphere.
 
@@ -29,6 +30,8 @@ The Archon Sphere conducts international negotiations through the Department of 
 Diplomatic officials support negotiation, documentation and implementation monitoring. Agreements requiring legislation, expenditure or authorisation of war remain subject to the corresponding constitutional authority of the Council.
 
 Commercial agreements do not necessarily constitute political alliances. Technical cooperation does not confer military access or unrestricted transfer of protected technologies. Arrangements with individual Gnomish enterprises or parliamentary blocs are distinct from agreements with the Cradle as a whole. Agreements with individual Dwarven city-states bind the participating authorities according to their terms.
+
+Commercial access to foreign coastal facilities depends upon applicable agreements and authorisations; civilian commercial permissions do not establish military basing rights. See [Archonian Maritime Commercial Access](/Galatonia/articles/archonian-maritime-commercial-access/).
 
 ## Related context
 

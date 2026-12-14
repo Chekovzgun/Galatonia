@@ -4,7 +4,8 @@ import {readFileSync,readdirSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import GithubSlugger from 'github-slugger';
 import {artworkByArticle} from '../src/lib/em06-public-artwork.mjs';
-const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const acceptedAS076='d28076d3ae29e33f5ddcb2c5d351ed8d24e33d86';
+const read=p=>execFileSync('git',['show',acceptedAS076+':'+p],{encoding:'utf8',maxBuffer:20*1024*1024});
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:20*1024*1024});
 const record=JSON.parse(read('sources/editorial/phase-6-as07-6-misan-gnomish-dwarven-relations.json'));
 const baseline='96f638a9b5f7aba6e063e78d1362cffd86a98ab4';
@@ -15,8 +16,8 @@ test('AS07.6 exact approved additive edits, immutable AS07.5 checkpoint and artw
  assert.deepEqual(record.newArticles,["archon-misan-relations","archon-misan-commercial-and-riverine-relations","archon-gnomish-relations","archon-gnomish-technological-and-industrial-relations","archon-dwarven-relations","archon-dwarven-commercial-and-industrial-relations"]);
  assert.deepEqual(record.revisedArticles,["archon-sphere","misan-republic","cradle-parliament","dwarven-city-states","council-of-city-elders","foreign-relations-of-the-archon-sphere","archonian-foreign-policy","archonian-strategic-interests","archonian-diplomatic-service","archonian-international-trade","galatonia-in-1762","war-munition-bloc-intervention"]);
  assert.equal(read('sources/editorial/phase-6-as07-5-second-loretician-archon-war.json'),historical('sources/editorial/phase-6-as07-5-second-loretician-archon-war.json'),'AS07.5 approval record immutable');
- assert.deepEqual(git('diff','--name-only',baseline,'--').trim().split('\n').sort(),record.allowedPaths.slice().sort());
- assert.equal(readdirSync(new URL('../src/content/articles/',import.meta.url)).filter(p=>p.endsWith('.md')).length,461);
+ assert.deepEqual(git('diff','--name-only',baseline,acceptedAS076,'--').trim().split('\n').sort(),record.allowedPaths.slice().sort());
+ assert.equal(git('ls-tree','-r','--name-only',acceptedAS076,'src/content/articles/').split('\n').filter(p=>p.endsWith('.md')).length,461);
  const ledger=JSON.parse(historical('sources/editorial/expansion-ledger.json'));
  const headings=s=>s.split('\n').filter(l=>/^#{2,4} /.test(l));
  for(const id of record.newArticles){const source=read(path(id));assert.equal(source,record.newSources[id]);assert.match(source,/^status: canon$/m);assert.doesNotMatch(source,/remains? unspecified|not yet established|future development|author approval|requires separate historical treatment/i);const related=source.match(/\nrelated:\n((?:  - [^\n]+\n)+)/)[1].trimEnd().split('\n').map(l=>l.slice(4));const section=source.match(/^section: (.+)$/m)[1];ledger.articles[id]={section,status:'canon',related,workPackage:'AS07.6 — Misan, Gnomish and Dwarven relations',sources:record.authorDecisions,withheld:record.withheld};for(const r of related)assert.ok(read(path(r)).includes('/Galatonia/articles/'+id+'/'));}

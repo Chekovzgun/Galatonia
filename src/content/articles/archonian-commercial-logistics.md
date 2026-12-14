@@ -14,6 +14,8 @@ related:
   - archonian-transportation-networks
   - archonian-food-production-and-distribution
   - archon-territories
+  - archonian-maritime-commercial-access
+  - mesomaic-coastal-commerce
 ---
 Agricultural produce, manufactured goods and imports move through wholesale establishments, merchant companies, cooperatives, freight and warehousing services towards retailers, industrial users and public institutions. Direct transactions remain possible. Railways form the national backbone, inland waterways carry bulk cargo, roads serve regional distribution and aviation carries premium or urgent cargo.
 
@@ -30,6 +32,8 @@ Agricultural produce, manufactured goods and imports move through wholesale esta
 | Calden | Overland commerce with Algonia. |
 
 These commercial roles reflect the established settlement geography. Commerce need not pass through Fornstein; no settlement possesses an automatic monopoly over its associated industry. Exact route alignments, distances, cargo volumes, facilities and timetables remain unspecified.
+
+Inland freight, warehousing and authorised cargo transfer connect the Sphere's commercial networks with foreign coastal facilities under applicable jurisdiction. See [Archonian Maritime Commercial Access](/Galatonia/articles/archonian-maritime-commercial-access/); [Mesomaic Coastal Commerce](/Galatonia/articles/mesomaic-coastal-commerce/).
 
 ## Related context
 

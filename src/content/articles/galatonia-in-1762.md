@@ -69,6 +69,8 @@ related:
   - archon-misan-relations
   - archon-gnomish-relations
   - archon-dwarven-relations
+  - archon-mesomaic-relations
+  - southern-continental-strategic-relations
 ---
 In **1762 A.Di.**, approximately 8,760 years after the Amalgamation and approximately 635 years after the invention of gunpowder, the Known World encompasses diverse political institutions, industrial societies and magical traditions.
 
@@ -131,6 +133,8 @@ Unlike the Oceanic Matriarchy, the [Thalassian Concord](/Galatonia/articles/thal
 The Daelilai, Lorelei Conclaves, Arkos Empire and League of Principalities no longer exist as contemporary independent political entities. Their historical legacies persist. In particular, the League dissolved following its defeat, territorial losses, inland encroachment and internal dysfunction. The League lost the War of the Seas in 676 A.Di.; its dissolution in 715–719 A.Di. preceded Algonia's foundation in 719 A.Di.
 
 ## International relations
+
+Southern continental relations reflect the distinction between the Sphere's landlocked commercial interests and Mesomaic authority over its established waters and coastal buffers. See [Archon–Mesomaic Relations](/Galatonia/articles/archon-mesomaic-relations/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).
 
 Archon's regional partnership with Misan, technological ties to Gnomish civilisation and commercial friendship with independent Dwarven cities illustrate the differentiated character of continental relations. See [Archon–Misan Relations](/Galatonia/articles/archon-misan-relations/); [Archon–Gnomish Relations](/Galatonia/articles/archon-gnomish-relations/); [Archon–Dwarven Relations](/Galatonia/articles/archon-dwarven-relations/).
 

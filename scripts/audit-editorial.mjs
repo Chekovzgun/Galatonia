@@ -87,7 +87,8 @@ async function main(){
   const fourth=await json('sources/editorial/phase-6-as07-4-first-loretician-archon-war.json');
   const fifth=await json('sources/editorial/phase-6-as07-5-second-loretician-archon-war.json');
   const sixth=await json('sources/editorial/phase-6-as07-6-misan-gnomish-dwarven-relations.json');
-  const additions=[...expansion.newArticles,...second.newArticles,...third.newArticles,...fourth.newArticles,...fifth.newArticles,...sixth.newArticles].map(id=>id+'.md').sort();
+  const seventh=await json('sources/editorial/phase-6-as07-7-mesomaic-relations.json');
+  const additions=[...expansion.newArticles,...second.newArticles,...third.newArticles,...fourth.newArticles,...fifth.newArticles,...sixth.newArticles,...seventh.newArticles].map(id=>id+'.md').sort();
   const fullRoster=[...expected,...additions].sort();
   if(expected.length!==434||new Set(fullRoster).size!==fullRoster.length||JSON.stringify(files)!==JSON.stringify(fullRoster))throw new Error('Phase VII roster or AS07 authorised expansion mismatch');
   const byId=new Map(inventory.articles.map(x=>[x.id,x]));
@@ -106,7 +107,7 @@ async function main(){
   const expansionArticles=[];
   for(const name of additions){
     const id=name.slice(0,-3),source=await readFile(resolve(root,'src/content/articles',name),'utf8');
-    if(source!==(sixth.expectedSources[id]??sixth.newSources[id]??fifth.expectedSources[id]??fifth.newSources[id]??fourth.expectedSources[id]??fourth.newSources[id]??third.expectedSources[id]??third.newSources[id]??second.expectedSources[id]??second.newSources[id]??expansion.newSources[id]))throw new Error(id+': unauthorised AS07 source');
+    if(source!==(seventh.expectedSources[id]??seventh.newSources[id]??sixth.expectedSources[id]??sixth.newSources[id]??fifth.expectedSources[id]??fifth.newSources[id]??fourth.expectedSources[id]??fourth.newSources[id]??third.expectedSources[id]??third.newSources[id]??second.expectedSources[id]??second.newSources[id]??expansion.newSources[id]))throw new Error(id+': unauthorised AS07 source');
     expansionArticles.push(scanArticle(id,source,config,terminology));
   }
   const report={schemaVersion:1,authorisedExpansionCount:expansionArticles.length,authorisedExpansionArticles:expansionArticles,head:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),baselineCommit:inventory.baselineCommit,articleCount:results.length,baselineMatches,articlesWithFindings:results.filter(r=>r.findings.length).length,totalFindings,categoryCounts,categoryArticles,interpretation:'Advisory screening candidates; not errors, scores, or completed individual reviews. No article edits.',articles:results};

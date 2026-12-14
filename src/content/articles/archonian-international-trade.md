@@ -24,6 +24,8 @@ related:
   - archon-misan-commercial-and-riverine-relations
   - archon-gnomish-technological-and-industrial-relations
   - archon-dwarven-commercial-and-industrial-relations
+  - archonian-maritime-commercial-access
+  - mesomaic-coastal-commerce
 ---
 The landlocked Archon Sphere participates in international commerce through inland waterways, overland connections and lawful access to foreign commercial infrastructure. International technical exchange and imports remain economically important without establishing national self-sufficiency.
 
@@ -49,6 +51,8 @@ Gnomish commercial arrangements may involve individual enterprises, cooperative 
 Potential imports include specialised machinery, precision components, metallurgical products, industrial fuels, specialist inscriptions, foreign agricultural goods and maritime products. Potential exports include manufactured goods, commercial vehicles, electrical equipment, textiles and clothing, timber products, agricultural produce and engineering services. These categories do not establish actual quantities, trade balances, principal markets or dependencies.
 
 ## Foreign maritime access
+
+Regulated maritime commerce involves contracted shipping, foreign warehousing, authorised cargo transit and applicable coastal commercial regulation. Such arrangements are subject to Mesomaic jurisdiction rather than a general entitlement to passage. See [Archonian Maritime Commercial Access](/Galatonia/articles/archonian-maritime-commercial-access/); [Mesomaic Coastal Commerce](/Galatonia/articles/mesomaic-coastal-commerce/).
 
 Archonian merchants may potentially contract foreign shipping companies, use foreign warehouses or arrange transit through neighbouring territories under applicable agreements. Mesomaic-controlled coastal territories separate the Sphere from the ocean. No sovereign Archonian ocean ports, guaranteed access to Mesomaic waters, extraterritorial concessions, Archonian-controlled maritime corridors or ocean-going Archonian military fleet are established. Exact access arrangements remain unspecified.
 

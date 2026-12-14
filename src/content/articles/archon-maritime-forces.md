@@ -33,12 +33,16 @@ related:
   - archon-named-military-formations
   - 6th-lockkeepers-flotilla
   - archonian-inland-commerce
+  - archonian-maritime-commercial-access
+  - southern-continental-strategic-relations
 ---
 The **Archon Maritime Forces** are the inland-waterway service branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for military waterborne transportation, patrol, engineering support and the administration of inland military vessels. Descended from the waterborne capabilities of the Arkos Imperial Formations, the service developed alongside the reconstruction and industrialisation of the Archon military. By 1762 A.Di., its fleet consists of patrol craft, transports, tugs, barges and specialist engineering vessels, supported by permanent shore establishments under the national coordination of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).
 
 Unlike an ocean-going navy, the Maritime Forces are shaped by the landlocked geography of the Archon Sphere. Their service identity reflects professional responsibilities in aquatic environments rather than possession of a sovereign coastline.
 
 ## Geography and institutional character
+
+Commercial maritime access through foreign operators remains distinct from the inland military responsibilities of the service and confers no ocean-going fleet or basing rights. See [Archonian Maritime Commercial Access](/Galatonia/articles/archonian-maritime-commercial-access/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).
 
 The [Archon Territories](/Galatonia/articles/archon-territories/) occupy the central continental interior, encompassing forests, hills, plains and inland waterways. The Mesomaic buffer zone and [Mesomaic Coastal Territories](/Galatonia/articles/mesomaic-coastal-territories/) separate the Sphere from the southern ocean. The Sphere has no sovereign coastline.
 

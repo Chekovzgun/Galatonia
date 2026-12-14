@@ -37,6 +37,10 @@ related:
   - military-institutions
   - mesomaic-military-institutions
   - mermaid-aquatic-military-equipment
+  - archon-mesomaic-relations
+  - mesomaic-coastal-commerce
+  - archon-mesomaic-ideological-and-diplomatic-relations
+  - southern-continental-strategic-relations
 ---
 The **Mesomaic Matriarchy** is the principal political entity of the [Oceanic Mermaids](/Galatonia/articles/oceanic-mermaids/), exercising authority over extensive maritime territories and conquered coastal regions of the Known World. Established in 318 A.Di. through the consolidation of formerly independent packs and maritime powers, it is governed by the Quintessa through a hierarchy of Hexadoras, Quadridoras and Matriarchs.
 
@@ -251,6 +255,8 @@ Its worship constitutes a religious connection between populations otherwise div
 The [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-serpent/) illustrates the emergence of a shared religious tradition across political divisions. Its adherents do not necessarily possess a common political allegiance or equal social standing.
 
 ## International relations
+
+The Matriarchy maintains cautious diplomatic engagement and regulated commercial cooperation with the landlocked Sphere, while retaining authority over its established coastal and maritime territories. See [Archon–Mesomaic Relations](/Galatonia/articles/archon-mesomaic-relations/); [Mesomaic Coastal Commerce](/Galatonia/articles/mesomaic-coastal-commerce/); [Archon–Mesomaic Ideological and Diplomatic Relations](/Galatonia/articles/archon-mesomaic-ideological-and-diplomatic-relations/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).
 
 ### Thalassian Concord
 
