@@ -3244,23 +3244,27 @@ const as0706=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as0
 const as0707=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-7-mesomaic-relations.json',import.meta.url),'utf8'));
 const as0708=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-8-contemporary-geopolitics.json',import.meta.url),'utf8'));
 const as0801=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as08-1-military-doctrine.json',import.meta.url),'utf8'));
-for(const id of as0701.newArticles){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0703.expectedSources[id]??as0702.expectedSources[id]??as0701.newSources[id]);}
-for(const id of as0702.newArticles){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0702.newSources[id]);}
-for(const [id,source] of Object.entries(as0702.expectedSources)){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0703.expectedSources[id]??source);}
-for(const id of as0703.newArticles){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0703.newSources[id]);}
-for(const [id,source] of Object.entries(as0703.expectedSources)){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??source);}
-for(const id of as0704.newArticles){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.newSources[id]);}
-for(const [id,source] of Object.entries(as0704.expectedSources)){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??source);}
-for(const id of as0705.newArticles){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.newSources[id]);}
-for(const [id,source] of Object.entries(as0705.expectedSources)){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??source);}
-for(const id of as0706.newArticles){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.newSources[id]);}
-for(const [id,source] of Object.entries(as0706.expectedSources)){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??source);}
-for(const id of as0707.newArticles){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.newSources[id]);}
-for(const [id,source] of Object.entries(as0707.expectedSources)){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.expectedSources[id]??source);}
-for(const id of as0708.newArticles){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??as0708.newSources[id]);}
-for(const [id,source] of Object.entries(as0708.expectedSources)){assert.equal(await sourceArticle(id),as0801.expectedSources[id]??source);}
-for(const id of as0801.newArticles){assert.equal(await sourceArticle(id),as0801.newSources[id]);}
-for(const [id,source] of Object.entries(as0801.expectedSources)){assert.equal(await sourceArticle(id),source);}
+const as0802=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as08-2-recruitment-education.json',import.meta.url),'utf8'));
+for(const id of as0701.newArticles){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0703.expectedSources[id]??as0702.expectedSources[id]??as0701.newSources[id]);}
+for(const id of as0702.newArticles){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0702.newSources[id]);}
+for(const [id,source] of Object.entries(as0702.expectedSources)){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0703.expectedSources[id]??source);}
+for(const id of as0703.newArticles){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0703.newSources[id]);}
+for(const [id,source] of Object.entries(as0703.expectedSources)){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??source);}
+for(const id of as0704.newArticles){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.newSources[id]);}
+for(const [id,source] of Object.entries(as0704.expectedSources)){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??source);}
+for(const id of as0705.newArticles){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.newSources[id]);}
+for(const [id,source] of Object.entries(as0705.expectedSources)){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??source);}
+for(const id of as0706.newArticles){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.newSources[id]);}
+for(const [id,source] of Object.entries(as0706.expectedSources)){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??source);}
+for(const id of as0707.newArticles){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.newSources[id]);}
+for(const [id,source] of Object.entries(as0707.expectedSources)){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??source);}
+for(const id of as0708.newArticles){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.newSources[id]);}
+for(const [id,source] of Object.entries(as0708.expectedSources)){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.expectedSources[id]??source);}
+for(const id of as0801.newArticles){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??as0801.newSources[id]);}
+for(const [id,source] of Object.entries(as0801.expectedSources)){assert.equal(await sourceArticle(id),as0802.expectedSources[id]??source);}
+for(const id of as0802.newArticles){assert.equal(await sourceArticle(id),as0802.newSources[id]);}
+for(const [id,source] of Object.entries(as0802.expectedSources)){assert.equal(await sourceArticle(id),source);}
+assert.equal(as0802.newArticles.length,3);assert.equal(as0802.revisedArticles.length,11);
 assert.equal(as0801.newArticles.length,2);assert.equal(as0801.revisedArticles.length,9);
 assert.equal(as0708.newArticles.length,6);assert.equal(as0708.revisedArticles.length,15);
 assert.equal(as0707.newArticles.length,5);assert.equal(as0707.revisedArticles.length,13);

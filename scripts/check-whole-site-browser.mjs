@@ -29,7 +29,8 @@ export async function checkWholeSite(browser,origin,base) {
   const seventh=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-7-mesomaic-relations.json',import.meta.url),'utf8'));
   const eighth=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-8-contemporary-geopolitics.json',import.meta.url),'utf8'));
   const as081=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as08-1-military-doctrine.json',import.meta.url),'utf8'));
-  const additions=[...authorised.newArticles,...second.newArticles,...third.newArticles,...fourth.newArticles,...fifth.newArticles,...sixth.newArticles,...seventh.newArticles,...eighth.newArticles,...as081.newArticles].map(id=>'articles/'+id+'/');
+  const as082=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as08-2-recruitment-education.json',import.meta.url),'utf8'));
+  const additions=[...authorised.newArticles,...second.newArticles,...third.newArticles,...fourth.newArticles,...fifth.newArticles,...sixth.newArticles,...seventh.newArticles,...eighth.newArticles,...as081.newArticles,...as082.newArticles].map(id=>'articles/'+id+'/');
   const fullRoster=[...frozenRoutes,...additions].sort();
   assert.equal(frozenRoutes.length,434,'complete frozen ER11 article corpus');
   assert.equal(new Set(fullRoster).size,fullRoster.length,'no duplicate authorised routes');
@@ -39,7 +40,7 @@ export async function checkWholeSite(browser,origin,base) {
   // Live changes must independently pass the exact AS07 source/allowlist test.
   assert.equal(authorised.baseline,phaseVIIIProduction);
   const liveChanges=execFileSync('git',['diff','--name-only',phaseVIIIProduction,'HEAD','--'],{encoding:'utf8'}).trim().split('\n').sort();
-  assert.deepEqual(liveChanges,[...new Set([...authorised.allowedPaths,...second.allowedPaths,...third.allowedPaths,...fourth.allowedPaths,...fifth.allowedPaths,...sixth.allowedPaths,...seventh.allowedPaths,...eighth.allowedPaths,...as081.allowedPaths])].sort(),'only explicitly authorised live changes');
+  assert.deepEqual(liveChanges,[...new Set([...authorised.allowedPaths,...second.allowedPaths,...third.allowedPaths,...fourth.allowedPaths,...fifth.allowedPaths,...sixth.allowedPaths,...seventh.allowedPaths,...eighth.allowedPaths,...as081.allowedPaths,...as082.allowedPaths])].sort(),'only explicitly authorised live changes');
   const protectedBlobs=protectedTree(phaseVIIIProduction);
   // Narrow EM03 exception: compare the archived byte-identical Archon source in its original slot.
   // All other protected paths and blobs must still match the ER11 baseline exactly.
@@ -58,7 +59,7 @@ export async function checkWholeSite(browser,origin,base) {
   assert.deepEqual(protectedBlobs.map(l=>l.endsWith('\t'+em03Path)?'100644 blob '+em03ArchiveBlob+'\t'+em03Path:l),protectedTree(er11Baseline),'ER11 protected source, data, asset and original provenance blobs unchanged (Archon archival baseline substituted)');
   const known=new Set(routes.map(route=>base+route));
   const expandedResults=[],visualRows=[];
-  const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/').concat(additions,[...second.revisedArticles,...third.revisedArticles,...fourth.revisedArticles,...fifth.revisedArticles,...sixth.revisedArticles,...seventh.revisedArticles,...eighth.revisedArticles,...as081.revisedArticles].map(id=>'articles/'+id+'/')));
+  const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/').concat(additions,[...second.revisedArticles,...third.revisedArticles,...fourth.revisedArticles,...fifth.revisedArticles,...sixth.revisedArticles,...seventh.revisedArticles,...eighth.revisedArticles,...as081.revisedArticles,...as082.revisedArticles].map(id=>'articles/'+id+'/')));
   const visualDir=resolve(directory,'er11-representative');
   await mkdir(visualDir,{recursive:true});
   const anchors=new Map(),links=[],results=[],failures=[];

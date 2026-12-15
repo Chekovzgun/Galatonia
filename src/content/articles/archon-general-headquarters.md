@@ -46,6 +46,9 @@ related:
   - archonian-strategic-interests
   - archon-defence-doctrine
   - archon-military-professional-thought
+  - archon-recruit-integration-and-military-education
+  - archon-military-instructional-personnel
+  - archon-professional-military-development
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -109,6 +112,8 @@ Common officer standards and land-service instructional oversight are described 
 Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/).
 
 ## Personnel integration
+
+Common recruit integration and individual professional development complement the established oversight of personnel representation. Instructional appointments contribute to the application of common educational standards. See [Archon Recruit Integration and Military Education](/Galatonia/articles/archon-recruit-integration-and-military-education/); [Archon Military Instructional Personnel](/Galatonia/articles/archon-military-instructional-personnel/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 The reconstruction of the Armed Forces abolished purchased commissions and racial restrictions on service and officer ranks. GHQ developed an important role in assessing officer suitability and appointments. The institution also monitors the racial composition of units, branches and departments to prevent exclusive enclaves from forming. Although widely understood within the Sphere, this practice is not publicly communicated by GHQ. Representation is managed at its discretion rather than through fixed racial quotas; concentrations arising from professional aptitude, recruitment patterns or physiological characteristics are not in themselves treated as enclaves.
 

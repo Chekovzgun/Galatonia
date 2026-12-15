@@ -27,6 +27,8 @@ related:
   - archon-campaign-and-service-medals
   - lorraine-voltrune
   - archonian-military-justice
+  - archon-recruit-integration-and-military-education
+  - archon-professional-military-development
 ---
 The **Archon military personnel and recruitment system** encompasses the professional service arrangements of the land, maritime and aerial branches of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The regular establishment recruits volunteers through contractual service, offering remuneration, signing bonuses, educational opportunities and welfare benefits. Enlisted personnel and commissioned officers enter distinct professional career pathways within a common multiracial military institution.
 
@@ -64,6 +66,8 @@ The academy pathway prepares candidates for commissioned service. Completion of 
 Direct-entry officers may pursue further education under military sponsorship. Completion of that education adds a further three years to their service bond. The educational obligation is additional to the existing service obligation, rather than replacing it. The academy's initial educational pathway is distinguished from further education undertaken by officers through direct entry.
 
 ## Professional preparation
+
+Recruitment brings personnel with differing professional ambitions into the common military establishment. Initial integration and continuing education connect contractual service with the development of individual competence. See [Archon Recruit Integration and Military Education](/Galatonia/articles/archon-recruit-integration-and-military-education/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 The [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) framework distinguishes initial recruit education, occupational qualifications, leadership preparation and continuing professional development. The academy and direct-entry officer pathways belong to this wider system. Completion of a professional qualification is recorded separately from military grade, appointment and bonded service obligations.
 

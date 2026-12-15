@@ -16,6 +16,8 @@ related:
   - richvern-military-academy
   - archon-military-ranks-and-uniforms
   - archon-general-headquarters
+  - archon-military-instructional-personnel
+  - archon-professional-military-development
 ---
 **Officer career development** in the Archon Armed Forces combines professional education, branch qualifications, experience and assessment for commissioned appointments. The abolition of purchased commissions after the reconstruction of the military established merit and professional suitability in place of hereditary privilege.
 
@@ -40,6 +42,8 @@ The grade groups correspond to the established [officer hierarchy](/Galatonia/ar
 Officers share common professional standards but acquire qualifications relevant to their own service and occupation. Flying and watercraft qualifications, for example, remain distinct from commissioned rank. Technical and administrative appointments may require expertise that differs from that of formation commanders.
 
 ## Assessment and appointments
+
+Instructional responsibilities and continuing professional education contribute to the development of officers. Professional expertise and appointment suitability remain distinct from academic attainment. See [Archon Military Instructional Personnel](/Galatonia/articles/archon-military-instructional-personnel/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 Professional assessment considers competence, conduct, experience, educational attainment and suitability for the proposed responsibilities. Academic distinction is not a substitute for professional assessment. Advancement remains distinct from the award of a qualification or the completion of a contractual obligation.
 

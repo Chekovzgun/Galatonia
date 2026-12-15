@@ -15,6 +15,9 @@ related:
   - archon-military-personnel-and-recruitment
   - archon-general-headquarters
   - harrowmere-training-grounds
+  - archon-recruit-integration-and-military-education
+  - archon-military-instructional-personnel
+  - archon-professional-military-development
 ---
 The **training establishments of the Archon Land Forces** prepare personnel for the occupations of the land service, combining the common education of the Armed Forces with professional instruction specific to land formations and supporting institutions.
 
@@ -33,6 +36,8 @@ Personnel undertake occupational preparation after common recruit education. The
 The list describes broad educational responsibilities rather than a universal school organisation or a prescribed course timetable. The increasing use of vehicles, conventional communications and magical equipment has enlarged the range of technical occupations without replacing the infantry-centred character of the service.
 
 ## Continuing education
+
+Land-service instruction connects common recruit education with occupational preparation, specialist mentorship and continuing qualification development. See [Archon Recruit Integration and Military Education](/Galatonia/articles/archon-recruit-integration-and-military-education/); [Archon Military Instructional Personnel](/Galatonia/articles/archon-military-instructional-personnel/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 Occupational qualification is maintained through professional instruction and assessment. Experienced personnel may undertake further technical or leadership education appropriate to their duties. Civilian academic and industrial expertise may contribute to specialist instruction without transferring responsibility for military professional standards to civilian firms.
 

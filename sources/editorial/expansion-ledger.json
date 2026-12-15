@@ -485,7 +485,9 @@
         "archon-military-honours-and-decorations",
         "archon-campaign-and-service-medals",
         "lorraine-voltrune",
-        "archonian-military-justice"
+        "archonian-military-justice",
+        "archon-recruit-integration-and-military-education",
+        "archon-professional-military-development"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -504,6 +506,10 @@
         {
           "source": "Author approval, consolidated AS02.20 Option C",
           "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -519,7 +525,9 @@
         "archon-military-ranks-and-uniforms",
         "archon-military-personnel-and-recruitment",
         "archon-officer-career-development",
-        "richvern"
+        "richvern",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -538,6 +546,10 @@
         {
           "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
           "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -559,7 +571,10 @@
         "archon-land-forces-training-establishments",
         "samuel-tarson",
         "archon-defence-doctrine",
-        "archon-military-professional-thought"
+        "archon-military-professional-thought",
+        "archon-recruit-integration-and-military-education",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
       ],
       "workPackage": "E01 A08",
       "sources": [
@@ -585,6 +600,10 @@
         {
           "source": "Author approval of consolidated AS08.1 Option C",
           "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -861,7 +880,9 @@
         "browncoats",
         "garuda-abstention",
         "archonian-remembrance-traditions",
-        "archonian-regional-and-institutional-observances"
+        "archonian-regional-and-institutional-observances",
+        "archon-recruit-integration-and-military-education",
+        "archon-professional-military-development"
       ],
       "workPackage": "E01 A10",
       "sources": [
@@ -880,6 +901,10 @@
         {
           "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
           "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -1863,7 +1888,10 @@
       "related": [
         "archon-aerial-forces",
         "archon-military-training-and-education",
-        "archon-air-station-establishments"
+        "archon-air-station-establishments",
+        "archon-recruit-integration-and-military-education",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
       ],
       "workPackage": "AF05.2 — aviation organisation",
       "sources": [
@@ -1874,6 +1902,10 @@
         {
           "source": "Delegated continuation of AF05",
           "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -2169,7 +2201,10 @@
       "related": [
         "archon-maritime-forces",
         "archon-military-training-and-education",
-        "archon-river-stations"
+        "archon-river-stations",
+        "archon-recruit-integration-and-military-education",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
       ],
       "workPackage": "AF06.2 — Maritime Forces organisation",
       "sources": [
@@ -2180,6 +2215,10 @@
         {
           "source": "Delegated continuation of AF06",
           "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -2440,7 +2479,9 @@
         "archon-military-training-and-education",
         "archon-military-ranks-and-uniforms",
         "archon-armed-forces",
-        "11th-rodrot-rifles"
+        "11th-rodrot-rifles",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
       ],
       "workPackage": "AF08 — military education and career progression",
       "sources": [
@@ -2451,6 +2492,10 @@
         {
           "source": "Delegated continuation of AF08",
           "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -2465,7 +2510,9 @@
         "archon-military-training-and-education",
         "richvern-military-academy",
         "archon-military-ranks-and-uniforms",
-        "archon-general-headquarters"
+        "archon-general-headquarters",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
       ],
       "workPackage": "AF08 — military education and career progression",
       "sources": [
@@ -2476,6 +2523,10 @@
         {
           "source": "Delegated continuation of AF08",
           "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -2490,7 +2541,10 @@
         "archon-military-training-and-education",
         "archon-military-personnel-and-recruitment",
         "archon-general-headquarters",
-        "harrowmere-training-grounds"
+        "harrowmere-training-grounds",
+        "archon-recruit-integration-and-military-education",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
       ],
       "workPackage": "AF08 — military education and career progression",
       "sources": [
@@ -2501,6 +2555,10 @@
         {
           "source": "Delegated continuation of AF08",
           "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -10206,6 +10264,91 @@
         "No new dates of doctrinal adoption, fabricated quotations, publications, factions, campaigns or operational procedures.",
         "No changes to chronology, atlas, approved artwork or historical preservation records."
       ]
+    },
+    "archon-recruit-integration-and-military-education": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-personnel-and-recruitment",
+        "archon-military-training-and-education",
+        "archon-land-forces-training-establishments",
+        "archon-maritime-training-establishments",
+        "archon-aviation-training-establishments",
+        "archon-military-identity-and-traditions",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
+      ],
+      "workPackage": "AS08.2 — Recruitment, training and professional education",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        }
+      ],
+      "withheld": [
+        "No new training durations, compulsory service periods, fixed racial quotas, qualification titles, academy admission thresholds or operational training procedures.",
+        "No changes to ranks, service bonds, constitutional authority, established physiology or approved artwork, atlas and chronology."
+      ]
+    },
+    "archon-military-instructional-personnel": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-training-and-education",
+        "archon-enlisted-career-progression",
+        "archon-officer-career-development",
+        "richvern-military-academy",
+        "archon-land-forces-training-establishments",
+        "archon-maritime-training-establishments",
+        "archon-aviation-training-establishments",
+        "archon-recruit-integration-and-military-education",
+        "archon-professional-military-development"
+      ],
+      "workPackage": "AS08.2 — Recruitment, training and professional education",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        }
+      ],
+      "withheld": [
+        "No new training durations, compulsory service periods, fixed racial quotas, qualification titles, academy admission thresholds or operational training procedures.",
+        "No changes to ranks, service bonds, constitutional authority, established physiology or approved artwork, atlas and chronology."
+      ]
+    },
+    "archon-professional-military-development": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-personnel-and-recruitment",
+        "archon-military-training-and-education",
+        "archon-enlisted-career-progression",
+        "archon-officer-career-development",
+        "richvern-military-academy",
+        "archon-land-forces-training-establishments",
+        "archon-maritime-training-establishments",
+        "archon-aviation-training-establishments",
+        "archon-military-identity-and-traditions",
+        "archon-recruit-integration-and-military-education",
+        "archon-military-instructional-personnel"
+      ],
+      "workPackage": "AS08.2 — Recruitment, training and professional education",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        }
+      ],
+      "withheld": [
+        "No new training durations, compulsory service periods, fixed racial quotas, qualification titles, academy admission thresholds or operational training procedures.",
+        "No changes to ranks, service bonds, constitutional authority, established physiology or approved artwork, atlas and chronology."
+      ]
     }
   },
   "workPackages": {
@@ -12800,6 +12943,36 @@
         "No changes to organisation, grades, service contracts, racial integration, technical specifications, magical limits or constitutional authority.",
         "No new dates of doctrinal adoption, fabricated quotations, publications, factions, campaigns or operational procedures.",
         "No changes to chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "AS08.2": {
+      "newArticles": [
+        "archon-recruit-integration-and-military-education",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-personnel-and-recruitment",
+        "archon-military-training-and-education",
+        "archon-enlisted-career-progression",
+        "archon-officer-career-development",
+        "richvern-military-academy",
+        "archon-land-forces-training-establishments",
+        "archon-maritime-training-establishments",
+        "archon-aviation-training-establishments",
+        "archon-military-identity-and-traditions"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        }
+      ],
+      "withheld": [
+        "No new training durations, compulsory service periods, fixed racial quotas, qualification titles, academy admission thresholds or operational training procedures.",
+        "No changes to ranks, service bonds, constitutional authority, established physiology or approved artwork, atlas and chronology."
       ]
     }
   }

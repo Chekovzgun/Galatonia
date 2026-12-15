@@ -14,6 +14,9 @@ related:
   - archon-maritime-forces
   - archon-military-training-and-education
   - archon-river-stations
+  - archon-recruit-integration-and-military-education
+  - archon-military-instructional-personnel
+  - archon-professional-military-development
 ---
 The **maritime training establishments** of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) provide the occupational education required by inland military navigation, vessel administration and shore services. Their responsibilities are distinct from the common military preparation offered through Richvern Military Academy and other instructional arrangements.
 
@@ -26,5 +29,7 @@ Professional instruction encompasses inland navigation, vessel familiarisation, 
 Mechanical specialists, magical equipment personnel, communications staff and other shore occupations pursue qualifications appropriate to their responsibilities. Instruction reflects the service's dependence on conventional machinery, inland facilities and selected magical engineering applications.
 
 ## Institutional relationships
+
+Maritime instruction connects common recruit integration with professional watercraft and shore education. Experienced instructional personnel support continuing qualification development. See [Archon Recruit Integration and Military Education](/Galatonia/articles/archon-recruit-integration-and-military-education/); [Archon Military Instructional Personnel](/Galatonia/articles/archon-military-instructional-personnel/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 The Maritime Forces administer professional instruction under the common standards of [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/). Training establishments may share facilities with [River Stations](/Galatonia/articles/archon-river-stations/) while retaining educational responsibilities. Exact course durations, named schools and qualification titles are not prescribed.

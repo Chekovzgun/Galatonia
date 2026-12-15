@@ -30,6 +30,8 @@ related:
   - garuda-abstention
   - archonian-remembrance-traditions
   - archonian-regional-and-institutional-observances
+  - archon-recruit-integration-and-military-education
+  - archon-professional-military-development
 ---
 **Archon military identity and traditions** encompass the common professional culture of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), their historical inheritance and the institutional symbols through which personnel identify with the military. The land, maritime and aerial branches possess distinct professional responsibilities within a unified national institution.
 
@@ -84,6 +86,8 @@ The military's traditions are shared across its service branches, while individu
 Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/), [Archon Campaign and Service Medals](/Galatonia/articles/archon-campaign-and-service-medals/) and [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).
 
 ## Education and continuity
+
+The integration of new recruits and continuing professional education connect the common military identity with the experience of personnel throughout service. See [Archon Recruit Integration and Military Education](/Galatonia/articles/archon-recruit-integration-and-military-education/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 Richvern Military Academy and the wider military educational establishment contribute to continuity of professional identity. Instruction in the responsibilities of military service connects the contemporary grade and appointment system to the constitutional reconstruction of the Armed Forces. The institution's common standards extend to volunteers from all constituent peoples of the Sphere.
 

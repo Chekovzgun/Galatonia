@@ -70,6 +70,9 @@ related:
   - post-war-military-reform-and-continental-reconstruction
   - archon-defence-doctrine
   - archon-military-professional-thought
+  - archon-recruit-integration-and-military-education
+  - archon-military-instructional-personnel
+  - archon-professional-military-development
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
@@ -308,6 +311,8 @@ GHQ oversees personnel standards and officer suitability; service authorities ad
 Selection, occupational qualification and appointment are separate processes. Enlisted personnel may be considered for commissioned service through the appropriate professional selection process. Neither contract renewal nor educational attainment automatically confers promotion. Voluntary regular service is distinct from the constitutional arrangements for national mobilisation.
 
 ### Training and education
+
+Professional education connects the integration of new personnel with mentorship, specialist qualifications and continuing career development. Instructional responsibilities belong to the existing professional establishments. See [Archon Recruit Integration and Military Education](/Galatonia/articles/archon-recruit-integration-and-military-education/); [Archon Military Instructional Personnel](/Galatonia/articles/archon-military-instructional-personnel/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 *Main article: [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/)*
 

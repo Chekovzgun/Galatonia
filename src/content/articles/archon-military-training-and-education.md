@@ -23,6 +23,9 @@ related:
   - samuel-tarson
   - archon-defence-doctrine
   - archon-military-professional-thought
+  - archon-recruit-integration-and-military-education
+  - archon-military-instructional-personnel
+  - archon-professional-military-development
 ---
 **Archon military training and education** comprises the institutions and professional standards through which the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) prepare personnel for military service. The system combines common military education, branch-specific qualifications and continuing professional development. [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) oversees institutional standards and doctrine, while the individual services administer preparation for their professional occupations.
 
@@ -47,6 +50,8 @@ The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–128
 These stages describe the educational framework rather than a universal timetable. Personnel undertake the preparation appropriate to their entry pathway and professional responsibilities.
 
 ## Initial recruit education
+
+Common recruit education introduces personnel to a shared professional identity. Experienced instructors contribute to individual development, and continuing education extends beyond initial occupational preparation. See [Archon Recruit Integration and Military Education](/Galatonia/articles/archon-recruit-integration-and-military-education/); [Archon Military Instructional Personnel](/Galatonia/articles/archon-military-instructional-personnel/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 Initial education introduces recruits to the common institutional identity and obligations of the Armed Forces. Instruction includes military regulations, personal administration, professional conduct, physical preparation appropriate to individual suitability, first aid and safety. Recruits learn the distinction between grades, appointments and institutional responsibilities.
 

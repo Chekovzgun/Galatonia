@@ -17,6 +17,8 @@ related:
   - archon-military-personnel-and-recruitment
   - archon-officer-career-development
   - richvern
+  - archon-military-instructional-personnel
+  - archon-professional-military-development
 ---
 **Richvern Military Academy** is a military educational institution of the Archon Sphere and a principal pathway into the commissioned officer establishment of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). It combines academic education with professional preparation for military appointments. Candidates undertaking the academy pathway are bonded to the military for five years of service.
 
@@ -53,6 +55,8 @@ Richvern is not the sole means of entering commissioned service. Direct-entry of
 This distinction allows the military to recruit candidates through a dedicated educational institution while also admitting suitable personnel through other professional routes. The academy service bond and the additional obligation associated with direct-entry officer education are separate arrangements within the [military personnel and recruitment system](/Galatonia/articles/archon-military-personnel-and-recruitment/).
 
 ## Professional identity
+
+The academy contributes to the preparation of instructional personnel and commissioned officers within a continuing system of professional education. Academy and direct-entry backgrounds do not establish automatic professional precedence. See [Archon Military Instructional Personnel](/Galatonia/articles/archon-military-instructional-personnel/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 Institutional history and the obligations of commissioned service connect the academy to the wider [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/). The heritage of the reconstructed Armed Forces distinguishes professional merit from the hereditary privileges of imperial appointments.
 
