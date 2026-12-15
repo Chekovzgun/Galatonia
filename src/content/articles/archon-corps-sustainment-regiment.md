@@ -20,6 +20,7 @@ related:
   - military-institutions
   - archon-divisional-support-regiment
   - archon-specialised-support-battalions
+  - archon-military-logistics-and-sustainment-culture
 ---
 The **Corps Sustainment Regiment (CSR)** is a permanent support formation of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). It belongs to the corps rather than to an individual division, and is distinct from Corps Headquarters and Field Army Headquarters. Its five specialist battalions complement the support establishments of subordinate formations rather than replacing them.
 
@@ -42,6 +43,8 @@ The military establishment includes the command appointments within the componen
 The regimental commander is a Colonel (COL), assisted by a Lieutenant Colonel (LTC) as executive officer and a Master Sergeant (M.Sgt) as Regimental Sergeant Major. The regiment is subordinate to Corps Headquarters. Its professional administration is distinct from the parent headquarters' staff responsibilities.
 
 ## Institutional relationship
+
+The regiment's professional responsibilities reflect the administrative and material continuity of the wider military establishment. See [Archon Military Logistics and Sustainment Culture](/Galatonia/articles/archon-military-logistics-and-sustainment-culture/).
 
 The regiment administers broader corps-level support institutions, including material reserves, specialist workshops, hospitals and mana support. Its establishment does not prescribe the number of divisions in a corps. The [Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/) provides a distinct level of support. Conventional maintenance and mana sustainment remain separate professional functions. Faith Healers attached to medical establishments retain their independent religious status and are excluded from military personnel totals.
 

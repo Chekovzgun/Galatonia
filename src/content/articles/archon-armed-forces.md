@@ -76,6 +76,9 @@ related:
   - archon-land-forces-professional-culture
   - archon-maritime-forces-professional-culture
   - archon-aerial-forces-professional-culture
+  - archon-military-logistics-and-sustainment-culture
+  - archon-military-engineering-and-technical-service-culture
+  - archon-military-medical-service-culture
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
@@ -380,6 +383,8 @@ The Archon Sphere also possesses an established aviation tradition, discussed in
 For the general industrial context, see [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/).
 
 ## Military support institutions
+
+The professional cultures of military sustainment, technical service and medical personnel reflect the complementary responsibilities of the three branches. See [Archon Military Logistics and Sustainment Culture](/Galatonia/articles/archon-military-logistics-and-sustainment-culture/); [Archon Military Engineering and Technical Service Culture](/Galatonia/articles/archon-military-engineering-and-technical-service-culture/); [Archon Military Medical Service Culture](/Galatonia/articles/archon-military-medical-service-culture/).
 
 *Main article: [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/)*
 

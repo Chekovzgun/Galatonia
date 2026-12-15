@@ -588,7 +588,9 @@
         "archon-military-professional-thought",
         "archon-recruit-integration-and-military-education",
         "archon-military-instructional-personnel",
-        "archon-professional-military-development"
+        "archon-professional-military-development",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture"
       ],
       "workPackage": "E01 A08",
       "sources": [
@@ -618,6 +620,10 @@
         {
           "source": "Author approval of consolidated AS08.2 Option C",
           "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -639,7 +645,11 @@
         "archon-air-station-establishments",
         "archon-river-stations",
         "archon-industrial-supply",
-        "keldran-central-stores"
+        "keldran-central-stores",
+        "archon-military-logistics-and-sustainment-culture",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture",
+        "faith-healers-in-archon-military-service"
       ],
       "workPackage": "E01 A09",
       "sources": [
@@ -654,6 +664,10 @@
         {
           "source": "Author's delegated creative discretion",
           "decision": "Consolidated common support framework across three existing branches; distinct planning and implementation roles; no additional service branches."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -672,7 +686,8 @@
         "archon-armed-forces",
         "military-institutions",
         "archon-corps-sustainment-regiment",
-        "archon-specialised-support-battalions"
+        "archon-specialised-support-battalions",
+        "archon-military-logistics-and-sustainment-culture"
       ],
       "workPackage": "E01 A09.1",
       "sources": [
@@ -683,6 +698,10 @@
         {
           "source": "Current author instruction to complete deferred institutions and delegated discretion",
           "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -698,7 +717,8 @@
         "archon-armed-forces",
         "military-institutions",
         "archon-divisional-support-regiment",
-        "archon-specialised-support-battalions"
+        "archon-specialised-support-battalions",
+        "archon-military-logistics-and-sustainment-culture"
       ],
       "workPackage": "E01 A09.1",
       "sources": [
@@ -709,6 +729,10 @@
         {
           "source": "Current author instruction to complete deferred institutions and delegated discretion",
           "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -725,7 +749,11 @@
         "archon-armed-forces",
         "military-institutions",
         "archon-divisional-support-regiment",
-        "archon-corps-sustainment-regiment"
+        "archon-corps-sustainment-regiment",
+        "archon-military-logistics-and-sustainment-culture",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture",
+        "faith-healers-in-archon-military-service"
       ],
       "workPackage": "E01 A09.1",
       "sources": [
@@ -736,6 +764,10 @@
         {
           "source": "Current author instruction to complete deferred institutions and delegated discretion",
           "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -1914,7 +1946,9 @@
         "archon-aviation-groups",
         "archon-aviation-training-establishments",
         "westmere-air-station",
-        "archon-aviation-engineering-and-ground-service-culture"
+        "archon-aviation-engineering-and-ground-service-culture",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture"
       ],
       "workPackage": "AF05.2 — aviation organisation",
       "sources": [
@@ -1929,6 +1963,10 @@
         {
           "source": "Author approval of consolidated AS08.5 Option C",
           "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -2253,7 +2291,9 @@
         "archon-waterway-commands",
         "archon-maritime-training-establishments",
         "stillbank-river-station",
-        "archon-maritime-shore-service-culture"
+        "archon-maritime-shore-service-culture",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture"
       ],
       "workPackage": "AF06.2 — Maritime Forces organisation",
       "sources": [
@@ -2268,6 +2308,10 @@
         {
           "source": "Author approval of consolidated AS08.4 Option C",
           "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -10734,6 +10778,105 @@
         "No new aircraft, specifications, formations, ranks, personnel strengths, formal honours, aerial engagements, dates or operational procedures.",
         "No changes to established aviation technology, institutional authority, chronology, atlas or artwork."
       ]
+    },
+    "archon-military-logistics-and-sustainment-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-support-institutions",
+        "archon-logistics-company",
+        "archon-divisional-support-regiment",
+        "archon-corps-sustainment-regiment",
+        "archon-specialised-support-battalions",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture"
+      ],
+      "workPackage": "AS08.6 — Logistics, engineering and medical services",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
+        }
+      ],
+      "withheld": [
+        "No new treatments, magical capabilities, religious institutions, equipment models, ranks, strengths or operational procedures.",
+        "No changes to established personnel establishments, independent Faith Healer status, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-military-engineering-and-technical-service-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-support-institutions",
+        "archon-logistics-company",
+        "archon-combat-support-company",
+        "archon-specialised-support-battalions",
+        "archon-military-training-and-education",
+        "archon-river-stations",
+        "archon-air-station-establishments",
+        "archon-military-logistics-and-sustainment-culture"
+      ],
+      "workPackage": "AS08.6 — Logistics, engineering and medical services",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
+        }
+      ],
+      "withheld": [
+        "No new treatments, magical capabilities, religious institutions, equipment models, ranks, strengths or operational procedures.",
+        "No changes to established personnel establishments, independent Faith Healer status, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-military-medical-service-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-support-institutions",
+        "archon-battalion-headquarters-company",
+        "archon-specialised-support-battalions",
+        "archon-military-training-and-education",
+        "archon-river-stations",
+        "archon-air-station-establishments",
+        "archon-military-logistics-and-sustainment-culture",
+        "faith-healers-in-archon-military-service"
+      ],
+      "workPackage": "AS08.6 — Logistics, engineering and medical services",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
+        }
+      ],
+      "withheld": [
+        "No new treatments, magical capabilities, religious institutions, equipment models, ranks, strengths or operational procedures.",
+        "No changes to established personnel establishments, independent Faith Healer status, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "faith-healers-in-archon-military-service": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-military-support-institutions",
+        "archon-battalion-headquarters-company",
+        "archon-specialised-support-battalions",
+        "faith-magic",
+        "archon-military-medical-service-culture"
+      ],
+      "workPackage": "AS08.6 — Logistics, engineering and medical services",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
+        }
+      ],
+      "withheld": [
+        "No new treatments, magical capabilities, religious institutions, equipment models, ranks, strengths or operational procedures.",
+        "No changes to established personnel establishments, independent Faith Healer status, institutional authority, chronology, atlas or artwork."
+      ]
     }
   },
   "workPackages": {
@@ -13448,6 +13591,38 @@
       "withheld": [
         "No new aircraft, specifications, formations, ranks, personnel strengths, formal honours, aerial engagements, dates or operational procedures.",
         "No changes to established aviation technology, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "AS08.6": {
+      "newArticles": [
+        "archon-military-logistics-and-sustainment-culture",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture",
+        "faith-healers-in-archon-military-service"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-military-support-institutions",
+        "archon-logistics-company",
+        "archon-battalion-headquarters-company",
+        "archon-combat-support-company",
+        "archon-divisional-support-regiment",
+        "archon-corps-sustainment-regiment",
+        "archon-specialised-support-battalions",
+        "archon-military-training-and-education",
+        "archon-river-stations",
+        "archon-air-station-establishments",
+        "faith-magic"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
+        }
+      ],
+      "withheld": [
+        "No new treatments, magical capabilities, religious institutions, equipment models, ranks, strengths or operational procedures.",
+        "No changes to established personnel establishments, independent Faith Healer status, institutional authority, chronology, atlas or artwork."
       ]
     }
   }

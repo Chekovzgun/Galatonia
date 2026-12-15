@@ -26,6 +26,8 @@ related:
   - archon-recruit-integration-and-military-education
   - archon-military-instructional-personnel
   - archon-professional-military-development
+  - archon-military-engineering-and-technical-service-culture
+  - archon-military-medical-service-culture
 ---
 **Archon military training and education** comprises the institutions and professional standards through which the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) prepare personnel for military service. The system combines common military education, branch-specific qualifications and continuing professional development. [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) oversees institutional standards and doctrine, while the individual services administer preparation for their professional occupations.
 
@@ -60,6 +62,8 @@ The multiracial establishment applies common professional standards without assu
 The completion of initial education is distinct from qualification for a particular occupation. Recruits subsequently undertake branch and occupational preparation before assuming the responsibilities for which they are selected.
 
 ## Occupational education
+
+Technical and medical occupations retain professional qualifications appropriate to their responsibilities within the common educational framework. See [Archon Military Engineering and Technical Service Culture](/Galatonia/articles/archon-military-engineering-and-technical-service-culture/); [Archon Military Medical Service Culture](/Galatonia/articles/archon-military-medical-service-culture/).
 
 The land, maritime and aerial branches maintain instructional arrangements suited to their own professional requirements. The land forces prepare personnel for infantry, administrative, engineering, medical, communications and logistical occupations. The Maritime Forces maintain watercraft and shore-establishment qualifications. The Aerial Forces maintain flying, technical and ground-establishment qualifications.
 

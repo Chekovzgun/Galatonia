@@ -23,6 +23,8 @@ related:
   - archon-military-communications
   - archon-military-support-institutions
   - archon-specialised-support-battalions
+  - archon-military-medical-service-culture
+  - faith-healers-in-archon-military-service
 ---
 The **Archon Battalion Headquarters Company** is the headquarters formation of the standard [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/). Its standard establishment comprises 133 military personnel, distributed between four elements. It incorporates the battalion's principal command appointments and administrative, security, communications and medical personnel.
 
@@ -82,6 +84,8 @@ The Communications Element comprises 30 military personnel. It constitutes a ded
 The internal team allocation remains unconfirmed. The wider institutional context is addressed in [Archon Military Communications](/Galatonia/articles/archon-military-communications/).
 
 ## Medical Element
+
+Medical personnel and independently attached religious practitioners maintain distinct professional and institutional identities. See [Archon Military Medical Service Culture](/Galatonia/articles/archon-military-medical-service-culture/); [Faith Healers in Archon Military Service](/Galatonia/articles/faith-healers-in-archon-military-service/).
 
 The Medical Element comprises 40 military personnel. Its establishment excludes seconded Faith Healers.
 
