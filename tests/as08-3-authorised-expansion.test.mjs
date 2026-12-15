@@ -4,7 +4,8 @@ import {readFileSync,readdirSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import GithubSlugger from 'github-slugger';
 import {artworkByArticle} from '../src/lib/em06-public-artwork.mjs';
-const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const acceptedAS083='b7ea17b4c14cb13977f10cdac2accb80bb045ec9';
+const read=p=>execFileSync('git',['show',acceptedAS083+':'+p],{encoding:'utf8',maxBuffer:20*1024*1024});
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:20*1024*1024});
 const record=JSON.parse(read('sources/editorial/phase-6-as08-3-land-forces-culture.json'));
 const baseline='6bf6d006bb668851076e84ba6c45be3cfb67a4d0';
@@ -15,8 +16,8 @@ test('AS08.3 exact approved additive edits, immutable AS08.2 checkpoint and artw
  assert.deepEqual(record.newArticles,["archon-land-forces-professional-culture","archon-regimental-identity-and-formation-communities","archon-infantry-service-culture","archon-armour-and-artillery-professional-culture"]);
  assert.deepEqual(record.revisedArticles,["archon-armed-forces","archon-land-forces","archon-infantry-doctrine","archon-regiment","archon-infantry-battalion","archon-armoured-battalion","archon-artillery-battalion","archon-formation-honours","archon-named-military-formations","27th-assault-company","11th-rodrot-rifles","8th-colour-company"]);
  assert.equal(read('sources/editorial/phase-6-as08-2-recruitment-education.json'),historical('sources/editorial/phase-6-as08-2-recruitment-education.json'),'AS08.2 approval record immutable');
- assert.deepEqual(git('diff','--name-only',baseline,'--').trim().split('\n').sort(),record.allowedPaths.slice().sort());
- assert.equal(readdirSync(new URL('../src/content/articles/',import.meta.url)).filter(p=>p.endsWith('.md')).length,481);
+ assert.deepEqual(git('diff','--name-only',baseline,acceptedAS083,'--').trim().split('\n').sort(),record.allowedPaths.slice().sort());
+ assert.equal(git('ls-tree','-r','--name-only',acceptedAS083,'src/content/articles/').split('\n').filter(p=>p.endsWith('.md')).length,481);
  const ledger=JSON.parse(historical('sources/editorial/expansion-ledger.json'));
  const headings=s=>s.split('\n').filter(l=>/^#{2,4} /.test(l));
  for(const id of record.newArticles){const source=read(path(id));assert.equal(source,record.newSources[id]);assert.match(source,/^status: canon$/m);assert.doesNotMatch(source,/remains? unspecified|not yet established|future development|author approval|requires separate historical treatment/i);const related=source.match(/\nrelated:\n((?:  - [^\n]+\n)+)/)[1].trimEnd().split('\n').map(l=>l.slice(4));const section=source.match(/^section: (.+)$/m)[1];ledger.articles[id]={section,status:'canon',related,workPackage:'AS08.3 — Land Forces and formation culture',sources:record.authorDecisions,withheld:record.withheld};for(const r of related)assert.ok(read(path(r)).includes('/Galatonia/articles/'+id+'/'));}

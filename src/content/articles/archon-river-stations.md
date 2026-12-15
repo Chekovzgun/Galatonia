@@ -17,6 +17,7 @@ related:
   - archon-waterway-commands
   - archon-maritime-training-establishments
   - stillbank-river-station
+  - archon-maritime-shore-service-culture
 ---
 A **River Station** is a permanent shore establishment of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/). Its responsibilities concern the military landing facilities, workshops and common services associated with inland navigation. It is distinct from a flotilla, whose command administers vessels and their assigned personnel.
 
@@ -36,6 +37,8 @@ A **River Station** is a permanent shore establishment of the [Archon Maritime F
 A River Station is normally commanded by a Captain or Major according to its scale. Smaller facilities may be administered by subordinate personnel. The shore establishment is not a fixed multiple of vessel crews and may support more than one detachment.
 
 ## Professional responsibilities
+
+Shore personnel contribute to the continuity of maritime service through their distinct occupational responsibilities and cooperation with vessel crews. See [Archon Maritime Shore Service Culture](/Galatonia/articles/archon-maritime-shore-service-culture/).
 
 Station personnel possess qualifications appropriate to their own occupations. Conventional mechanical maintenance and mana sustainment remain distinct responsibilities. Faith Healers, where seconded to medical services, remain outside the military personnel establishment.
 

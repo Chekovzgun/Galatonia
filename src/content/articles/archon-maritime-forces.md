@@ -36,6 +36,9 @@ related:
   - archonian-maritime-commercial-access
   - southern-continental-strategic-relations
   - archon-defence-doctrine
+  - archon-maritime-forces-professional-culture
+  - archon-watercraft-personnel-and-crew-culture
+  - archon-maritime-shore-service-culture
 ---
 The **Archon Maritime Forces** are the inland-waterway service branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for military waterborne transportation, patrol, engineering support and the administration of inland military vessels. Descended from the waterborne capabilities of the Arkos Imperial Formations, the service developed alongside the reconstruction and industrialisation of the Archon military. By 1762 A.Di., its fleet consists of patrol craft, transports, tugs, barges and specialist engineering vessels, supported by permanent shore establishments under the national coordination of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).
 
@@ -119,6 +122,8 @@ Industrial machinery and selected magical engineering applications form part of 
 See [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) for individual vessel histories and the V-series designation.
 
 ## Personnel
+
+The professional identity of the service encompasses stewardship of inland military watercraft, the occupational traditions of crews and the responsibilities of shore establishments. See [Archon Maritime Forces Professional Culture](/Galatonia/articles/archon-maritime-forces-professional-culture/); [Archon Watercraft Personnel and Crew Culture](/Galatonia/articles/archon-watercraft-personnel-and-crew-culture/); [Archon Maritime Shore Service Culture](/Galatonia/articles/archon-maritime-shore-service-culture/).
 
 The Maritime Forces participate in the common [Archon military personnel and recruitment system](/Galatonia/articles/archon-military-personnel-and-recruitment/). Academy or direct-entry officer preparation is distinct from the professional qualifications required for watercraft appointments.
 

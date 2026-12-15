@@ -11,6 +11,7 @@ infobox:
 related:
   - archon-military-historical-figures
   - 6th-lockkeepers-flotilla
+  - archon-maritime-forces-professional-culture
 ---
 **Mira Dalen** was a Human officer of the inland Maritime Forces of the Archon Sphere.
 
@@ -19,6 +20,8 @@ related:
 Dalen served in the inland Maritime Forces during the expansion of industrial river transport and was associated with the 6th Lockkeepers Flotilla. Her career reflected the growing professional responsibilities of watercraft crews and shore establishments.
 
 ## Legacy and distinction
+
+Dalen's association with navigation records, water-safety education and cooperation between crews and shore personnel illustrates the professional heritage of the Maritime Forces. See [Archon Maritime Forces Professional Culture](/Galatonia/articles/archon-maritime-forces-professional-culture/).
 
 Her reputation rested upon the preservation of navigation records, water-safety education and cooperation between crews and shore personnel. The Lockkeepers remember her as a representative of professional maritime service. Her career is distinct from civilian waterway policing and does not imply Archon authority over foreign waterways.
 
