@@ -25,10 +25,14 @@ related:
   - avren-aeronautical-works
   - nessel-and-vale-aviation
   - archon-aerial-squadrons-and-flights
+  - archon-flying-personnel-and-squadron-culture
+  - archon-aviation-engineering-and-ground-service-culture
 ---
 The **military aircraft of the Archon Sphere** form the flying equipment of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/). Their lineage extends from the early observation machines of the prewar aviation industry to the specialist fighter, reconnaissance, bomber, training and transport aircraft of 1762 A.Di. The service draws upon the Sphere's hybrid propeller-driven Volume Engine tradition.
 
 ## Historical development
+
+The diversity of aircraft roles is reflected in the distinct professional qualifications of flying personnel and the engineering disciplines sustaining their equipment. See [Archon Flying Personnel and Squadron Culture](/Galatonia/articles/archon-flying-personnel-and-squadron-culture/); [Archon Aviation Engineering and Ground Service Culture](/Galatonia/articles/archon-aviation-engineering-and-ground-service-culture/).
 
 The early military aviation industry developed during the expansion of powered flight and the arms race of 1601–1611 A.Di. The Larkspur entered production in 1607 A.Di. The Air War of 1616 A.Di. marked the emergence of specialised military aviation roles, and the postwar consolidation of the aviation establishment created a distinct service. The Glasswing, introduced in 1669 A.Di., represents the subsequent expansion of aviation and the development of more reliable general-purpose aircraft.
 

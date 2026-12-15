@@ -365,7 +365,10 @@
         "14th-kestrel-squadron",
         "the-air-war-of-1616",
         "archon-defence-doctrine",
-        "archon-military-professional-thought"
+        "archon-military-professional-thought",
+        "archon-aerial-forces-professional-culture",
+        "archon-flying-personnel-and-squadron-culture",
+        "archon-aviation-engineering-and-ground-service-culture"
       ],
       "workPackage": "E01 A05",
       "sources": [
@@ -402,6 +405,10 @@
         {
           "source": "Author approval of consolidated AS08.1 Option C",
           "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -1618,7 +1625,9 @@
         "a-61-wayfarer",
         "avren-aeronautical-works",
         "nessel-and-vale-aviation",
-        "archon-aerial-squadrons-and-flights"
+        "archon-aerial-squadrons-and-flights",
+        "archon-flying-personnel-and-squadron-culture",
+        "archon-aviation-engineering-and-ground-service-culture"
       ],
       "workPackage": "AF05 — Aerial Forces aircraft catalogue",
       "sources": [
@@ -1629,6 +1638,10 @@
         {
           "source": "Author's continuation of delegated AF development",
           "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -1841,7 +1854,8 @@
         "archon-military-aircraft",
         "archon-military-ranks-and-uniforms",
         "archon-aviation-groups",
-        "14th-kestrel-squadron"
+        "14th-kestrel-squadron",
+        "archon-flying-personnel-and-squadron-culture"
       ],
       "workPackage": "AF05.2 — aviation organisation",
       "sources": [
@@ -1852,6 +1866,10 @@
         {
           "source": "Delegated continuation of AF05",
           "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -1865,7 +1883,8 @@
         "archon-aerial-forces",
         "archon-general-headquarters",
         "archon-aerial-squadrons-and-flights",
-        "archon-air-station-establishments"
+        "archon-air-station-establishments",
+        "archon-flying-personnel-and-squadron-culture"
       ],
       "workPackage": "AF05.2 — aviation organisation",
       "sources": [
@@ -1876,6 +1895,10 @@
         {
           "source": "Delegated continuation of AF05",
           "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -1890,7 +1913,8 @@
         "archon-military-support-institutions",
         "archon-aviation-groups",
         "archon-aviation-training-establishments",
-        "westmere-air-station"
+        "westmere-air-station",
+        "archon-aviation-engineering-and-ground-service-culture"
       ],
       "workPackage": "AF05.2 — aviation organisation",
       "sources": [
@@ -1901,6 +1925,10 @@
         {
           "source": "Delegated continuation of AF05",
           "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -1916,7 +1944,9 @@
         "archon-air-station-establishments",
         "archon-recruit-integration-and-military-education",
         "archon-military-instructional-personnel",
-        "archon-professional-military-development"
+        "archon-professional-military-development",
+        "archon-flying-personnel-and-squadron-culture",
+        "archon-aviation-engineering-and-ground-service-culture"
       ],
       "workPackage": "AF05.2 — aviation organisation",
       "sources": [
@@ -1931,6 +1961,10 @@
         {
           "source": "Author approval of consolidated AS08.2 Option C",
           "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -2898,7 +2932,9 @@
         "westmere-air-station",
         "celene-arkwright",
         "second-loretician-archon-war",
-        "the-air-war-of-1616"
+        "the-air-war-of-1616",
+        "archon-aerial-forces-professional-culture",
+        "archon-flying-personnel-and-squadron-culture"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2917,6 +2953,10 @@
         {
           "source": "Author additional decisions, AS07.5",
           "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -3440,7 +3480,9 @@
         "archon-military-historical-figures",
         "14th-kestrel-squadron",
         "second-loretician-archon-war",
-        "the-air-war-of-1616"
+        "the-air-war-of-1616",
+        "archon-aerial-forces-professional-culture",
+        "archon-aviation-engineering-and-ground-service-culture"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3459,6 +3501,10 @@
         {
           "source": "Author additional decisions, AS07.5",
           "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -9722,7 +9768,8 @@
         "archon-aerial-forces",
         "14th-kestrel-squadron",
         "celene-arkwright",
-        "post-war-military-reform-and-continental-reconstruction"
+        "post-war-military-reform-and-continental-reconstruction",
+        "archon-aerial-forces-professional-culture"
       ],
       "workPackage": "AS07.5 — Second Loretician–Archon War",
       "sources": [
@@ -9733,6 +9780,10 @@
         {
           "source": "Author additional decisions, AS07.5",
           "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -10609,6 +10660,79 @@
       "withheld": [
         "No new vessels, specifications, formations, ranks, personnel strengths, formal honours, campaigns or operational procedures.",
         "No sovereign coastline, ocean-going fleet, foreign military bases or changes to established jurisdiction, chronology, atlas or artwork."
+      ]
+    },
+    "archon-aerial-forces-professional-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-aerial-forces",
+        "the-air-war-of-1616",
+        "14th-kestrel-squadron",
+        "celene-arkwright",
+        "archon-flying-personnel-and-squadron-culture",
+        "archon-aviation-engineering-and-ground-service-culture"
+      ],
+      "workPackage": "AS08.5 — Aerial Forces and service culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
+        }
+      ],
+      "withheld": [
+        "No new aircraft, specifications, formations, ranks, personnel strengths, formal honours, aerial engagements, dates or operational procedures.",
+        "No changes to established aviation technology, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-flying-personnel-and-squadron-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-aerial-forces-professional-culture",
+        "archon-aviation-engineering-and-ground-service-culture",
+        "archon-aerial-forces",
+        "archon-military-aircraft",
+        "archon-aerial-squadrons-and-flights",
+        "archon-aviation-groups",
+        "archon-aviation-training-establishments",
+        "14th-kestrel-squadron"
+      ],
+      "workPackage": "AS08.5 — Aerial Forces and service culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
+        }
+      ],
+      "withheld": [
+        "No new aircraft, specifications, formations, ranks, personnel strengths, formal honours, aerial engagements, dates or operational procedures.",
+        "No changes to established aviation technology, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-aviation-engineering-and-ground-service-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-aerial-forces-professional-culture",
+        "archon-flying-personnel-and-squadron-culture",
+        "archon-aerial-forces",
+        "archon-military-aircraft",
+        "archon-air-station-establishments",
+        "archon-aviation-training-establishments",
+        "celene-arkwright"
+      ],
+      "workPackage": "AS08.5 — Aerial Forces and service culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
+        }
+      ],
+      "withheld": [
+        "No new aircraft, specifications, formations, ranks, personnel strengths, formal honours, aerial engagements, dates or operational procedures.",
+        "No changes to established aviation technology, institutional authority, chronology, atlas or artwork."
       ]
     }
   },
@@ -13295,6 +13419,35 @@
       "withheld": [
         "No new vessels, specifications, formations, ranks, personnel strengths, formal honours, campaigns or operational procedures.",
         "No sovereign coastline, ocean-going fleet, foreign military bases or changes to established jurisdiction, chronology, atlas or artwork."
+      ]
+    },
+    "AS08.5": {
+      "newArticles": [
+        "archon-aerial-forces-professional-culture",
+        "archon-flying-personnel-and-squadron-culture",
+        "archon-aviation-engineering-and-ground-service-culture"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-aerial-forces",
+        "archon-military-aircraft",
+        "archon-aerial-squadrons-and-flights",
+        "archon-aviation-groups",
+        "archon-air-station-establishments",
+        "archon-aviation-training-establishments",
+        "14th-kestrel-squadron",
+        "celene-arkwright",
+        "the-air-war-of-1616"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
+        }
+      ],
+      "withheld": [
+        "No new aircraft, specifications, formations, ranks, personnel strengths, formal honours, aerial engagements, dates or operational procedures.",
+        "No changes to established aviation technology, institutional authority, chronology, atlas or artwork."
       ]
     }
   }

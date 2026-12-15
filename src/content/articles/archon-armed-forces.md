@@ -75,6 +75,7 @@ related:
   - archon-professional-military-development
   - archon-land-forces-professional-culture
   - archon-maritime-forces-professional-culture
+  - archon-aerial-forces-professional-culture
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
@@ -288,6 +289,8 @@ The service organises watercraft into detachments or flotillas, supported by inl
 Maritime Forces Headquarters administers the Waterway Commands, which coordinate flotillas and River Stations. Vessel complements and shore establishments vary according to professional responsibilities; see [Archon Waterway Commands](/Galatonia/articles/archon-waterway-commands/).
 
 ### Aerial forces
+
+The pioneering heritage of military aviation encompasses flying personnel and the technical and ground occupations upon which their service depends. See [Archon Aerial Forces Professional Culture](/Galatonia/articles/archon-aerial-forces-professional-culture/).
 
 *Main article: [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/)*
 

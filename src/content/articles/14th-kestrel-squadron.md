@@ -21,6 +21,8 @@ related:
   - celene-arkwright
   - second-loretician-archon-war
   - the-air-war-of-1616
+  - archon-aerial-forces-professional-culture
+  - archon-flying-personnel-and-squadron-culture
 ---
 The **14th Kestrel Squadron** is a reconnaissance flying formation of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/). Its name recalls the watchful character of its professional duties. Its traditional motto is *Above the Horizon.*
 
@@ -31,6 +33,8 @@ The squadron's origins belong to the historical expansion of specialised militar
 The squadron traces its origins to 1616 A.Di., during the [Air War](/Galatonia/history/#event-170). Its heritage reflects the early development of specialist military aviation and the growing importance of aerial observation. Its modern designation is retained as part of that lineage; the historical aircraft and organisation need not correspond to those of the contemporary formation.
 
 ## Contemporary identity
+
+The Kestrels' established traditions illustrate the collective professional heritage of flying formations within the Aerial Forces. See [Archon Aerial Forces Professional Culture](/Galatonia/articles/archon-aerial-forces-professional-culture/); [Archon Flying Personnel and Squadron Culture](/Galatonia/articles/archon-flying-personnel-and-squadron-culture/).
 
 The squadron maintains a tradition of careful observation, accurate reporting and professional cooperation between flying and ground personnel. Its identity is associated with the contribution of the entire formation rather than that of its pilots alone.
 

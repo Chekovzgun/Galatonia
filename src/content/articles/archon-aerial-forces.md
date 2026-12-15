@@ -36,6 +36,9 @@ related:
   - the-air-war-of-1616
   - archon-defence-doctrine
   - archon-military-professional-thought
+  - archon-aerial-forces-professional-culture
+  - archon-flying-personnel-and-squadron-culture
+  - archon-aviation-engineering-and-ground-service-culture
 ---
 The **Archon Aerial Forces** are the aerial warfare branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for air defence, reconnaissance, aerial support and military transportation. Emerging from the early aviation experiments of the late sixteenth century A.Di., the service took shape during the Second Loretician–Archon War, particularly the Air War of 1616 A.Di. By 1762 A.Di., it operates a distinct fleet of propeller-driven aircraft drawing on the Sphere's hybrid Volume Engine tradition, supported by professional flying, engineering and ground personnel.
 
@@ -95,6 +98,8 @@ The service authority oversees these establishments under national military poli
 Air station and instructional responsibilities are described in [Archon Air Station Establishments](/Galatonia/articles/archon-air-station-establishments/) and [Archon Aviation Training Establishments](/Galatonia/articles/archon-aviation-training-establishments/). Ground staffing is facility-dependent rather than a fixed multiple of aircraft or crew numbers.
 
 ## Personnel and professional qualifications
+
+The professional identity of the service encompasses its pioneering aviation heritage, flying formations and specialist ground establishments. See [Archon Aerial Forces Professional Culture](/Galatonia/articles/archon-aerial-forces-professional-culture/); [Archon Flying Personnel and Squadron Culture](/Galatonia/articles/archon-flying-personnel-and-squadron-culture/); [Archon Aviation Engineering and Ground Service Culture](/Galatonia/articles/archon-aviation-engineering-and-ground-service-culture/).
 
 The Aerial Forces recruit within the common [Archon military personnel system](/Galatonia/articles/archon-military-personnel-and-recruitment/). Officer education through Richvern Military Academy or direct-entry preparation is distinct from the additional professional qualifications required for aviation appointments.
 

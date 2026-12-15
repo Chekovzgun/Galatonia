@@ -113,6 +113,7 @@ const as081Record=JSON.parse(await readFile(resolve('sources/editorial/phase-6-a
 const as082Record=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as08-2-recruitment-education.json'),'utf8'));
 const as083Record=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as08-3-land-forces-culture.json'),'utf8'));
 const as084Record=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as08-4-maritime-forces-culture.json'),'utf8'));
+const as085Record=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as08-5-aerial-forces-culture.json'),'utf8'));
 const eighthFlagship=eighthRecord.edits.find(e=>e.id==='archon-sphere');
 assert.equal(eighthFlagship.changes.length,1);
 const eighthEdit=eighthFlagship.changes[0];
@@ -282,9 +283,9 @@ try{
    for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
    assert.deepEqual(y.related,[...x.related,...links.map(l=>l[1])].sort(),'original and authorised reciprocal destinations');
   }else if(id==='archon-armed-forces'){
-   // Retain the original ordered paragraphs and full prose, admitting only the two approved historical insertions and the approved AS08.1–4 paragraphs.
+   // Retain the original ordered paragraphs and full prose, admitting only the two approved historical insertions and the approved AS08.1–5 paragraphs.
    const inserts=[];
-   for(const [record,expectedHeading] of [[fourthRecord,'### The Age of Gunpowder and the First Loretician–Archon War\n'],[fifthRecord,'### The Second Loretician–Archon War\n'],[as081Record,'## Mission and responsibilities\n'],[as082Record,'### Training and education\n'],[as083Record,'#### Institutional character\n'],[as084Record,'### Maritime forces\n']]){
+   for(const [record,expectedHeading] of [[fourthRecord,'### The Age of Gunpowder and the First Loretician–Archon War\n'],[fifthRecord,'### The Second Loretician–Archon War\n'],[as081Record,'## Mission and responsibilities\n'],[as082Record,'### Training and education\n'],[as083Record,'#### Institutional character\n'],[as084Record,'### Maritime forces\n'],[as085Record,'### Aerial forces\n']]){
      const edit=record.edits.find(e=>e.id===id);
      assert.equal(edit.changes.length,1);
      const {before,after}=edit.changes[0];

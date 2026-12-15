@@ -17,6 +17,7 @@ related:
   - archon-aviation-groups
   - archon-aviation-training-establishments
   - westmere-air-station
+  - archon-aviation-engineering-and-ground-service-culture
 ---
 The **air station** is a permanent ground establishment of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/), responsible for the administration of military aviation facilities and the common services used by flying and training formations. The air station is distinguished from an aviation group: its authority concerns the facilities and personnel assigned to the station rather than ownership of every squadron based there.
 
@@ -36,6 +37,8 @@ The **air station** is a permanent ground establishment of the [Archon Aerial Fo
 The number and composition of ground personnel depend upon the station's scale and responsibilities. A substantial station is typically commanded by a Lieutenant Colonel; smaller establishments may be commanded by officers of other grades. Station headquarters and flying formation headquarters have distinct responsibilities even where they occupy the same site.
 
 ## Professional responsibilities
+
+The professional identity of ground personnel reflects the technical and institutional responsibilities upon which flying formations depend. See [Archon Aviation Engineering and Ground Service Culture](/Galatonia/articles/archon-aviation-engineering-and-ground-service-culture/).
 
 Ground personnel belong to the same professional military service as flying personnel. They enter through the common personnel system and pursue occupational qualifications appropriate to their appointments. The staff required to maintain hybrid propulsion and other magical equipment do not replace conventional mechanical specialists.
 
