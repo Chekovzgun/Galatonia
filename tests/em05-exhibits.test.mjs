@@ -1,3 +1,4 @@
+import {phaseVIIIProduction,historicalSource,historicalBlob} from '../scripts/phase-viii-approved-snapshot.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -9,11 +10,11 @@ test('EM05 seven source-grounded exhibits; all accepted article sources preserve
  assert.deepEqual(Object.keys(nationalExhibits),['archon-sphere']);
  const all=nationalExhibits['archon-sphere'];assert.equal(all.length,7);
  assert.equal(hash('phase-viii/em05-information-visualisation-evidence.json'),'bedf4286d683870790166dd46ecc2b1d8238c3f4');
- assert.equal(execFileSync('git',['diff','--name-only','14ca5ac82ee7e942103c391031aa82a46e4f163e','--','src/content/articles/','src/data/','public/','sources/'],{encoding:'utf8'}).trim(),'src/content/articles/archon-sphere.md');
+ assert.equal(execFileSync('git',['diff','--name-only','14ca5ac82ee7e942103c391031aa82a46e4f163e',phaseVIIIProduction,'--','src/content/articles/','src/data/','public/','sources/'],{encoding:'utf8'}).trim(),'src/content/articles/archon-sphere.md');
  const source=read('src/content/articles/archon-sphere.md');
  assert.equal(hash('phase-viii/em04-approved-article.md'),'9be86adc2051b09f4cf4d4219be645361832c1d0');
- assert.equal(hash('src/content/articles/archon-sphere.md'),'1975bac6e4607192782ed5b48e20666131fd29d0');
- for(const e of all){for(const s of e.source?[e.source]:e.sources??[]){assert.equal(hash(s.path),s.blob);if(s.passage)assert.ok(read(s.path).includes(s.passage));for(const t of s.tables??(s.table?[s.table]:[]))assert.ok(read(s.path).includes(t.join('\n')));}
+ assert.equal(historicalBlob('src/content/articles/archon-sphere.md'),'1975bac6e4607192782ed5b48e20666131fd29d0');
+ for(const e of all){for(const s of e.source?[e.source]:e.sources??[]){assert.equal(historicalBlob(s.path),s.blob);if(s.passage)assert.ok(read(s.path).includes(s.passage));for(const t of s.tables??(s.table?[s.table]:[]))assert.ok(read(s.path).includes(t.join('\n')));}
  assert.ok(source.split('\n').some(l=>/^#{2,3} /.test(l)&&l.replace(/^#+ /,'').toLowerCase().replace(/[^a-z0-9]+/g,'-')===e.target));
  for(const t of e.tables)for(const row of t.rows)assert.equal(row.length,t.headers.length);
  }

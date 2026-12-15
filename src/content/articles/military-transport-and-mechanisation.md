@@ -28,6 +28,8 @@ related:
   - mermaid-aquatic-military-equipment
   - archon-armoured-vehicles
   - archon-military-watercraft
+  - war-munition-bloc-intervention
+  - origins-of-continental-armoured-warfare
 ---
 **Military transport and mechanisation** encompass the development of powered transportation and industrial machinery within the military institutions of the Known World. Railways, motor vehicles, aircraft and cultivated aquatic transport systems coexist in 1762 A.Di., reflecting the distinct engineering traditions and geographical circumstances of the major civilisations.
 
@@ -50,6 +52,8 @@ During the [Mechanisation of Military Transport](/Galatonia/history/#event-163) 
 The [Automobiles](/Galatonia/articles/automobiles/) article documents the wider engineering tradition. The Misan Republic employs tracked vehicles as part of its military equipment tradition, reflecting its riverine geography.
 
 ## Origins of tracked armoured fighting vehicles
+
+The wartime technological exchange and development of distinct vehicle traditions are described in [The War Munition Bloc Intervention](/Galatonia/articles/war-munition-bloc-intervention/); [Origins of Continental Armoured Warfare](/Galatonia/articles/origins-of-continental-armoured-warfare/).
 
 The first tanks appeared during the Second Loretician–Archon War, with the [introduction of tanks](/Galatonia/history/#event-171) in 1617 A.Di. Their development arose partly from the encounter between Gnomish construct engineering and Loretician mechanisation.
 

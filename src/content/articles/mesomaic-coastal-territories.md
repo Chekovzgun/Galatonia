@@ -30,6 +30,10 @@ related:
   - mermaid-historical-chronology
   - mesomaic-military-institutions
   - archon-maritime-forces
+  - archon-mesomaic-relations
+  - archonian-maritime-commercial-access
+  - mesomaic-coastal-commerce
+  - southern-continental-strategic-relations
 ---
 The **Mesomaic Coastal Territories** comprise mainland coastal regions brought under the authority of the Mesomaic Matriarchy through its territorial expansion and historical conflicts with the League of Principalities.
 
@@ -158,6 +162,8 @@ The coastal territories exist under the authority of the Mesomaic Matriarchy.
 They do not constitute an independent Human political entity or a separate maritime civilisation.
 
 ### Relationship with the Archon Sphere
+
+Regulated commercial arrangements connect continental freight with coastal establishments under Mesomaic jurisdiction. They confer neither territorial concessions nor unrestricted military access. See [Archon–Mesomaic Relations](/Galatonia/articles/archon-mesomaic-relations/); [Archonian Maritime Commercial Access](/Galatonia/articles/archonian-maritime-commercial-access/); [Mesomaic Coastal Commerce](/Galatonia/articles/mesomaic-coastal-commerce/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).
 
 Mesomaic mainland possessions include coastal regions south of the [Archon Territories](/Galatonia/articles/archon-territories/). Together with the Mesomaic buffer zone, they separate the landlocked Archon Sphere from the ocean. The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) are consequently oriented towards inland waterways; their existence does not establish rights of access to Mesomaic ports or waters.
 

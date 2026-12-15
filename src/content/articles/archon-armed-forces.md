@@ -61,6 +61,13 @@ related:
   - lorraine-voltrune
   - isabelle-terio
   - archonian-military-justice
+  - military-institutions-of-the-first-loretician-archon-war
+  - industrial-and-administrative-legacy-of-the-first-loretician-archon-war
+  - trench-warfare-of-the-second-loretician-archon-war
+  - the-air-war-of-1616
+  - war-munition-bloc-intervention
+  - origins-of-continental-armoured-warfare
+  - post-war-military-reform-and-continental-reconstruction
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
@@ -110,6 +117,8 @@ The [Loretician–Archon frontier disputes](/Galatonia/history/#event-126) of 10
 
 ### The Age of Gunpowder and the First Loretician–Archon War
 
+General Isolde Landgaard, a female High Elf, led the Armed Forces during the first war. She regarded gunpowder rifles as an important resource but retained her belief in the decisiveness of martial valour. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/) and [Industrial and Administrative Legacy of the First Loretician–Archon War](/Galatonia/articles/industrial-and-administrative-legacy-of-the-first-loretician-archon-war/).
+
 Following the [invention of gunpowder](/Galatonia/history/#event-131) in 1127 A.Di., the earliest Archon gunpowder equipment consisted principally of cannons and hand cannons. The Pattern 1178, a musket developed in the Cradle in 1178 A.Di., was subsequently acquired for ranged formations during the [international spread of gunpowder](/Galatonia/history/#event-135). The increasing prevalence of firearms encouraged domestic development. In 1236 A.Di., Archon introduced the Rekia Pattern Rifle, also known as the Rapier, its first indigenous rifle. The designation Ka1 was assigned retrospectively under modern military nomenclature.
 
 The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di. marked the decisive transition towards firearm-dominated infantry. Neither side secured a decisive victory, and a negotiated settlement ended the fighting in 1282. The conflict demonstrated the importance of industrial production, logistics and fortifications, without displacing infantry from its central institutional position.
@@ -125,6 +134,8 @@ During the intervening centuries, developments in industry, transport and commun
 As the military's duties expanded, GHQ grew into a permanent national headquarters, coordinating the services and maintaining common professional standards rather than commanding their individual field formations.
 
 ### The Second Loretician–Archon War
+
+The Second War followed the crisis over Serenity Valley and transformed the institutional demands placed upon the Armed Forces. Its history encompasses [Trench Warfare of the Second Loretician–Archon War](/Galatonia/articles/trench-warfare-of-the-second-loretician-archon-war/); [The Air War of 1616 A.Di.](/Galatonia/articles/the-air-war-of-1616/); [The War Munition Bloc Intervention](/Galatonia/articles/war-munition-bloc-intervention/); [Origins of Continental Armoured Warfare](/Galatonia/articles/origins-of-continental-armoured-warfare/); [Post-war Military Reform and Continental Reconstruction](/Galatonia/articles/post-war-military-reform-and-continental-reconstruction/).
 
 The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 1612 A.Di. Both powers mobilised industrial armies; production, transportation and the ability to sustain prolonged military operations became central to the conflict. The development of trench warfare in 1613–1614 A.Di. demonstrated the limits of established offensive traditions in the face of industrial firepower.
 

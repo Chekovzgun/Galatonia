@@ -15,6 +15,7 @@ related:
   - second-loretician-archon-war
   - archon-infantry-doctrine
   - archon-military-training-and-education
+  - post-war-military-reform-and-continental-reconstruction
 ---
 **Lieutenant Samuel Tarson** was one of the leading military theorists to emerge following the [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/) of 1612–1620 A.Di. His influence derived from written analysis of industrial warfare and its implications for military institutions rather than senior command.
 
@@ -33,6 +34,8 @@ He did not oppose mechanisation; his criticism concerned technological determini
 | *Against the Worship of Machinery* | Criticism of technological determinism in military thought |
 
 ## Legacy
+
+Tarson's writings form part of the intellectual history of [Post-war Military Reform and Continental Reconstruction](/Galatonia/articles/post-war-military-reform-and-continental-reconstruction/).
 
 Tarson's writings became influential within military educational circles and informed later discussion during the [debate over modern warfare](/Galatonia/history/#event-182) in 1686–1700 A.Di. This later reception does not establish that Tarson was personally active during that debate.
 

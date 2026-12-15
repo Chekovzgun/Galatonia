@@ -49,6 +49,15 @@ related:
   - algonian-military-equipment
   - characters-and-historical-figures
   - algion
+  - archon-algonian-relations
+  - algonian-assistance-during-the-arkosian-revolution
+  - archon-algonian-commercial-and-industrial-relations
+  - archon-mesomaic-ideological-and-diplomatic-relations
+  - southern-continental-strategic-relations
+  - the-mechanised-arms-race
+  - contemporary-geopolitics-of-the-known-world
+  - intensification-of-strategic-competition
+  - regional-security-and-diplomatic-independence
 ---
 The **Algonian Tri-City Kingdom**, commonly referred to as Algonia, is the sole exclusively Human kingdom of the contemporary Known World. Founded by the Hero [Algion](/Galatonia/articles/algion/) in 719 A.Di., it arose from the displacement of Sofogos communities and the dissolution of the League of Principalities. Its territory lies southeast of the Archon Sphere and centres upon the fortified hilltop cities of Rukia, Sodono and Revitide, with Rukia as its capital and an important holy city of Selemina.
 
@@ -124,6 +133,8 @@ The [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-
 
 ### Archon Sphere
 
+Algonian policy towards the Sphere combines support for its historical friendship with the preservation of Algonian independence. The two governments retain distinct political institutions and commercial responsibilities. See [Archon–Algonian Relations](/Galatonia/articles/archon-algonian-relations/); [Algonian Assistance during the Arkosian Revolution](/Galatonia/articles/algonian-assistance-during-the-arkosian-revolution/); [Archon–Algonian Commercial and Industrial Relations](/Galatonia/articles/archon-algonian-commercial-and-industrial-relations/).
+
 Algonia supported Human resistance movements within the Arkos Empire. Algonian advisers subsequently assisted Human enclaves in advocating for improved political standing within the emerging Archon Sphere.
 
 Close relations with the Sphere contributed to the preservation of Algonian sovereignty. This historical relationship reflects shared interests in the political circumstances of Human populations without implying that the two states possess identical political systems.
@@ -146,6 +157,8 @@ It frequently funds resistance movements in Gnomish civilisation. Such oppositio
 
 ### Mesomaic Matriarchy
 
+The Sphere maintains its friendship with Algonia independently of its commercial and diplomatic dealings with the Matriarchy. These relationships do not establish an unconditional territorial reclamation obligation. See [Archon–Mesomaic Ideological and Diplomatic Relations](/Galatonia/articles/archon-mesomaic-ideological-and-diplomatic-relations/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).
+
 The historical relationship between Algonia and the Mesomaic Matriarchy is shaped by the League's defeat and loss of coastal territories.
 
 ## Military institutions and technology
@@ -159,5 +172,7 @@ Its technological repertoire encompasses carbines, rifles, shotguns, larger-cali
 The Kingdom's military-industrial relationships with its allies complement its own specialised technological development. The [Algonian military equipment](/Galatonia/articles/algonian-military-equipment/) repertoire reflects these relationships.
 
 ## Contemporary significance
+
+The Kingdom's specialised military institutions and historical friendships contribute to its continued sovereignty within the contemporary regional order. See [The Mechanised Arms Race](/Galatonia/articles/the-mechanised-arms-race/); [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [The Intensification of Strategic Competition](/Galatonia/articles/intensification-of-strategic-competition/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 By 1762 A.Di., Algonia remains the sole exclusively Human kingdom. Its three-city political structure, diplomatic relationships, resistance to Gnomish cultural practices and specialised military traditions distinguish it from the other political entities of the Known World.

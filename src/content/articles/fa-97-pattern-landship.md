@@ -25,12 +25,15 @@ related:
   - fa-97c
   - fa-97a
   - levina-lorkurt
+  - origins-of-continental-armoured-warfare
 ---
 The **Fa-97 Pattern Landship** was the first domestically produced tank of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Designed by Dr. Levina Lorkurt, an Elven Matriarch working at the Fornstein University of Science in the capital, it established the indigenous armoured vehicle tradition of the Land Forces. Its machine-gun armament and unusual landship silhouette reflected an army whose principal fighting arm remained the infantry.
 
 The Pattern Landship belongs to the early history of the Fa series, the designation for standard domestically produced Archon tanks. Although the original design preceded the more modern Fa-97c, its legacy remains visible in the contemporary armoured vehicle catalogue.
 
 ## Development
+
+The Landship belongs to the post-war domestic development of a distinct Archon vehicle tradition. See [Origins of Continental Armoured Warfare](/Galatonia/articles/origins-of-continental-armoured-warfare/).
 
 The introduction of Loretician tracked armoured vehicles during the Second Loretician–Archon War provided the historical setting for Archon's own tank development. The Sphere had already acquired experience with rudimentary Gnomish military constructs through its provisional alliance with the War Munition Bloc. The Pattern Landship represented a distinct domestic approach to the emerging category of tracked fighting vehicles.
 

@@ -45,6 +45,19 @@ related:
   - loretician-artillery-and-military-magic
   - loretician-military-detection-systems
   - battle-of-the-dare-cliffs
+  - archon-loretician-relations
+  - archon-loretician-frontier-disputes
+  - loretician-archon-arms-race
+  - post-war-archon-loretician-relations
+  - the-armed-peace
+  - military-institutions-of-the-first-loretician-archon-war
+  - settlement-of-1282
+  - origins-of-continental-armoured-warfare
+  - armistice-of-1620
+  - post-war-military-reform-and-continental-reconstruction
+  - the-mechanised-arms-race
+  - contemporary-geopolitics-of-the-known-world
+  - intensification-of-strategic-competition
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -148,6 +161,12 @@ A significant non-military example is [Mana Density Mapping](/Galatonia/articles
 
 ### Archon Sphere
 
+Serenity Valley had changed hands between the two powers over generations. The unexplained disappearance of a Loretician outpost precipitated the crisis leading to the second war in 1612 A.Di. See [Origins of Continental Armoured Warfare](/Galatonia/articles/origins-of-continental-armoured-warfare/); [The Armistice of 1620 A.Di.](/Galatonia/articles/armistice-of-1620/); [Post-war Military Reform and Continental Reconstruction](/Galatonia/articles/post-war-military-reform-and-continental-reconstruction/).
+
+The first war followed [The Armed Peace](/Galatonia/articles/the-armed-peace/). High Commander Soren Trask led the Loretician forces and embraced gunpowder weaponry combined with Incantation Magic. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/) and [Settlement of 1282 A.Di.](/Galatonia/articles/settlement-of-1282/).
+
+The rivalry remains an important element of the Empire’s continental relations. Industrial competition and military preparedness coexist with diplomatic engagement and selective trade between the two independent states. See [Archon–Loretician Relations](/Galatonia/articles/archon-loretician-relations/); [Archon–Loretician Frontier Disputes](/Galatonia/articles/archon-loretician-frontier-disputes/); [Loretician–Archon Arms Race](/Galatonia/articles/loretician-archon-arms-race/); [Post-war Archon–Loretician Relations](/Galatonia/articles/post-war-archon-loretician-relations/).
+
 The Loretician Empire and Archon Sphere represent distinct traditions of Elven political development.
 
 Their historical relationship includes two wars.
@@ -219,6 +238,8 @@ Their development illustrates the integration of different technological traditi
 | 1762 A.Di. | Contemporary Loretician civilisation |
 
 ## Contemporary civilisation
+
+The Empire's military competitiveness and strategic rivalry with the Archon Sphere remain significant within the contemporary continental order. See [The Mechanised Arms Race](/Galatonia/articles/the-mechanised-arms-race/); [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [The Intensification of Strategic Competition](/Galatonia/articles/intensification-of-strategic-competition/).
 
 By 1762 A.Di., the Loretician Empire remains a major political and military power of the Known World.
 

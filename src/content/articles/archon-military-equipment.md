@@ -67,10 +67,17 @@ related:
   - archon-military-watercraft
   - archon-industrial-supply
   - orlenschau-optical-company
+  - military-institutions-of-the-first-loretician-archon-war
+  - war-munition-bloc-intervention
+  - origins-of-continental-armoured-warfare
 ---
 **Archon military equipment** encompasses the conventional mechanical and magical-industrial equipment associated with the armed forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Its technological character reflects industrial manufacturing, selected applications of Inked Magic and the institutional development of the Archon military.
 
 ## Historical development
+
+Wartime experience with Gnomish constructs and Loretician tracked vehicles contributed to the subsequent evolution of domestic Archon armoured equipment. See [The War Munition Bloc Intervention](/Galatonia/articles/war-munition-bloc-intervention/); [Origins of Continental Armoured Warfare](/Galatonia/articles/origins-of-continental-armoured-warfare/).
+
+The Pattern 1178 and Rekia Pattern Rifle belong to the technological background of the first war and the transition towards firearm-equipped infantry. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/).
 
 The earliest Archon gunpowder weapons were principally cannons and hand cannons. The Pattern 1178 musket, developed in the Cradle in 1178 A.Di., was acquired for ranged formations during the [international spread of gunpowder](/Galatonia/history/#event-135) between 1180 and 1220 A.Di. In 1236 A.Di., the Rekia Pattern Rifle (Rapier) became the first domestically developed Archon rifle. Its modern designation, Ka1, was assigned retrospectively. The First Loretician–Archon War marked the decisive transition towards firearm-dominated infantry. The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di. and subsequent expansion of military manufacturing stimulated industrial development and investment in equipment.
 

@@ -1,3 +1,4 @@
+import {historicalSource} from './phase-viii-approved-snapshot.mjs';
 import { access, readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import { presentHistoricalEvent, presentMasterBody } from '../src/lib/history-presentation.mjs';
@@ -1992,7 +1993,8 @@ for(const link of le07.originalLinks) assert.ok(le07Article.includes(link));
 
 // LE08.1: preserve national flagship heading labels, original destinations, and documented sources.
 const le081=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-archon.json',import.meta.url),'utf8'));
-const le081Source=await sourceArticle(le081.article);
+const le081Source=historicalSource('src/content/articles/'+le081.article+'.md');
+const le081Live=await sourceArticle(le081.article);
 const le081Body=le081Source.split(/^---$/m)[2];
 // EM03 author-approved single-source migration: retain the original exact heading gate on the archived source, and require the staged public heading sequence.
 const em03Archive=await readFile(new URL('../phase-viii/archon-sphere-baseline.md',import.meta.url),'utf8');
@@ -2014,9 +2016,10 @@ assert.equal(em03Headings.length,45);
 for(const h of le081.currentHeadings)assert.ok(em03Headings.some(l=>l.replace(/^#+ /,'')===h.replace(/^#+ /,'')),'legacy heading retained: '+h);
 assert.deepEqual([...le081.currentHeadings].sort(),[...le081.originalHeadings].sort());
 assert.deepEqual(le081Body.split('\n').filter(l=>l.startsWith('|')).sort(),le081.originalTableRows);
-for(const link of [...le081.originalLinks,...le081.newContextualLinks]) assert.ok(le081Source.includes(link));
+for(const link of [...le081.originalLinks,...le081.newContextualLinks]) {assert.ok(le081Source.includes(link));assert.ok(le081Live.includes(link));}
 for(const record of [...le081.edits,...le081.integrations]) {
   assert.ok(le081Source.includes(record.replacement??record.added));
+  assert.ok(le081Live.includes(record.replacement??record.added));
   for(const source of record.sources) assert.ok((await sourceArticle(source)).length>0);
 }
 
@@ -3229,3 +3232,38 @@ assert.equal(as0608Record.consolidation.uniqueRevisedArticles,new Set(as0608Reco
 for(const id of as0608Record.consolidation.promotedManufacturers)assert.match(await sourceArticle(id),/^status: canon$/m);
 assert.equal(as0608Record.masterTimelineChanges,0);
 assert.equal(as0608Record.atlasChanges,0);
+
+// AS07.1 — approved foreign policy expansion.
+const as0701=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-1-foreign-policy.json',import.meta.url),'utf8'));
+assert.equal(as0701.newArticles.length,4);assert.equal(as0701.revisedArticles.length,8);
+const as0702=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-2-algonian-relations.json',import.meta.url),'utf8'));
+const as0703=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-3-loretician-rivalry.json',import.meta.url),'utf8'));
+const as0704=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-4-first-loretician-archon-war.json',import.meta.url),'utf8'));
+const as0705=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-5-second-loretician-archon-war.json',import.meta.url),'utf8'));
+const as0706=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-6-misan-gnomish-dwarven-relations.json',import.meta.url),'utf8'));
+const as0707=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-7-mesomaic-relations.json',import.meta.url),'utf8'));
+const as0708=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as07-8-contemporary-geopolitics.json',import.meta.url),'utf8'));
+for(const id of as0701.newArticles){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0703.expectedSources[id]??as0702.expectedSources[id]??as0701.newSources[id]);}
+for(const id of as0702.newArticles){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0702.newSources[id]);}
+for(const [id,source] of Object.entries(as0702.expectedSources)){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0703.expectedSources[id]??source);}
+for(const id of as0703.newArticles){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0703.newSources[id]);}
+for(const [id,source] of Object.entries(as0703.expectedSources)){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??source);}
+for(const id of as0704.newArticles){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.newSources[id]);}
+for(const [id,source] of Object.entries(as0704.expectedSources)){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??source);}
+for(const id of as0705.newArticles){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.newSources[id]);}
+for(const [id,source] of Object.entries(as0705.expectedSources)){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??source);}
+for(const id of as0706.newArticles){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.newSources[id]);}
+for(const [id,source] of Object.entries(as0706.expectedSources)){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??as0707.expectedSources[id]??source);}
+for(const id of as0707.newArticles){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??as0707.newSources[id]);}
+for(const [id,source] of Object.entries(as0707.expectedSources)){assert.equal(await sourceArticle(id),as0708.expectedSources[id]??source);}
+for(const id of as0708.newArticles){assert.equal(await sourceArticle(id),as0708.newSources[id]);}
+for(const [id,source] of Object.entries(as0708.expectedSources)){assert.equal(await sourceArticle(id),source);}
+assert.equal(as0708.newArticles.length,6);assert.equal(as0708.revisedArticles.length,15);
+assert.equal(as0707.newArticles.length,5);assert.equal(as0707.revisedArticles.length,13);
+assert.equal(as0706.newArticles.length,6);assert.equal(as0706.revisedArticles.length,12);
+assert.equal(as0705.newArticles.length,6);assert.equal(as0705.revisedArticles.length,17);
+assert.equal(as0704.newArticles.length,4);assert.equal(as0704.revisedArticles.length,13);
+assert.equal(as0703.newArticles.length,4);assert.equal(as0703.revisedArticles.length,10);
+assert.equal(as0702.newArticles.length,3);assert.equal(as0702.revisedArticles.length,9);
+for(const item of as0701.edits){const article=await sourceArticle(item.id);for(const id of item.links){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
+assert.equal(as0701.masterTimelineChanges,0);assert.equal(as0701.atlasChanges,0);assert.equal(as0701.artworkChanges,0);

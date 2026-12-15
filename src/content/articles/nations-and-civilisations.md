@@ -32,6 +32,8 @@ related:
   - geography-of-the-known-world
   - atlas-of-the-known-world
   - master-historical-chronology
+  - contemporary-geopolitics-of-the-known-world
+  - regional-security-and-diplomatic-independence
 ---
 The **Known World** encompasses numerous political entities whose origins lie in the recovery and reorganisation of surviving populations following the Amalgamation. They differ considerably in governance, territorial authority, economic organisation and cultural identity.
 
@@ -111,6 +113,8 @@ An empire organised around High Elven castles and a racial hierarchy privileging
 A Human confederation defeated in the War of the Seas in 676 A.Di. Territorial losses and internal dysfunction contributed to its later dissolution, preceding the formation of Algonia.
 
 ## International relations
+
+The contemporary political landscape includes centralised governments, independent cities and autonomous communities. Their differing institutions shape regional diplomacy without establishing a common sovereign authority. See [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 Historical rivalries include the Loretician–Archon wars, conflict between Loretician and Gnomish civilisation, Algonian ideological opposition to Gnomish culture, and Mesomaic maritime expansion. Algonia maintains close relations with the Archon Sphere and Dwarven city-states. The Misan Republic and Thalassian Concord have overlapping geographical interests. Oceanic and River Mermaid powers possess distinct maritime and freshwater territorial interests.
 

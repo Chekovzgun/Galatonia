@@ -24,6 +24,11 @@ related:
   - dwarven-railways
   - industrial-development-and-technical-exchange
   - dwarven-communal-militias
+  - archon-dwarven-relations
+  - archon-dwarven-commercial-and-industrial-relations
+  - contemporary-geopolitics-of-the-known-world
+  - continental-industrial-interdependence
+  - regional-security-and-diplomatic-independence
 ---
 The **Council of City Elders** is an inter-city deliberative institution of Dwarven civilisation. Any Dwarven city-state may convene a Council when a matter concerns the Dwarven peoples collectively.
 
@@ -79,6 +84,8 @@ These responsibilities reflect the practical requirements of cooperation between
 
 ## Foreign relations
 
+Relations with the Sphere illustrate the distinction between independent commercial arrangements and collective deliberation on shared concerns. See [Archon–Dwarven Relations](/Galatonia/articles/archon-dwarven-relations/); [Archon–Dwarven Commercial and Industrial Relations](/Galatonia/articles/archon-dwarven-commercial-and-industrial-relations/).
+
 Dwarven city-states generally avoid involvement in foreign wars. Individual cities may nevertheless enter contracts, establish diplomatic relationships and participate in foreign affairs independently.
 
 A matter affecting Dwarven civilisation collectively may be brought before a Council of City Elders. Such deliberation does not transform the Council into a permanent national government or remove the sovereignty of the individual cities.
@@ -93,5 +100,7 @@ A matter affecting Dwarven civilisation collectively may be brought before a Cou
 | Council of City Elders | Deliberates on collective matters between city-states |
 
 ## Contemporary significance
+
+The Council of Industrial Cooperation of 1754 A.Di. illustrates collective deliberation on commercial and technical matters without diminishing the independence of participating cities. See [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [Continental Industrial Interdependence](/Galatonia/articles/continental-industrial-interdependence/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 By 1762 A.Di., the Council of City Elders remains an important expression of Dwarven communal political culture. Its existence demonstrates how independent city-states can accept collective decisions on shared concerns without establishing a unified territorial state.

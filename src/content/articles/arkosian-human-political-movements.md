@@ -16,6 +16,7 @@ related:
   - arkosian-fiscal-crisis
   - great-walkout
   - arkosian-revolutionary-council
+  - algonian-assistance-during-the-arkosian-revolution
 ---
 Human political parties and dissident movements emerged following the conclusion of the [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/) in 720 A.Di. Their emergence marked the further development of independent Human political organisation beyond the earlier professional and community associations.
 
@@ -30,3 +31,5 @@ The [Arkosian fiscal crisis](/Galatonia/articles/arkosian-fiscal-crisis/) demons
 The [Great Walkout](/Galatonia/articles/great-walkout/) of 842 A.Di. and subsequent persecution of opposition representatives contributed to the convergence of previously distinct political grievances before the Third Civil War.
 
 The [Arkosian Revolutionary Council](/Galatonia/articles/arkosian-revolutionary-council/) emerged during the latter half of the Third Civil War following a catastrophic imperial siege. It brought together civilian opposition, Browncoat and aristocratic reformist representatives. Individual party participation remains unspecified.
+
+Historical ties between Algonia and Human political movements in Arkos later contributed to the relationship between Algonia and the Sphere. See [Algonian Assistance during the Arkosian Revolution](/Galatonia/articles/algonian-assistance-during-the-arkosian-revolution/).

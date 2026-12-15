@@ -28,10 +28,13 @@ related:
   - arkosian-revolutionary-council
   - imperial-house-civil-war
   - great-settlement
+  - algonian-assistance-during-the-arkosian-revolution
 ---
 The **Third Arkos Civil War** (843–851 A.Di.) destroyed the imperial political order of [Arkos](/Galatonia/articles/arkos-empire/). Its principal cause was the Imperial House's disproportionate increase in taxation across the racial strata. The political repression associated with the Inquisition contributed to the outbreak.
 
 ## Political background
+
+Algonian support for selected resistance movements formed part of the political context of the revolution, alongside domestic movements with independent leadership and objectives. See [Algonian Assistance during the Arkosian Revolution](/Galatonia/articles/algonian-assistance-during-the-arkosian-revolution/).
 
 The [Second Arkos Civil War](/Galatonia/articles/second-arkos-civil-war/) ended in 720 A.Di. without abolishing the imperial racial hierarchy. Human political parties and dissident movements emerged in its aftermath, while successive Queens became increasingly distrustful of political opposition. The [Inquisition](/Galatonia/articles/arkosian-inquisition/) was formed to root out political dissidents as traitors, but its establishment backfired and intensified the crisis.
 

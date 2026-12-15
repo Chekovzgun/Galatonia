@@ -42,6 +42,8 @@ related:
   - directorate-of-state-intelligence
   - archonian-military-justice
   - archonian-public-finance
+  - archonian-foreign-policy
+  - archonian-strategic-interests
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -54,6 +56,8 @@ General Headquarters traces its origins to a committee championed by the Archon 
 The First Loretician–Archon War accelerated the expansion of administrative oversight, procurement and supply institutions. Later mechanisation and the growing complexity of land, maritime and aerial operations further broadened its remit.
 
 ## Constitutional position and leadership
+
+General Headquarters provides professional military assessments relevant to national defence and foreign policy. Diplomatic engagement remains the responsibility of Foreign Affairs, and the Council retains authority over war and defence resources. See [Archonian Foreign Policy](/Galatonia/articles/archonian-foreign-policy/); [Archonian Strategic Interests](/Galatonia/articles/archonian-strategic-interests/).
 
 General Headquarters is accountable to the Matriarch Council through the Archon. The Council determines national defence policy, authorises war and approves military resources; GHQ provides professional advice and implements the resulting policy. Its authority derives from the constitutional institutions of the Sphere rather than the personal following of the Archon or the independent authority of any service branch.
 

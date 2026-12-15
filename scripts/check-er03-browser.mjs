@@ -24,6 +24,116 @@ async function serve(dir){
 }
 const baseline=await serve(process.argv[2]);const candidate=await serve('dist');
 const browser=await chromium.launch({headless:true});
+// Validate the one author-approved AS07.1 flagship insertion independently of the frozen EM07 corpus.
+const as07Record=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-1-foreign-policy.json'),'utf8'));
+const as07Flagship=as07Record.edits.find(e=>e.id==='archon-sphere');
+assert.equal(as07Flagship.changes.length,1);
+const as07Edit=as07Flagship.changes[0];
+assert.equal(as07Edit.before,'## International relations\n');
+assert.ok(as07Edit.after.startsWith(as07Edit.before));
+const as07Paragraph=as07Edit.after.slice(as07Edit.before.length).trim();
+assert.ok(as07Paragraph&&!as07Paragraph.includes('\n'),'one authorised paragraph');
+const as07Links=[...as07Paragraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(as07Links.map(l=>l[1]).sort(),as07Flagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const as07Text=as07Paragraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+// Astro's Markdown smart punctuation can render the single source apostrophe as U+2019.
+// Accept only that exact typographic substitution at the start of the approved paragraph;
+// do not normalise historical paragraphs or any other character, wording or link.
+assert.ok(as07Text.startsWith("The Sphere's foreign policy "));
+const approvedRenderedText=as07Text.replace("The Sphere's foreign policy ","The Sphere’s foreign policy ");
+const isAs07Text=text=>text===as07Text||text===approvedRenderedText;
+const secondRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-2-algonian-relations.json'),'utf8'));
+const secondFlagship=secondRecord.edits.find(e=>e.id==='archon-sphere');
+assert.equal(secondFlagship.changes.length,1);
+const secondEdit=secondFlagship.changes[0];
+assert.equal(secondEdit.before,'### Algonian Tri-City Kingdom\n');
+assert.ok(secondEdit.after.startsWith(secondEdit.before));
+const secondParagraph=secondEdit.after.slice(secondEdit.before.length).trim();
+assert.ok(secondParagraph&&!secondParagraph.includes('\n'));
+const secondLinks=[...secondParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(secondLinks.map(l=>l[1]).sort(),secondFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const secondText=secondParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+const thirdRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-3-loretician-rivalry.json'),'utf8'));
+const thirdFlagship=thirdRecord.edits.find(e=>e.id==='archon-sphere');
+assert.equal(thirdFlagship.changes.length,1);
+const thirdEdit=thirdFlagship.changes[0];
+assert.equal(thirdEdit.before,'### Loretician Empire\n');
+assert.ok(thirdEdit.after.startsWith(thirdEdit.before));
+const thirdParagraph=thirdEdit.after.slice(thirdEdit.before.length).trim();
+assert.ok(thirdParagraph&&!thirdParagraph.includes('\n'));
+const thirdLinks=[...thirdParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(thirdLinks.map(l=>l[1]).sort(),thirdFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const thirdText=thirdParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+const fourthRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-4-first-loretician-archon-war.json'),'utf8'));
+const fourthFlagship=fourthRecord.edits.find(e=>e.id==='archon-sphere');
+assert.equal(fourthFlagship.changes.length,1);
+const fourthEdit=fourthFlagship.changes[0];
+assert.equal(fourthEdit.before,'### First Loretician–Archon War\n');
+assert.ok(fourthEdit.after.startsWith(fourthEdit.before));
+const fourthParagraph=fourthEdit.after.slice(fourthEdit.before.length).trim();
+assert.ok(fourthParagraph&&!fourthParagraph.includes('\n'));
+const fourthLinks=[...fourthParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(fourthLinks.map(l=>l[1]).sort(),fourthFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const fourthText=fourthParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+const fifthRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-5-second-loretician-archon-war.json'),'utf8'));
+const fifthFlagship=fifthRecord.edits.find(e=>e.id==='archon-sphere');
+assert.equal(fifthFlagship.changes.length,1);
+const fifthEdit=fifthFlagship.changes[0];
+assert.equal(fifthEdit.before,'### Second Loretician–Archon War\n');
+assert.ok(fifthEdit.after.startsWith(fifthEdit.before));
+const fifthParagraph=fifthEdit.after.slice(fifthEdit.before.length).trim();
+assert.ok(fifthParagraph&&!fifthParagraph.includes('\n'));
+const fifthLinks=[...fifthParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(fifthLinks.map(l=>l[1]).sort(),fifthFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const fifthText=fifthParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+const sixthRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-6-misan-gnomish-dwarven-relations.json'),'utf8'));
+const sixthFlagship=sixthRecord.edits.find(e=>e.id==='archon-sphere');
+assert.equal(sixthFlagship.changes.length,1);
+const sixthEdit=sixthFlagship.changes[0];
+assert.equal(sixthEdit.before,'## International relations\n');
+assert.ok(sixthEdit.after.startsWith(sixthEdit.before));
+const sixthParagraph=sixthEdit.after.slice(sixthEdit.before.length).trim();
+assert.ok(sixthParagraph&&!sixthParagraph.includes('\n'));
+const sixthLinks=[...sixthParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(sixthLinks.map(l=>l[1]).sort(),sixthFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const sixthText=sixthParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+const seventhRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-7-mesomaic-relations.json'),'utf8'));
+const seventhFlagship=seventhRecord.edits.find(e=>e.id==='archon-sphere');
+assert.equal(seventhFlagship.changes.length,1);
+const seventhEdit=seventhFlagship.changes[0];
+assert.equal(seventhEdit.before,'### Misan Republic and Gnomish civilisation\n');
+assert.ok(seventhEdit.after.startsWith(seventhEdit.before));
+const seventhParagraph=seventhEdit.after.slice(seventhEdit.before.length).trim();
+assert.ok(seventhParagraph&&!seventhParagraph.includes('\n'));
+const seventhLinks=[...seventhParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(seventhLinks.map(l=>l[1]).sort(),seventhFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const seventhText=seventhParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+const eighthRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as07-8-contemporary-geopolitics.json'),'utf8'));
+const eighthFlagship=eighthRecord.edits.find(e=>e.id==='archon-sphere');
+assert.equal(eighthFlagship.changes.length,1);
+const eighthEdit=eighthFlagship.changes[0];
+assert.equal(eighthEdit.before,'### Modern Age\n');
+assert.ok(eighthEdit.after.startsWith(eighthEdit.before));
+const eighthParagraph=eighthEdit.after.slice(eighthEdit.before.length).trim();
+assert.ok(eighthParagraph&&!eighthParagraph.includes('\n'));
+const eighthLinks=[...eighthParagraph.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+assert.deepEqual(eighthLinks.map(l=>l[1]).sort(),eighthFlagship.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+const eighthText=eighthParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+// AS07.8 has exactly one source apostrophe, which Astro may render as U+2019.
+// Admit only this specific typographic substitution, never a general normalisation.
+assert.equal((eighthText.match(/'/g)||[]).length,1);
+assert.ok(eighthText.includes("The Sphere's military preparedness,"));
+const eighthRenderedText=eighthText.replace("The Sphere's military preparedness,","The Sphere’s military preparedness,");
+const isEighthText=text=>text===eighthText||text===eighthRenderedText;
+
+
+
+
+
+
+
+
+
 const rows=[];
 const em08Rows=[];
 const em08Inventory=provenanceInventory();
@@ -107,10 +217,33 @@ try{
    // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
    assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
-   assert.equal(y.paragraphs.length,120);
-   const remaining=y.paragraphs.map(p=>JSON.stringify(p));
+   assert.equal(y.paragraphs.length,120+8,'frozen EM07 paragraphs plus exact authorised AS07.1–8 insertions');
+   const candidates=y.paragraphs.filter(p=>isAs07Text(p.text));
+   assert.equal(candidates.length,1,'exact authorised rendered insertion; observed linked paragraphs: '+JSON.stringify(y.paragraphs.filter(p=>p.links.some(l=>as07Links.some(a=>a[1]===l[1])))));
+   assert.deepEqual(candidates[0].links,as07Links,'exact authorised inline link text, destinations and order');
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===secondText),[{text:secondText,links:secondLinks}],'exact AS07.2 rendered paragraph and links');
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===thirdText),[{text:thirdText,links:thirdLinks}],'exact AS07.3 rendered paragraph and links');
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===fourthText),[{text:fourthText,links:fourthLinks}],'exact AS07.4 rendered paragraph and links');
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===fifthText),[{text:fifthText,links:fifthLinks}],'exact AS07.5 rendered paragraph and links');
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===sixthText),[{text:sixthText,links:sixthLinks}],'exact AS07.6 rendered paragraph and links');
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===seventhText),[{text:seventhText,links:seventhLinks}],'exact AS07.7 rendered paragraph and links');
+   const eighthCandidates=y.paragraphs.filter(p=>isEighthText(p.text));
+   assert.equal(eighthCandidates.length,1,'exact AS07.8 rendered paragraph');
+   assert.deepEqual(eighthCandidates[0].links,eighthLinks,'exact AS07.8 inline link text, destinations and order');
+   const eighthPlacement=await b.evaluate(()=>{
+     const norm=s=>(s||'').replace(/\s+/g,' ').trim();
+     const headings=[...document.querySelectorAll('.prose h3')].filter(h=>norm(h.textContent)==='Modern Age');
+     if(headings.length!==1)return {error:'Modern Age heading count '+headings.length};
+     const p=headings[0].nextElementSibling;
+     if(!p||p.tagName!=='P')return {error:'expected paragraph immediately after Modern Age heading'};
+     return {text:norm(p.textContent),links:[...p.querySelectorAll('a')].map(n=>[norm(n.textContent),n.getAttribute('href')])};
+   });
+   assert.deepEqual(eighthPlacement,eighthCandidates[0],'exact AS07.8 insertion placement');
+   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText&&p.text!==thirdText&&p.text!==fourthText&&p.text!==fifthText&&p.text!==sixthText&&p.text!==seventhText&&!isEighthText(p.text));
+   assert.equal(frozenParagraphs.length,120);
+   const remaining=frozenParagraphs.map(p=>JSON.stringify(p));
    for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
-   assert.equal(remaining.length,y.paragraphs.length-x.paragraphs.length);
+   assert.equal(remaining.length,120-x.paragraphs.length);
    const expected=(await readFile(resolve('phase-viii/em07-approved-article.md'),'utf8')).split('\n').filter(l=>/^#{2,4} /.test(l)).map(l=>l.replace(/^#+ /,''));
    assert.deepEqual(y.headings.map(h=>h[1]),expected);
    for(const h of m.newHeadings)assert.ok(expected.includes(h),'EM03 heading retained '+h);
@@ -121,7 +254,107 @@ try{
    const cultureRefs=y.paragraphs.filter(p=>p.text.startsWith('Further information:')&&p.links.some(l=>l[1]==='/Galatonia/articles/archonian-cultural-traditions/'));
    assert.deepEqual(cultureRefs,[{text:'Further information: Archonian Cultural Traditions.',links:[['Archonian Cultural Traditions','/Galatonia/articles/archonian-cultural-traditions/']]}],'single cultural reference with exact punctuation and destination');
    for(const id of ['education-and-professional-life','intergenerational-relationships','regional-cultural-identities'])assert.ok(y.headings.some(h=>h[0]===id),'EM07 anchor '+id);
-   for(const key of ['facts','tables','related'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+   for(const key of ['facts','tables'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+   assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1]),...secondLinks.map(l=>l[1]),...thirdLinks.map(l=>l[1]),...fourthLinks.map(l=>l[1]),...fifthLinks.map(l=>l[1]),...sixthLinks.map(l=>l[1]),...seventhLinks.map(l=>l[1]),...eighthLinks.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
+  }else if(id==='third-arkos-civil-war'){
+   // AS07.2 explicitly authorises a single paragraph and reciprocal link in this pilot.
+   // Compare the entire original rendered body, original ordered paragraphs and all
+   // original structural properties; admit only the exact approved insertion.
+   const edit=secondRecord.edits.find(e=>e.id===id);
+   assert.equal(edit.changes.length,1);
+   const {before,after}=edit.changes[0];
+   assert.equal(before,'## Political background\n');
+   assert.ok(after.startsWith(before));
+   const insertion=after.slice(before.length).trim();
+   assert.ok(insertion&&!insertion.includes('\n'));
+   const links=[...insertion.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+   assert.deepEqual(links.map(l=>l[1]).sort(),edit.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+   const text=insertion.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===text),[{text,links}]);
+   assert.deepEqual(y.paragraphs.filter(p=>p.text!==text),x.paragraphs,'original ordered paragraphs and inline links');
+   const heading='Political background';
+   assert.equal(x.prose.split(heading).length,2);
+   assert.equal(y.prose,x.prose.replace(heading,heading+' '+text),'exact authorised insertion in complete rendered prose');
+   for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+   assert.deepEqual(y.related,[...x.related,...links.map(l=>l[1])].sort(),'original and authorised reciprocal destinations');
+  }else if(id==='archon-armed-forces'){
+   // Retain the original ordered paragraphs and full prose, admitting only both approved historical insertions.
+   const inserts=[];
+   for(const [record,expectedHeading] of [[fourthRecord,'### The Age of Gunpowder and the First Loretician–Archon War\n'],[fifthRecord,'### The Second Loretician–Archon War\n']]){
+     const edit=record.edits.find(e=>e.id===id);
+     assert.equal(edit.changes.length,1);
+     const {before,after}=edit.changes[0];
+     assert.equal(before,expectedHeading);
+     assert.ok(after.startsWith(before));
+     const insertion=after.slice(before.length).trim();
+     assert.ok(insertion&&!insertion.includes('\n'));
+     const links=[...insertion.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+     assert.deepEqual(links.map(l=>l[1]).sort(),edit.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+     const text=insertion.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+     assert.deepEqual(y.paragraphs.filter(p=>p.text===text),[{text,links}]);
+     const heading=before.trim().replace(/^#+ /,'');
+     inserts.push({text,links,heading,level:before.match(/^#+/)[0].length});
+   }
+   assert.deepEqual(y.paragraphs.filter(p=>!inserts.some(i=>i.text===p.text)),x.paragraphs,'all original ordered paragraphs and links');
+   // A heading's words can also occur in running prose. Locate actual heading
+   // elements, confirm the approved paragraph immediately follows its heading,
+   // and remove only those verified nodes from a detached clone before checking
+   // the entire remaining rendered prose against the immutable ER02 baseline.
+   const restored=await b.evaluate(inserts=>{
+     const norm=s=>(s||'').replace(/\s+/g,' ').trim();
+     const clone=document.querySelector('.prose').cloneNode(true);
+     const failures=[];
+     for(const item of inserts){
+       const nodes=[...clone.querySelectorAll('h'+item.level)].filter(n=>norm(n.textContent)===item.heading);
+       if(nodes.length!==1){failures.push('heading '+item.heading+' count '+nodes.length);continue;}
+       const p=nodes[0].nextElementSibling;
+       if(!p||p.tagName!=='P'||norm(p.textContent)!==item.text){failures.push('incorrect insertion placement at '+item.heading);continue;}
+       const links=[...p.querySelectorAll('a')].map(n=>[norm(n.textContent),n.getAttribute('href')]);
+       if(JSON.stringify(links)!==JSON.stringify(item.links)){failures.push('incorrect links at '+item.heading);continue;}
+       p.remove();
+     }
+     return {prose:norm(clone.textContent),failures};
+   },inserts);
+   assert.deepEqual(restored.failures,[],'exact authorised insertion placement and links');
+   assert.equal(restored.prose,x.prose,'complete original rendered prose retained');
+   for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+   assert.deepEqual(y.related,[...x.related,...inserts.flatMap(i=>i.links.map(l=>l[1]))].sort(),'original and authorised reciprocal destinations');
+  }else if(id==='misan-republic'){
+   // Preserve both exact authorised insertions and the entire original pilot.
+   const inserts=[];
+   for(const [record,expectedHeading,level] of [[sixthRecord,'### Archon Sphere\n',3],[eighthRecord,'## Contemporary civilisation\n',2]]){
+     const edit=record.edits.find(e=>e.id===id);
+     assert.equal(edit.changes.length,1);
+     const {before,after}=edit.changes[0];
+     assert.equal(before,expectedHeading);assert.ok(after.startsWith(before));
+     const insertion=after.slice(before.length).trim();
+     assert.ok(insertion&&!insertion.includes('\n'));
+     const links=[...insertion.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+     assert.deepEqual(links.map(l=>l[1]).sort(),edit.links.map(id=>'/Galatonia/articles/'+id+'/').sort());
+     const text=insertion.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace(/\s+/g,' ').trim();
+     assert.deepEqual(y.paragraphs.filter(p=>p.text===text),[{text,links}]);
+     inserts.push({text,links,heading:before.trim().replace(/^#+ /,''),level});
+   }
+   assert.deepEqual(y.paragraphs.filter(p=>!inserts.some(i=>i.text===p.text)),x.paragraphs,'all original ordered paragraphs and links');
+   const restored=await b.evaluate(inserts=>{
+     const norm=s=>(s||'').replace(/\s+/g,' ').trim();
+     const clone=document.querySelector('.prose').cloneNode(true);
+     const failures=[];
+     for(const item of inserts){
+       const nodes=[...clone.querySelectorAll('h'+item.level)].filter(n=>norm(n.textContent)===item.heading);
+       if(nodes.length!==1){failures.push('heading '+item.heading+' count '+nodes.length);continue;}
+       const p=nodes[0].nextElementSibling;
+       if(!p||p.tagName!=='P'||norm(p.textContent)!==item.text){failures.push('incorrect insertion placement at '+item.heading);continue;}
+       const actual=[...p.querySelectorAll('a')].map(n=>[norm(n.textContent),n.getAttribute('href')]);
+       if(JSON.stringify(actual)!==JSON.stringify(item.links)){failures.push('incorrect links');continue;}
+       p.remove();
+     }
+     return {prose:norm(clone.textContent),failures};
+   },inserts);
+   assert.deepEqual(restored.failures,[],'exact authorised insertion placement and links');
+   assert.equal(restored.prose,x.prose,'complete original rendered prose retained');
+   for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
+   assert.deepEqual(y.related,[...x.related,...inserts.flatMap(i=>i.links.map(l=>l[1]))].sort(),'original and authorised reciprocal destinations');
   }else{
    for(const key of ['prose','headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
   }

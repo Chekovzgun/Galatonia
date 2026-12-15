@@ -158,6 +158,41 @@ related:
   - archonian-international-trade
   - archonian-civilian-communications
   - archonian-urban-planning-and-development
+  - foreign-relations-of-the-archon-sphere
+  - archonian-foreign-policy
+  - archonian-strategic-interests
+  - archon-algonian-relations
+  - algonian-assistance-during-the-arkosian-revolution
+  - archon-algonian-commercial-and-industrial-relations
+  - archon-loretician-relations
+  - archon-loretician-frontier-disputes
+  - loretician-archon-arms-race
+  - post-war-archon-loretician-relations
+  - the-armed-peace
+  - military-institutions-of-the-first-loretician-archon-war
+  - industrial-and-administrative-legacy-of-the-first-loretician-archon-war
+  - trench-warfare-of-the-second-loretician-archon-war
+  - the-air-war-of-1616
+  - war-munition-bloc-intervention
+  - armistice-of-1620
+  - post-war-military-reform-and-continental-reconstruction
+  - archon-misan-relations
+  - archon-misan-commercial-and-riverine-relations
+  - archon-gnomish-relations
+  - archon-gnomish-technological-and-industrial-relations
+  - archon-dwarven-relations
+  - archon-dwarven-commercial-and-industrial-relations
+  - archon-mesomaic-relations
+  - archonian-maritime-commercial-access
+  - mesomaic-coastal-commerce
+  - archon-mesomaic-ideological-and-diplomatic-relations
+  - southern-continental-strategic-relations
+  - the-uneasy-peace
+  - the-mechanised-arms-race
+  - contemporary-geopolitics-of-the-known-world
+  - continental-industrial-interdependence
+  - intensification-of-strategic-competition
+  - regional-security-and-diplomatic-independence
 ---
 
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
@@ -222,6 +257,8 @@ Territorial disputes between the Sphere and the Loretician Empire in [1001–104
 
 ### First Loretician–Archon War
 
+The conflict followed [The Armed Peace](/Galatonia/articles/the-armed-peace/). General Isolde Landgaard led the Archon Armed Forces, recognising the importance of gunpowder rifles while retaining her belief in martial valour. The war accelerated changes in military administration and industrial supply. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/) and [Industrial and Administrative Legacy of the First Loretician–Archon War](/Galatonia/articles/industrial-and-administrative-legacy-of-the-first-loretician-archon-war/).
+
 The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 A.Di.) demonstrated the importance of industrial production, logistics and fortifications. Neither power secured a decisive victory, and a negotiated settlement ended the fighting in 1282 A.Di. The conflict prompted the establishment of the Directorate of State Intelligence as a separate civilian national security institution; its exact foundation date is not established. See [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/).
 
 ### Industrialisation
@@ -230,6 +267,8 @@ The [expansion of military manufacturing](/Galatonia/history/#event-141) in 1283
 
 ### Second Loretician–Archon War
 
+The immediate crisis concerned Serenity Valley, a disputed territory that had changed hands over generations. A Loretician outpost mysteriously disappeared, setting in motion the events that culminated in war. See [Trench Warfare of the Second Loretician–Archon War](/Galatonia/articles/trench-warfare-of-the-second-loretician-archon-war/); [The Air War of 1616 A.Di.](/Galatonia/articles/the-air-war-of-1616/); [The War Munition Bloc Intervention](/Galatonia/articles/war-munition-bloc-intervention/); [The Armistice of 1620 A.Di.](/Galatonia/articles/armistice-of-1620/); [Post-war Military Reform and Continental Reconstruction](/Galatonia/articles/post-war-military-reform-and-continental-reconstruction/).
+
 The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 1612 A.Di. Industrial capacity and transport became central to sustaining the conflict; the [Air War](/Galatonia/history/#event-170) of 1616 A.Di. accelerated aviation development. Archon's provisional arrangement with the War Munition Bloc did not make the entire Cradle a belligerent. The [armistice](/Galatonia/history/#event-174) of 1620 A.Di. ended the fighting without resolving the underlying rivalry. See [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/).
 
 ### Reconstruction and civilian mechanisation
@@ -237,6 +276,8 @@ The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 161
 During the [reconstruction of continental industry](/Galatonia/history/#event-175) (1621–1640 A.Di.), the former belligerents rebuilt infrastructure and reorganised their military establishments. Wartime innovations increasingly entered civilian production. The subsequent [expansion of civilian mechanisation](/Galatonia/history/#event-177) (1641–1665 A.Di.) and [expansion of aviation](/Galatonia/history/#event-180) (1666–1685 A.Di.) broadened the industrial and commercial applications of these technologies.
 
 ### Modern Age
+
+The Uneasy Peace of 1761 A.Di. reflects relative political continuity within a multipolar industrial order. The Sphere's military preparedness, commercial relationships and differentiated diplomacy coexist with unresolved historical rivalries. See [The Uneasy Peace](/Galatonia/articles/the-uneasy-peace/); [The Mechanised Arms Race](/Galatonia/articles/the-mechanised-arms-race/); [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [Continental Industrial Interdependence](/Galatonia/articles/continental-industrial-interdependence/); [The Intensification of Strategic Competition](/Galatonia/articles/intensification-of-strategic-competition/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 The [expansion of modern industry](/Galatonia/history/#event-184) in 1701–1720 A.Di. brought more widespread mass production, transport and communications across the known world. During the [uneasy continental peace](/Galatonia/history/#event-190) (1741–1750 A.Di.), the Sphere and its neighbours continued modernisation amid persistent industrial competition. [Strategic competition](/Galatonia/history/#event-195) intensified in 1756–1761 A.Di., with Archon and the Loretician Empire remaining wary of one another and Algonia retaining close relationships with the Sphere and Dwarven city-states.
 
@@ -300,13 +341,21 @@ The integrated system of [Archonian citizenship and legal identity](/Galatonia/a
 
 ## International relations
 
+Relations with Misan, Gnomish civilisation and the Dwarven city-states reflect distinct regional, technological and industrial interests. Misan is a pragmatic regional partner; technological cooperation with the Cradle coexists with ideological differences, while independent Dwarven cities maintain longstanding commercial and cultural ties. See [Archon–Misan Relations](/Galatonia/articles/archon-misan-relations/); [Archon–Misan Commercial and Riverine Relations](/Galatonia/articles/archon-misan-commercial-and-riverine-relations/); [Archon–Gnomish Relations](/Galatonia/articles/archon-gnomish-relations/); [Archon–Gnomish Technological and Industrial Relations](/Galatonia/articles/archon-gnomish-technological-and-industrial-relations/); [Archon–Dwarven Relations](/Galatonia/articles/archon-dwarven-relations/); [Archon–Dwarven Commercial and Industrial Relations](/Galatonia/articles/archon-dwarven-commercial-and-industrial-relations/).
+
+The Sphere's foreign policy is shaped by the protection of national sovereignty, continental stability and international commerce. Its diplomatic traditions reflect the political transformation of Arkos and the experience of prolonged rivalry with the Loretician Empire. The Matriarch Council determines national policy; the Archon represents the state, and Foreign Affairs conducts its professional diplomacy. See [Foreign Relations of the Archon Sphere](/Galatonia/articles/foreign-relations-of-the-archon-sphere/); [Archonian Foreign Policy](/Galatonia/articles/archonian-foreign-policy/); [Archonian Strategic Interests](/Galatonia/articles/archonian-strategic-interests/).
+
 Regulated open commerce supports independent domestic and foreign trade, subject to strategic safeguards and lawful foreign access. The Sphere remains landlocked. See [Archonian Domestic Commerce](/Galatonia/articles/archonian-domestic-commerce/); [Archonian International Trade](/Galatonia/articles/archonian-international-trade/).
 
 ### Algonian Tri-City Kingdom
 
+The bilateral relationship encompasses professional diplomacy and overland commerce alongside historical political solidarity. Each state retains independent sovereignty, and their differing policies towards Gnomish civilisation do not negate their friendship. See [Archon–Algonian Relations](/Galatonia/articles/archon-algonian-relations/); [Algonian Assistance during the Arkosian Revolution](/Galatonia/articles/algonian-assistance-during-the-arkosian-revolution/); [Archon–Algonian Commercial and Industrial Relations](/Galatonia/articles/archon-algonian-commercial-and-industrial-relations/).
+
 Algonia maintains close diplomatic relations with the Sphere. Their relationship is rooted partly in Algonian support for Human resistance movements during the Arkos period and assistance in securing improved political representation. It remains important to Algonian sovereignty.
 
 ### Loretician Empire
+
+The relationship combines enduring strategic rivalry with professional diplomacy and selective commercial engagement. Both states retain independent political institutions, and continued military preparedness does not make renewed war inevitable. See [Archon–Loretician Relations](/Galatonia/articles/archon-loretician-relations/); [Archon–Loretician Frontier Disputes](/Galatonia/articles/archon-loretician-frontier-disputes/); [Loretician–Archon Arms Race](/Galatonia/articles/loretician-archon-arms-race/); [Post-war Archon–Loretician Relations](/Galatonia/articles/post-war-archon-loretician-relations/).
 
 The Sphere and the [Loretician Empire](/Galatonia/articles/loretician-empire/) represent distinct traditions of Elven political development. Their rivalry involved [frontier disputes](/Galatonia/history/#event-126) and military competition, culminating in two wars.
 
@@ -317,6 +366,8 @@ The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 
 Historical relations with Dwarven communities contributed to the Sphere's sizeable Dwarven population. The [Dwarven city-states](/Galatonia/articles/dwarven-city-states/) retain a distinct and independent political identity.
 
 ### Misan Republic and Gnomish civilisation
+
+Pragmatic coexistence with the Mesomaic Matriarchy combines regulated maritime commerce with political differences and respect for territorial authority. Commercial access remains distinct from military access and sovereign ownership of coastal infrastructure. See [Archon–Mesomaic Relations](/Galatonia/articles/archon-mesomaic-relations/); [Archonian Maritime Commercial Access](/Galatonia/articles/archonian-maritime-commercial-access/); [Mesomaic Coastal Commerce](/Galatonia/articles/mesomaic-coastal-commerce/); [Archon–Mesomaic Ideological and Diplomatic Relations](/Galatonia/articles/archon-mesomaic-ideological-and-diplomatic-relations/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).
 
 The Sphere shares the central continental region with Misan and Gnomish civilisation. Their geographical proximity and differing political and technological traditions shape the regional political landscape.
 

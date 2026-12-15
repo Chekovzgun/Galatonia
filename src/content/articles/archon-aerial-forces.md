@@ -33,6 +33,7 @@ related:
   - archon-formation-honours
   - archon-named-military-formations
   - 14th-kestrel-squadron
+  - the-air-war-of-1616
 ---
 The **Archon Aerial Forces** are the aerial warfare branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for air defence, reconnaissance, aerial support and military transportation. Emerging from the early aviation experiments of the late sixteenth century A.Di., the service took shape during the Second Loretician–Archon War, particularly the Air War of 1616 A.Di. By 1762 A.Di., it operates a distinct fleet of propeller-driven aircraft drawing on the Sphere's hybrid Volume Engine tradition, supported by professional flying, engineering and ground personnel.
 
@@ -47,6 +48,8 @@ The [emergence of powered aviation](/Galatonia/history/#event-161) in 1551–157
 Military interest in aviation increased during the [mechanisation of military transport](/Galatonia/history/#event-163) of 1576–1600 A.Di. Early military aviation developed as an experimental and technical activity before acquiring a distinct administrative identity. The [Loretician–Archon arms race](/Galatonia/history/#event-165) of 1601–1611 A.Di. accelerated investment in aircraft and their supporting establishments.
 
 ### Second Loretician–Archon War
+
+The historical development of specialist aviation and the associated professional establishments is described in [The Air War of 1616 A.Di.](/Galatonia/articles/the-air-war-of-1616/).
 
 The [Air War](/Galatonia/history/#event-170) of 1616 A.Di. established reconnaissance, interception and bombing as important military aviation roles. The emergence of specialised fighter and bomber roles increased the need for trained aviation personnel, dedicated maintenance and an institutional approach to aircraft administration.
 

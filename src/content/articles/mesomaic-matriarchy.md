@@ -37,6 +37,13 @@ related:
   - military-institutions
   - mesomaic-military-institutions
   - mermaid-aquatic-military-equipment
+  - archon-mesomaic-relations
+  - mesomaic-coastal-commerce
+  - archon-mesomaic-ideological-and-diplomatic-relations
+  - southern-continental-strategic-relations
+  - contemporary-geopolitics-of-the-known-world
+  - continental-industrial-interdependence
+  - regional-security-and-diplomatic-independence
 ---
 The **Mesomaic Matriarchy** is the principal political entity of the [Oceanic Mermaids](/Galatonia/articles/oceanic-mermaids/), exercising authority over extensive maritime territories and conquered coastal regions of the Known World. Established in 318 A.Di. through the consolidation of formerly independent packs and maritime powers, it is governed by the Quintessa through a hierarchy of Hexadoras, Quadridoras and Matriarchs.
 
@@ -252,6 +259,8 @@ The [Church of the One-Eyed Serpent](/Galatonia/articles/church-of-the-one-eyed-
 
 ## International relations
 
+The Matriarchy maintains cautious diplomatic engagement and regulated commercial cooperation with the landlocked Sphere, while retaining authority over its established coastal and maritime territories. See [Archon–Mesomaic Relations](/Galatonia/articles/archon-mesomaic-relations/); [Mesomaic Coastal Commerce](/Galatonia/articles/mesomaic-coastal-commerce/); [Archon–Mesomaic Ideological and Diplomatic Relations](/Galatonia/articles/archon-mesomaic-ideological-and-diplomatic-relations/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).
+
 ### Thalassian Concord
 
 The Mesomaic Matriarchy and [Thalassian Concord](/Galatonia/articles/thalassian-concord/) represent distinct traditions of Mermaid political organisation.
@@ -265,6 +274,8 @@ Oceanic Mermaids are principally associated with maritime environments and River
 The historical relationship between [Algonia](/Galatonia/articles/algonian-tri-city-kingdom/) and the Mesomaic Matriarchy is shaped by the defeat and territorial losses of the League of Principalities.
 
 ## Contemporary significance
+
+The Doctrine of Established Waters and Deepwater Security Assessment reflect the Matriarchy's emphasis on established maritime territories and coastal buffers within the contemporary political order. See [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [Continental Industrial Interdependence](/Galatonia/articles/continental-industrial-interdependence/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 By 1762 A.Di., the Mesomaic Matriarchy remains a major maritime political power.
 

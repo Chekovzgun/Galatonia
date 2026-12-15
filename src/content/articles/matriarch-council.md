@@ -26,6 +26,8 @@ related:
   - archonian-public-prosecution-service
   - constitutional-rights-of-the-archon-sphere
   - archonian-public-finance
+  - archonian-foreign-policy
+  - archonian-international-agreements
 ---
 The **Matriarch Council** is the principal governing institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). Established with the successor state in 852 A.Di., it represents the constituent Elven, Human, Dwarven and Gnomish peoples through mixed territorial and community representation. Its composition must abide by strict racial ratios.
 
@@ -53,6 +55,8 @@ The [Archonian Electoral System](/Galatonia/articles/archonian-electoral-system/
 The requirement for strict racial ratios does not establish separate fixed racial quotas in the military or other public institutions. The [Archonian Constabulary](/Galatonia/articles/archonian-constabulary/) seeks balanced personnel representation, but its actual composition reflects recruitment and personnel distribution rather than the Council's fixed electoral ratios.
 
 ## Presiding office and responsibilities
+
+The Council determines foreign policy and authorises the public expenditure and legislation necessary to implement it. The Archon represents the state and coordinates execution; diplomatic officials negotiate within lawful authority. War authorisation remains a decision of the Council. See [Archonian Foreign Policy](/Galatonia/articles/archonian-foreign-policy/); [Archonian International Agreements](/Galatonia/articles/archonian-international-agreements/).
 
 The Archon, a female High Elf, presides over the Council. The Council authorises war and approves national defence resources; the Archon represents its authority without holding a military commission by virtue of her office. The Archon is elected by the Council with at least 80 affirmative votes from its 120 ordinary seats. She serves a renewable twelve-year term, limited to two consecutive terms. She presides, coordinates the execution of Council decisions and represents the state, but has no ordinary vote, casting vote or unilateral legislative veto. The Council retains legislative authority, approval of public expenditure and authorisation of war.
 

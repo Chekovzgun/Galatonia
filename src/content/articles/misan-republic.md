@@ -46,6 +46,11 @@ related:
   - artillery-of-the-known-world
   - military-transport-and-mechanisation
   - misan-military-equipment
+  - archon-misan-relations
+  - archon-misan-commercial-and-riverine-relations
+  - contemporary-geopolitics-of-the-known-world
+  - continental-industrial-interdependence
+  - regional-security-and-diplomatic-independence
 ---
 The **Misan Republic** is a riverine trading democracy in the western region of the Known World. [Established in 761 A.Di.](/Galatonia/history/#event-107) after the successful defence of the [Misantha River](/Galatonia/articles/misantha-river/) during the [Second Demonic Incursion](/Galatonia/history/#event-106) (751–760 A.Di.), it grew from Elven fishing settlements into a major commercial power. Its electorate chooses a governing political party, which selects council presiders and the Presider.
 
@@ -181,6 +186,8 @@ The Confluence Assembly provides a forum for negotiation among autonomous Matria
 
 ### Archon Sphere
 
+The Republic maintains a pragmatic regional partnership with the Sphere, combining commercial cooperation and independent political priorities. Riverine commerce remains subject to the jurisdiction of the respective authorities. See [Archon–Misan Relations](/Galatonia/articles/archon-misan-relations/); [Archon–Misan Commercial and Riverine Relations](/Galatonia/articles/archon-misan-commercial-and-riverine-relations/).
+
 The [Archon Sphere](/Galatonia/articles/archon-sphere/) lies east of the Misan Republic.
 
 Both civilisations possess Elven historical origins and significant associations with Paradisian Human communities, although their political institutions developed independently.
@@ -212,6 +219,8 @@ Their development reflects the mobility requirements associated with riverine te
 These mobile platforms form part of the Republic's [military equipment](/Galatonia/articles/misan-military-equipment/).
 
 ## Contemporary civilisation
+
+The Republic balances river commerce and republican autonomy against regional security concerns. Its relationships with independent Thalassian Matriarchies remain locally differentiated. See [Contemporary Geopolitics of the Known World](/Galatonia/articles/contemporary-geopolitics-of-the-known-world/); [Continental Industrial Interdependence](/Galatonia/articles/continental-industrial-interdependence/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
 
 By 1762 A.Di., the Misan Republic has existed for approximately 1,001 years.
 

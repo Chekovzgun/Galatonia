@@ -1,3 +1,4 @@
+import {phaseVIIIProduction,historicalSource,historicalBlob} from '../scripts/phase-viii-approved-snapshot.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -11,7 +12,7 @@ test('EM04 exact approved history, chronology and every EM03 passage retained',(
  assert.equal(git('hash-object',proposal),'cada6bcec8f415949ee53750ed6d2e5690f7f836');
  assert.equal(git('hash-object',ledger),'1d79db9111a4519b9208badf918babf435447c5e');
  assert.equal(git('hash-object',approved),'9be86adc2051b09f4cf4d4219be645361832c1d0');
- assert.equal(read(path),read('phase-viii/em07-approved-article.md'));
+ assert.equal(historicalSource(path),read('phase-viii/em07-approved-article.md'));
  const start=base.indexOf('## History\n\n'),end=base.indexOf('\n## Geography\n',start);
  assert.ok(start>=0&&end>start);
  assert.equal(base.slice(start+12,end).trim(),m.originalHistory.trim());
@@ -30,6 +31,16 @@ test('EM04 exact approved history, chronology and every EM03 passage retained',(
    const section=next.split('### '+a.heading+'\n\n')[1].split(/\n### /)[0];
    assert.ok(section.includes(a.prose),a.heading);
    for(const e of a.events){const actual=events.get(e.id);assert.equal(actual.date.label,e.date);assert.equal(actual.title,e.title);assert.equal(actual.description,e.description);assert.ok(a.prose.includes('/Galatonia/history/#'+e.id));}
-   for(const s of a.sources){assert.equal(git('hash-object',s.path),s.blob);assert.ok(read(s.path).includes(s.passage));}
+   for(const s of a.sources){
+     // EM04 records original historical provenance, not the later AS07.2–3 expansions.
+     // Keep the exact checksum at its frozen checkpoint, and require the cited passage in the live article too.
+     if(['src/content/articles/third-arkos-civil-war.md','src/content/articles/first-loretician-archon-war.md','src/content/articles/second-loretician-archon-war.md'].includes(s.path)){
+       assert.equal(historicalBlob(s.path),s.blob);
+       assert.ok(historicalSource(s.path).includes(s.passage));
+     }else{
+       assert.equal(git('hash-object',s.path),s.blob);
+     }
+     assert.ok(read(s.path).includes(s.passage),s.path+' original cited passage retained');
+   }
  }
 });

@@ -1,3 +1,4 @@
+import {phaseVIIIProduction,historicalSource,historicalBlob} from '../scripts/phase-viii-approved-snapshot.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -22,12 +23,12 @@ test('EM06 contextual roster, frozen source, no archive-only derivatives',()=>{
  const archon='src/content/articles/archon-sphere.md';
  const em06Base='0b448037aeee91d5e294a98e1c04dd38bdbfbc89';
  const git=(...args)=>execFileSync('git',args,{encoding:'utf8'});
- assert.equal(git('diff','--name-only',em06Base,'--','src/content/articles/','src/data/','public/','sources/').trim(),archon);
+ assert.equal(git('diff','--name-only',em06Base,phaseVIIIProduction,'--','src/content/articles/','src/data/','public/','sources/').trim(),archon);
  assert.equal(readFileSync('phase-viii/em04-approved-article.md','utf8'),git('show',em06Base+':'+archon));
  assert.equal(git('hash-object','phase-viii/em04-approved-article.md').trim(),'9be86adc2051b09f4cf4d4219be645361832c1d0');
  assert.equal(git('hash-object','phase-viii/em07-approved-article.md').trim(),'1975bac6e4607192782ed5b48e20666131fd29d0');
- assert.equal(git('hash-object',archon).trim(),'1975bac6e4607192782ed5b48e20666131fd29d0');
- assert.equal(readFileSync(archon,'utf8'),readFileSync('phase-viii/em07-approved-article.md','utf8'));
+ assert.equal(historicalBlob(archon),'1975bac6e4607192782ed5b48e20666131fd29d0');
+ assert.equal(historicalSource(archon),readFileSync('phase-viii/em07-approved-article.md','utf8'));
  // Artwork implementation, register and transport archives remain exactly as accepted at CI #454.
  assert.equal(git('diff','--name-only','cab9a3726b6e74df458d79a0dfbc5c8daa3bd907','--','src/lib/em06-artwork.mjs','src/components/ContextualArtwork.astro','phase-viii/Galatonia_EM06_Final_Display.zip','phase-viii/Galatonia_EM06_Phone_1.zip','phase-viii/Galatonia_EM06_Phone_2.zip','phase-viii/Galatonia_EM06_Phone_3_retry.zip').trim(),'');
  const assetRoute='src/pages/em06/[asset].webp.ts';
