@@ -363,7 +363,9 @@
         "archon-formation-honours",
         "archon-named-military-formations",
         "14th-kestrel-squadron",
-        "the-air-war-of-1616"
+        "the-air-war-of-1616",
+        "archon-defence-doctrine",
+        "archon-military-professional-thought"
       ],
       "workPackage": "E01 A05",
       "sources": [
@@ -396,6 +398,10 @@
         {
           "source": "Author additional decisions, AS07.5",
           "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        },
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
         }
       ],
       "withheld": [
@@ -429,7 +435,8 @@
         "6th-lockkeepers-flotilla",
         "archonian-inland-commerce",
         "archonian-maritime-commercial-access",
-        "southern-continental-strategic-relations"
+        "southern-continental-strategic-relations",
+        "archon-defence-doctrine"
       ],
       "workPackage": "E01 A06",
       "sources": [
@@ -452,6 +459,10 @@
         {
           "source": "Author approval of consolidated AS07.7 Option C",
           "decision": "Pragmatic coexistence and maritime interdependence: regulated commercial access subject to Mesomaic authority, cautious diplomacy and ideological differences over Human subordination; preserve landlocked geography, inland Maritime Forces and independent Algonian friendship. Five new codices and thirteen reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
         }
       ],
       "withheld": [
@@ -546,7 +557,9 @@
         "archon-enlisted-career-progression",
         "archon-officer-career-development",
         "archon-land-forces-training-establishments",
-        "samuel-tarson"
+        "samuel-tarson",
+        "archon-defence-doctrine",
+        "archon-military-professional-thought"
       ],
       "workPackage": "E01 A08",
       "sources": [
@@ -568,6 +581,10 @@
         {
           "source": "Author's delegated creative discretion",
           "decision": "Common recruit education, occupation-specific qualifications, leadership education, continuing development, professional assessment, administrative doctrinal review and service-level instructional responsibility."
+        },
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
         }
       ],
       "withheld": [
@@ -901,7 +918,9 @@
         "27th-assault-company",
         "garuda-rifles",
         "11th-rodrot-rifles",
-        "8th-colour-company"
+        "8th-colour-company",
+        "archon-defence-doctrine",
+        "archon-military-professional-thought"
       ],
       "workPackage": "AF02",
       "sources": [
@@ -912,6 +931,10 @@
         {
           "source": "Author-approved AF editorial direction and continuation",
           "decision": "Original historical encyclopaedic lead, clear section headings and readable narrative. No new personnel totals or military equipment models assigned."
+        },
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
         }
       ],
       "withheld": [
@@ -3382,7 +3405,8 @@
         "lorraine-voltrune",
         "samuel-tarson",
         "ferida-korilane",
-        "isabelle-terio"
+        "isabelle-terio",
+        "archon-military-professional-thought"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3393,6 +3417,10 @@
         {
           "source": "Delegated AF12 development",
           "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        },
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
         }
       ],
       "withheld": [
@@ -9157,7 +9185,8 @@
         "archonian-maritime-commercial-access",
         "southern-continental-strategic-relations",
         "intensification-of-strategic-competition",
-        "regional-security-and-diplomatic-independence"
+        "regional-security-and-diplomatic-independence",
+        "archon-defence-doctrine"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
@@ -9184,6 +9213,10 @@
         {
           "source": "Author approval of consolidated AS07.8 Option C",
           "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
+        },
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
         }
       ],
       "withheld": [
@@ -10119,6 +10152,59 @@
       "withheld": [
         "No new treaty, international organisation, formal alliance system, territorial settlement, peace conference or future historical event.",
         "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-defence-doctrine": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-land-forces",
+        "archon-maritime-forces",
+        "archon-aerial-forces",
+        "archon-infantry-doctrine",
+        "archon-military-training-and-education",
+        "archonian-strategic-interests",
+        "archon-military-professional-thought"
+      ],
+      "workPackage": "AS08.1 — Military doctrine and strategic philosophy",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        }
+      ],
+      "withheld": [
+        "No changes to organisation, grades, service contracts, racial integration, technical specifications, magical limits or constitutional authority.",
+        "No new dates of doctrinal adoption, fabricated quotations, publications, factions, campaigns or operational procedures.",
+        "No changes to chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-military-professional-thought": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-land-forces",
+        "archon-aerial-forces",
+        "archon-infantry-doctrine",
+        "archon-military-training-and-education",
+        "archon-military-historical-figures",
+        "archon-defence-doctrine"
+      ],
+      "workPackage": "AS08.1 — Military doctrine and strategic philosophy",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        }
+      ],
+      "withheld": [
+        "No changes to organisation, grades, service contracts, racial integration, technical specifications, magical limits or constitutional authority.",
+        "No new dates of doctrinal adoption, fabricated quotations, publications, factions, campaigns or operational procedures.",
+        "No changes to chronology, atlas, approved artwork or historical preservation records."
       ]
     }
   },
@@ -12686,6 +12772,34 @@
       "withheld": [
         "No new treaty, international organisation, formal alliance system, territorial settlement, peace conference or future historical event.",
         "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "AS08.1": {
+      "newArticles": [
+        "archon-defence-doctrine",
+        "archon-military-professional-thought"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-land-forces",
+        "archon-maritime-forces",
+        "archon-aerial-forces",
+        "archon-infantry-doctrine",
+        "archon-military-training-and-education",
+        "archon-military-historical-figures",
+        "archonian-strategic-interests"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        }
+      ],
+      "withheld": [
+        "No changes to organisation, grades, service contracts, racial integration, technical specifications, magical limits or constitutional authority.",
+        "No new dates of doctrinal adoption, fabricated quotations, publications, factions, campaigns or operational procedures.",
+        "No changes to chronology, atlas, approved artwork or historical preservation records."
       ]
     }
   }

@@ -4,7 +4,8 @@ import {readFileSync,readdirSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import GithubSlugger from 'github-slugger';
 import {artworkByArticle} from '../src/lib/em06-public-artwork.mjs';
-const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const acceptedAS078='0acdc12f39e79e2f600e38ed7c1fe6b0796e3f32';
+const read=p=>execFileSync('git',['show',acceptedAS078+':'+p],{encoding:'utf8',maxBuffer:20*1024*1024});
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:20*1024*1024});
 const record=JSON.parse(read('sources/editorial/phase-6-as07-8-contemporary-geopolitics.json'));
 const baseline='1ca31049fcbf87ee1383855233e43e6e9adafb54';
@@ -15,8 +16,8 @@ test('AS07.8 exact approved additive edits, immutable AS07.7 checkpoint and artw
  assert.deepEqual(record.newArticles,["the-uneasy-peace","the-mechanised-arms-race","contemporary-geopolitics-of-the-known-world","continental-industrial-interdependence","intensification-of-strategic-competition","regional-security-and-diplomatic-independence"]);
  assert.deepEqual(record.revisedArticles,["archon-sphere","galatonia-in-1762","nations-and-civilisations","loretician-empire","misan-republic","algonian-tri-city-kingdom","cradle-parliament","dwarven-city-states","council-of-city-elders","mesomaic-matriarchy","thalassian-concord","foreign-relations-of-the-archon-sphere","archonian-foreign-policy","archonian-strategic-interests","industrial-development-and-technical-exchange"]);
  assert.equal(read('sources/editorial/phase-6-as07-7-mesomaic-relations.json'),historical('sources/editorial/phase-6-as07-7-mesomaic-relations.json'),'AS07.7 approval record immutable');
- assert.deepEqual(git('diff','--name-only',baseline,'--').trim().split('\n').sort(),record.allowedPaths.slice().sort());
- assert.equal(readdirSync(new URL('../src/content/articles/',import.meta.url)).filter(p=>p.endsWith('.md')).length,472);
+ assert.deepEqual(git('diff','--name-only',baseline,acceptedAS078,'--').trim().split('\n').sort(),record.allowedPaths.slice().sort());
+ assert.equal(git('ls-tree','-r','--name-only',acceptedAS078,'src/content/articles/').split('\n').filter(p=>p.endsWith('.md')).length,472);
  const ledger=JSON.parse(historical('sources/editorial/expansion-ledger.json'));
  const headings=s=>s.split('\n').filter(l=>/^#{2,4} /.test(l));
  for(const id of record.newArticles){const source=read(path(id));assert.equal(source,record.newSources[id]);assert.match(source,/^status: canon$/m);assert.doesNotMatch(source,/remains? unspecified|not yet established|future development|author approval|requires separate historical treatment/i);const related=source.match(/\nrelated:\n((?:  - [^\n]+\n)+)/)[1].trimEnd().split('\n').map(l=>l.slice(4));const section=source.match(/^section: (.+)$/m)[1];ledger.articles[id]={section,status:'canon',related,workPackage:'AS07.8 — Contemporary geopolitics and the Uneasy Peace',sources:record.authorDecisions,withheld:record.withheld};for(const r of related)assert.ok(read(path(r)).includes('/Galatonia/articles/'+id+'/'));}

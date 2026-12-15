@@ -68,6 +68,8 @@ related:
   - war-munition-bloc-intervention
   - origins-of-continental-armoured-warfare
   - post-war-military-reform-and-continental-reconstruction
+  - archon-defence-doctrine
+  - archon-military-professional-thought
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
@@ -76,6 +78,8 @@ Founded in 852 A.Di. after the Third Arkos Civil War, the Armed Forces brought t
 In 1762 A.Di., the AAF remain a professional volunteer force open to the Sphere's Elven, Human, Dwarven and Gnomish populations. Infantry forms the core of the land service, supported by specialist formations, while the aerial and inland maritime services protect and sustain the Sphere in their respective domains.
 
 ## Mission and responsibilities
+
+National defence combines constitutional accountability, professional preparedness, the infantry-first tradition of the land service and cooperation among distinct professional establishments. Historical military thought informs institutional learning without independently superseding established doctrine. See [Archon Defence Doctrine](/Galatonia/articles/archon-defence-doctrine/); [Archon Military Professional Thought](/Galatonia/articles/archon-military-professional-thought/).
 
 The Armed Forces serve the Sphere as a whole. Their responsibilities encompass land defence, air defence and reconnaissance, military transportation, inland-waterway security and support for land operations. General Headquarters coordinates the services under the authority of the Matriarch Council.
 

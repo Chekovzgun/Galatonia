@@ -22,6 +22,7 @@ related:
   - southern-continental-strategic-relations
   - intensification-of-strategic-competition
   - regional-security-and-diplomatic-independence
+  - archon-defence-doctrine
 ---
 The Archon Sphere's strategic interests arise from its central continental position, its industrial economy and its historical relationships. Its government seeks to preserve political autonomy without withdrawing from international commerce.
 
@@ -47,6 +48,8 @@ Western commerce and diversified industrial relationships with Gnomish enterpris
 Predictable southern relations and regulated maritime commerce complement national sovereignty without establishing a claim to coastal territory. See [Archonian Maritime Commercial Access](/Galatonia/articles/archonian-maritime-commercial-access/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).
 
 The Sphere's strategic interests reflect the continuing competition of continental powers, the importance of international commercial relationships and the independence of neighbouring political authorities. See [The Intensification of Strategic Competition](/Galatonia/articles/intensification-of-strategic-competition/); [Regional Security and Diplomatic Independence](/Galatonia/articles/regional-security-and-diplomatic-independence/).
+
+National preparedness rests upon constitutional defence, professional competence, sustainable modernisation and coordination among the three military services. See [Archon Defence Doctrine](/Galatonia/articles/archon-defence-doctrine/).
 
 ## Related context
 

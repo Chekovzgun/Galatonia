@@ -21,6 +21,7 @@ related:
   - samuel-tarson
   - ferida-korilane
   - isabelle-terio
+  - archon-military-professional-thought
 ---
 The **distinguished personnel of the Archon Armed Forces** include officers, enlisted personnel and civilian contributors whose work is remembered in the military's historical records. Professional achievement encompasses command, administration, technical education, aviation, inland maritime service and the preservation of life.
 
@@ -44,5 +45,7 @@ The collection distinguishes civilian contributors from commissioned and enliste
 See [Characters and Historical Figures](/Galatonia/articles/characters-and-historical-figures/) for the wider biographical collection and [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) for the history of the military.
 
 ## Foundational military reconstruction
+
+The contributions of military personnel to constitutional reconstruction, professional education, administration and technical development form a distinct part of the intellectual history of the Armed Forces. See [Archon Military Professional Thought](/Galatonia/articles/archon-military-professional-thought/).
 
 [Isabelle Terio](/Galatonia/articles/isabelle-terio/) served as a Human Sergeant in the Garuda Imperial Formations, became a prominent Browncoat leader and subsequently contributed as an officer to the reconstruction of the Archon Armed Forces. Her lifetime, commissioned rank and precise appointments remain unspecified.

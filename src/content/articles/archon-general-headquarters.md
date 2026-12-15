@@ -44,6 +44,8 @@ related:
   - archonian-public-finance
   - archonian-foreign-policy
   - archonian-strategic-interests
+  - archon-defence-doctrine
+  - archon-military-professional-thought
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -97,6 +99,8 @@ General Headquarters administers military judicial resources under [Archonian mi
 The regular Armed Forces recruit through voluntary contractual service. Enlisted personnel and officers undertake initial five-year bonds; enlisted personnel may seek further contracts after completing their obligations. Military-sponsored education completed by direct-entry officers adds three years to their service bond. GHQ maintains common personnel and institutional training standards, including those governing the [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/), while service authorities administer branch-specific requirements. See [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/) for the associated service and welfare arrangements.
 
 ## Institutional education and doctrinal review
+
+Common doctrinal principles unite the services within the constitutional defence framework. Professional criticism and historical experience contribute to institutional learning through the established review responsibilities of GHQ. See [Archon Defence Doctrine](/Galatonia/articles/archon-defence-doctrine/); [Archon Military Professional Thought](/Galatonia/articles/archon-military-professional-thought/).
 
 GHQ maintains common standards of recruit education, professional qualifications, leadership preparation and continuing military education. Branch authorities administer their own instructional establishments and identify occupational requirements. GHQ reviews institutional experience and educational deficiencies, coordinating revisions to common standards and doctrine with the services. The [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) system distinguishes professional preparation from military grade and appointment.
 

@@ -21,6 +21,8 @@ related:
   - archon-officer-career-development
   - archon-land-forces-training-establishments
   - samuel-tarson
+  - archon-defence-doctrine
+  - archon-military-professional-thought
 ---
 **Archon military training and education** comprises the institutions and professional standards through which the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) prepare personnel for military service. The system combines common military education, branch-specific qualifications and continuing professional development. [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) oversees institutional standards and doctrine, while the individual services administer preparation for their professional occupations.
 
@@ -83,6 +85,8 @@ Professional education continues throughout service. Personnel maintain occupati
 Military-sponsored education contributes to professional retention and allows personnel to develop expertise beyond their initial appointments. The completion of education or a service contract remains distinct from eligibility for promotion and appointment.
 
 ## Doctrine and institutional learning
+
+Common defence principles, historical military thought and continuing professional debate inform education within the established institutional review framework. See [Archon Defence Doctrine](/Galatonia/articles/archon-defence-doctrine/); [Archon Military Professional Thought](/Galatonia/articles/archon-military-professional-thought/).
 
 GHQ maintains responsibility for military doctrine and institutional training. Service authorities contribute professional experience and identify deficiencies in existing educational standards. Institutional reviews draw upon historical experience, reports from service establishments, equipment assessments and the results of training.
 

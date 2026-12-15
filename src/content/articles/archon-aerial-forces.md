@@ -34,6 +34,8 @@ related:
   - archon-named-military-formations
   - 14th-kestrel-squadron
   - the-air-war-of-1616
+  - archon-defence-doctrine
+  - archon-military-professional-thought
 ---
 The **Archon Aerial Forces** are the aerial warfare branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for air defence, reconnaissance, aerial support and military transportation. Emerging from the early aviation experiments of the late sixteenth century A.Di., the service took shape during the Second Loretician–Archon War, particularly the Air War of 1616 A.Di. By 1762 A.Di., it operates a distinct fleet of propeller-driven aircraft drawing on the Sphere's hybrid Volume Engine tradition, supported by professional flying, engineering and ground personnel.
 
@@ -133,6 +135,8 @@ Aviation facilities also require communications, medical services and training i
 The aviation establishments form part of the wider [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). Their professional and technical requirements remain distinct from the standard infantry battalion establishment.
 
 ## Relationship with General Headquarters
+
+Aviation contributes to national defence through a distinct professional establishment whose flying personnel and ground specialists share responsibility for institutional readiness. See [Archon Defence Doctrine](/Galatonia/articles/archon-defence-doctrine/); [Archon Military Professional Thought](/Galatonia/articles/archon-military-professional-thought/).
 
 The service's professional leadership administers aviation establishments and advises GHQ on aviation requirements. GHQ retains national responsibility for defence policy implementation, procurement oversight, institutional training, mobilisation and coordination between branches. Senior appointments follow the military's common assessment and constitutional approval arrangements.
 
