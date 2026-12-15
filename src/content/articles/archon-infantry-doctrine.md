@@ -30,6 +30,8 @@ related:
   - ferida-korilane
   - archon-defence-doctrine
   - archon-military-professional-thought
+  - archon-land-forces-professional-culture
+  - archon-infantry-service-culture
 ---
 **Archon infantry doctrine** is the established infantry tradition of the [Archon Sphere](/Galatonia/articles/archon-sphere/), characterised by the complementary principles of sustained firepower and manoeuvre. Its organisational identity rests upon the platoon as the smallest formal tactical unit and the division of responsibilities between Riflemen Teams and Heavy Gun Teams.
 
@@ -60,6 +62,8 @@ The indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-veh
 Specialised weapon-platform platoons retain a Riflemen Team component alongside their vehicle organisation. Their typical platoon comprises two vehicle teams of three vehicles each, for a total of six vehicles. Their Lieutenant is assigned to the leading vehicle, while their Platoon Sergeant or Executive Officer is assigned to the Riflemen Team. This organisation is distinct from that of a standard infantry platoon.
 
 ## Institutional context
+
+The institutional importance of infantry is accompanied by professional traditions of reliability, discipline and collective responsibility within the common land establishment. See [Archon Land Forces Professional Culture](/Galatonia/articles/archon-land-forces-professional-culture/); [Archon Infantry Service Culture](/Galatonia/articles/archon-infantry-service-culture/).
 
 Infantry doctrine falls within the wider doctrinal responsibilities of [Archon General Headquarters](/Galatonia/articles/archon-general-headquarters/). Its organisational expression belongs to the land branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
 

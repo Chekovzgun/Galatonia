@@ -73,6 +73,7 @@ related:
   - archon-recruit-integration-and-military-education
   - archon-military-instructional-personnel
   - archon-professional-military-development
+  - archon-land-forces-professional-culture
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
@@ -211,6 +212,8 @@ During wartime, GHQ may reassign staff to Field Army Headquarters while retainin
 *Further information: [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/)*
 
 #### Institutional character
+
+Land service combines a common military identity with distinct professional traditions among its formations and occupations. Infantry heritage remains central without diminishing specialist competence. See [Archon Land Forces Professional Culture](/Galatonia/articles/archon-land-forces-professional-culture/).
 
 Infantry has formed the core of the land service since before the Age of Gunpowder. Specialised battalions and permanent support establishments supplement it; branch administration and field command remain distinct.
 

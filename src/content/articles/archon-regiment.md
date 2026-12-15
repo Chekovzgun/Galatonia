@@ -24,6 +24,9 @@ related:
   - archon-armoured-battalion
   - archon-artillery-battalion
   - archon-land-forces
+  - archon-land-forces-professional-culture
+  - archon-regimental-identity-and-formation-communities
+  - archon-armour-and-artillery-professional-culture
 ---
 The **Archon Regiment** is a permanent land-force formation of the [Archon Sphere](/Galatonia/articles/archon-sphere/). The typical regiment comprises three infantry battalions and two specialised battalions, with the specialised formations augmenting the infantry-heavy regimental structure.
 
@@ -93,5 +96,7 @@ An [Archon Division](/Galatonia/articles/archon-division/) comprises four princi
 See [Military Institutions of the Known World](/Galatonia/articles/military-institutions/) for the wider institutional collection.
 
 ## Historical context
+
+Regimental identity connects professional experience and collective heritage while retaining the distinct occupational responsibilities of infantry and specialist formations. See [Archon Land Forces Professional Culture](/Galatonia/articles/archon-land-forces-professional-culture/); [Archon Regimental Identity and Formation Communities](/Galatonia/articles/archon-regimental-identity-and-formation-communities/); [Archon Armour and Artillery Professional Culture](/Galatonia/articles/archon-armour-and-artillery-professional-culture/).
 
 The [First Loretician–Archon War](/Galatonia/history/#event-140), [Second Loretician–Archon War](/Galatonia/history/#event-167) and subsequent military modernisation provide general context for the development of the contemporary regimental organisation. The precise adoption date of the typical five-battalion regiment remains unknown.

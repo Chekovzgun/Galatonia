@@ -796,7 +796,8 @@
         "archon-infantry-battalion",
         "military-institutions",
         "archon-artillery-battalion",
-        "ferida-korilane"
+        "ferida-korilane",
+        "archon-armour-and-artillery-professional-culture"
       ],
       "workPackage": "E01 A09.2-battalion-framework",
       "sources": [
@@ -815,6 +816,10 @@
         {
           "source": "A09.2 personnel planning under delegated author discretion",
           "decision": "Reference administrative personnel establishments: armoured 750, artillery 676. These are conditional planning complements and not vehicle/gun-specific requirements."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -834,7 +839,8 @@
         "ka63-yukon-field-artillery-pattern-1608",
         "ka81-tebetlin-heavy-field-gun",
         "ka116-swindon-long-range-artillery-platform",
-        "ka204-stonebell"
+        "ka204-stonebell",
+        "archon-armour-and-artillery-professional-culture"
       ],
       "workPackage": "E01 A09.2-battalion-framework",
       "sources": [
@@ -853,6 +859,10 @@
         {
           "source": "A09.2 personnel planning under delegated author discretion",
           "decision": "Reference administrative personnel establishments: armoured 750, artillery 676. These are conditional planning complements and not vehicle/gun-specific requirements."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -945,7 +955,11 @@
         "11th-rodrot-rifles",
         "8th-colour-company",
         "archon-defence-doctrine",
-        "archon-military-professional-thought"
+        "archon-military-professional-thought",
+        "archon-land-forces-professional-culture",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-infantry-service-culture",
+        "archon-armour-and-artillery-professional-culture"
       ],
       "workPackage": "AF02",
       "sources": [
@@ -960,6 +974,10 @@
         {
           "source": "Author approval of consolidated AS08.1 Option C",
           "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -2633,7 +2651,8 @@
         "11th-rodrot-rifles",
         "8th-colour-company",
         "14th-kestrel-squadron",
-        "6th-lockkeepers-flotilla"
+        "6th-lockkeepers-flotilla",
+        "archon-regimental-identity-and-formation-communities"
       ],
       "workPackage": "AF09 — honours and distinctions",
       "sources": [
@@ -2644,6 +2663,10 @@
         {
           "source": "Delegated AF09 development",
           "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -2676,7 +2699,8 @@
         "9th-embercrest-division",
         "ii-crownshield-corps",
         "5th-skylark-aviation-group",
-        "3rd-stillwater-command"
+        "3rd-stillwater-command",
+        "archon-regimental-identity-and-formation-communities"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2687,6 +2711,10 @@
         {
           "source": "Delegated AF10 development; master chronology and reference organisation",
           "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -2702,7 +2730,9 @@
         "archon-land-forces",
         "archon-infantry-company",
         "archon-formation-honours",
-        "19th-valour-battalion"
+        "19th-valour-battalion",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-infantry-service-culture"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2713,6 +2743,10 @@
         {
           "source": "Delegated AF10 development; master chronology and reference organisation",
           "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -2764,7 +2798,9 @@
         "archon-infantry-company",
         "archon-formation-honours",
         "archon-enlisted-career-progression",
-        "34th-alder-battalion"
+        "34th-alder-battalion",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-infantry-service-culture"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2775,6 +2811,10 @@
         {
           "source": "Delegated AF10 development; master chronology and reference organisation",
           "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -2790,7 +2830,9 @@
         "archon-infantry-company",
         "archon-formation-honours",
         "archon-military-identity-and-traditions",
-        "19th-valour-battalion"
+        "19th-valour-battalion",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-infantry-service-culture"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2801,6 +2843,10 @@
         {
           "source": "Delegated AF10 development; master chronology and reference organisation",
           "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -10349,6 +10395,103 @@
         "No new training durations, compulsory service periods, fixed racial quotas, qualification titles, academy admission thresholds or operational training procedures.",
         "No changes to ranks, service bonds, constitutional authority, established physiology or approved artwork, atlas and chronology."
       ]
+    },
+    "archon-land-forces-professional-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-land-forces",
+        "archon-infantry-doctrine",
+        "archon-regiment",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-infantry-service-culture",
+        "archon-armour-and-artillery-professional-culture"
+      ],
+      "workPackage": "AS08.3 — Land Forces and formation culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        }
+      ],
+      "withheld": [
+        "No new formations, equipment models, personnel strengths, ranks, formal honours, mottos, campaigns or operational procedures.",
+        "No changes to infantry-first doctrine, institutional authority, established historical passages, chronology, atlas or artwork."
+      ]
+    },
+    "archon-regimental-identity-and-formation-communities": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-land-forces",
+        "archon-regiment",
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "27th-assault-company",
+        "11th-rodrot-rifles",
+        "8th-colour-company",
+        "archon-land-forces-professional-culture",
+        "archon-infantry-service-culture"
+      ],
+      "workPackage": "AS08.3 — Land Forces and formation culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        }
+      ],
+      "withheld": [
+        "No new formations, equipment models, personnel strengths, ranks, formal honours, mottos, campaigns or operational procedures.",
+        "No changes to infantry-first doctrine, institutional authority, established historical passages, chronology, atlas or artwork."
+      ]
+    },
+    "archon-infantry-service-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-land-forces",
+        "archon-infantry-doctrine",
+        "archon-infantry-battalion",
+        "27th-assault-company",
+        "11th-rodrot-rifles",
+        "8th-colour-company",
+        "archon-land-forces-professional-culture",
+        "archon-regimental-identity-and-formation-communities"
+      ],
+      "workPackage": "AS08.3 — Land Forces and formation culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        }
+      ],
+      "withheld": [
+        "No new formations, equipment models, personnel strengths, ranks, formal honours, mottos, campaigns or operational procedures.",
+        "No changes to infantry-first doctrine, institutional authority, established historical passages, chronology, atlas or artwork."
+      ]
+    },
+    "archon-armour-and-artillery-professional-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-land-forces",
+        "archon-regiment",
+        "archon-armoured-battalion",
+        "archon-artillery-battalion",
+        "archon-land-forces-professional-culture"
+      ],
+      "workPackage": "AS08.3 — Land Forces and formation culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        }
+      ],
+      "withheld": [
+        "No new formations, equipment models, personnel strengths, ranks, formal honours, mottos, campaigns or operational procedures.",
+        "No changes to infantry-first doctrine, institutional authority, established historical passages, chronology, atlas or artwork."
+      ]
     }
   },
   "workPackages": {
@@ -12973,6 +13116,38 @@
       "withheld": [
         "No new training durations, compulsory service periods, fixed racial quotas, qualification titles, academy admission thresholds or operational training procedures.",
         "No changes to ranks, service bonds, constitutional authority, established physiology or approved artwork, atlas and chronology."
+      ]
+    },
+    "AS08.3": {
+      "newArticles": [
+        "archon-land-forces-professional-culture",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-infantry-service-culture",
+        "archon-armour-and-artillery-professional-culture"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-land-forces",
+        "archon-infantry-doctrine",
+        "archon-regiment",
+        "archon-infantry-battalion",
+        "archon-armoured-battalion",
+        "archon-artillery-battalion",
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "27th-assault-company",
+        "11th-rodrot-rifles",
+        "8th-colour-company"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        }
+      ],
+      "withheld": [
+        "No new formations, equipment models, personnel strengths, ranks, formal honours, mottos, campaigns or operational procedures.",
+        "No changes to infantry-first doctrine, institutional authority, established historical passages, chronology, atlas or artwork."
       ]
     }
   }

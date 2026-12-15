@@ -20,6 +20,8 @@ related:
   - archon-infantry-company
   - archon-formation-honours
   - 19th-valour-battalion
+  - archon-regimental-identity-and-formation-communities
+  - archon-infantry-service-culture
 ---
 The **27th Assault Company**, informally known as the Garudas, is an infantry company of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). It traces its lineage to the [Garuda Rifles](/Galatonia/articles/garuda-rifles/), who served with distinction against the Loreticians during the musket era. Its traditional motto is *From Smoke, We Rise.*
 
@@ -30,6 +32,8 @@ The Garuda Rifles were established in 1258 A.Di., during the transition towards 
 In 1632 A.Di., following the [Second Loretician–Archon War](/Galatonia/history/#event-167) of 1612–1620 A.Di., the reorganised 27th Assault Company inherited the traditions and historical lineage of the Garuda Rifles. This date marks the adoption of the modern designation, not the beginning of the formation's heritage.
 
 ## Contemporary identity
+
+The preservation of Garuda heritage exemplifies formation continuity through organisational change and the transmission of infantry traditions. See [Archon Regimental Identity and Formation Communities](/Galatonia/articles/archon-regimental-identity-and-formation-communities/); [Archon Infantry Service Culture](/Galatonia/articles/archon-infantry-service-culture/).
 
 The company retains the Garuda name in informal usage and introduces new personnel to the history of its predecessor. Its assault designation is a historical and professional identity; it does not establish a separate universal company type or imply a distinct permanent personnel complement.
 

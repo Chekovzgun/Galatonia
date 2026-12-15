@@ -32,6 +32,7 @@ related:
   - ii-crownshield-corps
   - 5th-skylark-aviation-group
   - 3rd-stillwater-command
+  - archon-regimental-identity-and-formation-communities
 ---
 The **named formations of the Archon Armed Forces** possess individual histories and traditions within the common organisation of the three services. Numbered designations identify formations; traditional titles and inherited colours preserve aspects of their professional identity.
 
@@ -65,6 +66,8 @@ The **named formations of the Archon Armed Forces** possess individual histories
 This is a selected collection rather than a complete order of battle or an inventory of military personnel and equipment. Historical designations and lineage do not imply an uninterrupted establishment, an unchanged parent formation or identical organisation over time.
 
 ## Traditions and organisation
+
+The histories of named formations illustrate distinct professional communities within a common national military institution. See [Archon Regimental Identity and Formation Communities](/Galatonia/articles/archon-regimental-identity-and-formation-communities/).
 
 Named infantry companies belong to the common company organisation of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). Squadron and flotilla identities similarly coexist with the established organisation of the [Aerial Forces](/Galatonia/articles/archon-aerial-forces/) and [Maritime Forces](/Galatonia/articles/archon-maritime-forces/). Reference establishments do not constitute verified headcounts or inventories for named formations.
 

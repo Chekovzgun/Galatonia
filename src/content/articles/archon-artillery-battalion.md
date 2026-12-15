@@ -23,6 +23,7 @@ related:
   - ka81-tebetlin-heavy-field-gun
   - ka116-swindon-long-range-artillery-platform
   - ka204-stonebell
+  - archon-armour-and-artillery-professional-culture
 ---
 The **Archon Artillery Battalion** is a specialised formation of a principal [Archon Regiment](/Galatonia/articles/archon-regiment/). It administers the permanent artillery establishment of the regiment, distinct from the mortar and field gun elements of the standard Infantry Battalion's Combat Support Company.
 
@@ -55,6 +56,8 @@ The headquarters company administers personnel, communications, medical and othe
 Artillery Companies comprise headquarters elements and subordinate artillery platoons. The authorised equipment and personnel establishment depends upon the artillery category employed. The designation Artillery Company follows the Archon land-force formation nomenclature.
 
 ## Personnel and professional qualifications
+
+Artillery personnel maintain professional traditions associated with technical competence and responsibility for specialised equipment. See [Archon Armour and Artillery Professional Culture](/Galatonia/articles/archon-armour-and-artillery-professional-culture/).
 
 Artillery personnel possess qualifications suited to their equipment and responsibilities. Conventional equipment and magical components require distinct technical qualifications, while the common military personnel, medical and educational standards apply throughout the battalion.
 
