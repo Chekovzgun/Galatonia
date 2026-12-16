@@ -27,6 +27,10 @@ related:
   - archon-campaign-and-service-medals
   - lorraine-voltrune
   - archonian-military-justice
+  - archon-recruit-integration-and-military-education
+  - archon-professional-military-development
+  - archon-veterans-and-civilian-reintegration
+  - archon-veterans-welfare-and-service-recognition
 ---
 The **Archon military personnel and recruitment system** encompasses the professional service arrangements of the land, maritime and aerial branches of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). The regular establishment recruits volunteers through contractual service, offering remuneration, signing bonuses, educational opportunities and welfare benefits. Enlisted personnel and commissioned officers enter distinct professional career pathways within a common multiracial military institution.
 
@@ -65,6 +69,8 @@ Direct-entry officers may pursue further education under military sponsorship. C
 
 ## Professional preparation
 
+Recruitment brings personnel with differing professional ambitions into the common military establishment. Initial integration and continuing education connect contractual service with the development of individual competence. See [Archon Recruit Integration and Military Education](/Galatonia/articles/archon-recruit-integration-and-military-education/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
+
 The [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) framework distinguishes initial recruit education, occupational qualifications, leadership preparation and continuing professional development. The academy and direct-entry officer pathways belong to this wider system. Completion of a professional qualification is recorded separately from military grade, appointment and bonded service obligations.
 
 ## Career progression
@@ -100,6 +106,8 @@ Further detail on military recognition appears in [Archon Military Honours and D
 Personnel are required to obey lawful orders and refuse manifestly unlawful orders under [Archonian military justice](/Galatonia/articles/archonian-military-justice/). Rank does not confer immunity from criminal responsibility. Limited command discipline is distinct from serious service offences adjudicated by professional military courts.
 
 ## Completion of service
+
+The transition after contractual service involves professional qualifications, civilian employment and welfare considerations. See [Archon Veterans and Civilian Reintegration](/Galatonia/articles/archon-veterans-and-civilian-reintegration/) and [Archon Veterans’ Welfare and Service Recognition](/Galatonia/articles/archon-veterans-welfare-and-service-recognition/).
 
 The ordinary conclusion of a five-year enlisted contract provides personnel with a choice between leaving the regular military establishment and seeking a further contract. Officers likewise fulfil their applicable service obligations, including additional educational bonds where these apply. Personnel administration records the completion of obligations and processes subsequent service or release.
 

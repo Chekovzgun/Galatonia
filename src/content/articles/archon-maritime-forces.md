@@ -35,6 +35,10 @@ related:
   - archonian-inland-commerce
   - archonian-maritime-commercial-access
   - southern-continental-strategic-relations
+  - archon-defence-doctrine
+  - archon-maritime-forces-professional-culture
+  - archon-watercraft-personnel-and-crew-culture
+  - archon-maritime-shore-service-culture
 ---
 The **Archon Maritime Forces** are the inland-waterway service branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for military waterborne transportation, patrol, engineering support and the administration of inland military vessels. Descended from the waterborne capabilities of the Arkos Imperial Formations, the service developed alongside the reconstruction and industrialisation of the Archon military. By 1762 A.Di., its fleet consists of patrol craft, transports, tugs, barges and specialist engineering vessels, supported by permanent shore establishments under the national coordination of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).
 
@@ -119,6 +123,8 @@ See [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/
 
 ## Personnel
 
+The professional identity of the service encompasses stewardship of inland military watercraft, the occupational traditions of crews and the responsibilities of shore establishments. See [Archon Maritime Forces Professional Culture](/Galatonia/articles/archon-maritime-forces-professional-culture/); [Archon Watercraft Personnel and Crew Culture](/Galatonia/articles/archon-watercraft-personnel-and-crew-culture/); [Archon Maritime Shore Service Culture](/Galatonia/articles/archon-maritime-shore-service-culture/).
+
 The Maritime Forces participate in the common [Archon military personnel and recruitment system](/Galatonia/articles/archon-military-personnel-and-recruitment/). Academy or direct-entry officer preparation is distinct from the professional qualifications required for watercraft appointments.
 
 Watercraft crews, engineering and maintenance specialists, communications personnel, administrative staff and shore establishment personnel constitute distinct professional components of the service. Qualifications for watercraft duties are separate from military grade. Technical appointments require the professional qualifications appropriate to their responsibilities. The [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) framework provides common standards alongside the branch's own occupational instruction.
@@ -128,6 +134,8 @@ The service follows the common principles of racial equality, professional asses
 The inland shore establishments form part of the wider [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). Their professional responsibilities reflect the service's watercraft and facilities rather than the personnel structure of a land-force support company.
 
 ## Relationship with General Headquarters and other services
+
+Inland maritime service contributes to the common defence establishment through its distinct geographical responsibilities and professional qualifications. See [Archon Defence Doctrine](/Galatonia/articles/archon-defence-doctrine/).
 
 The service's professional leadership administers military watercraft and inland-waterway establishments under the common constitutional and administrative framework. GHQ coordinates its requirements with those of the land and aerial branches and retains responsibility for national defence administration, procurement oversight, training standards and mobilisation.
 

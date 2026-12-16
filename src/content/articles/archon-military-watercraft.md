@@ -23,6 +23,7 @@ related:
   - v-45-loadmere
   - v-53-crosswell
   - archon-maritime-flotillas-and-detachments
+  - archon-watercraft-personnel-and-crew-culture
 ---
 The **military watercraft of the Archon Sphere** comprise the inland vessels of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/). Their development extends from early mechanically propelled launches to the patrol, transport and engineering craft of 1762 A.Di. The landlocked geography of the Sphere has shaped this equipment collection, which is distinct from the ocean-going fleets of coastal civilisations.
 
@@ -49,6 +50,8 @@ Military watercraft receive the V designation, with numeric identifiers independ
 The vessel catalogue does not determine the complement of a [Maritime Flotilla or Detachment](/Galatonia/articles/archon-maritime-flotillas-and-detachments/).
 
 ## Manufacturing
+
+The variety of inland vessel types is reflected in the distinct qualifications and responsibilities of their personnel. See [Archon Watercraft Personnel and Crew Culture](/Galatonia/articles/archon-watercraft-personnel-and-crew-culture/).
 
 [Dunmere Riverworks](/Galatonia/articles/dunmere-riverworks/) is associated with the manufacture of the listed inland craft. Its industrial history illustrates the contribution of civilian working-boat manufacture to the Maritime Forces. It is a principal contractor, not an exclusive supplier. Conventional machinery remains the foundation of inland vessel manufacture; selected magical applications belong to the wider Archon engineering tradition.
 

@@ -20,6 +20,7 @@ related:
   - military-institutions
   - archon-artillery-battalion
   - ferida-korilane
+  - archon-armour-and-artillery-professional-culture
 ---
 The **Archon Armoured Battalion** is a specialised formation of a principal [Archon Regiment](/Galatonia/articles/archon-regiment/). It administers the indigenous [Archon armoured vehicle](/Galatonia/articles/archon-armoured-vehicles/) tradition within the infantry-heavy land establishment. Its permanent organisation distinguishes vehicle personnel, accompanying riflemen and supporting technical personnel. Its equipment belongs to the F designation of Archon military nomenclature. The core domestic Fa tanks are complemented by Fc tanks procured from other nations and Fx experimental vehicles retained in specialised service. The classification does not establish a uniform allocation of each category to every battalion. The prevalent infantry-support character of Archon armour is reflected in the widespread use of anti-personnel field guns and short-barrelled, short-range cannons on its fighting vehicles.
 
@@ -81,6 +82,8 @@ The Logistics and Technical Support Company comprises 24 headquarters personnel,
 These appointments are incorporated within the respective headquarters and platoon establishments rather than counted separately.
 
 ## Professional administration
+
+Vehicle personnel and technical specialists maintain a distinct professional identity within the common infantry-centred land establishment. See [Archon Armour and Artillery Professional Culture](/Galatonia/articles/archon-armour-and-artillery-professional-culture/).
 
 Vehicle and technical qualifications remain distinct from military grade. Battalion headquarters and technical support personnel maintain the records, professional standards and administrative requirements appropriate to equipment in service. The battalion personnel establishment varies with its authorised vehicle crew complements, accompanying riflemen and support establishments; it does not inherit the 1,118-person infantry battalion establishment.
 

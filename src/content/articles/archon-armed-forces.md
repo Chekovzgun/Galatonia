@@ -68,6 +68,23 @@ related:
   - war-munition-bloc-intervention
   - origins-of-continental-armoured-warfare
   - post-war-military-reform-and-continental-reconstruction
+  - archon-defence-doctrine
+  - archon-military-professional-thought
+  - archon-recruit-integration-and-military-education
+  - archon-military-instructional-personnel
+  - archon-professional-military-development
+  - archon-land-forces-professional-culture
+  - archon-maritime-forces-professional-culture
+  - archon-aerial-forces-professional-culture
+  - archon-military-logistics-and-sustainment-culture
+  - archon-military-engineering-and-technical-service-culture
+  - archon-military-medical-service-culture
+  - archon-military-service-life-and-barracks-communities
+  - archon-military-ceremonial-and-remembrance
+  - archon-military-symbols-and-formation-heritage
+  - archon-veterans-and-civilian-reintegration
+  - archon-veterans-welfare-and-service-recognition
+  - archon-veterans-communities-and-civilian-military-relations
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
@@ -76,6 +93,8 @@ Founded in 852 A.Di. after the Third Arkos Civil War, the Armed Forces brought t
 In 1762 A.Di., the AAF remain a professional volunteer force open to the Sphere's Elven, Human, Dwarven and Gnomish populations. Infantry forms the core of the land service, supported by specialist formations, while the aerial and inland maritime services protect and sustain the Sphere in their respective domains.
 
 ## Mission and responsibilities
+
+National defence combines constitutional accountability, professional preparedness, the infantry-first tradition of the land service and cooperation among distinct professional establishments. Historical military thought informs institutional learning without independently superseding established doctrine. See [Archon Defence Doctrine](/Galatonia/articles/archon-defence-doctrine/); [Archon Military Professional Thought](/Galatonia/articles/archon-military-professional-thought/).
 
 The Armed Forces serve the Sphere as a whole. Their responsibilities encompass land defence, air defence and reconnaissance, military transportation, inland-waterway security and support for land operations. General Headquarters coordinates the services under the authority of the Matriarch Council.
 
@@ -205,6 +224,8 @@ During wartime, GHQ may reassign staff to Field Army Headquarters while retainin
 
 #### Institutional character
 
+Land service combines a common military identity with distinct professional traditions among its formations and occupations. Infantry heritage remains central without diminishing specialist competence. See [Archon Land Forces Professional Culture](/Galatonia/articles/archon-land-forces-professional-culture/).
+
 Infantry has formed the core of the land service since before the Age of Gunpowder. Specialised battalions and permanent support establishments supplement it; branch administration and field command remain distinct.
 
 #### Formation hierarchy
@@ -266,6 +287,8 @@ Field Army Headquarters normally occupies a constituent corps' premises; its sta
 
 ### Maritime forces
 
+Inland maritime service possesses a distinct professional identity founded upon navigation, technical reliability and responsibility for vessels and personnel. See [Archon Maritime Forces Professional Culture](/Galatonia/articles/archon-maritime-forces-professional-culture/).
+
 *Main article: [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/)*
 
 The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) protect the Sphere's inland waterways. Mesomaic buffer territories and coastal possessions separate the landlocked Sphere from the ocean, so the service operates river patrol craft, transports, barges and engineering vessels rather than a fleet based in sovereign seaports.
@@ -276,6 +299,8 @@ Maritime Forces Headquarters administers the Waterway Commands, which coordinate
 
 ### Aerial forces
 
+The pioneering heritage of military aviation encompasses flying personnel and the technical and ground occupations upon which their service depends. See [Archon Aerial Forces Professional Culture](/Galatonia/articles/archon-aerial-forces-professional-culture/).
+
 *Main article: [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/)*
 
 The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) grew from the emergence of powered aviation in 1551–1575 A.Di. and the Air War of 1616 A.Di. Postwar consolidation created a separate aviation service. Its aircraft draw on the Archon hybrid propeller-driven Volume Engine tradition. Aerial Forces Headquarters oversees flights, squadrons and aviation groups; the reference squadron has three flights of three aircraft, although specialist formations vary. Separate air stations and instructional establishments support flying operations and training.
@@ -285,6 +310,8 @@ The service provides air defence, reconnaissance, aerial support, military trans
 ## Personnel
 
 ### Personnel and recruitment
+
+The professional relationship between the military and wider society extends beyond regular service through [veterans’ civilian reintegration](/Galatonia/articles/archon-veterans-and-civilian-reintegration/), [veterans’ welfare and service recognition](/Galatonia/articles/archon-veterans-welfare-and-service-recognition/) and [veterans’ communities and civilian–military relations](/Galatonia/articles/archon-veterans-communities-and-civilian-military-relations/). Completion of contractual obligations is distinct from civilian retirement, while prior military service does not confer civilian authority.
 
 *Main article: [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/)*
 
@@ -304,6 +331,8 @@ GHQ oversees personnel standards and officer suitability; service authorities ad
 Selection, occupational qualification and appointment are separate processes. Enlisted personnel may be considered for commissioned service through the appropriate professional selection process. Neither contract renewal nor educational attainment automatically confers promotion. Voluntary regular service is distinct from the constitutional arrangements for national mobilisation.
 
 ### Training and education
+
+Professional education connects the integration of new personnel with mentorship, specialist qualifications and continuing career development. Instructional responsibilities belong to the existing professional establishments. See [Archon Recruit Integration and Military Education](/Galatonia/articles/archon-recruit-integration-and-military-education/); [Archon Military Instructional Personnel](/Galatonia/articles/archon-military-instructional-personnel/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 *Main article: [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/)*
 
@@ -328,6 +357,8 @@ Enlisted infantry wear steel helmets, while officers' field uniform includes a f
 Under [Archonian military justice](/Galatonia/articles/archonian-military-justice/), military commanders exercise limited disciplinary authority over minor infractions, while professional military courts adjudicate serious service offences subject to independent civilian appellate and constitutional oversight. Commanders cannot dictate verdicts or independently impose criminal imprisonment.
 
 ## Military identity and traditions
+
+The military’s shared culture extends from [service life and barracks communities](/Galatonia/articles/archon-military-service-life-and-barracks-communities/) to [ceremonial and remembrance](/Galatonia/articles/archon-military-ceremonial-and-remembrance/) and the preservation of [military symbols and formation heritage](/Galatonia/articles/archon-military-symbols-and-formation-heritage/). These aspects of service connect everyday professional companionship with institutional continuity and the distinct traditions of formations.
 
 *Main article: [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/)*
 
@@ -362,6 +393,8 @@ The Archon Sphere also possesses an established aviation tradition, discussed in
 For the general industrial context, see [Science and Technology of the Known World](/Galatonia/articles/science-and-technology/).
 
 ## Military support institutions
+
+The professional cultures of military sustainment, technical service and medical personnel reflect the complementary responsibilities of the three branches. See [Archon Military Logistics and Sustainment Culture](/Galatonia/articles/archon-military-logistics-and-sustainment-culture/); [Archon Military Engineering and Technical Service Culture](/Galatonia/articles/archon-military-engineering-and-technical-service-culture/); [Archon Military Medical Service Culture](/Galatonia/articles/archon-military-medical-service-culture/).
 
 *Main article: [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/)*
 

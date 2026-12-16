@@ -16,6 +16,7 @@ related:
   - archon-general-headquarters
   - archon-maritime-flotillas-and-detachments
   - archon-river-stations
+  - archon-maritime-shore-service-culture
 ---
 The **Waterway Command** is a regional administrative formation of the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/). It coordinates the flotillas and River Stations associated with an assigned inland region. Its geographical responsibilities reflect the Sphere's landlocked position and do not extend by default into foreign waters.
 
@@ -24,6 +25,8 @@ The **Waterway Command** is a regional administrative formation of the [Archon M
 A Waterway Command is normally headed by a Lieutenant Colonel, assisted by a Major as executive officer and a Master Sergeant as senior enlisted adviser. Headquarters staff administer personnel, finance, professional standards, vessel records and liaison with other military establishments. The staff complement varies with the responsibilities of the command.
 
 ## Institutional relationships
+
+Regional administration sustains the distinct professional communities of vessel formations and inland shore establishments. See [Archon Maritime Shore Service Culture](/Galatonia/articles/archon-maritime-shore-service-culture/).
 
 [Flotillas](/Galatonia/articles/archon-maritime-flotillas-and-detachments/) administer their vessels and crews, while [River Stations](/Galatonia/articles/archon-river-stations/) administer inland facilities and common shore services. The Waterway Command coordinates their requirements without treating stations as vessel formations.
 

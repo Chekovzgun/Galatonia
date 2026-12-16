@@ -363,7 +363,12 @@
         "archon-formation-honours",
         "archon-named-military-formations",
         "14th-kestrel-squadron",
-        "the-air-war-of-1616"
+        "the-air-war-of-1616",
+        "archon-defence-doctrine",
+        "archon-military-professional-thought",
+        "archon-aerial-forces-professional-culture",
+        "archon-flying-personnel-and-squadron-culture",
+        "archon-aviation-engineering-and-ground-service-culture"
       ],
       "workPackage": "E01 A05",
       "sources": [
@@ -396,6 +401,14 @@
         {
           "source": "Author additional decisions, AS07.5",
           "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        },
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -429,7 +442,11 @@
         "6th-lockkeepers-flotilla",
         "archonian-inland-commerce",
         "archonian-maritime-commercial-access",
-        "southern-continental-strategic-relations"
+        "southern-continental-strategic-relations",
+        "archon-defence-doctrine",
+        "archon-maritime-forces-professional-culture",
+        "archon-watercraft-personnel-and-crew-culture",
+        "archon-maritime-shore-service-culture"
       ],
       "workPackage": "E01 A06",
       "sources": [
@@ -452,6 +469,14 @@
         {
           "source": "Author approval of consolidated AS07.7 Option C",
           "decision": "Pragmatic coexistence and maritime interdependence: regulated commercial access subject to Mesomaic authority, cautious diplomacy and ideological differences over Human subordination; preserve landlocked geography, inland Maritime Forces and independent Algonian friendship. Five new codices and thirteen reciprocal revisions."
+        },
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
         }
       ],
       "withheld": [
@@ -474,7 +499,11 @@
         "archon-military-honours-and-decorations",
         "archon-campaign-and-service-medals",
         "lorraine-voltrune",
-        "archonian-military-justice"
+        "archonian-military-justice",
+        "archon-recruit-integration-and-military-education",
+        "archon-professional-military-development",
+        "archon-veterans-and-civilian-reintegration",
+        "archon-veterans-welfare-and-service-recognition"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -493,6 +522,14 @@
         {
           "source": "Author approval, consolidated AS02.20 Option C",
           "decision": "Integrated military jurisdiction: Council establishes military law, GHQ administers judicial resources without interference, command handles minor discipline, professional military courts adjudicate serious service offences without citizen juries, ordinary civilian offences and constitutional disputes remain civilian, designated civilian appellate courts review military judgments. Concurrent jurisdiction resolved by law without duplicate criminal punishment. Approved seven sanction categories; command cannot independently impose criminal imprisonment or dictate verdicts. Presumption of innocence, representation, protection against coerced confessions and appeals retained. Lawful orders must be obeyed, manifestly unlawful orders refused; issuance may be an offence; rank confers no immunity. Deployed courts subject to law and constitutional protections, torture, arbitrary execution and slavery prohibited in war. Capital punishment policy not resolved."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -508,7 +545,9 @@
         "archon-military-ranks-and-uniforms",
         "archon-military-personnel-and-recruitment",
         "archon-officer-career-development",
-        "richvern"
+        "richvern",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -527,6 +566,10 @@
         {
           "source": "Author approval, consolidated AS04.2 regional identities and settlement catalogue",
           "decision": "Approve five regional cultural/economic identities and eleven named settlement entries, including existing Fornstein; canonise Rosenfeld's name, regional assignment and commemorative role; Richvern, Westmere and Stillbank as associated civilian settlements; Northgarde, Valdren, Eisenbruck, Velstara, Marenthal and Calden as new named settlements with approved regional roles. Settlement hierarchy is descriptive, not governmental. No exact populations, dates, administrative boundaries or coordinates inferred."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -546,7 +589,14 @@
         "archon-enlisted-career-progression",
         "archon-officer-career-development",
         "archon-land-forces-training-establishments",
-        "samuel-tarson"
+        "samuel-tarson",
+        "archon-defence-doctrine",
+        "archon-military-professional-thought",
+        "archon-recruit-integration-and-military-education",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture"
       ],
       "workPackage": "E01 A08",
       "sources": [
@@ -568,6 +618,18 @@
         {
           "source": "Author's delegated creative discretion",
           "decision": "Common recruit education, occupation-specific qualifications, leadership education, continuing development, professional assessment, administrative doctrinal review and service-level instructional responsibility."
+        },
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -589,7 +651,11 @@
         "archon-air-station-establishments",
         "archon-river-stations",
         "archon-industrial-supply",
-        "keldran-central-stores"
+        "keldran-central-stores",
+        "archon-military-logistics-and-sustainment-culture",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture",
+        "faith-healers-in-archon-military-service"
       ],
       "workPackage": "E01 A09",
       "sources": [
@@ -604,6 +670,10 @@
         {
           "source": "Author's delegated creative discretion",
           "decision": "Consolidated common support framework across three existing branches; distinct planning and implementation roles; no additional service branches."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -622,7 +692,8 @@
         "archon-armed-forces",
         "military-institutions",
         "archon-corps-sustainment-regiment",
-        "archon-specialised-support-battalions"
+        "archon-specialised-support-battalions",
+        "archon-military-logistics-and-sustainment-culture"
       ],
       "workPackage": "E01 A09.1",
       "sources": [
@@ -633,6 +704,10 @@
         {
           "source": "Current author instruction to complete deferred institutions and delegated discretion",
           "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -648,7 +723,8 @@
         "archon-armed-forces",
         "military-institutions",
         "archon-divisional-support-regiment",
-        "archon-specialised-support-battalions"
+        "archon-specialised-support-battalions",
+        "archon-military-logistics-and-sustainment-culture"
       ],
       "workPackage": "E01 A09.1",
       "sources": [
@@ -659,6 +735,10 @@
         {
           "source": "Current author instruction to complete deferred institutions and delegated discretion",
           "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -675,7 +755,11 @@
         "archon-armed-forces",
         "military-institutions",
         "archon-divisional-support-regiment",
-        "archon-corps-sustainment-regiment"
+        "archon-corps-sustainment-regiment",
+        "archon-military-logistics-and-sustainment-culture",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture",
+        "faith-healers-in-archon-military-service"
       ],
       "workPackage": "E01 A09.1",
       "sources": [
@@ -686,6 +770,10 @@
         {
           "source": "Current author instruction to complete deferred institutions and delegated discretion",
           "decision": "New personnel establishments and functional companies; standard regimental headquarters and command grades."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -760,7 +848,8 @@
         "archon-infantry-battalion",
         "military-institutions",
         "archon-artillery-battalion",
-        "ferida-korilane"
+        "ferida-korilane",
+        "archon-armour-and-artillery-professional-culture"
       ],
       "workPackage": "E01 A09.2-battalion-framework",
       "sources": [
@@ -779,6 +868,10 @@
         {
           "source": "A09.2 personnel planning under delegated author discretion",
           "decision": "Reference administrative personnel establishments: armoured 750, artillery 676. These are conditional planning complements and not vehicle/gun-specific requirements."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -798,7 +891,8 @@
         "ka63-yukon-field-artillery-pattern-1608",
         "ka81-tebetlin-heavy-field-gun",
         "ka116-swindon-long-range-artillery-platform",
-        "ka204-stonebell"
+        "ka204-stonebell",
+        "archon-armour-and-artillery-professional-culture"
       ],
       "workPackage": "E01 A09.2-battalion-framework",
       "sources": [
@@ -817,6 +911,10 @@
         {
           "source": "A09.2 personnel planning under delegated author discretion",
           "decision": "Reference administrative personnel establishments: armoured 750, artillery 676. These are conditional planning complements and not vehicle/gun-specific requirements."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -844,7 +942,13 @@
         "browncoats",
         "garuda-abstention",
         "archonian-remembrance-traditions",
-        "archonian-regional-and-institutional-observances"
+        "archonian-regional-and-institutional-observances",
+        "archon-recruit-integration-and-military-education",
+        "archon-professional-military-development",
+        "archon-military-service-life-and-barracks-communities",
+        "archon-military-ceremonial-and-remembrance",
+        "archon-military-symbols-and-formation-heritage",
+        "archon-veterans-communities-and-civilian-military-relations"
       ],
       "workPackage": "E01 A10",
       "sources": [
@@ -863,6 +967,18 @@
         {
           "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
           "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -901,7 +1017,13 @@
         "27th-assault-company",
         "garuda-rifles",
         "11th-rodrot-rifles",
-        "8th-colour-company"
+        "8th-colour-company",
+        "archon-defence-doctrine",
+        "archon-military-professional-thought",
+        "archon-land-forces-professional-culture",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-infantry-service-culture",
+        "archon-armour-and-artillery-professional-culture"
       ],
       "workPackage": "AF02",
       "sources": [
@@ -912,6 +1034,14 @@
         {
           "source": "Author-approved AF editorial direction and continuation",
           "decision": "Original historical encyclopaedic lead, clear section headings and readable narrative. No new personnel totals or military equipment models assigned."
+        },
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -1545,7 +1675,9 @@
         "a-61-wayfarer",
         "avren-aeronautical-works",
         "nessel-and-vale-aviation",
-        "archon-aerial-squadrons-and-flights"
+        "archon-aerial-squadrons-and-flights",
+        "archon-flying-personnel-and-squadron-culture",
+        "archon-aviation-engineering-and-ground-service-culture"
       ],
       "workPackage": "AF05 — Aerial Forces aircraft catalogue",
       "sources": [
@@ -1556,6 +1688,10 @@
         {
           "source": "Author's continuation of delegated AF development",
           "decision": "Proposed A designation, seven fictional aircraft, production periods, broad silhouettes and reference crew, two aviation companies and their founding dates. No universal squadron allocations or detailed engineering claims."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -1768,7 +1904,8 @@
         "archon-military-aircraft",
         "archon-military-ranks-and-uniforms",
         "archon-aviation-groups",
-        "14th-kestrel-squadron"
+        "14th-kestrel-squadron",
+        "archon-flying-personnel-and-squadron-culture"
       ],
       "workPackage": "AF05.2 — aviation organisation",
       "sources": [
@@ -1779,6 +1916,10 @@
         {
           "source": "Delegated continuation of AF05",
           "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -1792,7 +1933,8 @@
         "archon-aerial-forces",
         "archon-general-headquarters",
         "archon-aerial-squadrons-and-flights",
-        "archon-air-station-establishments"
+        "archon-air-station-establishments",
+        "archon-flying-personnel-and-squadron-culture"
       ],
       "workPackage": "AF05.2 — aviation organisation",
       "sources": [
@@ -1803,6 +1945,10 @@
         {
           "source": "Delegated continuation of AF05",
           "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -1817,7 +1963,10 @@
         "archon-military-support-institutions",
         "archon-aviation-groups",
         "archon-aviation-training-establishments",
-        "westmere-air-station"
+        "westmere-air-station",
+        "archon-aviation-engineering-and-ground-service-culture",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture"
       ],
       "workPackage": "AF05.2 — aviation organisation",
       "sources": [
@@ -1828,6 +1977,14 @@
         {
           "source": "Delegated continuation of AF05",
           "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -1840,7 +1997,12 @@
       "related": [
         "archon-aerial-forces",
         "archon-military-training-and-education",
-        "archon-air-station-establishments"
+        "archon-air-station-establishments",
+        "archon-recruit-integration-and-military-education",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development",
+        "archon-flying-personnel-and-squadron-culture",
+        "archon-aviation-engineering-and-ground-service-culture"
       ],
       "workPackage": "AF05.2 — aviation organisation",
       "sources": [
@@ -1851,6 +2013,14 @@
         {
           "source": "Delegated continuation of AF05",
           "decision": "Introduce reference three-aircraft flight, three-flight squadron, reference appointment grades, separate air stations and training establishments; no fixed group, station, service strength or aircraft allocation."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -1873,7 +2043,8 @@
         "v-41-millback",
         "v-45-loadmere",
         "v-53-crosswell",
-        "archon-maritime-flotillas-and-detachments"
+        "archon-maritime-flotillas-and-detachments",
+        "archon-watercraft-personnel-and-crew-culture"
       ],
       "workPackage": "AF06 — Maritime Forces watercraft catalogue",
       "sources": [
@@ -1884,6 +2055,10 @@
         {
           "source": "Delegated continuation of AF06",
           "decision": "New V-series designation, seven vessel models, production dates, reference crews and visual descriptions; Dunmere Riverworks newly proposed principal contractor. No fixed inventories."
+        },
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
         }
       ],
       "withheld": [
@@ -2074,7 +2249,8 @@
         "archon-military-watercraft",
         "archon-military-ranks-and-uniforms",
         "archon-waterway-commands",
-        "6th-lockkeepers-flotilla"
+        "6th-lockkeepers-flotilla",
+        "archon-watercraft-personnel-and-crew-culture"
       ],
       "workPackage": "AF06.2 — Maritime Forces organisation",
       "sources": [
@@ -2085,6 +2261,10 @@
         {
           "source": "Delegated continuation of AF06",
           "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        },
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
         }
       ],
       "withheld": [
@@ -2098,7 +2278,8 @@
         "archon-maritime-forces",
         "archon-general-headquarters",
         "archon-maritime-flotillas-and-detachments",
-        "archon-river-stations"
+        "archon-river-stations",
+        "archon-maritime-shore-service-culture"
       ],
       "workPackage": "AF06.2 — Maritime Forces organisation",
       "sources": [
@@ -2109,6 +2290,10 @@
         {
           "source": "Delegated continuation of AF06",
           "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        },
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
         }
       ],
       "withheld": [
@@ -2123,7 +2308,10 @@
         "archon-military-support-institutions",
         "archon-waterway-commands",
         "archon-maritime-training-establishments",
-        "stillbank-river-station"
+        "stillbank-river-station",
+        "archon-maritime-shore-service-culture",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture"
       ],
       "workPackage": "AF06.2 — Maritime Forces organisation",
       "sources": [
@@ -2134,6 +2322,14 @@
         {
           "source": "Delegated continuation of AF06",
           "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        },
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
+        },
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
         }
       ],
       "withheld": [
@@ -2146,7 +2342,12 @@
       "related": [
         "archon-maritime-forces",
         "archon-military-training-and-education",
-        "archon-river-stations"
+        "archon-river-stations",
+        "archon-recruit-integration-and-military-education",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development",
+        "archon-watercraft-personnel-and-crew-culture",
+        "archon-maritime-shore-service-culture"
       ],
       "workPackage": "AF06.2 — Maritime Forces organisation",
       "sources": [
@@ -2157,6 +2358,14 @@
         {
           "source": "Delegated continuation of AF06",
           "decision": "Waterway Commands, River Stations and reference appointment grades; no fixed vessel totals or command boundaries."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        },
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
         }
       ],
       "withheld": [
@@ -2417,7 +2626,9 @@
         "archon-military-training-and-education",
         "archon-military-ranks-and-uniforms",
         "archon-armed-forces",
-        "11th-rodrot-rifles"
+        "11th-rodrot-rifles",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
       ],
       "workPackage": "AF08 — military education and career progression",
       "sources": [
@@ -2428,6 +2639,10 @@
         {
           "source": "Delegated continuation of AF08",
           "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -2442,7 +2657,9 @@
         "archon-military-training-and-education",
         "richvern-military-academy",
         "archon-military-ranks-and-uniforms",
-        "archon-general-headquarters"
+        "archon-general-headquarters",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
       ],
       "workPackage": "AF08 — military education and career progression",
       "sources": [
@@ -2453,6 +2670,10 @@
         {
           "source": "Delegated continuation of AF08",
           "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -2467,7 +2688,10 @@
         "archon-military-training-and-education",
         "archon-military-personnel-and-recruitment",
         "archon-general-headquarters",
-        "harrowmere-training-grounds"
+        "harrowmere-training-grounds",
+        "archon-recruit-integration-and-military-education",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
       ],
       "workPackage": "AF08 — military education and career progression",
       "sources": [
@@ -2478,6 +2702,10 @@
         {
           "source": "Delegated continuation of AF08",
           "decision": "Develop descriptive career stages, educational responsibilities and assessment distinctions without prescribing timelines or adding grades."
+        },
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
         }
       ],
       "withheld": [
@@ -2495,7 +2723,8 @@
         "archon-military-personnel-and-recruitment",
         "archon-campaign-and-service-medals",
         "archon-formation-honours",
-        "elara-renn"
+        "elara-renn",
+        "archon-military-symbols-and-formation-heritage"
       ],
       "workPackage": "AF09 — honours and distinctions",
       "sources": [
@@ -2506,6 +2735,10 @@
         {
           "source": "Delegated AF09 development",
           "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -2520,7 +2753,8 @@
         "archon-military-identity-and-traditions",
         "archon-military-personnel-and-recruitment",
         "first-loretician-archon-war",
-        "second-loretician-archon-war"
+        "second-loretician-archon-war",
+        "archon-veterans-welfare-and-service-recognition"
       ],
       "workPackage": "AF09 — honours and distinctions",
       "sources": [
@@ -2531,6 +2765,10 @@
         {
           "source": "Delegated AF09 development",
           "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -2552,7 +2790,9 @@
         "11th-rodrot-rifles",
         "8th-colour-company",
         "14th-kestrel-squadron",
-        "6th-lockkeepers-flotilla"
+        "6th-lockkeepers-flotilla",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-military-symbols-and-formation-heritage"
       ],
       "workPackage": "AF09 — honours and distinctions",
       "sources": [
@@ -2563,6 +2803,14 @@
         {
           "source": "Delegated AF09 development",
           "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -2595,7 +2843,9 @@
         "9th-embercrest-division",
         "ii-crownshield-corps",
         "5th-skylark-aviation-group",
-        "3rd-stillwater-command"
+        "3rd-stillwater-command",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-military-symbols-and-formation-heritage"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2606,6 +2856,14 @@
         {
           "source": "Delegated AF10 development; master chronology and reference organisation",
           "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -2621,7 +2879,9 @@
         "archon-land-forces",
         "archon-infantry-company",
         "archon-formation-honours",
-        "19th-valour-battalion"
+        "19th-valour-battalion",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-infantry-service-culture"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2632,6 +2892,10 @@
         {
           "source": "Delegated AF10 development; master chronology and reference organisation",
           "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -2683,7 +2947,9 @@
         "archon-infantry-company",
         "archon-formation-honours",
         "archon-enlisted-career-progression",
-        "34th-alder-battalion"
+        "34th-alder-battalion",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-infantry-service-culture"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2694,6 +2960,10 @@
         {
           "source": "Delegated AF10 development; master chronology and reference organisation",
           "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
         }
       ],
       "withheld": [
@@ -2709,7 +2979,11 @@
         "archon-infantry-company",
         "archon-formation-honours",
         "archon-military-identity-and-traditions",
-        "19th-valour-battalion"
+        "19th-valour-battalion",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-infantry-service-culture",
+        "archon-military-ceremonial-and-remembrance",
+        "archon-military-symbols-and-formation-heritage"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2720,6 +2994,14 @@
         {
           "source": "Delegated AF10 development; master chronology and reference organisation",
           "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -2738,7 +3020,9 @@
         "westmere-air-station",
         "celene-arkwright",
         "second-loretician-archon-war",
-        "the-air-war-of-1616"
+        "the-air-war-of-1616",
+        "archon-aerial-forces-professional-culture",
+        "archon-flying-personnel-and-squadron-culture"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2757,6 +3041,10 @@
         {
           "source": "Author additional decisions, AS07.5",
           "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -2773,7 +3061,8 @@
         "archon-formation-honours",
         "3rd-stillwater-command",
         "stillbank-river-station",
-        "mira-dalen"
+        "mira-dalen",
+        "archon-maritime-forces-professional-culture"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2784,6 +3073,10 @@
         {
           "source": "Delegated AF10 development; master chronology and reference organisation",
           "decision": "Proposed lineage dates, traditions, informal names, mottos and two additional service formations; no new historical battles or formal decorations."
+        },
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
         }
       ],
       "withheld": [
@@ -3028,7 +3321,8 @@
       "status": "placeholder",
       "related": [
         "archon-military-installations",
-        "19th-valour-battalion"
+        "19th-valour-battalion",
+        "archon-military-service-life-and-barracks-communities"
       ],
       "workPackage": "AF11 — military installations",
       "sources": [
@@ -3039,6 +3333,10 @@
         {
           "source": "Delegated AF11 development",
           "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -3275,7 +3573,9 @@
         "archon-military-historical-figures",
         "14th-kestrel-squadron",
         "second-loretician-archon-war",
-        "the-air-war-of-1616"
+        "the-air-war-of-1616",
+        "archon-aerial-forces-professional-culture",
+        "archon-aviation-engineering-and-ground-service-culture"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3294,6 +3594,10 @@
         {
           "source": "Author additional decisions, AS07.5",
           "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -3349,7 +3653,8 @@
       "status": "placeholder",
       "related": [
         "archon-military-historical-figures",
-        "6th-lockkeepers-flotilla"
+        "6th-lockkeepers-flotilla",
+        "archon-maritime-forces-professional-culture"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3360,6 +3665,10 @@
         {
           "source": "Delegated AF12 development",
           "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        },
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
         }
       ],
       "withheld": [
@@ -3382,7 +3691,8 @@
         "lorraine-voltrune",
         "samuel-tarson",
         "ferida-korilane",
-        "isabelle-terio"
+        "isabelle-terio",
+        "archon-military-professional-thought"
       ],
       "workPackage": "AF12 — campaigns and distinguished personnel",
       "sources": [
@@ -3393,6 +3703,10 @@
         {
           "source": "Delegated AF12 development",
           "decision": "Selected personnel, broad service histories, campaign distinctions and individual Silver Lantern award; no alteration of master events."
+        },
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
         }
       ],
       "withheld": [
@@ -4119,7 +4433,8 @@
         "hawthorn-spears",
         "massacre-of-tavern-bosch",
         "siege-of-rosenfeld",
-        "arkosian-revolutionary-council"
+        "arkosian-revolutionary-council",
+        "archon-veterans-communities-and-civilian-military-relations"
       ],
       "workPackage": "AS02.11.2 — military service and Browncoat origins",
       "sources": [
@@ -4158,6 +4473,10 @@
         {
           "source": "Author approval and addition, AS02.13.17",
           "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -6208,7 +6527,8 @@
         "archonian-civilian-associations",
         "archonian-occupational-safety",
         "archonian-social-insurance",
-        "archonian-social-welfare"
+        "archonian-social-welfare",
+        "archon-veterans-welfare-and-service-recognition"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -6231,6 +6551,10 @@
         {
           "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
           "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -6678,7 +7002,8 @@
         "stillbank",
         "westmere",
         "archonian-international-trade",
-        "archonian-commercial-logistics"
+        "archonian-commercial-logistics",
+        "archon-maritime-forces-professional-culture"
       ],
       "workPackage": "AS04.4 — transportation and settlement networks",
       "sources": [
@@ -6689,6 +7014,10 @@
         {
           "source": "Author approval of consolidated AS06.7 domestic and international commerce, Option C",
           "decision": "Regulated open commerce, eight domestic establishment categories, seven established commercial centres, six potential foreign commercial relationships, seven potential import and export categories each, seven customs duties and responsibilities, six commercial finance mechanisms, six strategic regulatory concerns and seven institutional responsibilities. No new treaties, sovereign ocean ports, guaranteed foreign access, monopoly, named firms, statistics or additional departments established; existing military, constitutional and Aux constraints retained."
+        },
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
         }
       ],
       "withheld": [
@@ -7370,13 +7699,23 @@
         "archon-military-identity-and-traditions",
         "archonian-national-holidays",
         "archonian-civic-celebrations",
-        "archonian-regional-and-institutional-observances"
+        "archonian-regional-and-institutional-observances",
+        "archon-military-ceremonial-and-remembrance",
+        "archon-veterans-communities-and-civilian-military-relations"
       ],
       "workPackage": "AS05.6 — national holidays and commemorations",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
           "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -7393,13 +7732,18 @@
         "archonian-religion",
         "archon-military-identity-and-traditions",
         "archonian-national-holidays",
-        "archonian-remembrance-traditions"
+        "archonian-remembrance-traditions",
+        "archon-military-ceremonial-and-remembrance"
       ],
       "workPackage": "AS05.6 — national holidays and commemorations",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
           "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -7689,7 +8033,8 @@
         "archonian-social-mobility",
         "archonian-contemporary-social-tensions",
         "archonian-industrial-relations",
-        "archonian-social-welfare"
+        "archonian-social-welfare",
+        "archon-veterans-communities-and-civilian-military-relations"
       ],
       "workPackage": "AS05.8 — social classes and contemporary tensions",
       "sources": [
@@ -7700,6 +8045,10 @@
         {
           "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
           "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -8486,13 +8835,18 @@
         "archonian-commerce-and-labour",
         "constitutional-rights-of-the-archon-sphere",
         "archonian-industrial-relations",
-        "archonian-occupational-safety"
+        "archonian-occupational-safety",
+        "archon-veterans-and-civilian-reintegration"
       ],
       "workPackage": "AS06.6 — labour, employment and welfare",
       "sources": [
         {
           "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
           "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -8595,13 +8949,18 @@
         "archonian-social-insurance",
         "archonian-social-welfare",
         "archonian-wealth-and-class-relations",
-        "archonian-public-finance"
+        "archonian-public-finance",
+        "archon-veterans-welfare-and-service-recognition"
       ],
       "workPackage": "AS06.6 — labour, employment and welfare",
       "sources": [
         {
           "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
           "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -8619,13 +8978,18 @@
         "archonian-civilian-government",
         "archonian-civilian-associations",
         "archonian-public-finance",
-        "archon-sphere"
+        "archon-sphere",
+        "archon-veterans-welfare-and-service-recognition"
       ],
       "workPackage": "AS06.6 — labour, employment and welfare",
       "sources": [
         {
           "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
           "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -9157,7 +9521,8 @@
         "archonian-maritime-commercial-access",
         "southern-continental-strategic-relations",
         "intensification-of-strategic-competition",
-        "regional-security-and-diplomatic-independence"
+        "regional-security-and-diplomatic-independence",
+        "archon-defence-doctrine"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
@@ -9184,6 +9549,10 @@
         {
           "source": "Author approval of consolidated AS07.8 Option C",
           "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
+        },
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
         }
       ],
       "withheld": [
@@ -9537,7 +9906,8 @@
         "archon-aerial-forces",
         "14th-kestrel-squadron",
         "celene-arkwright",
-        "post-war-military-reform-and-continental-reconstruction"
+        "post-war-military-reform-and-continental-reconstruction",
+        "archon-aerial-forces-professional-culture"
       ],
       "workPackage": "AS07.5 — Second Loretician–Archon War",
       "sources": [
@@ -9548,6 +9918,10 @@
         {
           "source": "Author additional decisions, AS07.5",
           "decision": "Serenity Valley was disputed territory that changed hands between the Loretician Empire and the Archon Sphere over generations. A Loretician outpost mysteriously disappeared, setting in motion cascading consequences culminating in war."
+        },
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
         }
       ],
       "withheld": [
@@ -10119,6 +10493,628 @@
       "withheld": [
         "No new treaty, international organisation, formal alliance system, territorial settlement, peace conference or future historical event.",
         "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-defence-doctrine": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-land-forces",
+        "archon-maritime-forces",
+        "archon-aerial-forces",
+        "archon-infantry-doctrine",
+        "archon-military-training-and-education",
+        "archonian-strategic-interests",
+        "archon-military-professional-thought"
+      ],
+      "workPackage": "AS08.1 — Military doctrine and strategic philosophy",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        }
+      ],
+      "withheld": [
+        "No changes to organisation, grades, service contracts, racial integration, technical specifications, magical limits or constitutional authority.",
+        "No new dates of doctrinal adoption, fabricated quotations, publications, factions, campaigns or operational procedures.",
+        "No changes to chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-military-professional-thought": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-land-forces",
+        "archon-aerial-forces",
+        "archon-infantry-doctrine",
+        "archon-military-training-and-education",
+        "archon-military-historical-figures",
+        "archon-defence-doctrine"
+      ],
+      "workPackage": "AS08.1 — Military doctrine and strategic philosophy",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        }
+      ],
+      "withheld": [
+        "No changes to organisation, grades, service contracts, racial integration, technical specifications, magical limits or constitutional authority.",
+        "No new dates of doctrinal adoption, fabricated quotations, publications, factions, campaigns or operational procedures.",
+        "No changes to chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "archon-recruit-integration-and-military-education": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-personnel-and-recruitment",
+        "archon-military-training-and-education",
+        "archon-land-forces-training-establishments",
+        "archon-maritime-training-establishments",
+        "archon-aviation-training-establishments",
+        "archon-military-identity-and-traditions",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
+      ],
+      "workPackage": "AS08.2 — Recruitment, training and professional education",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        }
+      ],
+      "withheld": [
+        "No new training durations, compulsory service periods, fixed racial quotas, qualification titles, academy admission thresholds or operational training procedures.",
+        "No changes to ranks, service bonds, constitutional authority, established physiology or approved artwork, atlas and chronology."
+      ]
+    },
+    "archon-military-instructional-personnel": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-training-and-education",
+        "archon-enlisted-career-progression",
+        "archon-officer-career-development",
+        "richvern-military-academy",
+        "archon-land-forces-training-establishments",
+        "archon-maritime-training-establishments",
+        "archon-aviation-training-establishments",
+        "archon-recruit-integration-and-military-education",
+        "archon-professional-military-development"
+      ],
+      "workPackage": "AS08.2 — Recruitment, training and professional education",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        }
+      ],
+      "withheld": [
+        "No new training durations, compulsory service periods, fixed racial quotas, qualification titles, academy admission thresholds or operational training procedures.",
+        "No changes to ranks, service bonds, constitutional authority, established physiology or approved artwork, atlas and chronology."
+      ]
+    },
+    "archon-professional-military-development": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-personnel-and-recruitment",
+        "archon-military-training-and-education",
+        "archon-enlisted-career-progression",
+        "archon-officer-career-development",
+        "richvern-military-academy",
+        "archon-land-forces-training-establishments",
+        "archon-maritime-training-establishments",
+        "archon-aviation-training-establishments",
+        "archon-military-identity-and-traditions",
+        "archon-recruit-integration-and-military-education",
+        "archon-military-instructional-personnel",
+        "archon-veterans-and-civilian-reintegration"
+      ],
+      "workPackage": "AS08.2 — Recruitment, training and professional education",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
+        }
+      ],
+      "withheld": [
+        "No new training durations, compulsory service periods, fixed racial quotas, qualification titles, academy admission thresholds or operational training procedures.",
+        "No changes to ranks, service bonds, constitutional authority, established physiology or approved artwork, atlas and chronology."
+      ]
+    },
+    "archon-land-forces-professional-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-land-forces",
+        "archon-infantry-doctrine",
+        "archon-regiment",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-infantry-service-culture",
+        "archon-armour-and-artillery-professional-culture"
+      ],
+      "workPackage": "AS08.3 — Land Forces and formation culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        }
+      ],
+      "withheld": [
+        "No new formations, equipment models, personnel strengths, ranks, formal honours, mottos, campaigns or operational procedures.",
+        "No changes to infantry-first doctrine, institutional authority, established historical passages, chronology, atlas or artwork."
+      ]
+    },
+    "archon-regimental-identity-and-formation-communities": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-land-forces",
+        "archon-regiment",
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "27th-assault-company",
+        "11th-rodrot-rifles",
+        "8th-colour-company",
+        "archon-land-forces-professional-culture",
+        "archon-infantry-service-culture"
+      ],
+      "workPackage": "AS08.3 — Land Forces and formation culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        }
+      ],
+      "withheld": [
+        "No new formations, equipment models, personnel strengths, ranks, formal honours, mottos, campaigns or operational procedures.",
+        "No changes to infantry-first doctrine, institutional authority, established historical passages, chronology, atlas or artwork."
+      ]
+    },
+    "archon-infantry-service-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-land-forces",
+        "archon-infantry-doctrine",
+        "archon-infantry-battalion",
+        "27th-assault-company",
+        "11th-rodrot-rifles",
+        "8th-colour-company",
+        "archon-land-forces-professional-culture",
+        "archon-regimental-identity-and-formation-communities"
+      ],
+      "workPackage": "AS08.3 — Land Forces and formation culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        }
+      ],
+      "withheld": [
+        "No new formations, equipment models, personnel strengths, ranks, formal honours, mottos, campaigns or operational procedures.",
+        "No changes to infantry-first doctrine, institutional authority, established historical passages, chronology, atlas or artwork."
+      ]
+    },
+    "archon-armour-and-artillery-professional-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-land-forces",
+        "archon-regiment",
+        "archon-armoured-battalion",
+        "archon-artillery-battalion",
+        "archon-land-forces-professional-culture"
+      ],
+      "workPackage": "AS08.3 — Land Forces and formation culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        }
+      ],
+      "withheld": [
+        "No new formations, equipment models, personnel strengths, ranks, formal honours, mottos, campaigns or operational procedures.",
+        "No changes to infantry-first doctrine, institutional authority, established historical passages, chronology, atlas or artwork."
+      ]
+    },
+    "archon-maritime-forces-professional-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-maritime-forces",
+        "6th-lockkeepers-flotilla",
+        "mira-dalen",
+        "archonian-inland-commerce",
+        "archon-watercraft-personnel-and-crew-culture",
+        "archon-maritime-shore-service-culture"
+      ],
+      "workPackage": "AS08.4 — Maritime Forces and service culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
+        }
+      ],
+      "withheld": [
+        "No new vessels, specifications, formations, ranks, personnel strengths, formal honours, campaigns or operational procedures.",
+        "No sovereign coastline, ocean-going fleet, foreign military bases or changes to established jurisdiction, chronology, atlas or artwork."
+      ]
+    },
+    "archon-watercraft-personnel-and-crew-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-maritime-forces-professional-culture",
+        "archon-maritime-shore-service-culture",
+        "archon-maritime-forces",
+        "archon-military-watercraft",
+        "archon-maritime-flotillas-and-detachments",
+        "archon-maritime-training-establishments"
+      ],
+      "workPackage": "AS08.4 — Maritime Forces and service culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
+        }
+      ],
+      "withheld": [
+        "No new vessels, specifications, formations, ranks, personnel strengths, formal honours, campaigns or operational procedures.",
+        "No sovereign coastline, ocean-going fleet, foreign military bases or changes to established jurisdiction, chronology, atlas or artwork."
+      ]
+    },
+    "archon-maritime-shore-service-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-maritime-forces-professional-culture",
+        "archon-watercraft-personnel-and-crew-culture",
+        "archon-maritime-forces",
+        "archon-river-stations",
+        "archon-waterway-commands",
+        "archon-maritime-training-establishments"
+      ],
+      "workPackage": "AS08.4 — Maritime Forces and service culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
+        }
+      ],
+      "withheld": [
+        "No new vessels, specifications, formations, ranks, personnel strengths, formal honours, campaigns or operational procedures.",
+        "No sovereign coastline, ocean-going fleet, foreign military bases or changes to established jurisdiction, chronology, atlas or artwork."
+      ]
+    },
+    "archon-aerial-forces-professional-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-aerial-forces",
+        "the-air-war-of-1616",
+        "14th-kestrel-squadron",
+        "celene-arkwright",
+        "archon-flying-personnel-and-squadron-culture",
+        "archon-aviation-engineering-and-ground-service-culture"
+      ],
+      "workPackage": "AS08.5 — Aerial Forces and service culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
+        }
+      ],
+      "withheld": [
+        "No new aircraft, specifications, formations, ranks, personnel strengths, formal honours, aerial engagements, dates or operational procedures.",
+        "No changes to established aviation technology, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-flying-personnel-and-squadron-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-aerial-forces-professional-culture",
+        "archon-aviation-engineering-and-ground-service-culture",
+        "archon-aerial-forces",
+        "archon-military-aircraft",
+        "archon-aerial-squadrons-and-flights",
+        "archon-aviation-groups",
+        "archon-aviation-training-establishments",
+        "14th-kestrel-squadron"
+      ],
+      "workPackage": "AS08.5 — Aerial Forces and service culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
+        }
+      ],
+      "withheld": [
+        "No new aircraft, specifications, formations, ranks, personnel strengths, formal honours, aerial engagements, dates or operational procedures.",
+        "No changes to established aviation technology, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-aviation-engineering-and-ground-service-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-aerial-forces-professional-culture",
+        "archon-flying-personnel-and-squadron-culture",
+        "archon-aerial-forces",
+        "archon-military-aircraft",
+        "archon-air-station-establishments",
+        "archon-aviation-training-establishments",
+        "celene-arkwright"
+      ],
+      "workPackage": "AS08.5 — Aerial Forces and service culture",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
+        }
+      ],
+      "withheld": [
+        "No new aircraft, specifications, formations, ranks, personnel strengths, formal honours, aerial engagements, dates or operational procedures.",
+        "No changes to established aviation technology, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-military-logistics-and-sustainment-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-support-institutions",
+        "archon-logistics-company",
+        "archon-divisional-support-regiment",
+        "archon-corps-sustainment-regiment",
+        "archon-specialised-support-battalions",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture"
+      ],
+      "workPackage": "AS08.6 — Logistics, engineering and medical services",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
+        }
+      ],
+      "withheld": [
+        "No new treatments, magical capabilities, religious institutions, equipment models, ranks, strengths or operational procedures.",
+        "No changes to established personnel establishments, independent Faith Healer status, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-military-engineering-and-technical-service-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-support-institutions",
+        "archon-logistics-company",
+        "archon-combat-support-company",
+        "archon-specialised-support-battalions",
+        "archon-military-training-and-education",
+        "archon-river-stations",
+        "archon-air-station-establishments",
+        "archon-military-logistics-and-sustainment-culture"
+      ],
+      "workPackage": "AS08.6 — Logistics, engineering and medical services",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
+        }
+      ],
+      "withheld": [
+        "No new treatments, magical capabilities, religious institutions, equipment models, ranks, strengths or operational procedures.",
+        "No changes to established personnel establishments, independent Faith Healer status, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-military-medical-service-culture": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-support-institutions",
+        "archon-battalion-headquarters-company",
+        "archon-specialised-support-battalions",
+        "archon-military-training-and-education",
+        "archon-river-stations",
+        "archon-air-station-establishments",
+        "archon-military-logistics-and-sustainment-culture",
+        "faith-healers-in-archon-military-service"
+      ],
+      "workPackage": "AS08.6 — Logistics, engineering and medical services",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
+        }
+      ],
+      "withheld": [
+        "No new treatments, magical capabilities, religious institutions, equipment models, ranks, strengths or operational procedures.",
+        "No changes to established personnel establishments, independent Faith Healer status, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "faith-healers-in-archon-military-service": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-military-support-institutions",
+        "archon-battalion-headquarters-company",
+        "archon-specialised-support-battalions",
+        "faith-magic",
+        "archon-military-medical-service-culture"
+      ],
+      "workPackage": "AS08.6 — Logistics, engineering and medical services",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
+        }
+      ],
+      "withheld": [
+        "No new treatments, magical capabilities, religious institutions, equipment models, ranks, strengths or operational procedures.",
+        "No changes to established personnel establishments, independent Faith Healer status, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-military-service-life-and-barracks-communities": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-identity-and-traditions",
+        "valour-barracks"
+      ],
+      "workPackage": "AS08.7 — Military traditions, service life and regimental identities",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
+        }
+      ],
+      "withheld": [
+        "No new ceremonial dates, formal honours, uniform designs, named celebrations, mandatory routines or regulations.",
+        "No changes to existing mottos, formation dates, historical associations, rank distinctions, chronology, atlas or artwork."
+      ]
+    },
+    "archon-military-ceremonial-and-remembrance": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-identity-and-traditions",
+        "8th-colour-company",
+        "archonian-remembrance-traditions",
+        "archonian-regional-and-institutional-observances",
+        "archon-military-symbols-and-formation-heritage"
+      ],
+      "workPackage": "AS08.7 — Military traditions, service life and regimental identities",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
+        }
+      ],
+      "withheld": [
+        "No new ceremonial dates, formal honours, uniform designs, named celebrations, mandatory routines or regulations.",
+        "No changes to existing mottos, formation dates, historical associations, rank distinctions, chronology, atlas or artwork."
+      ]
+    },
+    "archon-military-symbols-and-formation-heritage": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-identity-and-traditions",
+        "archon-military-ranks-and-uniforms",
+        "archon-formation-honours",
+        "archon-military-honours-and-decorations",
+        "archon-named-military-formations",
+        "8th-colour-company",
+        "archon-military-ceremonial-and-remembrance"
+      ],
+      "workPackage": "AS08.7 — Military traditions, service life and regimental identities",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
+        }
+      ],
+      "withheld": [
+        "No new ceremonial dates, formal honours, uniform designs, named celebrations, mandatory routines or regulations.",
+        "No changes to existing mottos, formation dates, historical associations, rank distinctions, chronology, atlas or artwork."
+      ]
+    },
+    "archon-veterans-and-civilian-reintegration": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-personnel-and-recruitment",
+        "archon-professional-military-development",
+        "archonian-employment-standards",
+        "archon-veterans-welfare-and-service-recognition",
+        "archon-veterans-communities-and-civilian-military-relations"
+      ],
+      "workPackage": "AS08.8 — Veterans and civilian–military relations",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
+        }
+      ],
+      "withheld": [
+        "No new pension amounts, employment guarantees, statutory veteran privileges, named veterans’ organisations or additional military obligations.",
+        "No changes to service bonds, existing medal eligibility, welfare arrangements, historical associations, constitutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-veterans-welfare-and-service-recognition": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-personnel-and-recruitment",
+        "archon-campaign-and-service-medals",
+        "archonian-retirement-and-pensions",
+        "archonian-social-welfare",
+        "archonian-healthcare-and-welfare",
+        "archon-veterans-and-civilian-reintegration",
+        "archon-veterans-communities-and-civilian-military-relations"
+      ],
+      "workPackage": "AS08.8 — Veterans and civilian–military relations",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
+        }
+      ],
+      "withheld": [
+        "No new pension amounts, employment guarantees, statutory veteran privileges, named veterans’ organisations or additional military obligations.",
+        "No changes to service bonds, existing medal eligibility, welfare arrangements, historical associations, constitutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-veterans-communities-and-civilian-military-relations": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-identity-and-traditions",
+        "browncoats",
+        "archonian-civilian-associations",
+        "archonian-remembrance-traditions",
+        "archon-veterans-and-civilian-reintegration",
+        "archon-veterans-welfare-and-service-recognition"
+      ],
+      "workPackage": "AS08.8 — Veterans and civilian–military relations",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
+        }
+      ],
+      "withheld": [
+        "No new pension amounts, employment guarantees, statutory veteran privileges, named veterans’ organisations or additional military obligations.",
+        "No changes to service bonds, existing medal eligibility, welfare arrangements, historical associations, constitutional authority, chronology, atlas or artwork."
       ]
     }
   },
@@ -12686,6 +13682,246 @@
       "withheld": [
         "No new treaty, international organisation, formal alliance system, territorial settlement, peace conference or future historical event.",
         "No changes to master chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "AS08.1": {
+      "newArticles": [
+        "archon-defence-doctrine",
+        "archon-military-professional-thought"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-land-forces",
+        "archon-maritime-forces",
+        "archon-aerial-forces",
+        "archon-infantry-doctrine",
+        "archon-military-training-and-education",
+        "archon-military-historical-figures",
+        "archonian-strategic-interests"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.1 Option C",
+          "decision": "Constitutional defence and institutional pragmatism; two new codices and nine targeted revisions. Preserve infantry-first continuity, professional competence, technological pragmatism, common service and distinct service responsibilities; synthesise documented military thought without inventing formal schools, publications or quotations."
+        }
+      ],
+      "withheld": [
+        "No changes to organisation, grades, service contracts, racial integration, technical specifications, magical limits or constitutional authority.",
+        "No new dates of doctrinal adoption, fabricated quotations, publications, factions, campaigns or operational procedures.",
+        "No changes to chronology, atlas, approved artwork or historical preservation records."
+      ]
+    },
+    "AS08.2": {
+      "newArticles": [
+        "archon-recruit-integration-and-military-education",
+        "archon-military-instructional-personnel",
+        "archon-professional-military-development"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-general-headquarters",
+        "archon-military-personnel-and-recruitment",
+        "archon-military-training-and-education",
+        "archon-enlisted-career-progression",
+        "archon-officer-career-development",
+        "richvern-military-academy",
+        "archon-land-forces-training-establishments",
+        "archon-maritime-training-establishments",
+        "archon-aviation-training-establishments",
+        "archon-military-identity-and-traditions"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.2 Option C",
+          "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        }
+      ],
+      "withheld": [
+        "No new training durations, compulsory service periods, fixed racial quotas, qualification titles, academy admission thresholds or operational training procedures.",
+        "No changes to ranks, service bonds, constitutional authority, established physiology or approved artwork, atlas and chronology."
+      ]
+    },
+    "AS08.3": {
+      "newArticles": [
+        "archon-land-forces-professional-culture",
+        "archon-regimental-identity-and-formation-communities",
+        "archon-infantry-service-culture",
+        "archon-armour-and-artillery-professional-culture"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-land-forces",
+        "archon-infantry-doctrine",
+        "archon-regiment",
+        "archon-infantry-battalion",
+        "archon-armoured-battalion",
+        "archon-artillery-battalion",
+        "archon-formation-honours",
+        "archon-named-military-formations",
+        "27th-assault-company",
+        "11th-rodrot-rifles",
+        "8th-colour-company"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.3 Option C",
+          "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        }
+      ],
+      "withheld": [
+        "No new formations, equipment models, personnel strengths, ranks, formal honours, mottos, campaigns or operational procedures.",
+        "No changes to infantry-first doctrine, institutional authority, established historical passages, chronology, atlas or artwork."
+      ]
+    },
+    "AS08.4": {
+      "newArticles": [
+        "archon-maritime-forces-professional-culture",
+        "archon-watercraft-personnel-and-crew-culture",
+        "archon-maritime-shore-service-culture"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-maritime-forces",
+        "archon-military-watercraft",
+        "archon-maritime-flotillas-and-detachments",
+        "archon-waterway-commands",
+        "archon-river-stations",
+        "archon-maritime-training-establishments",
+        "6th-lockkeepers-flotilla",
+        "mira-dalen",
+        "archonian-inland-commerce"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.4 Option C",
+          "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
+        }
+      ],
+      "withheld": [
+        "No new vessels, specifications, formations, ranks, personnel strengths, formal honours, campaigns or operational procedures.",
+        "No sovereign coastline, ocean-going fleet, foreign military bases or changes to established jurisdiction, chronology, atlas or artwork."
+      ]
+    },
+    "AS08.5": {
+      "newArticles": [
+        "archon-aerial-forces-professional-culture",
+        "archon-flying-personnel-and-squadron-culture",
+        "archon-aviation-engineering-and-ground-service-culture"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-aerial-forces",
+        "archon-military-aircraft",
+        "archon-aerial-squadrons-and-flights",
+        "archon-aviation-groups",
+        "archon-air-station-establishments",
+        "archon-aviation-training-establishments",
+        "14th-kestrel-squadron",
+        "celene-arkwright",
+        "the-air-war-of-1616"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.5 Option C",
+          "decision": "Pioneering aviation and collective professionalism; three new codices and ten targeted additive revisions. Flying and squadron identity, ground-service and technical occupations, professional qualifications and mentorship, established Kestrel and Celene Arkwright heritage."
+        }
+      ],
+      "withheld": [
+        "No new aircraft, specifications, formations, ranks, personnel strengths, formal honours, aerial engagements, dates or operational procedures.",
+        "No changes to established aviation technology, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "AS08.6": {
+      "newArticles": [
+        "archon-military-logistics-and-sustainment-culture",
+        "archon-military-engineering-and-technical-service-culture",
+        "archon-military-medical-service-culture",
+        "faith-healers-in-archon-military-service"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-military-support-institutions",
+        "archon-logistics-company",
+        "archon-battalion-headquarters-company",
+        "archon-combat-support-company",
+        "archon-divisional-support-regiment",
+        "archon-corps-sustainment-regiment",
+        "archon-specialised-support-battalions",
+        "archon-military-training-and-education",
+        "archon-river-stations",
+        "archon-air-station-establishments",
+        "faith-magic"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.6 Option C",
+          "decision": "Professional sustainment and institutional interdependence; four new codices and twelve targeted additive revisions. Distinct logistics, engineering, medical occupations and independently seconded Faith Healers; established institutions and inter-service relationships."
+        }
+      ],
+      "withheld": [
+        "No new treatments, magical capabilities, religious institutions, equipment models, ranks, strengths or operational procedures.",
+        "No changes to established personnel establishments, independent Faith Healer status, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "AS08.7": {
+      "newArticles": [
+        "archon-military-service-life-and-barracks-communities",
+        "archon-military-ceremonial-and-remembrance",
+        "archon-military-symbols-and-formation-heritage"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-military-identity-and-traditions",
+        "archon-military-ranks-and-uniforms",
+        "archon-formation-honours",
+        "archon-military-honours-and-decorations",
+        "archon-named-military-formations",
+        "8th-colour-company",
+        "valour-barracks",
+        "archonian-remembrance-traditions",
+        "archonian-regional-and-institutional-observances"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
+        }
+      ],
+      "withheld": [
+        "No new ceremonial dates, formal honours, uniform designs, named celebrations, mandatory routines or regulations.",
+        "No changes to existing mottos, formation dates, historical associations, rank distinctions, chronology, atlas or artwork."
+      ]
+    },
+    "AS08.8": {
+      "newArticles": [
+        "archon-veterans-and-civilian-reintegration",
+        "archon-veterans-welfare-and-service-recognition",
+        "archon-veterans-communities-and-civilian-military-relations"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-military-personnel-and-recruitment",
+        "archon-professional-military-development",
+        "archon-campaign-and-service-medals",
+        "archon-military-identity-and-traditions",
+        "browncoats",
+        "archonian-employment-standards",
+        "archonian-retirement-and-pensions",
+        "archonian-social-welfare",
+        "archonian-healthcare-and-welfare",
+        "archonian-civilian-associations",
+        "archonian-remembrance-traditions"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
+        }
+      ],
+      "withheld": [
+        "No new pension amounts, employment guarantees, statutory veteran privileges, named veterans’ organisations or additional military obligations.",
+        "No changes to service bonds, existing medal eligibility, welfare arrangements, historical associations, constitutional authority, chronology, atlas or artwork."
       ]
     }
   }

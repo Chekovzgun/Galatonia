@@ -22,6 +22,8 @@ related:
   - archon-military-support-institutions
   - archon-divisional-support-regiment
   - archon-specialised-support-battalions
+  - archon-military-logistics-and-sustainment-culture
+  - archon-military-engineering-and-technical-service-culture
 ---
 The **Archon Logistics Company** is one of the seven companies of the standard [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/). Its standard establishment contains 194 military personnel divided between five independent elements. The company is responsible for the administrative implementation of battalion logistics and is distinct from the battalion's Headquarters Company.
 
@@ -63,6 +65,8 @@ The formal title of D-IV and the company's detailed command appointments remain 
 The support of magical equipment and military Aux systems reflects the wider technological traditions of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). See [Aux Communications Networks](/Galatonia/articles/aux-communications-networks/) for the broader technological context.
 
 ## Institutional relationship
+
+The company's occupational communities reflect distinct logistical and technical responsibilities within the military establishment. See [Archon Military Logistics and Sustainment Culture](/Galatonia/articles/archon-military-logistics-and-sustainment-culture/); [Archon Military Engineering and Technical Service Culture](/Galatonia/articles/archon-military-engineering-and-technical-service-culture/).
 
 The Logistics Company accounts for 194 of the 1,118 military personnel of the standard Infantry Battalion. Its personnel are counted separately from the 133-person Headquarters Company, the four Infantry Companies and the Combat Support Company. The battalion total excludes seconded Faith Healers.
 

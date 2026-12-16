@@ -23,6 +23,7 @@ related:
   - archon-military-support-institutions
   - archonian-civilian-worship
   - archonian-religious-institutions
+  - faith-healers-in-archon-military-service
 ---
 **Faith Magic** is one of the four magical disciplines of the Known World. Through prayer or ritual, worshippers act as conduits for the power of surviving deities. The potency of this magic depends upon the power of the deity concerned following the Amalgamation.
 
@@ -67,6 +68,8 @@ For the associated religious tradition and the distinction between its creation 
 | Seleminism | Strengthens courage, will and belief among allies in an affected area; requires continued prayer and concentration. |
 
 ## Military medical attachments
+
+The institutional identity of religious practitioners remains distinct from military personnel status. See [Faith Healers in Archon Military Service](/Galatonia/articles/faith-healers-in-archon-military-service/).
 
 Within the Archon Armed Forces, independently seconded Faith Healers assist conventional surgeons. The usual allocation is two to three practitioners per medical element. They remain distinct from the military rank and personnel establishment. Their attachment is described in [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/) and the [Archon Battalion Headquarters Company](/Galatonia/articles/archon-battalion-headquarters-company/). The institutional arrangement does not establish identical magical effects across religious traditions.
 

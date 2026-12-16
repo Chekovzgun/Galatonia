@@ -13,10 +13,13 @@ related:
   - archon-military-identity-and-traditions
   - archonian-national-holidays
   - archonian-remembrance-traditions
+  - archon-military-ceremonial-and-remembrance
 ---
 **Regional and institutional observances** coexist with the eight principal Archonian public holidays. Not every celebration or commemoration carries nationwide public holiday status.
 
 ## Observance categories
+
+Armed Forces Day, Browncoat remembrance and formation anniversaries are distinct institutional observances described in [Archon Military Ceremonial and Remembrance](/Galatonia/articles/archon-military-ceremonial-and-remembrance/).
 
 | Observance | Character |
 | --- | --- |

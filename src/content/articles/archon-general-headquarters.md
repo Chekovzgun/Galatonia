@@ -44,6 +44,11 @@ related:
   - archonian-public-finance
   - archonian-foreign-policy
   - archonian-strategic-interests
+  - archon-defence-doctrine
+  - archon-military-professional-thought
+  - archon-recruit-integration-and-military-education
+  - archon-military-instructional-personnel
+  - archon-professional-military-development
 ---
 **General Headquarters (GHQ)** is the central military institution of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It oversees land, sea and air operations and is responsible for the continuing administration and institutional development of the armed forces.
 
@@ -98,6 +103,8 @@ The regular Armed Forces recruit through voluntary contractual service. Enlisted
 
 ## Institutional education and doctrinal review
 
+Common doctrinal principles unite the services within the constitutional defence framework. Professional criticism and historical experience contribute to institutional learning through the established review responsibilities of GHQ. See [Archon Defence Doctrine](/Galatonia/articles/archon-defence-doctrine/); [Archon Military Professional Thought](/Galatonia/articles/archon-military-professional-thought/).
+
 GHQ maintains common standards of recruit education, professional qualifications, leadership preparation and continuing military education. Branch authorities administer their own instructional establishments and identify occupational requirements. GHQ reviews institutional experience and educational deficiencies, coordinating revisions to common standards and doctrine with the services. The [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) system distinguishes professional preparation from military grade and appointment.
 
 Common officer standards and land-service instructional oversight are described further in [Archon Officer Career Development](/Galatonia/articles/archon-officer-career-development/) and [Archon Land Forces Training Establishments](/Galatonia/articles/archon-land-forces-training-establishments/).
@@ -105,6 +112,8 @@ Common officer standards and land-service instructional oversight are described 
 Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/).
 
 ## Personnel integration
+
+Common recruit integration and individual professional development complement the established oversight of personnel representation. Instructional appointments contribute to the application of common educational standards. See [Archon Recruit Integration and Military Education](/Galatonia/articles/archon-recruit-integration-and-military-education/); [Archon Military Instructional Personnel](/Galatonia/articles/archon-military-instructional-personnel/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 The reconstruction of the Armed Forces abolished purchased commissions and racial restrictions on service and officer ranks. GHQ developed an important role in assessing officer suitability and appointments. The institution also monitors the racial composition of units, branches and departments to prevent exclusive enclaves from forming. Although widely understood within the Sphere, this practice is not publicly communicated by GHQ. Representation is managed at its discretion rather than through fixed racial quotas; concentrations arising from professional aptitude, recruitment patterns or physiological characteristics are not in themselves treated as enclaves.
 

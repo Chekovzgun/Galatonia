@@ -21,6 +21,13 @@ related:
   - archon-officer-career-development
   - archon-land-forces-training-establishments
   - samuel-tarson
+  - archon-defence-doctrine
+  - archon-military-professional-thought
+  - archon-recruit-integration-and-military-education
+  - archon-military-instructional-personnel
+  - archon-professional-military-development
+  - archon-military-engineering-and-technical-service-culture
+  - archon-military-medical-service-culture
 ---
 **Archon military training and education** comprises the institutions and professional standards through which the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) prepare personnel for military service. The system combines common military education, branch-specific qualifications and continuing professional development. [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) oversees institutional standards and doctrine, while the individual services administer preparation for their professional occupations.
 
@@ -46,6 +53,8 @@ These stages describe the educational framework rather than a universal timetabl
 
 ## Initial recruit education
 
+Common recruit education introduces personnel to a shared professional identity. Experienced instructors contribute to individual development, and continuing education extends beyond initial occupational preparation. See [Archon Recruit Integration and Military Education](/Galatonia/articles/archon-recruit-integration-and-military-education/); [Archon Military Instructional Personnel](/Galatonia/articles/archon-military-instructional-personnel/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
+
 Initial education introduces recruits to the common institutional identity and obligations of the Armed Forces. Instruction includes military regulations, personal administration, professional conduct, physical preparation appropriate to individual suitability, first aid and safety. Recruits learn the distinction between grades, appointments and institutional responsibilities.
 
 The multiracial establishment applies common professional standards without assuming that every race possesses identical physiology. Assessment is appropriate to the actual responsibilities of an occupation rather than ancestry. This principle is consistent with the prohibition of racial bars to military service.
@@ -53,6 +62,8 @@ The multiracial establishment applies common professional standards without assu
 The completion of initial education is distinct from qualification for a particular occupation. Recruits subsequently undertake branch and occupational preparation before assuming the responsibilities for which they are selected.
 
 ## Occupational education
+
+Technical and medical occupations retain professional qualifications appropriate to their responsibilities within the common educational framework. See [Archon Military Engineering and Technical Service Culture](/Galatonia/articles/archon-military-engineering-and-technical-service-culture/); [Archon Military Medical Service Culture](/Galatonia/articles/archon-military-medical-service-culture/).
 
 The land, maritime and aerial branches maintain instructional arrangements suited to their own professional requirements. The land forces prepare personnel for infantry, administrative, engineering, medical, communications and logistical occupations. The Maritime Forces maintain watercraft and shore-establishment qualifications. The Aerial Forces maintain flying, technical and ground-establishment qualifications.
 
@@ -83,6 +94,8 @@ Professional education continues throughout service. Personnel maintain occupati
 Military-sponsored education contributes to professional retention and allows personnel to develop expertise beyond their initial appointments. The completion of education or a service contract remains distinct from eligibility for promotion and appointment.
 
 ## Doctrine and institutional learning
+
+Common defence principles, historical military thought and continuing professional debate inform education within the established institutional review framework. See [Archon Defence Doctrine](/Galatonia/articles/archon-defence-doctrine/); [Archon Military Professional Thought](/Galatonia/articles/archon-military-professional-thought/).
 
 GHQ maintains responsibility for military doctrine and institutional training. Service authorities contribute professional experience and identify deficiencies in existing educational standards. Institutional reviews draw upon historical experience, reports from service establishments, equipment assessments and the results of training.
 

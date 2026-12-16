@@ -18,6 +18,8 @@ related:
   - archon-formation-honours
   - archon-enlisted-career-progression
   - 34th-alder-battalion
+  - archon-regimental-identity-and-formation-communities
+  - archon-infantry-service-culture
 ---
 The **11th Rodrot Rifles**, informally called the Old Roots, is a rifle infantry company of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). Its traditional motto is *Deep Roots, Steady Hands.*
 
@@ -28,6 +30,8 @@ The company traces its formation to 1436 A.Di., during the centuries of military
 The origin of the name Rodrot is not assigned to a specific geographical locality. The company's history is preserved through its own records and traditions rather than through claims of an unchanged establishment.
 
 ## Contemporary identity
+
+Enlisted mentorship and reliability exemplify the continuity of professional knowledge within a formation community. See [Archon Regimental Identity and Formation Communities](/Galatonia/articles/archon-regimental-identity-and-formation-communities/); [Archon Infantry Service Culture](/Galatonia/articles/archon-infantry-service-culture/).
 
 The Rifles cultivate a reputation for reliability, endurance and the preservation of professional standards. Enlisted mentorship is prominent in the company's traditions, with experienced personnel passing their knowledge and customs to newer members.
 

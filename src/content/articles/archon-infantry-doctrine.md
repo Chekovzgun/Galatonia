@@ -28,6 +28,10 @@ related:
   - archon-land-forces
   - samuel-tarson
   - ferida-korilane
+  - archon-defence-doctrine
+  - archon-military-professional-thought
+  - archon-land-forces-professional-culture
+  - archon-infantry-service-culture
 ---
 **Archon infantry doctrine** is the established infantry tradition of the [Archon Sphere](/Galatonia/articles/archon-sphere/), characterised by the complementary principles of sustained firepower and manoeuvre. Its organisational identity rests upon the platoon as the smallest formal tactical unit and the division of responsibilities between Riflemen Teams and Heavy Gun Teams.
 
@@ -59,6 +63,8 @@ Specialised weapon-platform platoons retain a Riflemen Team component alongside 
 
 ## Institutional context
 
+The institutional importance of infantry is accompanied by professional traditions of reliability, discipline and collective responsibility within the common land establishment. See [Archon Land Forces Professional Culture](/Galatonia/articles/archon-land-forces-professional-culture/); [Archon Infantry Service Culture](/Galatonia/articles/archon-infantry-service-culture/).
+
 Infantry doctrine falls within the wider doctrinal responsibilities of [Archon General Headquarters](/Galatonia/articles/archon-general-headquarters/). Its organisational expression belongs to the land branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/).
 
 The land forces' instructional establishments incorporate institutional doctrine into professional education under GHQ oversight. The [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) system provides common educational standards while preserving branch-specific qualifications. The infantry-first principle is a land-force tradition, not a requirement that every military occupation follow an identical instructional programme.
@@ -76,5 +82,7 @@ The development of combined-arms operations in 1618 A.Di., the postwar debates o
 The precise date of adoption of the contemporary doctrine and platoon organisation remains unknown.
 
 ## Military intellectual debate
+
+The established infantry tradition belongs to a wider national defence framework. Historical military thinkers and contemporary specialist advocates contribute to professional discussion without independently altering adopted doctrine. See [Archon Defence Doctrine](/Galatonia/articles/archon-defence-doctrine/); [Archon Military Professional Thought](/Galatonia/articles/archon-military-professional-thought/).
 
 [Samuel Tarson](/Galatonia/articles/samuel-tarson/) became a leading theorist after the Second Loretician–Archon War, examining the relationship between industrial change and military institutions. [Ferida Korilane](/Galatonia/articles/ferida-korilane/) advocates greater professional recognition of armour within the Land Forces. Their writings form part of professional debate, not a replacement for established doctrine.

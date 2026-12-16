@@ -30,6 +30,12 @@ related:
   - garuda-abstention
   - archonian-remembrance-traditions
   - archonian-regional-and-institutional-observances
+  - archon-recruit-integration-and-military-education
+  - archon-professional-military-development
+  - archon-military-service-life-and-barracks-communities
+  - archon-military-ceremonial-and-remembrance
+  - archon-military-symbols-and-formation-heritage
+  - archon-veterans-communities-and-civilian-military-relations
 ---
 **Archon military identity and traditions** encompass the common professional culture of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), their historical inheritance and the institutional symbols through which personnel identify with the military. The land, maritime and aerial branches possess distinct professional responsibilities within a unified national institution.
 
@@ -73,6 +79,10 @@ See [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ran
 
 ## Professional customs and remembrance
 
+Professional companionship and remembrance can extend beyond regular military employment into civilian life. See [Archon Veterans’ Communities and Civilian–Military Relations](/Galatonia/articles/archon-veterans-communities-and-civilian-military-relations/).
+
+The shared experience of personnel is described in [Archon Military Service Life and Barracks Communities](/Galatonia/articles/archon-military-service-life-and-barracks-communities/), while [Archon Military Ceremonial and Remembrance](/Galatonia/articles/archon-military-ceremonial-and-remembrance/) distinguishes military observances from national mourning. [Archon Military Symbols and Formation Heritage](/Galatonia/articles/archon-military-symbols-and-formation-heritage/) describes the relationship between common institutional symbols and collective formation traditions.
+
 Military institutional observances, Browncoat remembrance and formation anniversaries coexist with national commemorations. The Day of Remembrance on 12 Elaris honours civilian and military losses rather than celebrating military victory. See [Archonian Remembrance Traditions](/Galatonia/articles/archonian-remembrance-traditions/) and [Archonian Regional and Institutional Observances](/Galatonia/articles/archonian-regional-and-institutional-observances/).
 
 The historical reconstruction of the military informs the professional education of its personnel. The imperial inheritance and the Browncoat experience are treated as parts of the same institutional history, with the abolition of hereditary privilege and racial restrictions distinguishing the contemporary Armed Forces from their predecessor.
@@ -84,6 +94,8 @@ The military's traditions are shared across its service branches, while individu
 Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/), [Archon Campaign and Service Medals](/Galatonia/articles/archon-campaign-and-service-medals/) and [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).
 
 ## Education and continuity
+
+The integration of new recruits and continuing professional education connect the common military identity with the experience of personnel throughout service. See [Archon Recruit Integration and Military Education](/Galatonia/articles/archon-recruit-integration-and-military-education/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 Richvern Military Academy and the wider military educational establishment contribute to continuity of professional identity. Instruction in the responsibilities of military service connects the contemporary grade and appointment system to the constitutional reconstruction of the Armed Forces. The institution's common standards extend to volunteers from all constituent peoples of the Sphere.
 

@@ -16,6 +16,8 @@ related:
   - archon-military-ranks-and-uniforms
   - archon-armed-forces
   - 11th-rodrot-rifles
+  - archon-military-instructional-personnel
+  - archon-professional-military-development
 ---
 **Enlisted career progression** in the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) begins with voluntary contractual recruitment and continues through occupational education, service experience and assessment for greater responsibilities. The system serves the Land, Maritime and Aerial Forces under common personnel standards. It permits experienced specialists to remain in enlisted service without requiring a commission to pursue professional advancement.
 
@@ -26,6 +28,8 @@ Enlisted personnel sign an initial five-year service contract. Selection conside
 Completion of common recruit education does not itself confer a specialist qualification. A qualified servicemember may subsequently acquire additional qualifications as equipment, responsibilities and service requirements change. The [military training and education system](/Galatonia/articles/archon-military-training-and-education/) governs the distinction between initial instruction and occupational preparation.
 
 ## Career development
+
+Experienced enlisted personnel contribute to mentorship and specialist instruction while pursuing professional development within the enlisted establishment. See [Archon Military Instructional Personnel](/Galatonia/articles/archon-military-instructional-personnel/); [Archon Professional Military Development](/Galatonia/articles/archon-professional-military-development/).
 
 | Career stage | Professional emphasis |
 | --- | --- |

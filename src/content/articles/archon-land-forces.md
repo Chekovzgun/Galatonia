@@ -43,6 +43,12 @@ related:
   - garuda-rifles
   - 11th-rodrot-rifles
   - 8th-colour-company
+  - archon-defence-doctrine
+  - archon-military-professional-thought
+  - archon-land-forces-professional-culture
+  - archon-regimental-identity-and-formation-communities
+  - archon-infantry-service-culture
+  - archon-armour-and-artillery-professional-culture
 ---
 The **Archon Land Forces** are the land warfare branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) and form the foundation of the Sphere's military power. Characterised by a longstanding emphasis on infantry, the Land Forces combine conventional infantry formations with armour, artillery, military engineering and a dedicated network of logistical and medical support.
 
@@ -129,6 +135,10 @@ A corps comprises a variable number of divisions, a 1,000-person Corps Headquart
 | Field Army Headquarters | General | 45 peacetime; 963 wartime |
 
 ## Doctrine and military culture
+
+The shared identity of the army encompasses infantry heritage, formation communities and the distinct professional cultures of armoured and artillery personnel. See [Archon Land Forces Professional Culture](/Galatonia/articles/archon-land-forces-professional-culture/); [Archon Regimental Identity and Formation Communities](/Galatonia/articles/archon-regimental-identity-and-formation-communities/); [Archon Infantry Service Culture](/Galatonia/articles/archon-infantry-service-culture/); [Archon Armour and Artillery Professional Culture](/Galatonia/articles/archon-armour-and-artillery-professional-culture/).
+
+The infantry-first tradition forms part of a broader national defence philosophy. Professional debate over military modernisation and specialist recognition remains distinct from adopted institutional doctrine. See [Archon Defence Doctrine](/Galatonia/articles/archon-defence-doctrine/); [Archon Military Professional Thought](/Galatonia/articles/archon-military-professional-thought/).
 
 *Main article: [Archon Infantry Doctrine](/Galatonia/articles/archon-infantry-doctrine/)*
 

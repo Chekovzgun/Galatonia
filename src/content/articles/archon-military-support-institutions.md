@@ -23,6 +23,10 @@ related:
   - archon-river-stations
   - archon-industrial-supply
   - keldran-central-stores
+  - archon-military-logistics-and-sustainment-culture
+  - archon-military-engineering-and-technical-service-culture
+  - archon-military-medical-service-culture
+  - faith-healers-in-archon-military-service
 ---
 The **Archon military support institutions** comprise the administrative and professional establishments responsible for sustaining the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). They encompass conventional logistics, magical equipment support, engineering, medicine and communications across the land, maritime and aerial branches. Support establishments form part of the existing service and formation organisation rather than constituting additional independent service branches.
 
@@ -86,6 +90,8 @@ Communications personnel and technical maintenance personnel possess related but
 The [Archon Armoured Battalion](/Galatonia/articles/archon-armoured-battalion/) and [Archon Artillery Battalion](/Galatonia/articles/archon-artillery-battalion/) each retain a dedicated Logistics and Technical Support Company. These companies' equipment-specific establishments are distinct from the standard infantry Logistics Company. Reference personnel allocations are 200 for the armoured battalion support company and 180 for the artillery battalion support company, with conventional maintenance and mana sustainment retained as distinct responsibilities.
 
 ## Professional standards
+
+Support occupations maintain distinct professional traditions within the common military institution. See [Archon Military Logistics and Sustainment Culture](/Galatonia/articles/archon-military-logistics-and-sustainment-culture/); [Archon Military Engineering and Technical Service Culture](/Galatonia/articles/archon-military-engineering-and-technical-service-culture/); [Archon Military Medical Service Culture](/Galatonia/articles/archon-military-medical-service-culture/); [Faith Healers in Archon Military Service](/Galatonia/articles/faith-healers-in-archon-military-service/).
 
 Support personnel are recruited and educated within the common contractual and professional military framework. Engineering, medical, logistical and communications occupations require qualifications appropriate to their professional responsibilities. Military grade, technical qualification and appointment remain distinct. Seconded religious practitioners retain their separate institutional identity.
 

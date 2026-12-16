@@ -21,6 +21,7 @@ related:
   - massacre-of-tavern-bosch
   - siege-of-rosenfeld
   - arkosian-revolutionary-council
+  - archon-veterans-communities-and-civilian-military-relations
 ---
 The **Browncoats** were a historical opposition movement of the Arkos Empire, whose predominant element by the Third Arkos Civil War consisted of disaffected former military veterans. Their informal name referred to their distinctive brown coats. Their origins lay in associations of serving and former enlisted personnel rather than an explicitly revolutionary organisation.
 
@@ -55,6 +56,8 @@ The Browncoats exterminated rival Human opposition groups whose views they regar
 The [Siege of Rosenfeld](/Galatonia/articles/siege-of-rosenfeld/) subsequently catalysed the establishment of the [Arkosian Revolutionary Council](/Galatonia/articles/arkosian-revolutionary-council/), in which Browncoat representatives participated alongside civilian opposition and aristocratic reformist interests.
 
 ## Historical inheritance
+
+The historical experience of former imperial service personnel forms part of the context for contemporary [veterans’ communities and civilian–military relations](/Galatonia/articles/archon-veterans-communities-and-civilian-military-relations/), distinct from the political identity of the historical Browncoat movement.
 
 After the [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di., suitable Browncoat veterans and former imperial personnel entered the reconstructed Archon Armed Forces. The modern institution preserves useful military experience while rejecting purchased commissions and racial restrictions. The Browncoats are part of its historical heritage, not a modern rank or service branch. See [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/).
 

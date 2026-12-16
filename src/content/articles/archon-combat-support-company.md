@@ -28,6 +28,7 @@ related:
   - ka10-carbine
   - archon-military-support-institutions
   - archon-specialised-support-battalions
+  - archon-military-engineering-and-technical-service-culture
 ---
 The **Archon Combat Support Company** is one of the seven companies of the standard [Archon Infantry Battalion](/Galatonia/articles/archon-infantry-battalion/). Its standard establishment comprises 231 military personnel. It provides the battalion with dedicated reconnaissance, mortar, anti-material, field gun and engineering elements in addition to the infantry companies' own specialist platoons.
 
@@ -69,6 +70,8 @@ The Anti-Material Platoon and Field Gun Platoon constitute separate specialist e
 The internal personnel and equipment allocations of the component formations remain unconfirmed.
 
 ## Institutional relationship
+
+Specialist engineering responsibilities contribute to the broader professional identity of military technical personnel. See [Archon Military Engineering and Technical Service Culture](/Galatonia/articles/archon-military-engineering-and-technical-service-culture/).
 
 The Combat Support Company accounts for 231 of the 1,118 military personnel of the standard Infantry Battalion. Its establishment is distinct from those of the Headquarters Company, four Infantry Companies and separate Logistics Company.
 

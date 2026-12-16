@@ -25,6 +25,7 @@ related:
   - archon-regiment
   - archon-armoured-battalion
   - archon-artillery-battalion
+  - archon-infantry-service-culture
 ---
 The **Archon Infantry Battalion** is a standard infantry formation of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). Its standard establishment comprises seven companies and 1,118 military personnel, excluding independently seconded Faith Healers.
 
@@ -85,6 +86,8 @@ The standard Infantry Battalion does not incorporate specialised armour or artil
 The [Archon Regiment](/Galatonia/articles/archon-regiment/) and higher formations are addressed separately.
 
 ## Historical context
+
+Infantry personnel share an institutional identity across distinct appointments and occupations. Professional experience and mentorship contribute to the continuity of formation standards. See [Archon Infantry Service Culture](/Galatonia/articles/archon-infantry-service-culture/).
 
 The [First Loretician–Archon War](/Galatonia/history/#event-140), [Second Loretician–Archon War](/Galatonia/history/#event-167) and subsequent military modernisation provide the general historical context for the contemporary battalion establishment. The precise date of adoption of the seven-company establishment remains unknown.
 

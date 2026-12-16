@@ -16,10 +16,13 @@ related:
   - archonian-contemporary-social-tensions
   - archonian-industrial-relations
   - archonian-social-welfare
+  - archon-veterans-communities-and-civilian-military-relations
 ---
 **Archonian civilian associations** represent a range of socioeconomic and cultural interests under established constitutional protections for peaceful assembly, association and expression.
 
 ## Civilian organisations
+
+Former service personnel may participate in lawful civilian associations within the same constitutional framework as other citizens. See [Archon Veterans’ Communities and Civilian–Military Relations](/Galatonia/articles/archon-veterans-communities-and-civilian-military-relations/).
 
 Independent labour organisations and employer associations may negotiate collective arrangements; independent charitable, religious and mutual assistance establishments complement public welfare. See [Archonian Industrial Relations](/Galatonia/articles/archonian-industrial-relations/); [Archonian Social Welfare](/Galatonia/articles/archonian-social-welfare/).
 

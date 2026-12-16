@@ -18,6 +18,10 @@ related:
   - military-institutions
   - archon-divisional-support-regiment
   - archon-corps-sustainment-regiment
+  - archon-military-logistics-and-sustainment-culture
+  - archon-military-engineering-and-technical-service-culture
+  - archon-military-medical-service-culture
+  - faith-healers-in-archon-military-service
 ---
 **Archon specialised support battalions** are the permanent professional formations of the [Divisional Support Regiment](/Galatonia/articles/archon-divisional-support-regiment/) and [Corps Sustainment Regiment](/Galatonia/articles/archon-corps-sustainment-regiment/). Their establishments differ from that of a standard Infantry Battalion. Each battalion has a Headquarters Company incorporating its Lieutenant Colonel commander, Major executive officer and Master Sergeant Battalion Sergeant Major. Functional company totals include their command personnel.
 
@@ -48,6 +52,8 @@ The five battalions' aggregate strength is additional to the regiment's 160-pers
 The five battalions' aggregate strength is additional to the corps sustainment regiment's 160-person headquarters.
 
 ## Professional responsibilities
+
+The distinct occupations of the battalions reflect the professional cultures of sustainment, engineering and medical service, alongside independently seconded religious practitioners. See [Archon Military Logistics and Sustainment Culture](/Galatonia/articles/archon-military-logistics-and-sustainment-culture/); [Archon Military Engineering and Technical Service Culture](/Galatonia/articles/archon-military-engineering-and-technical-service-culture/); [Archon Military Medical Service Culture](/Galatonia/articles/archon-military-medical-service-culture/); [Faith Healers in Archon Military Service](/Galatonia/articles/faith-healers-in-archon-military-service/).
 
 The battalions maintain distinct supply, transport, maintenance, medical and mana-support occupations. Their professional requirements vary according to the institutional responsibilities of their parent regiment. Medical establishments may receive independently seconded Faith Healers, who remain outside the military personnel totals.
 

@@ -19,6 +19,7 @@ related:
   - archon-campaign-and-service-medals
   - archon-formation-honours
   - elara-renn
+  - archon-military-symbols-and-formation-heritage
 ---
 **Military honours and decorations** of the Archon Armed Forces recognise courage, exceptional professional accomplishment and service to the Sphere. The common system extends across the Land, Maritime and Aerial Forces and reflects the professional identity of the military reconstructed after the collapse of the Arkos Empire.
 
@@ -47,6 +48,8 @@ Recommendations describe the conduct or contribution concerned and are assessed 
 Campaign and service distinctions record participation or sustained service rather than necessarily signifying exceptional courage. Collective honours recognise formations rather than conferring individual gallantry awards upon all their members. These distinctions are described in [Archon Campaign and Service Medals](/Galatonia/articles/archon-campaign-and-service-medals/) and [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).
 
 ## Military identity
+
+Individual recognition is distinct from the symbolic heritage inherited through membership of a formation. See [Archon Military Symbols and Formation Heritage](/Galatonia/articles/archon-military-symbols-and-formation-heritage/).
 
 The honours system complements the common emblem, rank insignia and commemorative traditions described in [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/). Decorations are distinct from the shoulder insignia of rank and the separate appointment pin of the Company Sergeant Major. Their recognition of achievement is independent of hereditary standing.
 

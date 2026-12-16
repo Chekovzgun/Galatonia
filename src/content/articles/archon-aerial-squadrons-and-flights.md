@@ -18,6 +18,7 @@ related:
   - archon-military-ranks-and-uniforms
   - archon-aviation-groups
   - 14th-kestrel-squadron
+  - archon-flying-personnel-and-squadron-culture
 ---
 The **squadron** is the principal permanent flying formation of the [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/). Squadrons administer aircraft, flying personnel and their assigned support staff. A flight is a subordinate flying subdivision, ordinarily organised around a small number of aircraft rather than a fixed number of military personnel.
 
@@ -38,6 +39,8 @@ The reference organisation consists of three aircraft per flight and three fligh
 The common [Archon military rank system](/Galatonia/articles/archon-military-ranks-and-uniforms/) applies to aviation appointments. Flying qualifications and military rank are distinct. The listed appointment grades are reference grades; they do not establish a separate aviation rank system.
 
 ## Flying personnel
+
+Squadron identity encompasses collective responsibility, professional mentorship and the contributions of assigned personnel. See [Archon Flying Personnel and Squadron Culture](/Galatonia/articles/archon-flying-personnel-and-squadron-culture/).
 
 Aircraft crew requirements differ between the models in the [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue. A squadron's flying personnel are therefore distinct from its aircraft count. The reference nine-aircraft establishment does not determine total personnel strength, the number of reserve aircraft, the availability of aircraft or the number of qualified personnel held for relief and instruction. Command appointments and flying qualifications must be accounted for without counting the same personnel twice.
 
