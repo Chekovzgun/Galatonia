@@ -14,10 +14,13 @@ related:
   - archonian-civic-celebrations
   - archonian-regional-and-institutional-observances
   - archon-military-ceremonial-and-remembrance
+  - archon-veterans-communities-and-civilian-military-relations
 ---
 **Archonian remembrance traditions** distinguish the national commemoration of loss from civic celebrations of statehood and military institutional ceremonies.
 
 ## Day of Remembrance
+
+Former military personnel form part of the wider civic community participating in remembrance of both civilian and military losses. See [Archon Veterans’ Communities and Civilian–Military Relations](/Galatonia/articles/archon-veterans-communities-and-civilian-military-relations/).
 
 The national observance is distinct from the military institutional commemorations described in [Archon Military Ceremonial and Remembrance](/Galatonia/articles/archon-military-ceremonial-and-remembrance/).
 

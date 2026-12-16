@@ -19,6 +19,7 @@ related:
   - archon-military-identity-and-traditions
   - archon-recruit-integration-and-military-education
   - archon-military-instructional-personnel
+  - archon-veterans-and-civilian-reintegration
 ---
 **Archon professional military development** encompasses continuing education, qualification maintenance, mentorship and professional assessment throughout service in the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/). It connects the initial education of personnel with subsequent occupational experience, leadership preparation and changing institutional requirements.
 
@@ -35,6 +36,8 @@ The [enlisted career establishment](/Galatonia/articles/archon-enlisted-career-p
 The [officer career establishment](/Galatonia/articles/archon-officer-career-development/) requires continuing assessment of competence, conduct, experience and suitability. [Richvern Military Academy](/Galatonia/articles/richvern-military-academy/) provides a principal commissioning pathway alongside direct entry. Neither pathway establishes automatic professional precedence. Military-sponsored further education completed by direct-entry officers adds three years to their service bond, distinct from the five-year initial officer obligation.
 
 ## Branch and specialist qualifications
+
+Occupational records may assist personnel entering civilian employment, although military qualifications do not automatically meet the requirements of a civilian profession. See [Archon Veterans and Civilian Reintegration](/Galatonia/articles/archon-veterans-and-civilian-reintegration/).
 
 The [Land Forces training establishments](/Galatonia/articles/archon-land-forces-training-establishments/), [Maritime Forces training establishments](/Galatonia/articles/archon-maritime-training-establishments/) and [Aviation training establishments](/Galatonia/articles/archon-aviation-training-establishments/) maintain education appropriate to their branch responsibilities. Qualification in one occupation is not equivalent to qualification in another. Professional records distinguish education, grade, appointment and contractual obligations.
 

@@ -11,6 +11,7 @@ related:
   - archonian-social-welfare
   - archonian-wealth-and-class-relations
   - archonian-public-finance
+  - archon-veterans-welfare-and-service-recognition
 ---
 Retirement arrangements accommodate different lifespans and maturation rates. Equitable provision rather than identical chronological requirements is the governing principle.
 
@@ -27,5 +28,7 @@ Long-lived individuals may pursue several careers. Retirement need not constitut
 Public assistance remains available under separate qualifying circumstances. Exact retirement ages, contribution formulas, benefit durations and actuarial calculations remain unspecified. Military service pensions remain distinct.
 
 ## Related context
+
+Military pensions and recognition for completed service are addressed separately from ordinary civilian retirement provision in [Archon Veterans’ Welfare and Service Recognition](/Galatonia/articles/archon-veterans-welfare-and-service-recognition/).
 
 [Archonian Social Insurance](/Galatonia/articles/archonian-social-insurance/); [Archonian Social Welfare](/Galatonia/articles/archonian-social-welfare/); [Archonian Wealth and Class Relations](/Galatonia/articles/archonian-wealth-and-class-relations/); [Archonian Public Finance](/Galatonia/articles/archonian-public-finance/).

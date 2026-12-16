@@ -14,6 +14,7 @@ related:
   - archonian-civilian-associations
   - archonian-public-finance
   - archon-sphere
+  - archon-veterans-welfare-and-service-recognition
 ---
 Three complementary layers comprise civilian welfare: contributory social insurance, public social assistance for vulnerable individuals including those without sufficient contribution histories, and independent welfare institutions including charitable and religious establishments, mutual assistance societies, cooperatives and private insurance.
 
@@ -31,6 +32,8 @@ Three complementary layers comprise civilian welfare: contributory social insura
 This mixed establishment does not establish universal free healthcare, unconditional income payments or comprehensive government ownership of welfare institutions.
 
 ## Institutional responsibilities
+
+The welfare circumstances of former service personnel intersect with the established mixed welfare system. Military service arrangements constitute a separate institutional framework. See [Archon Veterans’ Welfare and Service Recognition](/Galatonia/articles/archon-veterans-welfare-and-service-recognition/).
 
 | Institution | Responsibility |
 | --- | --- |

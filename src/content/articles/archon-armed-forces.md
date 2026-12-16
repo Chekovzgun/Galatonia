@@ -82,6 +82,9 @@ related:
   - archon-military-service-life-and-barracks-communities
   - archon-military-ceremonial-and-remembrance
   - archon-military-symbols-and-formation-heritage
+  - archon-veterans-and-civilian-reintegration
+  - archon-veterans-welfare-and-service-recognition
+  - archon-veterans-communities-and-civilian-military-relations
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
@@ -307,6 +310,8 @@ The service provides air defence, reconnaissance, aerial support, military trans
 ## Personnel
 
 ### Personnel and recruitment
+
+The professional relationship between the military and wider society extends beyond regular service through [veterans’ civilian reintegration](/Galatonia/articles/archon-veterans-and-civilian-reintegration/), [veterans’ welfare and service recognition](/Galatonia/articles/archon-veterans-welfare-and-service-recognition/) and [veterans’ communities and civilian–military relations](/Galatonia/articles/archon-veterans-communities-and-civilian-military-relations/). Completion of contractual obligations is distinct from civilian retirement, while prior military service does not confer civilian authority.
 
 *Main article: [Archon Military Personnel and Recruitment](/Galatonia/articles/archon-military-personnel-and-recruitment/)*
 

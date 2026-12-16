@@ -501,7 +501,9 @@
         "lorraine-voltrune",
         "archonian-military-justice",
         "archon-recruit-integration-and-military-education",
-        "archon-professional-military-development"
+        "archon-professional-military-development",
+        "archon-veterans-and-civilian-reintegration",
+        "archon-veterans-welfare-and-service-recognition"
       ],
       "workPackage": "E01 A07",
       "sources": [
@@ -524,6 +526,10 @@
         {
           "source": "Author approval of consolidated AS08.2 Option C",
           "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -941,7 +947,8 @@
         "archon-professional-military-development",
         "archon-military-service-life-and-barracks-communities",
         "archon-military-ceremonial-and-remembrance",
-        "archon-military-symbols-and-formation-heritage"
+        "archon-military-symbols-and-formation-heritage",
+        "archon-veterans-communities-and-civilian-military-relations"
       ],
       "workPackage": "E01 A10",
       "sources": [
@@ -968,6 +975,10 @@
         {
           "source": "Author approval of consolidated AS08.7 Option C",
           "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -2742,7 +2753,8 @@
         "archon-military-identity-and-traditions",
         "archon-military-personnel-and-recruitment",
         "first-loretician-archon-war",
-        "second-loretician-archon-war"
+        "second-loretician-archon-war",
+        "archon-veterans-welfare-and-service-recognition"
       ],
       "workPackage": "AF09 — honours and distinctions",
       "sources": [
@@ -2753,6 +2765,10 @@
         {
           "source": "Delegated AF09 development",
           "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -4417,7 +4433,8 @@
         "hawthorn-spears",
         "massacre-of-tavern-bosch",
         "siege-of-rosenfeld",
-        "arkosian-revolutionary-council"
+        "arkosian-revolutionary-council",
+        "archon-veterans-communities-and-civilian-military-relations"
       ],
       "workPackage": "AS02.11.2 — military service and Browncoat origins",
       "sources": [
@@ -4456,6 +4473,10 @@
         {
           "source": "Author approval and addition, AS02.13.17",
           "decision": "Organised revolutionary political council in latter half of war; inciting incident was Imperial House besieging its own town for housing Browncoats; Elven commander Taren did not lift siege until approximately half population starved; surname delegated to editor."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -6506,7 +6527,8 @@
         "archonian-civilian-associations",
         "archonian-occupational-safety",
         "archonian-social-insurance",
-        "archonian-social-welfare"
+        "archonian-social-welfare",
+        "archon-veterans-welfare-and-service-recognition"
       ],
       "workPackage": "AS02.21 — consolidated civilian institutions",
       "sources": [
@@ -6529,6 +6551,10 @@
         {
           "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
           "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -7674,7 +7700,8 @@
         "archonian-national-holidays",
         "archonian-civic-celebrations",
         "archonian-regional-and-institutional-observances",
-        "archon-military-ceremonial-and-remembrance"
+        "archon-military-ceremonial-and-remembrance",
+        "archon-veterans-communities-and-civilian-military-relations"
       ],
       "workPackage": "AS05.6 — national holidays and commemorations",
       "sources": [
@@ -7685,6 +7712,10 @@
         {
           "source": "Author approval of consolidated AS08.7 Option C",
           "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -8002,7 +8033,8 @@
         "archonian-social-mobility",
         "archonian-contemporary-social-tensions",
         "archonian-industrial-relations",
-        "archonian-social-welfare"
+        "archonian-social-welfare",
+        "archon-veterans-communities-and-civilian-military-relations"
       ],
       "workPackage": "AS05.8 — social classes and contemporary tensions",
       "sources": [
@@ -8013,6 +8045,10 @@
         {
           "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
           "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -8799,13 +8835,18 @@
         "archonian-commerce-and-labour",
         "constitutional-rights-of-the-archon-sphere",
         "archonian-industrial-relations",
-        "archonian-occupational-safety"
+        "archonian-occupational-safety",
+        "archon-veterans-and-civilian-reintegration"
       ],
       "workPackage": "AS06.6 — labour, employment and welfare",
       "sources": [
         {
           "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
           "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -8908,13 +8949,18 @@
         "archonian-social-insurance",
         "archonian-social-welfare",
         "archonian-wealth-and-class-relations",
-        "archonian-public-finance"
+        "archonian-public-finance",
+        "archon-veterans-welfare-and-service-recognition"
       ],
       "workPackage": "AS06.6 — labour, employment and welfare",
       "sources": [
         {
           "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
           "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -8932,13 +8978,18 @@
         "archonian-civilian-government",
         "archonian-civilian-associations",
         "archonian-public-finance",
-        "archon-sphere"
+        "archon-sphere",
+        "archon-veterans-welfare-and-service-recognition"
       ],
       "workPackage": "AS06.6 — labour, employment and welfare",
       "sources": [
         {
           "source": "Author approval of consolidated AS06.6 labour, employment and welfare, Option C",
           "decision": "Regulated employment and contributory social welfare; eight occupational categories, seven employment arrangements, nine protections, six qualification routes, seven hazard categories, three welfare layers, eight welfare provisions, lifespan-sensitive retirement and three pension arrangements, seven contemporary tensions and seven institutional responsibilities. Independent associations, constitutional safeguards, existing departmental and military distinction retained."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -10568,13 +10619,18 @@
         "archon-aviation-training-establishments",
         "archon-military-identity-and-traditions",
         "archon-recruit-integration-and-military-education",
-        "archon-military-instructional-personnel"
+        "archon-military-instructional-personnel",
+        "archon-veterans-and-civilian-reintegration"
       ],
       "workPackage": "AS08.2 — Recruitment, training and professional education",
       "sources": [
         {
           "source": "Author approval of consolidated AS08.2 Option C",
           "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        },
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
         }
       ],
       "withheld": [
@@ -10987,6 +11043,78 @@
       "withheld": [
         "No new ceremonial dates, formal honours, uniform designs, named celebrations, mandatory routines or regulations.",
         "No changes to existing mottos, formation dates, historical associations, rank distinctions, chronology, atlas or artwork."
+      ]
+    },
+    "archon-veterans-and-civilian-reintegration": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-personnel-and-recruitment",
+        "archon-professional-military-development",
+        "archonian-employment-standards",
+        "archon-veterans-welfare-and-service-recognition",
+        "archon-veterans-communities-and-civilian-military-relations"
+      ],
+      "workPackage": "AS08.8 — Veterans and civilian–military relations",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
+        }
+      ],
+      "withheld": [
+        "No new pension amounts, employment guarantees, statutory veteran privileges, named veterans’ organisations or additional military obligations.",
+        "No changes to service bonds, existing medal eligibility, welfare arrangements, historical associations, constitutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-veterans-welfare-and-service-recognition": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-personnel-and-recruitment",
+        "archon-campaign-and-service-medals",
+        "archonian-retirement-and-pensions",
+        "archonian-social-welfare",
+        "archonian-healthcare-and-welfare",
+        "archon-veterans-and-civilian-reintegration",
+        "archon-veterans-communities-and-civilian-military-relations"
+      ],
+      "workPackage": "AS08.8 — Veterans and civilian–military relations",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
+        }
+      ],
+      "withheld": [
+        "No new pension amounts, employment guarantees, statutory veteran privileges, named veterans’ organisations or additional military obligations.",
+        "No changes to service bonds, existing medal eligibility, welfare arrangements, historical associations, constitutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "archon-veterans-communities-and-civilian-military-relations": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-identity-and-traditions",
+        "browncoats",
+        "archonian-civilian-associations",
+        "archonian-remembrance-traditions",
+        "archon-veterans-and-civilian-reintegration",
+        "archon-veterans-welfare-and-service-recognition"
+      ],
+      "workPackage": "AS08.8 — Veterans and civilian–military relations",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
+        }
+      ],
+      "withheld": [
+        "No new pension amounts, employment guarantees, statutory veteran privileges, named veterans’ organisations or additional military obligations.",
+        "No changes to service bonds, existing medal eligibility, welfare arrangements, historical associations, constitutional authority, chronology, atlas or artwork."
       ]
     }
   },
@@ -13763,6 +13891,37 @@
       "withheld": [
         "No new ceremonial dates, formal honours, uniform designs, named celebrations, mandatory routines or regulations.",
         "No changes to existing mottos, formation dates, historical associations, rank distinctions, chronology, atlas or artwork."
+      ]
+    },
+    "AS08.8": {
+      "newArticles": [
+        "archon-veterans-and-civilian-reintegration",
+        "archon-veterans-welfare-and-service-recognition",
+        "archon-veterans-communities-and-civilian-military-relations"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-military-personnel-and-recruitment",
+        "archon-professional-military-development",
+        "archon-campaign-and-service-medals",
+        "archon-military-identity-and-traditions",
+        "browncoats",
+        "archonian-employment-standards",
+        "archonian-retirement-and-pensions",
+        "archonian-social-welfare",
+        "archonian-healthcare-and-welfare",
+        "archonian-civilian-associations",
+        "archonian-remembrance-traditions"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.8 Option C",
+          "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
+        }
+      ],
+      "withheld": [
+        "No new pension amounts, employment guarantees, statutory veteran privileges, named veterans’ organisations or additional military obligations.",
+        "No changes to service bonds, existing medal eligibility, welfare arrangements, historical associations, constitutional authority, chronology, atlas or artwork."
       ]
     }
   }

@@ -15,6 +15,7 @@ related:
   - archon-military-personnel-and-recruitment
   - first-loretician-archon-war
   - second-loretician-archon-war
+  - archon-veterans-welfare-and-service-recognition
 ---
 **Campaign and service medals** of the Archon Armed Forces recognise qualifying military service, participation in designated campaigns and the contributions of personnel to national defence. They differ from personal decorations for exceptional conduct.
 
@@ -45,6 +46,8 @@ The [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–128
 The dates describe the historical service periods, not the dates on which the distinctions were instituted. Detailed eligibility and the availability of retrospective awards are not specified.
 
 ## Administration
+
+Recognition of completed service or qualifying campaign participation is separate from eligibility for welfare or retirement assistance. See [Archon Veterans’ Welfare and Service Recognition](/Galatonia/articles/archon-veterans-welfare-and-service-recognition/).
 
 Service records distinguish medal entitlement from contractual obligations and professional qualifications. Completion of a service bond or receipt of a medal does not confer automatic promotion. Recognition of campaign participation is compatible with separate individual decorations and collective formation honours.
 

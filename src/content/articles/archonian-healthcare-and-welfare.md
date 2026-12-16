@@ -19,6 +19,7 @@ related:
   - archonian-occupational-safety
   - archonian-social-insurance
   - archonian-social-welfare
+  - archon-veterans-welfare-and-service-recognition
 ---
 The Department of Health and Welfare within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) oversees healthcare, public sanitation, social assistance and civilian healing services in the [Archon Sphere](/Galatonia/articles/archon-sphere/). The mixed healthcare establishment combines public hospitals, private practitioners, charitable institutions and religious healing services.
 
@@ -29,6 +30,8 @@ Independent religious institutions may cooperate with civilian healthcare and we
 Conventional medicine and magical healing are complementary disciplines. Healthcare institutions must accommodate the physiological differences of the Sphere's constituent peoples. Professional training is linked to the [Archonian Education System](/Galatonia/articles/archonian-education-system/); employment-related injuries intersect with the protections of [Archonian Commerce and Labour](/Galatonia/articles/archonian-commerce-and-labour/).
 
 ## Social welfare
+
+Former military personnel may require healthcare or rehabilitation relevant to the continuing consequences of service-related injury or illness. See [Archon Veterans’ Welfare and Service Recognition](/Galatonia/articles/archon-veterans-welfare-and-service-recognition/).
 
 Contributory social insurance, public social assistance and independent institutions form complementary layers of welfare. Occupational safety and healthcare remain distinct but complementary responsibilities. See [Archonian Occupational Safety](/Galatonia/articles/archonian-occupational-safety/); [Archonian Social Insurance](/Galatonia/articles/archonian-social-insurance/); [Archonian Social Welfare](/Galatonia/articles/archonian-social-welfare/).
 

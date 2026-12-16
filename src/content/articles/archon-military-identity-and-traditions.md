@@ -35,6 +35,7 @@ related:
   - archon-military-service-life-and-barracks-communities
   - archon-military-ceremonial-and-remembrance
   - archon-military-symbols-and-formation-heritage
+  - archon-veterans-communities-and-civilian-military-relations
 ---
 **Archon military identity and traditions** encompass the common professional culture of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), their historical inheritance and the institutional symbols through which personnel identify with the military. The land, maritime and aerial branches possess distinct professional responsibilities within a unified national institution.
 
@@ -77,6 +78,8 @@ Uniforms and equipment are adapted to professional duties and the requirements o
 See [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/) and [Archon Standard Rifleman Equipment](/Galatonia/articles/archon-standard-rifleman-equipment/) for the documented rank charts and individual equipment categories.
 
 ## Professional customs and remembrance
+
+Professional companionship and remembrance can extend beyond regular military employment into civilian life. See [Archon Veterans’ Communities and Civilian–Military Relations](/Galatonia/articles/archon-veterans-communities-and-civilian-military-relations/).
 
 The shared experience of personnel is described in [Archon Military Service Life and Barracks Communities](/Galatonia/articles/archon-military-service-life-and-barracks-communities/), while [Archon Military Ceremonial and Remembrance](/Galatonia/articles/archon-military-ceremonial-and-remembrance/) distinguishes military observances from national mourning. [Archon Military Symbols and Formation Heritage](/Galatonia/articles/archon-military-symbols-and-formation-heritage/) describes the relationship between common institutional symbols and collective formation traditions.
 
