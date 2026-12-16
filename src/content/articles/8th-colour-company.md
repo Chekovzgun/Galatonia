@@ -20,6 +20,8 @@ related:
   - 19th-valour-battalion
   - archon-regimental-identity-and-formation-communities
   - archon-infantry-service-culture
+  - archon-military-ceremonial-and-remembrance
+  - archon-military-symbols-and-formation-heritage
 ---
 The **8th Colour Company**, informally called the Colourbearers, is a regular infantry company of the [Archon Land Forces](/Galatonia/articles/archon-land-forces/). Its name reflects the importance of formation colours in its historical identity. The company's traditional motto is *The Colours Shall Remain.*
 
@@ -30,6 +32,8 @@ The company traces its establishment to 1294 A.Di., in the period of military re
 The ceremonial passing of the colours between successive company commanders expresses the enduring identity of the company and the temporary character of individual command. The colours represent the formation rather than the private property or hereditary privilege of its officers.
 
 ## Contemporary identity
+
+The transmission of the colours belongs to the wider traditions of [military ceremonial and remembrance](/Galatonia/articles/archon-military-ceremonial-and-remembrance/) and [formation heritage](/Galatonia/articles/archon-military-symbols-and-formation-heritage/). The preservation of those colours remains distinct from individual honours.
 
 The ceremonial continuity of the colours exemplifies formation identity beyond individual command appointments and remains compatible with regular infantry service. See [Archon Regimental Identity and Formation Communities](/Galatonia/articles/archon-regimental-identity-and-formation-communities/); [Archon Infantry Service Culture](/Galatonia/articles/archon-infantry-service-culture/).
 

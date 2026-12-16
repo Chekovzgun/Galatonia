@@ -33,6 +33,7 @@ related:
   - 5th-skylark-aviation-group
   - 3rd-stillwater-command
   - archon-regimental-identity-and-formation-communities
+  - archon-military-symbols-and-formation-heritage
 ---
 The **named formations of the Archon Armed Forces** possess individual histories and traditions within the common organisation of the three services. Numbered designations identify formations; traditional titles and inherited colours preserve aspects of their professional identity.
 
@@ -66,6 +67,8 @@ The **named formations of the Archon Armed Forces** possess individual histories
 This is a selected collection rather than a complete order of battle or an inventory of military personnel and equipment. Historical designations and lineage do not imply an uninterrupted establishment, an unchanged parent formation or identical organisation over time.
 
 ## Traditions and organisation
+
+Common institutional symbols and the varied traditions of named formations are described in [Archon Military Symbols and Formation Heritage](/Galatonia/articles/archon-military-symbols-and-formation-heritage/).
 
 The histories of named formations illustrate distinct professional communities within a common national military institution. See [Archon Regimental Identity and Formation Communities](/Galatonia/articles/archon-regimental-identity-and-formation-communities/).
 

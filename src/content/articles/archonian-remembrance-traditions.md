@@ -13,10 +13,13 @@ related:
   - archonian-national-holidays
   - archonian-civic-celebrations
   - archonian-regional-and-institutional-observances
+  - archon-military-ceremonial-and-remembrance
 ---
 **Archonian remembrance traditions** distinguish the national commemoration of loss from civic celebrations of statehood and military institutional ceremonies.
 
 ## Day of Remembrance
+
+The national observance is distinct from the military institutional commemorations described in [Archon Military Ceremonial and Remembrance](/Galatonia/articles/archon-military-ceremonial-and-remembrance/).
 
 The Day of Remembrance is observed on 12 Elaris. Flags may be lowered, wreaths placed at memorials and periods of silence observed. Civilian victims, military personnel and those who suffered during the nation's historical conflicts are remembered. The observance encompasses losses in war, political upheaval and civilian catastrophes, including the Siege of Rosenfeld.
 

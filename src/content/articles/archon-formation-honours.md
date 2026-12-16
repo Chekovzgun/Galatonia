@@ -23,6 +23,7 @@ related:
   - 14th-kestrel-squadron
   - 6th-lockkeepers-flotilla
   - archon-regimental-identity-and-formation-communities
+  - archon-military-symbols-and-formation-heritage
 ---
 **Formation honours** are collective distinctions of the Archon Armed Forces, recognising the service, achievements and historical identity of formations across the three branches. They belong to the recognised formation rather than its commander alone.
 
@@ -45,6 +46,8 @@ Formation records preserve recognised distinctions and the circumstances of thei
 The traditions of land formations, flying formations and inland-waterway formations reflect their different professional responsibilities. Collective recognition does not require every service to adopt identical ceremonial objects or observances.
 
 ## Relationship to personal honours
+
+Formation colours and traditional names preserve collective identity but do not establish an award in their own right. See [Archon Military Symbols and Formation Heritage](/Galatonia/articles/archon-military-symbols-and-formation-heritage/).
 
 A formation honour is distinct from a decoration for individual courage or professional achievement. Commanders and other members remain eligible for personal recognition on their own merits. Collective honours do not alter the formation's authorised strength, grade structure or constitutional responsibilities.
 

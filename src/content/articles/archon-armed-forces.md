@@ -79,6 +79,9 @@ related:
   - archon-military-logistics-and-sustainment-culture
   - archon-military-engineering-and-technical-service-culture
   - archon-military-medical-service-culture
+  - archon-military-service-life-and-barracks-communities
+  - archon-military-ceremonial-and-remembrance
+  - archon-military-symbols-and-formation-heritage
 ---
 The **Archon Armed Forces** (AAF) are the national military forces of the [Archon Sphere](/Galatonia/articles/archon-sphere/). They defend its territory, sovereignty and national interests through three services: the [Land Forces](/Galatonia/articles/archon-land-forces/), [Maritime Forces](/Galatonia/articles/archon-maritime-forces/) and [Aerial Forces](/Galatonia/articles/archon-aerial-forces/). The Matriarch Council exercises constitutional authority over the military, while [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ) coordinates the services, administers the forces and oversees mobilisation.
 
@@ -349,6 +352,8 @@ Enlisted infantry wear steel helmets, while officers' field uniform includes a f
 Under [Archonian military justice](/Galatonia/articles/archonian-military-justice/), military commanders exercise limited disciplinary authority over minor infractions, while professional military courts adjudicate serious service offences subject to independent civilian appellate and constitutional oversight. Commanders cannot dictate verdicts or independently impose criminal imprisonment.
 
 ## Military identity and traditions
+
+The military’s shared culture extends from [service life and barracks communities](/Galatonia/articles/archon-military-service-life-and-barracks-communities/) to [ceremonial and remembrance](/Galatonia/articles/archon-military-ceremonial-and-remembrance/) and the preservation of [military symbols and formation heritage](/Galatonia/articles/archon-military-symbols-and-formation-heritage/). These aspects of service connect everyday professional companionship with institutional continuity and the distinct traditions of formations.
 
 *Main article: [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/)*
 

@@ -938,7 +938,10 @@
         "archonian-remembrance-traditions",
         "archonian-regional-and-institutional-observances",
         "archon-recruit-integration-and-military-education",
-        "archon-professional-military-development"
+        "archon-professional-military-development",
+        "archon-military-service-life-and-barracks-communities",
+        "archon-military-ceremonial-and-remembrance",
+        "archon-military-symbols-and-formation-heritage"
       ],
       "workPackage": "E01 A10",
       "sources": [
@@ -961,6 +964,10 @@
         {
           "source": "Author approval of consolidated AS08.2 Option C",
           "decision": "Common service and individual professional development; three new codices and eleven targeted revisions. Recruit experience, individual suitability, multiracial integration, professional mentorship, enlisted expertise, academy and direct-entry equality, continuing education."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -2705,7 +2712,8 @@
         "archon-military-personnel-and-recruitment",
         "archon-campaign-and-service-medals",
         "archon-formation-honours",
-        "elara-renn"
+        "elara-renn",
+        "archon-military-symbols-and-formation-heritage"
       ],
       "workPackage": "AF09 — honours and distinctions",
       "sources": [
@@ -2716,6 +2724,10 @@
         {
           "source": "Delegated AF09 development",
           "decision": "New named personal decorations, service distinctions and collective honours; broad eligibility and recognition principles."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -2763,7 +2775,8 @@
         "8th-colour-company",
         "14th-kestrel-squadron",
         "6th-lockkeepers-flotilla",
-        "archon-regimental-identity-and-formation-communities"
+        "archon-regimental-identity-and-formation-communities",
+        "archon-military-symbols-and-formation-heritage"
       ],
       "workPackage": "AF09 — honours and distinctions",
       "sources": [
@@ -2778,6 +2791,10 @@
         {
           "source": "Author approval of consolidated AS08.3 Option C",
           "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -2811,7 +2828,8 @@
         "ii-crownshield-corps",
         "5th-skylark-aviation-group",
         "3rd-stillwater-command",
-        "archon-regimental-identity-and-formation-communities"
+        "archon-regimental-identity-and-formation-communities",
+        "archon-military-symbols-and-formation-heritage"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2826,6 +2844,10 @@
         {
           "source": "Author approval of consolidated AS08.3 Option C",
           "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -2943,7 +2965,9 @@
         "archon-military-identity-and-traditions",
         "19th-valour-battalion",
         "archon-regimental-identity-and-formation-communities",
-        "archon-infantry-service-culture"
+        "archon-infantry-service-culture",
+        "archon-military-ceremonial-and-remembrance",
+        "archon-military-symbols-and-formation-heritage"
       ],
       "workPackage": "AF10 — named formations",
       "sources": [
@@ -2958,6 +2982,10 @@
         {
           "source": "Author approval of consolidated AS08.3 Option C",
           "decision": "A common army with distinct professional cultures; four new codices and twelve targeted revisions. Infantry heritage, formation communities, specialist identity, professional mentorship, and established Garuda, Rodrot and Colour Company traditions."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -3277,7 +3305,8 @@
       "status": "placeholder",
       "related": [
         "archon-military-installations",
-        "19th-valour-battalion"
+        "19th-valour-battalion",
+        "archon-military-service-life-and-barracks-communities"
       ],
       "workPackage": "AF11 — military installations",
       "sources": [
@@ -3288,6 +3317,10 @@
         {
           "source": "Delegated AF11 development",
           "decision": "Six named premises and dates, broad roles and selected formation associations; precise geography withheld."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -7640,13 +7673,18 @@
         "archon-military-identity-and-traditions",
         "archonian-national-holidays",
         "archonian-civic-celebrations",
-        "archonian-regional-and-institutional-observances"
+        "archonian-regional-and-institutional-observances",
+        "archon-military-ceremonial-and-remembrance"
       ],
       "workPackage": "AS05.6 — national holidays and commemorations",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
           "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -7663,13 +7701,18 @@
         "archonian-religion",
         "archon-military-identity-and-traditions",
         "archonian-national-holidays",
-        "archonian-remembrance-traditions"
+        "archonian-remembrance-traditions",
+        "archon-military-ceremonial-and-remembrance"
       ],
       "workPackage": "AS05.6 — national holidays and commemorations",
       "sources": [
         {
           "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
           "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
         }
       ],
       "withheld": [
@@ -10877,6 +10920,74 @@
         "No new treatments, magical capabilities, religious institutions, equipment models, ranks, strengths or operational procedures.",
         "No changes to established personnel establishments, independent Faith Healer status, institutional authority, chronology, atlas or artwork."
       ]
+    },
+    "archon-military-service-life-and-barracks-communities": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-identity-and-traditions",
+        "valour-barracks"
+      ],
+      "workPackage": "AS08.7 — Military traditions, service life and regimental identities",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
+        }
+      ],
+      "withheld": [
+        "No new ceremonial dates, formal honours, uniform designs, named celebrations, mandatory routines or regulations.",
+        "No changes to existing mottos, formation dates, historical associations, rank distinctions, chronology, atlas or artwork."
+      ]
+    },
+    "archon-military-ceremonial-and-remembrance": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-identity-and-traditions",
+        "8th-colour-company",
+        "archonian-remembrance-traditions",
+        "archonian-regional-and-institutional-observances",
+        "archon-military-symbols-and-formation-heritage"
+      ],
+      "workPackage": "AS08.7 — Military traditions, service life and regimental identities",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
+        }
+      ],
+      "withheld": [
+        "No new ceremonial dates, formal honours, uniform designs, named celebrations, mandatory routines or regulations.",
+        "No changes to existing mottos, formation dates, historical associations, rank distinctions, chronology, atlas or artwork."
+      ]
+    },
+    "archon-military-symbols-and-formation-heritage": {
+      "section": "military",
+      "status": "canon",
+      "related": [
+        "archon-armed-forces",
+        "archon-military-identity-and-traditions",
+        "archon-military-ranks-and-uniforms",
+        "archon-formation-honours",
+        "archon-military-honours-and-decorations",
+        "archon-named-military-formations",
+        "8th-colour-company",
+        "archon-military-ceremonial-and-remembrance"
+      ],
+      "workPackage": "AS08.7 — Military traditions, service life and regimental identities",
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
+        }
+      ],
+      "withheld": [
+        "No new ceremonial dates, formal honours, uniform designs, named celebrations, mandatory routines or regulations.",
+        "No changes to existing mottos, formation dates, historical associations, rank distinctions, chronology, atlas or artwork."
+      ]
     }
   },
   "workPackages": {
@@ -13623,6 +13734,35 @@
       "withheld": [
         "No new treatments, magical capabilities, religious institutions, equipment models, ranks, strengths or operational procedures.",
         "No changes to established personnel establishments, independent Faith Healer status, institutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "AS08.7": {
+      "newArticles": [
+        "archon-military-service-life-and-barracks-communities",
+        "archon-military-ceremonial-and-remembrance",
+        "archon-military-symbols-and-formation-heritage"
+      ],
+      "revisedArticles": [
+        "archon-armed-forces",
+        "archon-military-identity-and-traditions",
+        "archon-military-ranks-and-uniforms",
+        "archon-formation-honours",
+        "archon-military-honours-and-decorations",
+        "archon-named-military-formations",
+        "8th-colour-company",
+        "valour-barracks",
+        "archonian-remembrance-traditions",
+        "archonian-regional-and-institutional-observances"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of consolidated AS08.7 Option C",
+          "decision": "Living military identity; three new codices and ten targeted additive revisions. Shared service life, professional companionship, ceremonial continuity, military and civic remembrance, common symbols and formation heritage."
+        }
+      ],
+      "withheld": [
+        "No new ceremonial dates, formal honours, uniform designs, named celebrations, mandatory routines or regulations.",
+        "No changes to existing mottos, formation dates, historical associations, rank distinctions, chronology, atlas or artwork."
       ]
     }
   }
