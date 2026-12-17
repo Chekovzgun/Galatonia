@@ -35,6 +35,8 @@ The **Twelve Great Clans of Arkos** were the High Elven Houses whose participati
 
 ## Founding families
 
+<figure class="article-illustration" id="as093-h00-twelve-founding-clans"><a href="/Galatonia/images/arkos-twelve-great-clan-devices.png" aria-label="View full-resolution Historical devices of the Twelve Great Clans of Arkos"><img src="/Galatonia/images/arkos-twelve-great-clan-devices.png" alt="Twelve labelled Clan devices: Eludo, Setia, Frontor, Garuda, Gaston, Veyrath, Ordelain, Caldris, Merenault, Asterin, Talvoss and Evrane." width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption>Historical devices of the Twelve Great Clans of Arkos</figcaption></figure>
+
 | Clan | Historical position | Established reputation |
 | --- | --- | --- |
 | Clan Eludo | Founding High Elven House. | Agriculture, estate management and food security |
@@ -51,6 +53,10 @@ The **Twelve Great Clans of Arkos** were the High Elven Houses whose participati
 | Clan Evrane | Founding High Elven House. | Medicine, healing and public welfare |
 
 These reputations reflect the accumulated experience, resources, professional relationships and influence of the Clans and their associated Houses. They are historical spheres of prominence, not constitutionally assigned portfolios or exclusive rights to particular occupations. Individual members could pursue other professions, and the relative influence of the Clans changed over the imperial period.
+
+The ancestral devices express the historical spheres of prominence of each Clan. Eludo is represented by a sheaf and furrows (agriculture and food security); Setia by interlocking rings (diplomacy and mediation); Frontor by crenellations and a masonry arch (fortification and construction); and Garuda by crossed pennant staves (military leadership and martial heritage). Gaston uses trade weights and a tally (commerce and financial administration), Veyrath stacked tablets (governance and administration), Ordelain an open manuscript and quill (scholarship and historical preservation), and Caldris a hammer and anvil (metallurgy and craftsmanship).
+
+Merenault is represented by water channels and a bridge (transport and logistics); Asterin by a geometric ring and branching motif (magical scholarship, rather than a functional spell formula); Talvoss by gateposts and a ridge (frontier settlement); and Evrane by an open hand and sprig (medicine, healing and welfare). The common borders and palette of the illustrated collection are conventions of its presentation, not evidence of shared historical heraldic rules. These devices identify historical families and do not constitute modern state emblems, establish hereditary public authority or imply exclusive rights to professions.
 
 ## Political settlement
 
@@ -76,7 +82,7 @@ During the Third Civil War, many Garuda Elves assisted former soldiers, and thei
 
 Founding status distinguished the twelve from lesser and subordinate Clans. Their collective position helped make the preservation of the Castle system an enduring concern of imperial politics. The [Veyrath System](/Galatonia/articles/veyrath-system/) established the wider hierarchy of imperial society.
 
-Individual territories, relative precedence, accession terms, heraldry and the names of founding Matriarchs remain unspecified. Nor does founding status alone establish the conduct of each House in the later civil wars or its position in the modern Archon Sphere. The shared name of Clan Garuda and the Garuda Rifles does not establish a historical relationship.
+Individual territories, relative precedence, accession terms, the precise adoption dates of Clan devices and the names of founding Matriarchs remain unspecified. Nor does founding status alone establish the conduct of each House in the later civil wars or its position in the modern Archon Sphere. The shared name of Clan Garuda and the Garuda Rifles does not establish a historical relationship.
 
 During the Third Civil War, the [Massacre of Tavern Bosch](/Galatonia/articles/massacre-of-tavern-bosch/) concerned the predominantly Talvoss-raised Human Black Talvoss Guard. [Yulia Merenault](/Galatonia/articles/yulia-merenault/), an Elven clanswoman of the Civil Education Committee, was publicly executed. Clan Talvoss remained aligned with the imperial establishment. The [Black Talvoss Guard](/Galatonia/articles/black-talvoss-guard/) defended its interests against a Browncoat operation directed at a Talvoss trading hub; surviving Browncoats subsequently perpetrated the massacre at Tavern Bosch. Clan Merenault experienced internal political divisions. Talvoss survived under substantial censure, whereas Merenault's Clan establishment was dissolved.
 

@@ -358,13 +358,15 @@ Under [Archonian military justice](/Galatonia/articles/archonian-military-justic
 
 ## Military identity and traditions
 
+<figure class="article-illustration" id="as093-e01-archon-armed-forces"><img src="/Galatonia/images/archon-armed-forces-emblem.png" alt="Gold outline shield containing a central eight-pointed star, flanked by stylised golden foliage above crossed swords on navy." width="1254" height="1254" loading="lazy" decoding="async" /><figcaption>Common emblem of the Archon Armed Forces</figcaption></figure>
+
 The military’s shared culture extends from [service life and barracks communities](/Galatonia/articles/archon-military-service-life-and-barracks-communities/) to [ceremonial and remembrance](/Galatonia/articles/archon-military-ceremonial-and-remembrance/) and the preservation of [military symbols and formation heritage](/Galatonia/articles/archon-military-symbols-and-formation-heritage/). These aspects of service connect everyday professional companionship with institutional continuity and the distinct traditions of formations.
 
 *Main article: [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/)*
 
 *Further information: [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/)*
 
-The military's shared identity draws upon both the Imperial Formations and the Browncoat veterans. Professional merit, racial equality, unity and continuity unite the three services. Their common emblem depicts crossed swords beneath a golden shield bearing an oak wreath and central star, separate from rank and appointment insignia.
+The military's shared identity draws upon both the Imperial Formations and the Browncoat veterans. Professional merit, racial equality, unity and continuity unite the three services. Their common emblem depicts crossed swords beneath a gold-outlined shield containing a central star, with stylised oak foliage flanking the shield, separate from rank and appointment insignia. The emblem identifies all three services and is distinct from the national flag. See [Archon Military Symbols and Formation Heritage](/Galatonia/articles/archon-military-symbols-and-formation-heritage/).
 
 Enlisted and commissioned personnel maintain separate shoulder insignia within the common grade system. The historical inheritance is preserved through institutional education and remembrance rather than hereditary military privilege. Recognition of service and professional distinction is separate from promotion or appointment.
 

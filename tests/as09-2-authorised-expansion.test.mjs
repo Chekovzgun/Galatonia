@@ -8,7 +8,10 @@ const production='dac2de1d6b989651b498d3e8cbce7e0f88c7cab6';
 const snapshot='9a8cfadb34e7f77aa7b3dc08829837b1a66d30bd';
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:20*1024*1024}).trimEnd();
 const historical=p=>execFileSync('git',['show',snapshot+':'+p],{maxBuffer:20*1024*1024});
-const read=p=>readFileSync(new URL('../'+p,import.meta.url));
+const acceptedAS092Tree='b72fc84908ee28c45acc6df7368bd86cdb174947';
+const acceptedAS092='448805cacdbea4c8cc82a69c7f847b57e3c02d56';
+// Preserve all prior assertions against the exact accepted AS09.2 snapshot; AS09.3 independently checks the entire live tree.
+const read=p=>execFileSync('git',['show',acceptedAS092Tree+':'+p],{maxBuffer:20*1024*1024});
 const text=p=>read(p).toString('utf8');
 const record=JSON.parse(text('sources/editorial/phase-6-as09-2-national-flag.json'));
 const article=id=>'src/content/articles/'+id+'.md';
@@ -20,17 +23,17 @@ const headings=s=>s.split('\n').filter(l=>/^#{2,4} /.test(l));
 test('AS09.2 exact author-approved additions, frozen AS08 baseline, authentic flag and existing artwork retention',()=>{
  assert.equal(record.baseline,production);assert.equal(record.baselineTree,snapshot);assert.equal(record.baselineCI,497);
  // CI has full Git history, so require the immutable production commit to resolve to the recorded tree.
- if(process.env.CI)assert.equal(git('rev-parse',production+'^{tree}'),snapshot);
+ if(process.env.CI){assert.equal(git('rev-parse',production+'^{tree}'),snapshot);assert.equal(git('rev-parse',acceptedAS092+'^{tree}'),acceptedAS092Tree);}
  assert.deepEqual(record.newArticles,[flag]);assert.deepEqual(record.revisedArticles,paths);
  assert.equal(record.targetArticles,498);assert.equal(record.publicRoutes,510);
  assert.equal(record.masterTimelineChanges,0);assert.equal(record.atlasChanges,0);assert.equal(record.existingArtworkPlacements,126);
  assert.deepEqual(record.paused,['EM09','AS10']);assert.equal(record.recoveryPending,11);
  const allowed=[...paths.map(article),article(flag),'public/images/archon-national-flag.png','sources/editorial/as09-national-flag-master.svg','sources/editorial/expansion-ledger.json','sources/editorial/phase-6-as09-2-national-flag.json','tests/as09-2-authorised-expansion.test.mjs','tests/as08-consolidation.test.mjs','tests/em04-history.test.mjs','scripts/check-site.mjs','scripts/audit-editorial.mjs','scripts/check-er03-browser.mjs','scripts/check-em05-browser.mjs','scripts/check-whole-site-browser.mjs','PHASE-6-WORK-PLAN.md'].sort();
  assert.deepEqual(record.allowedPaths,allowed);
- assert.deepEqual(git('diff','--name-only',snapshot,'--').split('\n').sort(),allowed,'only explicitly approved changes from complete production tree');
+ assert.deepEqual(git('diff','--name-only',snapshot,acceptedAS092Tree,'--').split('\n').sort(),allowed,'only explicitly approved changes from complete production tree');
  const tree=Object.fromEntries(git('ls-tree','-r',snapshot,'src/content/articles/').split('\n').map(l=>[l.split('\t')[1],l.split(' ')[2].split('\t')[0]]));
  assert.equal(Object.keys(tree).length,497);
- const live=readdirSync(new URL('../src/content/articles/',import.meta.url)).filter(n=>n.endsWith('.md')).map(n=>'src/content/articles/'+n).sort();
+ const live=git('ls-tree','-r','--name-only',acceptedAS092Tree,'src/content/articles/').split('\n').filter(n=>n.endsWith('.md')).sort();
  assert.deepEqual(live,[...Object.keys(tree),article(flag)].sort());
  for(const p of Object.keys(tree))if(!paths.map(article).includes(p))assert.equal(blob(read(p)),tree[p],p+' protected exactly');
  for(const edit of record.edits){
@@ -59,8 +62,8 @@ test('AS09.2 exact author-approved additions, frozen AS08 baseline, authentic fl
  assert.deepEqual(record.newArtworkPlacements,[flag,'archon-sphere'].map(id=>({article:id,location:'infobox figure',asset:'public/images/archon-national-flag.png'})));
  assert.deepEqual(live.filter(p=>text(p).includes('images/archon-national-flag.png')),[article('archon-sphere'),article(flag)].sort());
  assert.equal(Object.values(artworkByArticle).flat().length,126);
- assert.equal(git('diff','--name-only',snapshot,'--','src/components','src/data','src/layouts','src/lib','src/styles','.github','phase-viii','sources/master-timeline'),'');
- assert.equal(git('diff','--name-only',snapshot,'--','public'),'public/images/archon-national-flag.png');
- assert.equal(git('diff','--name-only',snapshot,'--',article('archon-military-symbols-and-formation-heritage')),'');
+ assert.equal(git('diff','--name-only',snapshot,acceptedAS092Tree,'--','src/components','src/data','src/layouts','src/lib','src/styles','.github','phase-viii','sources/master-timeline'),'');
+ assert.equal(git('diff','--name-only',snapshot,acceptedAS092Tree,'--','public'),'public/images/archon-national-flag.png');
+ assert.equal(git('diff','--name-only',snapshot,acceptedAS092Tree,'--',article('archon-military-symbols-and-formation-heritage')),'');
  assert.match(record.proofApproval,/AS09\.2-02 and AS09\.2-03 deferred/);
 });

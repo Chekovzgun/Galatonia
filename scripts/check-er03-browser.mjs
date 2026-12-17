@@ -312,15 +312,48 @@ try{
      const heading=before.trim().replace(/^#+ /,'');
      inserts.push({text,links,heading,level:before.match(/^#+/)[0].length});
    }
-   assert.deepEqual(y.paragraphs.filter(p=>!inserts.some(i=>i.text===p.text)),x.paragraphs,'all original ordered paragraphs and links');
+   // AS09.3 authorises only this exact emblem sentence replacement and one image.
+   // Verify the entire revised paragraph and its added link before restoring the
+   // previously approved paragraph for the original ordered-paragraph comparison.
+   const heraldry=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as09-3-institutional-heraldry.json'),'utf8'));
+   const changes=heraldry.edits.find(e=>e.id===id).changes;
+   assert.equal(changes.length,2);
+   const edit=changes[0];
+   assert.equal(edit.before,'Their common emblem depicts crossed swords beneath a golden shield bearing an oak wreath and central star, separate from rank and appointment insignia.');
+   const oldParagraphs=x.paragraphs.filter(p=>p.text.includes(edit.before));
+   assert.equal(oldParagraphs.length,1);assert.deepEqual(oldParagraphs[0].links,[]);
+   const original=oldParagraphs[0];
+   const links=[...edit.after.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+   assert.deepEqual(links,[['Archon Military Symbols and Formation Heritage','/Galatonia/articles/archon-military-symbols-and-formation-heritage/']]);
+   const revised={text:original.text.replace(edit.before,edit.after.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1')),links};
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===revised.text),[revised],'exact authorised AS09.3 emblem paragraph and link');
+   assert.deepEqual(y.paragraphs.filter(p=>!inserts.some(i=>i.text===p.text)).map(p=>p.text===revised.text?original:p),x.paragraphs,'all original ordered paragraphs and links, with only the verified AS09.3 reconciliation');
+   const figures=heraldry.newArtworkPlacements.filter(p=>p.article===id);
+   assert.equal(figures.length,1);
+   const emblem=figures[0];
+   assert.equal(emblem.proof,'AS09.3-E01');assert.equal(emblem.id,'as093-e01-archon-armed-forces');
+   assert.equal(emblem.asset,'public/images/archon-armed-forces-emblem.png');
+   assert.equal(changes[1].before,'## Military identity and traditions\n\n');
+   assert.ok(changes[1].after.startsWith(changes[1].before));
    // A heading's words can also occur in running prose. Locate actual heading
    // elements, confirm the approved paragraph immediately follows its heading,
    // and remove only those verified nodes from a detached clone before checking
    // the entire remaining rendered prose against the immutable ER02 baseline.
-   const restored=await b.evaluate(inserts=>{
+   const restored=await b.evaluate(({inserts,emblem,original,revised})=>{
      const norm=s=>(s||'').replace(/\s+/g,' ').trim();
      const clone=document.querySelector('.prose').cloneNode(true);
      const failures=[];
+     const matching=[...clone.querySelectorAll('#'+emblem.id)];
+     const identity=[...clone.querySelectorAll('h2')].filter(n=>norm(n.textContent)==='Military identity and traditions');
+     const f=matching[0],img=f?.querySelector('img');
+     if(matching.length!==1||identity.length!==1||identity[0].nextElementSibling!==f||f.tagName!=='FIGURE'||!img||
+        img.getAttribute('src')!=='/Galatonia/'+emblem.asset.replace(/^public\//,'')||img.getAttribute('alt')!==emblem.alt||
+        Number(img.getAttribute('width'))!==emblem.width||Number(img.getAttribute('height'))!==emblem.height||
+        norm(f.querySelector('figcaption')?.textContent)!==emblem.caption)failures.push('incorrect AS09.3 emblem figure or placement');
+     else f.remove();
+     const updated=[...clone.querySelectorAll('p')].filter(n=>norm(n.textContent)===revised.text);
+     if(updated.length!==1||JSON.stringify([...updated[0].querySelectorAll('a')].map(n=>[norm(n.textContent),n.getAttribute('href')]))!==JSON.stringify(revised.links))failures.push('incorrect AS09.3 paragraph or links');
+     else updated[0].textContent=original.text;
      for(const item of inserts){
        const nodes=[...clone.querySelectorAll('h'+item.level)].filter(n=>norm(n.textContent)===item.heading);
        if(nodes.length!==1){failures.push('heading '+item.heading+' count '+nodes.length);continue;}
@@ -331,7 +364,7 @@ try{
        p.remove();
      }
      return {prose:norm(clone.textContent),failures};
-   },inserts);
+   },{inserts,emblem,original,revised});
    assert.deepEqual(restored.failures,[],'exact authorised insertion placement and links');
    assert.equal(restored.prose,x.prose,'complete original rendered prose retained');
    for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');

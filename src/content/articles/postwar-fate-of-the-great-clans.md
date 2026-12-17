@@ -42,6 +42,8 @@ The **postwar fate of the Great Clans** was determined during the transition fro
 
 ## Censure and continuity
 
+The historical Clan devices recorded in [Twelve Great Clans of Arkos](/Galatonia/articles/twelve-founding-clans/) express ancestral reputations rather than continued governmental authority. Preservation of such historical symbols does not reverse the dissolution of a Clan establishment or confer hereditary office on surviving families.
+
 Surviving Clan families may retain social connections, property and prestige without hereditary constitutional authority. The abolition of political privileges does not establish abolition of inherited wealth; descendants of dissolved Clans do not thereby recover their former institutions. See [Archonian Social Structure](/Galatonia/articles/archonian-social-structure/), [Archonian Wealth and Class Relations](/Galatonia/articles/archonian-wealth-and-class-relations/).
 
 Surviving Clan identities may retain social and cultural significance without hereditary authority or automatic public appointments. Individual descendants of dissolved Clans may participate in civilian society without restoring dissolved institutions or their former privileges. See [Archonian Family and Household Life](/Galatonia/articles/archonian-family-and-household-life/).

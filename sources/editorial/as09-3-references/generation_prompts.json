@@ -1,0 +1,20 @@
+[
+  {
+    "id": "E-A",
+    "prompt": "Use case: logo-brand. Asset: exact visual proof candidate, not a real-world emblem. Reproduce ONLY the fictional Archon Armed Forces emblem on the far-left dark banner of the supplied uniform reference, above the words THE ARCHON. The source shows a tall gold OUTLINE heraldic shield (dark navy interior), a single prominent eight-point star with longer cardinal and shorter diagonal rays, two symmetrical separate gold leaf sprigs flanking the OUTSIDE of the shield, and two slender crossed gold swords underneath, blades pointing diagonally upwards and hilts below. Carefully match this specific source emblem's shape, proportions, arrangement and warm antique-gold colour. Render as a faithful standalone, clean, flat heraldic master concept, centered large on solid dark midnight navy square background, generous margins, subtly engraved planar gold only, no text and no banner, no border, no crown, no monogram A, no national flag, no additional objects, no seals. Do not redesign. Full emblem fits entirely inside image. Candidate proof for author review.",
+    "reference": "AS09.3-R03_Officer_Uniform_Reference.webp",
+    "transparent_background": false
+  },
+  {
+    "id": "C-A",
+    "prompt": "Use case: logo-brand. Asset: orthographic flat flag design proof of fictional 8th Colour Company, not a mockup. Landscape 3:2 rectangular design entirely filled by uniform deep wine crimson cloth field, narrow warm gold inset edging on all four sides. Central pair of overlapping FOLDED ceremonial standards, a graphic heraldic motif of two folded fabric pennants with their staves, in pale old gold; symmetrical restrained design, not the common armed forces emblem. Small Roman numeral VIII beneath motif, and a neat pale gold scroll under VIII containing the exact words 'The Colours Shall Remain.' (case and spelling EXACT, no other text). Crisp flat vector-like rendering, formal institutional regimental identity, no shadows, no folds in background cloth, no physical pole, no fringe, no crowns, no battle honours, no dates, no new national flag. No extra ornamental shapes. All edges visible. Match approved design direction only. No context outside banner; legible on mobile. Author review proof only.",
+    "reference": null,
+    "transparent_background": false
+  },
+  {
+    "id": "H-A",
+    "prompt": "Use case: infographic-diagram. Asset: a coherent archival design proof sheet of 12 DISTINCT fictional ancestral Clan device concepts, each individually reviewable. Exactly 4 columns x 3 rows of equal rectangular specimen cells, elegant pale parchment solid background, fine antique ink dark brown / muted gold linework, same simple thin oval cartouche for each motif; cartouches are editorial framing, not shields or seals. Clear white space, large crisp graphic motifs, no texture that reduces legibility. Short serif clan labels exactly as provided, one below each device. Absolutely NO crowns, no military rank insignia, no modern national arch, no flags or official state arms. No other text. Ordered row-major from top left: Row 1: ELUDO — sheaf of grain and three furrows; SETIA — two interlocking rings over short horizontal line; FRONTOR — three crenellations atop a masonry arch; GARUDA — two crossed pennant staves, tiny pennants. Row 2: GASTON — three round trade weights around simple abacus tally; VEYRATH — three stacked stone tablets; ORDELAIN — open manuscript and small quill; CALDRIS — hammer over an anvil. Row 3: MERENAULT — two branching water channels joining at a small bridge; ASTERIN — geometric ring around a simple branching line; TALVOSS — two frontier gateposts with a rising ridge behind; EVRANE — open hand under a sprig. Keep each motif distinct and minimal, clear silhouette, equally sized, with names correct exactly once, no overlaps, all twelve cells fully visible. Concept only; not a fictional historical artefact. High-resolution landscape reference board.",
+    "reference": null,
+    "transparent_background": false
+  }
+]
