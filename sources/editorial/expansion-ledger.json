@@ -5290,7 +5290,8 @@
         "archonian-judiciary",
         "constitutional-rights-of-the-archon-sphere",
         "archonian-national-identity",
-        "archonian-national-holidays"
+        "archonian-national-holidays",
+        "flag-of-the-archon-sphere"
       ],
       "workPackage": "AS02.13.18 — fall of Imperial House and Great Settlement",
       "sources": [
@@ -5325,6 +5326,10 @@
         {
           "source": "Author approval, consolidated AS05.6 national holidays and commemorations, Option C; eight dates reconfirmed in author-supplied screenshots",
           "decision": "Integrated civic and cultural calendar; eight principal national public holidays at the exact approved dates, Founding Day as principal celebration, Day of Remembrance solemn and inclusive of civilian and military losses with Rosenfeld's commemorative significance. Seven regional and institutional categories; independent religious festivals not automatically national holidays. Modern observance dates distinct from historical event dates."
+        },
+        {
+          "source": "Author approval of exact AS09.2-01 artwork and consolidated national flag canon package",
+          "decision": "Adoption in 852 A.Di.; exact approved design, civic symbolism, historical provenance and usage; one new codex, six additive revisions and exactly two flag placements."
         }
       ],
       "withheld": [
@@ -7099,7 +7104,8 @@
         "archonian-national-holidays",
         "archonian-civic-celebrations",
         "archonian-social-structure",
-        "archonian-contemporary-social-tensions"
+        "archonian-contemporary-social-tensions",
+        "flag-of-the-archon-sphere"
       ],
       "workPackage": "AS05.1 — peoples and national identity",
       "sources": [
@@ -7122,6 +7128,10 @@
         {
           "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
           "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        },
+        {
+          "source": "Author approval of exact AS09.2-01 artwork and consolidated national flag canon package",
+          "decision": "Adoption in 852 A.Di.; exact approved design, civic symbolism, historical provenance and usage; one new codex, six additive revisions and exactly two flag placements."
         }
       ],
       "withheld": [
@@ -7672,7 +7682,8 @@
         "archonian-national-holidays",
         "archonian-remembrance-traditions",
         "archonian-music-and-performing-arts",
-        "archonian-sports-and-recreation"
+        "archonian-sports-and-recreation",
+        "flag-of-the-archon-sphere"
       ],
       "workPackage": "AS05.6 — national holidays and commemorations",
       "sources": [
@@ -7683,6 +7694,10 @@
         {
           "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
           "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        },
+        {
+          "source": "Author approval of exact AS09.2-01 artwork and consolidated national flag canon package",
+          "decision": "Adoption in 852 A.Di.; exact approved design, civic symbolism, historical provenance and usage; one new codex, six additive revisions and exactly two flag placements."
         }
       ],
       "withheld": [
@@ -7701,7 +7716,8 @@
         "archonian-civic-celebrations",
         "archonian-regional-and-institutional-observances",
         "archon-military-ceremonial-and-remembrance",
-        "archon-veterans-communities-and-civilian-military-relations"
+        "archon-veterans-communities-and-civilian-military-relations",
+        "flag-of-the-archon-sphere"
       ],
       "workPackage": "AS05.6 — national holidays and commemorations",
       "sources": [
@@ -7716,6 +7732,10 @@
         {
           "source": "Author approval of consolidated AS08.8 Option C",
           "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
+        },
+        {
+          "source": "Author approval of exact AS09.2-01 artwork and consolidated national flag canon package",
+          "decision": "Adoption in 852 A.Di.; exact approved design, civic symbolism, historical provenance and usage; one new codex, six additive revisions and exactly two flag placements."
         }
       ],
       "withheld": [
@@ -9446,7 +9466,8 @@
         "archon-dwarven-relations",
         "archon-mesomaic-relations",
         "archon-mesomaic-ideological-and-diplomatic-relations",
-        "regional-security-and-diplomatic-independence"
+        "regional-security-and-diplomatic-independence",
+        "flag-of-the-archon-sphere"
       ],
       "workPackage": "AS07.1 — foreign policy and diplomatic framework",
       "sources": [
@@ -9469,6 +9490,10 @@
         {
           "source": "Author approval of consolidated AS07.8 Option C",
           "decision": "The Uneasy Peace: a multipolar industrial order; six new codices and fifteen reciprocal revisions. Relative continuity rather than a peace treaty; preserve political autonomy, historical grievances, industrial interdependence, differentiated diplomacy and regional security."
+        },
+        {
+          "source": "Author approval of exact AS09.2-01 artwork and consolidated national flag canon package",
+          "decision": "Adoption in 852 A.Di.; exact approved design, civic symbolism, historical provenance and usage; one new codex, six additive revisions and exactly two flag placements."
         }
       ],
       "withheld": [
@@ -11115,6 +11140,29 @@
       "withheld": [
         "No new pension amounts, employment guarantees, statutory veteran privileges, named veterans’ organisations or additional military obligations.",
         "No changes to service bonds, existing medal eligibility, welfare arrangements, historical associations, constitutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "flag-of-the-archon-sphere": {
+      "section": "nations",
+      "status": "canon",
+      "related": [
+        "archon-sphere",
+        "archonian-national-identity",
+        "great-settlement",
+        "archonian-civic-celebrations",
+        "archonian-remembrance-traditions",
+        "archonian-foreign-policy"
+      ],
+      "workPackage": "AS09.2 — National flag and civic identity",
+      "sources": [
+        {
+          "source": "Author approval of exact AS09.2-01 artwork and consolidated national flag canon package",
+          "decision": "Adoption in 852 A.Di.; exact approved design, civic symbolism, historical provenance and usage; one new codex, six additive revisions and exactly two flag placements."
+        }
+      ],
+      "withheld": [
+        "Civilian state emblem and official seal deferred. No adoption day, designer, first raising, commissioning instrument, anthem, oath, mandatory display regulations, or additional holidays.",
+        "Preserve the approved atlas, master chronology, military emblem, Phase V, VII and VIII safeguards and all 126 previously approved artwork placements. Eleven exact revised masters remain subject to separate recovery. EM09 and AS10 paused."
       ]
     }
   },
@@ -13922,6 +13970,29 @@
       "withheld": [
         "No new pension amounts, employment guarantees, statutory veteran privileges, named veterans’ organisations or additional military obligations.",
         "No changes to service bonds, existing medal eligibility, welfare arrangements, historical associations, constitutional authority, chronology, atlas or artwork."
+      ]
+    },
+    "AS09.2": {
+      "newArticles": [
+        "flag-of-the-archon-sphere"
+      ],
+      "revisedArticles": [
+        "archon-sphere",
+        "archonian-national-identity",
+        "great-settlement",
+        "archonian-civic-celebrations",
+        "archonian-remembrance-traditions",
+        "archonian-foreign-policy"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of exact AS09.2-01 artwork and consolidated national flag canon package",
+          "decision": "Adoption in 852 A.Di.; exact approved design, civic symbolism, historical provenance and usage; one new codex, six additive revisions and exactly two flag placements."
+        }
+      ],
+      "withheld": [
+        "Civilian state emblem and official seal deferred. No adoption day, designer, first raising, commissioning instrument, anthem, oath, mandatory display regulations, or additional holidays.",
+        "Preserve the approved atlas, master chronology, military emblem, Phase V, VII and VIII safeguards and all 126 previously approved artwork placements. Eleven exact revised masters remain subject to separate recovery. EM09 and AS10 paused."
       ]
     }
   }

@@ -10,6 +10,10 @@ infobox:
   "Government": "Multiracial Matriarch Council"
   "Presiding office": "Archon (female High Elf)"
   "Represented peoples": "Elves, Humans, Dwarves and Gnomes"
+figure:
+  src: "images/archon-national-flag.png"
+  alt: "Midnight-blue and ivory horizontal bands with a central golden arch and keystone."
+  caption: "National flag of the Archon Sphere"
 related:
   - nations-and-civilisations
   - arkos-empire
@@ -193,6 +197,7 @@ related:
   - continental-industrial-interdependence
   - intensification-of-strategic-competition
   - regional-security-and-diplomatic-independence
+  - flag-of-the-archon-sphere
 ---
 
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
@@ -558,6 +563,8 @@ Industrial clothing, regional cuisine and shared civilian commercial life coexis
 The northern frontier is associated with forestry, frontier solidarity and military remembrance; the central heartland with agricultural customs and Arkosian architectural inheritance. Merchant traditions, river communities and Misan cultural exchange characterise the western waterways, while engineering, industrial communities and craftsmanship distinguish the eastern highlands. The southern territories combine agricultural traditions with cultural exchange through Algonian and Mesomaic connections. Fornstein is a metropolitan centre of scholarship, administration and cosmopolitan culture. These regional identities are descriptive rather than exclusive racial or administrative divisions. See [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).
 
 ## National identity and heritage
+
+The [national flag](/Galatonia/articles/flag-of-the-archon-sphere/), adopted in 852 A.Di., identifies the Sphere through a golden open arch set against midnight-blue and ivory bands. Its civic symbolism expresses common citizenship and constitutional continuity, distinct from the military emblem.
 
 Five recognised communities share a national identity developed through cultural convergence, rather than compulsory assimilation. Ancestral customs coexist with national and regional cultures, while prejudice and inherited disparities persist. See [Archonian Peoples](/Galatonia/articles/archonian-peoples/), [Archonian National Identity](/Galatonia/articles/archonian-national-identity/), [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/), [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).
 

@@ -16,6 +16,7 @@ related:
   - archonian-remembrance-traditions
   - archonian-music-and-performing-arts
   - archonian-sports-and-recreation
+  - flag-of-the-archon-sphere
 ---
 **Archonian civic celebrations** express common citizenship, civilian accomplishment and cultural convergence without requiring uniform ancestral or religious practices.
 
@@ -26,6 +27,8 @@ Founding Day, observed on 21 Lumeris, is the principal national celebration of t
 Founding Day celebrates the establishment of a shared civilisation rather than the victory of one race over another.
 
 ## Other civic celebrations
+
+Display of the [national flag](/Galatonia/articles/flag-of-the-archon-sphere/) on Founding Day and the Day of the Great Settlement expresses national statehood and constitutional memory, with voluntary participation in civic life.
 
 Musical performances and organised recreation may accompany civic festivities without altering the solemn character of national remembrance. See [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Sports and Recreation](/Galatonia/articles/archonian-sports-and-recreation/).
 

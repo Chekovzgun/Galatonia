@@ -37,7 +37,8 @@ export async function checkWholeSite(browser,origin,base) {
   const as087=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as08-7-traditions-service-life.json',import.meta.url),'utf8'));
   const as088=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as08-8-veterans-civilian-relations.json',import.meta.url),'utf8'));
   const as089=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as08-consolidation.json',import.meta.url),'utf8'));
-  const additions=[...authorised.newArticles,...second.newArticles,...third.newArticles,...fourth.newArticles,...fifth.newArticles,...sixth.newArticles,...seventh.newArticles,...eighth.newArticles,...as081.newArticles,...as082.newArticles,...as083.newArticles,...as084.newArticles,...as085.newArticles,...as086.newArticles,...as087.newArticles,...as088.newArticles].map(id=>'articles/'+id+'/');
+  const as092=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as09-2-national-flag.json',import.meta.url),'utf8'));
+  const additions=[...authorised.newArticles,...second.newArticles,...third.newArticles,...fourth.newArticles,...fifth.newArticles,...sixth.newArticles,...seventh.newArticles,...eighth.newArticles,...as081.newArticles,...as082.newArticles,...as083.newArticles,...as084.newArticles,...as085.newArticles,...as086.newArticles,...as087.newArticles,...as088.newArticles,...as092.newArticles].map(id=>'articles/'+id+'/');
   const fullRoster=[...frozenRoutes,...additions].sort();
   assert.equal(frozenRoutes.length,434,'complete frozen ER11 article corpus');
   assert.equal(new Set(fullRoster).size,fullRoster.length,'no duplicate authorised routes');
@@ -47,7 +48,7 @@ export async function checkWholeSite(browser,origin,base) {
   // Live changes must independently pass the exact AS07 source/allowlist test.
   assert.equal(authorised.baseline,phaseVIIIProduction);
   const liveChanges=execFileSync('git',['diff','--name-only',phaseVIIIProduction,'HEAD','--'],{encoding:'utf8'}).trim().split('\n').sort();
-  assert.deepEqual(liveChanges,[...new Set([...authorised.allowedPaths,...second.allowedPaths,...third.allowedPaths,...fourth.allowedPaths,...fifth.allowedPaths,...sixth.allowedPaths,...seventh.allowedPaths,...eighth.allowedPaths,...as081.allowedPaths,...as082.allowedPaths,...as083.allowedPaths,...as084.allowedPaths,...as085.allowedPaths,...as086.allowedPaths,...as087.allowedPaths,...as088.allowedPaths,...as089.allowedPaths])].sort(),'only explicitly authorised live changes');
+  assert.deepEqual(liveChanges,[...new Set([...authorised.allowedPaths,...second.allowedPaths,...third.allowedPaths,...fourth.allowedPaths,...fifth.allowedPaths,...sixth.allowedPaths,...seventh.allowedPaths,...eighth.allowedPaths,...as081.allowedPaths,...as082.allowedPaths,...as083.allowedPaths,...as084.allowedPaths,...as085.allowedPaths,...as086.allowedPaths,...as087.allowedPaths,...as088.allowedPaths,...as089.allowedPaths,...as092.allowedPaths])].sort(),'only explicitly authorised live changes');
   const protectedBlobs=protectedTree(phaseVIIIProduction);
   // Narrow EM03 exception: compare the archived byte-identical Archon source in its original slot.
   // All other protected paths and blobs must still match the ER11 baseline exactly.
@@ -66,7 +67,7 @@ export async function checkWholeSite(browser,origin,base) {
   assert.deepEqual(protectedBlobs.map(l=>l.endsWith('\t'+em03Path)?'100644 blob '+em03ArchiveBlob+'\t'+em03Path:l),protectedTree(er11Baseline),'ER11 protected source, data, asset and original provenance blobs unchanged (Archon archival baseline substituted)');
   const known=new Set(routes.map(route=>base+route));
   const expandedResults=[],visualRows=[];
-  const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/').concat(additions,[...second.revisedArticles,...third.revisedArticles,...fourth.revisedArticles,...fifth.revisedArticles,...sixth.revisedArticles,...seventh.revisedArticles,...eighth.revisedArticles,...as081.revisedArticles,...as082.revisedArticles,...as083.revisedArticles,...as084.revisedArticles,...as085.revisedArticles,...as086.revisedArticles,...as087.revisedArticles,...as088.revisedArticles].map(id=>'articles/'+id+'/')));
+  const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/').concat(additions,[...second.revisedArticles,...third.revisedArticles,...fourth.revisedArticles,...fifth.revisedArticles,...sixth.revisedArticles,...seventh.revisedArticles,...eighth.revisedArticles,...as081.revisedArticles,...as082.revisedArticles,...as083.revisedArticles,...as084.revisedArticles,...as085.revisedArticles,...as086.revisedArticles,...as087.revisedArticles,...as088.revisedArticles,...as092.revisedArticles].map(id=>'articles/'+id+'/')));
   const visualDir=resolve(directory,'er11-representative');
   await mkdir(visualDir,{recursive:true});
   const anchors=new Map(),links=[],results=[],failures=[];
@@ -190,6 +191,34 @@ export async function checkWholeSite(browser,origin,base) {
       }
     } finally {await context.close();}
   }
+  const flagRows=[];
+  const flagRoutes=as092.newArtworkPlacements.map(p=>'articles/'+p.article+'/');
+  const flagPath=base+'images/archon-national-flag.png';
+  const flagDir=resolve(directory,'as09-national-flag');
+  await mkdir(flagDir,{recursive:true});
+  for(const width of [390,1440])for(const theme of ['light','dark'])for(const javascript of [true,false]){
+    const context=await browser.newContext({viewport:{width,height:900},colorScheme:theme,javaScriptEnabled:javascript});
+    try{
+      if(javascript)await context.addInitScript(t=>localStorage.setItem('galatonia-theme',t),theme);
+      const page=await context.newPage();
+      for(const route of flagRoutes){
+        assert.equal((await page.goto(origin+base+route)).status(),200);
+        const flag=page.locator('.article-side figure').filter({has:page.locator('img[src="'+flagPath+'"]')});
+        assert.equal(await flag.count(),1,route+' exact flag infobox placement');
+        assert.equal(await page.locator('img[src="'+flagPath+'"]').count(),1);
+        const info=await flag.locator('img').evaluate(async image=>{await image.decode();const rect=image.getBoundingClientRect();return {src:image.getAttribute('src'),width:image.naturalWidth,height:image.naturalHeight,left:rect.left,right:rect.right,alt:image.alt};});
+        assert.equal(info.src,flagPath);assert.equal(info.width,1800);assert.equal(info.height,1200);
+        assert.equal(info.alt,'Midnight-blue and ivory horizontal bands with a central golden arch and keystone.');
+        assert.ok(info.left>=-1&&info.right<=width+1,route+' flag containment');
+        assert.equal(await flag.locator('figcaption').innerText(),'National flag of the Archon Sphere');
+        const name=route.split('/')[1]+'-'+width+'-'+theme+'-'+(javascript?'js':'nojs')+'.png';
+        await flag.screenshot({path:resolve(flagDir,name),animations:'disabled'});
+        flagRows.push({route,width,theme,javascript,file:name,...info});
+      }
+    }finally{await context.close();}
+  }
+  assert.equal(flagRows.length,16,'both placements, both widths/themes, with and without JavaScript');
+  await writeFile(resolve(flagDir,'manifest.json'),JSON.stringify({placements:2,protectedExistingPlacements:126,rows:flagRows},null,2)+'\n');
   let checkedFragments=0;
   for(const link of links) {
     const path=link.target.replace(/index\.html$/,'');

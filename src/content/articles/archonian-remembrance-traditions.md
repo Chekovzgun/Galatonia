@@ -15,6 +15,7 @@ related:
   - archonian-regional-and-institutional-observances
   - archon-military-ceremonial-and-remembrance
   - archon-veterans-communities-and-civilian-military-relations
+  - flag-of-the-archon-sphere
 ---
 **Archonian remembrance traditions** distinguish the national commemoration of loss from civic celebrations of statehood and military institutional ceremonies.
 
@@ -29,6 +30,8 @@ The Day of Remembrance is observed on 12 Elaris. Flags may be lowered, wreaths p
 Rosenfeld possesses particular commemorative significance because of its established history during the Third Arkos Civil War. The observance remains solemn rather than becoming a celebration of military victory.
 
 The modern observance date does not establish the historical date of the Siege of Rosenfeld. Specific memorial names, ceremonial schedules and institutional dates remain unspecified.
+
+Lowering the [national flag](/Galatonia/articles/flag-of-the-archon-sphere/) during the Day of Remembrance expresses collective mourning rather than military celebration.
 
 ## Related context
 

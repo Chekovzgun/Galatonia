@@ -19,10 +19,13 @@ related:
   - archonian-civic-celebrations
   - archonian-social-structure
   - archonian-contemporary-social-tensions
+  - flag-of-the-archon-sphere
 ---
 **Archonian national identity** developed through cultural convergence rather than compulsory assimilation or the preservation of entirely separate societies. The Great Settlement of 851 A.Di. and the foundation of the Sphere in 852 A.Di. form a central national narrative.
 
 ## Prevailing civic ideals
+
+The [national flag](/Galatonia/articles/flag-of-the-archon-sphere/) expresses this shared identity through an open golden arch, representing the common constitutional framework and the interdependence of its peoples. Its colours and design do not assign symbolic distinctions to individual racial communities.
 
 Common citizenship and institutional merit do not guarantee equal material outcomes. Debates over cultural preservation, social reform and communal representation coexist with shared national identity. See [Archonian Social Structure](/Galatonia/articles/archonian-social-structure/), [Archonian Contemporary Social Tensions](/Galatonia/articles/archonian-contemporary-social-tensions/).
 

@@ -133,6 +133,12 @@ assert.equal((eighthText.match(/'/g)||[]).length,1);
 assert.ok(eighthText.includes("The Sphere's military preparedness,"));
 const eighthRenderedText=eighthText.replace("The Sphere's military preparedness,","The Sphere’s military preparedness,");
 const isEighthText=text=>text===eighthText||text===eighthRenderedText;
+const flagRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as09-2-national-flag.json'),'utf8'));
+const flagParagraph=flagRecord.edits.find(e=>e.id==='archon-sphere').insertion.trim();
+assert.equal(flagParagraph,'The [national flag](/Galatonia/articles/flag-of-the-archon-sphere/), adopted in 852 A.Di., identifies the Sphere through a golden open arch set against midnight-blue and ivory bands. Its civic symbolism expresses common citizenship and constitutional continuity, distinct from the military emblem.');
+const flagLinks=[['national flag','/Galatonia/articles/flag-of-the-archon-sphere/']];
+const flagText=flagParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1');
+
 
 
 
@@ -225,7 +231,7 @@ try{
    // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
    assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
-   assert.equal(y.paragraphs.length,120+8,'frozen EM07 paragraphs plus exact authorised AS07.1–8 insertions');
+   assert.equal(y.paragraphs.length,120+8+1,'frozen EM07 paragraphs plus exact authorised AS07.1–8 and AS09.2 insertions');
    const candidates=y.paragraphs.filter(p=>isAs07Text(p.text));
    assert.equal(candidates.length,1,'exact authorised rendered insertion; observed linked paragraphs: '+JSON.stringify(y.paragraphs.filter(p=>p.links.some(l=>as07Links.some(a=>a[1]===l[1])))));
    assert.deepEqual(candidates[0].links,as07Links,'exact authorised inline link text, destinations and order');
@@ -247,7 +253,10 @@ try{
      return {text:norm(p.textContent),links:[...p.querySelectorAll('a')].map(n=>[norm(n.textContent),n.getAttribute('href')])};
    });
    assert.deepEqual(eighthPlacement,eighthCandidates[0],'exact AS07.8 insertion placement');
-   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText&&p.text!==thirdText&&p.text!==fourthText&&p.text!==fifthText&&p.text!==sixthText&&p.text!==seventhText&&!isEighthText(p.text));
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===flagText),[{text:flagText,links:flagLinks}],'exact AS09.2 rendered paragraph and link');
+   const flagPlacement=await b.evaluate(()=>{const h=document.querySelector('#national-identity-and-heritage');const p=h?.nextElementSibling;return p?.tagName==='P'?{text:p.textContent.replace(/\s+/g,' ').trim(),links:[...p.querySelectorAll('a')].map(a=>[a.textContent,a.getAttribute('href')])}:null;});
+   assert.deepEqual(flagPlacement,{text:flagText,links:flagLinks},'exact flag paragraph placement');
+   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText&&p.text!==thirdText&&p.text!==fourthText&&p.text!==fifthText&&p.text!==sixthText&&p.text!==seventhText&&!isEighthText(p.text)&&p.text!==flagText);
    assert.equal(frozenParagraphs.length,120);
    const remaining=frozenParagraphs.map(p=>JSON.stringify(p));
    for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
@@ -263,7 +272,7 @@ try{
    assert.deepEqual(cultureRefs,[{text:'Further information: Archonian Cultural Traditions.',links:[['Archonian Cultural Traditions','/Galatonia/articles/archonian-cultural-traditions/']]}],'single cultural reference with exact punctuation and destination');
    for(const id of ['education-and-professional-life','intergenerational-relationships','regional-cultural-identities'])assert.ok(y.headings.some(h=>h[0]===id),'EM07 anchor '+id);
    for(const key of ['facts','tables'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
-   assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1]),...secondLinks.map(l=>l[1]),...thirdLinks.map(l=>l[1]),...fourthLinks.map(l=>l[1]),...fifthLinks.map(l=>l[1]),...sixthLinks.map(l=>l[1]),...seventhLinks.map(l=>l[1]),...eighthLinks.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
+   assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1]),...secondLinks.map(l=>l[1]),...thirdLinks.map(l=>l[1]),...fourthLinks.map(l=>l[1]),...fifthLinks.map(l=>l[1]),...sixthLinks.map(l=>l[1]),...seventhLinks.map(l=>l[1]),...eighthLinks.map(l=>l[1]),...flagLinks.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
   }else if(id==='third-arkos-civil-war'){
    // AS07.2 explicitly authorises a single paragraph and reciprocal link in this pilot.
    // Compare the entire original rendered body, original ordered paragraphs and all

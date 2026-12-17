@@ -26,6 +26,7 @@ related:
   - constitutional-rights-of-the-archon-sphere
   - archonian-national-identity
   - archonian-national-holidays
+  - flag-of-the-archon-sphere
 ---
 The **Great Settlement** of 851 A.Di. concluded the [Third Arkos Civil War](/Galatonia/articles/third-arkos-civil-war/) and provided the basis for the establishment of the Archon Sphere in 852 A.Di. It is distinct from the Arkosian Articles of Settlement of 430 A.Di., which had preserved the imperial racial hierarchy.
 
@@ -36,6 +37,8 @@ Following the siege of Rosenfeld, the [Arkosian Revolutionary Council](/Galatoni
 The precise sequence of negotiations, participating representatives, agreed text, ratification mechanism and individual provisions are not established.
 
 ## Constitutional outcome
+
+The successor state adopted its [national flag](/Galatonia/articles/flag-of-the-archon-sphere/) at its foundation in 852 A.Di. The flag expresses the common constitutional identity associated with the transition.
 
 The Day of the Great Settlement is observed annually on 18 Thalen. This modern observance date does not establish the precise historical date of the Settlement in 851 A.Di. See [Archonian National Holidays](/Galatonia/articles/archonian-national-holidays/).
 
